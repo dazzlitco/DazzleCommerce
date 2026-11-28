@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Fragment } from "react";
 
 export const metadata: Metadata = {
   title: "Cookies Policy | Dazzle Commerce",
@@ -20,6 +21,13 @@ export const metadata: Metadata = {
     title: "Cookies Policy | Dazzle Commerce",
     description:
       "Which cookies Dazzle Commerce uses, why we use them, how long they last and how to change your cookie preferences at any time.",
+  },
+  // Live head also carries twitter:label1/data1 ("Time to read" / "3
+  // minutes"); Next 15's Twitter type has no fields for them, so they go
+  // through `other`, which renders the same <meta name> tags.
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "3 minutes",
   },
 };
 
@@ -71,24 +79,28 @@ const categories = [
 export default function CookiesPolicyPage() {
   return (
     <>
-      {/* 1. Hero */}
-      <section className="hero">
+      {/* 1. Hero — H1 + intro only, on flat #F7F9FC, centered (live). */}
+      <section className="section cp-page cp-hero">
         <div className="container">
-          <h1>Cookies Policy</h1>
-          <p className="lead">
-            Exactly which cookies this site sets, what each one does, how long it lasts and
-            how to turn the optional ones off.
-          </p>
-          <p style={{ color: "var(--muted)", marginTop: "1rem" }}>
-            <strong>Last updated:</strong> 1 August 2026 &nbsp;·&nbsp; Effective immediately
-            upon posting
-          </p>
+          <div className="cp-hero-inner">
+            <h1>Cookies Policy</h1>
+            <p className="cp-hero-intro">
+              Exactly which cookies this site sets, what each one does, how long it lasts and
+              how to turn the optional ones off.
+            </p>
+          </div>
         </div>
       </section>
 
-      {/* 2. What Cookies Are — the live page has no table of contents */}
-      <section className="section section-soft" id="what-cookies-are">
+      {/* 2. Legal text — one continuous white column (live). The last-updated
+          line sits at the top of this column, not in the hero. */}
+      <section className="section cp-page cp-body">
         <div className="container">
+          <p className="cp-updated">
+            <strong>Last updated:</strong> 1 August 2026 &nbsp;·&nbsp; Effective immediately
+            upon posting
+          </p>
+          {/* What Cookies Are */}
           <h2>What Cookies Are</h2>
           <p>
             Cookies are small text files placed on your device when you visit a website. They
@@ -102,12 +114,7 @@ export default function CookiesPolicyPage() {
             Session cookies expire when you close your browser; persistent cookies survive
             until they expire or you delete them.
           </p>
-        </div>
-      </section>
-
-      {/* 3. Your Choices */}
-      <section className="section" id="your-choices">
-        <div className="container">
+          {/* Your Choices */}
           <h2>Your Choices</h2>
           <p>
             <strong>Essential cookies are always on</strong> because the site cannot function
@@ -122,37 +129,27 @@ export default function CookiesPolicyPage() {
             lawfully. We honour Global Privacy Control (GPC) browser signals as a valid
             opt-out where applicable law recognises them.
           </p>
-        </div>
-      </section>
-
-      {/* 4. Categories of Cookies We Use — live renders each category as
-          H3 + intro paragraph + list in sequence, not cards in a grid */}
-      <section className="section section-soft" id="categories">
-        <div className="container" style={{ maxWidth: "860px" }}>
+          {/* Categories of Cookies We Use — live renders each category as H3 +
+              intro paragraph + list in sequence, not cards in a grid */}
           <h2>Categories of Cookies We Use</h2>
           {categories.map((cat) => (
-            <div key={cat.id} id={cat.id} style={{ marginTop: "2rem" }}>
+            <Fragment key={cat.id}>
               <h3>{cat.title}</h3>
               {cat.intro ? <p>{cat.intro}</p> : null}
-              <ul style={{ paddingLeft: "1.25rem", margin: "1rem 0 0" }}>
+              <ul>
                 {cat.cookies.map((c) => (
-                  <li key={c.name} style={{ marginBottom: "0.5rem" }}>
+                  <li key={c.name}>
                     <strong>{c.name}</strong> — {c.desc}
                   </li>
                 ))}
               </ul>
-            </div>
+            </Fragment>
           ))}
-          <p style={{ marginTop: "1.5rem" }}>
+          <p>
             Cookie names and durations are set by the providers and can change without notice.
             We review this list quarterly.
           </p>
-        </div>
-      </section>
-
-      {/* 5. Third-Party Providers */}
-      <section className="section" id="third-party-providers">
-        <div className="container">
+          {/* Third-Party Providers */}
           <h2>Third-Party Providers</h2>
           <p>
             The third-party services that may set cookies on this site, and their own
@@ -175,29 +172,24 @@ export default function CookiesPolicyPage() {
             and YouTube. We do not control these cookies. Blocking them in your browser will
             not affect the core functionality of this site.
           </p>
-        </div>
-      </section>
-
-      {/* 6. Managing Cookies in Your Browser */}
-      <section className="section section-soft" id="managing-cookies">
-        <div className="container">
+          {/* Managing Cookies in Your Browser */}
           <h2>Managing Cookies in Your Browser</h2>
           <p>
             Every major browser lets you view, block and delete cookies. Blocking all cookies
             will break parts of most websites, including this one.
           </p>
-          <ul style={{ paddingLeft: "1.25rem" }}>
-            <li style={{ marginBottom: "0.5rem" }}>
+          <ul>
+            <li>
               <strong>Chrome</strong> — Settings › Privacy and security › Third-party cookies.
             </li>
-            <li style={{ marginBottom: "0.5rem" }}>
+            <li>
               <strong>Safari</strong> — Settings › Privacy › Manage Website Data.
             </li>
-            <li style={{ marginBottom: "0.5rem" }}>
+            <li>
               <strong>Firefox</strong> — Settings › Privacy &amp; Security › Cookies and Site
               Data.
             </li>
-            <li style={{ marginBottom: "0.5rem" }}>
+            <li>
               <strong>Edge</strong> — Settings › Cookies and site permissions.
             </li>
           </ul>
@@ -208,24 +200,14 @@ export default function CookiesPolicyPage() {
             </a>
             .
           </p>
-        </div>
-      </section>
-
-      {/* 7. Do Not Track */}
-      <section className="section" id="do-not-track">
-        <div className="container">
+          {/* Do Not Track */}
           <h2>Do Not Track</h2>
           <p>
             There is still no agreed industry standard for responding to Do Not Track browser
             signals, so we do not currently respond to them. We do honour Global Privacy
             Control signals, which are legally recognised in several jurisdictions.
           </p>
-        </div>
-      </section>
-
-      {/* 8. Changes and Contact */}
-      <section className="section section-soft" id="changes-and-contact">
-        <div className="container">
+          {/* Changes and Contact */}
           <h2>Changes and Contact</h2>
           <p>
             We update this policy whenever our cookie use changes materially and review it at
@@ -237,24 +219,24 @@ export default function CookiesPolicyPage() {
         </div>
       </section>
 
-      {/* 9. Final CTA */}
-      <section className="section section-blue final-cta">
+      {/* 3. Final CTA — blue gradient panel (live), white calendar button +
+          ghost button. The email in the lead is plain text on live. */}
+      <section className="section final-cta final-cta-blue cp-page cp-cta">
         <div className="container">
           <h2>Questions about how we handle your data?</h2>
-          <p>
-            Our privacy team answers within one business day. Email
-            privacy@dazzlecommerce.com or use the contact form — no ticket queue, no chatbot.
+          <p className="lead">
+            Our privacy team answers within one business day. Email{" "}
+            privacy@dazzlecommerce.com or use the contact form — no ticket queue, no
+            chatbot.
           </p>
           <div className="btn-row">
-            <Link className="btn btn-light" href="/contact/">
+            <Link className="tm-btn tm-btn-white" href="/contact/">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" />
               Contact Us
             </Link>
-            <Link
-              className="btn"
-              href="/"
-              style={{ background: "transparent", borderColor: "#fff" }}
-            >
+            <Link className="tm-btn tm-btn-ghost cp-ghost" href="/">
               Back to Home
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
