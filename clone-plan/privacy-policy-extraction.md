@@ -1,5 +1,7 @@
 # Privacy Policy — full extraction
 
+> **REDO 2026-11-28 (one page at a time, vs the live rendered page):** walkthrough landed on an A/B experiment variant — the nineteenth occurrence (Contact Us as a bullet list with a plain-text phone; CTA as a pale flat band with a solid blue button; CTA email as a mailto link; bold lead-ins in How Long We Keep Data). Served HTML (270,585 bytes, fetched 2026-11-28 05:39 PST) proves all four claims wrong: Contact Us is ONE paragraph with `<br>` breaks and the phone IS a `tel:` link; the CTA panel is the blue gradient (white calendar button + ghost button); the CTA email is plain text; How Long We Keep Data has no bold lead-ins. Copy audit 65/65 control strings present, 0 variant strings. Rebuilt: centered 50px hero on #F7F9FC, last-updated line at the top of the body column, white 1200px legal body (17px/1.78, H2 44px, H3 24px), Contact Us as one paragraph with line breaks, gradient CTA panel. Code pushed `38ee866` (remote page + globals byte-identical to local).
+
 Source: https://dazzlecommerce.com/privacy-policy/ — re-fetched fresh 2026-11-23 (browser.open crawl 2026-11-23 15:00 UTC; raw HTML via curl, 270,504 bytes)
 Fix pass 2026-11-23: a fresh re-fetch attempt (browser.open, 16:16 UTC) failed with a network error, so verification used this same-day curl extraction; no copy differences were found — the clone already matched word-for-word (36/36 copy checks present). Only change: the clone's hero eyebrow repeating the H1 was removed (no such label on the live page).
 Title: Privacy Policy | Dazzle Commerce
