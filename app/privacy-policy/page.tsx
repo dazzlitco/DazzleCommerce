@@ -26,26 +26,29 @@ export const metadata: Metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <>
-      {/* 1. Hero */}
-      <section className="hero">
+      {/* 1. Hero — H1 + intro only, on flat #F7F9FC, centered (live). */}
+      <section className="section pp-page pp-hero">
         <div className="container">
-          <h1>Privacy Policy</h1>
-          <p className="lead">
-            How we collect, use, store and protect personal data — and the rights you have
-            over it. Written to be read rather than skimmed past.
-          </p>
-          <p style={{ color: "var(--muted)", marginBottom: 0 }}>
-            <strong>Last updated:</strong> 1 August 2026 &nbsp;·&nbsp; Effective immediately
-            upon posting
-          </p>
+          <div className="pp-hero-inner">
+            <h1>Privacy Policy</h1>
+            <p className="pp-hero-intro">
+              How we collect, use, store and protect personal data — and the rights you have
+              over it. Written to be read rather than skimmed past.
+            </p>
+          </div>
         </div>
       </section>
 
-      {/* 2. Legal text */}
-      <section className="section" style={{ paddingTop: "48px" }}>
-        <div className="container" style={{ maxWidth: "860px" }}>
+      {/* 2. Legal text — white, 1200px column, left-aligned (live). The
+          last-updated line sits at the top of this column, not in the hero. */}
+      <section className="section pp-page pp-body">
+        <div className="container">
+          <p className="pp-updated">
+            <strong>Last updated:</strong> 1 August 2026 &nbsp;·&nbsp; Effective immediately
+            upon posting
+          </p>
           {/* Who We Are */}
-          <h2 id="who-we-are">Who We Are</h2>
+          <h2>Who We Are</h2>
           <p>
             Dazzle Commerce (“we”, “us”, “our”) is an eCommerce management and marketing
             agency with its head office at 1201 Commerce Street, Suite 480, Austin, TX
@@ -65,7 +68,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* Information We Collect */}
-          <h2 id="information-we-collect" style={{ marginTop: "2.5rem" }}>
+          <h2>
             Information We Collect
           </h2>
           <h3>Information you give us</h3>
@@ -109,7 +112,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* How and Why We Use Your Data */}
-          <h2 id="how-and-why-we-use-your-data" style={{ marginTop: "2.5rem" }}>
+          <h2>
             How and Why We Use Your Data
           </h2>
           <p>We use personal data only where we have a lawful basis to do so.</p>
@@ -146,7 +149,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* Who We Share Data With */}
-          <h2 id="who-we-share-data-with" style={{ marginTop: "2.5rem" }}>
+          <h2>
             Who We Share Data With
           </h2>
           <p>
@@ -163,7 +166,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* International Transfers */}
-          <h2 id="international-transfers" style={{ marginTop: "2.5rem" }}>
+          <h2>
             International Transfers
           </h2>
           <p>
@@ -176,7 +179,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* How Long We Keep Data */}
-          <h2 id="how-long-we-keep-data" style={{ marginTop: "2.5rem" }}>
+          <h2>
             How Long We Keep Data
           </h2>
           <ul>
@@ -194,7 +197,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* Your Rights */}
-          <h2 id="your-rights" style={{ marginTop: "2.5rem" }}>
+          <h2>
             Your Rights
           </h2>
           <p>
@@ -223,7 +226,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* How We Protect Your Data */}
-          <h2 id="how-we-protect-your-data" style={{ marginTop: "2.5rem" }}>
+          <h2>
             How We Protect Your Data
           </h2>
           <ul>
@@ -249,7 +252,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* Cookies, Links and Changes */}
-          <h2 id="cookies-links-and-changes" style={{ marginTop: "2.5rem" }}>
+          <h2>
             Cookies, Links and Changes
           </h2>
           <p>
@@ -263,47 +266,42 @@ export default function PrivacyPolicyPage() {
           </p>
 
           {/* Contact Us */}
-          <h2 id="contact-us" style={{ marginTop: "2.5rem" }}>
+          <h2>
             Contact Us
           </h2>
           <p>
             Privacy enquiries and rights requests:{" "}
             <a href="mailto:privacy@dazzlecommerce.com">privacy@dazzlecommerce.com</a>
-          </p>
-          <p>
+            <br />
             General enquiries:{" "}
             <a href="mailto:hello@dazzlecommerce.com">hello@dazzlecommerce.com</a>
-          </p>
-          <p>
+            <br />
             Post: Dazzle Commerce, 1201 Commerce Street, Suite 480, Austin, TX 78701,
             United States
-          </p>
-          <p>
-            Phone:{" "}
-            <a href="tel:+15550102400">+1 (555) 010-2400</a>
+            <br />
+            Phone: <a href="tel:+15550102400">+1 (555) 010-2400</a>
           </p>
         </div>
       </section>
 
-      {/* 3. Final CTA */}
-      <section className="section section-blue final-cta">
+      {/* 3. Final CTA — blue gradient panel (live), white calendar button +
+          ghost button. The email in the lead is plain text on live. */}
+      <section className="section final-cta final-cta-blue pp-page pp-cta">
         <div className="container">
           <h2>Questions about how we handle your data?</h2>
-          <p className="lead" style={{ color: "#c6d2e4" }}>
+          <p className="lead">
             Our privacy team answers within one business day. Email{" "}
-            privacy@dazzlecommerce.com{" "}
-            or use the contact form — no ticket queue, no chatbot.
+            privacy@dazzlecommerce.com or use the contact form — no ticket queue, no
+            chatbot.
           </p>
           <div className="btn-row">
-            <Link className="btn btn-light" href="/contact/">
+            <Link className="tm-btn tm-btn-white" href="/contact/">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" />
               Contact Us
             </Link>
-            <Link
-              className="btn"
-              href="/"
-              style={{ background: "transparent", borderColor: "#fff" }}
-            >
+            <Link className="tm-btn tm-btn-ghost pp-ghost" href="/">
               Back to Home
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
