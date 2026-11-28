@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Pill } from "@/components/Pill";
 
 export const metadata: Metadata = {
   title: "Site Map | Dazzle Commerce",
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 type SitemapEntry = { title: string; href: string; desc: string };
-type SitemapGroup = { title: string; id: string; entries: SitemapEntry[] };
+type SitemapGroup = { title: string; id: string; icon: string; entries: SitemapEntry[] };
 
 // Full index copied word-for-word from clone-plan/site-map-extraction.md,
 // which was extracted from https://dazzlecommerce.com/site-map/ on
@@ -33,6 +34,7 @@ type SitemapGroup = { title: string; id: string; entries: SitemapEntry[] };
 const groups: SitemapGroup[] = [
   {
     title: "Main Pages",
+    icon: "fa-solid fa-house",
     id: "main-pages",
     entries: [
       { title: "Home", href: "/", desc: "eCommerce management and marketing agency overview" },
@@ -61,6 +63,7 @@ const groups: SitemapGroup[] = [
   },
   {
     title: "Services",
+    icon: "fa-solid fa-layer-group",
     id: "services",
     entries: [
       { title: "All Services", href: "/services/", desc: "The full range of eCommerce services we deliver" },
@@ -78,6 +81,7 @@ const groups: SitemapGroup[] = [
   },
   {
     title: "Industries",
+    icon: "fa-solid fa-layer-group",
     id: "industries",
     entries: [
       { title: "Industries We Serve", href: "/industries/", desc: "All ten categories and how the work changes in each" },
@@ -95,6 +99,7 @@ const groups: SitemapGroup[] = [
   },
   {
     title: "Locations",
+    icon: "fa-solid fa-location-dot",
     id: "locations",
     entries: [
       { title: "eCommerce Agency USA", href: "/ecommerce-agency-usa/", desc: "National reach with regional execution across DTC and marketplaces" },
@@ -114,6 +119,7 @@ const groups: SitemapGroup[] = [
   },
   {
     title: "Platforms & Marketplaces",
+    icon: "fa-solid fa-store",
     id: "platforms-marketplaces",
     entries: [
       { title: "Platforms We Work With", href: "/platforms/", desc: "All 16 store platforms and marketplaces we manage" },
@@ -142,6 +148,7 @@ const groups: SitemapGroup[] = [
   },
   {
     title: "Proof & Expertise",
+    icon: "fa-solid fa-briefcase",
     id: "proof-expertise",
     entries: [
       { title: "Case Studies", href: "/case-studies/", desc: "Client results with the methodology behind them" },
@@ -166,6 +173,7 @@ const groups: SitemapGroup[] = [
   },
   {
     title: "Resources",
+    icon: "fa-solid fa-book",
     id: "resources",
     entries: [
       { title: "Resources", href: "/resources/", desc: "Insights, guides, case studies and tools in one index" },
@@ -259,6 +267,7 @@ const groups: SitemapGroup[] = [
   },
   {
     title: "Legal & Policies",
+    icon: "fa-solid fa-lock",
     id: "legal-policies",
     entries: [
       { title: "Privacy Policy", href: "/privacy-policy/", desc: "How we collect, use and protect personal data" },
@@ -270,6 +279,7 @@ const groups: SitemapGroup[] = [
   },
   {
     title: "For Search Engines",
+    icon: "fa-solid fa-magnifying-glass",
     id: "for-search-engines",
     entries: [
       { title: "XML Sitemap", href: "/sitemap.xml", desc: "Machine-readable sitemap submitted to search engines" },
@@ -281,137 +291,118 @@ const groups: SitemapGroup[] = [
 export default function SiteMapPage() {
   return (
     <>
-      {/* 1. Hero — text-only on the live page: no hero image, no search box */}
-      <section className="hero">
+      {/* 1. Hero — H1 + intro only, on flat #F7F9FC, centered (live). */}
+      <section className="section sm-page sm-hero">
         <div className="container">
-          <h1>Site Map</h1>
-          <p className="lead">
-            Every page on this site, grouped and described. If you are looking
-            for something specific and cannot find it here,{" "}
-            <Link href="/contact/">tell us</Link> and we will point you at it.
-          </p>
-          {/* Icon list on live (custom inline SVG sitemap icon; closest
-              Font Awesome equivalent fa-sitemap used here) */}
-          <ul style={{ listStyle: "none", padding: 0, margin: "1rem 0 0" }}>
-            <li
-              style={{
-                display: "flex",
-                alignItems: "center",
-                gap: "0.5rem",
-                fontWeight: 700,
-                color: "var(--navy)",
-              }}
-            >
-              <i
-                className="fa-solid fa-sitemap"
-                aria-hidden="true"
-                style={{ color: "var(--blue)" }}
-              />
-              All Pages
-            </li>
-          </ul>
-          <h2 style={{ fontSize: "1.35rem", marginBottom: "0.5rem" }}>
-            137 destinations across nine groups
-          </h2>
-          <p style={{ color: "var(--muted)" }}>
-            Human-readable version. Search engines should use the{" "}
-            <Link href="/sitemap.xml">XML sitemap</Link>.
-          </p>
+          <div className="sm-hero-inner">
+            <h1>Site Map</h1>
+            <p className="sm-hero-intro">
+              Every page on this site, grouped and described. If you are looking
+              for something specific and cannot find it here,{" "}
+              <Link href="/contact/">tell us</Link> and we will point you at it.
+            </p>
+          </div>
         </div>
       </section>
 
-      {/* 2. Sitemap index */}
-      <section className="section" style={{ paddingTop: "32px" }}>
+      {/* 2. Sitemap index — centered header (pill + H2 + note) above a 3-col
+          grid of white group cards; entries are plain blue links with a
+          one-line grey description, not cards (live). */}
+      <section className="section sm-page sm-index">
         <div className="container">
-          {groups.map((g) => (
-            <div key={g.id} id={g.id} style={{ marginTop: "40px", scrollMarginTop: "96px" }}>
-              <h3 style={{ marginBottom: "20px" }}>{g.title}</h3>
-              <div className="card-grid card-grid-2">
+          <div className="sm-index-head">
+            <Pill icon="fa-solid fa-layer-group" center>
+              All Pages
+            </Pill>
+            <h2 className="sm-h2">137 destinations across nine groups</h2>
+            <p className="sm-index-note">
+              Human-readable version. Search engines should use the{" "}
+              <Link href="/sitemap.xml">XML sitemap</Link>.
+            </p>
+          </div>
+          <div className="sm-groups">
+            {groups.map((g) => (
+              <article className="sm-group-card" key={g.id} id={g.id}>
+                <div className="sm-group-head">
+                  <span className="sm-group-icon" aria-hidden="true">
+                    <i className={g.icon} />
+                  </span>
+                  <h3>{g.title}</h3>
+                </div>
                 {g.entries.map((e) => (
-                  <article className="card" key={`${g.id}-${e.href}-${e.title}`}>
-                    <h6 style={{ fontSize: "1.05rem" }}>
+                  <div className="sm-entry" key={`${g.id}-${e.href}-${e.title}`}>
+                    <h6 className="sm-entry-title">
                       <Link href={e.href}>{e.title}</Link>
                     </h6>
-                    <h6 style={{ color: "var(--muted)", margin: 0, fontWeight: 400 }}>
-                      {e.desc}
-                    </h6>
-                  </article>
+                    <h6 className="sm-entry-desc">{e.desc}</h6>
+                  </div>
                 ))}
-              </div>
-            </div>
-          ))}
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 
-      {/* 3. How this site is structured */}
-      <section className="section section-soft">
+      {/* 3. How this site is structured — left-aligned on #F7F9FC (live). */}
+      <section className="section section-soft sm-page sm-structure">
         <div className="container">
-          <h2>How this site is structured</h2>
-          <p className="lead">
-            The information architecture follows how eCommerce brands actually
-            evaluate an agency, rather than how agencies like to describe
-            themselves. <strong>Services</strong> answers what we do,{" "}
-            <strong>Case Studies</strong> answers whether it works,{" "}
-            <strong>Industries</strong> and <strong>Locations</strong> answer
-            whether it works for someone like you, and <strong>About</strong>{" "}
-            answers who would be doing it.
-          </p>
-          <p className="lead">
-            Every page carries a unique meta title and description, a single
-            H1, a logical heading hierarchy, descriptive alt text on images
-            and structured data appropriate to its type — Organization and
-            FAQPage on the home page, Service on the services page,
-            BreadcrumbList throughout.
-          </p>
-          <h3 style={{ marginTop: "32px" }}>Accessibility</h3>
-          <p className="lead">
-            The site targets WCAG 2.1 AA: semantic landmarks, a skip link,
-            visible focus states, keyboard-operable navigation and accordions,
-            colour contrast checked against the palette, and full support for
-            prefers-reduced-motion. If you hit an accessibility barrier, email{" "}
-            <a href="mailto:hello@dazzlecommerce.com">hello@dazzlecommerce.com</a>{" "}
-            and we will fix it.
-          </p>
+          <div className="sm-structure-inner">
+            <h2 className="sm-structure-h2">How this site is structured</h2>
+            <p>
+              The information architecture follows how eCommerce brands actually
+              evaluate an agency, rather than how agencies like to describe
+              themselves. <strong>Services</strong> answers what we do,{" "}
+              <strong>Case Studies</strong> answers whether it works,{" "}
+              <strong>Industries</strong> and <strong>Locations</strong> answer
+              whether it works for someone like you, and <strong>About</strong>{" "}
+              answers who would be doing it.
+            </p>
+            <p>
+              Every page carries a unique meta title and description, a single
+              H1, a logical heading hierarchy, descriptive alt text on images
+              and structured data appropriate to its type — Organization and
+              FAQPage on the home page, Service on the services page,
+              BreadcrumbList throughout.
+            </p>
+            <h3>Accessibility</h3>
+            <p>
+              The site targets WCAG 2.1 AA: semantic landmarks, a skip link,
+              visible focus states, keyboard-operable navigation and accordions,
+              colour contrast checked against the palette, and full support for
+              prefers-reduced-motion. If you hit an accessibility barrier, email{" "}
+              <a href="mailto:hello@dazzlecommerce.com">hello@dazzlecommerce.com</a>{" "}
+              and we will fix it.
+            </p>
+          </div>
         </div>
       </section>
 
-      {/* 4. Final CTA */}
-      <section className="section section-blue final-cta">
+      {/* 4. Final CTA — blue gradient panel (live), white calendar button +
+          ghost button, horizontal check row. */}
+      <section className="section final-cta final-cta-blue sm-page sm-cta">
         <div className="container">
           <h2>Found what you were looking for?</h2>
-          <p style={{ color: "#fff", opacity: 0.9, maxWidth: "640px" }}>
+          <p className="lead">
             If not, a two-minute conversation usually beats another twenty
             minutes of clicking around.
           </p>
           <div className="btn-row">
-            <Link className="btn btn-light" href="/book-a-strategy-call/">
+            <Link className="tm-btn tm-btn-white" href="/book-a-strategy-call/">
+              <i className="fa-regular fa-calendar-days" aria-hidden="true" />
               Book a Free Strategy Call
             </Link>
-            <Link
-              className="btn"
-              href="/"
-              style={{ background: "transparent", borderColor: "#fff" }}
-            >
+            <Link className="tm-btn tm-btn-ghost sm-ghost" href="/">
               Back to Home
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
-          {/* Icon list on live: far-check-circle icons, after the buttons */}
-          <ul style={{ listStyle: "none", padding: 0, margin: "1.5rem 0 0" }}>
+          <ul className="sm-checks">
             {[
               "Free 30-minute call",
               "No long-term contracts",
               "Actionable audit you keep",
             ].map((item) => (
-              <li
-                key={item}
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "0.5rem",
-                  color: "#fff",
-                  padding: "0.35rem 0",
-                }}
-              >
+              <li key={item}>
                 <i className="fa-regular fa-circle-check" aria-hidden="true" />
                 {item}
               </li>
