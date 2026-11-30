@@ -24,6 +24,10 @@ export const metadata: Metadata = {
     description:
       "Research-led eCommerce CRO across product pages, category pages, cart and checkout, with prioritised A/B testing and full implementation.",
   },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+  },
 };
 
 const faqs: Faq[] = [
@@ -81,54 +85,72 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { value: "+38%", label: "Average CR lift" },
-  { value: "+52%", label: "Best CR improvement" },
-  { value: "-27%", label: "Best return-rate cut" },
-  { value: "+61%", label: "Best mobile revenue lift" },
+  { value: "+38%", label: "Average CR lift", icon: "fa-solid fa-arrow-trend-up" },
+  { value: "+52%", label: "Best CR improvement", icon: "fa-solid fa-bullseye" },
+  { value: "-27%", label: "Best return-rate cut", icon: "fa-solid fa-rotate-left" },
+  { value: "+61%", label: "Best mobile revenue lift", icon: "fa-solid fa-chart-column" },
 ];
 
 const heroChecks = [
-  "Research-led: behaviour data and session review before any test is written",
-  "Prioritised backlog — we test what moves revenue, not what is easy",
-  "Winners rolled out and monitored, losers documented so they are not retried",
+  {
+    lead: "Research-led:",
+    rest: " behaviour data and session review before any test is written",
+  },
+  {
+    lead: "Prioritised backlog",
+    rest: " — we test what moves revenue, not what is easy",
+  },
+  {
+    lead: "Winners rolled out and monitored,",
+    rest: " losers documented so they are not retried",
+  },
 ];
 
 const problems = [
   {
     title: "High traffic, low conversion",
     body: "Acquisition is working and the store is not. Every additional visitor costs more and earns the same, so growth gets progressively more expensive.",
+    icon: "fa-solid fa-bullseye",
   },
   {
     title: "Product pages that do not persuade",
     body: "Manufacturer copy, three images, no sizing guidance and no answer to the objection that actually stops the purchase.",
+    icon: "fa-solid fa-bag-shopping",
   },
   {
     title: "Complicated navigation",
     body: "Filters that return nothing, categories that overlap, and no obvious path from landing page to the product someone came for.",
+    icon: "fa-solid fa-table-cells-large",
   },
   {
     title: "Weak CTAs",
     body: "Buttons that blend into the theme, sit below the fold on mobile, or compete with four other calls to action on the same screen.",
+    icon: "fa-solid fa-mouse-pointer",
   },
   {
     title: "Checkout abandonment",
     body: "Shipping cost revealed at the last step, forced account creation, or a payment method the customer expected and did not find.",
+    icon: "fa-solid fa-cart-shopping",
   },
   {
     title: "Poor mobile experience",
     body: "Most of the traffic, a fraction of the revenue. Tap targets too small, images too heavy, and a checkout designed on a desktop monitor.",
+    icon: "fa-solid fa-mobile-screen",
   },
   {
     title: "Missing trust signals",
     body: "No reviews near the buy button, no returns policy in view, no delivery estimate. First-time buyers need reasons to believe you.",
+    icon: "fa-solid fa-shield-halved",
   },
   {
     title: "Slow or confusing journeys",
     body: "Four seconds to first paint, unclear next steps, and a cart that loses state between devices.",
+    icon: "fa-solid fa-clock",
   },
   {
     title: "No systematic testing",
     body: "Changes shipped on opinion and never measured, so nobody knows which of last year’s twelve redesign decisions helped.",
+    icon: "fa-solid fa-chart-column",
   },
 ];
 
@@ -136,48 +158,59 @@ const services = [
   {
     title: "CRO Audit & Analysis",
     body: "Quantitative and qualitative review of where revenue is actually leaking.",
+    icon: "fa-solid fa-magnifying-glass-chart",
   },
   {
     title: "UX & Usability Optimization",
     body: "Navigation, filtering, search and the paths people actually take.",
+    icon: "fa-solid fa-wand-magic-sparkles",
   },
   {
     title: "Product Page Optimization",
     body: "Imagery, copy, specification depth, social proof and buy-box layout.",
+    icon: "fa-solid fa-bag-shopping",
   },
   {
     title: "Category Page Optimization",
     body: "Merchandising order, filter design and above-the-fold clarity.",
+    icon: "fa-solid fa-folder-tree",
   },
   {
     title: "Landing Page Optimization",
     body: "Campaign landing pages built to match the ad that earned the click.",
+    icon: "fa-solid fa-file-lines",
   },
   {
     title: "Checkout Optimization",
     body: "Friction, field count, payment methods and cost transparency.",
+    icon: "fa-solid fa-credit-card",
   },
   {
     title: "Mobile Conversion Optimization",
     body: "Mobile-first rebuilds of the pages carrying the most traffic.",
+    icon: "fa-solid fa-mobile-screen",
   },
   {
     title: "A/B Testing & Experimentation",
     body: "Hypothesis, sample size, significance and a documented result either way.",
+    icon: "fa-solid fa-flask-vial",
   },
   {
     title: "Trust & Social Proof Optimization",
     body: "Reviews, guarantees, delivery estimates and returns clarity where they matter.",
+    icon: "fa-solid fa-shield-heart",
   },
   {
     title: "Funnel Optimization",
     body: "The whole path from landing to purchase, not one page in isolation.",
+    icon: "fa-solid fa-filter",
   },
 ];
 
 const research = [
   {
     title: "User Behavior",
+    icon: "fa-solid fa-user-group",
     items: [
       "Session recordings and replays",
       "Heatmaps and scroll depth",
@@ -188,6 +221,7 @@ const research = [
   },
   {
     title: "Website Experience",
+    icon: "fa-solid fa-globe",
     items: [
       "Navigation and information architecture",
       "Filtering and on-site search",
@@ -198,6 +232,7 @@ const research = [
   },
   {
     title: "Conversion Elements",
+    icon: "fa-solid fa-bullseye",
     items: [
       "Product imagery and video",
       "Copy, specifications and objections",
@@ -208,6 +243,7 @@ const research = [
   },
   {
     title: "Funnel",
+    icon: "fa-solid fa-filter",
     items: [
       "Landing to category drop-off",
       "Category to product drop-off",
@@ -289,36 +325,43 @@ const goals = [
     title: "Increase Conversion Rate",
     approach: "UX + page optimization + testing",
     body: "Fix the friction the research surfaced, then test the changes that need proving rather than assuming.",
+    icon: "fa-solid fa-arrow-trend-up",
   },
   {
     title: "Increase Revenue",
     approach: "Funnel + product + checkout optimization",
     body: "Work the whole path rather than one page, so gains compound instead of relocating the drop-off.",
+    icon: "fa-solid fa-sack-dollar",
   },
   {
     title: "Reduce Cart Abandonment",
     approach: "Cart & checkout improvements",
     body: "Cost transparency earlier, fewer fields, guest checkout and the payment methods your buyers expect.",
+    icon: "fa-solid fa-cart-shopping",
   },
   {
     title: "Improve Product Sales",
     approach: "Product page optimization",
     body: "Imagery, specification depth, objection handling and social proof positioned where the decision is made.",
+    icon: "fa-solid fa-bag-shopping",
   },
   {
     title: "Increase AOV",
     approach: "Cross-sells, bundles & upsells",
     body: "Relevant pairing at the right moment, tested for incremental revenue rather than attach rate alone.",
+    icon: "fa-solid fa-arrow-up-right-dots",
   },
   {
     title: "Improve Mobile Sales",
     approach: "Mobile UX & checkout optimization",
     body: "Mobile-first rebuilds of the highest-traffic templates, where the gap between traffic and revenue is widest.",
+    icon: "fa-solid fa-mobile-screen",
   },
   {
     title: "Get More From Existing Traffic",
     approach: "Full-funnel CRO",
     body: "The cheapest growth available — no additional media spend, just a higher return on what you already buy.",
+    icon: "fa-solid fa-repeat",
   },
 ];
 
@@ -326,34 +369,42 @@ const whyUs = [
   {
     title: "Data-Driven Decisions",
     body: "Every test starts from something observed — a recording, a drop-off, a search query — not from a best-practice list or somebody’s preference.",
+    icon: "fa-solid fa-chart-line",
   },
   {
     title: "eCommerce-Focused CRO",
     body: "Variant selection, filtering, shipping thresholds and returns anxiety are our daily problems. Lead-gen CRO advice does not transfer to a 2,000-SKU catalog.",
+    icon: "fa-solid fa-store",
   },
   {
     title: "Customer-Centric Optimization",
     body: "We optimise for the buyer completing the task they came to do. Dark patterns lift this quarter and cost you the repeat purchase.",
+    icon: "fa-solid fa-user-group",
   },
   {
     title: "Prioritized Testing",
     body: "Scored on impact, traffic and effort. We do not run a low-traffic homepage test for six weeks when the product template is losing more revenue daily.",
+    icon: "fa-solid fa-list-check",
   },
   {
     title: "Full-Funnel Approach",
     body: "Landing through checkout, because a product-page win that dies in a broken cart is not a win at all.",
+    icon: "fa-solid fa-filter",
   },
   {
     title: "Continuous Experimentation",
     body: "A running backlog rather than a one-off project. Compounding small wins beats an annual redesign nobody can measure.",
+    icon: "fa-solid fa-rotate",
   },
   {
     title: "Revenue-Focused Strategy",
     body: "We report revenue per visitor alongside conversion rate, because a rate lift that cuts average order value is not progress.",
+    icon: "fa-solid fa-sack-dollar",
   },
   {
     title: "Integrated With SEO & PPC",
     body: "The same team fixes the landing page your ads point at and the template your category rankings depend on — no cross-vendor backlog.",
+    icon: "fa-solid fa-diagram-project",
   },
 ];
 
@@ -423,7 +474,7 @@ export default function ConversionRateOptimizationPage() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="hero">
+      <section className="hero cro-page">
         <div className="container">
           <div className="hero-grid">
             <div>
@@ -436,43 +487,57 @@ export default function ConversionRateOptimizationPage() {
               </p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
-                  <li key={c}>{c}</li>
+                  <li key={c.lead}>
+                    <strong>{c.lead}</strong>
+                    {c.rest}
+                  </li>
                 ))}
               </ul>
               <div className="btn-row">
                 <Link className="btn" href="/ecommerce-audit/">
-                  Get a free CRO audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Get a free
+                  CRO audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing
+                  See pricing{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
-            <div className="hero-img">
-              <Image
-                src="/images/conversion-rate-optimization-hero.webp"
-                alt="Online checkout screen showing payment details and cart"
-                width={1920}
-                height={1280}
-                priority
-              />
-            </div>
-          </div>
-          <div className="stat-row">
-            {heroStats.map((s) => (
-              <div className="stat" key={s.label}>
-                <strong>{s.value}</strong>
-                <span>{s.label}</span>
+            <div className="cro-hero-imgcol">
+              <div className="hero-img">
+                <Image
+                  src="/images/conversion-rate-optimization-hero.webp"
+                  alt="Online checkout screen showing payment details and cart"
+                  width={1920}
+                  height={1280}
+                  priority
+                />
               </div>
-            ))}
+              <div className="cro-hero-stats">
+                {heroStats.map((s) => (
+                  <div className="cro-hero-stat" key={s.label}>
+                    <span className="cro-hero-stat-icon" aria-hidden="true">
+                      <i className={s.icon} />
+                    </span>
+                    <div>
+                      <strong>{s.value}</strong>
+                      <span>{s.label}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 2. The Problem */}
-      <section className="section">
+      <section className="section cro-page">
         <div className="container">
-          <Pill icon="fa-solid fa-triangle-exclamation" center>The Problem</Pill>
+          <Pill icon="fa-solid fa-triangle-exclamation" center>
+            The Problem
+          </Pill>
           <h2>Why you need an eCommerce CRO agency, not a testing tool</h2>
           <p className="lead">
             Nine reasons stores leak revenue. Most audits find five or six at once — and
@@ -480,9 +545,12 @@ export default function ConversionRateOptimizationPage() {
             case for hiring an eCommerce CRO agency rather than buying another testing
             tool.
           </p>
-          <div className="card-grid">
+          <div className="cro-grid-3">
             {problems.map((p) => (
-              <article className="card" key={p.title}>
+              <article className="cro-card cro-iconbox-card" key={p.title}>
+                <span className="cro-icon-tile cro-tile-orange" aria-hidden="true">
+                  <i className={p.icon} />
+                </span>
                 <h3>{p.title}</h3>
                 <p>{p.body}</p>
               </article>
@@ -492,9 +560,11 @@ export default function ConversionRateOptimizationPage() {
       </section>
 
       {/* 3. What We Do */}
-      <section className="section section-soft">
+      <section className="section section-soft cro-page">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>What We Do</Pill>
+          <Pill icon="fa-solid fa-layer-group" center>
+            What We Do
+          </Pill>
           <h2>Our eCommerce conversion rate optimization services</h2>
           <p className="lead">
             Ten workstreams. The audit decides which two or three are worth starting with
@@ -502,15 +572,18 @@ export default function ConversionRateOptimizationPage() {
             eCommerce conversion rate optimization agency should narrow the work, not
             widen it.
           </p>
-          <div className="card-grid">
+          <div className="cro-grid-4">
             {services.map((s) => (
-              <article className="card" key={s.title}>
+              <article className="cro-card cro-service-card" key={s.title}>
+                <span className="cro-icon-tile-sm cro-tile-blue" aria-hidden="true">
+                  <i className={s.icon} />
+                </span>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "32px" }}>
+          <p className="cro-close">
             CRO compounds fastest next to <Link href="/ecommerce-ppc/">paid advertising</Link>{" "}
             and <Link href="/ecommerce-seo/">eCommerce SEO</Link> , or inside a full{" "}
             <Link href="/ecommerce-management/">eCommerce management</Link> engagement.
@@ -519,20 +592,25 @@ export default function ConversionRateOptimizationPage() {
       </section>
 
       {/* 4. Research — What we analyze */}
-      <section className="section">
+      <section className="section cro-page">
         <div className="container">
-          <Pill icon="fa-solid fa-magnifying-glass" center>Research</Pill>
+          <Pill icon="fa-solid fa-magnifying-glass" center>
+            Research
+          </Pill>
           <h2>What we analyze</h2>
           <p className="lead">
             Four inputs. Testing without all four is guessing with extra steps. Where the
             finding is that the template itself is wrong rather than one element on it,
             the work moves to <Link href="/ecommerce-web-design/">design</Link> .
           </p>
-          <div className="card-grid card-grid-4">
+          <div className="cro-grid-4 cro-research-grid">
             {research.map((r) => (
-              <article className="card" key={r.title}>
+              <article className="cro-card cro-research-card" key={r.title}>
+                <span className="cro-icon-tile-sm cro-tile-blue" aria-hidden="true">
+                  <i className={r.icon} />
+                </span>
                 <h3>{r.title}</h3>
-                <ul className="check-list">
+                <ul className="check-list check-list-blue">
                   {r.items.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
@@ -544,18 +622,20 @@ export default function ConversionRateOptimizationPage() {
       </section>
 
       {/* 5. The Process */}
-      <section className="section section-soft">
+      <section className="section section-soft cro-page">
         <div className="container">
-          <Pill icon="fa-solid fa-diagram-project" center>The Process</Pill>
+          <Pill icon="fa-solid fa-diagram-project" center>
+            The Process
+          </Pill>
           <h2>Our CRO process</h2>
           <p className="lead">
             Six stages, then it loops. Each cycle typically runs four to six weeks
             depending on traffic volume.
           </p>
-          <div className="card-grid">
+          <div className="cro-grid-3 cro-steps-grid">
             {processSteps.map((s) => (
-              <article className="card" key={s.num}>
-                <p className="card-num">{s.num}</p>
+              <article className="cro-card cro-step-card" key={s.num}>
+                <p className="cro-step-num">{s.num}</p>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
@@ -565,19 +645,21 @@ export default function ConversionRateOptimizationPage() {
       </section>
 
       {/* 6. The Journey */}
-      <section className="section">
+      <section className="section cro-page">
         <div className="container">
-          <Pill icon="fa-solid fa-globe" center>The Journey</Pill>
+          <Pill icon="fa-solid fa-globe" center>
+            The Journey
+          </Pill>
           <h2>Where eCommerce conversion optimization actually moves revenue</h2>
           <p className="lead">
             Homepage → category → product → cart → checkout → purchase. eCommerce
             conversion optimization on one step in isolation just moves the drop-off
             somewhere else.
           </p>
-          <div className="card-grid">
+          <div className="cro-grid-3 cro-steps-grid">
             {journey.map((s) => (
-              <article className="card" key={s.num}>
-                <p className="card-num">{s.num}</p>
+              <article className="cro-card cro-step-card cro-journey-card" key={s.num}>
+                <p className="cro-step-num cro-journey-num">{s.num}</p>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
@@ -587,9 +669,11 @@ export default function ConversionRateOptimizationPage() {
       </section>
 
       {/* 7. By Goal */}
-      <section className="section section-soft">
+      <section className="section section-soft cro-page">
         <div className="container">
-          <Pill icon="fa-solid fa-bullseye" center>By Goal</Pill>
+          <Pill icon="fa-solid fa-bullseye" center>
+            By Goal
+          </Pill>
           <h2>CRO by business goal</h2>
           <p className="lead">
             Seven outcomes and the approach each one needs. Average order value, repeat
@@ -598,29 +682,39 @@ export default function ConversionRateOptimizationPage() {
             considered purchase — a premium brand that doubles its conversion rate has
             usually damaged something more valuable.
           </p>
-          <div className="card-grid">
+          <div className="cro-goals">
             {goals.map((g) => (
-              <article className="card" key={g.title}>
+              <div className="cro-goal" key={g.title}>
+                <span className="cro-icon-tile-sm cro-tile-blue" aria-hidden="true">
+                  <i className={g.icon} />
+                </span>
                 <h3>{g.title}</h3>
-                <h4>{g.approach}</h4>
-                <p>{g.body}</p>
-              </article>
+                <div className="cro-goal-body">
+                  <h4>{g.approach}</h4>
+                  <p>{g.body}</p>
+                </div>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
       {/* 8. Why Us */}
-      <section className="section">
+      <section className="section cro-page">
         <div className="container">
-          <Pill icon="fa-solid fa-award" center>Why Us</Pill>
+          <Pill icon="fa-solid fa-award" center>
+            Why Us
+          </Pill>
           <h2>Why choose our CRO services</h2>
           <p className="lead">
             Eight things that separate eCommerce CRO from generic conversion advice.
           </p>
-          <div className="card-grid">
+          <div className="cro-grid-4 cro-whyus-grid">
             {whyUs.map((w) => (
-              <article className="card" key={w.title}>
+              <article className="cro-card cro-iconbox-card" key={w.title}>
+                <span className="cro-icon-tile cro-tile-blue" aria-hidden="true">
+                  <i className={w.icon} />
+                </span>
                 <h3>{w.title}</h3>
                 <p>{w.body}</p>
               </article>
@@ -630,44 +724,47 @@ export default function ConversionRateOptimizationPage() {
       </section>
 
       {/* 9. Proof — CRO results */}
-      <section className="section section-soft">
+      <section className="section section-soft cro-page">
         <div className="container">
-          <Pill icon="fa-solid fa-chart-line" center>Proof</Pill>
+          <Pill icon="fa-solid fa-chart-line" center>
+            Proof
+          </Pill>
           <h2>CRO results</h2>
           <p className="lead">
             Three engagements, measured against the twelve months before we started.
           </p>
-          <div className="card-grid">
+          <div className="cro-grid-3 cro-case-grid">
             {cases.map((c) => (
-              <article className="card" key={c.name}>
-                <div className="split-img" style={{ marginBottom: "20px" }}>
+              <article className="cro-card cro-case-card" key={c.name}>
+                <div className="cro-case-img">
                   <Image src={c.img} alt={c.imgAlt} width={1920} height={1280} />
                 </div>
-                <h6 className="label-plain">CLIENT</h6>
+                <h6 className="cro-case-label">CLIENT</h6>
                 <h3>
                   {c.href ? <Link href={c.href}>{c.name}</Link> : c.name}
                 </h3>
-                <p>{c.industry}</p>
-                <h6 className="label-plain">CHALLENGE</h6>
-                <p>{c.challenge}</p>
-                <h6 className="label-plain">CRO STRATEGY</h6>
-                <p>{c.strategy}</p>
-                <h6 className="label-plain">RESULT</h6>
-                <div className="stat-row" style={{ gridTemplateColumns: "repeat(3, 1fr)" }}>
+                <p className="cro-case-industry">{c.industry}</p>
+                <h6 className="cro-case-label">CHALLENGE</h6>
+                <p className="cro-case-body">{c.challenge}</p>
+                <h6 className="cro-case-label">CRO STRATEGY</h6>
+                <p className="cro-case-body">{c.strategy}</p>
+                <h6 className="cro-case-label">RESULT</h6>
+                <div className="cro-case-results">
                   {c.results.map((r) => (
-                    <div className="stat" key={r.label}>
+                    <div key={r.label}>
                       <strong>{r.value}</strong>
                       <span>{r.label}</span>
                     </div>
                   ))}
                 </div>
-                <p style={{ marginTop: "1rem" }}>
-                  <Link href="/case-studies/">Read case study</Link>
-                </p>
+                <Link className="btn btn-outline" href="/case-studies/">
+                  Read case study{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                </Link>
               </article>
             ))}
           </div>
-          <div className="btn-row">
+          <div className="btn-row cro-center">
             <Link className="btn" href="/case-studies/">
               See all case studies
             </Link>
@@ -675,7 +772,7 @@ export default function ConversionRateOptimizationPage() {
               Browse the portfolio
             </Link>
           </div>
-          <p style={{ marginTop: "32px" }}>
+          <p className="cro-disclaimer">
             Conversion outcomes vary considerably by category, price point and starting
             position. A store already converting at 4% has less headroom than one at
             1.2%, and we will say so on the call.
@@ -684,16 +781,18 @@ export default function ConversionRateOptimizationPage() {
       </section>
 
       {/* 10. FAQs */}
-      <section className="section">
+      <section className="section cro-page">
         <div className="container center">
-          <Pill icon="fa-solid fa-circle-question" center>FAQs</Pill>
+          <Pill icon="fa-solid fa-circle-question" center>
+            FAQs
+          </Pill>
           <h2>CRO FAQs</h2>
           <p className="lead">
             Eight questions that come up before most CRO engagements. More on{" "}
             <Link href="/faqs/">our full FAQ page</Link> .
           </p>
-          <FaqAccordion faqs={faqs} />
-          <p style={{ marginTop: "32px" }}>
+          <FaqAccordion faqs={faqs} rotateIcon />
+          <p className="cro-faq-close">
             Prefer to read before you talk to anyone? Our{" "}
             <Link href="/guides/ecommerce-cro/">
               eCommerce Conversion Rate Optimization Guide
@@ -704,8 +803,8 @@ export default function ConversionRateOptimizationPage() {
         </div>
       </section>
 
-      {/* 11. Final CTA */}
-      <section className="section section-blue final-cta">
+      {/* 11. Final CTA — blue gradient panel (live), white calendar button + ghost button */}
+      <section className="section final-cta final-cta-blue cro-page cro-cta">
         <div className="container">
           <h2>Find out where your store is leaking revenue</h2>
           <p className="lead">
@@ -715,14 +814,16 @@ export default function ConversionRateOptimizationPage() {
           </p>
           <div className="btn-row">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              Get a free CRO audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Get a free
+              CRO audit
             </Link>
             <Link
               className="btn"
               href="/pricing/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              See pricing and packages
+              See pricing and packages{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
