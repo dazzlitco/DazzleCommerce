@@ -32,6 +32,10 @@ export const metadata: Metadata = {
     description:
       "Cross-platform shopping apps, progressive web apps and private platform apps, built against a retention target. We will tell you if you do not need one.",
   },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+  },
 };
 
 const faqs: Faq[] = [
@@ -91,10 +95,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { value: "iOS + Android", note: "One shared codebase" },
-  { value: "Your repo", note: "Code and accounts in your name" },
-  { value: "Day 30", note: "Retention reviewed, not just launch" },
-  { value: "Scoped", note: "Quoted from requirements" },
+  { value: "iOS + Android", note: "One shared codebase", icon: "fa-solid fa-mobile-screen" },
+  { value: "Your repo", note: "Code and accounts in your name", icon: "fa-solid fa-magnifying-glass" },
+  { value: "Day 30", note: "Retention reviewed, not just launch", icon: "fa-solid fa-truck-fast" },
+  { value: "Scoped", note: "Quoted from requirements", icon: "fa-solid fa-diagram-project" },
 ];
 
 const heroChecks = [
@@ -107,50 +111,62 @@ const problems = [
   {
     title: "It duplicates the mobile site",
     body: "An app that does exactly what your website already does on a phone gives a shopper no reason to install it, and no reason to keep it.",
+    icon: "fa-solid fa-clone",
   },
   {
     title: "Nobody owns installs",
     body: "The build gets budget and the acquisition does not. An app with no install channel is a product with no distribution.",
+    icon: "fa-solid fa-download",
   },
   {
     title: "Retention was never a target",
     body: "Apps are judged on day-30 retention, not downloads. If nobody agreed a number before the build, nobody can tell afterwards whether it worked.",
+    icon: "fa-solid fa-bullseye",
   },
   {
     title: "The catalogue does not suit it",
     body: "Apps reward frequent, habitual purchase. A catalogue bought once every two years will not generate the reopen rate an app needs to justify itself.",
+    icon: "fa-solid fa-calendar-xmark",
   },
   {
     title: "Two codebases, two release trains",
     body: "Separate native iOS and Android builds double the maintenance and guarantee the two drift apart. Most brands cannot resource that honestly.",
+    icon: "fa-solid fa-code-branch",
   },
   {
     title: "Checkout was rebuilt from scratch",
     body: "A hand-built app checkout rarely matches the hosted one it replaced, and wallet support is where it usually falls short.",
+    icon: "fa-solid fa-cart-shopping",
   },
   {
     title: "No plan for store review",
     body: "App Store and Play review can add a week to any release and can reject one outright. Teams that have not budgeted for it miss launch dates.",
+    icon: "fa-solid fa-star",
   },
   {
     title: "Deep links were an afterthought",
     body: "Without universal links and app indexing, every campaign, email and search result sends app users back to the website.",
+    icon: "fa-solid fa-link-slash",
   },
   {
     title: "Push became spam",
     body: "Notification permission is granted once and revoked permanently. Overused in month one, the channel is gone by month three.",
+    icon: "fa-solid fa-bell-slash",
   },
   {
     title: "Nobody budgeted for upkeep",
     body: "Two operating systems ship breaking changes every year. An app without a maintenance retainer stops working, and the first sign is usually a one-star review.",
+    icon: "fa-solid fa-screwdriver-wrench",
   },
   {
     title: "Analytics never matched the website",
     body: "App and web analytics use different identity models. Without deliberate work the app looks either far better or far worse than it is.",
+    icon: "fa-solid fa-chart-simple",
   },
   {
     title: "It was built on a template",
     body: "App-builder templates launch quickly and hit a ceiling almost immediately, and the code is rarely portable when you outgrow it.",
+    icon: "fa-solid fa-table-cells-large",
   },
 ];
 
@@ -159,55 +175,66 @@ const services = [
     num: "01",
     title: "Cross-Platform App Development",
     body: "One React Native codebase shipping to both iOS and Android, which is the right default for most brands.",
+    icon: "fa-solid fa-mobile-screen",
   },
   {
     num: "02",
     title: "Native iOS & Android Development",
     body: "Separate native builds where device features, performance or an existing team genuinely justify two codebases.",
+    icon: "fa-solid fa-code",
   },
   {
     num: "03",
     title: "Progressive Web Apps",
     body: "An installable, offline-capable storefront with no app store dependency — often the honest alternative to an app.",
+    icon: "fa-solid fa-globe",
   },
   {
     num: "04",
     title: "Custom Platform Apps",
     body: "Shopify, BigCommerce and WooCommerce apps built for your own store where no off-the-shelf app does the job properly.",
+    icon: "fa-solid fa-puzzle-piece",
   },
   {
     num: "05",
     title: "Headless Storefront Builds",
     body: "A React or Next.js front end on your existing commerce backend, where template control is the actual requirement.",
+    icon: "fa-solid fa-arrows-rotate",
   },
   {
     num: "06",
     title: "App Integrations & APIs",
     body: "Commerce, loyalty, search, reviews and support joined to the app through your platform APIs, with error handling.",
+    icon: "fa-solid fa-plug-circle-bolt",
   },
   {
     num: "07",
     title: "Release & Store Submission",
     body: "Signing, provisioning, store listings, review submissions and the staged rollouts that limit the damage of a bad build.",
+    icon: "fa-solid fa-gauge-high",
   },
   {
     num: "08",
     title: "App Maintenance & Support",
     body: "OS version upgrades, SDK deprecations, crash monitoring and the release cadence that keeps the app from quietly breaking.",
+    icon: "fa-solid fa-screwdriver-wrench",
   },
 ];
 
 const stack = [
   {
     title: "Commerce Backends",
+    icon: "fa-solid fa-store",
     items: ["Shopify & Shopify Plus", "WooCommerce", "BigCommerce", "Adobe Commerce / Magento"],
   },
   {
     title: "App & Front-End",
+    icon: "fa-solid fa-code",
     items: ["React Native", "Swift (iOS)", "Kotlin (Android)", "React & Next.js / PWA"],
   },
   {
     title: "App Infrastructure",
+    icon: "fa-solid fa-server",
     items: [
       "Push notifications",
       "Deep & universal links",
@@ -220,54 +247,63 @@ const stack = [
 ];
 
 const scope = [
-  "Shopping apps",
-  "Progressive web apps",
-  "Product & browse experiences",
-  "In-app checkout & wallets",
-  "Subscription & reorder flows",
-  "B2B ordering apps",
-  "Loyalty & rewards",
-  "Push & in-app messaging",
-  "Account & order tracking",
-  "Custom platform apps",
+  { label: "Shopping apps", icon: "fa-solid fa-bag-shopping" },
+  { label: "Progressive web apps", icon: "fa-solid fa-paintbrush" },
+  { label: "Product & browse experiences", icon: "fa-solid fa-magnifying-glass" },
+  { label: "In-app checkout & wallets", icon: "fa-solid fa-file-lines" },
+  { label: "Subscription & reorder flows", icon: "fa-solid fa-arrows-rotate" },
+  { label: "B2B ordering apps", icon: "fa-solid fa-briefcase" },
+  { label: "Loyalty & rewards", icon: "fa-solid fa-gift" },
+  { label: "Push & in-app messaging", icon: "fa-solid fa-bell" },
+  { label: "Account & order tracking", icon: "fa-solid fa-user-gear" },
+  { label: "Custom platform apps", icon: "fa-solid fa-puzzle-piece" },
 ];
 
 const ecosystem = [
   {
     title: "Payments",
     body: "Apple Pay, Google Pay, saved cards and in-app purchase rules.",
+    icon: "fa-solid fa-credit-card",
   },
   {
     title: "Catalogue & Stock",
     body: "Live availability, so the app never sells what the website knows is gone.",
+    icon: "fa-solid fa-boxes-stacked",
   },
   {
     title: "Identity & CRM",
     body: "One customer record across app and web, including social and passkey sign-in.",
+    icon: "fa-solid fa-id-card",
   },
   {
     title: "Orders & ERP",
     body: "App orders in the same queue as web orders, not a separate pile to reconcile.",
+    icon: "fa-solid fa-building-columns",
   },
   {
     title: "Push, Email & SMS",
     body: "One messaging plan across channels, so a customer is not told the same thing three times.",
+    icon: "fa-solid fa-envelope",
   },
   {
     title: "Analytics & Attribution",
     body: "App events mapped to the same definitions as the website, or the two will never reconcile.",
+    icon: "fa-solid fa-chart-simple",
   },
   {
     title: "Shipping & Tracking",
     body: "Live tracking in the app, which is the single most-used feature on most shopping apps.",
+    icon: "fa-solid fa-truck-fast",
   },
   {
     title: "Search & Merchandising",
     body: "The same search engine and ranking rules as the site, not a second set of results.",
+    icon: "fa-solid fa-magnifying-glass",
   },
   {
     title: "Support & Returns",
     body: "Helpdesk, chat and returns inside the app, with order context already attached.",
+    icon: "fa-solid fa-headset",
   },
 ];
 
@@ -314,59 +350,71 @@ const byNeed = [
     need: "Customers Buy Monthly or More",
     approach: "Cross-platform shopping app",
     body: "The one case where an app reliably pays: habitual reorder, saved payment, one-tap repeat and push that is actually useful.",
+    icon: "fa-solid fa-cart-shopping",
   },
   {
     need: "Mobile Site Is the Real Problem",
     approach: "Performance work, not an app",
     body: "If mobile converts at half of desktop, fix that first. It costs a fraction of an app and benefits every visitor rather than the few who install.",
+    icon: "fa-solid fa-wand-magic-sparkles",
   },
   {
     need: "You Want App-Like Without Stores",
     approach: "Progressive web app",
     body: "Installable, offline-capable and push-capable, with no review queue and no 30% store cut on anything sold inside it.",
+    icon: "fa-solid fa-arrows-rotate",
   },
   {
     need: "Trade Buyers Reorder Constantly",
     approach: "B2B ordering app",
     body: "Contract pricing, order pads, approval flows and reorder from history, for buyers who place the same order every week.",
+    icon: "fa-solid fa-gauge-high",
   },
   {
     need: "The Platform Cannot Do It",
     approach: "Custom platform app",
     body: "A private Shopify or BigCommerce app built for your store, which survives platform updates in a way a theme hack does not.",
+    icon: "fa-solid fa-puzzle-piece",
   },
   {
     need: "An Existing App Is Failing",
     approach: "App audit & rebuild decision",
     body: "A code and analytics audit to establish what is salvageable. Sometimes the honest answer is that a rebuild costs less than continuing to patch.",
+    icon: "fa-solid fa-bug",
   },
   {
     need: "You Need Template Control",
     approach: "Headless storefront",
     body: "If the requirement is control over rendering and URLs rather than a phone icon, headless is the cheaper and more durable answer.",
+    icon: "fa-solid fa-arrow-up-right-dots",
   },
   {
     need: "The App Already Shipped",
     approach: "Maintenance & release retainer",
     body: "OS upgrades, SDK deprecations, crash triage and a named developer who already knows the codebase.",
+    icon: "fa-solid fa-screwdriver-wrench",
   },
 ];
 
 const foundations = [
   {
     title: "Performance",
+    icon: "fa-solid fa-gauge-high",
     items: ["Cold start time", "Scroll and image performance", "Poor-connection behaviour"],
   },
   {
     title: "Reliability",
+    icon: "fa-solid fa-shield-halved",
     items: ["Crash-free session rate", "Staged rollouts", "Rollback and forced-update paths"],
   },
   {
     title: "Privacy & Security",
+    icon: "fa-solid fa-lock",
     items: ["Store privacy declarations", "Tracking consent and ATT", "Token storage and session handling"],
   },
   {
     title: "Maintainability",
+    icon: "fa-solid fa-arrow-up-right-dots",
     items: [
       "One codebase where possible",
       "OS and SDK upgrade cadence",
@@ -380,34 +428,42 @@ const whyUs = [
   {
     title: "We Will Talk You Out of It",
     body: "If your purchase frequency and install channel do not support an app, we will say so before quoting. That costs us the project and saves you the budget.",
+    icon: "fa-solid fa-comments",
   },
   {
     title: "Built Against a Retention Target",
     body: "Day-7 and day-30 retention agreed at planning and reviewed after launch. Downloads are a vanity number and we do not report them alone.",
+    icon: "fa-solid fa-bullseye",
   },
   {
     title: "The Team That Markets It",
     body: "The people building the app also have to drive installs and reopens afterwards, which changes what gets prioritised in the scope.",
+    icon: "fa-solid fa-users",
   },
   {
     title: "Commerce, Not Generic Mobile",
     body: "Variant logic, wallet checkout, live stock and returns are our daily work rather than something looked up when a ticket mentions them.",
+    icon: "fa-solid fa-cart-shopping",
   },
   {
     title: "One Codebase by Default",
     body: "Cross-platform unless there is a specific reason not to be, because two native codebases double the maintenance and drift apart within a year.",
+    icon: "fa-solid fa-code-branch",
   },
   {
     title: "Store Submission Owned",
     body: "Signing, provisioning, privacy declarations and review responses handled by us, with the accounts and keys in your name throughout.",
+    icon: "fa-solid fa-mobile-screen",
   },
   {
     title: "Deep Links From Day One",
     body: "Universal links and app indexing built in, so email, search and paid campaigns open the app rather than bouncing users to the website.",
+    icon: "fa-solid fa-link",
   },
   {
     title: "You Own Everything",
     body: "Your repository, your developer accounts, your signing keys, your store listings, documented at handover. There is no version of this where leaving us breaks your app.",
+    icon: "fa-solid fa-key",
   },
 ];
 
@@ -502,7 +558,7 @@ export default function EcommerceAppDevelopmentPage() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="hero">
+      <section className="hero ead-page">
         <div className="container">
           <div className="hero-grid">
             <div>
@@ -522,36 +578,45 @@ export default function EcommerceAppDevelopmentPage() {
               </ul>
               <div className="btn-row">
                 <Link className="btn" href="/ecommerce-audit/">
-                  Book a technical audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a
+                  technical audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  How we scope and price
+                  How we scope and price{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
-            <div className="hero-img">
-              <Image
-                src="/images/ecommerce-app-development-hero.webp"
-                alt="Shopper browsing an online store on a smartphone at home"
-                width={1920}
-                height={1280}
-                priority
-              />
-            </div>
-          </div>
-          <div className="stat-row">
-            {heroStats.map((s) => (
-              <div className="stat" key={s.value}>
-                <strong>{s.value}</strong>
-                <span>{s.note}</span>
+            <div className="ead-hero-imgcol">
+              <div className="hero-img">
+                <Image
+                  src="/images/ecommerce-app-development-hero.webp"
+                  alt="Shopper browsing an online store on a smartphone at home"
+                  width={1920}
+                  height={1280}
+                  priority
+                />
               </div>
-            ))}
+              <div className="ead-hero-stats">
+                {heroStats.map((s) => (
+                  <div className="ead-hero-stat" key={s.value}>
+                    <span className="ead-hero-stat-icon" aria-hidden="true">
+                      <i className={s.icon} />
+                    </span>
+                    <div>
+                      <strong>{s.value}</strong>
+                      <span>{s.note}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 2. Why most eCommerce apps get built and then abandoned */}
-      <section className="section">
+      <section className="section ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-triangle-exclamation" center>The Problem</Pill>
           <h2>Why most eCommerce apps get built and then abandoned</h2>
@@ -560,9 +625,12 @@ export default function EcommerceAppDevelopmentPage() {
             problem. We raise these before quoting, because the cheapest app project is the
             one you decide not to do.
           </p>
-          <div className="card-grid">
+          <div className="ead-grid-problem">
             {problems.map((p) => (
-              <article className="card" key={p.title}>
+              <article className="ead-card ead-iconbox-card" key={p.title}>
+                <span className="ead-icon-tile ead-tile-orange" aria-hidden="true">
+                  <i className={p.icon} />
+                </span>
                 <h3>{p.title}</h3>
                 <p>{p.body}</p>
               </article>
@@ -572,7 +640,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 3. Our eCommerce app development services */}
-      <section className="section section-soft">
+      <section className="section section-soft ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-layer-group" center>What We Do</Pill>
           <h2>Our eCommerce app development services</h2>
@@ -581,16 +649,21 @@ export default function EcommerceAppDevelopmentPage() {
             development services you need from the audit rather than from a package list —
             most brands need two or three of these, not all eight.
           </p>
-          <div className="card-grid">
+          <div className="ead-grid-services">
             {services.map((s) => (
-              <article className="card" key={s.title}>
-                <p className="card-num">{s.num}</p>
-                <h3>{s.title}</h3>
+              <article className="ead-card ead-service-card" key={s.title}>
+                <p className="ead-svc-num">{s.num}</p>
+                <div className="ead-svc-title-row">
+                  <span className="ead-icon-tile-sm ead-tile-blue" aria-hidden="true">
+                    <i className={s.icon} />
+                  </span>
+                  <h3>{s.title}</h3>
+                </div>
                 <p>{s.body}</p>
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "24px" }}>
+          <p className="ead-close">
             App work sits on top of the store rather than beside it — it depends on{" "}
             <Link href="/ecommerce-development/">eCommerce development</Link> , feeds off{" "}
             <Link href="/email-retention-marketing/">retention</Link> for installs and
@@ -602,7 +675,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 4. Platforms & technologies we build apps on */}
-      <section className="section">
+      <section className="section ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-screwdriver-wrench" center>Stack</Pill>
           <h2>Platforms &amp; technologies we build apps on</h2>
@@ -610,11 +683,16 @@ export default function EcommerceAppDevelopmentPage() {
             We recommend the approach that fits the business and the team that will maintain
             it, not the one we would rather build on.
           </p>
-          <div className="card-grid">
+          <div className="ead-grid-stack">
             {stack.map((g) => (
-              <article className="card" key={g.title}>
-                <h3>{g.title}</h3>
-                <ul className="check-list">
+              <article className="ead-card ead-group-card" key={g.title}>
+                <div className="ead-group-title-row">
+                  <span className="ead-icon-tile-sm ead-tile-blue" aria-hidden="true">
+                    <i className={g.icon} />
+                  </span>
+                  <h3>{g.title}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
                   {g.items.map((i) => (
                     <li key={i}>{i}</li>
                   ))}
@@ -626,7 +704,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 5. What our eCommerce app development covers */}
-      <section className="section section-soft">
+      <section className="section section-soft ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-list-check" center>Scope</Pill>
           <h2>What our eCommerce app development covers</h2>
@@ -635,10 +713,13 @@ export default function EcommerceAppDevelopmentPage() {
             a conversation rather than an assumption — most eCommerce app development work
             turns out to be three of these ten, not all of them.
           </p>
-          <div className="card-grid">
+          <div className="ead-grid-scope">
             {scope.map((s) => (
-              <article className="card" key={s}>
-                <h3>{s}</h3>
+              <article className="ead-card ead-scope-item" key={s.label}>
+                <span className="ead-icon-tile-md ead-tile-blue" aria-hidden="true">
+                  <i className={s.icon} />
+                </span>
+                <h3>{s.label}</h3>
               </article>
             ))}
           </div>
@@ -646,7 +727,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 6. What the app has to connect to */}
-      <section className="section">
+      <section className="section ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-diagram-project" center>Ecosystem</Pill>
           <h2>What the app has to connect to</h2>
@@ -655,18 +736,22 @@ export default function EcommerceAppDevelopmentPage() {
             exists for the website, and every one of these connections is a place where the
             app and the site can silently stop agreeing.
           </p>
-          <div
-            style={{ maxWidth: "420px", margin: "0 auto 32px", textAlign: "center" }}
-          >
-            <article className="card">
-              <h3>Your App</h3>
-              <p>Connected to the nine systems below</p>
-            </article>
+          <div className="ead-eco-hub">
+            <span className="ead-eco-hub-icon" aria-hidden="true">
+              <i className="fa-solid fa-store" />
+            </span>
+            <h3>Your App</h3>
+            <p>Connected to the nine systems below</p>
           </div>
-          <div className="card-grid">
+          <div className="ead-grid-eco">
             {ecosystem.map((e) => (
-              <article className="card" key={e.title}>
-                <h3>{e.title}</h3>
+              <article className="ead-card ead-eco-card" key={e.title}>
+                <div className="ead-eco-title-row">
+                  <span className="ead-icon-tile-sm ead-tile-blue" aria-hidden="true">
+                    <i className={e.icon} />
+                  </span>
+                  <h3>{e.title}</h3>
+                </div>
                 <p>{e.body}</p>
               </article>
             ))}
@@ -675,7 +760,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 7. Our eCommerce app development process */}
-      <section className="section section-soft">
+      <section className="section section-soft ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-compass" center>The Process</Pill>
           <h2>Our eCommerce app development process</h2>
@@ -683,10 +768,19 @@ export default function EcommerceAppDevelopmentPage() {
             Seven stages. The first one is the one that saves most of the money, because it
             is where we establish whether you need an app at all.
           </p>
-          <div className="card-grid card-grid-4">
-            {processSteps.map((s) => (
-              <article className="card" key={s.num}>
-                <p className="card-num">{s.num}</p>
+          <div className="ead-grid-process-4">
+            {processSteps.slice(0, 4).map((s) => (
+              <article className="ead-card ead-step-card" key={s.num}>
+                <p className="ead-step-num">{s.num}</p>
+                <h3>{s.title}</h3>
+                <p>{s.body}</p>
+              </article>
+            ))}
+          </div>
+          <div className="ead-grid-process-3">
+            {processSteps.slice(4).map((s) => (
+              <article className="ead-card ead-step-card" key={s.num}>
+                <p className="ead-step-num">{s.num}</p>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
@@ -696,7 +790,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 8. App development by business need */}
-      <section className="section">
+      <section className="section ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-map-location-dot" center>By Need</Pill>
           <h2>App development by business need</h2>
@@ -704,12 +798,19 @@ export default function EcommerceAppDevelopmentPage() {
             Eight needs and the approach each one calls for. Two of them are answered by not
             building an app.
           </p>
-          <div className="card-grid">
+          <div className="ead-needs">
             {byNeed.map((n) => (
-              <article className="card" key={n.need}>
-                <h3>{n.need}</h3>
-                <h4>{n.approach}</h4>
-                <p>{n.body}</p>
+              <article className="ead-card ead-need" key={n.need}>
+                <div className="ead-need-side">
+                  <span className="ead-icon-tile-sm ead-tile-blue" aria-hidden="true">
+                    <i className={n.icon} />
+                  </span>
+                  <h3>{n.need}</h3>
+                </div>
+                <div className="ead-need-body">
+                  <h4>{n.approach}</h4>
+                  <p>{n.body}</p>
+                </div>
               </article>
             ))}
           </div>
@@ -717,7 +818,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 9. Performance, privacy & release discipline */}
-      <section className="section section-soft">
+      <section className="section section-soft ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-chart-line" center>Foundations</Pill>
           <h2>Performance, privacy &amp; release discipline</h2>
@@ -726,11 +827,16 @@ export default function EcommerceAppDevelopmentPage() {
             retrofit than on a website, because a bad release reaches a store listing and a
             review score before it reaches you.
           </p>
-          <div className="card-grid card-grid-2">
+          <div className="ead-grid-foundations">
             {foundations.map((f) => (
-              <article className="card" key={f.title}>
-                <h3>{f.title}</h3>
-                <ul className="check-list">
+              <article className="ead-card ead-group-card ead-found-card" key={f.title}>
+                <div className="ead-group-title-row">
+                  <span className="ead-icon-tile-sm ead-tile-blue" aria-hidden="true">
+                    <i className={f.icon} />
+                  </span>
+                  <h3>{f.title}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
                   {f.items.map((i) => (
                     <li key={i}>{i}</li>
                   ))}
@@ -742,7 +848,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 10. Why choose our eCommerce app development company */}
-      <section className="section">
+      <section className="section ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-award" center>Why Us</Pill>
           <h2>Why choose our eCommerce app development company</h2>
@@ -751,9 +857,12 @@ export default function EcommerceAppDevelopmentPage() {
             what to ask any eCommerce app development company before the statement of work
             is signed.
           </p>
-          <div className="card-grid">
+          <div className="ead-grid-whyus">
             {whyUs.map((w) => (
-              <article className="card" key={w.title}>
+              <article className="ead-card ead-iconbox-card" key={w.title}>
+                <span className="ead-icon-tile ead-tile-blue" aria-hidden="true">
+                  <i className={w.icon} />
+                </span>
                 <h3>{w.title}</h3>
                 <p>{w.body}</p>
               </article>
@@ -763,7 +872,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 11. Three ways this gets built, and what each one commits you to */}
-      <section className="section section-soft">
+      <section className="section section-soft ead-page">
         <div className="container">
           <Pill icon="fa-solid fa-cubes-stacked" center>Build types</Pill>
           <h2>Three ways this gets built, and what each one commits you to</h2>
@@ -772,46 +881,50 @@ export default function EcommerceAppDevelopmentPage() {
             commits you to. These are build types rather than client case studies — the
             figures below are scope, not results.
           </p>
-          {buildTypes.map((b) => (
-            <article className="card" key={b.title} style={{ marginBottom: "24px" }}>
-              <div className="card-grid card-grid-2">
-                {b.images.map((img) => (
-                  <figure key={img.src} style={{ margin: 0 }}>
-                    <Image src={img.src} alt={img.alt} width={1920} height={1280} />
-                    <figcaption>{img.caption}</figcaption>
-                  </figure>
-                ))}
-              </div>
-              <h6 className="label-plain" style={{ marginTop: "20px" }}>BUILD TYPE</h6>
-              <h3>{b.title}</h3>
-              <p>{b.tagline}</p>
-              <h6 className="label-plain" style={{ marginTop: "20px" }}>WHEN IT FITS</h6>
-              <p>{b.whenItFits}</p>
-              <h6 className="label-plain">TECHNOLOGY</h6>
-              <p>{b.technology}</p>
-              <h6 className="label-plain">WHAT IT INVOLVES</h6>
-              <p>{b.involves}</p>
-              <h6 className="label-plain">TYPICAL SCOPE</h6>
-              <div className="stat-row" style={{ marginTop: "12px" }}>
-                {b.scope.map((s) => (
-                  <div className="stat" key={s.label}>
-                    <strong>{s.value}</strong>
-                    <span>{s.label}</span>
-                  </div>
-                ))}
-              </div>
-              <div className="btn-row" style={{ marginTop: "20px" }}>
-                <Link className="btn" href="/request-a-proposal/">
-                  Discuss this build
-                </Link>
-              </div>
-            </article>
-          ))}
-          <div className="btn-row">
+          <div className="ead-grid-buildtypes">
+            {buildTypes.map((b) => (
+              <article className="ead-card ead-bt-card" key={b.title}>
+                <div className="ead-imgpair">
+                  {b.images.map((img) => (
+                    <figure className="ead-bt-figure" key={img.src}>
+                      <Image src={img.src} alt={img.alt} width={1920} height={1280} />
+                      <figcaption>{img.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+                <h6 className="ead-bt-label">BUILD TYPE</h6>
+                <h3>{b.title}</h3>
+                <p className="ead-bt-tagline">{b.tagline}</p>
+                <h6 className="ead-bt-label">WHEN IT FITS</h6>
+                <p>{b.whenItFits}</p>
+                <h6 className="ead-bt-label">TECHNOLOGY</h6>
+                <p className="ead-bt-tech">{b.technology}</p>
+                <h6 className="ead-bt-label">WHAT IT INVOLVES</h6>
+                <p>{b.involves}</p>
+                <h6 className="ead-bt-label">TYPICAL SCOPE</h6>
+                <div className="ead-scope-grid">
+                  {b.scope.map((s) => (
+                    <div className="ead-bt-scope" key={s.label}>
+                      <strong>{s.value}</strong>
+                      <span>{s.label}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="btn-row">
+                  <Link className="btn btn-white" href="/request-a-proposal/">
+                    Discuss this build{" "}
+                    <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+          <div className="btn-row ead-bt-links">
             <Link className="btn" href="/ecommerce-development/">
-              See our development work
+              See our development work{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
-            <Link className="btn btn-outline" href="/portfolio/">
+            <Link className="btn btn-white" href="/portfolio/">
               Browse the portfolio
             </Link>
           </div>
@@ -819,7 +932,7 @@ export default function EcommerceAppDevelopmentPage() {
       </section>
 
       {/* 12. eCommerce app development FAQs */}
-      <section className="section">
+      <section className="section ead-page">
         <div className="container center">
           <Pill icon="fa-solid fa-circle-question" center>FAQs</Pill>
           <h2>eCommerce app development FAQs</h2>
@@ -827,12 +940,12 @@ export default function EcommerceAppDevelopmentPage() {
             Eight questions that come up before most app projects. More on{" "}
             <Link href="/faqs/">our full FAQ page</Link> .
           </p>
-          <FaqAccordion faqs={faqs} />
+          <FaqAccordion faqs={faqs} rotateIcon />
         </div>
       </section>
 
-      {/* 13. Final CTA */}
-      <section className="section section-blue final-cta">
+      {/* 13. Final CTA — blue gradient panel (live), white calendar button + ghost button */}
+      <section className="section final-cta final-cta-blue ead-page ead-cta">
         <div className="container">
           <h2>Find out whether an app is the right spend</h2>
           <p className="lead">
@@ -843,14 +956,16 @@ export default function EcommerceAppDevelopmentPage() {
           </p>
           <div className="btn-row">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              Book a technical audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a
+              technical audit
             </Link>
             <Link
               className="btn"
               href="/pricing/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              See pricing and packages
+              See pricing and packages{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
