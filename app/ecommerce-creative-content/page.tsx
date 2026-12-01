@@ -1,19 +1,18 @@
-"use client";
-
-import { useState } from "react";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import PortfolioTabs, { type Project } from "./PortfolioTabs";
 
 /*
  * eCommerce Creative Content — /ecommerce-creative-content/
- * Live source: https://dazzlecommerce.com/ecommerce-creative-content/ (fetched 2026-11-23).
+ * Live source: https://dazzlecommerce.com/ecommerce-creative-content/ (fetched 2026-11-30).
  * Full word-for-word extraction: clone-plan/ecommerce-creative-content-extraction.md
- *
- * Client component because the "Featured creative work" asset-type filter must
- * work client-side (same approach as app/portfolio/page.tsx, so this file does
- * not export metadata — title/description are recorded in the extraction file).
+ * Redo 2026-11-30: copy verified against the fresh served HTML (all 178 data-array
+ * strings present; no walkthrough in this session — the coordinator cross-checks with
+ * a walkthrough report separately before any push). Structure + CSS proven against
+ * the live LiteSpeed CSS (page CSS prefix .elementor-1209, kit .elementor-kit-9).
  *
  * Live quirks reproduced here:
  * - Space before the comma in the section 3 closing paragraph ("paid advertising ,").
@@ -23,15 +22,41 @@ import { Pill } from "@/components/Pill";
  *   there so real work can replace them." (the live tiles are generic stock images).
  * - The live portfolio grid repeats the same 6 projects across 7 tab panels with a
  *   different stock image per panel (19 distinct live photos across 19 slots); each
- *   tab panel here holds its own copy of its subset grid (same project card repeated
- *   across panels, as on the live page), and each panel uses its own matching image
- *   via panelImages below — the 6 base images match the "All" tab, and 13 further
- *   matching images cover the other panels (verified against live 2026-11-23).
+ *   tab panel holds its own copy of its subset grid (same project card repeated
+ *   across panels, as on the live page) — see PortfolioTabs.tsx.
  * - Only Nutriblend and Kitchenary have links in the portfolio grid on the live page;
  *   the other four brand names are plain text.
  * - FAQ answers that contain links are JSX now that the shared FaqAccordion accepts
  *   ReactNode answers (see FAQ 4, "Our pricing page" → /pricing/).
+ * - Hero stat labels are 12.5px on desktop but 15px on mobile (live quirk, kept).
+ * - Card paddings step to 26px/24px at ≤767px only (live LiteSpeed CSS, verified).
  */
+
+export const metadata: Metadata = {
+  title: "eCommerce Creative & Content Agency | Dazzle Commerce",
+  description:
+    "eCommerce creative and content: product photography, ad creative, marketplace listings, copywriting and video, tested on CTR, conversion rate and ROAS.",
+  alternates: { canonical: "https://dazzlecommerce.com/ecommerce-creative-content/" },
+  openGraph: {
+    type: "article",
+    locale: "en_US",
+    url: "https://dazzlecommerce.com/ecommerce-creative-content/",
+    siteName: "Dazzle Commerce",
+    title: "eCommerce Creative & Content Agency | Dazzle Commerce",
+    description:
+      "eCommerce creative and content: product photography, ad creative, marketplace listings, copywriting and video, tested on CTR, conversion rate and ROAS.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "eCommerce Creative & Content Agency | Dazzle Commerce",
+    description:
+      "eCommerce creative and content: product photography, ad creative, marketplace listings, copywriting and video, tested on CTR, conversion rate and ROAS.",
+  },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+  },
+};
 
 const faqs: Faq[] = [
   {
@@ -77,10 +102,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { value: "+41%", label: "Best CR lift from PDP creative" },
-  { value: "6.1x", label: "Blended ROAS on tested creative" },
-  { value: "340", label: "Collection pages rewritten" },
-  { value: "-27%", label: "Return rate cut with fit content" },
+  { value: "+41%", label: "Best CR lift from PDP creative", icon: "fa-solid fa-image" },
+  { value: "6.1x", label: "Blended ROAS on tested creative", icon: "fa-solid fa-chart-line" },
+  { value: "340", label: "Collection pages rewritten", icon: "fa-solid fa-file-code" },
+  { value: "-27%", label: "Return rate cut with fit content", icon: "fa-solid fa-pen-nib" },
 ];
 
 const heroChecks = [
@@ -93,34 +118,42 @@ const challenge = [
   {
     title: "Products do not stand out",
     body: "The same manufacturer photography as forty other retailers, on a page that gives a shopper no reason to buy it from you.",
+    icon: "fa-solid fa-clone",
   },
   {
     title: "Inconsistent brand presentation",
     body: "The store, the ads, the emails and the marketplace listings each look like a different company, because three vendors made them.",
+    icon: "fa-solid fa-shuffle",
   },
   {
     title: "Weak product descriptions",
     body: "Spec sheets copied from the supplier. Nothing about who it is for, what it solves, or the objection that stops the purchase.",
+    icon: "fa-solid fa-file-lines",
   },
   {
     title: "Low-performing ad creative",
     body: "A handful of assets, all variations on one idea, fatiguing at the same time and taking CPMs up with them.",
+    icon: "fa-solid fa-arrow-trend-down",
   },
   {
     title: "Generic marketplace listings",
     body: "Amazon and Walmart images that meet the technical spec and communicate nothing, in a grid where the image is the entire pitch.",
+    icon: "fa-solid fa-box",
   },
   {
     title: "Content that does not communicate value",
     body: "Beautiful assets that never say what the product does better, or why it costs what it costs.",
+    icon: "fa-solid fa-comment-slash",
   },
   {
     title: "Constant demand for campaign assets",
     body: "Paid social consumes creative faster than any brand studio can produce it, so the calendar drives the work rather than performance.",
+    icon: "fa-solid fa-gauge-high",
   },
   {
     title: "Creative not optimised per channel",
     body: "One asset resized for eight placements. It fits everywhere and works nowhere, because each channel rewards a different hook.",
+    icon: "fa-solid fa-crop",
   },
 ];
 
@@ -128,35 +161,43 @@ const services = [
   {
     title: "Product Content",
     body: "Product descriptions, category content and merchandising copy at catalog scale.",
+    icon: "fa-solid fa-file-lines",
   },
   {
     title: "Product Imagery & Visuals",
     body: "Product imagery, lifestyle visuals and image enhancement, produced or art-directed. Shot to the specs each channel enforces — see product photography for scope, process and pricing.",
     link: { href: "/ecommerce-product-photography/", label: "product photography" },
+    icon: "fa-solid fa-camera",
   },
   {
     title: "Performance Ad Creative",
     body: "Creative for Google, Meta, TikTok and the other paid channels, built for testing.",
+    icon: "fa-solid fa-bullseye",
   },
   {
     title: "Social Media Creative",
     body: "Organic and paid social graphics, carousels and content that suits each platform.",
+    icon: "fa-solid fa-hashtag",
   },
   {
     title: "Email Creative",
     body: "Campaign graphics, promotional assets and email content that matches the flow.",
+    icon: "fa-solid fa-envelope-open-text",
   },
   {
     title: "Marketplace Content",
     body: "Amazon, Walmart and marketplace listing images, A+ content and gallery sequences.",
+    icon: "fa-solid fa-store",
   },
   {
     title: "eCommerce Copywriting",
     body: "Landing pages, campaigns, promotional copy and brand messaging that converts.",
+    icon: "fa-solid fa-pen-nib",
   },
   {
     title: "Video & Motion Creative",
     body: "Short-form product video, ad cuts, animation and motion assets for paid social.",
+    icon: "fa-solid fa-film",
   },
 ];
 
@@ -165,32 +206,56 @@ const journey = [
     num: "01",
     stage: "Discover",
     items: ["Social creative", "Display ads", "Video", "Awareness content"],
+    icon: "fa-solid fa-binoculars",
   },
   {
     num: "02",
     stage: "Consider",
     items: ["Product imagery", "Buying guides", "Category content", "Product education"],
+    icon: "fa-solid fa-scale-balanced",
   },
   {
     num: "03",
     stage: "Convert",
     items: ["Product page creative", "Landing pages", "Ad creative", "Promotional content"],
+    icon: "fa-solid fa-cart-shopping",
   },
   {
     num: "04",
     stage: "Retain",
     items: ["Email creative", "Loyalty campaigns", "Product launches", "Cross-sell content"],
+    icon: "fa-solid fa-arrows-rotate",
   },
 ];
 
 const channels = [
-  { name: "eCommerce Store", body: "Product imagery, copy, banners, landing pages" },
-  { name: "Google Ads", body: "Display & Shopping assets" },
-  { name: "Meta", body: "Ads, video, carousels, social creative" },
-  { name: "TikTok", body: "Short-form performance creative" },
-  { name: "Amazon", body: "Listing images, A+ content, copy" },
-  { name: "Email", body: "Campaign graphics & copy" },
-  { name: "Social", body: "Posts, reels, promotional assets" },
+  {
+    name: "eCommerce Store",
+    body: "Product imagery, copy, banners, landing pages",
+    icon: "fa-solid fa-store",
+  },
+  {
+    name: "Google Ads",
+    body: "Display & Shopping assets",
+    icon: "fa-brands fa-google",
+  },
+  { name: "Meta", body: "Ads, video, carousels, social creative", icon: "fa-brands fa-meta" },
+  {
+    name: "TikTok",
+    body: "Short-form performance creative",
+    icon: "fa-brands fa-tiktok",
+  },
+  {
+    name: "Amazon",
+    body: "Listing images, A+ content, copy",
+    icon: "fa-brands fa-amazon",
+  },
+  { name: "Email", body: "Campaign graphics & copy", icon: "fa-solid fa-envelope" },
+  {
+    name: "Social",
+    body: "Posts, reels, promotional assets",
+    icon: "fa-solid fa-hashtag",
+  },
 ];
 
 const assetTiles = [
@@ -303,75 +368,118 @@ const testVariables = [
 ];
 
 const measured = [
-  { name: "CTR", body: "Does the creative earn the click at an acceptable cost?" },
-  { name: "Engagement", body: "Does it hold attention long enough to communicate the value?" },
-  { name: "Conversion Rate", body: "Does the promise it makes survive the landing page?" },
-  { name: "CPA", body: "What did the acquisition actually cost once it converted?" },
-  { name: "ROAS", body: "And was it profitable against this product’s margin?" },
+  {
+    name: "CTR",
+    body: "Does the creative earn the click at an acceptable cost?",
+    icon: "fa-solid fa-hand-pointer",
+  },
+  {
+    name: "Engagement",
+    body: "Does it hold attention long enough to communicate the value?",
+    icon: "fa-solid fa-heart",
+  },
+  {
+    name: "Conversion Rate",
+    body: "Does the promise it makes survive the landing page?",
+    icon: "fa-solid fa-percent",
+  },
+  {
+    name: "CPA",
+    body: "What did the acquisition actually cost once it converted?",
+    icon: "fa-solid fa-arrow-down-wide-short",
+  },
+  {
+    name: "ROAS",
+    body: "And was it profitable against this product’s margin?",
+    icon: "fa-solid fa-coins",
+  },
 ];
 
 const goals = [
-  { goal: "Launch a Product", detail: "Launch campaign + product creative" },
-  { goal: "Increase Ad Performance", detail: "Performance creative + testing" },
-  { goal: "Improve Product Sales", detail: "Product imagery + copy" },
-  { goal: "Improve Conversion", detail: "CRO-focused page creative" },
-  { goal: "Strengthen Brand", detail: "Consistent visual & content system" },
-  { goal: "Enter a Marketplace", detail: "Marketplace listing content" },
-  { goal: "Increase Engagement", detail: "Social & video content" },
-  { goal: "Improve Retention", detail: "Email & lifecycle creative" },
+  {
+    goal: "Launch a Product",
+    detail: "Launch campaign + product creative",
+    icon: "fa-solid fa-rocket",
+  },
+  {
+    goal: "Increase Ad Performance",
+    detail: "Performance creative + testing",
+    icon: "fa-solid fa-chart-line",
+  },
+  {
+    goal: "Improve Product Sales",
+    detail: "Product imagery + copy",
+    icon: "fa-solid fa-box-open",
+  },
+  {
+    goal: "Improve Conversion",
+    detail: "CRO-focused page creative",
+    icon: "fa-solid fa-percent",
+  },
+  {
+    goal: "Strengthen Brand",
+    detail: "Consistent visual & content system",
+    icon: "fa-solid fa-gem",
+  },
+  {
+    goal: "Enter a Marketplace",
+    detail: "Marketplace listing content",
+    icon: "fa-solid fa-store",
+  },
+  {
+    goal: "Increase Engagement",
+    detail: "Social & video content",
+    icon: "fa-solid fa-heart",
+  },
+  {
+    goal: "Improve Retention",
+    detail: "Email & lifecycle creative",
+    icon: "fa-solid fa-arrows-rotate",
+  },
 ];
 
 const whyChoose = [
   {
     title: "eCommerce-Focused Creative",
     body: "Product grids, listing specs, feed images and PDP layouts are our normal constraints. A brand studio that mostly does campaigns treats those as an afterthought.",
+    icon: "fa-solid fa-store",
   },
   {
     title: "Performance-Driven Thinking",
     body: "Every asset is briefed against a metric. If we cannot say what a concept is supposed to move, it does not get produced.",
+    icon: "fa-solid fa-chart-line",
   },
   {
     title: "Brand + Conversion Balance",
     body: "Creative that converts without eroding the brand, and brand work that does not quietly cost you conversion rate. Both constraints, one team.",
+    icon: "fa-solid fa-scale-balanced",
   },
   {
     title: "Multi-Channel Expertise",
     body: "Built per placement — Meta, TikTok, Shopping, Amazon and email each get an asset designed for them, not one asset resized eight ways.",
+    icon: "fa-solid fa-tower-broadcast",
   },
   {
     title: "Data-Informed Creative",
     body: "Concepts come from review mining, search queries and previous test results, so the next round starts ahead of where the last one finished.",
+    icon: "fa-solid fa-database",
   },
   {
     title: "Scalable Content Production",
     body: "Systems and templates that produce volume without every asset needing a designer, which is what paid social actually requires.",
+    icon: "fa-solid fa-layer-group",
   },
   {
     title: "Integrated Marketing Team",
     body: "The people making the creative sit next to the people buying the media and optimising the page it lands on.",
+    icon: "fa-solid fa-people-group",
   },
   {
     title: "Consistent Brand Execution",
     body: "One system applied across store, ads, email and marketplace, so the brand looks like one company everywhere a customer meets it.",
+    icon: "fa-solid fa-gem",
   },
 ];
-
-type AssetFilter = "All" | "Product" | "Ads" | "Social" | "Email" | "Marketplace" | "Video";
-
-const filters: AssetFilter[] = ["All", "Product", "Ads", "Social", "Email", "Marketplace", "Video"];
-
-type Project = {
-  name: string;
-  href?: string;
-  project: string;
-  objective: string;
-  deliverables: string;
-  channels: string;
-  result: string;
-  img: string;
-  imgAlt: string;
-  tags: Exclude<AssetFilter, "All">[];
-};
 
 const projects: Project[] = [
   {
@@ -444,129 +552,11 @@ const projects: Project[] = [
   },
 ];
 
-function ProjectCard({ p }: { p: Project }) {
-  return (
-    <article className="card">
-      <Image src={p.img} alt={p.imgAlt} width={1200} height={800} />
-      <h4 style={{ marginTop: "1rem" }}>
-        {p.name} — {p.project}
-      </h4>
-      <h3>{p.href ? <Link href={p.href}>{p.name}</Link> : p.name}</h3>
-      <p style={{ fontWeight: 700, color: "var(--navy)", marginBottom: "0.5rem" }}>
-        {p.project}
-      </p>
-      <p>
-        <strong>Objective</strong> — {p.objective}
-      </p>
-      <p>
-        <strong>Deliverables</strong> — {p.deliverables}
-      </p>
-      <p>
-        <strong>Channels</strong> — {p.channels}
-      </p>
-      <p
-        style={{
-          fontSize: "1.35rem",
-          fontWeight: 800,
-          color: "var(--navy)",
-          marginBottom: "0.25rem",
-        }}
-      >
-        {p.result}
-      </p>
-    </article>
-  );
-}
-
-// Live per-panel photos (verified from the live tab panels 2026-11-23): each
-// project appears under several tabs with a different stock photo per panel.
-// Key: "<Tab>-<project name>". The "All" tab uses each project's base img/imgAlt.
-const panelImages: Record<string, { img: string; imgAlt: string }> = {
-  "Product-Nutriblend": {
-    img: "/images/ecommerce-creative-content-nutriblend-product.webp",
-    imgAlt: "A powder jar photographed with its scoop",
-  },
-  "Product-Cadence Audio": {
-    img: "/images/ecommerce-creative-content-cadence-audio-product.webp",
-    imgAlt: "Wireless earphones photographed as a product shot",
-  },
-  "Product-Kitchenary": {
-    img: "/images/ecommerce-creative-content-kitchenary-product.webp",
-    imgAlt: "Kitchen products arranged on a wooden shelf",
-  },
-  "Product-Aurelia Studio": {
-    img: "/images/ecommerce-creative-content-aurelia-studio-product.webp",
-    imgAlt: "A seated studio fashion shot",
-  },
-  "Ads-Nutriblend": {
-    img: "/images/ecommerce-creative-content-nutriblend-ads.webp",
-    imgAlt: "A cylindrical supplement container",
-  },
-  "Ads-Men’s grooming brand": {
-    img: "/images/ecommerce-creative-content-grooming-brand-ads.webp",
-    imgAlt: "Labelled grooming containers",
-  },
-  "Social-Men’s grooming brand": {
-    img: "/images/ecommerce-creative-content-grooming-brand-social.webp",
-    imgAlt: "A grooming bottle beside a brush",
-  },
-  "Social-Harvest Table": {
-    img: "/images/ecommerce-creative-content-harvest-table-social.webp",
-    imgAlt: "A packaging box on a textured surface",
-  },
-  "Email-Nutriblend": {
-    img: "/images/ecommerce-creative-content-nutriblend-email.webp",
-    imgAlt: "Holding a glass supplement jar",
-  },
-  "Email-Harvest Table": {
-    img: "/images/ecommerce-creative-content-harvest-table-email.webp",
-    imgAlt: "A branded product box on a white table",
-  },
-  "Marketplace-Cadence Audio": {
-    img: "/images/ecommerce-creative-content-cadence-audio-marketplace.webp",
-    imgAlt: "Corded headphones on a plain background",
-  },
-  "Video-Men’s grooming brand": {
-    img: "/images/ecommerce-creative-content-grooming-brand-video.webp",
-    imgAlt: "Grooming products arranged on wood",
-  },
-  "Video-Harvest Table": {
-    img: "/images/ecommerce-creative-content-harvest-table-video.webp",
-    imgAlt: "A labelled product vial beside its packaging",
-  },
-};
-
-// Live tab membership (verified from the live tab panels): the same project
-// appears under several tabs, and each panel holds its own copy of its subset.
-const panelsFor = (value: AssetFilter): Project[] =>
-  value === "All"
-    ? projects
-    : projects
-        .filter((p) => p.tags.includes(value))
-        .map((p) => {
-          const override = panelImages[`${value}-${p.name}`];
-          return override ? { ...p, img: override.img, imgAlt: override.imgAlt } : p;
-        });
-
-const filterButtonStyle = (active: boolean): React.CSSProperties => ({
-  padding: "0.6rem 1.1rem",
-  borderRadius: "999px",
-  border: active ? "2px solid var(--blue)" : "2px solid var(--line)",
-  background: active ? "var(--blue)" : "#fff",
-  color: active ? "#fff" : "var(--navy)",
-  font: "inherit",
-  fontSize: "0.95rem",
-  fontWeight: 700,
-  cursor: "pointer",
-});
-
 export default function EcommerceCreativeContentPage() {
-  const [activeTab, setActiveTab] = useState<AssetFilter>("All");
-
   return (
     <>
       {/* 1. Hero */}
-      <section className="hero" id="creative-hero">
+      <section className="hero ecc-page" id="creative-hero">
         <div className="container">
           <div className="hero-grid">
             <div>
@@ -584,47 +574,61 @@ export default function EcommerceCreativeContentPage() {
               </ul>
               <div className="btn-row">
                 <Link className="btn" href="/ecommerce-audit/">
-                  Get a creative audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Get a creative
+                  audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing
+                  See pricing{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
-            <div className="hero-img">
-              <Image
-                src="/images/ecommerce-creative-content-hero.webp"
-                alt="Photographer setting up studio lighting for product photography"
-                width={1920}
-                height={1280}
-                priority
-              />
-            </div>
-          </div>
-          <div className="stat-row">
-            {heroStats.map((s) => (
-              <div className="stat" key={s.label}>
-                <strong>{s.value}</strong>
-                <span>{s.label}</span>
+            <div className="ecc-hero-imgcol">
+              <div className="hero-img">
+                <Image
+                  src="/images/ecommerce-creative-content-hero.webp"
+                  alt="Photographer setting up studio lighting for product photography"
+                  width={1920}
+                  height={1280}
+                  priority
+                />
               </div>
-            ))}
+              <div className="ecc-hero-stats">
+                {heroStats.map((s) => (
+                  <div className="ecc-hero-stat" key={s.value}>
+                    <span className="ecc-hero-stat-icon" aria-hidden="true">
+                      <i className={s.icon} />
+                    </span>
+                    <div>
+                      <strong>{s.value}</strong>
+                      <span>{s.label}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 2. The Problem */}
-      <section className="section" id="creative-challenge">
+      <section className="section ecc-page" id="creative-challenge">
         <div className="container">
-          <Pill icon="fa-solid fa-triangle-exclamation" center>The Problem</Pill>
+          <Pill icon="fa-solid fa-triangle-exclamation" center>
+            The Problem
+          </Pill>
           <h2>The eCommerce creative challenge</h2>
           <p className="lead">
             Eight reasons creative stops working. Most of them are production and testing
             problems rather than taste problems, which is what an eCommerce creative agency
             is for and a design studio is not.
           </p>
-          <div className="card-grid">
+          <div className="ecc-grid-problem">
             {challenge.map((c) => (
-              <article className="card" key={c.title}>
+              <article className="ecc-card ecc-iconbox-card" key={c.title}>
+                <span className="ecc-icon-tile ecc-tile-orange" aria-hidden="true">
+                  <i className={c.icon} />
+                </span>
                 <h3>{c.title}</h3>
                 <p>{c.body}</p>
               </article>
@@ -634,19 +638,26 @@ export default function EcommerceCreativeContentPage() {
       </section>
 
       {/* 3. What We Do */}
-      <section className="section section-soft" id="creative-services">
+      <section className="section section-soft ecc-page" id="creative-services">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>What We Do</Pill>
+          <Pill icon="fa-solid fa-layer-group" center>
+            What We Do
+          </Pill>
           <h2>Our eCommerce content marketing, creative &amp; content services</h2>
           <p className="lead">
             Eight services covering the assets an online retailer actually burns through in
             a year, planned against one eCommerce content strategy rather than briefed job
             by job.
           </p>
-          <div className="card-grid">
+          <div className="ecc-grid-services">
             {services.map((s) => (
-              <article className="card" key={s.title}>
-                <h3>{s.title}</h3>
+              <article className="ecc-card ecc-service-card" key={s.title}>
+                <div className="ecc-svc-title-row">
+                  <span className="ecc-icon-tile-sm ecc-tile-blue" aria-hidden="true">
+                    <i className={s.icon} />
+                  </span>
+                  <h3>{s.title}</h3>
+                </div>
                 <p>
                   {s.link ? (
                     <>
@@ -662,7 +673,7 @@ export default function EcommerceCreativeContentPage() {
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "2rem", maxWidth: "900px" }}>
+          <p className="ecc-close">
             Creative feeds <Link href="/ecommerce-ppc/">paid advertising</Link> ,{" "}
             <Link href="/conversion-rate-optimization/">conversion optimization</Link> and{" "}
             <Link href="/email-retention-marketing/">email &amp; retention</Link> — which is
@@ -677,9 +688,11 @@ export default function EcommerceCreativeContentPage() {
       </section>
 
       {/* 4. Coverage */}
-      <section className="section" id="creative-journey-channels">
+      <section className="section ecc-page" id="creative-journey-channels">
         <div className="container">
-          <Pill icon="fa-solid fa-arrow-trend-up" center>Coverage</Pill>
+          <Pill icon="fa-solid fa-arrow-trend-up" center>
+            Coverage
+          </Pill>
           <h2>eCommerce content strategy across the customer journey</h2>
           <p className="lead">
             What the customer needs to see at each stage, and what each channel actually
@@ -690,12 +703,17 @@ export default function EcommerceCreativeContentPage() {
             with a blog: eCommerce SEO content that sits on a commercial template earns
             twice.
           </p>
-          <div className="card-grid card-grid-4">
+          <div className="ecc-grid-journey">
             {journey.map((j) => (
-              <article className="card" key={j.stage}>
-                <p className="card-num">{j.num}</p>
-                <h3>{j.stage}</h3>
-                <ul className="check-list">
+              <article className="ecc-card ecc-stage-card" key={j.stage}>
+                <p className="ecc-stage-num">{j.num}</p>
+                <div className="ecc-svc-title-row">
+                  <span className="ecc-icon-tile-sm ecc-tile-blue" aria-hidden="true">
+                    <i className={j.icon} />
+                  </span>
+                  <h3>{j.stage}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
                   {j.items.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
@@ -703,12 +721,17 @@ export default function EcommerceCreativeContentPage() {
               </article>
             ))}
           </div>
-          <h3 style={{ marginTop: "3rem" }}>Creative by channel</h3>
-          <div className="card-grid">
+          <h3 className="ecc-subhead">Creative by channel</h3>
+          <div className="ecc-channels">
             {channels.map((c) => (
-              <article className="card" key={c.name}>
-                <h3>{c.name}</h3>
-                <p>{c.body}</p>
+              <article className="ecc-card ecc-channel" key={c.name}>
+                <div className="ecc-channel-name">
+                  <span className="ecc-icon-tile-sm ecc-tile-blue" aria-hidden="true">
+                    <i className={c.icon} />
+                  </span>
+                  <h3>{c.name}</h3>
+                </div>
+                <p className="ecc-channel-body">{c.body}</p>
               </article>
             ))}
           </div>
@@ -716,19 +739,21 @@ export default function EcommerceCreativeContentPage() {
       </section>
 
       {/* 5. The Work */}
-      <section className="section section-soft" id="what-we-create">
+      <section className="section section-soft ecc-page" id="what-we-create">
         <div className="container">
-          <Pill icon="fa-solid fa-compass" center>The Work</Pill>
+          <Pill icon="fa-solid fa-compass" center>
+            The Work
+          </Pill>
           <h2>What we create as an eCommerce content agency</h2>
           <p className="lead">
             Twelve asset types we produce regularly. Every tile below is a live image slot
             — the search terms are there so real work can replace them.
           </p>
-          <div className="card-grid">
+          <div className="ecc-grid-work">
             {assetTiles.map((t) => (
-              <article className="card" key={t.label}>
+              <article className="ecc-work-tile" key={t.label}>
                 <Image src={t.img} alt={t.alt} width={1200} height={800} />
-                <h4 style={{ marginTop: "1rem" }}>{t.label}</h4>
+                <h4>{t.label}</h4>
               </article>
             ))}
           </div>
@@ -736,17 +761,19 @@ export default function EcommerceCreativeContentPage() {
       </section>
 
       {/* 6. The Process */}
-      <section className="section" id="creative-process">
+      <section className="section ecc-page" id="creative-process">
         <div className="container">
-          <Pill icon="fa-solid fa-diagram-project" center>The Process</Pill>
+          <Pill icon="fa-solid fa-diagram-project" center>
+            The Process
+          </Pill>
           <h2>Our eCommerce content and creative process</h2>
           <p className="lead">
             Six stages that loop. Stage six is what makes stage three better next month.
           </p>
-          <div className="card-grid">
+          <div className="ecc-grid-process">
             {processSteps.map((s) => (
-              <article className="card" key={s.title}>
-                <p className="card-num">{s.num}</p>
+              <article className="ecc-card ecc-step-card" key={s.title}>
+                <span className="ecc-step-num">{s.num}</span>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
@@ -756,36 +783,60 @@ export default function EcommerceCreativeContentPage() {
       </section>
 
       {/* 7. Performance */}
-      <section className="section section-soft" id="performance-creative">
+      <section className="section section-soft ecc-page" id="performance-creative">
         <div className="container">
-          <Pill icon="fa-solid fa-chart-line" center>Performance</Pill>
+          <Pill icon="fa-solid fa-chart-line" center>
+            Performance
+          </Pill>
           <h2>Performance creative, testing &amp; business goals</h2>
           <p className="lead">
             This is where we differ from a conventional design studio: creative is a
             variable we test, and it is measured down the same funnel your media buyer
             reports on.
           </p>
-          <h3>Variables we test</h3>
-          <ul className="check-list">
-            {testVariables.map((v) => (
-              <li key={v}>{v}</li>
-            ))}
-          </ul>
-          <h3 style={{ marginTop: "3rem" }}>How creative performance is measured</h3>
-          <div className="card-grid">
+          <div className="ecc-vars-card">
+            <div className="ecc-vars-head">
+              <span className="ecc-icon-tile-sm ecc-tile-blue" aria-hidden="true">
+                <i className="fa-solid fa-flask-vial" />
+              </span>
+              <h3>Variables we test</h3>
+            </div>
+            <div className="ecc-vars-lists">
+              <ul className="check-list check-list-blue">
+                {testVariables.slice(0, 5).map((v) => (
+                  <li key={v}>{v}</li>
+                ))}
+              </ul>
+              <ul className="check-list check-list-blue">
+                {testVariables.slice(5).map((v) => (
+                  <li key={v}>{v}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          <h3 className="ecc-subhead ecc-subhead-sm">How creative performance is measured</h3>
+          <div className="ecc-grid-measured">
             {measured.map((m) => (
-              <article className="card" key={m.name}>
+              <article className="ecc-card ecc-metric-card" key={m.name}>
+                <span className="ecc-icon-tile-sm ecc-tile-blue" aria-hidden="true">
+                  <i className={m.icon} />
+                </span>
                 <h3>{m.name}</h3>
                 <p>{m.body}</p>
               </article>
             ))}
           </div>
-          <h3 style={{ marginTop: "3rem" }}>Creative by business goal</h3>
-          <div className="card-grid card-grid-4">
+          <h3 className="ecc-subhead">Creative by business goal</h3>
+          <div className="ecc-goals">
             {goals.map((g) => (
-              <article className="card" key={g.goal}>
-                <h3>{g.goal}</h3>
-                <h4>{g.detail}</h4>
+              <article className="ecc-card ecc-goal" key={g.goal}>
+                <div className="ecc-goal-title">
+                  <span className="ecc-icon-tile-sm ecc-tile-blue" aria-hidden="true">
+                    <i className={g.icon} />
+                  </span>
+                  <h3>{g.goal}</h3>
+                </div>
+                <h4 className="ecc-goal-detail">{g.detail}</h4>
               </article>
             ))}
           </div>
@@ -793,17 +844,22 @@ export default function EcommerceCreativeContentPage() {
       </section>
 
       {/* 8. Why Us */}
-      <section className="section" id="why-choose-creative">
+      <section className="section ecc-page" id="why-choose-creative">
         <div className="container">
-          <Pill icon="fa-solid fa-award" center>Why Us</Pill>
+          <Pill icon="fa-solid fa-award" center>
+            Why Us
+          </Pill>
           <h2>Why choose our eCommerce creative agency</h2>
           <p className="lead">
             Eight things that separate performance creative from a design retainer, and what
             to look for when you weigh one eCommerce content agency against another.
           </p>
-          <div className="card-grid">
+          <div className="ecc-grid-whyus">
             {whyChoose.map((w) => (
-              <article className="card" key={w.title}>
+              <article className="ecc-card ecc-iconbox-card" key={w.title}>
+                <span className="ecc-icon-tile ecc-tile-blue" aria-hidden="true">
+                  <i className={w.icon} />
+                </span>
                 <h3>{w.title}</h3>
                 <p>{w.body}</p>
               </article>
@@ -813,67 +869,37 @@ export default function EcommerceCreativeContentPage() {
       </section>
 
       {/* 9. Portfolio — live tab panels: each tab holds its own copy of its subset grid */}
-      <section className="section section-soft" id="featured-creative-work">
+      <section className="section ecc-page" id="featured-creative-work">
         <div className="container">
-          <Pill icon="fa-solid fa-star" center>Portfolio</Pill>
+          <Pill icon="fa-solid fa-star" center>
+            Portfolio
+          </Pill>
           <h2>Featured creative work</h2>
           <p className="lead">
             Brand, objective, deliverables and channels for each project, with performance
             where we have it. Filter by asset type.
           </p>
-          <div
-            role="tablist"
-            aria-label="Filter projects by asset type"
-            style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "28px" }}
-          >
-            {filters.map((f) => (
-              <button
-                key={f}
-                type="button"
-                role="tab"
-                aria-selected={activeTab === f}
-                onClick={() => setActiveTab(f)}
-                style={filterButtonStyle(activeTab === f)}
-              >
-                {f}
-              </button>
-            ))}
-          </div>
-          {filters.map((f) => (
-            <div key={f} role="tabpanel" hidden={activeTab !== f}>
-              <div className="card-grid" style={{ marginTop: "28px" }}>
-                {panelsFor(f).map((p) => (
-                  <ProjectCard key={`${f}-${p.name}`} p={p} />
-                ))}
-              </div>
-            </div>
-          ))}
-          <div className="btn-row">
-            <Link className="btn" href="/portfolio/">
-              See the full portfolio
-            </Link>
-            <Link className="btn btn-outline" href="/case-studies/">
-              Read case studies
-            </Link>
-          </div>
+          <PortfolioTabs projects={projects} />
         </div>
       </section>
 
       {/* 10. FAQs */}
-      <section className="section" id="creative-faqs">
+      <section className="section section-soft ecc-page" id="creative-faqs">
         <div className="container center">
-          <Pill icon="fa-solid fa-circle-question" center>FAQs</Pill>
+          <Pill icon="fa-solid fa-circle-question" center>
+            FAQs
+          </Pill>
           <h2>Creative &amp; content FAQs</h2>
           <p className="lead">
             Eight questions that come up before most creative engagements. More on{" "}
             <Link href="/faqs/">our full FAQ page</Link> .
           </p>
-          <FaqAccordion faqs={faqs} />
+          <FaqAccordion faqs={faqs} rotateIcon />
         </div>
       </section>
 
-      {/* 11. Final CTA */}
-      <section className="section section-blue final-cta">
+      {/* 11. Final CTA — blue gradient panel (live), white calendar button + ghost button */}
+      <section className="section final-cta final-cta-blue ecc-page ecc-cta">
         <div className="container">
           <h2>Find out what your creative is costing you</h2>
           <p className="lead">
@@ -883,14 +909,16 @@ export default function EcommerceCreativeContentPage() {
           </p>
           <div className="btn-row">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              Get a creative audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Get a creative
+              audit
             </Link>
             <Link
               className="btn"
               href="/pricing/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              See pricing and packages
+              See pricing and packages{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
