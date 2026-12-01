@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
@@ -18,6 +17,7 @@ export const metadata: Metadata = {
     title: "International eCommerce Expansion | Dazzle Commerce",
     description:
       "Cross-border eCommerce expansion run as one programme: market selection, localisation, marketplaces, acquisition, customer experience and operations.",
+    modifiedTime: "2026-09-05T13:46:44-05:00",
   },
   twitter: {
     card: "summary_large_image",
@@ -25,7 +25,17 @@ export const metadata: Metadata = {
     description:
       "Cross-border eCommerce expansion run as one programme: market selection, localisation, marketplaces, acquisition, customer experience and operations.",
   },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+  },
 };
+
+const heroStats = [
+  { icon: "fa-solid fa-headset", value: "10", label: "markets supported" },
+  { icon: "fa-solid fa-diagram-project", value: "16", label: "platforms and marketplaces" },
+  { icon: "fa-solid fa-users", value: "1", label: "team, one set of numbers" },
+];
 
 const faqs: Faq[] = [
   {
@@ -141,6 +151,7 @@ const marketplaces = [
 
 const acquisition = [
   {
+    icon: "fa-solid fa-magnifying-glass",
     title: "Paid search & shopping",
     items: [
       "Feed localised per market, not translated",
@@ -149,6 +160,7 @@ const acquisition = [
     ],
   },
   {
+    icon: "fa-solid fa-store",
     title: "Organic search",
     items: [
       "hreflang and market routing verified",
@@ -157,6 +169,7 @@ const acquisition = [
     ],
   },
   {
+    icon: "fa-solid fa-camera",
     title: "Marketplace advertising",
     items: [
       "Campaign structure per marketplace and market",
@@ -165,6 +178,7 @@ const acquisition = [
     ],
   },
   {
+    icon: "fa-solid fa-layer-group",
     title: "Paid social & creative",
     items: [
       "Creative reshot or recaptioned per market",
@@ -282,18 +296,22 @@ const goals = [
 
 const whyChoose = [
   {
+    icon: "fa-solid fa-users",
     title: "One team, not one agency per country",
     body: "The people running your Gulf marketplace and your UK storefront sit in the same team and report to the same numbers. Nobody is optimising a country in isolation.",
   },
   {
+    icon: "fa-solid fa-scale-balanced",
     title: "Landed cost before launch cost",
     body: "Duty, carriage, returns and payment fees are modelled before a market is recommended. It is the reason we sometimes talk clients out of a market.",
   },
   {
+    icon: "fa-solid fa-globe",
     title: "Regional marketplaces, not just the famous ones",
     body: "noon, Daraz, Jumia, Shopee and Lazada are managed in-house. Most agencies stop at Amazon and quietly outsource the rest.",
   },
   {
+    icon: "fa-solid fa-chart-simple",
     title: "Reported per market on contribution",
     body: "A blended ROAS across six countries hides the two that are losing money. Every market reports separately, after landed cost.",
   },
@@ -326,45 +344,11 @@ const cases = [
   },
 ];
 
-const compareStyle: CSSProperties = {
-  marginTop: "32px",
-  background: "#fff",
-  border: "1px solid var(--line)",
-  borderRadius: "var(--radius)",
-  overflow: "hidden",
-  fontSize: "0.98rem",
-};
-
-const compareHeadStyle: CSSProperties = {
-  display: "grid",
-  gridTemplateColumns: "1fr 1fr",
-  background: "var(--bg-soft)",
-  borderBottom: "1px solid var(--line)",
-};
-
-const compareRowStyle: CSSProperties = {
-  display: "grid",
-  gridTemplateColumns: "1fr 1fr",
-  borderTop: "1px solid var(--line)",
-};
-
-const compareHStyle: CSSProperties = {
-  margin: 0,
-  padding: "14px 18px",
-  color: "var(--navy)",
-};
-
-const comparePStyle: CSSProperties = {
-  margin: 0,
-  padding: "14px 18px",
-  color: "var(--muted)",
-};
-
 export default function InternationalEcommerceExpansionPage() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="hero" id="intl-hero">
+      <section className="hero iex-page" id="intl-hero">
         <div className="container">
           <div className="hero-grid">
             <div>
@@ -381,108 +365,113 @@ export default function InternationalEcommerceExpansionPage() {
                 <li>Landed cost and duty modelled before entry, not discovered after it</li>
                 <li>One accountable team across storefront, marketplaces and paid media</li>
               </ul>
-              <div className="btn-row">
+              <div className="btn-row iex-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  Book a free growth audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a free
+                  growth audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing
+                  See pricing{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
-            <div className="hero-img">
-              <Image
-                src="/images/international-ecommerce-expansion-hero.webp"
-                alt="Container port at sunrise representing cross-border eCommerce trade"
-                width={2352}
-                height={1008}
-                priority
-              />
-            </div>
-          </div>
-          <div className="stat-row">
-            <div className="stat">
-              <strong>10</strong>
-              <span>markets supported</span>
-            </div>
-            <div className="stat">
-              <strong>16</strong>
-              <span>platforms and marketplaces</span>
-            </div>
-            <div className="stat">
-              <strong>1</strong>
-              <span>team, one set of numbers</span>
+            <div className="iex-hero-imgcol">
+              <div className="hero-img">
+                <Image
+                  src="/images/international-ecommerce-expansion-hero.webp"
+                  alt="Container port at sunrise representing cross-border eCommerce trade"
+                  width={1920}
+                  height={1280}
+                  priority
+                />
+              </div>
+              <div className="iex-hero-stats">
+                {heroStats.map((s) => (
+                  <div className="iex-hero-stat" key={s.label}>
+                    <span className="iex-hero-stat-icon">
+                      <i className={s.icon} aria-hidden="true" />
+                    </span>
+                    <div>
+                      <strong>{s.value}</strong>
+                      <span>{s.label}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* 2. The cross-border growth challenge */}
-      <section className="section" id="intl-challenge">
+      <section className="section iex-page" id="intl-challenge">
         <div className="container">
-          <div className="split">
-            <div>
-              <Pill icon="fa-solid fa-triangle-exclamation" center>The challenge</Pill>
-              <h2>The cross-border growth challenge</h2>
-              <p>
-                Most international launches do not fail on demand. They fail on the things nobody
-                costed before the first order shipped — which is why cross border eCommerce is a
-                landed-cost question before it is a marketing one.
-              </p>
-              <p>
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-triangle-exclamation" center>The challenge</Pill>
+            <h2>The cross-border growth challenge</h2>
+            <p className="lead">
+              Most international launches do not fail on demand. They fail on the things nobody
+              costed before the first order shipped — which is why cross border eCommerce is a
+              landed-cost question before it is a marketing one.
+            </p>
+          </div>
+          <div className="iex-split">
+            <div className="iex-split-imgcol">
+              <div className="iex-split-img">
+                <Image
+                  src="/images/international-ecommerce-expansion-challenge.webp"
+                  alt="Reviewing compliance documents with a pen and notepad"
+                  width={1920}
+                  height={1280}
+                />
+              </div>
+              <p className="iex-img-caption">
                 Market selection is the decision that determines how expensive everything after it
                 will be.
               </p>
+            </div>
+            <div className="iex-split-text">
               <p>
                 A second market multiplies your operational load immediately and your revenue
                 eventually. The gap between those two moments is where expansions quietly stall.
               </p>
-            </div>
-            <div className="split-img">
-              <Image
-                src="/images/international-ecommerce-expansion-challenge.webp"
-                alt="Reviewing compliance documents with a pen and notepad"
-                width={1920}
-                height={1280}
-              />
+              <ul className="check-list iex-check-orange">
+                <li>Landed cost, duty and returns were modelled optimistically or not at all.</li>
+                <li>
+                  The store was translated but not localised — sizing, payment and delivery still read
+                  as foreign.
+                </li>
+                <li>A marketplace was opened before the catalogue was ready for it.</li>
+                <li>Paid media was copied from the home market and the cost per acquisition doubled.</li>
+                <li>Five markets were opened at once, so none of them got the attention to work.</li>
+                <li>Nobody owns the second market, so it loses every week to the first one.</li>
+              </ul>
+              <p className="iex-split-close">
+                Expansion works when it is sequenced: one market proven, the playbook written down,
+                then the next one entered faster and cheaper than the last.
+              </p>
             </div>
           </div>
-          <ul className="check-list">
-            <li>Landed cost, duty and returns were modelled optimistically or not at all.</li>
-            <li>
-              The store was translated but not localised — sizing, payment and delivery still read
-              as foreign.
-            </li>
-            <li>A marketplace was opened before the catalogue was ready for it.</li>
-            <li>Paid media was copied from the home market and the cost per acquisition doubled.</li>
-            <li>Five markets were opened at once, so none of them got the attention to work.</li>
-            <li>Nobody owns the second market, so it loses every week to the first one.</li>
-          </ul>
-          <p className="lead" style={{ marginTop: "1.5rem" }}>
-            Expansion works when it is sequenced: one market proven, the playbook written down,
-            then the next one entered faster and cheaper than the last.
-          </p>
         </div>
       </section>
 
       {/* 3. Our international eCommerce strategy & expansion services */}
-      <section className="section section-soft" id="intl-services">
+      <section className="section section-soft iex-page" id="intl-services">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>What we do</Pill>
-          <h2>Our international eCommerce strategy &amp; expansion services</h2>
-          <p className="lead">
-            Six areas, run as one programme rather than six workstreams that meet at a monthly
-            call. One international eCommerce strategy, with the sequencing written down.
-          </p>
-          <div className="card-grid">
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-layer-group" center>What we do</Pill>
+            <h2>Our international eCommerce strategy &amp; expansion services</h2>
+            <p className="lead">
+              Six areas, run as one programme rather than six workstreams that meet at a monthly
+              call. One international eCommerce strategy, with the sequencing written down.
+            </p>
+          </div>
+          <div className="iex-area-grid">
             {areas.map((a) => (
-              <article className="card" key={a.num}>
-                <div className="hero-img" style={{ marginBottom: "16px" }}>
-                  <Image src={a.img} alt={a.alt} width={1920} height={1280} />
-                </div>
-                <p className="card-num" style={{ fontSize: "1rem" }}>
-                  {a.num}
-                </p>
+              <article className="iex-card iex-area-card" key={a.num}>
+                <Image className="iex-area-img" src={a.img} alt={a.alt} width={1920} height={1280} />
+                <h4 className="iex-area-label">{a.num}</h4>
                 <h3>
                   <Link href={a.href}>{a.title}</Link>
                 </h3>
@@ -490,7 +479,7 @@ export default function InternationalEcommerceExpansionPage() {
               </article>
             ))}
           </div>
-          <p className="lead" style={{ marginTop: "2rem" }}>
+          <p className="iex-closing">
             Not every engagement needs all six. Most start with the first two and add the rest as
             the first market proves out.
           </p>
@@ -498,70 +487,90 @@ export default function InternationalEcommerceExpansionPage() {
       </section>
 
       {/* 4. Area 01 — Market research & market selection */}
-      <section className="section" id="intl-research">
+      <section className="section iex-page" id="intl-research">
         <div className="container">
-          <div className="split">
-            <div>
-              <Pill icon="fa-solid fa-layer-group" center>Area 01</Pill>
-              <h2>Market research &amp; market selection</h2>
-              <p>
-                The cheapest decision in an expansion, and the one most often made on instinct.
-                eCommerce market entry is won or lost here, before a single localisation decision
-                is taken.
-              </p>
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-layer-group" center>Area 01</Pill>
+            <h2>Market research &amp; market selection</h2>
+            <p className="lead">
+              The cheapest decision in an expansion, and the one most often made on instinct.
+              eCommerce market entry is won or lost here, before a single localisation decision
+              is taken.
+            </p>
+          </div>
+          <div className="iex-split">
+            <div className="iex-split-text">
               <p>
                 We size the opportunity against what it will actually cost you to serve it. That
                 means demand, competition and price position on one side, and duty, carriage,
                 returns, payment fees and support load on the other — before anything is committed.
               </p>
-              <p>What the selection work covers:</p>
-              <ul className="check-list">
+              <p className="iex-leadin">What the selection work covers:</p>
+              <ul className="check-list check-list-blue">
                 <li>Demand sizing by category, not by country population</li>
                 <li>Competitive price position against local incumbents</li>
                 <li>Landed cost modelled per SKU, including duty and returns</li>
+              </ul>
+              <ul className="check-list check-list-blue">
                 <li>Marketplace versus storefront economics compared per market</li>
                 <li>Regulatory, labelling and claim requirements identified early</li>
                 <li>A ranked market sequence, not a list of possibilities</li>
               </ul>
             </div>
-            <div className="split-img">
-              <Image
-                src="/images/international-ecommerce-expansion-research.webp"
-                alt="Marking target markets with pins on a world map during expansion planning"
-                width={1920}
-                height={1280}
-              />
+            <div className="iex-split-imgcol">
+              <div className="iex-split-img">
+                <Image
+                  src="/images/international-ecommerce-expansion-research.webp"
+                  alt="Marking target markets with pins on a world map during expansion planning"
+                  width={1920}
+                  height={1280}
+                />
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* 5. Area 02 — Localisation strategy */}
-      <section className="section section-soft" id="intl-localization">
+      <section className="section section-soft iex-page" id="intl-localization">
         <div className="container">
-          <div className="split">
-            <div>
-              <Pill icon="fa-solid fa-layer-group" center>Area 02</Pill>
-              <h2>Localisation strategy</h2>
-              <p>
-                Translation is the smallest part of localisation and the part most often mistaken
-                for all of it.
-              </p>
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-layer-group" center>Area 02</Pill>
+            <h2>Localisation strategy</h2>
+            <p className="lead">
+              Translation is the smallest part of localisation and the part most often mistaken
+              for all of it.
+            </p>
+          </div>
+          <div className="iex-split">
+            <div className="iex-split-imgcol">
+              <div className="iex-split-img">
+                <Image
+                  src="/images/international-ecommerce-expansion-localization.webp"
+                  alt="Cork world map mounted on a white wall"
+                  width={1920}
+                  height={1280}
+                />
+              </div>
+            </div>
+            <div className="iex-split-text">
               <p>
                 A shopper decides you are foreign within seconds, and mostly not from the
                 language. It is the currency, the sizing convention, the payment methods you do
                 not offer and a delivery promise that reads as a guess.
               </p>
-              <p>What localisation covers:</p>
-              <ul className="check-list">
+              <p className="iex-leadin">What localisation covers:</p>
+              <ul className="check-list check-list-blue">
                 <li>Language and tone, translated by people not machines</li>
                 <li>Local currency pricing with rounded, credible price points</li>
                 <li>Sizing, units and specification conventions converted properly</li>
+              </ul>
+              <ul className="check-list check-list-blue">
                 <li>Payment methods the market actually uses, including instalments</li>
                 <li>Delivery promise stated as a date, with duty handling explained</li>
                 <li>Returns process a local customer would consider reasonable</li>
               </ul>
-              <p>
+              <p className="iex-split-close-sm">
                 Where the URL model matters — subfolders, subdomains, hreflang and market routing
                 — that is settled before the first market goes live, because the second market is
                 when it becomes expensive. Our{" "}
@@ -569,41 +578,33 @@ export default function InternationalEcommerceExpansionPage() {
                 covers the mechanics in full.
               </p>
             </div>
-            <div className="split-img">
-              <Image
-                src="/images/international-ecommerce-expansion-localization.webp"
-                alt="Laptop showing a world map while planning localised store experiences"
-                width={1920}
-                height={1280}
-              />
-            </div>
           </div>
         </div>
       </section>
 
       {/* 6. Area 03 — Platforms & marketplace expansion */}
-      <section className="section" id="intl-platforms">
+      <section className="section iex-page" id="intl-platforms">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>Area 03</Pill>
-          <h2>Platforms &amp; marketplace expansion</h2>
-          <p className="lead">
-            In most markets the fastest route in is a marketplace and the most profitable route is
-            your own storefront. The plan usually uses both, in that order.
-          </p>
-          <div className="card-grid">
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-layer-group" center>Area 03</Pill>
+            <h2>Platforms &amp; marketplace expansion</h2>
+            <p className="lead">
+              In most markets the fastest route in is a marketplace and the most profitable route is
+              your own storefront. The plan usually uses both, in that order.
+            </p>
+          </div>
+          <div className="iex-mkt-grid">
             {marketplaces.map((m) => (
-              <article className="card platform-card" key={m.name}>
-                <div className="hero-img" style={{ marginBottom: "16px" }}>
-                  <Image src={m.img} alt={m.alt} width={1920} height={1280} />
-                </div>
-                <h3 className="platform-name">
+              <article className="iex-card iex-mkt-card" key={m.name}>
+                <Image className="iex-mkt-img" src={m.img} alt={m.alt} width={1920} height={1280} />
+                <h3>
                   <Link href={m.href}>{m.name}</Link>
                 </h3>
                 <p>{m.note}</p>
               </article>
             ))}
           </div>
-          <p className="lead" style={{ marginTop: "2rem" }}>
+          <p className="iex-closing">
             Storefront platforms are covered separately — see{" "}
             <Link href="/platforms/">every platform we support</Link>, or the{" "}
             <Link href="/marketplace-management-marketing/">marketplace management</Link> service
@@ -613,22 +614,29 @@ export default function InternationalEcommerceExpansionPage() {
       </section>
 
       {/* 7. Area 04 — International customer acquisition */}
-      <section className="section section-soft" id="intl-acquisition">
+      <section className="section section-soft iex-page" id="intl-acquisition">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>Area 04</Pill>
-          <h2>International customer acquisition</h2>
-          <p className="lead">
-            A campaign that works in your home market rarely transfers. Local competition,
-            local cost and local search behaviour all differ, and the budget has to be planned
-            against them. International eCommerce SEO is the slowest and cheapest half of
-            this: hreflang, market-specific category demand and local currency signals decide
-            whether the right country even sees you before a single ad runs.
-          </p>
-          <div className="card-grid card-grid-4">
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-layer-group" center>Area 04</Pill>
+            <h2>International customer acquisition</h2>
+            <p className="lead">
+              A campaign that works in your home market rarely transfers. Local competition,
+              local cost and local search behaviour all differ, and the budget has to be planned
+              against them. International eCommerce SEO is the slowest and cheapest half of
+              this: hreflang, market-specific category demand and local currency signals decide
+              whether the right country even sees you before a single ad runs.
+            </p>
+          </div>
+          <div className="iex-chan-grid">
             {acquisition.map((c) => (
-              <article className="card" key={c.title}>
-                <h3>{c.title}</h3>
-                <ul className="check-list">
+              <article className="iex-card iex-chan-card" key={c.title}>
+                <div className="iex-chan-head">
+                  <span className="iex-tile iex-tile-blue">
+                    <i className={c.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{c.title}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
                   {c.items.map((i) => (
                     <li key={i}>{i}</li>
                   ))}
@@ -636,7 +644,7 @@ export default function InternationalEcommerceExpansionPage() {
               </article>
             ))}
           </div>
-          <p className="lead" style={{ marginTop: "2rem" }}>
+          <p className="iex-closing">
             Budget is planned per market against local cost, then reported against contribution
             rather than a blended ROAS across countries.
           </p>
@@ -644,54 +652,60 @@ export default function InternationalEcommerceExpansionPage() {
       </section>
 
       {/* 8. Area 05 — Customer experience & conversion */}
-      <section className="section" id="intl-cx">
+      <section className="section iex-page" id="intl-cx">
         <div className="container">
-          <div className="split">
-            <div>
-              <Pill icon="fa-solid fa-layer-group" center>Area 05</Pill>
-              <h2>Customer experience &amp; conversion</h2>
-              <p>
-                A foreign visitor abandons for reasons a domestic visitor never encounters. Most
-                of them are fixable and none of them are subtle.
-              </p>
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-layer-group" center>Area 05</Pill>
+            <h2>Customer experience &amp; conversion</h2>
+            <p className="lead">
+              A foreign visitor abandons for reasons a domestic visitor never encounters. Most
+              of them are fixable and none of them are subtle.
+            </p>
+          </div>
+          <div className="iex-split">
+            <div className="iex-split-text">
               <p>
                 Conversion in a new market is usually a trust problem before it is a persuasion
                 problem. The visitor cannot tell whether the delivery will arrive, what duty they
                 will owe, or whether returning something is realistic from where they live.
               </p>
-              <p>What we change first:</p>
-              <ul className="check-list">
+              <p className="iex-leadin">What we change first:</p>
+              <ul className="check-list check-list-blue">
                 <li>Duty and tax stated at the point of decision, not at checkout</li>
                 <li>Delivery date and carrier named for the destination country</li>
                 <li>Local payment methods, including the ones cards cannot replace</li>
+              </ul>
+              <ul className="check-list check-list-blue">
                 <li>Returns address and process that a local customer believes</li>
                 <li>Local reviews and proof, not translated testimonials</li>
                 <li>Support hours and contact routes in the local time zone</li>
               </ul>
-              <p>
+            </div>
+            <div className="iex-split-imgcol">
+              <div className="iex-split-img">
+                <Image
+                  src="/images/international-ecommerce-expansion-checkout.webp"
+                  alt="Laptop with glasses and payment cards representing an abandoned online checkout"
+                  width={1920}
+                  height={1280}
+                />
+              </div>
+              <p className="iex-img-caption">
                 The first market teaches you which of these matter most for your category. The
                 second market gets them on day one.
               </p>
-            </div>
-            <div className="split-img">
-              <Image
-                src="/images/international-ecommerce-expansion-checkout.webp"
-                alt="Laptop with glasses and payment cards representing an abandoned online checkout"
-                width={1920}
-                height={1280}
-              />
             </div>
           </div>
         </div>
       </section>
 
       {/* 9. Area 06 — Multi-market operations */}
-      <section className="section section-soft" id="intl-ops">
+      <section className="section section-soft iex-page" id="intl-ops">
         <div className="container">
-          <div>
+          <div className="iex-head">
             <Pill icon="fa-solid fa-layer-group" center>Area 06</Pill>
             <h2>Multi-market operations</h2>
-            <p>
+            <p className="lead">
               The work that decides whether market three is easier than market two or harder.
               Duty, returns and international shipping for eCommerce orders sit here, because
               the landed cost and the return path are what make a second market profitable
@@ -700,15 +714,18 @@ export default function InternationalEcommerceExpansionPage() {
               honestly promise at checkout.
             </p>
           </div>
-          <div style={compareStyle}>
-            <div style={compareHeadStyle}>
-              <h4 style={compareHStyle}>What usually goes wrong</h4>
-              <h4 style={compareHStyle}>How we run it instead</h4>
+          <div>
+            <div className="iex-compare-head">
+              <h4>What usually goes wrong</h4>
+              <h4>How we run it instead</h4>
             </div>
-            {opsRows.map((r) => (
-              <div key={r.wrong} style={compareRowStyle}>
-                <h4 style={compareHStyle}>{r.wrong}</h4>
-                <p style={comparePStyle}>{r.instead}</p>
+            {opsRows.map((r, i) => (
+              <div
+                key={r.wrong}
+                className={`iex-compare-row${i % 2 === 1 ? " iex-compare-row-alt" : ""}`}
+              >
+                <h4>{r.wrong}</h4>
+                <p>{r.instead}</p>
               </div>
             ))}
           </div>
@@ -716,54 +733,56 @@ export default function InternationalEcommerceExpansionPage() {
       </section>
 
       {/* 10. Markets we support */}
-      <section className="section" id="intl-markets">
+      <section className="section iex-page" id="intl-markets">
         <div className="container">
-          <Pill icon="fa-solid fa-globe" center>Where we work</Pill>
-          <h2>Markets we support</h2>
-          <p className="lead">
-            Ten markets we run programmes in. The five that are linked have a dedicated page
-            covering the demand, the channels, the payment behaviour and the delivery
-            expectations that market actually has; the rest are covered inside an expansion
-            engagement.
-          </p>
-          <div className="card-grid">
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-globe" center>Where we work</Pill>
+            <h2>Markets we support</h2>
+            <p className="lead">
+              Ten markets we run programmes in. The five that are linked have a dedicated page
+              covering the demand, the channels, the payment behaviour and the delivery
+              expectations that market actually has; the rest are covered inside an expansion
+              engagement.
+            </p>
+          </div>
+          <div className="iex-market-grid">
             {markets.map((m) => (
-              <article className="card platform-card" key={m.name}>
-                <div className="hero-img" style={{ marginBottom: "16px" }}>
-                  <Image src={m.img} alt={m.alt} width={1920} height={1280} />
-                </div>
-                <h3 className="platform-name">
+              <article className="iex-card iex-mkt-card" key={m.name}>
+                <Image className="iex-mkt-img" src={m.img} alt={m.alt} width={1920} height={1280} />
+                <h3>
                   {m.href ? <Link href={m.href}>{m.name}</Link> : m.name}
                 </h3>
                 <p>{m.note}</p>
               </article>
             ))}
           </div>
-          <p className="lead" style={{ marginTop: "2rem" }}>
+          <p className="iex-closing">
             Or see <Link href="/locations-we-serve/">every market we serve</Link> in one place.
           </p>
         </div>
       </section>
 
       {/* 11. Our international expansion process */}
-      <section className="section section-soft" id="intl-process">
+      <section className="section section-soft iex-page" id="intl-process">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>How it works</Pill>
-          <h2>Our international expansion process</h2>
-          <p className="lead">
-            Six steps. The first three happen before anything is committed, which is the point of
-            them.
-          </p>
-          <div className="card-grid">
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-layer-group" center>How it works</Pill>
+            <h2>Our international expansion process</h2>
+            <p className="lead">
+              Six steps. The first three happen before anything is committed, which is the point of
+              them.
+            </p>
+          </div>
+          <div className="iex-steps-grid">
             {processSteps.map((s) => (
-              <article className="card" key={s.num}>
-                <p className="card-num">{s.num}</p>
+              <article className="iex-card iex-step-card" key={s.num}>
+                <p className="iex-step-num">{s.num}</p>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
             ))}
           </div>
-          <p className="lead" style={{ marginTop: "2rem" }}>
+          <p className="iex-closing">
             Typical time from first conversation to a live, localised first market is eight to
             fourteen weeks depending on platform and catalogue size.
           </p>
@@ -771,23 +790,28 @@ export default function InternationalEcommerceExpansionPage() {
       </section>
 
       {/* 12. Expansion by business goal */}
-      <section className="section" id="intl-goals">
+      <section className="section iex-page" id="intl-goals">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>Fit</Pill>
-          <h2>Expansion by business goal</h2>
-          <p className="lead">
-            The right first move depends on what you are actually trying to do, and the answers
-            differ more than most plans allow for.
-          </p>
-          <div style={compareStyle}>
-            <div style={compareHeadStyle}>
-              <h4 style={compareHStyle}>Your goal</h4>
-              <h4 style={compareHStyle}>Where we would start</h4>
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-layer-group" center>Fit</Pill>
+            <h2>Expansion by business goal</h2>
+            <p className="lead">
+              The right first move depends on what you are actually trying to do, and the answers
+              differ more than most plans allow for.
+            </p>
+          </div>
+          <div>
+            <div className="iex-compare-head">
+              <h4>Your goal</h4>
+              <h4>Where we would start</h4>
             </div>
-            {goals.map((g) => (
-              <div key={g.goal} style={compareRowStyle}>
-                <h4 style={compareHStyle}>{g.goal}</h4>
-                <p style={comparePStyle}>{g.start}</p>
+            {goals.map((g, i) => (
+              <div
+                key={g.goal}
+                className={`iex-compare-row${i % 2 === 1 ? " iex-compare-row-alt" : ""}`}
+              >
+                <h4>{g.goal}</h4>
+                <p>{g.start}</p>
               </div>
             ))}
           </div>
@@ -795,17 +819,24 @@ export default function InternationalEcommerceExpansionPage() {
       </section>
 
       {/* 13. Why choose us for international expansion */}
-      <section className="section section-soft" id="intl-why">
+      <section className="section section-soft iex-page" id="intl-why">
         <div className="container">
-          <Pill icon="fa-solid fa-award">Why us</Pill>
-          <h2>Why choose us for international expansion</h2>
-          <p className="lead">
-            Four things that are unusual about how this is staffed and reported.
-          </p>
-          <div className="card-grid card-grid-2">
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-award" center>Why us</Pill>
+            <h2>Why choose us for international expansion</h2>
+            <p className="lead">
+              Four things that are unusual about how this is staffed and reported.
+            </p>
+          </div>
+          <div className="iex-why-grid">
             {whyChoose.map((w) => (
-              <article className="card" key={w.title}>
-                <h3>{w.title}</h3>
+              <article className="iex-card iex-why-card" key={w.title}>
+                <div className="iex-why-head">
+                  <span className="iex-tile iex-tile-blue">
+                    <i className={w.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{w.title}</h3>
+                </div>
                 <p>{w.body}</p>
               </article>
             ))}
@@ -814,43 +845,48 @@ export default function InternationalEcommerceExpansionPage() {
       </section>
 
       {/* 14. Cross-border case studies */}
-      <section className="section" id="intl-cases">
+      <section className="section iex-page" id="intl-cases">
         <div className="container">
-          <Pill icon="fa-solid fa-chart-line" center>Evidence</Pill>
-          <h2>Cross-border case studies</h2>
-          <p className="lead">
-            Three engagements where the market, not the channel, was the deciding variable.
-          </p>
-          <div className="card-grid">
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-chart-line" center>Evidence</Pill>
+            <h2>Cross-border case studies</h2>
+            <p className="lead">
+              Three engagements where the market, not the channel, was the deciding variable.
+            </p>
+          </div>
+          <div className="iex-case-grid">
             {cases.map((c) => (
-              <article className="case-card" key={c.title}>
-                <Image src={c.img} alt={c.alt} width={1920} height={1280} />
-                <div className="case-body">
-                  <p className="case-cat">{c.tag}</p>
-                  <h3>
-                    <Link href={c.href}>{c.title}</Link>
-                  </h3>
-                  <p>{c.body}</p>
-                </div>
+              <article className="iex-card iex-case-card" key={c.title}>
+                <Image className="iex-case-img" src={c.img} alt={c.alt} width={1920} height={1280} />
+                <h4 className="iex-case-tag">{c.tag}</h4>
+                <h3>
+                  <Link href={c.href}>{c.title}</Link>
+                </h3>
+                <p>{c.body}</p>
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "2rem" }}>
-            <Link href="/blog/">Read the blog</Link>
-          </p>
+          <div className="iex-blog-btn">
+            <Link className="btn btn-white" href="/blog/">
+              Read the blog{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
 
       {/* 15. International expansion FAQs */}
-      <section className="section section-soft" id="intl-faqs">
-        <div className="container center">
-          <Pill icon="fa-solid fa-circle-question" center>Questions</Pill>
-          <h2>International expansion FAQs</h2>
-          <p className="lead" style={{ margin: "0 auto 2rem" }}>
-            Sequencing, cost, tax and what we will not do.
-          </p>
-          <FaqAccordion faqs={faqs} />
-          <p style={{ marginTop: "2rem" }}>
+      <section className="section iex-page" id="intl-faqs">
+        <div className="container">
+          <div className="iex-head">
+            <Pill icon="fa-solid fa-circle-question" center>Questions</Pill>
+            <h2>International expansion FAQs</h2>
+            <p className="lead">
+              Sequencing, cost, tax and what we will not do.
+            </p>
+          </div>
+          <FaqAccordion faqs={faqs} rotateIcon />
+          <p className="iex-faq-guide">
             Prefer to read before you talk to anyone? Our{" "}
             <Link href="/guides/international-expansion/">
               International eCommerce Expansion Guide
@@ -861,23 +897,25 @@ export default function InternationalEcommerceExpansionPage() {
       </section>
 
       {/* 16. Final CTA */}
-      <section className="section section-blue final-cta">
+      <section className="section iex-page final-cta-blue iex-cta">
         <div className="container">
           <h2>Thinking about your next market?</h2>
           <p className="lead">
             Start with the landed cost, not the marketing plan. Our free audit covers your
             current markets and models what a new one would actually cost to serve.
           </p>
-          <div className="btn-row">
+          <div className="btn-row iex-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              Book a free growth audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a free growth
+              audit
             </Link>
             <Link
               className="btn"
               href="/locations-we-serve/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              See the markets we serve
+              See the markets we serve{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
