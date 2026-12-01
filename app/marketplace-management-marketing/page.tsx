@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import type { CSSProperties, ReactNode } from "react";
+import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
@@ -18,20 +18,17 @@ export const metadata: Metadata = {
     title: "Marketplace Management & Marketing Agency | Dazzle",
     description:
       "Marketplace management and marketing across Amazon, Walmart, eBay, Etsy, TikTok Shop and more: account operations, listings, SEO, advertising and expansion.",
-    images: [
-      {
-        url: "/images/marketplace-management-marketing-hero.webp",
-        width: 1920,
-        height: 1280,
-        alt: "Aerial view of colourful shipping containers at a busy port",
-      },
-    ],
+    modifiedTime: "2026-09-04T08:33:19-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Marketplace Management & Marketing Agency | Dazzle",
     description:
       "Marketplace management and marketing across Amazon, Walmart, eBay, Etsy, TikTok Shop and more: account operations, listings, SEO, advertising and expansion.",
+  },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
   },
 };
 
@@ -94,11 +91,11 @@ const faqs: Faq[] = [
   },
 ];
 
-const stats = [
-  { value: "12", label: "Marketplaces" },
-  { value: "4", label: "Continents" },
-  { value: "8", label: "Disciplines" },
-  { value: "1", label: "Set of numbers" },
+const heroStats = [
+  { icon: "fa-solid fa-globe", value: "12", label: "Marketplaces" },
+  { icon: "fa-solid fa-earth-americas", value: "4", label: "Continents" },
+  { icon: "fa-solid fa-users", value: "8", label: "Disciplines" },
+  { icon: "fa-solid fa-diagram-project", value: "1", label: "Set of numbers" },
 ];
 
 const trustBadges = [
@@ -109,100 +106,120 @@ const trustBadges = [
 
 const problems = [
   {
+    icon: "fa-solid fa-window-restore",
     title: "Multiple accounts, no shared view",
     body: "Four seller dashboards, four logins, four definitions of a good week, and no way to compare them.",
   },
   {
+    icon: "fa-solid fa-boxes-stacked",
     title: "Large catalogs nobody owns",
     body: "Thousands of SKUs across channels, each needing different attributes, and no one accountable for keeping them right.",
   },
   {
+    icon: "fa-solid fa-clone",
     title: "Inconsistent listings",
     body: "The same product described three different ways, with different images and different specs, on three marketplaces.",
   },
   {
+    icon: "fa-solid fa-magnifying-glass-minus",
     title: "Poor marketplace visibility",
     body: "Products that never surface in search or filtered browsing, because attributes and content were never completed.",
   },
   {
+    icon: "fa-solid fa-arrow-trend-up",
     title: "Rising advertising costs",
     body: "Cost per click climbing every quarter while campaign structure stays exactly as it was at launch.",
   },
   {
+    icon: "fa-solid fa-diagram-project",
     title: "Twelve different algorithms",
     body: "What ranks on Amazon does not rank on Etsy, Shopee or Alibaba.com. One playbook cannot serve all of them.",
   },
   {
+    icon: "fa-solid fa-scale-balanced",
     title: "Different policies and requirements",
     body: "Category approvals, compliance rules and seller obligations that differ by marketplace and by country.",
   },
   {
+    icon: "fa-solid fa-tags",
     title: "Pricing and promotion complexity",
     body: "Vouchers, coupons, flash sales and shipping subsidies stacking into orders that lose money at volume.",
   },
   {
+    icon: "fa-solid fa-image",
     title: "Weak product content",
     body: "Imagery and copy built for your own store, reused where the rules, sizes and buyer expectations are different.",
   },
   {
+    icon: "fa-solid fa-triangle-exclamation",
     title: "Operational issues found late",
     body: "Suppressed listings, stock-outs and rating drift discovered a month after they started costing money.",
   },
   {
+    icon: "fa-solid fa-earth-americas",
     title: "Expansion that stalls",
     body: "A new market opened on optimism, with no localisation, no landed-cost model and no local demand research.",
   },
   {
+    icon: "fa-solid fa-chart-pie",
     title: "Fragmented reporting",
     body: "Numbers that never reconcile against your accounts, so nobody can say which channel actually makes money.",
   },
 ];
 
-type Pillar = { num: string; title: string; href?: string; body: string };
+type Pillar = { num: string; icon: string; title: string; href?: string; body: string };
 
 const pillars: Pillar[] = [
   {
     num: "01",
+    icon: "fa-solid fa-gears",
     title: "Marketplace Account Management",
     href: "/ecommerce-management/",
     body: "Day-to-day seller account operations, settings, compliance and the weekly rhythm that keeps accounts healthy.",
   },
   {
     num: "02",
+    icon: "fa-solid fa-boxes-stacked",
     title: "Listings & Catalog Management",
     body: "Product data, listing creation, attributes, variations, categories and catalog hygiene at scale.",
   },
   {
     num: "03",
+    icon: "fa-solid fa-magnifying-glass-chart",
     title: "Marketplace SEO",
     href: "/ecommerce-seo/",
     body: "Keyword and attribute research built for marketplace search behaviour rather than for Google.",
   },
   {
     num: "04",
+    icon: "fa-solid fa-rectangle-ad",
     title: "Marketplace Advertising",
     href: "/ecommerce-ppc/",
     body: "Sponsored products, brands and display, structured by product, margin band and objective.",
   },
   {
     num: "05",
+    icon: "fa-solid fa-camera",
     title: "Creative & Product Content",
     href: "/ecommerce-creative-content/",
     body: "Listing imagery, infographics, video and enhanced content built to each marketplace’s rules.",
   },
   {
     num: "06",
+    icon: "fa-solid fa-arrow-up-right-dots",
     title: "Marketplace Conversion Optimization",
     href: "/conversion-rate-optimization/",
     body: "Listing effectiveness, offer presentation, pricing position and the trust signals that close the sale.",
   },
   {
     num: "07",
+    icon: "fa-solid fa-clipboard-check",
     title: "Marketplace Operations",
     body: "Account health, promotions, catalog issues, inventory and seller-performance monitoring.",
   },
   {
     num: "08",
+    icon: "fa-solid fa-chart-column",
     title: "Marketplace Analytics & Growth",
     href: "/ecommerce-marketing/",
     body: "Contribution reporting by channel and product, plus the scaling and expansion strategy behind it.",
@@ -323,17 +340,23 @@ const marketplaces: Marketplace[] = [
   },
 ];
 
-const operationsChecklist = [
-  "Seller account management — users, settings, notifications and compliance",
-  "Storefront and brand-page management where the marketplace supports it",
-  "Catalog maintenance, product creation and rejected-listing resolution",
-  "Product updates — attributes, variations, imagery and specification changes",
-  "Promotions, deals, vouchers and campaign registration across channels",
-  "Pricing coordination so your channels stop undercutting each other",
-  "Inventory and availability monitoring, including campaign stock cover",
-  "Marketplace performance — seller ratings, defect rates and policy standing",
-  "Operational issue monitoring with an exception list rather than a data dump",
-  "Reporting on GMV, ad spend, account health and contribution by channel",
+const operationsLists = [
+  [
+    "Seller account management — users, settings, notifications and compliance",
+    "Storefront and brand-page management where the marketplace supports it",
+    "Catalog maintenance, product creation and rejected-listing resolution",
+    "Product updates — attributes, variations, imagery and specification changes",
+  ],
+  [
+    "Promotions, deals, vouchers and campaign registration across channels",
+    "Pricing coordination so your channels stop undercutting each other",
+    "Inventory and availability monitoring, including campaign stock cover",
+    "Marketplace performance — seller ratings, defect rates and policy standing",
+  ],
+  [
+    "Operational issue monitoring with an exception list rather than a data dump",
+    "Reporting on GMV, ad spend, account health and contribution by channel",
+  ],
 ];
 
 const visibilityFlow = [
@@ -346,6 +369,7 @@ const visibilityFlow = [
 
 const visibilityGroups = [
   {
+    icon: "fa-solid fa-magnifying-glass",
     title: "Research",
     items: [
       "Marketplace keyword research per channel and per language",
@@ -354,6 +378,7 @@ const visibilityGroups = [
     ],
   },
   {
+    icon: "fa-solid fa-align-left",
     title: "Listing Build",
     items: [
       "Product titles written to each marketplace’s conventions and limits",
@@ -363,6 +388,7 @@ const visibilityGroups = [
     ],
   },
   {
+    icon: "fa-solid fa-camera",
     title: "Content & Creative",
     items: [
       "Main imagery meeting each platform’s guidelines",
@@ -372,6 +398,7 @@ const visibilityGroups = [
     ],
   },
   {
+    icon: "fa-solid fa-arrow-up-right-dots",
     title: "Optimization",
     items: [
       "Search visibility tracked by keyword and product",
@@ -421,6 +448,7 @@ const paidGroups = [
 
 const expansionGroups = [
   {
+    icon: "fa-solid fa-compass-drafting",
     title: "Marketplace Selection",
     items: [
       "Channel selection by category demand rather than by marketplace size",
@@ -429,6 +457,7 @@ const expansionGroups = [
     ],
   },
   {
+    icon: "fa-solid fa-chart-simple",
     title: "Market Research",
     items: [
       "Local demand, seasonality and category behaviour per country",
@@ -437,6 +466,7 @@ const expansionGroups = [
     ],
   },
   {
+    icon: "fa-solid fa-language",
     title: "Catalog Adaptation & Localization",
     items: [
       "Listing translation and genuine localisation, not machine output",
@@ -446,6 +476,7 @@ const expansionGroups = [
     ],
   },
   {
+    icon: "fa-solid fa-tags",
     title: "Pricing & Positioning",
     items: [
       "Landed-cost pricing including duty, shipping and payment fees",
@@ -530,34 +561,42 @@ const goalRows = [
 
 const whyUs = [
   {
+    icon: "fa-solid fa-people-group",
     title: "Management + Marketing Together",
     body: "Operations and growth in one team, because seller health and listing status control how much traffic your ads can even reach.",
   },
   {
+    icon: "fa-solid fa-layer-group",
     title: "Multi-Marketplace Expertise",
     body: "Twelve marketplaces run in-house, with specialists per channel rather than generalists rotating between accounts.",
   },
   {
+    icon: "fa-solid fa-diagram-project",
     title: "Full-Funnel Approach",
     body: "Research, listing, content, search, advertising, conversion and operations treated as one chain, not seven quotes.",
   },
   {
+    icon: "fa-solid fa-chart-line",
     title: "Data-Driven Optimization",
     body: "Search terms, product-level conversion and platform data drive decisions rather than category folklore.",
   },
   {
+    icon: "fa-solid fa-wand-magic-sparkles",
     title: "Integrated Creative & Advertising",
     body: "The people making the listing assets and the people buying the placement work from the same brief.",
   },
   {
+    icon: "fa-solid fa-earth-asia",
     title: "Regional Marketplace Knowledge",
     body: "Cash-on-delivery economics, campaign calendars, bilingual listings and seller-score mechanics, per region.",
   },
   {
+    icon: "fa-solid fa-arrows-up-to-line",
     title: "Scalable Operations",
     body: "Add a channel or a market without rebuilding your team, your catalog process or your reporting.",
   },
   {
+    icon: "fa-solid fa-file-invoice",
     title: "Transparent Reporting",
     body: "Contribution after commission, fulfilment, advertising and returns — less flattering, more useful.",
   },
@@ -569,8 +608,6 @@ type CaseStudy = {
   subtitle: string;
   img: string;
   imgAlt: string;
-  imgWidth: number;
-  imgHeight: number;
   caption: string;
   challenge: string;
   services: string;
@@ -585,8 +622,6 @@ const cases: CaseStudy[] = [
     subtitle: "Amazon brand — consumer audio, US and EU",
     img: "/images/marketplace-management-marketing-cadence-audio.webp",
     imgAlt: "Headphones photographed on a white surface",
-    imgWidth: 1920,
-    imgHeight: 1280,
     caption: "Cadence Audio listing creative",
     challenge:
       "Strong ad spend on a catalog where two thirds of listings had incomplete attributes and no enhanced content, so paid traffic hit pages that could not convert it.",
@@ -607,8 +642,6 @@ const cases: CaseStudy[] = [
     subtitle: "Multi-marketplace seller — Amazon, Walmart, eBay",
     img: "/images/marketplace-management-marketing-kitchenary.webp",
     imgAlt: "Stainless steel kitchen utensils",
-    imgWidth: 1920,
-    imgHeight: 1280,
     caption: "Kitchenary catalog imagery",
     challenge:
       "Three marketplaces run by three freelancers with three price lists. Channels were undercutting each other and no one could say which was profitable.",
@@ -628,8 +661,6 @@ const cases: CaseStudy[] = [
     subtitle: "International expansion — SEA and the Gulf",
     img: "/images/marketplace-management-marketing-aurelia-studio.webp",
     imgAlt: "A studio portrait for a fashion range",
-    imgWidth: 1280,
-    imgHeight: 1920,
     caption: "Aurelia localised listings",
     challenge:
       "A US apparel brand wanting six new marketplaces at once, with English listings, home-market sizing and no landed-cost model.",
@@ -646,70 +677,12 @@ const cases: CaseStudy[] = [
   },
 ];
 
-const compareStyle: CSSProperties = {
-  marginTop: "32px",
-  background: "#fff",
-  border: "1px solid var(--line)",
-  borderRadius: "var(--radius)",
-  overflow: "hidden",
-  fontSize: "0.98rem",
-};
-
-const compareHeadStyle: CSSProperties = {
-  display: "grid",
-  gridTemplateColumns: "1fr 1fr",
-  background: "var(--bg-soft)",
-  borderBottom: "1px solid var(--line)",
-};
-
-const compareRowStyle: CSSProperties = {
-  display: "grid",
-  gridTemplateColumns: "1fr 1fr",
-  borderTop: "1px solid var(--line)",
-};
-
-const compareHStyle: CSSProperties = {
-  margin: 0,
-  padding: "14px 18px",
-  color: "var(--navy)",
-};
-
-const comparePStyle: CSSProperties = {
-  margin: 0,
-  padding: "14px 18px",
-  color: "var(--muted)",
-};
-
-const flowStyle: CSSProperties = {
-  display: "flex",
-  flexWrap: "wrap",
-  gap: "10px",
-  alignItems: "center",
-  marginTop: "28px",
-};
-
-const flowStepStyle: CSSProperties = {
-  background: "#fff",
-  border: "1px solid var(--line)",
-  borderRadius: "999px",
-  padding: "10px 18px",
-  fontWeight: 700,
-  color: "var(--navy)",
-  fontSize: "0.95rem",
-};
-
-const flowArrowStyle: CSSProperties = {
-  color: "var(--blue)",
-  fontWeight: 800,
-};
-
-function Flow({ steps }: { steps: string[] }) {
+function Flow({ steps, navy }: { steps: string[]; navy?: boolean }) {
   return (
-    <div style={flowStyle} aria-label="Process flow">
-      {steps.map((s, i) => (
-        <span key={s} style={{ display: "inline-flex", alignItems: "center", gap: "10px" }}>
-          <span style={flowStepStyle}>{s}</span>
-          {i < steps.length - 1 ? <span style={flowArrowStyle}>→</span> : null}
+    <div className={`mmm-flow${navy ? " mmm-flow-navy" : ""}`} aria-label="Process flow">
+      {steps.map((s) => (
+        <span className="mmm-flow-label" key={s}>
+          {s}
         </span>
       ))}
     </div>
@@ -720,7 +693,7 @@ export default function MarketplaceManagementMarketingPage() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="hero">
+      <section className="hero mmm-page">
         <div className="container">
           <div className="hero-grid">
             <div>
@@ -741,51 +714,67 @@ export default function MarketplaceManagementMarketingPage() {
                   <li key={b}>{b}</li>
                 ))}
               </ul>
-              <div className="btn-row">
+              <div className="btn-row mmm-hero-btns">
                 <Link className="btn" href="/contact/">
-                  Discuss your marketplace strategy
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Discuss your
+                  marketplace strategy
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing
+                  See pricing{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
-            <div className="hero-img">
-              <Image
-                src="/images/marketplace-management-marketing-hero.webp"
-                alt="Aerial view of colourful shipping containers at a busy port"
-                width={1920}
-                height={1280}
-                priority
-              />
-            </div>
-          </div>
-          <div className="stat-row">
-            {stats.map((s) => (
-              <div className="stat" key={s.label}>
-                <strong>{s.value}</strong>
-                <span>{s.label}</span>
+            <div className="mmm-hero-imgcol">
+              <div className="hero-img">
+                <Image
+                  src="/images/marketplace-management-marketing-hero.webp"
+                  alt="Aerial view of colourful shipping containers at a busy port"
+                  width={1920}
+                  height={1280}
+                  priority
+                />
               </div>
-            ))}
+              <div className="mmm-hero-stats">
+                {heroStats.map((s) => (
+                  <div className="mmm-hero-stat" key={s.label}>
+                    <span className="mmm-hero-stat-icon">
+                      <i className={s.icon} aria-hidden="true" />
+                    </span>
+                    <div>
+                      <strong>{s.value}</strong>
+                      <span>{s.label}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 2. The Problem */}
-      <section className="section" id="problem">
+      <section className="section mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-triangle-exclamation" center>The Problem</Pill>
-          <h2>The marketplace growth challenge</h2>
-          <p className="lead">
-            Selling on one marketplace is difficult. Managing growth across several is a
-            different problem entirely — twelve of them below, and most sellers we meet are
-            living with at least five. Multi marketplace management is the discipline that
-            keeps one catalog, one price logic and one set of numbers across all of them, and
-            a marketplace management agency earns its fee on exactly that.
-          </p>
-          <div className="card-grid card-grid-4">
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-triangle-exclamation" center>
+              The Problem
+            </Pill>
+            <h2>The marketplace growth challenge</h2>
+            <p className="lead">
+              Selling on one marketplace is difficult. Managing growth across several is a
+              different problem entirely — twelve of them below, and most sellers we meet are
+              living with at least five. Multi marketplace management is the discipline that
+              keeps one catalog, one price logic and one set of numbers across all of them, and
+              a marketplace management agency earns its fee on exactly that.
+            </p>
+          </div>
+          <div className="mmm-prob-grid">
             {problems.map((p) => (
-              <article className="card" key={p.title}>
+              <article className="mmm-prob-card" key={p.title}>
+                <span className="mmm-tile mmm-tile-orange mmm-tile-lg">
+                  <i className={p.icon} aria-hidden="true" />
+                </span>
                 <h3>{p.title}</h3>
                 <p>{p.body}</p>
               </article>
@@ -795,20 +784,27 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 3. What We Do */}
-      <section className="section section-soft" id="services">
+      <section className="section section-soft mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-globe" center>What We Do</Pill>
-          <h2>Our marketplace management services &amp; marketing</h2>
-          <p className="lead">
-            Eight pillars covering the whole channel. Each links through to the specialist
-            service behind it — the methodology lives there, the marketplace application lives
-            here. Together they are what online marketplace management services should cover,
-            rather than listings alone.
-          </p>
-          <div className="card-grid card-grid-4">
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-globe" center>
+              What We Do
+            </Pill>
+            <h2>Our marketplace management services &amp; marketing</h2>
+            <p className="lead">
+              Eight pillars covering the whole channel. Each links through to the specialist
+              service behind it — the methodology lives there, the marketplace application lives
+              here. Together they are what online marketplace management services should cover,
+              rather than listings alone.
+            </p>
+          </div>
+          <div className="mmm-pillar-grid">
             {pillars.map((p) => (
-              <article className="card" key={p.num}>
-                <p className="card-num">{p.num}</p>
+              <article className="mmm-pillar-card" key={p.num}>
+                <p className="mmm-pillar-num">{p.num}</p>
+                <span className="mmm-tile mmm-tile-blue">
+                  <i className={p.icon} aria-hidden="true" />
+                </span>
                 <h3>
                   {p.href ? <Link href={p.href}>{p.title}</Link> : p.title}
                 </h3>
@@ -816,7 +812,7 @@ export default function MarketplaceManagementMarketingPage() {
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "28px" }}>
+          <p className="mmm-closing">
             Running your own store as well? Our{" "}
             <Link href="/ecommerce-management/">eCommerce management</Link> and{" "}
             <Link href="/ecommerce-marketing/">eCommerce marketing</Link> services cover the
@@ -827,33 +823,37 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 4. Where We Work */}
-      <section className="section" id="marketplaces">
+      <section className="section section-soft mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>Where We Work</Pill>
-          <h2>Marketplaces we manage</h2>
-          <p className="lead">
-            Twelve marketplaces, each with a dedicated team and its own page explaining exactly
-            how we run it. Consumer marketplaces in seven regions, plus one B2B wholesale
-            marketplace with an entirely different funnel.
-          </p>
-          <div className="card-grid">
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-layer-group" center>
+              Where We Work
+            </Pill>
+            <h2>Marketplaces we manage</h2>
+            <p className="lead">
+              Twelve marketplaces, each with a dedicated team and its own page explaining exactly
+              how we run it. Consumer marketplaces in seven regions, plus one B2B wholesale
+              marketplace with an entirely different funnel.
+            </p>
+          </div>
+          <div className="mmm-mkt-grid">
             {marketplaces.map((m) => (
-              <article className="card" key={m.name}>
-                <h6 className="card-region">{m.region}</h6>
-                <div className="card-icon" aria-hidden="true">
+              <article className="mmm-mkt-card" key={m.name}>
+                <h6 className="mmm-mkt-region">{m.region}</h6>
+                <span className="mmm-tile mmm-tile-blue">
                   <i className={m.icon} aria-hidden="true" />
-                </div>
+                </span>
                 <h3>
                   <Link href={m.href}>{m.name}</Link>
                 </h3>
                 <p>{m.body}</p>
-                <p style={{ marginTop: "1rem" }}>
+                <p className="mmm-mkt-explore">
                   <Link href={m.href}>{m.explore}</Link>
                 </p>
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "28px" }}>
+          <p className="mmm-closing">
             Also selling on your own storefront? See{" "}
             <Link href="/shopify-agency/">Shopify</Link>,{" "}
             <Link href="/woocommerce-agency/">WooCommerce</Link>,{" "}
@@ -865,21 +865,31 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 5. Operations */}
-      <section className="section section-soft" id="operations">
+      <section className="section mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-compass" center>Operations</Pill>
-          <h2>Marketplace account &amp; store management</h2>
-          <p className="lead">
-            The weekly operational work that most agencies leave to you. On marketplaces,
-            seller health and listing status gate visibility directly, which makes operations
-            commercial work rather than admin.
-          </p>
-          <ul className="check-list">
-            {operationsChecklist.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-          <p>
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-compass" center>
+              Operations
+            </Pill>
+            <h2>Marketplace account &amp; store management</h2>
+            <p className="lead">
+              The weekly operational work that most agencies leave to you. On marketplaces,
+              seller health and listing status gate visibility directly, which makes operations
+              commercial work rather than admin.
+            </p>
+          </div>
+          <div className="mmm-ops-card">
+            <div className="mmm-ops-grid">
+              {operationsLists.map((list, i) => (
+                <ul className="check-list check-list-blue" key={i}>
+                  {list.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              ))}
+            </div>
+          </div>
+          <p className="mmm-closing">
             Same operating model as our{" "}
             <Link href="/ecommerce-management/">eCommerce management</Link> service, applied
             across every marketplace account you run.
@@ -888,21 +898,30 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 6. Visibility */}
-      <section className="section" id="visibility">
+      <section className="section section-soft mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-box-open" center>Visibility</Pill>
-          <h2>Marketplace listings, SEO &amp; content</h2>
-          <p className="lead">
-            These three are one workflow, not three services. Research feeds the listing, the
-            listing carries the content, the content drives search placement, and placement is
-            worth nothing if the listing does not convert.
-          </p>
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-box-open" center>
+              Visibility
+            </Pill>
+            <h2>Marketplace listings, SEO &amp; content</h2>
+            <p className="lead">
+              These three are one workflow, not three services. Research feeds the listing, the
+              listing carries the content, the content drives search placement, and placement is
+              worth nothing if the listing does not convert.
+            </p>
+          </div>
           <Flow steps={visibilityFlow} />
-          <div className="card-grid card-grid-4" style={{ marginTop: "32px" }}>
+          <div className="mmm-col-grid">
             {visibilityGroups.map((g) => (
-              <article className="card" key={g.title}>
-                <h3>{g.title}</h3>
-                <ul className="check-list">
+              <article className="mmm-col-card" key={g.title}>
+                <div className="mmm-col-head">
+                  <span className="mmm-tile mmm-tile-blue">
+                    <i className={g.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{g.title}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
                   {g.items.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
@@ -910,7 +929,7 @@ export default function MarketplaceManagementMarketingPage() {
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "28px" }}>
+          <p className="mmm-closing">
             Platform-specific implementation lives on each marketplace page. Our wider
             methodology sits on the <Link href="/ecommerce-seo/">eCommerce SEO</Link> and{" "}
             <Link href="/ecommerce-creative-content/">creative &amp; content</Link> pages.
@@ -919,21 +938,25 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 7. Paid */}
-      <section className="section section-soft" id="advertising">
+      <section className="section mmm-page mmm-navy">
         <div className="container">
-          <Pill icon="fa-solid fa-bullseye" center>Paid</Pill>
-          <h2>Marketplace advertising &amp; growth</h2>
-          <p className="lead">
-            Marketplace advertising buys placement next to purchase intent, which makes it
-            efficient and easy to overspend on at the same time. The point is not more spend
-            — it is spend that survives contribution.
-          </p>
-          <Flow steps={paidFlow} />
-          <div className="card-grid card-grid-4" style={{ marginTop: "32px" }}>
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-bullseye" center>
+              Paid
+            </Pill>
+            <h2>Marketplace advertising &amp; growth</h2>
+            <p className="lead">
+              Marketplace advertising buys placement next to purchase intent, which makes it
+              efficient and easy to overspend on at the same time. The point is not more spend
+              — it is spend that survives contribution.
+            </p>
+          </div>
+          <Flow steps={paidFlow} navy />
+          <div className="mmm-col-grid">
             {paidGroups.map((g) => (
-              <article className="card" key={g.title}>
+              <article className="mmm-col-card mmm-paid-card" key={g.title}>
                 <h3>{g.title}</h3>
-                <ul className="check-list">
+                <ul className="check-list mmm-check-navy">
                   {g.items.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
@@ -941,7 +964,7 @@ export default function MarketplaceManagementMarketingPage() {
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "28px" }}>
+          <p className="mmm-closing mmm-closing-navy">
             Our general paid media methodology — Google, Shopping, Meta and Performance Max —
             sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.
             This section is about marketplace ad systems specifically.
@@ -950,20 +973,21 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 8. Expansion */}
-      <section className="section" id="expansion">
+      <section className="section section-soft mmm-page">
         <div className="container">
-          <div className="split">
-            <div>
-              <Pill icon="fa-solid fa-map-location-dot" center>Expansion</Pill>
-              <h2>Multi-marketplace management &amp; international expansion</h2>
-              <p className="lead">
-                This is the part most marketplace agencies do not do. Adding a marketplace is
-                easy; adding one that earns its operating cost is a research, localisation and
-                logistics decision before it is a listing decision.
-              </p>
-              <h3>Marketplace coverage map</h3>
-            </div>
-            <div className="split-img">
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-map-location-dot" center>
+              Expansion
+            </Pill>
+            <h2>Multi-marketplace management &amp; international expansion</h2>
+            <p className="lead">
+              This is the part most marketplace agencies do not do. Adding a marketplace is
+              easy; adding one that earns its operating cost is a research, localisation and
+              logistics decision before it is a listing decision.
+            </p>
+          </div>
+          <div className="mmm-exp-imgcol">
+            <div className="mmm-exp-img">
               <Image
                 src="/images/marketplace-management-marketing-expansion.webp"
                 alt="A designer working with a drawing tablet and colour swatches"
@@ -971,12 +995,18 @@ export default function MarketplaceManagementMarketingPage() {
                 height={1280}
               />
             </div>
+            <h4 className="mmm-img-caption">Marketplace coverage map</h4>
           </div>
-          <div className="card-grid card-grid-4" style={{ marginTop: "32px" }}>
+          <div className="mmm-exp-grid">
             {expansionGroups.map((g) => (
-              <article className="card" key={g.title}>
-                <h3>{g.title}</h3>
-                <ul className="check-list">
+              <article className="mmm-col-card mmm-exp-card" key={g.title}>
+                <div className="mmm-col-head">
+                  <span className="mmm-tile mmm-tile-blue">
+                    <i className={g.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{g.title}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
                   {g.items.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
@@ -984,7 +1014,7 @@ export default function MarketplaceManagementMarketingPage() {
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "28px" }}>
+          <p className="mmm-closing">
             We cover North America, South Asia, Southeast Asia, the Middle East, Africa and
             cross-border global selling. Each region has its own operational reality — cash on
             delivery in one, campaign calendars in another, bilingual listings in a third —
@@ -994,24 +1024,28 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 9. How It Works */}
-      <section className="section section-soft" id="process">
+      <section className="section mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-arrow-trend-up" center>How It Works</Pill>
-          <h2>Our online marketplace management services process</h2>
-          <p className="lead">
-            Six steps, applied the same way on every marketplace we run. The audit is the part
-            that changes most by channel; everything after it follows the same discipline.
-          </p>
-          <div className="card-grid">
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-arrow-trend-up" center>
+              How It Works
+            </Pill>
+            <h2>Our online marketplace management services process</h2>
+            <p className="lead">
+              Six steps, applied the same way on every marketplace we run. The audit is the part
+              that changes most by channel; everything after it follows the same discipline.
+            </p>
+          </div>
+          <div className="mmm-steps-grid">
             {processSteps.map((s) => (
-              <article className="card" key={s.num}>
-                <p className="card-num">{s.num}</p>
+              <article className="mmm-step-card" key={s.num}>
+                <p className="mmm-step-num">{s.num}</p>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "28px" }}>
+          <p className="mmm-closing">
             The sequencing matters more than the tactics. Paying for traffic into a suppressed
             account or an incomplete catalog is the most common and most expensive mistake on
             marketplaces.
@@ -1020,23 +1054,30 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 10. Fit */}
-      <section className="section" id="goals">
+      <section className="section mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-cubes-stacked" center>Fit</Pill>
-          <h2>Marketplace solutions by business goal</h2>
-          <p className="lead">
-            Start from the outcome you need this quarter. Most sellers need two of these, not
-            nine.
-          </p>
-          <div style={compareStyle}>
-            <div style={compareHeadStyle}>
-              <h4 style={compareHStyle}>Business goal</h4>
-              <h4 style={compareHStyle}>How we help</h4>
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-cubes-stacked" center>
+              Fit
+            </Pill>
+            <h2>Marketplace solutions by business goal</h2>
+            <p className="lead">
+              Start from the outcome you need this quarter. Most sellers need two of these, not
+              nine.
+            </p>
+          </div>
+          <div className="mmm-compare">
+            <div className="mmm-compare-head">
+              <h4>Business goal</h4>
+              <h4>How we help</h4>
             </div>
-            {goalRows.map((row) => (
-              <div key={row.goal} style={compareRowStyle}>
-                <h4 style={compareHStyle}>{row.goal}</h4>
-                <p style={comparePStyle}>{row.help}</p>
+            {goalRows.map((row, i) => (
+              <div
+                key={row.goal}
+                className={`mmm-compare-row${i % 2 === 1 ? " mmm-compare-row-alt" : ""}`}
+              >
+                <h4>{row.goal}</h4>
+                <p>{row.help}</p>
               </div>
             ))}
           </div>
@@ -1044,18 +1085,27 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 11. Why Us */}
-      <section className="section section-soft" id="why-us">
+      <section className="section section-soft mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-award">Why Us</Pill>
-          <h2>Why choose our marketplace management agency</h2>
-          <p className="lead">
-            One partner for marketplace management, marketing and expansion. Eight reasons you
-            can check rather than take on trust.
-          </p>
-          <div className="card-grid card-grid-4">
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-award" center>
+              Why Us
+            </Pill>
+            <h2>Why choose our marketplace management agency</h2>
+            <p className="lead">
+              One partner for marketplace management, marketing and expansion. Eight reasons you
+              can check rather than take on trust.
+            </p>
+          </div>
+          <div className="mmm-why-grid">
             {whyUs.map((w) => (
-              <article className="card" key={w.title}>
-                <h3>{w.title}</h3>
+              <article className="mmm-why-card" key={w.title}>
+                <div className="mmm-col-head">
+                  <span className="mmm-tile mmm-tile-blue">
+                    <i className={w.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{w.title}</h3>
+                </div>
                 <p>{w.body}</p>
               </article>
             ))}
@@ -1064,81 +1114,82 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 12. Proof */}
-      <section className="section" id="results">
+      <section className="section mmm-page">
         <div className="container">
-          <Pill icon="fa-solid fa-chart-line" center>Proof</Pill>
-          <h2>Marketplace results &amp; case studies</h2>
-          <p className="lead">
-            Three sellers in three different marketplace situations — a single-channel brand,
-            a multi-marketplace seller and an international expansion. Full write-ups on the
-            case studies page.
-          </p>
-          <div className="card-grid">
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-chart-line" center>
+              Proof
+            </Pill>
+            <h2>Marketplace results &amp; case studies</h2>
+            <p className="lead">
+              Three sellers in three different marketplace situations — a single-channel brand,
+              a multi-marketplace seller and an international expansion. Full write-ups on the
+              case studies page.
+            </p>
+          </div>
+          <div className="mmm-case-grid">
             {cases.map((c) => (
-              <article className="case-card" key={c.name}>
+              <article className="mmm-case-card" key={c.name}>
+                <h3>
+                  {c.href ? <Link href={c.href}>{c.name}</Link> : c.name}
+                </h3>
+                <p className="mmm-case-sub">{c.subtitle}</p>
                 <Image
+                  className="mmm-case-img"
                   src={c.img}
                   alt={c.imgAlt}
-                  width={c.imgWidth}
-                  height={c.imgHeight}
+                  width={1920}
+                  height={1280}
                 />
-                <div className="case-body">
-                  <p className="case-cat">{c.subtitle}</p>
-                  <h3>
-                    {c.href ? <Link href={c.href}>{c.name}</Link> : c.name}
-                  </h3>
-                  <p style={{ color: "var(--muted)", fontSize: "0.95rem" }}>{c.caption}</p>
-                  <p>
-                    <strong style={{ color: "var(--navy)" }}>Challenge — </strong>
-                    {c.challenge}
-                  </p>
-                  <p>
-                    <strong style={{ color: "var(--navy)" }}>Services — </strong>
-                    {c.services}
-                  </p>
-                  <p>
-                    <strong style={{ color: "var(--navy)" }}>Strategy — </strong>
-                    {c.strategy}
-                  </p>
-                  <p>
-                    <strong style={{ color: "var(--navy)" }}>Result — </strong>
-                    {c.result}
-                  </p>
-                  <div className="case-metrics">
-                    {c.metrics.map((m) => (
-                      <div key={m.label}>
-                        <strong>{m.value}</strong>
-                        <span>{m.label}</span>
-                      </div>
-                    ))}
-                  </div>
+                <h4 className="mmm-case-caption">{c.caption}</h4>
+                <h4 className="mmm-case-label">CHALLENGE</h4>
+                <p>{c.challenge}</p>
+                <h4 className="mmm-case-label">SERVICES</h4>
+                <p>{c.services}</p>
+                <h4 className="mmm-case-label">STRATEGY</h4>
+                <p>{c.strategy}</p>
+                <h4 className="mmm-case-label">RESULT</h4>
+                <p>{c.result}</p>
+                <div className="mmm-case-metrics">
+                  {c.metrics.map((m) => (
+                    <div className="mmm-metric" key={m.label}>
+                      <strong>{m.value}</strong>
+                      <span>{m.label}</span>
+                    </div>
+                  ))}
                 </div>
               </article>
             ))}
           </div>
-          <div className="btn-row" style={{ marginTop: "32px" }}>
-            <Link className="btn" href="/case-studies/">
-              Read the full case studies
+          <div className="mmm-case-btns">
+            <Link className="btn btn-white" href="/case-studies/">
+              Read the full case studies{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
-            <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio
+            <Link className="btn btn-white" href="/portfolio/">
+              See the portfolio{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
       </section>
 
       {/* 13. FAQs */}
-      <section className="section section-soft">
-        <div className="container center">
-          <Pill icon="fa-solid fa-circle-question" center>FAQs</Pill>
-          <h2>Marketplace FAQs</h2>
-          <p className="lead" style={{ margin: "0 auto" }}>
-            Eight questions that come up in most marketplace conversations, including the ones
-            worth asking any marketplace marketing agency before you sign. More on{" "}
-            <Link href="/faqs/">our full FAQ page</Link>.
-          </p>
-          <FaqAccordion faqs={faqs} />
-          <p style={{ marginTop: "28px" }}>
+      <section className="section mmm-page">
+        <div className="container">
+          <div className="mmm-head">
+            <Pill icon="fa-solid fa-circle-question" center>
+              FAQs
+            </Pill>
+            <h2>Marketplace FAQs</h2>
+            <p className="lead">
+              Eight questions that come up in most marketplace conversations, including the ones
+              worth asking any marketplace marketing agency before you sign. More on{" "}
+              <Link href="/faqs/">our full FAQ page</Link>.
+            </p>
+          </div>
+          <FaqAccordion faqs={faqs} rotateIcon />
+          <p className="mmm-faq-guide">
             Prefer to read before you talk to anyone? Our{" "}
             <Link href="/guides/marketplace-selling/">
               Marketplace Selling &amp; Growth Guide
@@ -1149,7 +1200,7 @@ export default function MarketplaceManagementMarketingPage() {
       </section>
 
       {/* 14. Final CTA */}
-      <section className="section section-blue final-cta">
+      <section className="section mmm-page final-cta-blue mmm-cta">
         <div className="container">
           <h2>Ready to grow across the world’s leading marketplaces?</h2>
           <p className="lead">
@@ -1157,16 +1208,18 @@ export default function MarketplaceManagementMarketingPage() {
             visibility, advertising and real contribution per channel, then tell you which
             channel to fix first and which one to add next — whether or not you hire us.
           </p>
-          <div className="btn-row">
+          <div className="btn-row mmm-cta-btns">
             <Link className="btn btn-light" href="/contact/">
-              Discuss your marketplace strategy
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Discuss your
+              marketplace strategy
             </Link>
             <Link
               className="btn"
               href="/platforms/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              Explore marketplaces
+              Explore marketplaces{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
