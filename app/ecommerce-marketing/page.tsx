@@ -17,12 +17,17 @@ export const metadata: Metadata = {
     title: "eCommerce Marketing Agency Services | Dazzle Commerce",
     description:
       "Full-funnel eCommerce marketing: SEO, paid advertising, Google Shopping, paid social, email and retention, and CRO run as one plan measured on blended CAC.",
+    modifiedTime: "2026-09-03T12:03:16-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Marketing Agency Services | Dazzle Commerce",
     description:
       "Full-funnel eCommerce marketing: SEO, paid advertising, Google Shopping, paid social, email and retention, and CRO run as one plan measured on blended CAC.",
+  },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
   },
 };
 
@@ -81,36 +86,42 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { value: "6.7x", label: "Median blended ROAS" },
-  { value: "+142%", label: "Average revenue growth" },
-  { value: "-31%", label: "Average CAC reduction" },
-  { value: "$48M+", label: "GMV managed" },
+  { value: "6.7x", label: "Median blended ROAS", icon: "fa-solid fa-chart-line" },
+  { value: "+142%", label: "Average revenue growth", icon: "fa-solid fa-arrow-trend-up" },
+  { value: "-31%", label: "Average CAC reduction", icon: "fa-solid fa-hand-holding-dollar" },
+  { value: "$48M+", label: "GMV managed", icon: "fa-solid fa-sack-dollar" },
 ];
 
 const problems = [
   {
     title: "Every channel claims the same order",
     body: "Google reports it, Meta reports it, Klaviyo reports it. Add the dashboards together and you are doing three times your actual revenue — so nobody can say what to fund next month.",
+    icon: "fa-solid fa-scale-unbalanced",
   },
   {
     title: "Rising acquisition costs, flat conversion",
     body: "CPCs go up every year. If the site converts the same, growth costs more each quarter until the maths stops working. Most brands respond by buying more traffic.",
+    icon: "fa-solid fa-arrow-trend-up",
   },
   {
     title: "Channels run in isolation",
     body: "The SEO plan targets keywords the paid team already owns cheaply. The email programme does not know what people browsed. Each channel is optimised, the system is not.",
+    icon: "fa-solid fa-puzzle-piece",
   },
   {
     title: "All acquisition, no retention",
     body: "Budget goes to finding new customers in a category where the second and third order is where the margin lives. LTV never gets high enough to justify the CAC.",
+    icon: "fa-solid fa-rotate-left",
   },
   {
     title: "Tracking that quietly broke",
     body: "iOS changes, consent mode, a theme update that dropped a tag. Decisions get made on numbers nobody has validated in eighteen months.",
+    icon: "fa-solid fa-eye-slash",
   },
   {
     title: "Optimised for ROAS, not profit",
     body: "Campaigns tuned to a platform metric that ignores margin, shipping and returns. The best-performing campaign is often the one selling your worst-margin product.",
+    icon: "fa-solid fa-gauge-simple-high",
   },
 ];
 
@@ -118,41 +129,49 @@ const services = [
   {
     title: "eCommerce SEO",
     body: "Category, collection and product pages built around real search demand, plus the technical work that lets them rank.",
+    icon: "fa-solid fa-magnifying-glass-chart",
     link: { href: "/ecommerce-seo/", label: "Explore eCommerce SEO" },
   },
   {
     title: "Paid Advertising",
     body: "Google, Meta, Microsoft and Amazon managed against contribution margin, with campaign structures that scale without losing efficiency.",
+    icon: "fa-solid fa-bullseye",
     link: { href: "/ecommerce-ppc/", label: "Explore PPC & paid ads" },
   },
   {
     title: "Google Shopping",
     body: "Feed quality, product segmentation, Performance Max governance and bidding built around SKU-level profitability.",
+    icon: "fa-solid fa-cart-shopping",
     link: { href: "/ecommerce-ppc/", label: "See Shopping management" },
   },
   {
     title: "Social Media Advertising",
     body: "Meta, TikTok and Pinterest run as a creative testing system rather than a set of boosted posts. Creative volume is the lever, not bid tweaks.",
+    icon: "fa-solid fa-hashtag",
     link: null,
   },
   {
     title: "Email & Retention Marketing",
     body: "Lifecycle flows built on replenishment timing and browse behaviour, plus SMS and loyalty where the category supports it.",
+    icon: "fa-solid fa-envelope-open-text",
     link: null,
   },
   {
     title: "Content Marketing",
     body: "Buying guides, comparison content and category copy that earn non-brand traffic and give paid campaigns somewhere useful to land.",
+    icon: "fa-solid fa-pen-nib",
     link: null,
   },
   {
     title: "Conversion Optimization",
     body: "Structured testing on the pages that carry the revenue, so the traffic you already pay for converts harder.",
+    icon: "fa-solid fa-flask",
     link: { href: "/conversion-rate-optimization/", label: "Explore CRO" },
   },
   {
     title: "Remarketing & Customer Acquisition",
     body: "Dynamic remarketing, win-back and lapsed-subscriber audiences priced separately from cold prospecting, because they behave nothing alike.",
+    icon: "fa-solid fa-arrows-rotate",
     link: null,
   },
 ];
@@ -202,10 +221,26 @@ const cycleItems = [
 ];
 
 const channels = [
-  { title: "Search", items: ["Google", "Google Shopping", "Bing"] },
-  { title: "Social", items: ["Meta", "Instagram", "TikTok", "Pinterest"] },
-  { title: "Retention", items: ["Email", "SMS", "Remarketing"] },
-  { title: "Organic", items: ["SEO", "Content", "Organic social"] },
+  {
+    title: "Search",
+    icon: "fa-solid fa-magnifying-glass",
+    items: ["Google", "Google Shopping", "Bing"],
+  },
+  {
+    title: "Social",
+    icon: "fa-solid fa-share-nodes",
+    items: ["Meta", "Instagram", "TikTok", "Pinterest"],
+  },
+  {
+    title: "Retention",
+    icon: "fa-solid fa-rotate",
+    items: ["Email", "SMS", "Remarketing"],
+  },
+  {
+    title: "Organic",
+    icon: "fa-solid fa-seedling",
+    items: ["SEO", "Content", "Organic social"],
+  },
 ];
 
 const goals = [
@@ -213,36 +248,43 @@ const goals = [
     title: "Increase Sales",
     mix: "Paid acquisition + CRO + Shopping",
     body: "Widen qualified demand while lifting the rate at which it converts, so added spend does not just add cost.",
+    icon: "fa-solid fa-sack-dollar",
   },
   {
     title: "Generate More Traffic",
     mix: "SEO + Content + Paid Search",
     body: "Build non-brand organic visibility for the compounding half, and buy search demand for the immediate half.",
+    icon: "fa-solid fa-users",
   },
   {
     title: "Lower CAC",
     mix: "Campaign optimization + audience strategy",
     body: "Cut wasted spend, separate warm from cold audiences, and stop paying prospecting prices for people who already know you.",
+    icon: "fa-solid fa-arrow-down-wide-short",
   },
   {
     title: "Increase ROAS",
     mix: "Shopping + PPC + CRO",
     body: "Restructure around SKU profitability and fix the landing experience, rather than bidding harder on the same pages.",
+    icon: "fa-solid fa-chart-line",
   },
   {
     title: "Increase Repeat Purchases",
     mix: "Email + Retention",
     body: "Lifecycle flows timed to actual replenishment behaviour, plus subscription and loyalty mechanics where the category supports them.",
+    icon: "fa-solid fa-repeat",
   },
   {
     title: "Launch a New Product",
     mix: "Product campaigns + content + paid media",
     body: "Coordinated launch across search, social and email with content that answers the questions a new product always generates.",
+    icon: "fa-solid fa-rocket",
   },
   {
     title: "Scale an Existing Store",
     mix: "Multi-channel acquisition + optimization",
     body: "Add channels and markets only where unit economics already hold, with reporting that shows contribution per channel.",
+    icon: "fa-solid fa-arrow-up-right-dots",
   },
 ];
 
@@ -250,34 +292,42 @@ const whyChoose = [
   {
     title: "eCommerce-Focused Expertise",
     body: "We only work with online retailers. No lead-gen accounts, no B2B SaaS funnels — which means feed quality, margin structure and marketplace dynamics are things we deal with daily rather than occasionally.",
+    icon: "fa-solid fa-store",
   },
   {
     title: "Full-Funnel Marketing",
     body: "Acquisition, conversion and retention planned together. Most agencies own the first third and hand you the rest, which is where the economics are actually decided.",
+    icon: "fa-solid fa-filter",
   },
   {
     title: "Data-Driven Decisions",
     body: "Every channel decision traces to search demand, a test result or contribution margin. Where the data is thin, we say so and price finding out.",
+    icon: "fa-solid fa-database",
   },
   {
     title: "Integrated Channels",
     body: "Search, paid, social, email and CRO briefed off one strategy. The SEO plan knows what paid already owns cheaply; the email programme knows what people browsed.",
+    icon: "fa-solid fa-diagram-project",
   },
   {
     title: "Continuous Optimization",
     body: "A prioritised backlog that runs monthly rather than a campaign that launches and drifts. Compounding gains beat quarterly relaunches.",
+    icon: "fa-solid fa-rotate",
   },
   {
     title: "Transparent Reporting",
     body: "One reconciled report instead of five platform dashboards. It leads with blended performance and names what did not work.",
+    icon: "fa-solid fa-file-invoice",
   },
   {
     title: "Revenue-Focused Strategy",
     body: "We optimise to contribution margin, not platform-reported ROAS. That occasionally means turning off a campaign the dashboard loves.",
+    icon: "fa-solid fa-coins",
   },
   {
     title: "Scalable Marketing Systems",
     body: "Documented campaign structures, naming conventions and creative processes. When budget doubles the system holds, and it comes with you if you ever bring it in-house.",
+    icon: "fa-solid fa-layer-group",
   },
 ];
 
@@ -336,7 +386,7 @@ export default function EcommerceMarketingPage() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="hero">
+      <section className="hero emk-page">
         <div className="container">
           <div className="hero-grid">
             <div>
@@ -353,49 +403,63 @@ export default function EcommerceMarketingPage() {
                 <li>Measured on blended CAC and contribution, not platform-reported ROAS</li>
                 <li>Named specialists per channel, one strategist who owns the outcome</li>
               </ul>
-              <div className="btn-row">
+              <div className="btn-row emk-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  Book a free growth audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a free
+                  growth audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing
+                  See pricing{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
-            <div className="hero-img">
-              <Image
-                src="/images/ecommerce-marketing-hero.webp"
-                alt="Marketing team reviewing strategy at a whiteboard"
-                width={1920}
-                height={1280}
-                priority
-              />
-            </div>
-          </div>
-          <div className="stat-row">
-            {heroStats.map((s) => (
-              <div className="stat" key={s.label}>
-                <strong>{s.value}</strong>
-                <span>{s.label}</span>
+            <div className="emk-hero-imgcol">
+              <div className="hero-img">
+                <Image
+                  src="/images/ecommerce-marketing-hero.webp"
+                  alt="Marketing team reviewing strategy at a whiteboard"
+                  width={1920}
+                  height={1280}
+                  priority
+                />
               </div>
-            ))}
+              <div className="emk-hero-stats">
+                {heroStats.map((s) => (
+                  <div className="emk-hero-stat" key={s.label}>
+                    <span className="emk-hero-stat-icon">
+                      <i className={s.icon} aria-hidden="true" />
+                    </span>
+                    <div>
+                      <strong>{s.value}</strong>
+                      <span>{s.label}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 2. The Problem */}
-      <section className="section" id="problem">
+      <section className="section emk-page">
         <div className="container">
-          <Pill icon="fa-solid fa-triangle-exclamation" center>The Problem</Pill>
+          <Pill icon="fa-solid fa-triangle-exclamation" center>
+            The Problem
+          </Pill>
           <h2>The eCommerce marketing challenge</h2>
           <p className="lead">
             Most stores do not have a channel problem. They have a system problem — six
             channels each optimised for their own metric, with nobody accountable for the
             number that pays the bills.
           </p>
-          <div className="card-grid">
+          <div className="emk-grid">
             {problems.map((p) => (
-              <article className="card" key={p.title}>
+              <article className="emk-card emk-iconbox-card" key={p.title}>
+                <span className="emk-icon-tile emk-tile-orange">
+                  <i className={p.icon} aria-hidden="true" />
+                </span>
                 <h3>{p.title}</h3>
                 <p>{p.body}</p>
               </article>
@@ -405,28 +469,35 @@ export default function EcommerceMarketingPage() {
       </section>
 
       {/* 3. Our eCommerce marketing services */}
-      <section className="section section-soft" id="services">
+      <section className="section section-soft emk-page">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>What We Do</Pill>
+          <Pill icon="fa-solid fa-layer-group" center>
+            What We Do
+          </Pill>
           <h2>Our eCommerce marketing services</h2>
           <p className="lead">
             Eight disciplines, one plan. Four of them have dedicated pages if you already
             know which one you are shopping for — and you can buy the eCommerce marketing
             services you need rather than the whole retainer.
           </p>
-          <div className="card-grid card-grid-4">
+          <div className="emk-svc-grid">
             {services.map((s) => (
-              <article className="card" key={s.title}>
-                <h3>{s.title}</h3>
-                <p>
-                  {s.body}
-                  {s.link ? (
-                    <>
-                      {" "}
-                      <Link href={s.link.href}>{s.link.label}</Link>
-                    </>
-                  ) : null}
-                </p>
+              <article className="emk-card emk-svc-card" key={s.title}>
+                <div className="emk-svc-head">
+                  <span className="emk-icon-tile emk-tile-blue emk-icon-tile-sm">
+                    <i className={s.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{s.title}</h3>
+                </div>
+                <p className="emk-svc-body">{s.body}</p>
+                {s.link ? (
+                  <div className="btn-row">
+                    <Link className="btn btn-white" href={s.link.href}>
+                      {s.link.label}{" "}
+                      <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                    </Link>
+                  </div>
+                ) : null}
               </article>
             ))}
           </div>
@@ -434,46 +505,69 @@ export default function EcommerceMarketingPage() {
       </section>
 
       {/* 4. Process */}
-      <section className="section" id="process">
+      <section className="section emk-page">
         <div className="container">
-          <Pill icon="fa-solid fa-diagram-project" center>The Process</Pill>
+          <Pill icon="fa-solid fa-diagram-project" center>
+            The Process
+          </Pill>
           <h2>Our eCommerce digital marketing agency strategy</h2>
           <p className="lead">
             Research → Strategy → Launch → Measure → Optimize → Scale. The last three
             repeat every month; the first three get revisited every quarter.
           </p>
-          <div className="card-grid">
+          <div className="emk-process-grid">
             {processSteps.map((s) => (
-              <article className="card" key={s.num}>
-                <p className="card-num">{s.num}</p>
+              <article className="emk-card emk-step-card" key={s.num}>
+                <span className="emk-step-num">{s.num}</span>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
             ))}
           </div>
-          <h3 style={{ marginTop: "2rem" }}>What runs inside every cycle</h3>
-          <ul className="check-list">
-            {cycleItems.map((c) => (
-              <li key={c}>{c}</li>
-            ))}
-          </ul>
+          <article className="emk-card emk-cycle-block">
+            <div className="emk-cycle-head">
+              <span className="emk-icon-tile emk-tile-blue emk-icon-tile-sm">
+                <i className="fa-solid fa-list-check" aria-hidden="true" />
+              </span>
+              <h3>What runs inside every cycle</h3>
+            </div>
+            <div className="emk-cycle-grid">
+              <ul className="check-list check-list-blue">
+                {cycleItems.slice(0, 4).map((c) => (
+                  <li key={c}>{c}</li>
+                ))}
+              </ul>
+              <ul className="check-list check-list-blue">
+                {cycleItems.slice(4).map((c) => (
+                  <li key={c}>{c}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
         </div>
       </section>
 
       {/* 5. Channels */}
-      <section className="section section-soft" id="channels">
+      <section className="section section-soft emk-page">
         <div className="container">
-          <Pill icon="fa-solid fa-compass" center>Channels</Pill>
+          <Pill icon="fa-solid fa-compass" center>
+            Channels
+          </Pill>
           <h2>Channels we manage as your eCommerce advertising agency</h2>
           <p className="lead">
             Four groups, planned together. Which ones you actually need depends on category,
             margin and stage — most brands are best served by two or three run properly.
           </p>
-          <div className="card-grid card-grid-4">
+          <div className="emk-chan-grid">
             {channels.map((c) => (
-              <article className="card" key={c.title}>
-                <h3>{c.title}</h3>
-                <ul className="check-list">
+              <article className="emk-card emk-chan-card" key={c.title}>
+                <div className="emk-chan-head">
+                  <span className="emk-icon-tile emk-tile-blue emk-icon-tile-sm">
+                    <i className={c.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{c.title}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
                   {c.items.map((i) => (
                     <li key={i}>{i}</li>
                   ))}
@@ -485,20 +579,33 @@ export default function EcommerceMarketingPage() {
       </section>
 
       {/* 6. By Goal */}
-      <section className="section" id="by-goal">
+      <section className="section emk-page">
         <div className="container">
-          <Pill icon="fa-solid fa-bullseye" center>By Goal</Pill>
+          <Pill icon="fa-solid fa-bullseye" center>
+            By Goal
+          </Pill>
           <h2>eCommerce marketing by business goal</h2>
           <p className="lead">
             Tell us the outcome you are actually being measured on and we will tell you
             which mix earns it. These are the seven we hear most.
           </p>
-          <div className="card-grid">
+          <div className="emk-goal-list">
             {goals.map((g) => (
-              <article className="card" key={g.title}>
-                <h3>{g.title}</h3>
-                <h4>{g.mix}</h4>
-                <p>{g.body}</p>
+              <article className="emk-card emk-goal-card" key={g.title}>
+                <div className="emk-goal-row">
+                  <div className="emk-goal-side">
+                    <div className="emk-goal-head">
+                      <span className="emk-icon-tile emk-tile-blue emk-icon-tile-sm">
+                        <i className={g.icon} aria-hidden="true" />
+                      </span>
+                      <h3>{g.title}</h3>
+                    </div>
+                  </div>
+                  <div className="emk-goal-body">
+                    <h4 className="emk-goal-mix">{g.mix}</h4>
+                    <p>{g.body}</p>
+                  </div>
+                </div>
               </article>
             ))}
           </div>
@@ -506,18 +613,23 @@ export default function EcommerceMarketingPage() {
       </section>
 
       {/* 7. Why Us */}
-      <section className="section section-soft" id="why-us">
+      <section className="section section-soft emk-page">
         <div className="container">
-          <Pill icon="fa-solid fa-award">Why Us</Pill>
+          <Pill icon="fa-solid fa-award" center>
+            Why Us
+          </Pill>
           <h2>Why choose our eCommerce marketing agency</h2>
           <p className="lead">
             Eight things clients tell us actually mattered once budget was moving, and the
             questions worth putting to any eCommerce advertising agency you shortlist
             against us.
           </p>
-          <div className="card-grid card-grid-4">
+          <div className="emk-why-grid">
             {whyChoose.map((w) => (
-              <article className="card" key={w.title}>
+              <article className="emk-card emk-iconbox-card" key={w.title}>
+                <span className="emk-icon-tile emk-tile-blue">
+                  <i className={w.icon} aria-hidden="true" />
+                </span>
                 <h3>{w.title}</h3>
                 <p>{w.body}</p>
               </article>
@@ -527,53 +639,63 @@ export default function EcommerceMarketingPage() {
       </section>
 
       {/* 8. Marketing results */}
-      <section className="section" id="results">
+      <section className="section emk-page">
         <div className="container">
-          <Pill icon="fa-solid fa-chart-line" center>Proof</Pill>
+          <Pill icon="fa-solid fa-chart-line" center>
+            Proof
+          </Pill>
           <h2>Marketing results</h2>
           <p className="lead">
             Three engagements, each measured against the twelve months before we started.
             Client → challenge → strategy → result.
           </p>
-          <div className="card-grid">
+          <div className="emk-proof-grid">
             {cases.map((c) => (
-              <article className="case-card" key={c.name}>
-                <Image src={c.img} alt={c.imgAlt} width={1200} height={800} />
-                <div className="case-body">
-                  <p className="case-cat">Client</p>
-                  <h3>
-                    <Link href={c.href}>{c.name}</Link>
-                  </h3>
-                  <p>{c.cat}</p>
-                  <p className="case-cat">Challenge</p>
-                  <p style={{ color: "var(--muted)" }}>{c.challenge}</p>
-                  <p className="case-cat">Marketing strategy</p>
-                  <p>{c.strategy}</p>
-                  <p className="case-cat">Result</p>
-                  <div className="case-metrics">
-                    {c.metrics.map((m) => (
-                      <div key={m.label}>
-                        <strong>{m.value}</strong>
-                        <span>{m.label}</span>
-                      </div>
-                    ))}
-                  </div>
-                  <Link className="read-more" href={c.href}>
-                    Read case study
+              <article className="emk-card emk-case-card" key={c.name}>
+                <Image
+                  className="emk-case-img"
+                  src={c.img}
+                  alt={c.imgAlt}
+                  width={1920}
+                  height={1280}
+                />
+                <h6 className="emk-case-label">CLIENT</h6>
+                <h3>
+                  <Link href={c.href}>{c.name}</Link>
+                </h3>
+                <p className="emk-case-sector">{c.cat}</p>
+                <h6 className="emk-case-label">CHALLENGE</h6>
+                <p className="emk-case-challenge">{c.challenge}</p>
+                <h6 className="emk-case-label">MARKETING STRATEGY</h6>
+                <p className="emk-case-strategy">{c.strategy}</p>
+                <h6 className="emk-case-label">RESULT</h6>
+                <div className="emk-case-metrics">
+                  {c.metrics.map((m) => (
+                    <div className="emk-case-metric" key={m.label}>
+                      <strong>{m.value}</strong>
+                      <span>{m.label}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="btn-row">
+                  <Link className="btn btn-white" href="/case-studies/">
+                    Read case study{" "}
+                    <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                   </Link>
                 </div>
               </article>
             ))}
           </div>
-          <div className="btn-row" style={{ marginTop: "2rem" }}>
+          <div className="btn-row emk-proof-links">
             <Link className="btn" href="/case-studies/">
-              See all case studies
+              See all case studies{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
-            <Link className="btn btn-outline" href="/portfolio/">
+            <Link className="btn btn-white" href="/portfolio/">
               Browse the portfolio
             </Link>
           </div>
-          <p style={{ color: "var(--muted)", fontSize: "0.95rem", marginTop: "24px" }}>
+          <p className="emk-proof-disclaimer">
             Results vary considerably by category, margin structure and starting position.
             We will give you an honest range for your situation on the call.
           </p>
@@ -581,16 +703,18 @@ export default function EcommerceMarketingPage() {
       </section>
 
       {/* 9. FAQs */}
-      <section className="section section-soft">
-        <div className="container center">
-          <Pill icon="fa-solid fa-circle-question" center>FAQs</Pill>
+      <section className="section section-soft emk-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-circle-question" center>
+            FAQs
+          </Pill>
           <h2>eCommerce marketing FAQs</h2>
           <p className="lead">
             Eight questions that come up before most engagements. More on{" "}
             <Link href="/faqs/">our full FAQ page</Link>.
           </p>
-          <FaqAccordion faqs={faqs} />
-          <p style={{ marginTop: "2rem" }}>
+          <FaqAccordion faqs={faqs} rotateIcon />
+          <p className="emk-faq-guide">
             Prefer to read before you talk to anyone?{" "}
             <Link href="/guides/ecommerce-marketing/">
               The Complete Guide to eCommerce Marketing
@@ -602,7 +726,7 @@ export default function EcommerceMarketingPage() {
       </section>
 
       {/* 10. Final CTA */}
-      <section className="section section-blue final-cta">
+      <section className="section final-cta final-cta-blue emk-page emk-cta">
         <div className="container">
           <h2>Find out which two channels are worth your budget</h2>
           <p className="lead">
@@ -610,16 +734,18 @@ export default function EcommerceMarketingPage() {
             visibility and your conversion path, and tell you where the fastest return is
             — including the channels we would turn off.
           </p>
-          <div className="btn-row">
+          <div className="btn-row emk-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              Book a free growth audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a free
+              growth audit
             </Link>
             <Link
               className="btn"
               href="/pricing/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              See pricing and packages
+              See pricing and packages{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
