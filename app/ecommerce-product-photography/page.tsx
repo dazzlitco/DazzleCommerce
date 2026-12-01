@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import PlatformLogo, { type PlatformLogoKey } from "@/components/PlatformLogo";
 
 export const metadata: Metadata = {
   title: "eCommerce Product Photography Services | Dazzle Commerce",
@@ -17,12 +18,17 @@ export const metadata: Metadata = {
     title: "eCommerce Product Photography Services | Dazzle Commerce",
     description:
       "Product photography for online retailers, shot to each channel specs, tested against conversion rate and priced per SKU. See scope, process and pricing.",
+    modifiedTime: "2026-10-06T07:17:12-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Product Photography Services | Dazzle Commerce",
     description:
       "Product photography for online retailers, shot to each channel specs, tested against conversion rate and priced per SKU. See scope, process and pricing.",
+  },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
   },
 };
 
@@ -76,43 +82,49 @@ const faqs: Faq[] = [
   },
 ];
 
+const heroStats = [
+  { value: "+41%", label: "Best PDP conversion lift", icon: "fa-solid fa-store" },
+  { value: "-27%", label: "Return rate cut with fit imagery", icon: "fa-solid fa-sack-dollar" },
+  { value: "12", label: "Image types produced in-house", icon: "fa-solid fa-chart-line" },
+  { value: "5–7 days", label: "Brief to final files", icon: "fa-solid fa-handshake" },
+];
+
 const heroChecks = [
   "One team across store management, SEO, paid media, CRO and operations",
   "Named strategist and specialists — the same people every month",
   "Month-to-month after the first 90 days, no long lock-in",
 ];
 
-const heroStats = [
-  { value: "+41%", label: "Best PDP conversion lift" },
-  { value: "-27%", label: "Return rate cut with fit imagery" },
-  { value: "12", label: "Image types produced in-house" },
-  { value: "5–7 days", label: "Brief to final files" },
-];
-
 const problems = [
   {
     title: "One set of images, five channels",
     body: "A square marketplace hero and a vertical crop for paid social are different shots, not the same shot resized.",
+    icon: "fa-solid fa-people-group",
   },
   {
     title: "Specs rejected at upload",
     body: "Pixel floors, background rules, frame fill and overlay policy differ per channel, and failed items sit unlisted for weeks.",
+    icon: "fa-solid fa-list-check",
   },
   {
     title: "Nothing answers the buying question",
     body: "Scale, fit, material and what is in the box are why people leave a product page, and most galleries never show them.",
+    icon: "fa-solid fa-fire",
   },
   {
     title: "Returns the imagery caused",
     body: "If a photograph oversells the colour or the size, the order comes back and the margin goes with it.",
+    icon: "fa-solid fa-chart-pie",
   },
   {
     title: "Shoots that cannot keep up",
     body: "A catalogue adding sixty SKUs a quarter cannot be served by one studio day every spring.",
+    icon: "fa-solid fa-user-slash",
   },
   {
     title: "Nobody tests the gallery",
     body: "Image order, first frame and image count all move conversion, and almost nobody measures which version won.",
+    icon: "fa-solid fa-arrows-split-up-and-left",
   },
 ];
 
@@ -120,6 +132,7 @@ const scope = [
   {
     title: "Hero & Catalogue Frames",
     body: "White-background hero shots with consistent angles and crops, built to each marketplace’s pixel and frame-fill rules.",
+    icon: "fa-solid fa-store",
     list: [
       "Store updates",
       "Product management",
@@ -131,21 +144,25 @@ const scope = [
   {
     title: "Lifestyle & In-Context Sets",
     body: "The product in use, in the setting the buyer pictures, shot for paid social and the middle of the PDP gallery.",
+    icon: "fa-solid fa-boxes-stacked",
     list: ["Product listings", "Descriptions", "Images", "Attributes", "Pricing information"],
   },
   {
     title: "Detail, Macro & Material",
     body: "Texture, stitching, finish and construction — the frames that answer a quality objection before support has to.",
+    icon: "fa-solid fa-bullhorn",
     list: ["SEO", "PPC", "Promotions", "Email", "Retargeting"],
   },
   {
     title: "Scale, Fit & Sizing Imagery",
     body: "Measurement overlays, on-model fit and side-by-side comparison frames. This is the set that reduces returns.",
+    icon: "fa-solid fa-flask",
     list: ["Product pages", "Landing pages", "Checkout", "UX", "A/B testing"],
   },
   {
     title: "360 Spins & Short-Form Video",
     body: "360 product photography, turntable sequences and the six-to-fifteen-second cuts paid channels actually consume.",
+    icon: "fa-solid fa-gears",
     list: [
       "Order workflows",
       "Inventory coordination",
@@ -156,6 +173,7 @@ const scope = [
   {
     title: "Infographics & A+ Modules",
     body: "Feature callouts, comparison tables and enhanced-content modules for Amazon and Walmart listings.",
+    icon: "fa-solid fa-chart-line",
     list: [
       "KPI tracking",
       "Performance reporting",
@@ -165,30 +183,39 @@ const scope = [
   },
 ];
 
-const channels = [
+// Live logo assignments, mismatches included (verified by DOM nesting):
+// Walmart card shows the WooCommerce logo, Google Shopping shows Walmart,
+// Meta & TikTok shows eBay. Cloned exactly as live.
+const channels: { title: string; body: string; logo: PlatformLogoKey }[] = [
   {
     title: "Shopify & Shopify Plus",
     body: "Gallery order, zoom-safe resolution, variant imagery and theme crop ratios",
+    logo: "shopify",
   },
   {
     title: "Amazon product photography",
     body: "Pure-white hero, 85% frame fill, the 1600px zoom threshold and A+ modules",
+    logo: "amazon",
   },
   {
     title: "Walmart",
     body: "Listing-quality scoring, 2000px minimum and rich media modules",
+    logo: "woocommerce",
   },
   {
     title: "Google Shopping",
     body: "Feed image policy, no promotional overlays, background and framing rules",
+    logo: "walmart",
   },
   {
     title: "Meta & TikTok",
     body: "Vertical crops, safe zones and first-frame discipline for paid social",
+    logo: "ebay",
   },
   {
     title: "Etsy & eBay",
     body: "Square-first galleries, handmade context shots and thumbnail legibility",
+    logo: "etsy",
   },
 ];
 
@@ -230,6 +257,8 @@ const tiers = [
     name: "Small Catalogue",
     size: "Up to 50 SKUs",
     badge: null as string | null,
+    featured: false,
+    icon: "fa-solid fa-seedling",
     body: "One focused shoot: hero frames, a lifestyle set and detail shots per SKU, with per-channel exports. Suits a launch or a brand refresh.",
     list: [
       "Catalog and collection structure rebuilt for search demand",
@@ -244,6 +273,8 @@ const tiers = [
     name: "Growing Catalogue",
     size: "50–500 SKUs",
     badge: "MOST COMMON",
+    featured: true,
+    icon: "fa-solid fa-chart-line",
     body: "A quarterly production cycle against a standing shot list, so new arrivals are photographed on a schedule instead of in a panic.",
     list: [
       "Full six-discipline management with a named strategist",
@@ -258,6 +289,8 @@ const tiers = [
     name: "Large / Multi-Channel",
     size: "500+ SKUs",
     badge: null as string | null,
+    featured: false,
+    icon: "fa-solid fa-sitemap",
     body: "A continuous pipeline with per-channel export automation, seasonal lifestyle refreshes and a tested gallery template for each category.",
     list: [
       "Dedicated pod: strategist, specialists and a delivery lead",
@@ -274,26 +307,32 @@ const whyChoose = [
   {
     title: "Shot to Channel Specs",
     body: "Every export meets its destination’s rules on delivery, so nothing fails at upload.",
+    icon: "fa-solid fa-people-group",
   },
   {
     title: "Tested, Not Presented",
     body: "Gallery variants go live and get measured. The winning version is documented either way.",
+    icon: "fa-solid fa-database",
   },
   {
     title: "Built for Catalogue Scale",
     body: "Naming, versioning and exports are pipeline work here, not a per-shoot favour.",
+    icon: "fa-solid fa-rotate",
   },
   {
     title: "Answers the Buying Question",
     body: "Scale, fit, material and contents are briefed in deliberately, because they are why people hesitate.",
+    icon: "fa-solid fa-file-invoice",
   },
   {
     title: "One Team With the Marketers",
     body: "The people who shoot it also run the ads and the product page, so the brief starts from what has to convert.",
+    icon: "fa-solid fa-layer-group",
   },
   {
     title: "Files You Own Outright",
     body: "Full-resolution masters and every channel export, delivered with usage rights assigned to you.",
+    icon: "fa-solid fa-screwdriver-wrench",
   },
 ];
 
@@ -301,8 +340,6 @@ const proof = [
   {
     image: "/images/case-nutriblend.webp",
     alt: "Dazzle Commerce SEO team working through category page structure",
-    width: 1920,
-    height: 1280,
     client: "Cadence Audio",
     meta: "Consumer Audio · Amazon + Shopify",
     challenge:
@@ -317,8 +354,6 @@ const proof = [
   {
     image: "/images/case-vac-vacuums.webp",
     alt: "Dazzle Commerce marketplace team reviewing Amazon account performance",
-    width: 1920,
-    height: 1280,
     client: "Aurelia Studio",
     meta: "Apparel · Shopify",
     challenge:
@@ -333,8 +368,6 @@ const proof = [
   {
     image: "/images/case-kitchenary.webp",
     alt: "Dazzle Commerce paid media specialists reviewing campaign performance",
-    width: 1920,
-    height: 1280,
     client: "Nutriblend",
     meta: "Health & Supplements · Shopify Plus",
     challenge:
@@ -352,7 +385,7 @@ export default function EcommerceProductPhotographyPage() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="hero" id="management-hero">
+      <section className="hero epp-page">
         <div className="container">
           <div className="hero-grid">
             <div>
@@ -368,82 +401,108 @@ export default function EcommerceProductPhotographyPage() {
                   <li key={c}>{c}</li>
                 ))}
               </ul>
-              <div className="btn-row">
+              <div className="btn-row epp-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  Book a free growth audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a free
+                  growth audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing
+                  See pricing{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
-            <div className="hero-img">
-              <Image
-                src="/images/ecommerce-management-hero.webp"
-                alt="Warehouse aisle stacked with boxes and pallets"
-                width={1920}
-                height={1280}
-                priority
-              />
-            </div>
-          </div>
-          <div className="stat-row">
-            {heroStats.map((s) => (
-              <div className="stat" key={s.label}>
-                <strong>{s.value}</strong>
-                <span>{s.label}</span>
+            <div className="epp-hero-imgcol">
+              <div className="hero-img">
+                <Image
+                  src="/images/ecommerce-management-hero.webp"
+                  alt="Warehouse aisle stacked with boxes and pallets"
+                  width={1920}
+                  height={1280}
+                  priority
+                />
               </div>
-            ))}
+              <div className="epp-hero-stats">
+                {heroStats.map((s) => (
+                  <div className="epp-hero-stat" key={s.label}>
+                    <span className="epp-hero-stat-icon">
+                      <i className={s.icon} aria-hidden="true" />
+                    </span>
+                    <div>
+                      <strong>{s.value}</strong>
+                      <span>{s.label}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 2. The Problem */}
-      <section className="section">
+      <section className="section epp-page">
         <div className="container">
-          <Pill icon="fa-solid fa-triangle-exclamation" center>The Problem</Pill>
+          <Pill icon="fa-solid fa-triangle-exclamation" center>
+            The Problem
+          </Pill>
           <h2>The product imagery problem</h2>
           <p className="lead">
             Most catalogues do not fail on photographic quality. They fail because the images
             were produced once, for one channel, by someone who was never told what the listing
             had to do.
           </p>
-          <div className="card-grid">
+          <div className="epp-grid">
             {problems.map((p) => (
-              <article className="card" key={p.title}>
+              <article className="epp-card epp-iconbox-card" key={p.title}>
+                <span className="epp-icon-tile epp-tile-orange">
+                  <i className={p.icon} aria-hidden="true" />
+                </span>
                 <h3>{p.title}</h3>
                 <p>{p.body}</p>
               </article>
             ))}
           </div>
-          <div className="card-grid" style={{ marginTop: "20px" }}>
-            <article className="card">
-              <h3>What a working image set looks like</h3>
-              <p>
-                One shoot, one naming convention, one delivery pipeline, and every channel
-                export generated from the same masters — so adding a marketplace is an export,
-                not a reshoot.
-              </p>
-            </article>
+          <div className="epp-card epp-prob-close">
+            <div className="epp-prob-close-row">
+              <span className="epp-icon-tile epp-tile-blue epp-icon-tile-sm">
+                <i className="fa-solid fa-lightbulb" aria-hidden="true" />
+              </span>
+              <div className="epp-prob-close-text">
+                <h3>What a working image set looks like</h3>
+                <p>
+                  One shoot, one naming convention, one delivery pipeline, and every channel
+                  export generated from the same masters — so adding a marketplace is an
+                  export, not a reshoot.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 3. Scope of Work */}
-      <section className="section section-soft">
+      <section className="section section-soft epp-page">
         <div className="container">
-          <Pill icon="fa-solid fa-list-check" center>Scope of Work</Pill>
+          <Pill icon="fa-solid fa-list-check" center>
+            Scope of Work
+          </Pill>
           <h2>eCommerce product photography: what we shoot</h2>
           <p className="lead">
             Six production lines, one brief. Most catalogues need three of them, and we scope
             product photography services from a gallery audit rather than from a package list.
           </p>
-          <div className="card-grid">
+          <div className="epp-scope-grid">
             {scope.map((s) => (
-              <article className="card" key={s.title}>
-                <h3>{s.title}</h3>
-                <p>{s.body}</p>
-                <ul className="check-list">
+              <article className="epp-card epp-scope-card" key={s.title}>
+                <div className="epp-scope-head">
+                  <span className="epp-icon-tile epp-tile-blue epp-icon-tile-sm">
+                    <i className={s.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{s.title}</h3>
+                </div>
+                <p className="epp-scope-body">{s.body}</p>
+                <ul className="check-list check-list-blue">
                   {s.list.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
@@ -455,49 +514,57 @@ export default function EcommerceProductPhotographyPage() {
       </section>
 
       {/* 4. Channel specs */}
-      <section className="section" id="platforms">
+      <section className="section epp-page">
         <div className="container">
-          <Pill icon="fa-solid fa-screwdriver-wrench" center>Platforms</Pill>
+          <Pill icon="fa-solid fa-screwdriver-wrench" center>
+            Platforms
+          </Pill>
           <h2>Channel specs we shoot to</h2>
           <p className="lead">
             Every channel enforces different image rules, and the cheapest moment to satisfy
             all of them is at the shoot. Amazon product photography and a Shopify PDP gallery
             are not the same deliverable.
           </p>
-          <div className="card-grid">
+          <div className="epp-plat-grid">
             {channels.map((c) => (
-              <article className="card" key={c.title}>
+              <article className="epp-card epp-plat-card" key={c.title}>
+                <span className="epp-plat-logo">
+                  <PlatformLogo brand={c.logo} size={54} />
+                </span>
                 <h3>{c.title}</h3>
                 <p>{c.body}</p>
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "24px" }}>
+          <p className="epp-plat-close">
             Imagery is one part of the wider{" "}
-            <Link href="/ecommerce-creative-content/">creative &amp; content</Link> practice,
-            and it feeds <Link href="/ecommerce-ppc/">paid advertising</Link>,{" "}
+            <Link href="/ecommerce-creative-content/">creative &amp; content</Link>{" "}
+            practice, and it feeds{" "}
+            <Link href="/ecommerce-ppc/">paid advertising</Link>{" "}, {" "}
             <Link href="/conversion-rate-optimization/">conversion optimization</Link> and{" "}
-            <Link href="/marketplace-management-marketing/">marketplace management</Link>.
-            Selling somewhere we have not listed — noon, Daraz, Shopee or a B2B catalogue? The
-            specs differ again and we hold the current ones.{" "}
-            <Link href="/contact/">Ask us.</Link>
+            <Link href="/marketplace-management-marketing/">marketplace management</Link>{" "}
+            . Selling somewhere we have not listed — noon, Daraz, Shopee or a B2B catalogue?
+            The specs differ again and we hold the current ones.{" "}
+            <Link href="/contact/">Ask us</Link> .
           </p>
         </div>
       </section>
 
       {/* 5. The Process */}
-      <section className="section section-soft">
+      <section className="section section-soft epp-page">
         <div className="container">
-          <Pill icon="fa-solid fa-diagram-project" center>The Process</Pill>
+          <Pill icon="fa-solid fa-diagram-project" center>
+            The Process
+          </Pill>
           <h2>How our product photography services run</h2>
           <p className="lead">
             Six stages. Stage one is a gallery audit rather than a studio booking, because the
             brief is usually the problem.
           </p>
-          <div className="card-grid">
+          <div className="epp-process-grid">
             {processSteps.map((s) => (
-              <article className="card" key={s.num}>
-                <p className="card-num">{s.num}</p>
+              <article className="epp-card epp-step-card" key={s.num}>
+                <span className="epp-step-num">{s.num}</span>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </article>
@@ -507,59 +574,79 @@ export default function EcommerceProductPhotographyPage() {
       </section>
 
       {/* 6. Pricing */}
-      <section className="section">
+      <section className="section epp-page">
         <div className="container">
-          <Pill icon="fa-solid fa-layer-group" center>By Stage</Pill>
+          <Pill icon="fa-solid fa-layer-group" center>
+            By Stage
+          </Pill>
           <h2>How product photography pricing works</h2>
           <p className="lead">
             Product photography pricing is driven by SKU count and by how many frames each SKU
             needs, not by studio days. Three catalogue shapes cover almost everyone, and we
             quote from your SKU list.
           </p>
-          <div className="card-grid">
+          <div className="epp-tier-grid">
             {tiers.map((t) => (
-              <article className="card" key={t.name}>
-                {t.badge ? <h6 className="label-plain">{t.badge}</h6> : null}
-                <h3>{t.name}</h3>
-                <p>
-                  <strong>{t.size}</strong>
-                </p>
-                <p>{t.body}</p>
+              <article
+                className={`epp-card epp-tier-card${t.featured ? " epp-tier-featured" : ""}`}
+                key={t.name}
+              >
+                {t.badge ? (
+                  <div className="epp-tier-badge">
+                    <h6>{t.badge}</h6>
+                  </div>
+                ) : null}
+                <div className="epp-tier-head">
+                  <span className="epp-icon-tile epp-tile-blue epp-icon-tile-sm">
+                    <i className={t.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{t.name}</h3>
+                </div>
+                <h6 className="epp-tier-size">{t.size}</h6>
+                <p className="epp-tier-intro">{t.body}</p>
                 <ul className="check-list">
                   {t.list.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
-                <p style={{ marginTop: "1rem" }}>
-                  <strong style={{ fontSize: "1.25rem", color: "var(--navy)" }}>
-                    {t.price}
-                  </strong>
-                </p>
-                <p style={{ marginTop: "1rem" }}>
-                  <Link href="/contact/">Talk about this tier</Link>
-                </p>
+                <h4 className="epp-tier-price">{t.price}</h4>
+                <div className="btn-row">
+                  <Link
+                    className={t.featured ? "btn" : "btn btn-white"}
+                    href="/contact/"
+                  >
+                    Talk about this tier{" "}
+                    <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  </Link>
+                </div>
               </article>
             ))}
           </div>
-          <p style={{ marginTop: "24px" }}>
-            Not sure which shape fits? <Link href="/pricing/">See how our pricing works</Link>
-            , or <Link href="/book-a-strategy-call/">book a call</Link> and we will quote
+          <p className="epp-tier-close">
+            Not sure which shape fits?{" "}
+            <Link href="/pricing/">See how our pricing works</Link> , or{" "}
+            <Link href="/book-a-strategy-call/">book a call</Link> and we will quote
             against your SKU list and frame counts.
           </p>
         </div>
       </section>
 
       {/* 7. Why Us */}
-      <section className="section section-soft">
+      <section className="section section-soft epp-page">
         <div className="container">
-          <Pill icon="fa-solid fa-award">Why Us</Pill>
+          <Pill icon="fa-solid fa-award" center>
+            Why Us
+          </Pill>
           <h2>Why choose our product photography</h2>
           <p className="lead">
             Six things that separate production built for a catalogue from a studio booking.
           </p>
-          <div className="card-grid">
+          <div className="epp-why-grid">
             {whyChoose.map((w) => (
-              <article className="card" key={w.title}>
+              <article className="epp-card epp-iconbox-card" key={w.title}>
+                <span className="epp-icon-tile epp-tile-blue">
+                  <i className={w.icon} aria-hidden="true" />
+                </span>
                 <h3>{w.title}</h3>
                 <p>{w.body}</p>
               </article>
@@ -569,52 +656,61 @@ export default function EcommerceProductPhotographyPage() {
       </section>
 
       {/* 8. Proof */}
-      <section className="section">
+      <section className="section epp-page">
         <div className="container">
-          <Pill icon="fa-solid fa-chart-line" center>Proof</Pill>
+          <Pill icon="fa-solid fa-chart-line" center>
+            Proof
+          </Pill>
           <h2>Imagery work and what it moved</h2>
           <p className="lead">
             Three engagements where the imagery was the variable being changed. Headline
             figures are measured against the twelve months before we started.
           </p>
-          <div className="card-grid">
+          <div className="epp-proof-grid">
             {proof.map((c) => (
-              <article className="card" key={c.client}>
-                <div className="hero-img" style={{ marginBottom: "16px" }}>
-                  <Image src={c.image} alt={c.alt} width={c.width} height={c.height} />
-                </div>
-                <h6 className="label-plain">Client</h6>
+              <article className="epp-card epp-case-card" key={c.client}>
+                <Image
+                  className="epp-case-img"
+                  src={c.image}
+                  alt={c.alt}
+                  width={1920}
+                  height={1280}
+                />
+                <h6 className="epp-case-label">CLIENT</h6>
                 <h3>{c.client}</h3>
-                <p>{c.meta}</p>
-                <p className="case-cat">Challenge</p>
-                <p>{c.challenge}</p>
-                <p className="case-cat">What we did</p>
-                <p>{c.did}</p>
-                <p className="case-cat">Result</p>
-                {c.results.map((r) => (
-                  <p key={r.label}>
-                    <strong style={{ fontSize: "1.25rem", color: "var(--navy)" }}>
-                      {r.value}
-                    </strong>
-                    <br />
-                    {r.label}
-                  </p>
-                ))}
-                <p style={{ marginTop: "1rem" }}>
-                  <Link href="/case-studies/">Read case study</Link>
-                </p>
+                <p className="epp-case-sector">{c.meta}</p>
+                <h6 className="epp-case-label">CHALLENGE</h6>
+                <p className="epp-case-challenge">{c.challenge}</p>
+                <h6 className="epp-case-label">WHAT WE DID</h6>
+                <p className="epp-case-strategy">{c.did}</p>
+                <h6 className="epp-case-label">RESULT</h6>
+                <div className="epp-case-metrics">
+                  {c.results.map((r) => (
+                    <div className="epp-case-metric" key={r.label}>
+                      <strong>{r.value}</strong>
+                      <span>{r.label}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="btn-row">
+                  <Link className="btn btn-white" href="/case-studies/">
+                    Read case study{" "}
+                    <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  </Link>
+                </div>
               </article>
             ))}
           </div>
-          <div className="btn-row" style={{ marginTop: "24px" }}>
+          <div className="btn-row epp-proof-links">
             <Link className="btn" href="/case-studies/">
-              See all case studies
+              See all case studies{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
-            <Link className="btn btn-outline" href="/portfolio/">
+            <Link className="btn btn-white" href="/portfolio/">
               Browse the portfolio
             </Link>
           </div>
-          <p style={{ marginTop: "24px" }}>
+          <p className="epp-proof-disclaimer">
             Conversion and return-rate figures above are the same engagements reported on our{" "}
             <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page,
             measured on the pages the imagery changed. Results vary considerably by category,
@@ -624,20 +720,22 @@ export default function EcommerceProductPhotographyPage() {
       </section>
 
       {/* 9. FAQs */}
-      <section className="section section-soft">
-        <div className="container center">
-          <Pill icon="fa-solid fa-circle-question" center>FAQs</Pill>
+      <section className="section section-soft epp-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-circle-question" center>
+            FAQs
+          </Pill>
           <h2>Product photography FAQs</h2>
           <p className="lead">
             Eight questions that come up before most photography engagements. More on{" "}
-            <Link href="/faqs/">our full FAQ page</Link>.
+            <Link href="/faqs/">our full FAQ page</Link> .
           </p>
-          <FaqAccordion faqs={faqs} />
+          <FaqAccordion faqs={faqs} rotateIcon />
         </div>
       </section>
 
       {/* 10. Final CTA */}
-      <section className="section section-blue final-cta">
+      <section className="section final-cta final-cta-blue epp-page epp-cta">
         <div className="container">
           <h2>Find out what your current gallery is costing you</h2>
           <p className="lead">
@@ -645,16 +743,18 @@ export default function EcommerceProductPhotographyPage() {
             each channel’s specs and against the questions buyers actually ask, then come back
             with a shot list and a quote.
           </p>
-          <div className="btn-row">
+          <div className="btn-row epp-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              Book a free growth audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a free
+              growth audit
             </Link>
             <Link
               className="btn"
               href="/pricing/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              See pricing and packages
+              See pricing and packages{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
