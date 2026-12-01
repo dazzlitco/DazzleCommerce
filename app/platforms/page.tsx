@@ -1,0 +1,807 @@
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+import { Pill } from "@/components/Pill";
+
+export const metadata: Metadata = {
+  title: "eCommerce Platforms & Marketplaces We Support",
+  description:
+    "The 21 store platforms and marketplaces we manage: Shopify, WooCommerce, Wix, Squarespace, Amazon, Walmart, eBay, Etsy, TikTok Shop, Alibaba and more.",
+  alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
+  openGraph: {
+    type: "article",
+    locale: "en_US",
+    url: "https://dazzlecommerce.com/platforms/",
+    siteName: "Dazzle Commerce",
+    title: "eCommerce Platforms & Marketplaces We Support",
+    description:
+      "The 21 store platforms and marketplaces we manage: Shopify, WooCommerce, Wix, Squarespace, Amazon, Walmart, eBay, Etsy, TikTok Shop, Alibaba and more.",
+    modifiedTime: "2026-09-03T12:06:39-05:00",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "eCommerce Platforms & Marketplaces We Support",
+    description:
+      "The 21 store platforms and marketplaces we manage: Shopify, WooCommerce, Wix, Squarespace, Amazon, Walmart, eBay, Etsy, TikTok Shop, Alibaba and more.",
+  },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+  },
+};
+
+const faqs: Faq[] = [
+  {
+    q: "How many channels should we actually be on?",
+    a: "Fewer than most brands assume. Each channel carries real fixed cost — catalog work, content, advertising management, operational monitoring — and a channel run badly does not just underperform, it damages your ratings and your pricing across the others. We normally recommend getting one channel genuinely working, then adding the second, rather than launching four and staffing none of them properly.",
+  },
+  {
+    q: "Should we sell on marketplaces or just our own store?",
+    a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
+  },
+  {
+    q: "Do you work on all sixteen platforms for one client?",
+    a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
+  },
+  {
+    q: "Can you help us decide which platform to launch on next?",
+    a: "Yes — that is what a channel audit is for. We look at your category, margin structure, catalog, fulfilment capability and target markets, then tell you which channel fits and roughly what it will take to make it work. You keep the document whether or not you hire us.",
+  },
+  {
+    q: "How do you stop channels competing on price?",
+    a: "By setting pricing from a contribution model per channel rather than matching a competitor screenshot on each one separately. Commission, fulfilment, advertising and promotion costs differ substantially between your own store and each marketplace, so identical prices rarely mean identical margin. We set the positioning deliberately and monitor it, rather than letting each channel drift.",
+  },
+  {
+    q: "Do you handle the operational side or only marketing?",
+    a: (
+      <>
+        Both. On marketplaces especially, the split is artificial — seller ratings, dispatch
+        performance and listing health directly control how much visibility your products get,
+        so operations is commercial work. Our{" "}
+        <Link href="/ecommerce-management/">management</Link> and{" "}
+        <Link href="/ecommerce-marketing/">marketing</Link> services run together on the same
+        accounts.
+      </>
+    ),
+  },
+  {
+    q: "What if our platform is not on this list?",
+    a: "Tell us anyway. The disciplines transfer — catalog quality, search visibility, advertising structure, operational health and contribution modelling apply everywhere. If it is a platform we do not already run, we will say so honestly rather than learn it on your budget.",
+  },
+  {
+    q: "Who owns the accounts and the work?",
+    a: "You do, always. We work under our own user permissions inside your accounts. If the relationship ends, we remove our access and everything — listings, creative, campaigns, documentation — stays with you.",
+  },
+];
+
+const heroStats = [
+  { icon: "fa-solid fa-diagram-project", value: "21", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "6", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "11", label: "Marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "4", label: "B2B marketplaces" },
+];
+
+const trustBadges = [
+  "One catalog strategy, one forecast and one set of numbers across every channel",
+  "Platform specialists rather than generalists rotating between accounts",
+  "You own every account, always — we work under our own permissions inside yours",
+];
+
+type PlatformCard = {
+  icon: string;
+  name: string;
+  href: string;
+  body: string;
+  explore: string;
+};
+
+const storePlatforms: PlatformCard[] = [
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Shopify",
+    href: "/shopify-agency/",
+    body: "Store management, marketing, SEO, PPC, CRO, email and retention, theme and app development, and performance creative for Shopify and Shopify Plus.",
+    explore: "Shopify agency services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "WooCommerce",
+    href: "/woocommerce-agency/",
+    body: "WooCommerce store management, WordPress-side performance and maintenance, marketing, SEO, paid media, CRO and custom development.",
+    explore: "WooCommerce agency services →",
+  },
+  {
+    icon: "fa-solid fa-palette",
+    name: "Wix",
+    href: "/wix-agency/",
+    body: "Wix and Wix Studio store management, marketing, SEO, paid media, CRO, retention and Velo development.",
+    explore: "Wix agency services →",
+  },
+  {
+    icon: "fa-solid fa-square",
+    name: "Squarespace",
+    href: "/squarespace-agency/",
+    body: "Squarespace Commerce management, marketing, SEO, CRO, retention and Fluid Engine or custom development.",
+    explore: "Squarespace agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "BigCommerce",
+    href: "/bigcommerce-agency/",
+    body: "BigCommerce store management, multi-storefront and headless work, catalog operations, marketing, SEO, paid media and CRO.",
+    explore: "BigCommerce agency services →",
+  },
+  {
+    icon: "fa-solid fa-layer-group",
+    name: "Adobe Commerce (Magento)",
+    href: "/adobe-commerce-agency/",
+    body: "Adobe Commerce and Magento Open Source management, B2B features, complex catalogs, performance work, marketing and development.",
+    explore: "Adobe Commerce services →",
+  },
+];
+
+const globalMarketplaces: PlatformCard[] = [
+  {
+    icon: "fa-solid fa-box",
+    name: "Amazon",
+    href: "/amazon-agency/",
+    body: "Account and catalog management, Amazon SEO, Sponsored Products, Brands and Display, A+ content, Brand Store and account health.",
+    explore: "Amazon services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Walmart Marketplace",
+    href: "/walmart-marketplace-management/",
+    body: "Seller Center operations, listing quality, Walmart Connect advertising, Pro Seller and seller performance management.",
+    explore: "Walmart services →",
+  },
+  {
+    icon: "fa-solid fa-gavel",
+    name: "eBay",
+    href: "/ebay-store-management/",
+    body: "Listing management at scale, item specifics, Promoted Listings, pricing strategy and seller performance.",
+    explore: "eBay services →",
+  },
+  {
+    icon: "fa-solid fa-palette",
+    name: "Etsy",
+    href: "/etsy-shop-management/",
+    body: "Etsy SEO, listing creative, shop branding, Etsy Ads and the review and shop-quality signals that drive placement.",
+    explore: "Etsy services →",
+  },
+  {
+    icon: "fa-solid fa-video",
+    name: "TikTok Shop",
+    href: "/tiktok-shop-agency/",
+    body: "Creator and affiliate marketing, shoppable content, LIVE commerce, product listings and TikTok Shop advertising.",
+    explore: "TikTok Shop services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "AliExpress",
+    href: "/aliexpress-seller-management/",
+    body: "Cross-border growth — market localisation, landed-cost pricing, international catalog strategy, ads and promotions.",
+    explore: "AliExpress services →",
+  },
+];
+
+const regionalMarketplaces: PlatformCard[] = [
+  {
+    icon: "fa-solid fa-store",
+    name: "Daraz",
+    href: "/daraz-seller-management/",
+    body: "South Asia — Pakistan, Sri Lanka, Bangladesh, Nepal and Myanmar. Store operations, campaigns, listings and sponsored advertising.",
+    explore: "Daraz services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Shopee",
+    href: "/shopee-seller-management/",
+    body: "Southeast Asia. Shop operations, campaigns and vouchers, Shopee Ads, Shopee Live and listing optimization.",
+    explore: "Shopee services →",
+  },
+  {
+    icon: "fa-solid fa-cart-flatbed",
+    name: "Lazada",
+    href: "/lazada-seller-management/",
+    body: "Southeast Asia. Seller Center operations, Sponsored Solutions, campaigns and vouchers, LazLive and catalog quality.",
+    explore: "Lazada services →",
+  },
+  {
+    icon: "fa-solid fa-sun",
+    name: "noon",
+    href: "/noon-seller-management/",
+    body: "Saudi Arabia, the UAE and Egypt. Seller Lab operations, bilingual listings, Sponsored Products and regional campaign planning.",
+    explore: "noon services →",
+  },
+  {
+    icon: "fa-solid fa-earth-africa",
+    name: "Jumia",
+    href: "/jumia-seller-management/",
+    body: "Africa — Nigeria, Kenya, Egypt, Morocco and West Africa. Seller Score, catalog, advertising, campaigns and delivery economics.",
+    explore: "Jumia services →",
+  },
+];
+
+const b2bMarketplaces: PlatformCard[] = [
+  {
+    icon: "fa-solid fa-industry",
+    name: "Alibaba.com",
+    href: "/alibaba-b2b-agency/",
+    body: "Supplier profile and storefront management, wholesale catalog optimization, Alibaba search visibility, keyword advertising, RFQ and inquiry handling, and international buyer strategy for manufacturers and wholesalers.",
+    explore: "Alibaba.com B2B services →",
+  },
+  {
+    icon: "fa-solid fa-warehouse",
+    name: "1688",
+    href: "/1688-b2b-agency/",
+    body: "The domestic Chinese wholesale marketplace. Supplier storefront, tiered pricing, Wangxiaobao advertising and Wangwang inquiry handling.",
+    explore: "1688 B2B services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "Made-in-China.com",
+    href: "/made-in-china-b2b-agency/",
+    body: "Export manufacturers. Showroom and Audited Supplier management, catalog depth, RFQ handling and international buyer acquisition.",
+    explore: "Made-in-China.com B2B services →",
+  },
+  {
+    icon: "fa-solid fa-boxes-packing",
+    name: "DHgate",
+    href: "/dhgate-b2b-agency/",
+    body: "Small-lot wholesale and cross-border dropshipping. Lot and tier pricing, sponsored ads, disputes and fulfilment strategy.",
+    explore: "DHgate B2B services →",
+  },
+];
+
+type WorkGroup = { icon: string; title: string; items: string[] };
+
+const workGroups: WorkGroup[] = [
+  {
+    icon: "fa-solid fa-gears",
+    title: "Management & Operations",
+    items: [
+      "Day-to-day account and store operations",
+      "Catalog, pricing and promotion management",
+      "Account health and performance monitoring",
+    ],
+  },
+  {
+    icon: "fa-solid fa-magnifying-glass-chart",
+    title: "Search & Visibility",
+    items: [
+      "Platform-specific keyword research",
+      "Listing, attribute and content optimization",
+      "Organic ranking and competitor tracking",
+    ],
+  },
+  {
+    icon: "fa-solid fa-rectangle-ad",
+    title: "Advertising & Paid Growth",
+    items: [
+      "Campaign structure by product and margin band",
+      "Bid, budget and search-term management",
+      "Measured on contribution, not on ROAS alone",
+    ],
+  },
+  {
+    icon: "fa-solid fa-camera",
+    title: "Content & Creative",
+    items: [
+      "Product imagery and specification graphics",
+      "Enhanced and campaign content",
+      "Storefront and brand presentation",
+    ],
+  },
+];
+
+const flowSteps = [
+  "Channel strategy",
+  "Catalog plan",
+  "Pricing & margin",
+  "Stock allocation",
+  "Channel execution",
+  "One P&L",
+];
+
+const detailGroups: WorkGroup[] = [
+  {
+    icon: "fa-solid fa-diagram-project",
+    title: "Channel Strategy",
+    items: [
+      "Which channels earn their place, and which are a distraction at your size",
+      "Role of each channel — acquisition, volume, margin or market entry",
+      "Sequencing, so you add a channel when the last one is actually working",
+    ],
+  },
+  {
+    icon: "fa-solid fa-boxes-stacked",
+    title: "One Catalog Plan",
+    items: [
+      "Master catalog with per-channel variants rather than four separate catalogs",
+      "SKU selection by channel — not everything belongs everywhere",
+      "Content and imagery produced once and adapted, not rebuilt per platform",
+    ],
+  },
+  {
+    icon: "fa-solid fa-scale-balanced",
+    title: "Pricing & Margin",
+    items: [
+      "Price positioning that does not have your channels undercutting each other",
+      "Commission, fulfilment and advertising cost modelled per channel",
+      "Contribution compared like for like across own store and marketplaces",
+    ],
+  },
+  {
+    icon: "fa-solid fa-chart-column",
+    title: "One Set of Numbers",
+    items: [
+      "Channel-level contribution rather than four platform dashboards",
+      "Stock allocation decisions made against forecast, not against panic",
+      "Reporting your finance team can reconcile without a spreadsheet rebuild",
+    ],
+  },
+];
+
+const fitRows: { goal: string; fit: string }[] = [
+  {
+    goal: "Launch your first online store",
+    fit: "Shopify for speed and simplicity, WooCommerce if you already run WordPress.",
+  },
+  {
+    goal: "Own a complex or B2B catalog",
+    fit: "Adobe Commerce (Magento) or BigCommerce, depending on team and budget.",
+  },
+  {
+    goal: "Reach the largest consumer audience",
+    fit: "Amazon first, then Walmart in the US and eBay for breadth and secondhand demand.",
+  },
+  {
+    goal: "Sell handmade, vintage or design-led",
+    fit: "Etsy, with the shop branding and creative work that platform actually rewards.",
+  },
+  {
+    goal: "Sell through creators and short video",
+    fit: "TikTok Shop, run as a creator and affiliate channel rather than a listing channel.",
+  },
+  {
+    goal: "Enter South or Southeast Asia",
+    fit: "Daraz for South Asia; Shopee and Lazada across Southeast Asia.",
+  },
+  {
+    goal: "Enter the Gulf or Africa",
+    fit: "noon for KSA, the UAE and Egypt; Jumia across Nigeria, Kenya and West Africa.",
+  },
+  {
+    goal: "Sell wholesale to businesses",
+    fit: "Alibaba.com, run as a lead and RFQ pipeline rather than a storefront.",
+  },
+];
+
+const whyUs = [
+  {
+    icon: "fa-solid fa-store",
+    title: "Platform Specialists, Not Generalists",
+    body: "The person running your Shopee campaigns is not the person learning Shopee this quarter.",
+  },
+  {
+    icon: "fa-solid fa-diagram-project",
+    title: "One Strategy Across Channels",
+    body: "Catalog, pricing and stock planned together so your channels stop competing with each other.",
+  },
+  {
+    icon: "fa-solid fa-gears",
+    title: "Management and Marketing Together",
+    body: "Operations and growth under one team, because on most platforms the two are the same job.",
+  },
+  {
+    icon: "fa-solid fa-calculator",
+    title: "We Model Contribution",
+    body: "Commission, fulfilment, advertising, returns and promotion cost priced in before we call something profitable.",
+  },
+  {
+    icon: "fa-solid fa-chart-line",
+    title: "Data-Driven Optimization",
+    body: "Search terms, product-level conversion and platform data drive decisions rather than category folklore.",
+  },
+  {
+    icon: "fa-solid fa-arrows-up-to-line",
+    title: "Scalable Support",
+    body: "Add a channel or a market without rebuilding your team or your reporting.",
+  },
+  {
+    icon: "fa-solid fa-file-invoice",
+    title: "Transparent Reporting",
+    body: "One set of numbers per channel, reconcilable against your accounts — not four platform dashboards.",
+  },
+  {
+    icon: "fa-solid fa-key",
+    title: "You Own Every Account",
+    body: "We work under our own permissions inside your accounts. If we part ways, everything stays with you.",
+  },
+];
+
+function PlatformCards({ cards }: { cards: PlatformCard[] }) {
+  return (
+    <>
+      {cards.map((c) => (
+        <article className="plt-card" key={c.name}>
+          <div className="plt-card-head">
+            <span className="plt-tile plt-tile-blue">
+              <i className={c.icon} aria-hidden="true" />
+            </span>
+            <h3>
+              <Link href={c.href}>{c.name}</Link>
+            </h3>
+          </div>
+          <p>{c.body}</p>
+          <p className="plt-explore">
+            <Link href={c.href}>{c.explore}</Link>
+          </p>
+        </article>
+      ))}
+    </>
+  );
+}
+
+export default function PlatformsPage() {
+  return (
+    <>
+      {/* 1. Hero */}
+      <section className="hero plt-page">
+        <div className="container">
+          <div className="hero-grid">
+            <div>
+              <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
+              <h1>eCommerce Platforms and Marketplaces We Work With</h1>
+              <p className="lead">
+                Twenty-one platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — six store platforms, eleven consumer marketplaces and four
+                B2B wholesale marketplaces, managed under one strategy rather than as separate
+                silos.
+              </p>
+              <ul className="check-list">
+                {trustBadges.map((b) => (
+                  <li key={b}>{b}</li>
+                ))}
+              </ul>
+              <div className="btn-row plt-hero-btns">
+                <Link className="btn" href="/ecommerce-audit/">
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a channel
+                  audit
+                </Link>
+                <Link className="btn btn-outline" href="/pricing/">
+                  See pricing{" "}
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+            <div className="plt-hero-imgcol">
+              <div className="hero-img">
+                <Image
+                  src="/images/platforms-hero.webp"
+                  alt="Team working together on laptops around a table"
+                  width={1920}
+                  height={1280}
+                  priority
+                />
+              </div>
+              <div className="plt-hero-stats">
+                {heroStats.map((s) => (
+                  <div className="plt-hero-stat" key={s.label}>
+                    <span className="plt-hero-stat-icon">
+                      <i className={s.icon} aria-hidden="true" />
+                    </span>
+                    <div>
+                      <strong>{s.value}</strong>
+                      <span>{s.label}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2. Store platforms */}
+      <section className="section section-soft plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-layer-group" center>
+              Own Store
+            </Pill>
+            <h2>Store platforms</h2>
+            <p className="lead">
+              Your own store is the only channel where you own the customer relationship, the
+              data and the margin structure. These are the six platforms we manage end to end —
+              store operations, marketing, SEO, paid media, CRO, retention and development. If
+              the choice is still open, our comparison of{" "}
+              <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">
+                the best eCommerce platform for SEO
+              </Link>{" "}
+              sets all six against the technical decisions that determine organic performance.
+            </p>
+          </div>
+          <div className="plt-store-grid">
+            <PlatformCards cards={storePlatforms} />
+          </div>
+          <p className="plt-closing">
+            Every store platform page links through to the specialist service behind it —{" "}
+            <Link href="/ecommerce-management/">management</Link>,{" "}
+            <Link href="/ecommerce-marketing/">marketing</Link>,{" "}
+            <Link href="/ecommerce-seo/">SEO</Link>,{" "}
+            <Link href="/ecommerce-ppc/">PPC</Link>,{" "}
+            <Link href="/conversion-rate-optimization/">CRO</Link>,{" "}
+            <Link href="/email-retention-marketing/">email &amp; retention</Link>,{" "}
+            <Link href="/ecommerce-development/">development</Link> and{" "}
+            <Link href="/ecommerce-creative-content/">creative</Link>.
+          </p>
+        </div>
+      </section>
+
+      {/* 3. Global marketplaces */}
+      <section className="section plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-headset" center>
+              Global Reach
+            </Pill>
+            <h2>Global marketplaces</h2>
+            <p className="lead">
+              Marketplaces where the audience is international and the competition is everyone.
+              Different ranking mechanics, different advertising systems and different
+              operational obligations from your own store — and from each other.
+            </p>
+          </div>
+          <div className="plt-mkt-grid">
+            <PlatformCards cards={globalMarketplaces} />
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Regional marketplaces */}
+      <section className="section section-soft plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-store" center>
+              Regional
+            </Pill>
+            <h2>Regional marketplaces</h2>
+            <p className="lead">
+              Marketplaces that dominate a specific region and behave nothing like their Western
+              equivalents. Campaign calendars, cash-on-delivery economics, local-language search
+              and seller-score mechanics all change how the channel has to be run.
+            </p>
+          </div>
+          <div className="plt-mkt-grid">
+            <PlatformCards cards={regionalMarketplaces} />
+          </div>
+          <p className="plt-closing">
+            Selling across two or more regions? The catalog, pricing and campaign calendars are
+            worth planning together rather than one marketplace at a time.
+          </p>
+        </div>
+      </section>
+
+      {/* 5. B2B & wholesale marketplaces */}
+      <section className="section plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-users" center>
+              Wholesale
+            </Pill>
+            <h2>B2B &amp; wholesale marketplaces</h2>
+            <p className="lead">
+              B2B changes the funnel entirely. Four marketplaces, no cart and no checkout —
+              there is a search result, an inquiry, a quotation, a negotiation and eventually a
+              wholesale order. It needs a different playbook, and we run it as one.
+            </p>
+          </div>
+          <div className="plt-b2b-grid">
+            <PlatformCards cards={b2bMarketplaces} />
+          </div>
+          <p className="plt-closing">
+            The core funnel here is visibility → buyer inquiry or RFQ → qualified lead →
+            negotiation → wholesale order — not the retail path of visibility → listing → cart
+            → purchase.
+          </p>
+        </div>
+      </section>
+
+      {/* 6. What we do on every platform */}
+      <section className="section plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-compass" center>
+              The Work
+            </Pill>
+            <h2>What we do on every platform</h2>
+            <p className="lead">
+              The platform changes the mechanics; it does not change the disciplines. Every page
+              above is built on the same eight capabilities, weighted differently depending on
+              what that platform actually rewards.
+            </p>
+          </div>
+          <div className="plt-work-grid">
+            {workGroups.map((g) => (
+              <article className="plt-work-card" key={g.title}>
+                <div className="plt-card-head">
+                  <span className="plt-tile plt-tile-blue">
+                    <i className={g.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{g.title}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
+                  {g.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <p className="plt-closing">
+            Each capability has its own service page with the full methodology behind it. The
+            platform pages show how it is applied; the service pages show how it works.
+          </p>
+        </div>
+      </section>
+
+      {/* 7. How the channels fit together */}
+      <section className="section plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-map-location-dot" center>
+              Together
+            </Pill>
+            <h2>How the channels fit together</h2>
+            <p className="lead">
+              Most growing brands end up on three or four channels. Run as separate silos they
+              compete with each other on price, cannibalise each other on stock and produce four
+              sets of numbers nobody can reconcile. Run as one channel mix, they do not.
+            </p>
+          </div>
+          <div className="plt-flow" aria-label="Process flow">
+            {flowSteps.map((s, i) => (
+              <span key={s} className="plt-flow-item">
+                <h4 className="plt-flow-chip">{s}</h4>
+                {i < flowSteps.length - 1 ? (
+                  <i
+                    className="fa-solid fa-arrow-right plt-flow-arrow"
+                    aria-hidden="true"
+                  />
+                ) : null}
+              </span>
+            ))}
+          </div>
+          <div className="plt-detail-grid">
+            {detailGroups.map((g) => (
+              <article className="plt-detail-card" key={g.title}>
+                <div className="plt-card-head">
+                  <span className="plt-tile plt-tile-blue">
+                    <i className={g.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{g.title}</h3>
+                </div>
+                <ul className="check-list check-list-blue">
+                  {g.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <p className="plt-closing">
+            This is the work our{" "}
+            <Link href="/ecommerce-management/">eCommerce management</Link> and{" "}
+            <Link href="/ecommerce-marketing/">eCommerce marketing</Link> services do underneath
+            every platform page above.
+          </p>
+        </div>
+      </section>
+
+      {/* 8. Choosing a platform by business goal */}
+      <section className="section plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-bullseye" center>
+              Fit
+            </Pill>
+            <h2>Choosing a platform by business goal</h2>
+            <p className="lead">
+              If you are deciding where to sell next rather than how to sell better where you
+              already are, start here. These are the questions we work through in a channel
+              audit.
+            </p>
+          </div>
+          <div className="plt-compare-head">
+            <h4>If your goal is…</h4>
+            <h4>The platform that usually fits</h4>
+          </div>
+          {fitRows.map((r, i) => (
+            <div
+              className={`plt-compare-row${i % 2 === 1 ? " plt-compare-row-alt" : ""}`}
+              key={r.goal}
+            >
+              <h4>{r.goal}</h4>
+              <p>{r.fit}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 9. Why brands work with us across platforms */}
+      <section className="section section-soft plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-award" center>
+              Why Us
+            </Pill>
+            <h2>Why brands work with us across platforms</h2>
+            <p className="lead">
+              Eight reasons you can check rather than take on trust. Ask us for evidence on any
+              of them.
+            </p>
+          </div>
+          <div className="plt-why-grid">
+            {whyUs.map((w) => (
+              <article className="plt-why-card" key={w.title}>
+                <div className="plt-card-head">
+                  <span className="plt-tile plt-tile-blue">
+                    <i className={w.icon} aria-hidden="true" />
+                  </span>
+                  <h3>{w.title}</h3>
+                </div>
+                <p>{w.body}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 10. FAQs */}
+      <section className="section plt-page">
+        <div className="container">
+          <div className="plt-head">
+            <Pill icon="fa-solid fa-circle-question" center>
+              FAQs
+            </Pill>
+            <h2>Platform FAQs</h2>
+            <p className="lead">
+              Eight questions that come up in most channel conversations. More on{" "}
+              <Link href="/faqs/">our full FAQ page</Link>.
+            </p>
+          </div>
+          <FaqAccordion faqs={faqs} rotateIcon />
+        </div>
+      </section>
+
+      {/* 11. Final CTA */}
+      <section className="section plt-page final-cta-blue plt-cta">
+        <div className="container">
+          <h2>Not sure which channels are actually worth your time?</h2>
+          <p className="lead">
+            Book a channel audit. We will look at your current platforms, your catalog and your
+            real contribution per channel, and tell you which one to fix first and which one to
+            add next — whether or not you hire us.
+          </p>
+          <div className="btn-row plt-cta-btns">
+            <Link className="btn btn-light" href="/ecommerce-audit/">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a channel audit
+            </Link>
+            <Link
+              className="btn"
+              href="/pricing/"
+              style={{ background: "transparent", borderColor: "#fff" }}
+            >
+              See pricing and packages{" "}
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
