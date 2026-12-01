@@ -1487,7 +1487,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .cro-close { text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; margin: 32px 0 0; }
 
 /* FAQ: full-width accordion, rotating-circle "+" toggle, 46px before closing line. */
-.cro-page .faq-list { max-width: none; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.cro-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
 .cro-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .cro-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .cro-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -1513,6 +1513,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .cro-case-grid { grid-template-columns: 1fr; }
   .cro-card { padding: 26px 24px; }
   .cro-case-card { padding: 26px 24px; }
+  .cro-page .faq-list { width: 88%; }
 }
 
 @media (max-width: 767px) {
@@ -1524,6 +1525,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .cro-page.section .lead { font-size: 16px; }
   .cro-grid-3, .cro-grid-4 { grid-template-columns: 1fr; }
   .cro-goal-body { flex-basis: 100%; }
+  .cro-page .faq-list { width: 100%; }
 }
 
 /* eCommerce App Development (page 25 redo, 2026-11-30) — live CSS-proven values, prefix .elementor-2241. */
@@ -1612,7 +1614,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .ead-bt-scope span { font-size: 12.5px; font-weight: 500; line-height: 1.4; color: #6B7280; }
 .ead-bt-card .btn-row { margin-top: 0; }
 .btn-row.ead-bt-links { margin-top: 34px; justify-content: center; gap: 14px; }
-.ead-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.ead-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .ead-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .ead-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .ead-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -1644,6 +1646,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .ead-bt-card h3 { font-size: 20px; }
   .ead-bt-scope strong { font-size: 20px; }
   .ead-page.final-cta-blue .container { padding: 44px 24px; }
+  .ead-page .faq-list { width: 88%; }
 }
 @media (max-width: 767px) {
   .ead-page.section { padding: 56px 0; }
@@ -1672,6 +1675,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .ead-bt-scope span { font-size: 12px; }
   .ead-scope-item h3 { font-size: 15px; }
   .ead-close { font-size: 15px; }
+  .ead-page .faq-list { width: 100%; }
 }
 
 /* eCommerce Creative Content — page-scoped (live CSS: .elementor-1209) */
@@ -1788,7 +1792,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .ecc-portfolio-btns { margin-top: 34px; justify-content: center; }
 
 /* FAQ (§10) */
-.ecc-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.ecc-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .ecc-page .faq-item { margin-bottom: 0; border: 1px solid #E6EBF3; border-radius: 16px; }
 .ecc-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 8px 28px -12px rgb(9 19 37 / .18); }
 .ecc-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; font-weight: 700; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -1827,6 +1831,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .ecc-subhead-sm { font-size: 20px; }
   .ecc-proj-card h3 { font-size: 19px; }
   .ecc-page.final-cta-blue .container { padding: 44px 24px; }
+  .ecc-page .faq-list { width: 88%; }
 }
 
 @media (max-width: 767px) {
@@ -1868,6 +1873,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .ecc-goal-title { width: 100%; }
   .ecc-goal-detail { width: 100%; }
   .ecc-iconbox-card, .ecc-service-card, .ecc-stage-card, .ecc-step-card, .ecc-vars-card, .ecc-metric-card, .ecc-channel, .ecc-goal, .ecc-work-tile { padding: 26px 24px; }
+  .ecc-page .faq-list { width: 100%; }
 }
 
 /* eCommerce Development — page-scoped (live CSS: .elementor-1208) */
@@ -1957,7 +1963,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .ed-metric span { font-size: 12.5px; font-weight: 500; line-height: 1.4; color: #6B7280; }
 .ed-proof-card .btn-row { margin-top: 0; }
 .btn-row.ed-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
-.ed-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.ed-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .ed-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .ed-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .ed-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -1991,6 +1997,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .ed-proof-card h3 { font-size: 20px; }
   .ed-metric strong { font-size: 20px; }
   .ed-page.final-cta-blue .container { padding: 44px 24px; }
+  .ed-page .faq-list { width: 88%; }
 }
 @media (max-width: 767px) {
   .ed-page.section { padding: 56px 0; }
@@ -2019,6 +2026,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .ed-metric span { font-size: 12px; }
   .ed-scope-item h3 { font-size: 15px; }
   .ed-close { font-size: 15px; }
+  .ed-page .faq-list { width: 100%; }
 }
 
 /* eCommerce Management — page-scoped (live CSS: .elementor-1201) */
@@ -2098,7 +2106,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .em-case-metric span { font-size: 13px; font-weight: 500; line-height: 1.4; color: #6B7280; }
 .btn-row.em-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
 .em-proof-disclaimer { max-width: 720px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
-.em-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.em-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .em-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .em-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .em-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -2125,6 +2133,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .em-case-card h3 { font-size: 20px; }
   .em-case-metric strong { font-size: 21px; }
   .em-page.final-cta-blue .container { padding: 44px 24px; }
+  .em-page .faq-list { width: 88%; }
 }
 @media (max-width: 767px) {
   .em-page.section { padding: 56px 0; }
@@ -2153,6 +2162,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .em-case-metric strong { font-size: 20px; }
   .em-case-metric span { font-size: 12px; }
   .em-proof-disclaimer { font-size: 15px; }
+  .em-page .faq-list { width: 100%; }
 }
 
 .emk-page.section { padding: 100px 0; }
@@ -2230,7 +2240,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .emk-case-card .btn-row { margin-top: 0; }
 .btn-row.emk-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
 .emk-proof-disclaimer { max-width: 720px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
-.emk-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.emk-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .emk-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .emk-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .emk-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -2261,6 +2271,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .emk-case-card h3 { font-size: 20px; }
   .emk-case-metric strong { font-size: 21px; }
   .emk-page.final-cta-blue .container { padding: 44px 24px; }
+  .emk-page .faq-list { width: 88%; }
 }
 @media (max-width: 767px) {
   .emk-page.section { padding: 56px 0; }
@@ -2288,6 +2299,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .emk-case-metric span { font-size: 12px; }
   .emk-proof-disclaimer { font-size: 15px; }
   .emk-faq-guide { font-size: 15px; }
+  .emk-page .faq-list { width: 100%; }
 }
 
 /* eCommerce PPC (live /ecommerce-ppc/, 2026-12-01 redo). Page CSS 56f25834…, prefix .elementor-1204. */
@@ -2367,7 +2379,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .eppc-case-card .btn-row { margin-top: 0; }
 .btn-row.eppc-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
 .eppc-proof-disclaimer { max-width: 740px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
-.eppc-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.eppc-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .eppc-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .eppc-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .eppc-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -2400,6 +2412,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .eppc-case-card h3 { font-size: 20px; }
   .eppc-case-metric strong { font-size: 21px; }
   .eppc-page.final-cta-blue .container { padding: 44px 24px; }
+  .eppc-page .faq-list { width: 88%; }
 }
 @media (max-width: 767px) {
   .eppc-page.section { padding: 56px 0; }
@@ -2427,6 +2440,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .eppc-proof-disclaimer { font-size: 15px; }
   .eppc-svc-close { font-size: 15px; }
   .eppc-faq-guide { font-size: 15px; }
+  .eppc-page .faq-list { width: 100%; }
 }
 
 /* eCommerce Product Photography (live /ecommerce-product-photography/, 2026-12-01 redo). Page CSS 23db1192…, prefix .elementor-2236. */
@@ -2508,7 +2522,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .epp-case-card .btn-row { margin-top: 0; }
 .btn-row.epp-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
 .epp-proof-disclaimer { max-width: 720px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
-.epp-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.epp-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .epp-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .epp-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .epp-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -2537,6 +2551,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .epp-case-card h3 { font-size: 20px; }
   .epp-case-metric strong { font-size: 21px; }
   .epp-page.final-cta-blue .container { padding: 44px 24px; }
+  .epp-page .faq-list { width: 88%; }
 }
 @media (max-width: 767px) {
   .epp-page.section { padding: 56px 0; }
@@ -2571,6 +2586,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .epp-case-metric strong { font-size: 20px; }
   .epp-case-metric span { font-size: 12px; }
   .epp-proof-disclaimer { font-size: 15px; }
+  .epp-page .faq-list { width: 100%; }
 }
 
 .eseo-page.section { padding: 100px 0; }
@@ -2646,7 +2662,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .eseo-case-card .btn-row { margin-top: 0; }
 .btn-row.eseo-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
 .eseo-proof-disclaimer { max-width: 740px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
-.eseo-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.eseo-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .eseo-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .eseo-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .eseo-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -2677,6 +2693,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .eseo-case-card h3 { font-size: 20px; }
   .eseo-case-metric strong { font-size: 21px; }
   .eseo-page.final-cta-blue .container { padding: 44px 24px; }
+  .eseo-page .faq-list { width: 88%; }
 }
 @media (max-width: 767px) {
   .eseo-page.section { padding: 56px 0; }
@@ -2707,6 +2724,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .eseo-case-metric span { font-size: 12px; }
   .eseo-proof-disclaimer { font-size: 15px; }
   .eseo-faq-guide { font-size: 15px; }
+  .eseo-page .faq-list { width: 100%; }
 }
 
 /* eCommerce Web Design */
@@ -2786,7 +2804,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .ewd-need-right { width: 48%; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.5; color: #0B5BF4; margin: 0; }
 .ewd-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
 .btn-row.ewd-work-btns { margin-top: 34px; justify-content: center; gap: 14px; }
-.ewd-page .faq-list { max-width: none; width: 100%; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.ewd-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
 .ewd-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
 .ewd-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
 .ewd-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
@@ -2818,6 +2836,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .ewd-against-head h3 { font-size: 19px; }
   .ewd-need-left h3 { font-size: 17px; }
   .ewd-page.final-cta-blue .container { padding: 44px 24px; }
+  .ewd-page .faq-list { width: 88%; }
 }
 @media (max-width: 767px) {
   .ewd-page.section { padding: 56px 0; }
@@ -2843,6 +2862,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .ewd-measure-card p { font-size: 15px; }
   .ewd-need-left h3 { font-size: 16px; }
   .ewd-need-right { font-size: 14px; }
+  .ewd-page .faq-list { width: 100%; }
 }
 
 /* Email & Retention Marketing */
