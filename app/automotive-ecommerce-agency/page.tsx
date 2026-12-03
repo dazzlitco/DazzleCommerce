@@ -1209,21 +1209,23 @@ export default function AutomotiveEcommerceAgencyPage() {
         </section>
 
         {/* §17 CTA */}
-        <section className="section final-cta-blue container aut-page aut-cta">
-          <div className="aut-head">
-            <h2>Tell us about your catalog</h2>
-            <p className="aut-lead">
-              Send us your store, your fitment sources and the number you want to move. We will come back
-              with where the data is failing and what it is costing you.
-            </p>
-          </div>
-          <div className="aut-cta-btns">
-            <Link href="/ecommerce-audit/" className="btn btn-light">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an automotive growth audit
-            </Link>
-            <Link href="/pricing/" className="btn">
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-            </Link>
+        <section className="section final-cta-blue aut-page aut-cta">
+          <div className="container">
+            <div className="aut-head">
+              <h2>Tell us about your catalog</h2>
+              <p className="aut-lead">
+                Send us your store, your fitment sources and the number you want to move. We will come back
+                with where the data is failing and what it is costing you.
+              </p>
+            </div>
+            <div className="aut-cta-btns">
+              <Link href="/ecommerce-audit/" className="btn btn-light">
+                <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an automotive growth audit
+              </Link>
+              <Link href="/pricing/" className="btn">
+                See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </section>
       </main>

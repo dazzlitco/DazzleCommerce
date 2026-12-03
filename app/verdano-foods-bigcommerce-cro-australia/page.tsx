@@ -872,22 +872,24 @@ export default function VerdanoFoodsCaseStudyPage() {
       </section>
 
       {/* §16 Final CTA */}
-      <section className="section final-cta-blue container csvd-page csvd-cta">
-        <div className="csvd-head">
-          <h2>Does your checkout promise something your warehouse cannot keep?</h2>
-          <p className="csvd-lead">
-            If delivery complaints and checkout abandonment are both rising, they are usually the same
-            problem. Tell us what you ship and where, and we will show you what your promise should
-            actually say.
-          </p>
-        </div>
-        <div className="csvd-cta-btns">
-          <Link href="/contact/" className="btn btn-light">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
-          </Link>
-          <Link href="/pricing/" className="btn">
-            See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue csvd-page csvd-cta">
+        <div className="container">
+          <div className="csvd-head">
+            <h2>Does your checkout promise something your warehouse cannot keep?</h2>
+            <p className="csvd-lead">
+              If delivery complaints and checkout abandonment are both rising, they are usually the same
+              problem. Tell us what you ship and where, and we will show you what your promise should
+              actually say.
+            </p>
+          </div>
+          <div className="csvd-cta-btns">
+            <Link href="/contact/" className="btn btn-light">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
+            </Link>
+            <Link href="/pricing/" className="btn">
+              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

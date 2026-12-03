@@ -895,22 +895,24 @@ export default function KitchenaryCaseStudyPage() {
       </section>
 
       {/* §16 Final CTA */}
-      <section className="section final-cta-blue container csk-page csk-cta">
-        <div className="csk-head">
-          <h2>Is your paid media buying orders that lose money?</h2>
-          <p className="csk-lead">
-            Most brands cannot answer that, because carriage and returns sit outside the reporting. Tell us
-            what you sell and how you ship it, and we will tell you what your real contribution margin
-            looks like.
-          </p>
-        </div>
-        <div className="csk-cta-btns">
-          <Link href="/contact/" className="btn btn-light">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
-          </Link>
-          <Link href="/pricing/" className="btn">
-            See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue csk-page csk-cta">
+        <div className="container">
+          <div className="csk-head">
+            <h2>Is your paid media buying orders that lose money?</h2>
+            <p className="csk-lead">
+              Most brands cannot answer that, because carriage and returns sit outside the reporting. Tell us
+              what you sell and how you ship it, and we will tell you what your real contribution margin
+              looks like.
+            </p>
+          </div>
+          <div className="csk-cta-btns">
+            <Link href="/contact/" className="btn btn-light">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
+            </Link>
+            <Link href="/pricing/" className="btn">
+              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

@@ -1187,21 +1187,23 @@ export default function B2BWholesaleEcommerceAgencyPage() {
         </section>
 
         {/* §17 CTA */}
-        <section className="section final-cta-blue container b2b-page b2b-cta">
-          <div className="b2b-head">
-            <h2>Tell us about your accounts</h2>
-            <p className="b2b-lead">
-              Send us your store, your pricing structure and the number you want to move. We will come back
-              with the capability gaps that are costing you orders and sales time.
-            </p>
-          </div>
-          <div className="b2b-cta-btns">
-            <Link href="/ecommerce-audit/" className="btn btn-light">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a B2B growth audit
-            </Link>
-            <Link href="/pricing/" className="btn">
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-            </Link>
+        <section className="section final-cta-blue b2b-page b2b-cta">
+          <div className="container">
+            <div className="b2b-head">
+              <h2>Tell us about your accounts</h2>
+              <p className="b2b-lead">
+                Send us your store, your pricing structure and the number you want to move. We will come back
+                with the capability gaps that are costing you orders and sales time.
+              </p>
+            </div>
+            <div className="b2b-cta-btns">
+              <Link href="/ecommerce-audit/" className="btn btn-light">
+                <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a B2B growth audit
+              </Link>
+              <Link href="/pricing/" className="btn">
+                See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </section>
       </main>

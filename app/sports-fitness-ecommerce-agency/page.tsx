@@ -1210,21 +1210,23 @@ export default function SportsFitnessEcommerceAgencyPage() {
         </section>
 
         {/* §17 CTA */}
-        <section className="section final-cta-blue container sft-page sft-cta">
-          <div className="sft-head">
-            <h2>Tell us about your range</h2>
-            <p className="sft-lead">
-              Send us your store, your catalog and the number you want to move. We will come back with
-              where the goal-led journey breaks down and what we would fix first.
-            </p>
-          </div>
-          <div className="sft-cta-btns">
-            <Link href="/ecommerce-audit/" className="btn btn-light">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a fitness growth audit
-            </Link>
-            <Link href="/pricing/" className="btn">
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-            </Link>
+        <section className="section final-cta-blue sft-page sft-cta">
+          <div className="container">
+            <div className="sft-head">
+              <h2>Tell us about your range</h2>
+              <p className="sft-lead">
+                Send us your store, your catalog and the number you want to move. We will come back with
+                where the goal-led journey breaks down and what we would fix first.
+              </p>
+            </div>
+            <div className="sft-cta-btns">
+              <Link href="/ecommerce-audit/" className="btn btn-light">
+                <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a fitness growth audit
+              </Link>
+              <Link href="/pricing/" className="btn">
+                See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </section>
       </main>

@@ -880,21 +880,23 @@ export default function VacVacuumsCaseStudyPage() {
       </section>
 
       {/* §16 Final CTA */}
-      <section className="section final-cta-blue container csv-page csv-cta">
-        <div className="csv-head">
-          <h2>Are you competing against your own resellers?</h2>
-          <p className="csv-lead">
-            If your buy-box share is falling and nobody owns the pricing policy, the answer is usually yes.
-            Tell us which marketplaces you sell on and we will show you where the margin is going.
-          </p>
-        </div>
-        <div className="csv-cta-btns">
-          <Link href="/contact/" className="btn btn-light">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
-          </Link>
-          <Link href="/pricing/" className="btn">
-            See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue csv-page csv-cta">
+        <div className="container">
+          <div className="csv-head">
+            <h2>Are you competing against your own resellers?</h2>
+            <p className="csv-lead">
+              If your buy-box share is falling and nobody owns the pricing policy, the answer is usually yes.
+              Tell us which marketplaces you sell on and we will show you where the margin is going.
+            </p>
+          </div>
+          <div className="csv-cta-btns">
+            <Link href="/contact/" className="btn btn-light">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
+            </Link>
+            <Link href="/pricing/" className="btn">
+              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

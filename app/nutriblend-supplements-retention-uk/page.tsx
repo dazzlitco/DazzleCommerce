@@ -882,22 +882,24 @@ export default function NutriBlendCaseStudyPage() {
       </section>
 
       {/* §16 Final CTA */}
-      <section className="section final-cta-blue container csn-page csn-cta">
-        <div className="csn-head">
-          <h2>Is your churn a product problem or a schedule problem?</h2>
-          <p className="csn-lead">
-            For most subscription brands it is the second, and it is far cheaper to fix. Tell us what you
-            sell and how often you ship it, and we will show you where your cancellations actually
-            cluster.
-          </p>
-        </div>
-        <div className="csn-cta-btns">
-          <Link href="/contact/" className="btn btn-light">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
-          </Link>
-          <Link href="/pricing/" className="btn">
-            See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue csn-page csn-cta">
+        <div className="container">
+          <div className="csn-head">
+            <h2>Is your churn a product problem or a schedule problem?</h2>
+            <p className="csn-lead">
+              For most subscription brands it is the second, and it is far cheaper to fix. Tell us what you
+              sell and how often you ship it, and we will show you where your cancellations actually
+              cluster.
+            </p>
+          </div>
+          <div className="csn-cta-btns">
+            <Link href="/contact/" className="btn btn-light">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
+            </Link>
+            <Link href="/pricing/" className="btn">
+              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

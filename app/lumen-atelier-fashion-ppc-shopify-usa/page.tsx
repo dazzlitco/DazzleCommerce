@@ -866,21 +866,23 @@ export default function LumenAtelierCaseStudyPage() {
       </section>
 
       {/* §16 Final CTA */}
-      <section className="section final-cta-blue container csl-page csl-cta">
-        <div className="csl-head">
-          <h2>Is your paid account underperforming, or under-supplied?</h2>
-          <p className="csl-lead">
-            On most apparel accounts we audit, the media is competent and the creative pipeline is the
-            bottleneck. Tell us how often you produce, and we will tell you which one you have.
-          </p>
-        </div>
-        <div className="csl-cta-btns">
-          <Link href="/contact/" className="btn btn-light">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
-          </Link>
-          <Link href="/pricing/" className="btn">
-            See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue csl-page csl-cta">
+        <div className="container">
+          <div className="csl-head">
+            <h2>Is your paid account underperforming, or under-supplied?</h2>
+            <p className="csl-lead">
+              On most apparel accounts we audit, the media is competent and the creative pipeline is the
+              bottleneck. Tell us how often you produce, and we will tell you which one you have.
+            </p>
+          </div>
+          <div className="csl-cta-btns">
+            <Link href="/contact/" className="btn btn-light">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
+            </Link>
+            <Link href="/pricing/" className="btn">
+              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

@@ -884,22 +884,24 @@ export default function SabaaBeautyCaseStudyPage() {
       </section>
 
       {/* §16 Final CTA */}
-      <section className="section final-cta-blue container csb-page csb-cta">
-        <div className="csb-head">
-          <h2>Is your Arabic experience a translation or a build?</h2>
-          <p className="csb-lead">
-            If product content, checkout and support are not all in the language your menu promises,
-            the gap is showing up in your payment mix. Tell us what you sell and we will show you
-            where.
-          </p>
-        </div>
-        <div className="csb-cta-btns">
-          <Link href="/contact/" className="btn btn-light">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
-          </Link>
-          <Link href="/pricing/" className="btn">
-            See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue csb-page csb-cta">
+        <div className="container">
+          <div className="csb-head">
+            <h2>Is your Arabic experience a translation or a build?</h2>
+            <p className="csb-lead">
+              If product content, checkout and support are not all in the language your menu promises,
+              the gap is showing up in your payment mix. Tell us what you sell and we will show you
+              where.
+            </p>
+          </div>
+          <div className="csb-cta-btns">
+            <Link href="/contact/" className="btn btn-light">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a growth call
+            </Link>
+            <Link href="/pricing/" className="btn">
+              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

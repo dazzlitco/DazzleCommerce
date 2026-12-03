@@ -539,23 +539,25 @@ export default function VacVacuumsReviewPage() {
       </section>
 
       {/* §13 Final CTA */}
-      <section className="section final-cta-blue container tvv-page tvv-cta" id="tvv-cta">
-        <div className="tvv-head">
-          <h2>Selling on a marketplace you do not control?</h2>
-          <p className="tvv-lead">
-            Start with the free audit. We will show you what your catalogue is actually
-            telling customers, what it is costing you, and whether we are the right team to
-            fix it.
-          </p>
-        </div>
-        <div className="tvv-cta-btns">
-          <Link href="/book-a-strategy-call/" className="tm-btn tm-btn-white">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book Your Free
-            Strategy Call
-          </Link>
-          <Link href="/pricing/" className="tm-btn tm-btn-ghost">
-            See Pricing &amp; Packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue tvv-page tvv-cta" id="tvv-cta">
+        <div className="container">
+          <div className="tvv-head">
+            <h2>Selling on a marketplace you do not control?</h2>
+            <p className="tvv-lead">
+              Start with the free audit. We will show you what your catalogue is actually
+              telling customers, what it is costing you, and whether we are the right team to
+              fix it.
+            </p>
+          </div>
+          <div className="tvv-cta-btns">
+            <Link href="/book-a-strategy-call/" className="tm-btn tm-btn-white">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book Your Free
+              Strategy Call
+            </Link>
+            <Link href="/pricing/" className="tm-btn tm-btn-ghost">
+              See Pricing &amp; Packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

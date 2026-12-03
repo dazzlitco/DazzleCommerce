@@ -543,23 +543,25 @@ export default function KitchenaryReviewPage() {
       </section>
 
       {/* §13 Final CTA */}
-      <section className="section final-cta-blue container trk-page trk-cta" id="trk-cta">
-        <div className="trk-head">
-          <h2>Revenue growing and profit standing still?</h2>
-          <p className="trk-lead">
-            Start with the free audit. We will rebuild the numbers per order rather than per
-            channel, show you what that changes, and tell you whether we are the right team to
-            act on it.
-          </p>
-        </div>
-        <div className="trk-cta-btns">
-          <Link href="/book-a-strategy-call/" className="tm-btn tm-btn-white">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book Your Free
-            Strategy Call
-          </Link>
-          <Link href="/pricing/" className="tm-btn tm-btn-ghost">
-            See Pricing &amp; Packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue trk-page trk-cta" id="trk-cta">
+        <div className="container">
+          <div className="trk-head">
+            <h2>Revenue growing and profit standing still?</h2>
+            <p className="trk-lead">
+              Start with the free audit. We will rebuild the numbers per order rather than per
+              channel, show you what that changes, and tell you whether we are the right team to
+              act on it.
+            </p>
+          </div>
+          <div className="trk-cta-btns">
+            <Link href="/book-a-strategy-call/" className="tm-btn tm-btn-white">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book Your Free
+              Strategy Call
+            </Link>
+            <Link href="/pricing/" className="tm-btn tm-btn-ghost">
+              See Pricing &amp; Packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

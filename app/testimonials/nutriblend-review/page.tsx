@@ -544,23 +544,25 @@ export default function NutriBlendReviewPage() {
       </section>
 
       {/* §13 Final CTA */}
-      <section className="section final-cta-blue container tnr-page tnr-cta" id="tnr-cta">
-        <div className="tnr-head">
-          <h2>Want the same conversation about your numbers?</h2>
-          <p className="tnr-lead">
-            Start with the free audit. We will show you where revenue is leaking, what it is
-            worth to fix, and whether we are the right team to do it &mdash; including if the
-            answer is no.
-          </p>
-        </div>
-        <div className="tnr-cta-btns">
-          <Link href="/book-a-strategy-call/" className="tm-btn tm-btn-white">
-            <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book Your Free
-            Strategy Call
-          </Link>
-          <Link href="/pricing/" className="tm-btn tm-btn-ghost">
-            See Pricing &amp; Packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-          </Link>
+      <section className="section final-cta-blue tnr-page tnr-cta" id="tnr-cta">
+        <div className="container">
+          <div className="tnr-head">
+            <h2>Want the same conversation about your numbers?</h2>
+            <p className="tnr-lead">
+              Start with the free audit. We will show you where revenue is leaking, what it is
+              worth to fix, and whether we are the right team to do it &mdash; including if the
+              answer is no.
+            </p>
+          </div>
+          <div className="tnr-cta-btns">
+            <Link href="/book-a-strategy-call/" className="tm-btn tm-btn-white">
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book Your Free
+              Strategy Call
+            </Link>
+            <Link href="/pricing/" className="tm-btn tm-btn-ghost">
+              See Pricing &amp; Packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
     </main>

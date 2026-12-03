@@ -1207,21 +1207,23 @@ export default function JewelryEcommerceAgencyPage() {
         </section>
 
         {/* §17 CTA */}
-        <section className="section final-cta-blue container jwl-page jwl-cta">
-          <div className="jwl-head">
-            <h2>Tell us about your collection</h2>
-            <p className="jwl-lead">
-              Send us your store, your catalog and the number you want to move. We will come back with
-              where presentation and trust are costing you orders.
-            </p>
-          </div>
-          <div className="jwl-cta-btns">
-            <Link href="/ecommerce-audit/" className="btn btn-light">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a jewellery growth audit
-            </Link>
-            <Link href="/pricing/" className="btn">
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-            </Link>
+        <section className="section final-cta-blue jwl-page jwl-cta">
+          <div className="container">
+            <div className="jwl-head">
+              <h2>Tell us about your collection</h2>
+              <p className="jwl-lead">
+                Send us your store, your catalog and the number you want to move. We will come back with
+                where presentation and trust are costing you orders.
+              </p>
+            </div>
+            <div className="jwl-cta-btns">
+              <Link href="/ecommerce-audit/" className="btn btn-light">
+                <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a jewellery growth audit
+              </Link>
+              <Link href="/pricing/" className="btn">
+                See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </section>
       </main>
