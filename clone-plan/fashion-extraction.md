@@ -1,0 +1,64 @@
+# Fashion & Apparel — extraction note (Batch 5 page 02 of 11)
+
+- **Live source:** https://dazzlecommerce.com/fashion-ecommerce-agency/ (page id 1307, fetched 2026-12-02)
+- **Route:** `app/fashion-ecommerce-agency/page.tsx` (~1,100 lines) + new `.fsh-*` CSS block before `/* Footer */` in `app/globals.css` (mirrors the actual `.ecc-*` + `.mmm-*` rules)
+- **Title:** "Fashion eCommerce Agency | Apparel Brand Growth"
+- **Metadata:** description "Fashion and apparel eCommerce agency for collection merchandising, SEO, paid media, fit-led conversion and retention across your store and marketplaces."; modifiedTime 2026-09-04T05:39:12-05:00 (live og:updated_time)
+
+## Variant verdict — 63rd WHOLESALE
+- verdict.py (walkthrough's own full sentences vs served HTML): **148 IN / 52 OUT of 200 raw**. The variant rewrote intros and body copy across §§2–17 (intros, card bodies, step bodies, case strategies, insight excerpts, FAQ Q1/Q5/Q6 answers, CTA body). Structure, headings, bullets, links, stats and FAQ Q2/Q3/Q4/Q7/Q8 match control. Clone carries control copy throughout. FAQ answers from the live JSON-LD (script 2, FAQPage).
+
+## Structure — 17 sections (live top-level containers ce6527c … d68a317)
+1. **Hero** — pill "Fashion & Apparel" (fa-screwdriver-wrench, live icon is NOT scissors); H1 "A Fashion & Apparel eCommerce Agency Built Around Size, Fit and Season" 53px LEFT; intro; 3 checks; buttons "Book a fashion growth audit" → /ecommerce-audit/ + "See pricing" → /pricing/; image right; 2×2 stat cards overlapping image bottom: +58% Fashion revenue growth / -34% Return rate reduction / +47% Repeat purchase rate / 3.4x Blended ROAS.
+2. **The problem** — pill "The problem" (fa-triangle-exclamation); H2 "Fashion & apparel challenges we solve"; intro (control); **8 text-led cards, NO icons on live** (0 icon widgets).
+3. **Services** — pill "What we run" (fa-layer-group); H2 "Our eCommerce services for fashion brands"; intro (control); 8 NUMBERED cards 01–08 with solid-blue 46px icon tiles (fa-gears, fa-chart-line, fa-magnifying-glass, fa-bullhorn, fa-bullseye, fa-envelope, fa-code, fa-camera), titles linked to bare service slugs; card 08 body link "Product photography" → **/ecommerce-product-photography/** (walkthrough's /product-photography/ is 0× in control); closing line (control).
+4. **The journey** — pill "The journey" (fa-user-group); H2 "The fashion customer journey"; intro (control). Step list: Discover/Browse/Consider/Purchase/Experience/**Return**/Repeat (7 chips with fa-arrow-right separators). Detail cards (3-col, with icons fa-bullhorn, fa-boxes-stacked, fa-ruler-combined, fa-cart-shopping, fa-truck-fast, fa-repeat): Discover/Browse/Consider/Purchase/Experience/**Retain** — "Retain" is the sixth detail card; "Return" and "Repeat" have NO detail card. Built exactly as control shows.
+5. **Merchandising** — pill "Merchandising" (fa-box-open); H2; intro + body (control); 8-check list; button "See how we run store management" → /ecommerce-management/; image RIGHT + caption "Collections, attributes and variants are the merchandising surface shoppers actually browse." Split 52%/43%, gap 48px (live CSS).
+6. **Fit & returns** — pill "Fit & returns" (fa-compass); H2; intro (control); image LEFT + caption "Fewer wrong-size orders is the cheapest margin improvement available to an apparel brand."; body (control); 7-check list; button "See our conversion work" → /conversion-rate-optimization/. Split 43%/52%, gap 48px.
+7. **Acquisition** — SPLIT HEADER: text LEFT 52% (pill "Acquisition" fa-magnifying-glass, H2 "SEO, paid media & social commerce", intro — all LEFT-aligned) + image RIGHT 43% (fsh-acquisition); 3 cards (Organic fa-seedling / Paid fa-bullhorn / Social commerce fa-video) each with body + 5-bullet check list; closing line with 3 inline links → /ecommerce-marketing/, /ecommerce-seo/, /ecommerce-ppc/.
+8. **Conversion** — SPLIT HEADER: image LEFT 43% (fsh-conversion) + text RIGHT 52% (pill "Conversion" fa-arrow-trend-up, H2, intro — LEFT-aligned); 3 cards (Discovery & navigation fa-boxes-stacked / Product page & fit confidence fa-ruler-combined / Cart & checkout fa-cart-shopping) each body + 5 bullets; closing line (control: "…never one in isolation.").
+9. **Retention** — pill "Retention" (fa-envelope-open-text); H2; intro (control); loop row: 5 chips First purchase / Post-purchase / Second purchase / Loyalty / VIP with fa-arrow-right separators; 4 cards with icons (Lifecycle messaging fa-envelope / Personalisation fa-wand-magic-sparkles / Loyalty & VIP fa-star / Measurement fa-chart-line) each 4 bullets; closing line with link "email & retention marketing" → /email-retention-marketing/.
+10. **Platforms & marketplaces** — pill "Platforms" (fa-store); H2; intro (control); 3 group cards (DTC commerce fa-store / Marketplaces fa-globe / Regional marketplaces fa-earth-americas) each with intro + link list — ALL links verified individually in control: DTC /shopify-agency/, /woocommerce-agency/, /bigcommerce-agency/, /adobe-commerce-agency/, /wix-agency/, /squarespace-agency/; Marketplaces /amazon-agency/, /walmart-marketplace-management/, /ebay-store-management/, /etsy-shop-management/, /tiktok-shop-agency/; Regional /daraz-seller-management/, /shopee-seller-management/, /lazada-seller-management/, /noon-seller-management/, /jumia-seller-management/, /aliexpress-seller-management/; closing line with links "Marketplace management & marketing" → **/marketplace-management-marketing/** (walkthrough's /marketplace-management/ is 0×) + "platforms" → /platforms/.
+11. **By business model** — pill "By business model" (fa-map-location-dot); H2; intro (control); header row "Your business model" / "Where we focus" + 8 div rows (0 `<table>` on live — walkthrough's "Table" claim is false, as on every Fit section so far).
+12. **Framework** — pill "How we work" (fa-diagram-project); H2; intro (control); 6 numbered step cards 01–06.
+13. **Why us** — pill "Why us" (fa-award); H2; intro (control: "Because the work holds together."); 8 cards with solid-blue 56px icon tiles (fa-store, fa-ruler-combined, fa-diagram-project, fa-gears, fa-camera, fa-chart-simple, fa-bullseye, fa-arrow-up-right-dots).
+14. **Results** — pill "Results" (fa-chart-line); H2; intro (control: "Figures are rounded and named brands are withheld under NDA."); 3 case cards: titles are PLAIN H3 (NOT linked — no case-title links in control); labels CHALLENGE / STRATEGY / SERVICES in that order; 3 stats each (green values). Case 1 "Contemporary womenswear, DTC" (+41% / -34% / +47%); case 2 "Multi-brand footwear retailer" (+118% / +62% / 3.9x); case 3 "Emerging streetwear label" (+2.8x / 3.4x / +58%). Buttons "Read the full case studies" → /case-studies/ + "See the portfolio" → /portfolio/ (href verified). Extra line: "Closest matching case study — Lumen Atelier, filed as PPC + Shopify + Fashion + USA. See all six." — "Lumen Atelier" → **/lumen-atelier-fashion-ppc-shopify-usa/** (walkthrough's /portfolio/lumen-atelier/ is 0×); "See all six" → **/case-studies/** (walkthrough's /portfolio/ is wrong).
+15. **Insights** — pill "Insights" (fa-book-open); H2; intro; 3 article cards (image, H4 category, H3 title, excerpt); ALL THREE titles link to **/blog/** (generic index — verified individually); button "Read the blog" → /blog/.
+16. **FAQ** — pill "FAQs" (fa-circle-question); H2 "Fashion eCommerce FAQs"; intro; 8 questions from JSON-LD; Q4 answer carries inline link "Marketplace management & marketing" → /marketplace-management-marketing/; Q6 has NO link in control (walkthrough's "Platform management & marketing → /platforms/" is variant-only).
+17. **CTA** — gradient panel, NO pill; H2 "Tell us about your collection"; body (control: "…where the margin is actually leaking and what we would do about it first."); buttons "Book a fashion growth audit" → /ecommerce-audit/ + "See pricing and packages" → /pricing/.
+
+## Control-proven CSS facts (LiteSpeed post-1307)
+- Sections: 100px top/bottom (72/56 responsive); hero 86/90 #F7F9FC. Backgrounds: soft #F7F9FC on §1, §3, §4, §6, §8, §10, §12, §14; white on §2, §5, §7, §9, §11, §13, §15, §16. CTA 90/100.
+- Grids: §2 4-col, §3 4-col, §4 detail 3-col, §7/§8 3-col (gap 24px), §9 cards 4-col, §10 3-col, §12 3-col, §13 4-col, §14 3-col, §15 3-col. Splits 52%/43% gap 48px; §7/§8 split-head margin-bottom 40px; §9 loop flex row centered gap 12px; §9 cards margin-top 40px.
+- Icon tiles: ALL 34 framed icon widgets carry page-specific `background-color:#0B5BF4` with pale #EFF4FD icons; tile size 46px (font-size 20px, padding 13px, radius 13px) except §13 why-us tiles 56px. §2 has no icons. Pill icons verified per widget (see § list above; hero pill icon is fa-screwdriver-wrench).
+- Buttons (live, rectangular 12px): hero primary blue #0B5BF4, hero secondary white/#D9E1EE/navy; §5/§6/§14/§15 white/#D9E1EE/navy; CTA primary white bg + BLUE text, CTA secondary transparent + white border. Clone keeps homepage `.btn` pills per standing decision (btn-white where live is white/#D9E1EE/navy; btn-light for CTA primary; transparent .btn for CTA secondary).
+- Footer: walkthrough's short intro is a variant; shared Footer already carries the LONG live intro — NOT changed. Header CTA /30min verified in walkthrough.
+
+## Images (8, all generated to match the VIEWED live scenes; live alts verbatim)
+- Live files (all /2026/09/ — walkthrough's /2026/01/ URLs are ALL wrong, 0×): fashion-hero.jpg (1400×933), fashion-merchandising-1024x731.jpg, fashion-fit-returns-1024x731.jpg, fashion-acquisition-1024x576.jpg, fashion-conversion-1024x576.jpg, fashion-insight-seo-1024x677.jpg, fashion-insight-cro-1024x682.jpg, fashion-insight-retain-1024x558.jpg.
+- fsh-hero.webp — boutique interior, black rails, colourful garments, black staircase left, mezzanine, line-drawings on wall. Alt "Rails of colourful garments in a fashion boutique".
+- fsh-merchandising.webp — top-down flat lay: cream linen shirt, brown leather wallet, green glasses, tan suede clog, wooden clip, watch, perfume. Brand text on the live shoe insole omitted. Alt "Flat lay of apparel and accessories styled for a product shoot".
+- fsh-returns.webp — folded polos (grey/white/beige) in an open cardboard box on white (generated portrait 1280×1920, cropped to 1280×853 landscape). Alt "Folded clothing packed into a box ready for delivery or return".
+- fsh-acquisition.webp — woman in white tee + grey sweatpants, cross-legged, filming with a camera on tripod, bright living room with plants. Alt "Creator filming a fashion video on a camera".
+- fsh-conversion.webp — two women at an outdoor café table, phone + plain dark-blue payment card, iced coffees. Alt "Two shoppers comparing a fashion product on a phone with a payment card in hand".
+- fsh-insight-seo.webp — flat lay on coral-pink: plain teal hoodie (live yellow script print omitted), navy sneakers, tortoiseshell sunglasses, black cap with tan brim. Alt "Sneakers beside a folded hoodie on a plain background".
+- fsh-insight-conversion.webp — flat lay on dark charcoal: grey slip-on shoes (live red brand tag omitted), black wallet, sunglasses, black phone, digital watch, folded black tee with blank neck label. Alt "Folded shirt styled with a phone, watch and sneakers".
+- fsh-insight-retention.webp — hand holding a phone showing a fashion feed (plain red top on a hanger), blurred mall with warm bokeh. Alt "Shopper browsing a store on a smartphone".
+
+## Verification (local, 2026-12-02)
+- Build exit 0; page exported to out/fashion-ecommerce-agency/.
+- Copy audit (verify.py, full sentences vs control): **347/347** present, 0 missing.
+- Links: control 45 unique main links, **0 missing** from built; extras are shared header/footer nav only.
+- Literal `\u2014` / `\u2019` in built HTML: **0/0**.
+- Images: 10 total (8 page + 2 logos), 0 broken; naturalWidth 1920×1280 (returns 1280×853).
+- H1 53px left; 16 H2s 44px — 14 centered offset 0, §7/§8 left by design (split headers: §7 offset −276, §8 offset +276).
+- Pills: 16 total — 14 centered offset 0, hero + §7 + §8 left by design.
+- FAQ widths: 806 @1440 / 859 @1024 / 342 @390. FAQ accordion opens single (clicked Q1 → 1 open).
+- Overflow: 0 @1440, 0 @390; 245 @1024 = known shared-header-only issue (flagged to Alif 2026-11-30, not page-specific).
+- Screenshots checked: hero, journey, retention, results, business-model rows, FAQ — all render correctly.
+
+## Known gaps
+- Created images are matching stand-ins, not pixel-identical to the live photos.
+- Pill/card icons are Font Awesome equivalents of the live icons (live uses a mix of <i> FA icons and inline SVG e-fas icons; the FA classes used match live's icon names exactly).
+- FAQ questions render as <button><span> vs live H3.
+- Hero image shown full 3:2 (live dz-site-fixes forces 16/9 on some pages — not verified for this page; family pattern kept).
