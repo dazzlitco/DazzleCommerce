@@ -8893,8 +8893,8 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .hlt-split-head-text { width: 52%; display: flex; flex-direction: column; gap: 16px; }
 .hlt-page.section .hlt-split-head-text h2 { text-align: left; margin-bottom: 0; }
 .hlt-page.section .hlt-split-head-text .lead { text-align: left; margin-bottom: 0; }
-/* split-header pills must hug their content, not stretch full-width (flex-column default) — family-wide fix for .fsh-/.bty-/.hlt- */
-.fsh-split-head-text .eyebrow, .bty-split-head-text .eyebrow, .hlt-split-head-text .eyebrow { align-self: flex-start; }
+/* split-header pills must hug their content, not stretch full-width (flex-column default) — family-wide fix for .fsh-/.bty-/.hlt-/.fur- */
+.fsh-split-head-text .eyebrow, .bty-split-head-text .eyebrow, .hlt-split-head-text .eyebrow, .fur-split-head-text .eyebrow { align-self: flex-start; }
 .hlt-split-head-img { width: 43%; }
 .hlt-split-head-img img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
 
@@ -9017,6 +9017,213 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .hlt-insight-card { padding: 26px 24px; }
   .hlt-page .faq-list { width: 100%; }
   .hlt-page.section.hlt-cta { padding-top: 56px; }
+}
+
+
+/* Furniture industry page — page-scoped (live CSS: .elementor-1349) */
+.fur-page.section { padding: 100px 0; }
+.fur-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.fur-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.fur-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.fur-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.fur-head .eyebrow { margin-bottom: 0; }
+.fur-head h2 { margin-bottom: 0; }
+.fur-head .lead { margin-bottom: 0; }
+
+/* hero */
+.fur-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.fur-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.fur-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.fur-hero-imgcol { display: flex; flex-direction: column; gap: 18px; }
+.fur-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.fur-hero-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.fur-hero-stat { display: flex; flex-direction: row; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); }
+.fur-hero-stat-icon { flex: 0 0 33px; width: 33px; height: 33px; background: #0B5BF4; color: #EFF4FD; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 15px; }
+.fur-hero-stat div { display: flex; flex-direction: column; }
+.fur-hero-stat strong { font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -0.9px; color: #0B5BF4; }
+.fur-hero-stat div span { font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+
+/* icon tiles + cards */
+.fur-icon-tile { width: 56px; height: 56px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 26px; padding: 15px; }
+.fur-icon-tile-sm { width: 46px; height: 46px; border-radius: 13px; display: flex; align-items: center; justify-content: center; font-size: 20px; padding: 13px; }
+.fur-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.fur-tile-orange { background: #F97316; color: #FFF1E7; }
+.fur-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; display: flex; flex-direction: column; text-align: left; }
+.fur-card p { margin-bottom: 0; }
+.fur-close { text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; margin: 24px 0 0; }
+
+/* grids */
+.fur-grid-problem, .fur-grid-whyus { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.fur-grid-services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 32px; }
+.fur-grid-journey { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+.fur-grid-acq { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+.fur-grid-retention { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.fur-grid-platforms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+.fur-grid-framework { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.fur-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+.fur-grid-insights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+
+/* problem cards (§2, orange icon tiles) */
+.fur-problem-card { padding: 32px; gap: 14px; }
+.fur-problem-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -0.4px; color: #091325; margin-bottom: 0; }
+.fur-problem-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+
+/* service cards (§3, numbered + icon) */
+.fur-service-card { padding: 26px 24px; gap: 11px; }
+.fur-step-num { background: #0B5BF4; width: 46px; height: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 17px; font-weight: 800; margin-bottom: 8px; align-self: flex-start; }
+.fur-svc-title-row { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.fur-svc-title-row h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -0.4px; color: #091325; }
+.fur-svc-title-row h3 a { color: #091325; }
+.fur-service-card p { font-size: 15px; line-height: 1.6; color: #5D6675; }
+.fur-service-card p a { color: #0B5BF4; }
+
+/* journey (§4) */
+.fur-journey-steps { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 8px; }
+.fur-journey-step-wrap { display: flex; flex-direction: row; align-items: center; gap: 12px; }
+.fur-journey-step { display: inline-flex; align-items: center; background: #fff; border: 1px solid #E6EBF3; border-radius: 999px; padding: 10px 18px; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.3; color: #091325; }
+.fur-journey-arrow { font-size: 14px; color: #0B5BF4; }
+.fur-journey-card { padding: 28px 26px; gap: 12px; }
+.fur-journey-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -0.4px; color: #091325; margin-bottom: 0; }
+.fur-journey-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+
+/* splits (§5, §9) */
+.fur-split { display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 48px; flex-wrap: wrap; margin-top: 8px; }
+.fur-split-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.fur-split-body { font-size: 17px; line-height: 1.7; color: #5D6675; margin-bottom: 0; }
+.fur-split-text .check-list { margin: 0; }
+.fur-split-text .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fur-split-btn { margin-top: 6px; }
+.fur-split-img { width: 43%; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.fur-split-img img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.fur-split-img figcaption { font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; }
+
+/* split headers (§6, §7) */
+.fur-split-head { display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 48px; flex-wrap: wrap; margin-bottom: 40px; }
+.fur-split-head-text { width: 52%; display: flex; flex-direction: column; gap: 16px; }
+.fur-page.section .fur-split-head-text h2 { text-align: left; margin-bottom: 0; }
+.fur-page.section .fur-split-head-text .lead { text-align: left; margin-bottom: 0; }
+.fur-split-head-img { width: 43%; }
+.fur-split-head-img img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+
+/* acquisition / conversion cards (§6, §7) */
+.fur-acq-card { padding: 28px 26px; gap: 12px; }
+.fur-acq-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -0.4px; color: #091325; margin-bottom: 0; }
+.fur-acq-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+.fur-acq-card .check-list { margin: 0; }
+.fur-acq-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+
+/* retention loop + cards (§8) */
+.fur-loop { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 8px; }
+.fur-loop-step-wrap { display: flex; flex-direction: row; align-items: center; gap: 12px; }
+.fur-loop-step { display: inline-flex; align-items: center; background: #fff; border: 1px solid #E6EBF3; border-radius: 999px; padding: 10px 18px; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.3; color: #091325; }
+.fur-loop-arrow { font-size: 14px; color: #0B5BF4; }
+.fur-retention-card { padding: 28px 26px; gap: 12px; }
+.fur-retention-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -0.4px; color: #091325; margin-bottom: 0; }
+.fur-retention-card .check-list { margin: 0; }
+.fur-retention-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+
+/* platform groups (§10) */
+.fur-platform-card { padding: 30px 28px; gap: 12px; }
+.fur-platform-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -0.4px; color: #091325; margin-bottom: 0; }
+.fur-platform-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+.fur-platform-links { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.fur-platform-links a { font-size: 15.5px; font-weight: 700; line-height: 1.5; color: #0B5BF4; }
+
+/* by business model rows (§11) */
+.fur-model-rows { margin-top: 32px; }
+.fur-model-row { display: flex; flex-direction: row; gap: 24px; padding: 20px 4px; border-bottom: 1px solid #E6EBF3; align-items: flex-start; }
+.fur-model-row h4 { width: 30%; font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -0.3px; color: #091325; margin-bottom: 0; flex-shrink: 0; }
+.fur-model-row p { width: 70%; font-size: 15.5px; line-height: 1.65; color: #1B2437; margin-bottom: 0; }
+.fur-model-row-head { padding: 0 4px 14px; border-bottom: 2px solid #091325; }
+.fur-model-row-head h4 { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 700; line-height: 1.4; letter-spacing: 1.2px; color: #6B7280; text-transform: uppercase; }
+
+/* framework steps (§12) */
+.fur-step-card { padding: 32px 26px; gap: 9px; }
+.fur-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -0.3px; color: #091325; }
+.fur-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; }
+
+/* why-us cards (§13, 46px blue tiles on live) */
+.fur-whyus-card { padding: 32px; gap: 14px; }
+.fur-whyus-card .fur-icon-tile-sm { margin-bottom: 8px; }
+.fur-whyus-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -0.4px; color: #091325; margin-bottom: 11px; }
+.fur-whyus-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+
+/* results case cards (§14) */
+.fur-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.fur-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -0.5px; color: #091325; margin-bottom: 0; }
+.fur-case-card .fur-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.fur-case-label { font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.fur-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fur-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.fur-metric { display: flex; flex-direction: column; gap: 2px; }
+.fur-metric strong { font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -0.8px; color: #0D9668; }
+.fur-metric span { font-size: 13px; font-weight: 500; line-height: 1.4; color: #6B7280; }
+.fur-case-btns { margin-top: 34px; justify-content: center; }
+
+/* insight cards (§15) */
+.fur-insight-card { padding: 22px 22px 26px; gap: 7px; }
+.fur-insight-card img { border-radius: 12px; width: 100%; }
+.fur-insight-card h4 { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 700; line-height: 1.4; letter-spacing: 1.2px; color: #6B7280; text-transform: uppercase; margin: 8px 0 0; }
+.fur-insight-card h3 { font-size: 20px; font-weight: 800; line-height: 1.3; letter-spacing: -0.4px; color: #091325; margin-bottom: 0; }
+.fur-insight-card h3 a { color: #091325; }
+.fur-insight-card p { font-size: 15px; line-height: 1.6; color: #5D6675; }
+.fur-insights-btn { margin-top: 34px; justify-content: center; }
+
+/* FAQ (§16) */
+.fur-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.fur-page .faq-item { margin-bottom: 0; border: 1px solid #E6EBF3; border-radius: 16px; }
+.fur-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 8px 28px -12px rgb(9 19 37 / .18); }
+.fur-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; font-weight: 700; line-height: 1.45; color: #091325; align-items: flex-start; }
+.fur-page .faq-q:hover { color: #0B5BF4; }
+.fur-page .faq-toggle { width: 26px; height: 26px; flex: 0 0 26px; border-radius: 50%; background: #EFF4FD; color: #0B5BF4; display: flex; align-items: center; justify-content: center; font-size: 15px; transition: transform .2s ease, background .2s ease, color .2s ease; }
+.fur-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: #0B5BF4; color: #fff; }
+.fur-page .faq-a { padding: 0 26px 24px; font-size: 15.5px; line-height: 1.72; color: #5D6675; }
+.fur-page .faq-a p { max-width: 70ch; }
+
+/* final CTA (§17) */
+.fur-page.section.fur-cta { padding-top: 90px; }
+.fur-page.final-cta-blue h2 { color: #fff; }
+.fur-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+
+@media (max-width: 1024px) {
+  .fur-page.section { padding: 72px 0; }
+  .fur-page.hero { padding: 72px 0; }
+  .fur-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .fur-page.hero h1 { font-size: 40px; }
+  .fur-hero-stat strong { font-size: 21px; }
+  .fur-page.section h2 { font-size: 36px; }
+  .fur-grid-problem, .fur-grid-services, .fur-grid-whyus { grid-template-columns: repeat(2, 1fr); }
+  .fur-grid-journey, .fur-grid-acq, .fur-grid-platforms, .fur-grid-framework, .fur-case-grid, .fur-grid-insights { grid-template-columns: repeat(2, 1fr); }
+  .fur-grid-retention { grid-template-columns: repeat(2, 1fr); }
+  .fur-split-text, .fur-split-img, .fur-split-head-text, .fur-split-head-img { width: 100%; }
+  .fur-split { gap: 32px; }
+  .fur-split-head { gap: 32px; }
+  .fur-model-row h4 { font-size: 17px; }
+  .fur-metric strong { font-size: 24px; }
+  .fur-page.final-cta-blue .container { padding: 44px 24px; }
+  .fur-page .faq-list { width: 88%; }
+}
+
+@media (max-width: 767px) {
+  .fur-page.section { padding: 56px 0; }
+  .fur-page.hero { padding: 56px 0; }
+  .fur-page.hero h1 { font-size: 32px; }
+  .fur-page.hero .lead { font-size: 18px; }
+  .fur-hero-stats { margin-top: -30px; }
+  .fur-hero-stat strong { font-size: 20px; }
+  .fur-hero-stat span { font-size: 15px; }
+  .fur-page.section h2 { font-size: 30px; }
+  .fur-page.section .lead { font-size: 16px; }
+  .fur-grid-problem, .fur-grid-services, .fur-grid-journey, .fur-grid-acq, .fur-grid-retention, .fur-grid-platforms, .fur-grid-framework, .fur-grid-whyus, .fur-case-grid, .fur-grid-insights { grid-template-columns: 1fr; }
+  .fur-case-metrics { grid-template-columns: repeat(3, 1fr); }
+  .fur-metric strong { font-size: 23px; }
+  .fur-model-row { flex-direction: column; gap: 6px; }
+  .fur-model-row h4, .fur-model-row p { width: 100%; }
+  .fur-model-row-head h4 { width: 100%; }
+  .fur-problem-card, .fur-service-card, .fur-journey-card, .fur-acq-card, .fur-retention-card, .fur-platform-card, .fur-step-card, .fur-whyus-card, .fur-case-card { padding: 26px 24px; }
+  .fur-insight-card { padding: 26px 24px; }
+  .fur-page .faq-list { width: 100%; }
+  .fur-page.section.fur-cta { padding-top: 56px; }
 }
 
 
