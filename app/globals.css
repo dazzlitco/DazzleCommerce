@@ -10361,7 +10361,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .csk-head .csk-lead { margin-bottom: 0; }
 .csk-lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
 .csk-close { font-size: 15.5px; line-height: 1.7; color: #6B7280; text-align: center; margin-top: 24px; }
-.csk-page.hero { background: #F7F9FC; padding: 86px 0 90px; }
+.csk-page.hero { background: #F7F9FC; padding: 84px 0 88px; }
 .csk-hero-grid { display: grid; grid-template-columns: 55% 40%; gap: 52px; align-items: start; }
 .csk-hero-text { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .csk-page.hero h1 { font-size: 48px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; margin: 0; }
@@ -10431,7 +10431,7 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .csk-why-card h3 { font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -0.4px; color: #091325; margin: 0; }
 .csk-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin: 0; }
 .csk-wwnhw { margin-top: 40px; }
-.csk-wwnhw h3 { font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -0.4px; color: #091325; text-align: left; margin: 0 0 12px; }
+.csk-wwnhw p.csk-wwnhw-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #B45309; text-align: left; margin: 0 0 12px; }
 .csk-wwnhw p { font-size: 16px; line-height: 1.75; color: #1B2437; text-align: left; margin: 0; }
 .csk-quote-band { background: #091325; border-radius: 22px; padding: 52px 44px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
 .csk-quote-icon { font-size: 26px; color: #5D9BFF; }

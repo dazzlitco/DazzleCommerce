@@ -746,7 +746,7 @@ export default function KitchenaryCaseStudyPage() {
             ))}
           </div>
           <div className="csk-wwnhw">
-            <h3>WHAT WOULD NOT HAVE WORKED</h3>
+            <p className="csk-wwnhw-label">WHAT WOULD NOT HAVE WORKED</p>
             <p>
               The original brief was to lower cost per acquisition, and doing that would have made the
               reporting look better while the business got worse: a cheaper click on an order that loses
