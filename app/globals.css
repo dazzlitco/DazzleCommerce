@@ -13411,6 +13411,190 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .tpb-o.key b { font-size: 30px; }
 }
 
+/* LTV Calculator (Tools 10). Mirrors the .tpb-* PPC block 1:1 except where
+   LTV control (post-2183 CSS + served HTML) differs:
+   - Hero image: max-width 860px centred, aspect-ratio 16/9 (4/3 at <=767),
+     radius 18px + shadow (PPC has NO cap/aspect on the hero img).
+   - Reading image: aspect-ratio 4/3 (16/10 at <=767), radius 18px + shadow.
+   - Next card images: aspect-ratio 16/10, radius 12px.
+   - Desktop section padding 100px / CTA wrapper 90px 0 100px (tsp/tfb pattern).
+   - Hero padding 40px 0 70px (same as PPC live); H1 45px left; all 6 H2s
+     CENTER 44px; all 5 eyebrows are pills (#EFF4FD/999px) — the walkthrough's
+     "Next is NOT a pill chip" is FALSE, proven in CSS (parent container
+     6c13707: bg #EFF4FD, border #DCE8FE, radius 999px, padding 7px 18px 7px
+     15px, align-self center). Hero pills: TWO (Calculator -> /tools/,
+     Retention -> /email-retention-marketing/); breadcrumb ends at plain
+     "LTV" (no Calculator link). Reading is a SPLIT (52%/43%), not stacked.
+   - Buttons are the live 12px-radius rectangles (.tlv-btn*), NOT homepage
+     pills — same as PPC.
+   - FAQ 70%/880px (88% <=1024, 100% <=640), answers 15.5px/1.72, 70ch
+     — the LiteSpeed n-accordion rule (see the Tools 01-04 FAQ fix).
+   - CTA is the GRADIENT panel (container 7dc4905 carries
+     background_background:"gradient", radius 28px, padding 72px 56px);
+     CTA buttons -> /ecommerce-audit/ + /book-a-strategy-call/ (the
+     walkthrough's /free-ecommerce-audit/ + /contact/book-a-strategy-call/
+     are 0x in control). Footer intro is LONG in control; shared Footer
+     untouched. Header CTA is Calendly /30min; Header untouched.
+   - Calculator: Calculator.tsx MUST use .tlv-* classes only (see the Tools 08
+     defect: bare dzc* classes have no CSS rules and shipped unstyled).
+     verify.py checks the calculator's computed styles, not just copy. */
+.tlv-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.tlv-page.section { padding-top: 100px; padding-bottom: 100px; }
+.tlv-page.section.tlv-cta { padding-top: 90px; padding-bottom: 100px; }
+.tlv-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.tlv-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.tlv-eyebrow i { font-size: 16px; }
+.tlv-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.tlv-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.tlv-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.tlv-crumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.tlv-crumb a { color: #6B7280; text-decoration: none; }
+.tlv-hero-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.tlv-hero-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.tlv-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
+.tlv-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.tlv-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.tlv-stats { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.tlv-stat { display: flex; flex-direction: column; gap: 3px; width: 22%; }
+.tlv-stat-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; }
+.tlv-stat-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.tlv-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.tlv-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.tlv-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.tlv-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tlv-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.tlv-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; max-width: 860px; margin-left: auto; margin-right: auto; width: 100%; }
+.tlv-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 16/9; object-fit: cover; }
+.tlv-hero-summary { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* The calculator tool (port of the live .dzc inline styles) */
+.tlv-tool { font-family: "DM Sans", system-ui, sans-serif; color: #5D6675; background: #fff; border: 1px solid #E6EBF3; border-radius: 20px; padding: 30px; box-shadow: 0 18px 44px -18px rgb(9 19 37 / .16); }
+.tlv-tool * { box-sizing: border-box; }
+.tlv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.tlv-f { display: flex; flex-direction: column; gap: 6px; }
+.tlv-f label { font-weight: 700; font-size: 14px; color: #091325; line-height: 1.4; }
+.tlv-hint { font-size: 12.5px; color: #6B7280; line-height: 1.5; }
+.tlv-ip { position: relative; display: flex; }
+.tlv-ip i { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); font-style: normal; font-size: 15px; color: #6B7280; pointer-events: none; }
+.tlv-ip i.sfx { left: auto; right: 13px; }
+.tlv-tool input { width: 100%; font-family: inherit; font-size: 16px; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 10px; padding: 12px 14px; line-height: 1.4; }
+.tlv-tool input.pre { padding-left: 28px; }
+.tlv-tool input.sfx { padding-right: 36px; }
+.tlv-tool input:focus-visible { outline: 2px solid #0B5BF4; outline-offset: 1px; border-color: #0B5BF4; }
+.tlv-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 1px; background: #E6EBF3; border: 1px solid #E6EBF3; border-radius: 14px; overflow: hidden; margin-top: 26px; }
+.tlv-o { background: #F7F9FC; padding: 18px; display: flex; flex-direction: column; gap: 4px; }
+.tlv-o.key { background: #EFF4FD; }
+.tlv-o b { font-family: "Plus Jakarta Sans", sans-serif; font-size: 29px; font-weight: 800; letter-spacing: -1px; line-height: 1.12; color: #0B5BF4; font-variant-numeric: tabular-nums; }
+.tlv-o.key b { font-size: 35px; }
+.tlv-o.warn b { color: #B45309; }
+.tlv-o.good b { color: #0D9668; }
+.tlv-lb { font-size: 13px; font-weight: 700; line-height: 1.4; color: #1B2437; }
+.tlv-sb { font-size: 12.5px; color: #6B7280; line-height: 1.5; }
+.tlv-note { margin: 18px 0 0; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.tlv-note strong { color: #1B2437; }
+/* Reading it: split */
+.tlv-split { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.tlv-split-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.tlv-split-text p { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.78; color: #5D6675; margin: 0; text-align: left; }
+.tlv-split-img { width: 43%; }
+.tlv-split-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 4/3; object-fit: cover; }
+.tlv-check { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.tlv-check li { display: flex; gap: 10px; align-items: flex-start; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.tlv-check li i { color: #0D9668; font-size: 19px; flex-shrink: 0; margin-top: 2px; }
+/* Getting it wrong */
+.tlv-wrong-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tlv-wrong-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tlv-wrong-head { display: flex; align-items: center; gap: 13px; }
+.tlv-icon-tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; min-width: 46px; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; font-size: 20px; }
+.tlv-wrong-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tlv-wrong-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.tlv-closing { font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.tlv-closing a { color: #0B5BF4; }
+/* Next */
+.tlv-grid-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tlv-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.tlv-card img { width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 16/10; object-fit: cover; }
+.tlv-card h4 { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.tlv-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tlv-card h3 a { color: #091325; text-decoration: none; }
+.tlv-card h3 a:hover { color: #0B5BF4; }
+.tlv-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.tlv-guides { display: flex; flex-direction: row; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+/* FAQ: 70% / max-width 880px centred (dz-site-fixes inline CSS for the
+   n-accordion widget on this page), 88% at <=1024, 100% at <=640. Answers
+   15.5px/1.72, max-width 70ch — the n-accordion .e-con p rule. */
+.tlv-page.tlv-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.tlv-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.tlv-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.tlv-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.tlv-page .faq-q:hover { color: #0B5BF4; }
+.tlv-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.tlv-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.tlv-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.tlv-page .faq-a a { color: #0B5BF4; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector).
+   Control (container 731896c): linear-gradient(125deg,#0B5BF4,#0A44C4),
+   radius 28px, padding 72px 56px. */
+.tlv-cta .tlv-head { gap: 18px; padding-bottom: 0; }
+.tlv-cta h2 { color: #fff; }
+.tlv-cta .tlv-lead { color: #CFE0FE; max-width: 640px; }
+.tlv-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.tlv-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tlv-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.tlv-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tlv-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .tlv-page.section { padding-top: 72px; padding-bottom: 72px; }
+  .tlv-page.section.tlv-cta { padding-top: 72px; padding-bottom: 72px; }
+  .tlv-hero { padding-top: 72px; padding-bottom: 72px; }
+  .tlv-page h2 { font-size: 36px; }
+  .tlv-hero h1 { font-size: 35px; }
+  .tlv-wrong-card h3 { font-size: 18px; }
+  .tlv-stat { width: 100%; }
+  .tlv-split-text, .tlv-split-img { width: 100%; }
+  .tlv-grid-cards { grid-template-columns: repeat(2, 1fr); }
+  .tlv-wrong-grid { grid-template-columns: repeat(2, 1fr); }
+  .tlv-page.tlv-faq .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .tlv-page.section { padding-top: 56px; padding-bottom: 56px; }
+  .tlv-page.section.tlv-cta { padding-top: 56px; padding-bottom: 56px; }
+  .tlv-hero { padding-top: 56px; padding-bottom: 56px; }
+  .tlv-page h2 { font-size: 30px; }
+  .tlv-hero h1 { font-size: 28px; }
+  .tlv-hero-intro { font-size: 18px; }
+  .tlv-lead { font-size: 16px; }
+  .tlv-split-text p { font-size: 16px; }
+  .tlv-crumb { font-size: 15px; }
+  .tlv-hero-pill { font-size: 15px; }
+  .tlv-hero-summary { font-size: 15px; }
+  .tlv-stats { padding: 16px; }
+  .tlv-stat-label { font-size: 15px; }
+  .tlv-stat-value { font-size: 15px; }
+  .tlv-card { padding: 26px 24px; }
+  .tlv-card h4 { font-size: 11.5px; }
+  .tlv-card h3 { font-size: 17px; }
+  .tlv-card p { font-size: 15px; }
+  .tlv-wrong-card { padding: 26px 24px; }
+  .tlv-wrong-card h3 { font-size: 17px; }
+  .tlv-wrong-card p { font-size: 15px; }
+  .tlv-grid-cards { grid-template-columns: 1fr; }
+  .tlv-wrong-grid { grid-template-columns: 1fr; }
+  .tlv-hero-img img { aspect-ratio: 4/3; }
+  .tlv-split-img img { aspect-ratio: 16/10; }
+  .tlv-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 640px) {
+  .tlv-page.tlv-faq .faq-list { width: 100%; }
+  .tlv-page .faq-q { padding: 19px 20px; font-size: 16px; }
+  .tlv-page .faq-a { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 600px) {
+  .tlv-tool { padding: 20px; }
+  .tlv-o b { font-size: 26px; }
+  .tlv-o.key b { font-size: 30px; }
+}
+
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
