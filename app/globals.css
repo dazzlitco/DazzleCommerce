@@ -12079,6 +12079,131 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 }
 
 
+/* Tools index */
+.tli-page.section { padding-top: 100px; padding-bottom: 100px; }
+.tli-page.section.tli-cta { padding-top: 90px; padding-bottom: 100px; }
+.tli-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.tli-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.tli-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.tli-eyebrow i { font-size: 16px; }
+.tli-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.tli-closing { font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.tli-closing a { color: #0B5BF4; }
+.tli-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.tli-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.tli-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tli-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.tli-guides { display: flex; flex-direction: row; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+/* Hero */
+.tli-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.tli-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.tli-crumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.tli-crumb a { color: #6B7280; text-decoration: none; }
+.tli-hero-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.tli-hero-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; }
+.tli-hero-pill a { color: #0A4ED4; text-decoration: none; }
+.tli-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.tli-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.tli-stats { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.tli-stat { display: flex; flex-direction: column; gap: 3px; width: 22%; }
+.tli-stat-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; }
+.tli-stat-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.tli-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.tli-hero-img { display: flex; flex-direction: column; gap: 14px; }
+.tli-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.tli-hero-caption { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Why split */
+.tli-split { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.tli-split-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.tli-split-text p { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.78; color: #5D6675; margin: 0; text-align: left; }
+.tli-split-img { width: 43%; }
+.tli-split-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.tli-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.tli-checks li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.tli-checks li i { color: #0D9668; font-size: 19px; line-height: 1.6; }
+/* Tool cards */
+.tli-tools { background: #fff; }
+.tli-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tli-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.tli-card img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.tli-card h4 { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.tli-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tli-card h3 a { color: #091325; text-decoration: none; }
+.tli-card h3 a:hover { color: #0B5BF4; }
+.tli-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+/* Before you start */
+.tli-before-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.tli-before-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; }
+.tli-icon-tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; font-size: 20px; }
+.tli-before-card h3, .tli-limit h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tli-before-card h3 a { color: #091325; text-decoration: none; }
+.tli-before-card h3 a:hover { color: #0B5BF4; }
+.tli-bullets { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.tli-bullets li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.tli-bullets li i { color: #0B5BF4; font-size: 19px; line-height: 1.6; }
+/* Limits */
+.tli-limits-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tli-limit { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tli-limit p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.tli-limit p a { color: #0B5BF4; }
+.tli-limits .tli-closing, .tli-coming .tli-closing { font-size: 15px; }
+/* Coming next */
+.tli-coming { background: #F7F9FC; }
+.tli-coming-card img { border-radius: 14px; }
+.tli-card p.tli-coming-cat { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.3; letter-spacing: .3px; color: #6D3FD4; }
+.tli-coming-card h3 { font-size: 19px; line-height: 1.35; }
+.tli-coming-card p { font-size: 15px; line-height: 1.65; }
+.tli-card p.tli-status { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #6B7280; }
+/* FAQ: full container width (control e589dce has no width rule) */
+.tli-page.faq-list { max-width: none; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.tli-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.tli-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.tli-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.tli-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.tli-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.tli-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.tli-page .faq-a a { color: #0B5BF4; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.tli-cta .tli-head { gap: 18px; padding-bottom: 0; }
+.tli-cta h2 { color: #fff; }
+.tli-cta .tli-lead { color: #CFE0FE; max-width: 640px; }
+.tli-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.tli-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tli-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.tli-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tli-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .tli-page.section { padding-top: 72px; padding-bottom: 72px; }
+  .tli-page.section.tli-cta { padding-top: 72px; padding-bottom: 72px; }
+  .tli-hero { padding-top: 72px; padding-bottom: 72px; }
+  .tli-page h2 { font-size: 36px; }
+  .tli-hero h1 { font-size: 35px; }
+  .tli-lead { font-size: 16px; }
+  .tli-hero-intro { font-size: 18px; }
+  .tli-split-text p { font-size: 16px; }
+  .tli-stat { width: 100%; }
+  .tli-split-text, .tli-split-img { width: 100%; }
+  .tli-grid { grid-template-columns: repeat(2, 1fr); }
+  .tli-before-grid { grid-template-columns: repeat(2, 1fr); }
+  .tli-limits-grid { grid-template-columns: repeat(2, 1fr); }
+  .tli-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 767px) {
+  .tli-page.section { padding-top: 56px; padding-bottom: 56px; }
+  .tli-page.section.tli-cta { padding-top: 56px; padding-bottom: 56px; }
+  .tli-hero { padding-top: 56px; padding-bottom: 56px; }
+  .tli-page h2 { font-size: 30px; }
+  .tli-hero h1 { font-size: 28px; }
+  .tli-card { padding: 26px 24px; }
+  .tli-card h3 { font-size: 17px; }
+  .tli-before-card { padding: 26px 24px; }
+  .tli-before-card h3, .tli-limit h3 { font-size: 17px; }
+  .tli-coming-card h3 { font-size: 18px; }
+  .tli-grid { grid-template-columns: 1fr; }
+  .tli-before-grid { grid-template-columns: 1fr; }
+  .tli-limits-grid { grid-template-columns: 1fr; }
+}
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
