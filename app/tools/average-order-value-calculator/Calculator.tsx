@@ -78,11 +78,11 @@ export default function Calculator() {
   }, [rev, orders, items, margin, thresh, uplift]);
 
   return (
-    <div className="dzc">
-      <div className="dzc-grid">
-        <div className="dzc-f">
+    <div className="tav-tool">
+      <div className="tav-grid">
+        <div className="tav-f">
           <label htmlFor="av_rev">Revenue in the period</label>
-          <span className="dzc-ip">
+          <span className="tav-ip">
             <i>$</i>
             <input
               type="number"
@@ -95,13 +95,13 @@ export default function Calculator() {
               onChange={(e) => setRev(e.target.value)}
             />
           </span>
-          <span className="hint">
+          <span className="tav-hint">
             Net of discounts and returns, before tax and delivery income.
           </span>
         </div>
-        <div className="dzc-f">
+        <div className="tav-f">
           <label htmlFor="av_orders">Orders in the period</label>
-          <span className="dzc-ip">
+          <span className="tav-ip">
             <input
               type="number"
               inputMode="decimal"
@@ -113,13 +113,13 @@ export default function Calculator() {
               onChange={(e) => setOrders(e.target.value)}
             />
           </span>
-          <span className="hint">
+          <span className="tav-hint">
             Completed orders over exactly the same date range.
           </span>
         </div>
-        <div className="dzc-f">
+        <div className="tav-f">
           <label htmlFor="av_items">Items sold</label>
-          <span className="dzc-ip">
+          <span className="tav-ip">
             <input
               type="number"
               inputMode="decimal"
@@ -131,13 +131,13 @@ export default function Calculator() {
               onChange={(e) => setItems(e.target.value)}
             />
           </span>
-          <span className="hint">
+          <span className="tav-hint">
             Total units across those orders, not distinct products.
           </span>
         </div>
-        <div className="dzc-f">
+        <div className="tav-f">
           <label htmlFor="av_margin">Contribution margin</label>
-          <span className="dzc-ip">
+          <span className="tav-ip">
             <input
               type="number"
               inputMode="decimal"
@@ -151,13 +151,13 @@ export default function Calculator() {
             />
             <i className="sfx">%</i>
           </span>
-          <span className="hint">
+          <span className="tav-hint">
             After cost of goods, fees and delivery. Not gross margin.
           </span>
         </div>
-        <div className="dzc-f">
+        <div className="tav-f">
           <label htmlFor="av_thresh">Free delivery threshold</label>
-          <span className="dzc-ip">
+          <span className="tav-ip">
             <i>$</i>
             <input
               type="number"
@@ -170,14 +170,14 @@ export default function Calculator() {
               onChange={(e) => setThresh(e.target.value)}
             />
           </span>
-          <span className="hint">
+          <span className="tav-hint">
             The basket value at which delivery becomes free. Enter 0 if you
             have none.
           </span>
         </div>
-        <div className="dzc-f">
+        <div className="tav-f">
           <label htmlFor="av_uplift">Uplift to test</label>
-          <span className="dzc-ip">
+          <span className="tav-ip">
             <input
               type="number"
               inputMode="decimal"
@@ -190,48 +190,48 @@ export default function Calculator() {
             />
             <i className="sfx">%</i>
           </span>
-          <span className="hint">
+          <span className="tav-hint">
             A relative increase in average order value you want to price.
           </span>
         </div>
       </div>
-      <div className="dzc-out">
-        <div className="dzc-o key">
-          <span className="lb">Average order value</span>
+      <div className="tav-out">
+        <div className="tav-o key">
+          <span className="tav-lb">Average order value</span>
           <b id="av_out_aov">{out.aov}</b>
-          <span className="sb">Revenue ÷ orders. The headline number.</span>
+          <span className="tav-sb">Revenue ÷ orders. The headline number.</span>
         </div>
-        <div className="dzc-o">
-          <span className="lb">Items per order</span>
+        <div className="tav-o">
+          <span className="tav-lb">Items per order</span>
           <b id="av_out_upt">{out.upt}</b>
-          <span className="sb">Lever one: how many things go in a basket.</span>
+          <span className="tav-sb">Lever one: how many things go in a basket.</span>
         </div>
-        <div className="dzc-o">
-          <span className="lb">Average item price</span>
+        <div className="tav-o">
+          <span className="tav-lb">Average item price</span>
           <b id="av_out_price">{out.price}</b>
-          <span className="sb">Lever two: what each of those things costs.</span>
+          <span className="tav-sb">Lever two: what each of those things costs.</span>
         </div>
-        <div className={`dzc-o${out.gapCls}`}>
-          <span className="lb">Threshold gap</span>
+        <div className={`tav-o${out.gapCls}`}>
+          <span className="tav-lb">Threshold gap</span>
           <b id="av_out_gap">{out.gap}</b>
-          <span className="sb">
+          <span className="tav-sb">
             Threshold minus AOV. Green when it sits 8–25% above.
           </span>
         </div>
-        <div className="dzc-o">
-          <span className="lb">AOV at your uplift</span>
+        <div className="tav-o">
+          <span className="tav-lb">AOV at your uplift</span>
           <b id="av_out_new">{out.newAov}</b>
-          <span className="sb">What the target would actually look like.</span>
+          <span className="tav-sb">What the target would actually look like.</span>
         </div>
-        <div className={`dzc-o${out.extraCls}`}>
-          <span className="lb">Extra contribution</span>
+        <div className={`tav-o${out.extraCls}`}>
+          <span className="tav-lb">Extra contribution</span>
           <b id="av_out_extra">{out.extra}</b>
-          <span className="sb">
+          <span className="tav-sb">
             What that uplift adds per period at your margin.
           </span>
         </div>
       </div>
-      <p className="dzc-note">
+      <p className="tav-note">
         Average order value = revenue ÷ orders. It is the product of two
         things you can act on separately: items per order (orders ÷ items
         inverted) and average item price. Raising AOV means moving one of

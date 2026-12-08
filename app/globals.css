@@ -13043,6 +13043,8 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .trv-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
 .trv-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
 .trv-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+.trv-page.section { padding-top: 100px; padding-bottom: 100px; }
+.trv-page.section.trv-cta { padding-top: 90px; padding-bottom: 100px; }
 @media (max-width: 1024px) {
   .trv-page.section { padding-top: 72px; padding-bottom: 72px; }
   .trv-page.section.trv-cta { padding-top: 72px; padding-bottom: 72px; }
@@ -13189,6 +13191,8 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .tav-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
 .tav-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
 .tav-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+.tav-page.section { padding-top: 100px; padding-bottom: 100px; }
+.tav-page.section.tav-cta { padding-top: 90px; padding-bottom: 100px; }
 @media (max-width: 1024px) {
   .tav-page.section { padding-top: 72px; padding-bottom: 72px; }
   .tav-page.section.tav-cta { padding-top: 72px; padding-bottom: 72px; }
