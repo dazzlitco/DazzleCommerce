@@ -14395,6 +14395,217 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .tcl-o.key b { font-size: 30px; }
 }
 
+/* Customer Acquisition Cost Calculator (Tools 15). Mirrors the .tta-*
+   (TACoS) block 1:1 — CAC control (served HTML + LiteSpeed CSS + inline
+   .dzc styles) matches the TACoS structure exactly:
+   - Walkthrough is a VARIANT in many places; this page is built from
+     control-copy.txt (served DOM / JSON-LD / inline script). Walkthrough-only
+     copy: hero intro, formula callout (short version), Reading P1/P2, all 4
+     wrong-card bodies, CTA body, footer SHORT intro.
+   - Hero is LEFT-aligned (H1 eb2a444 text-align:start, 45px; intro
+     text-align:start, 19px, max-width 800px; breadcrumb start). Hero
+     padding 40/70, bg #F7F9FC. Pills: TWO (Calculator -> /tools/,
+     Marketing -> /resources/); breadcrumb ends at plain "CAC". Hero caption
+     EXISTS (aa182ef, center, 13px #6B7280). Hero-img container 04ac88d has
+     NO max-width cap; img radius 18px, shadow; live file tc-hero.jpg is
+     1600x1000 (16/10), so the clone keeps 16/10.
+   - Calculator: SINGLE .dzc card (grid auto-fit minmax(210px,1fr) fields,
+     outputs auto-fit minmax(168px,1fr)) — the walkthrough's "inputs left
+     column, outputs right 2-col grid, light-grey panel" is FALSE. Script
+     ported 1:1 (see Calculator.tsx): blended tile is the key tile, warn iff
+     headroom < 0 (finite); headroom tile good iff headroom > 0, warn iff
+     headroom < 0 (finite). At defaults blended $43 warn, headroom -$6 warn.
+   - All 5 eyebrows are PILL chips (parents 128e3d1/ca2a855/0937259/
+     0d145a9/2f8cf64: bg #EFF4FD, border #DCE8FE, radius 999px, padding 7px
+     18px 7px 15px, margin-bottom 6px, justify-content:center) — the
+     walkthrough's "plain small blue text" is FALSE for all five. All 6 H2s
+     CENTER 44px (d198f25/bccad2f/bce6c37/3c3d9e8/3d1e971/dc4e90a all
+     text-align:center) — the walkthrough's "Next eyebrow + H2 LEFT" is
+     FALSE. Next head container 6ea0351 align-items:center.
+   - Reading is a SPLIT (text 52% / image 43%, gap 48px, row 49917b2).
+     Wrong grid is 3 columns at desktop (639eafb repeat(3,1fr), gap 22px),
+     2 cols <=1024, 1 col <=767 — 4 cards render 3+1. Icon tiles framed
+     solid #0B5BF4, 46px. Closing paragraph sits at the END of the Wrong
+     section, built as .tca-closing like .tta-closing.
+   - Next card 1 link is /tools/ecommerce-profit-margin-calculator/
+     (walkthrough's /tools/profit-margin-calculator/ is 0x in control);
+     card 3 link is /ecommerce-audit/ (walkthrough's
+     /free-ecommerce-audit/ is 0x). FAQ Q6 link is
+     /tools/customer-lifetime-value-calculator/ (walkthrough's
+     /tools/lifetime-value-calculator/ is 0x).
+   - CTA is the GRADIENT panel (inner container 807dc57:
+     linear-gradient(125deg,#0B5BF4,#0A44C4), radius 28px, padding 72px
+     56px); buttons -> /ecommerce-audit/ + /book-a-strategy-call/.
+     The walkthrough's "SOLID, no gradient" and its /free-ecommerce-audit/
+     + Calendly /strategy-call destinations are FALSE.
+   - FAQ 70%/880px (88% <=1024, 100% <=640), answers 15.5px/1.72, 70ch
+     — the dz-site-fixes inline n-accordion rule. The "keyboard hint" is
+     the n-accordion widget's aria-label only, NOT printed text — do not
+     render it (FaqAccordion aria-label gap, same as Tools 03/07-14).
+   - Footer intro is LONG in control; shared Footer untouched. Header CTA
+     is Calendly /30min (1x in control; /strategy-call 0x); Header
+     untouched. "desktop" appears 1x in control inside a JSON settings
+     blob (sticky_on) — NOT page text; do NOT reproduce it.
+   - Desktop section padding 100px / CTA wrapper 90px 0 100px (5x 100/100
+     + 1x 90/100 in live LiteSpeed CSS).
+   - Calculator.tsx MUST use .tca-* classes only (see the Tools 08
+     defect: bare dzc* classes have no CSS rules and shipped unstyled).
+     verify.py checks the calculator's computed styles, not just copy. */
+
+.tca-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.tca-page.section { padding-top: 100px; padding-bottom: 100px; }
+.tca-page.section.tca-cta { padding-top: 90px; padding-bottom: 100px; }
+.tca-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.tca-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.tca-eyebrow i { font-size: 16px; }
+.tca-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.tca-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.tca-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.tca-crumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.tca-crumb a { color: #6B7280; text-decoration: none; }
+.tca-hero-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.tca-hero-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.tca-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
+.tca-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.tca-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.tca-stats { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.tca-stat { display: flex; flex-direction: column; gap: 3px; width: 22%; }
+.tca-stat-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; }
+.tca-stat-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.tca-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.tca-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.tca-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.tca-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tca-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.tca-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; width: 100%; }
+.tca-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 16/10; object-fit: cover; }
+.tca-hero-summary { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* The calculator tool (port of the live .dzc inline styles) */
+.tca-tool { font-family: "DM Sans", system-ui, sans-serif; color: #5D6675; background: #fff; border: 1px solid #E6EBF3; border-radius: 20px; padding: 30px; box-shadow: 0 18px 44px -18px rgb(9 19 37 / .16); }
+.tca-tool * { box-sizing: border-box; }
+.tca-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.tca-f { display: flex; flex-direction: column; gap: 6px; }
+.tca-f label { font-weight: 700; font-size: 14px; color: #091325; line-height: 1.4; }
+.tca-hint { font-size: 12.5px; color: #6B7280; line-height: 1.5; }
+.tca-ip { position: relative; display: flex; }
+.tca-ip i { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); font-style: normal; font-size: 15px; color: #6B7280; pointer-events: none; }
+.tca-ip i.sfx { left: auto; right: 13px; }
+.tca-tool input { width: 100%; font-family: inherit; font-size: 16px; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 10px; padding: 12px 14px; line-height: 1.4; }
+.tca-tool input.pre { padding-left: 28px; }
+.tca-tool input.sfx { padding-right: 36px; }
+.tca-tool input:focus-visible { outline: 2px solid #0B5BF4; outline-offset: 1px; border-color: #0B5BF4; }
+.tca-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 1px; background: #E6EBF3; border: 1px solid #E6EBF3; border-radius: 14px; overflow: hidden; margin-top: 26px; }
+.tca-o { background: #F7F9FC; padding: 18px; display: flex; flex-direction: column; gap: 4px; }
+.tca-o.key { background: #EFF4FD; }
+.tca-o b { font-family: "Plus Jakarta Sans", sans-serif; font-size: 29px; font-weight: 800; letter-spacing: -1px; line-height: 1.12; color: #0B5BF4; font-variant-numeric: tabular-nums; }
+.tca-o.key b { font-size: 35px; }
+.tca-o.warn b { color: #B45309; }
+.tca-o.good b { color: #0D9668; }
+.tca-lb { font-size: 13px; font-weight: 700; line-height: 1.4; color: #1B2437; }
+.tca-sb { font-size: 12.5px; color: #6B7280; line-height: 1.5; }
+.tca-note { margin: 18px 0 0; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.tca-note strong { color: #1B2437; }
+/* Reading it: split */
+.tca-split { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.tca-split-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.tca-split-text p { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.78; color: #5D6675; margin: 0; text-align: left; }
+.tca-split-img { width: 43%; }
+.tca-split-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.tca-check { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.tca-check li { display: flex; gap: 10px; align-items: flex-start; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.tca-check li i { color: #0D9668; font-size: 19px; flex-shrink: 0; margin-top: 2px; }
+/* Getting it wrong */
+.tca-wrong-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tca-wrong-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tca-wrong-head { display: flex; align-items: center; gap: 13px; }
+.tca-icon-tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; min-width: 46px; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; font-size: 20px; }
+.tca-wrong-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tca-wrong-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.tca-closing { font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.tca-closing a { color: #0B5BF4; }
+/* Next */
+.tca-grid-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tca-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.tca-card img { width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 16/10; object-fit: cover; }
+.tca-card h4 { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.tca-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tca-card h3 a { color: #091325; text-decoration: none; }
+.tca-card h3 a:hover { color: #0B5BF4; }
+.tca-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.tca-guides { display: flex; flex-direction: row; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+/* FAQ: 70% / max-width 880px centred (dz-site-fixes inline CSS for the
+   n-accordion widget on this page), 88% at <=1024, 100% at <=640. Answers
+   15.5px/1.72, max-width 70ch — the n-accordion .e-con p rule. */
+.tca-page.tca-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.tca-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.tca-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.tca-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.tca-page .faq-q:hover { color: #0B5BF4; }
+.tca-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.tca-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.tca-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.tca-page .faq-a a { color: #0B5BF4; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector).
+   Control (container 6caa02d): linear-gradient(125deg,#0B5BF4,#0A44C4),
+   radius 28px, padding 72px 56px. */
+.tca-cta .tca-head { gap: 18px; padding-bottom: 0; }
+.tca-cta h2 { color: #fff; }
+.tca-cta .tca-lead { color: #CFE0FE; max-width: 640px; }
+.tca-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.tca-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tca-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.tca-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tca-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .tca-page.section { padding-top: 72px; padding-bottom: 72px; }
+  .tca-page.section.tca-cta { padding-top: 72px; padding-bottom: 72px; }
+  .tca-hero { padding-top: 72px; padding-bottom: 72px; }
+  .tca-page h2 { font-size: 36px; }
+  .tca-hero h1 { font-size: 35px; }
+  .tca-wrong-card h3 { font-size: 18px; }
+  .tca-stat { width: 100%; }
+  .tca-split-text, .tca-split-img { width: 100%; }
+  .tca-grid-cards { grid-template-columns: repeat(2, 1fr); }
+  .tca-wrong-grid { grid-template-columns: repeat(2, 1fr); }
+  .tca-page.tca-faq .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .tca-page.section { padding-top: 56px; padding-bottom: 56px; }
+  .tca-page.section.tca-cta { padding-top: 56px; padding-bottom: 56px; }
+  .tca-hero { padding-top: 56px; padding-bottom: 56px; }
+  .tca-page h2 { font-size: 30px; }
+  .tca-hero h1 { font-size: 28px; }
+  .tca-hero-intro { font-size: 18px; }
+  .tca-lead { font-size: 16px; }
+  .tca-split-text p { font-size: 16px; }
+  .tca-crumb { font-size: 15px; }
+  .tca-hero-pill { font-size: 15px; }
+  .tca-hero-summary { font-size: 15px; }
+  .tca-stats { padding: 16px; }
+  .tca-stat-label { font-size: 15px; }
+  .tca-stat-value { font-size: 15px; }
+  .tca-card { padding: 26px 24px; }
+  .tca-card h4 { font-size: 11.5px; }
+  .tca-card h3 { font-size: 17px; }
+  .tca-card p { font-size: 15px; }
+  .tca-wrong-card { padding: 26px 24px; }
+  .tca-wrong-card h3 { font-size: 17px; }
+  .tca-wrong-card p { font-size: 15px; }
+  .tca-grid-cards { grid-template-columns: 1fr; }
+  .tca-wrong-grid { grid-template-columns: 1fr; }
+  .tca-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 640px) {
+  .tca-page.tca-faq .faq-list { width: 100%; }
+  .tca-page .faq-q { padding: 19px 20px; font-size: 16px; }
+  .tca-page .faq-a { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 600px) {
+  .tca-tool { padding: 20px; }
+  .tca-o b { font-size: 26px; }
+  .tca-o.key b { font-size: 30px; }
+}
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
