@@ -13999,6 +13999,185 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 }
 
 
+/* Conversion Rate Calculator (Tools 13). Mirrors the .tta-* (TACoS) block 1:1.
+   Per-page differences proven in control (served HTML + inline
+   dz-site-fixes style block):
+   - Hero image container is capped at 860px and CENTERED; the img is
+     forced to 16/9 at desktop and 4/3 at <=767px (live inline rules).
+     TACoS had no cap and 16/10.
+   - Reading image is forced to 4/3 at desktop and 16/10 at <=767px
+     (live inline rules). TACoS forced no aspect on the reading image.
+   - Hero pill 2 -> /conversion-rate-optimization/ (walkthrough's
+     /resources/statistics/ecommerce-conversion-rate/ is the hero-intro
+     inline link only). CTA is the GRADIENT panel (walkthrough "solid"
+     is wrong). All 6 H2s CENTER, all 5 eyebrows are PILL chips
+     (walkthrough "left"/"plain" is wrong). Wrong grid is 3-col, not
+     4-col. Tile colours are FIXED classes per tile (key blue, Finished
+     checkout green, 10% lift amber) — the live script never toggles
+     classes. FAQ 70%/880px, answers 15.5px/1.72, 70ch.
+   - Footer intro is LONG in control; shared Footer untouched. Header CTA
+     is Calendly /30min; shared Header untouched.
+   - "desktop" in control is a JSON settings blob, a checklist item and a
+     Wrong-card body — NOT stray page text; not reproduced. */
+
+.tcn-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.tcn-page.section { padding-top: 100px; padding-bottom: 100px; }
+.tcn-page.section.tcn-cta { padding-top: 90px; padding-bottom: 100px; }
+.tcn-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.tcn-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.tcn-eyebrow i { font-size: 16px; }
+.tcn-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.tcn-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.tcn-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.tcn-crumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.tcn-crumb a { color: #6B7280; text-decoration: none; }
+.tcn-hero-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.tcn-hero-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.tcn-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
+.tcn-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.tcn-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.tcn-stats { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.tcn-stat { display: flex; flex-direction: column; gap: 3px; width: 22%; }
+.tcn-stat-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; }
+.tcn-stat-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.tcn-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.tcn-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.tcn-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.tcn-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tcn-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.tcn-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; width: 100%; max-width: 860px; margin-left: auto; margin-right: auto; }
+.tcn-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 16/9; object-fit: cover; }
+.tcn-hero-summary { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* The calculator tool (port of the live .dzc inline styles) */
+.tcn-tool { font-family: "DM Sans", system-ui, sans-serif; color: #5D6675; background: #fff; border: 1px solid #E6EBF3; border-radius: 20px; padding: 30px; box-shadow: 0 18px 44px -18px rgb(9 19 37 / .16); }
+.tcn-tool * { box-sizing: border-box; }
+.tcn-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.tcn-f { display: flex; flex-direction: column; gap: 6px; }
+.tcn-f label { font-weight: 700; font-size: 14px; color: #091325; line-height: 1.4; }
+.tcn-hint { font-size: 12.5px; color: #6B7280; line-height: 1.5; }
+.tcn-ip { position: relative; display: flex; }
+.tcn-ip i { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); font-style: normal; font-size: 15px; color: #6B7280; pointer-events: none; }
+.tcn-ip i.sfx { left: auto; right: 13px; }
+.tcn-tool input { width: 100%; font-family: inherit; font-size: 16px; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 10px; padding: 12px 14px; line-height: 1.4; }
+.tcn-tool input.pre { padding-left: 28px; }
+.tcn-tool input.sfx { padding-right: 36px; }
+.tcn-tool input:focus-visible { outline: 2px solid #0B5BF4; outline-offset: 1px; border-color: #0B5BF4; }
+.tcn-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 1px; background: #E6EBF3; border: 1px solid #E6EBF3; border-radius: 14px; overflow: hidden; margin-top: 26px; }
+.tcn-o { background: #F7F9FC; padding: 18px; display: flex; flex-direction: column; gap: 4px; }
+.tcn-o.key { background: #EFF4FD; }
+.tcn-o b { font-family: "Plus Jakarta Sans", sans-serif; font-size: 29px; font-weight: 800; letter-spacing: -1px; line-height: 1.12; color: #0B5BF4; font-variant-numeric: tabular-nums; }
+.tcn-o.key b { font-size: 35px; }
+.tcn-o.warn b { color: #B45309; }
+.tcn-o.good b { color: #0D9668; }
+.tcn-lb { font-size: 13px; font-weight: 700; line-height: 1.4; color: #1B2437; }
+.tcn-sb { font-size: 12.5px; color: #6B7280; line-height: 1.5; }
+.tcn-note { margin: 18px 0 0; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.tcn-note strong { color: #1B2437; }
+/* Reading it: split */
+.tcn-split { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.tcn-split-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.tcn-split-text p { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.78; color: #5D6675; margin: 0; text-align: left; }
+.tcn-split-img { width: 43%; }
+.tcn-split-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 4/3; object-fit: cover; }
+.tcn-check { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.tcn-check li { display: flex; gap: 10px; align-items: flex-start; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.tcn-check li i { color: #0D9668; font-size: 19px; flex-shrink: 0; margin-top: 2px; }
+/* Getting it wrong */
+.tcn-wrong-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tcn-wrong-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tcn-wrong-head { display: flex; align-items: center; gap: 13px; }
+.tcn-icon-tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; min-width: 46px; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; font-size: 20px; }
+.tcn-wrong-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tcn-wrong-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.tcn-closing { font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.tcn-closing a { color: #0B5BF4; }
+/* Next */
+.tcn-grid-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tcn-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.tcn-card img { width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 16/10; object-fit: cover; }
+.tcn-card h4 { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.tcn-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tcn-card h3 a { color: #091325; text-decoration: none; }
+.tcn-card h3 a:hover { color: #0B5BF4; }
+.tcn-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.tcn-guides { display: flex; flex-direction: row; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+/* FAQ: 70% / max-width 880px centred (dz-site-fixes inline CSS for the
+   n-accordion widget on this page), 88% at <=1024, 100% at <=640. Answers
+   15.5px/1.72, max-width 70ch — the n-accordion .e-con p rule. */
+.tcn-page.tcn-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.tcn-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.tcn-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.tcn-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.tcn-page .faq-q:hover { color: #0B5BF4; }
+.tcn-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.tcn-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.tcn-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.tcn-page .faq-a a { color: #0B5BF4; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector).
+   Control (container 6caa02d): linear-gradient(125deg,#0B5BF4,#0A44C4),
+   radius 28px, padding 72px 56px. */
+.tcn-cta .tcn-head { gap: 18px; padding-bottom: 0; }
+.tcn-cta h2 { color: #fff; }
+.tcn-cta .tcn-lead { color: #CFE0FE; max-width: 640px; }
+.tcn-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.tcn-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tcn-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.tcn-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tcn-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .tcn-page.section { padding-top: 72px; padding-bottom: 72px; }
+  .tcn-page.section.tcn-cta { padding-top: 72px; padding-bottom: 72px; }
+  .tcn-hero { padding-top: 72px; padding-bottom: 72px; }
+  .tcn-page h2 { font-size: 36px; }
+  .tcn-hero h1 { font-size: 35px; }
+  .tcn-wrong-card h3 { font-size: 18px; }
+  .tcn-stat { width: 100%; }
+  .tcn-split-text, .tcn-split-img { width: 100%; }
+  .tcn-grid-cards { grid-template-columns: repeat(2, 1fr); }
+  .tcn-wrong-grid { grid-template-columns: repeat(2, 1fr); }
+  .tcn-page.tcn-faq .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .tcn-hero-img { max-width: 100%; }
+  .tcn-hero-img img { aspect-ratio: 4/3; }
+  .tcn-split-img img { aspect-ratio: 16/10; }
+  .tcn-page.section { padding-top: 56px; padding-bottom: 56px; }
+  .tcn-page.section.tcn-cta { padding-top: 56px; padding-bottom: 56px; }
+  .tcn-hero { padding-top: 56px; padding-bottom: 56px; }
+  .tcn-page h2 { font-size: 30px; }
+  .tcn-hero h1 { font-size: 28px; }
+  .tcn-hero-intro { font-size: 18px; }
+  .tcn-lead { font-size: 16px; }
+  .tcn-split-text p { font-size: 16px; }
+  .tcn-crumb { font-size: 15px; }
+  .tcn-hero-pill { font-size: 15px; }
+  .tcn-hero-summary { font-size: 15px; }
+  .tcn-stats { padding: 16px; }
+  .tcn-stat-label { font-size: 15px; }
+  .tcn-stat-value { font-size: 15px; }
+  .tcn-card { padding: 26px 24px; }
+  .tcn-card h4 { font-size: 11.5px; }
+  .tcn-card h3 { font-size: 17px; }
+  .tcn-card p { font-size: 15px; }
+  .tcn-wrong-card { padding: 26px 24px; }
+  .tcn-wrong-card h3 { font-size: 17px; }
+  .tcn-wrong-card p { font-size: 15px; }
+  .tcn-grid-cards { grid-template-columns: 1fr; }
+  .tcn-wrong-grid { grid-template-columns: 1fr; }
+  .tcn-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 640px) {
+  .tcn-page.tcn-faq .faq-list { width: 100%; }
+  .tcn-page .faq-q { padding: 19px 20px; font-size: 16px; }
+  .tcn-page .faq-a { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 600px) {
+  .tcn-tool { padding: 20px; }
+  .tcn-o b { font-size: 26px; }
+  .tcn-o.key b { font-size: 30px; }
+}
+
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
