@@ -14820,6 +14820,228 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .tro-o.key b { font-size: 30px; }
 }
 
+/* Tools 17 — eCommerce ROI Calculator (/tools/ecommerce-roi-calculator/).
+   Built from control (served HTML + LiteSpeed CSS + inline dz-site-fixes),
+   NOT walkthrough wording. Walkthrough errors caught from control:
+   - Next card 1 link is /tools/ecommerce-profit-margin-calculator/
+     (control: FAQ Q3 AND Next card 1 both use it, 2x total);
+     /tools/profit-margin-calculator/ is 0x — the walkthrough's claimed
+     "inconsistent slugs on the live page itself" is FALSE. Build control
+     verbatim (both links the full slug).
+   - Next card 3 AND CTA button 1 are /ecommerce-audit/ (control 3x);
+     /free-ecommerce-audit/ is 0x — walkthrough's /free-ecommerce-audit/
+     claims for both are FALSE. CTA button 2 is /book-a-strategy-call/
+     (4x), NOT Calendly /30min.
+   - CTA panel is the GRADIENT linear-gradient(125deg,#0B5BF4,#0A44C4),
+     radius 28px, padding 72px 56px (container 6a6a3f7) — walkthrough
+     "solid bright blue" is FALSE.
+   - The "keyboard hint" is the n-accordion widget's aria-label only
+     (1x in control HTML), NOT printed text — do not render it
+     (FaqAccordion aria-label gap, same as Tools 03/07-16).
+   - Footer intro is LONG in control ("grow revenue across Shopify,
+     Amazon, WooCommerce, Walmart, TikTok Shop, eBay and Etsy", 1x;
+     SHORT "grow profitably." 0x); shared Footer untouched. Footer Site
+     Map is /sitemap/ (family); shared Footer already carries it.
+     Header CTA is Calendly /30min (1x); Header untouched.
+     "desktop" appears 1x in control inside a JSON settings blob
+     (sticky_on) — NOT page text; do NOT reproduce it.
+   - Reading P1/P2, all 4 Wrong-card bodies, Wrong intro tail and CTA
+     body are variant in the walkthrough — control versions built
+     (Reading P1: "everything you paid that was not media ... about a
+     third"; P2: "belong in the second input ... ROAS is a steering
+     metric"; Wrong intro ends "gets budgets approved."; card bodies
+     end "before anything is left." / "on a small campaign." /
+     "larger than the business took." / "wishful without.").
+   - The "marketing guide" closing link sits at the END of the Getting
+     it wrong section (after the cards), not under Reading — built
+     there. Wrong grid is 3-col (4th card second row).
+   - Eyebrow icons (live SVG classes): calculator + wrong =
+     fa-layer-group, reading = fa-book-open, FAQ = fa-circle-question
+     (<i class="fas fa-circle-question">), next = fa-forward.
+     Wrong-card icons: card 1 e-fas-coins, card 2
+     e-fas-file-invoice-dollar, card 3 e-fas-clone, card 4
+     e-fas-hourglass-half.
+   - H1 widget 7652999 45px/800/1.12/-1.5px LEFT (steps 35/28); all 6
+     H2s 44px/800/1.15/-1px CENTRE; CTA H2 white #FFF. Hero section
+     padding 40px 0 70px, bg #F7F9FC. Hero image 9efc6e6: max-width
+     860px centred, img 16/9 (4/3 <=767). Reading image e885ba2: 4/3
+     (16/10 <=767). Next images: 16/10. Reading split 52%/43%.
+   - Calculator script (inline in served HTML): contrib=rev*(cm/100);
+     invest=spend+other; net=contrib-invest; roi=invest>0?net/invest*100
+     :NaN; roas=spend>0?rev/spend:NaN; orders=rep>0?rep:1;
+     roi12=invest>0?(contrib*orders-invest)/invest*100:NaN. ROI tile
+     is the key tile ("dzc-o key" + " warn" iff roi finite && roi<=0);
+     NET tile "dzc-o" + " good" iff net>0 else " warn". No other tile
+     changes class. money() USD 0dp, pct() 1dp, num() 2dp + "x", dash
+     (char 8212) when not finite. Revenue 0/empty -> NO dashes (empty
+     treated as 0); with invest>0 and spend>0 every output stays
+     numeric. Orders-per-customer internal float32 artefact
+     1.399999976158142 — clone uses 1.4.
+   - FAQ 70%/880px (88% <=1024, 100% <=640), answers 15.5px/1.72, 70ch
+     — the dz-site-fixes inline n-accordion rule.
+   - Desktop section padding 100px / CTA wrapper 90px 0 100px (5x
+     100/100 + 1x 90/100 in live LiteSpeed CSS).
+   - Calculator.tsx MUST use .tri-* classes only (see the Tools 08
+     defect: bare dzc* classes have no CSS rules and shipped unstyled).
+     verify.py checks the calculator's computed styles, not just copy. */
+
+.tri-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.tri-page.section { padding-top: 100px; padding-bottom: 100px; }
+.tri-page.section.tri-cta { padding-top: 90px; padding-bottom: 100px; }
+.tri-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.tri-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.tri-eyebrow i { font-size: 16px; }
+.tri-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.tri-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.tri-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.tri-crumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.tri-crumb a { color: #6B7280; text-decoration: none; }
+.tri-hero-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.tri-hero-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.tri-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
+.tri-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.tri-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.tri-stats { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 18px; padding: 24px; margin-top: 8px; }
+.tri-stat { display: flex; flex-direction: column; gap: 3px; width: 22%; }
+.tri-stat-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; }
+.tri-stat-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.tri-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.tri-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.tri-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.tri-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tri-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.tri-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; width: 100%; }
+.tri-hero-img img { width: 100%; max-width: 860px; margin-left: auto; margin-right: auto; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 16/9; object-fit: cover; }
+.tri-hero-summary { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* The calculator tool (port of the live .dzc inline styles) */
+.tri-tool { font-family: "DM Sans", system-ui, sans-serif; color: #5D6675; background: #fff; border: 1px solid #E6EBF3; border-radius: 20px; padding: 30px; box-shadow: 0 18px 44px -18px rgb(9 19 37 / .16); }
+.tri-tool * { box-sizing: border-box; }
+.tri-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.tri-f { display: flex; flex-direction: column; gap: 6px; }
+.tri-f label { font-weight: 700; font-size: 14px; color: #091325; line-height: 1.4; }
+.tri-hint { font-size: 12.5px; color: #6B7280; line-height: 1.5; }
+.tri-ip { position: relative; display: flex; }
+.tri-ip i { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); font-style: normal; font-size: 15px; color: #6B7280; pointer-events: none; }
+.tri-ip i.sfx { left: auto; right: 13px; }
+.tri-tool input { width: 100%; font-family: inherit; font-size: 16px; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 10px; padding: 12px 14px; line-height: 1.4; }
+.tri-tool input.pre { padding-left: 28px; }
+.tri-tool input.sfx { padding-right: 36px; }
+.tri-tool input:focus-visible { outline: 2px solid #0B5BF4; outline-offset: 1px; border-color: #0B5BF4; }
+.tri-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 1px; background: #E6EBF3; border: 1px solid #E6EBF3; border-radius: 14px; overflow: hidden; margin-top: 26px; }
+.tri-o { background: #F7F9FC; padding: 18px; display: flex; flex-direction: column; gap: 4px; }
+.tri-o.key { background: #EFF4FD; }
+.tri-o b { font-family: "Plus Jakarta Sans", sans-serif; font-size: 29px; font-weight: 800; letter-spacing: -1px; line-height: 1.12; color: #0B5BF4; font-variant-numeric: tabular-nums; }
+.tri-o.key b { font-size: 35px; }
+.tri-o.warn b { color: #B45309; }
+.tri-o.good b { color: #0D9668; }
+.tri-lb { font-size: 13px; font-weight: 700; line-height: 1.4; color: #1B2437; }
+.tri-sb { font-size: 12.5px; color: #6B7280; line-height: 1.5; }
+.tri-note { margin: 18px 0 0; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.tri-note strong { color: #1B2437; }
+/* Reading it: split */
+.tri-split { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.tri-split-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.tri-split-text p { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.78; color: #5D6675; margin: 0; text-align: left; }
+.tri-split-img { width: 43%; }
+.tri-split-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 4/3; object-fit: cover; }
+.tri-check { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.tri-check li { display: flex; gap: 10px; align-items: flex-start; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.tri-check li i { color: #0D9668; font-size: 19px; flex-shrink: 0; margin-top: 2px; }
+/* Getting it wrong */
+.tri-wrong-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tri-wrong-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tri-wrong-head { display: flex; align-items: center; gap: 13px; }
+.tri-icon-tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; min-width: 46px; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; font-size: 20px; }
+.tri-wrong-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tri-wrong-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.tri-closing { font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.tri-closing a { color: #0B5BF4; }
+/* Next */
+.tri-grid-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tri-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.tri-card img { width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 16/10; object-fit: cover; }
+.tri-card h4 { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.tri-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tri-card h3 a { color: #091325; text-decoration: none; }
+.tri-card h3 a:hover { color: #0B5BF4; }
+.tri-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.tri-guides { display: flex; flex-direction: row; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+/* FAQ: 70% / max-width 880px centred (dz-site-fixes inline CSS for the
+   n-accordion widget on this page), 88% at <=1024, 100% at <=640. Answers
+   15.5px/1.72, max-width 70ch — the n-accordion .e-con p rule. */
+.tri-page.tri-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.tri-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.tri-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.tri-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.tri-page .faq-q:hover { color: #0B5BF4; }
+.tri-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.tri-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.tri-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.tri-page .faq-a a { color: #0B5BF4; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector).
+   Control (container 24d49b4): linear-gradient(125deg,#0B5BF4,#0A44C4),
+   radius 28px, padding 72px 56px. */
+.tri-cta .tri-head { gap: 18px; padding-bottom: 0; }
+.tri-cta h2 { color: #fff; }
+.tri-cta .tri-lead { color: #CFE0FE; max-width: 640px; }
+.tri-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.tri-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tri-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.tri-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tri-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .tri-page.section { padding-top: 72px; padding-bottom: 72px; }
+  .tri-page.section.tri-cta { padding-top: 72px; padding-bottom: 72px; }
+  .tri-hero { padding-top: 72px; padding-bottom: 72px; }
+  .tri-page h2 { font-size: 36px; }
+  .tri-hero h1 { font-size: 35px; }
+  .tri-wrong-card h3 { font-size: 18px; }
+  .tri-stat { width: 100%; }
+  .tri-split-text, .tri-split-img { width: 100%; }
+  .tri-grid-cards { grid-template-columns: repeat(2, 1fr); }
+  .tri-wrong-grid { grid-template-columns: repeat(2, 1fr); }
+  .tri-page.tri-faq .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .tri-page.section { padding-top: 56px; padding-bottom: 56px; }
+  .tri-page.section.tri-cta { padding-top: 56px; padding-bottom: 56px; }
+  .tri-hero { padding-top: 56px; padding-bottom: 56px; }
+  .tri-page h2 { font-size: 30px; }
+  .tri-hero h1 { font-size: 28px; }
+  .tri-hero-intro { font-size: 18px; }
+  .tri-lead { font-size: 16px; }
+  .tri-split-text p { font-size: 16px; }
+  .tri-crumb { font-size: 15px; }
+  .tri-hero-pill { font-size: 15px; }
+  .tri-hero-summary { font-size: 15px; }
+  .tri-hero-img img { aspect-ratio: 4/3; }
+  .tri-split-img img { aspect-ratio: 16/10; }
+  .tri-stats { padding: 16px; }
+  .tri-stat-label { font-size: 15px; }
+  .tri-stat-value { font-size: 15px; }
+  .tri-card { padding: 26px 24px; }
+  .tri-card h4 { font-size: 11.5px; }
+  .tri-card h3 { font-size: 17px; }
+  .tri-card p { font-size: 15px; }
+  .tri-wrong-card { padding: 26px 24px; }
+  .tri-wrong-card h3 { font-size: 17px; }
+  .tri-wrong-card p { font-size: 15px; }
+  .tri-grid-cards { grid-template-columns: 1fr; }
+  .tri-wrong-grid { grid-template-columns: 1fr; }
+  .tri-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 640px) {
+  .tri-page.tri-faq .faq-list { width: 100%; }
+  .tri-page .faq-q { padding: 19px 20px; font-size: 16px; }
+  .tri-page .faq-a { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 600px) {
+  .tri-tool { padding: 20px; }
+  .tri-o b { font-size: 26px; }
+  .tri-o.key b { font-size: 30px; }
+}
+
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
