@@ -17477,6 +17477,275 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 }
 
 
+/* eCommerce SEO guide (.mkg-*) — mirrors the eCommerce PPC guide block 1:1 except:
+   meta strip padding 18px 22px (RET values, not PPC 16px); hero HAS a caption (.mkg-hero-cap,
+   centre 13px/15px mobile, #6B7280) inside the hero-img figure wrapper (padding-top 34px,
+   gap 10px) and NO pull-line; Contents cards are a COLUMN layout (RET-style full-width pale
+   number bar, no row/text wrappers); sticky index links are dark #1B2437 with a blue bold
+   number; related label 11.5px; Expert View sits inside chapter 03 with no wrapper margins;
+   section HTML ids stay mkg-* (mkg-hero, mkg-summary, mkg-contents, mkg-audience, mkg-chapters,
+   mkg-examples, mkg-checklists, mkg-frameworks, mkg-takeaways, mkg-services, mkg-related,
+   mkg-cta). */
+
+.mkg-page.section { padding-top: 100px; padding-bottom: 100px; }
+.mkg-page.section#mkg-summary { padding-top: 66px; padding-bottom: 24px; }
+.mkg-page.section#mkg-chapters { padding-top: 50px; padding-bottom: 40px; }
+.mkg-page.section#mkg-services { padding-top: 84px; padding-bottom: 84px; }
+.mkg-page.section.mkg-cta { padding-top: 90px; padding-bottom: 100px; }
+.mkg-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.mkg-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.mkg-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.mkg-eyebrow i { font-size: 16px; }
+.mkg-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.mkg-lead a { color: #0B5BF4; text-decoration: none; }
+.mkg-lead a:hover { text-decoration: underline; }
+.mkg-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.mkg-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.mkg-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.mkg-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+/* Hero: 40/70 desktop, 72/72 <=1024, 56/56 <=767; H1 46px left, steps 36/29; meta strip BEFORE buttons in DOM */
+.mkg-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.mkg-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.mkg-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.4; color: #6B7280; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+.mkg-breadcrumb a { color: #0B5BF4; text-decoration: none; }
+.mkg-breadcrumb a:hover { text-decoration: underline; }
+.mkg-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.mkg-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; width: fit-content; }
+.mkg-pill:hover { color: #0B5BF4; text-decoration: none; }
+.mkg-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 46px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.mkg-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.mkg-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.mkg-meta { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 16px; margin-top: 8px; }
+.mkg-meta-item { flex: 1 1 0; min-width: 150px; display: flex; flex-direction: column; gap: 2px; }
+.mkg-meta-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.mkg-meta-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; text-align: left; }
+.mkg-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; }
+.mkg-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.mkg-hero-cap { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Executive summary: pale-blue card with 4px blue left border; plain small-caps eyebrow (NOT a pill), H2 27px left, steps 25/22 */
+.mkg-summary-card { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 20px 20px 4px; padding: 34px 38px 34px 34px; display: flex; flex-direction: column; gap: 14px; }
+.mkg-plain-eyebrow { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+#mkg-summary h2 { font-size: 27px; line-height: 1.3; letter-spacing: -.7px; text-align: left; }
+.mkg-summary-intro { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.8; color: #1B2437; margin: 0; text-align: left; }
+.mkg-summary-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.mkg-summary-list li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.mkg-summary-list li i { color: #0B5BF4; font-size: 19px; line-height: 1.6; }
+.mkg-summary-close { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; margin: 0; text-align: left; }
+/* Contents: 2-col grid; card is a ROW (38px pale number tile left + text column), radius 22px, padding 20px */
+.mkg-contents-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.mkg-contents-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.mkg-contents-row { display: flex; flex-direction: row; align-items: flex-start; gap: 8px 14px; flex-wrap: nowrap; }
+.mkg-contents-num { background: #EFF4FD; border-radius: 10px; padding: 5px 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.5; color: #0A4ED4; margin: 0; width: 38px; min-width: 38px; flex-shrink: 0; }
+.mkg-contents-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.mkg-contents-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17.5px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.mkg-contents-card h3 a { color: #091325; text-decoration: none; }
+.mkg-contents-card h3 a:hover { color: #0B5BF4; }
+.mkg-contents-desc { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.mkg-contents-time { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.4; color: #6B7280; margin: 0; text-align: left; }
+/* Before you start: icon sits LEFT of the H3 in a row (solid blue tile) */
+.mkg-audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.mkg-audience-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; }
+.mkg-audience-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.mkg-audience-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.mkg-audience-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.mkg-audience-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.mkg-not-for { background: #FFF7ED; border-left: 4px solid #F97316; border-radius: 4px 16px 16px 4px; padding: 24px 26px 24px 24px; margin-top: 24px; display: flex; flex-direction: column; gap: 9px; }
+.mkg-not-for-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #B45309; margin: 0; text-align: left; }
+.mkg-not-for p { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.75; color: #1B2437; margin: 0; text-align: left; }
+/* Chapters: sticky left-rail index card + chapter column; NO chapter separators */
+.mkg-chapters-row { display: flex; flex-direction: row; gap: 56px; align-items: flex-start; }
+.mkg-index { width: 26%; min-width: 220px; position: sticky; top: 110px; display: flex; flex-direction: column; gap: 16px; }
+.mkg-index-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.mkg-index-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.mkg-index ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 11px; }
+.mkg-index li { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; color: #1B2437; }
+.mkg-index a { color: #1B2437; text-decoration: none; }
+.mkg-index a:hover { color: #0A4ED4; }
+.mkg-index a strong { font-weight: 700; color: #0A4ED4; margin-right: 8px; }
+.mkg-chapters-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0; }
+.mkg-chapter { display: flex; flex-direction: column; gap: 18px; padding: 30px 0; }
+.mkg-chapter-eyebrow { display: flex; flex-direction: row; align-items: baseline; gap: 12px; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.mkg-chapter-time { color: #6B7280; font-weight: 700; }
+.mkg-page.section .mkg-chapter h2 { font-size: 30px; line-height: 1.28; letter-spacing: -.6px; text-align: left; }
+.mkg-standfirst { font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 400; line-height: 1.7; color: #1B2437; margin: 0; text-align: left; }
+.mkg-standfirst a { color: #0B5BF4; text-decoration: none; }
+.mkg-standfirst a:hover { text-decoration: underline; }
+.mkg-chapter > p { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.mkg-chapter h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 21px; font-weight: 800; line-height: 1.4; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.mkg-stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.mkg-stat-card { border: 1px solid #E6EBF3; border-radius: 16px; padding: 20px; background: #fff; display: flex; flex-direction: column; gap: 5px; }
+.mkg-stat-card h4 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 26px; font-weight: 800; line-height: 1.15; letter-spacing: -.8px; color: #0A4ED4; margin: 0; text-align: left; }
+.mkg-stat-value { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #1B2437; margin: 0; text-align: left; }
+.mkg-stat-note { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.55; color: #6B7280; margin: 0; text-align: left; }
+.mkg-after-para { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.mkg-after-para a { color: #0B5BF4; text-decoration: none; }
+.mkg-after-para a:hover { text-decoration: underline; }
+.mkg-takeaway { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 28px 24px 26px; display: flex; flex-direction: column; gap: 9px; }
+.mkg-takeaway-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.mkg-takeaway p { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; margin: 0; text-align: left; }
+.mkg-steps { display: flex; flex-direction: column; gap: 18px; }
+.mkg-step { display: flex; flex-direction: row; align-items: flex-start; gap: 8px 14px; flex-wrap: nowrap; }
+.mkg-step-num { display: inline-flex; align-items: center; justify-content: center; width: 30px; min-width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.4; color: #0A4ED4; text-align: center; flex-shrink: 0; margin: 0; }
+.mkg-step-text { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.mkg-link-wrap { display: flex; }
+.mkg-bullets { list-style: disc; padding-left: 22px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.mkg-bullets li { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.mkg-chapter-img { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.mkg-chapter-img img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.mkg-chapter-cap { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Div tables: block (gap 11, padding 12/8) wraps the flush table + after-para/note */
+.mkg-table-block { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.mkg-table { display: flex; flex-direction: column; gap: 0; }
+.mkg-trow { display: flex; flex-direction: row; gap: 8px 10px; border-style: solid; border-width: 0 1px 1px; border-color: #E6EBF3; padding: 15px 20px; background: #fff; }
+.mkg-trow:nth-child(3), .mkg-trow:nth-child(5) { background: #F7F9FC; }
+.mkg-trow.mkg-thead { background: #091325; border: none; border-radius: 14px 14px 0 0; padding: 14px 20px; gap: 0 10px; }
+.mkg-trow:last-child { border-radius: 0 0 14px 14px; }
+.mkg-trow p { width: 30%; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.55; color: #5D6675; margin: 0; text-align: center; }
+.mkg-trow p:first-child { width: 34%; font-weight: 700; color: #1B2437; text-align: left; }
+.mkg-thead p { font-size: 13.5px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; text-align: left; }
+.mkg-trow.mkg-thead p:first-child { color: #fff; }
+.mkg-thead p:not(:first-child) { text-align: center; }
+/* Expert View x2 (inside chapter 02 and chapter 08; both navy #091325, radius 18px, padding 28/26/30/30) */
+.mkg-expert { background: #091325; border-radius: 18px; padding: 28px 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.mkg-expert-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #93B4FF; margin: 0; text-align: left; }
+.mkg-expert-quote { font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: #fff; margin: 0; text-align: left; }
+.mkg-expert-attr { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: #AEBBD2; margin: 0; text-align: left; }
+.mkg-expert-attr strong { color: #fff; font-weight: 700; }
+/* Worked examples */
+.mkg-examples-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.mkg-example-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 12px; }
+.mkg-example-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.mkg-example-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.mkg-before-after { background: #F7F9FC; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.mkg-example-pair { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.mkg-example-pair:last-child { color: #1B2437; }
+.mkg-example-outcome { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.mkg-section-footnote { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+/* Three checklists: icon sits LEFT of the H3 in a row (solid blue tile); items green fa-circle-check */
+.mkg-checklist-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.mkg-checklist-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.mkg-checklist-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.mkg-checklist-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.mkg-checklist-text { display: flex; flex-direction: column; gap: 2px; }
+.mkg-checklist-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.mkg-checklist-sub { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.mkg-checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.mkg-checklist li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.mkg-checklist li i { color: #0D9668; font-size: 19px; line-height: 1.6; }
+/* Frameworks: BOTH frameworks are white cards on this page; card padding 30/32/30/30 */
+.mkg-frameworks { display: flex; flex-direction: column; gap: 24px; }
+.mkg-framework-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.mkg-framework-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 22px; font-weight: 800; line-height: 1.32; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.mkg-framework-intro { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.75; color: #5D6675; margin: 0; text-align: left; }
+.mkg-fw-note { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.mkg-framework-close { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.mkg-framework-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 30px 32px; display: flex; flex-direction: column; gap: 12px; }
+.mkg-framework-card .mkg-steps { gap: 12px; }
+/* In summary: closing line sits BELOW the card (separate widget in control), not inside it; left 14.5px */
+.mkg-takeaways-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 32px 34px 30px; display: flex; flex-direction: column; gap: 16px; }
+.mkg-takeaways-card .mkg-steps { gap: 13px; padding: 2px 0 4px; }
+.mkg-takeaways-close { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; text-align: left; margin: 24px 0 0; }
+/* Go deeper: icon sits LEFT of the H3 in a row (not above it) */
+.mkg-services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.mkg-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.mkg-service-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.mkg-service-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.mkg-service-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.mkg-service-card h3 a { color: #091325; text-decoration: none; }
+.mkg-service-card h3 a:hover { color: #0B5BF4; }
+.mkg-service-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.mkg-service-link { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; text-decoration: none; }
+.mkg-service-link:hover { color: #0B5BF4; }
+/* Related guides: intro sits INSIDE the head (no extra margin); card sides 18px */
+.mkg-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.mkg-related-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.mkg-related-img { width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 16 / 10; object-fit: cover; }
+.mkg-related-body { display: flex; flex-direction: column; gap: 10px; }
+.mkg-related-time { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.mkg-related-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.mkg-related-card h3 a { color: #091325; text-decoration: none; }
+.mkg-related-card h3 a:hover { color: #0B5BF4; }
+.mkg-related-desc { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.mkg-related-cta { display: flex; justify-content: center; margin-top: 30px; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.mkg-cta .container { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.mkg-cta h2 { color: #fff; }
+.mkg-cta .container > p { color: #CFE0FE; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; text-align: center; margin: 0; }
+.mkg-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.mkg-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.mkg-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.mkg-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.mkg-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .mkg-page.section, .mkg-page.section#mkg-summary, .mkg-page.section#mkg-chapters, .mkg-page.section#mkg-services, .mkg-page.section.mkg-cta { padding-top: 72px; padding-bottom: 72px; }
+  .mkg-hero { padding-top: 72px; padding-bottom: 72px; }
+  .mkg-page h2 { font-size: 36px; }
+  .mkg-hero h1 { font-size: 36px; }
+  .mkg-hero-intro { font-size: 18px; }
+  #mkg-summary h2 { font-size: 25px; }
+  .mkg-page.section .mkg-chapter h2 { font-size: 27px; }
+  .mkg-chapter h3 { font-size: 20px; }
+  .mkg-framework-card h3 { font-size: 21px; }
+  .mkg-stat-card h4 { font-size: 24px; }
+  .mkg-contents-card h3 { font-size: 17px; }
+  .mkg-audience-card h3 { font-size: 17px; }
+  .mkg-example-card h3 { font-size: 17.5px; }
+  .mkg-checklist-card h3 { font-size: 17px; }
+  .mkg-service-card h3 { font-size: 18px; }
+  .mkg-index li { font-size: 15.5px; }
+  .mkg-chapters-row { flex-direction: column; gap: 32px; }
+  .mkg-index { position: static; width: 100%; min-width: 0; }
+  .mkg-contents-grid, .mkg-audience-grid, .mkg-examples-grid, .mkg-checklist-grid, .mkg-services-grid, .mkg-related-grid { grid-template-columns: repeat(2, 1fr); }
+  .mkg-stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .mkg-trow { flex-wrap: wrap; }
+  .mkg-trow p, .mkg-trow p:first-child { width: 100%; text-align: left; }
+  .mkg-thead p:not(:first-child) { text-align: left; }
+  .mkg-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 767px) {
+  .mkg-page.section, .mkg-page.section#mkg-summary, .mkg-page.section#mkg-chapters, .mkg-page.section#mkg-services, .mkg-page.section.mkg-cta { padding-top: 56px; padding-bottom: 56px; }
+  .mkg-hero { padding-top: 56px; padding-bottom: 56px; }
+  .mkg-page h2 { font-size: 30px; }
+  .mkg-hero h1 { font-size: 29px; }
+  .mkg-hero-intro { font-size: 18px; }
+  #mkg-summary h2 { font-size: 22px; }
+  .mkg-page.section .mkg-chapter h2 { font-size: 24px; }
+  .mkg-chapter h3 { font-size: 19px; }
+  .mkg-framework-card h3 { font-size: 20px; }
+  .mkg-stat-card h4 { font-size: 23px; }
+  .mkg-contents-card h3 { font-size: 16.5px; }
+  .mkg-audience-card h3 { font-size: 16px; }
+  .mkg-example-card h3 { font-size: 17px; }
+  .mkg-checklist-card h3 { font-size: 16px; }
+  .mkg-service-card h3 { font-size: 17px; }
+  .mkg-related-card h3 { font-size: 17px; }
+  .mkg-standfirst { font-size: 17px; }
+  .mkg-step-text { font-size: 16.5px; }
+  .mkg-bullets li { font-size: 16.5px; }
+  .mkg-index li { font-size: 15.5px; }
+  .mkg-cta .container > p { font-size: 16px; }
+  .mkg-expert-quote { font-size: 17px; }
+  .mkg-expert-attr { font-size: 15px; }
+  .mkg-expert-label { font-size: 15px; }
+  .mkg-hero-cap { font-size: 15px; }
+  .mkg-takeaway p { font-size: 15.5px; }
+  .mkg-chapter { padding: 24px 0; }
+  .mkg-contents-grid, .mkg-audience-grid, .mkg-examples-grid, .mkg-checklist-grid, .mkg-services-grid, .mkg-related-grid { grid-template-columns: 1fr; }
+  .mkg-stat-grid { grid-template-columns: 1fr; }
+  .mkg-meta-item { flex: 1 1 100%; }
+  .mkg-contents-card { padding: 26px 24px; }
+  .mkg-checklist-card { padding: 26px 24px; }
+  .mkg-service-card { padding: 26px 24px; }
+  .mkg-related-card { padding: 26px 24px; }
+  .mkg-takeaways-card { padding: 24px 20px 26px; }
+  .mkg-framework-card { padding: 24px 20px 26px; }
+  .mkg-summary-card { padding: 26px 22px; }
+  .mkg-trow { padding: 12px; }
+    .mkg-takeaway { padding: 20px; }
+}
+
+
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
