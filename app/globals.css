@@ -15926,6 +15926,255 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .grw-framework-two { padding: 24px; }
 }
 
+/* International Expansion guide (Guides 03): mirror of .grw-* with control-proven values.
+   Section H2s centre 44px except summary (27px left) and chapter H2s (30px left).
+   Sticky index is a left-rail card (white, radius 18) with BLUE links (kit a{color:#0B5BF4}).
+   Chapters have NO border-top separators (0 border-top rules in post-2141.css).
+   Div-table rows are flush inside .iex-table; the 11px gap + 12/8 padding sit on .iex-table-block. */
+.iex-page.section { padding-top: 100px; padding-bottom: 100px; }
+.iex-page.section#iex-summary { padding-top: 66px; padding-bottom: 24px; }
+.iex-page.section#iex-chapters { padding-top: 50px; padding-bottom: 40px; }
+.iex-page.section#iex-services { padding-top: 84px; padding-bottom: 84px; }
+.iex-page.section.iex-cta { padding-top: 90px; padding-bottom: 100px; }
+.iex-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.iex-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.iex-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.iex-eyebrow i { font-size: 16px; }
+.iex-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.iex-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.iex-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.iex-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.iex-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+/* Hero: 40/70 desktop, 72/72 <=1024, 56/56 <=767; H1 46px left, steps 36/29; meta strip BEFORE buttons in DOM */
+.iex-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.iex-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.iex-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.4; color: #6B7280; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+.iex-breadcrumb a { color: #0B5BF4; text-decoration: none; }
+.iex-breadcrumb a:hover { text-decoration: underline; }
+.iex-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.iex-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; width: fit-content; }
+.iex-pill:hover { color: #0B5BF4; text-decoration: none; }
+.iex-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 46px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.iex-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.iex-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.iex-meta { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; }
+.iex-meta-item { flex: 1 1 0; min-width: 150px; display: flex; flex-direction: column; gap: 2px; }
+.iex-meta-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.iex-meta-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; text-align: left; }
+.iex-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; }
+.iex-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.iex-caption { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Executive summary: plain small-caps eyebrow (NOT a pill), H2 27px left, steps 25/22 */
+#iex-summary .container { display: flex; flex-direction: column; gap: 16px; }
+.iex-plain-eyebrow { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+#iex-summary h2 { font-size: 27px; line-height: 1.3; letter-spacing: -.7px; text-align: left; }
+.iex-summary-intro { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.8; color: #1B2437; margin: 0; text-align: left; }
+.iex-summary-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.iex-summary-list li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.iex-summary-list li i { color: #0B5BF4; font-size: 19px; line-height: 1.6; }
+.iex-summary-close { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; margin: 0; text-align: left; }
+/* Contents: 2-col grid; card padding 20px desktop (26/24 <=767) */
+.iex-contents-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.iex-contents-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 20px; display: flex; flex-direction: row; align-items: flex-start; gap: 8px 14px; }
+.iex-contents-num { background: #EFF4FD; border-radius: 10px; padding: 5px 0; width: 38px; min-width: 38px; text-align: center; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.4; color: #0A4ED4; margin: 0; }
+.iex-contents-text { display: flex; flex-direction: column; gap: 6px; }
+.iex-contents-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17.5px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.iex-contents-card h3 a { color: #091325; text-decoration: none; }
+.iex-contents-card h3 a:hover { color: #0B5BF4; }
+.iex-contents-desc { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.iex-contents-time { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.4; color: #6B7280; margin: 0; text-align: left; }
+/* Before you start: cards have NO icons (H3 + paragraph only) */
+.iex-audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.iex-audience-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; }
+.iex-audience-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.iex-audience-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.iex-not-for { background: #FFF7ED; border-left: 4px solid #F97316; border-radius: 4px 16px 16px 4px; padding: 24px 26px; margin-top: 24px; display: flex; flex-direction: column; gap: 9px; }
+.iex-not-for-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #B45309; margin: 0; text-align: left; }
+.iex-not-for p { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.75; color: #1B2437; margin: 0; text-align: left; }
+/* Chapters: sticky left-rail index card + chapter column; NO chapter separators */
+.iex-chapters-row { display: flex; flex-direction: row; gap: 56px; align-items: flex-start; }
+.iex-index { width: 26%; min-width: 220px; position: sticky; top: 110px; display: flex; flex-direction: column; gap: 16px; }
+.iex-index-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.iex-index-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.iex-index ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.iex-index li { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; color: #1B2437; }
+.iex-index a { color: #0B5BF4; text-decoration: none; }
+.iex-index a:hover { color: #0A4ED4; }
+.iex-index a strong { font-weight: 800; color: #0B5BF4; margin-right: 8px; }
+.iex-chapters-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0; }
+.iex-chapter { display: flex; flex-direction: column; gap: 18px; padding: 30px 0; }
+.iex-chapter-eyebrow { display: flex; flex-direction: row; align-items: baseline; gap: 12px; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.iex-chapter-time { color: #6B7280; font-weight: 700; }
+.iex-page.section .iex-chapter h2 { font-size: 30px; line-height: 1.28; letter-spacing: -.6px; text-align: left; }
+.iex-standfirst { font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 400; line-height: 1.7; color: #1B2437; margin: 0; text-align: left; }
+.iex-chapter > p { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.iex-chapter h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 21px; font-weight: 800; line-height: 1.4; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.iex-stack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.iex-stack-card { border: 1px solid #E6EBF3; border-radius: 16px; padding: 20px; background: #fff; display: flex; flex-direction: column; gap: 5px; }
+.iex-stack-card h4 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 26px; font-weight: 800; line-height: 1.15; letter-spacing: -.8px; color: #0A4ED4; margin: 0; text-align: left; }
+.iex-stack-label { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #1B2437; margin: 0; text-align: left; }
+.iex-stack-note { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.55; color: #6B7280; margin: 0; text-align: left; }
+.iex-after-para { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.iex-takeaway { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 28px 24px 26px; display: flex; flex-direction: column; gap: 9px; }
+.iex-takeaway-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.iex-takeaway p { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; margin: 0; text-align: left; }
+.iex-steps { display: flex; flex-direction: column; gap: 18px; }
+.iex-step { display: flex; flex-direction: row; align-items: flex-start; gap: 8px 14px; flex-wrap: nowrap; }
+.iex-step-num { display: inline-flex; align-items: center; justify-content: center; width: 30px; min-width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.4; color: #0A4ED4; text-align: center; flex-shrink: 0; margin: 0; }
+.iex-step-text { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.iex-link-row { background: #F7F9FC; border: 1px solid #E6EBF3; border-radius: 16px; padding: 22px 26px; display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 16px 22px; }
+.iex-link-row p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.65; color: #1B2437; margin: 0; text-align: left; }
+.iex-bullets { list-style: disc; padding-left: 22px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.iex-bullets li { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.iex-chapter-img { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.iex-chapter-img img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+/* Div tables: block (gap 11, padding 12/8) wraps the flush table + after-para/note */
+.iex-table-block { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.iex-table { display: flex; flex-direction: column; gap: 0; }
+.iex-trow { display: flex; flex-direction: row; gap: 8px 10px; border-style: solid; border-width: 0 1px 1px; border-color: #E6EBF3; padding: 15px 20px; background: #fff; }
+.iex-trow:nth-child(3), .iex-trow:nth-child(5) { background: #F7F9FC; }
+.iex-trow.iex-thead { background: #091325; border: none; border-radius: 14px 14px 0 0; padding: 14px 20px; gap: 0 10px; }
+.iex-trow:last-child { border-radius: 0 0 14px 14px; }
+.iex-trow p { width: 30%; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.55; color: #5D6675; margin: 0; text-align: center; }
+.iex-trow p:first-child { width: 34%; font-weight: 700; color: #1B2437; text-align: left; }
+.iex-thead p { font-size: 13.5px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; text-align: left; }
+.iex-trow.iex-thead p:first-child { color: #fff; }
+.iex-thead p:not(:first-child) { text-align: center; }
+/* Expert View (inside the chapter-8 container in control): navy card */
+.iex-expert { background: #091325; border-radius: 18px; padding: 28px 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.iex-expert-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #93B4FF; margin: 0; text-align: left; }
+.iex-expert-quote { font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: #fff; margin: 0; text-align: left; }
+.iex-expert-attr { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: #AEBBD2; margin: 0; text-align: left; }
+.iex-expert-attr strong { color: #fff; font-weight: 700; }
+/* Worked examples */
+.iex-examples-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.iex-example-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 12px; }
+.iex-example-eyebrow { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.iex-example-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.iex-before-after { background: #F7F9FC; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.iex-before-after p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.iex-before-after p:last-child { color: #1B2437; }
+.iex-example-card > p:last-child { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.iex-examples-disclaimer { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+/* Three checklists */
+.iex-checklists-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.iex-checklist-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.iex-checklist-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.iex-checklist-sub { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.iex-checklist-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.iex-checklist-list li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.iex-checklist-list li i { color: #0D9668; font-size: 19px; line-height: 1.6; }
+.iex-checklists-close { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+/* Frameworks */
+.iex-frameworks-wrap { display: flex; flex-direction: column; gap: 24px; }
+.iex-framework-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.iex-frameworks-wrap > h3, .iex-framework-two h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 22px; font-weight: 800; line-height: 1.32; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.iex-framework-intro { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.75; color: #5D6675; margin: 0; text-align: left; }
+.iex-fw-note { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.iex-framework-close { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.iex-framework-two { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 32px; display: flex; flex-direction: column; gap: 12px; }
+.iex-framework-two .iex-steps { gap: 12px; }
+/* In summary: close sits INSIDE the card (gap 16), not below it */
+.iex-takeaways-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 32px 34px 30px; display: flex; flex-direction: column; gap: 16px; }
+.iex-takeaways-card .iex-steps { gap: 13px; padding: 2px 0 4px; }
+.iex-takeaways-close { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; text-align: left; margin: 0; }
+/* Go deeper: icon sits LEFT of the H3 in a row (not above it) */
+.iex-services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.iex-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.iex-service-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.iex-service-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.iex-service-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.iex-service-card h3 a { color: #091325; text-decoration: none; }
+.iex-service-card h3 a:hover { color: #0B5BF4; }
+.iex-service-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.iex-read-more { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; text-decoration: none; }
+.iex-read-more:hover { color: #0B5BF4; }
+/* Related guides: intro sits INSIDE the head (no extra margin); card sides 18px */
+.iex-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.iex-related-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.iex-related-card img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.iex-related-card h4 { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.iex-related-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.iex-related-card h3 a { color: #091325; text-decoration: none; }
+.iex-related-card h3 a:hover { color: #0B5BF4; }
+.iex-related-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.iex-all-guides { display: flex; justify-content: center; margin-top: 30px; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.iex-cta .iex-cta-head { display: flex; flex-direction: column; align-items: center; gap: 18px; padding-bottom: 0; }
+.iex-cta h2 { color: #fff; }
+.iex-cta-lead { color: #CFE0FE; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; text-align: center; margin: 0; }
+.iex-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.iex-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.iex-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.iex-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.iex-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .iex-page.section, .iex-page.section#iex-summary, .iex-page.section#iex-chapters, .iex-page.section#iex-services, .iex-page.section.iex-cta { padding-top: 72px; padding-bottom: 72px; }
+  .iex-hero { padding-top: 72px; padding-bottom: 72px; }
+  .iex-page h2 { font-size: 36px; }
+  .iex-hero h1 { font-size: 36px; }
+  .iex-hero-intro { font-size: 18px; }
+  #iex-summary h2 { font-size: 25px; }
+  .iex-page.section .iex-chapter h2 { font-size: 27px; }
+  .iex-chapter h3 { font-size: 20px; }
+  .iex-frameworks-wrap > h3, .iex-framework-two h3 { font-size: 21px; }
+  .iex-stack-card h4 { font-size: 24px; }
+  .iex-contents-card h3 { font-size: 17px; }
+  .iex-audience-card h3 { font-size: 17px; }
+  .iex-example-card h3 { font-size: 17.5px; }
+  .iex-checklist-card h3 { font-size: 17px; }
+  .iex-service-card h3 { font-size: 18px; }
+  .iex-index li { font-size: 15.5px; }
+  .iex-chapters-row { flex-direction: column; gap: 32px; }
+  .iex-index { position: static; width: 100%; min-width: 0; }
+  .iex-contents-grid, .iex-audience-grid, .iex-examples-grid, .iex-checklists-grid, .iex-services-grid, .iex-related-grid { grid-template-columns: repeat(2, 1fr); }
+  .iex-stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .iex-trow { flex-wrap: wrap; }
+  .iex-trow p, .iex-trow p:first-child { width: 100%; text-align: left; }
+  .iex-thead p:not(:first-child) { text-align: left; }
+  .iex-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 767px) {
+  .iex-page.section, .iex-page.section#iex-summary, .iex-page.section#iex-chapters, .iex-page.section#iex-services, .iex-page.section.iex-cta { padding-top: 56px; padding-bottom: 56px; }
+  .iex-hero { padding-top: 56px; padding-bottom: 56px; }
+  .iex-page h2 { font-size: 30px; }
+  .iex-hero h1 { font-size: 29px; }
+  .iex-hero-intro { font-size: 18px; }
+  #iex-summary h2 { font-size: 22px; }
+  .iex-page.section .iex-chapter h2 { font-size: 24px; }
+  .iex-chapter h3 { font-size: 19px; }
+  .iex-frameworks-wrap > h3, .iex-framework-two h3 { font-size: 20px; }
+  .iex-stack-card h4 { font-size: 23px; }
+  .iex-contents-card h3 { font-size: 16.5px; }
+  .iex-audience-card h3 { font-size: 16px; }
+  .iex-example-card h3 { font-size: 17px; }
+  .iex-checklist-card h3 { font-size: 16px; }
+  .iex-service-card h3 { font-size: 17px; }
+  .iex-related-card h3 { font-size: 17px; }
+  .iex-standfirst { font-size: 17px; }
+  .iex-step-text { font-size: 16.5px; }
+  .iex-bullets li { font-size: 16.5px; }
+  .iex-index li { font-size: 15.5px; }
+  .iex-cta-lead { font-size: 16px; }
+  .iex-expert-quote { font-size: 17px; }
+  .iex-expert-attr { font-size: 15px; }
+  .iex-expert-label { font-size: 15px; }
+  .iex-takeaway p { font-size: 15.5px; }
+  .iex-chapter { padding: 24px 0; }
+  .iex-contents-grid, .iex-audience-grid, .iex-examples-grid, .iex-checklists-grid, .iex-services-grid, .iex-related-grid { grid-template-columns: 1fr; }
+  .iex-stack-grid { grid-template-columns: 1fr; }
+  .iex-meta-item { flex: 1 1 100%; }
+  .iex-contents-card { padding: 26px 24px; }
+  .iex-checklist-card { padding: 26px 24px; }
+  .iex-service-card { padding: 26px 24px; }
+  .iex-related-card { padding: 26px 24px; }
+  .iex-takeaways-card { padding: 24px 20px 26px; }
+  .iex-framework-two { padding: 24px 20px 26px; }
+  .iex-trow { padding: 12px; }
+  .iex-link-row { flex-direction: column; align-items: flex-start; }
+  .iex-takeaway { padding: 20px; }
+}
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
