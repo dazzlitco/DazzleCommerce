@@ -17891,6 +17891,230 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .cmp-table-row p { flex: 1 1 100%; }
 }
 
+/* Amazon vs Walmart Marketplace comparison guide (.cmpaw-*) — mirrors the
+   eCommerce Marketing guide block 1:1 except: hero H1 45px; meta strip padding
+   18px 22px; short answer 66/30 with 27px left H2 and 6-item icon lists; matrix
+   rows shade the FIRST body row (nth-child 2,4,6,8,10); rounds wrapper 50/40
+   with sticky TOC (26%, top 110px desktop only) + round H2s 29px left and
+   19px blue column H3s; verdict bars pale green with 4px green left border;
+   MODEL IT PROPERLY callout pale blue; round 08 numbered sequence; framework
+   100/100 bg #F7F9FC with 3 icon cards; next steps 4-col grid; related
+   services 84/84 bg #F7F9FC; keep-reading images natural aspect (live is
+   mixed 3:2 / 16:10); section HTML ids stay cmpaw-* (cmpaw-hero,
+   cmpaw-verdict, cmpaw-matrix, cmpaw-rounds, cmpaw-framework, cmpaw-next,
+   cmpaw-faqs, cmpaw-services, cmpaw-related, cmpaw-cta). */
+
+.cmpaw-page.section { padding-top: 100px; padding-bottom: 100px; }
+.cmpaw-page.section#cmpaw-verdict { padding-top: 66px; padding-bottom: 30px; }
+.cmpaw-page.section#cmpaw-rounds { padding-top: 50px; padding-bottom: 40px; }
+.cmpaw-page.section#cmpaw-services { padding-top: 84px; padding-bottom: 84px; }
+.cmpaw-page.section.cmpaw-cta { padding-top: 90px; padding-bottom: 100px; }
+.cmpaw-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.cmpaw-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.cmpaw-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.cmpaw-eyebrow i { font-size: 16px; }
+.cmpaw-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.cmpaw-lead a { color: #0B5BF4; text-decoration: none; }
+.cmpaw-lead a:hover { text-decoration: underline; }
+.cmpaw-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.cmpaw-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.cmpaw-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.cmpaw-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+/* Hero: 40/70 desktop, 72/72 <=1024, 56/56 <=767; H1 45px left; meta strip BEFORE buttons in DOM */
+.cmpaw-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.cmpaw-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.cmpaw-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.4; color: #6B7280; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+.cmpaw-breadcrumb a { color: #0B5BF4; text-decoration: none; }
+.cmpaw-breadcrumb a:hover { text-decoration: underline; }
+.cmpaw-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.cmpaw-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; width: fit-content; }
+.cmpaw-pill:hover { color: #0B5BF4; text-decoration: none; }
+.cmpaw-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.cmpaw-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.cmpaw-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.cmpaw-meta { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.cmpaw-meta-item { flex: 1 1 0; min-width: 150px; display: flex; flex-direction: column; gap: 2px; }
+.cmpaw-meta-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.cmpaw-meta-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; text-align: left; }
+.cmpaw-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; }
+.cmpaw-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.cmpaw-hero-cap { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Short answer: plain small-caps eyebrow (NOT a pill), H2 27px left, 6-item columns */
+.cmpaw-page .cmpaw-plain-eyebrow { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0 0 16px; text-align: left; }
+#cmpaw-verdict h2 { font-size: 27px; line-height: 1.3; letter-spacing: -.7px; text-align: left; }
+.cmpaw-page .cmpaw-sa-intro { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.8; color: #1B2437; margin: 16px 0 0; text-align: left; }
+.cmpaw-sa-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 30px; }
+.cmpaw-sa-col { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 28px 26px 30px; display: flex; flex-direction: column; gap: 12px; }
+.cmpaw-sa-head { display: flex; flex-direction: row; align-items: center; gap: 12px; flex-wrap: wrap; }
+.cmpaw-sa-col h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.cmpaw-chip { display: inline-flex; align-items: center; background: #E7F6F0; border: 1px solid #C7EADD; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.3; letter-spacing: .3px; color: #0A7A55; }
+.cmpaw-chip-purple { background: #F1EBFE; border-color: #DFD2FB; color: #6D3FD4; }
+.cmpaw-page .cmpaw-sa-sub { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.cmpaw-icon-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.cmpaw-icon-list li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.cmpaw-icon-list li i { color: #0D9668; font-size: 19px; line-height: 1.6; }
+.cmpaw-page .cmpaw-sa-link { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; margin: 0; text-align: left; }
+.cmpaw-sa-link a { color: #0A4ED4; text-decoration: none; }
+.cmpaw-sa-link a:hover { color: #0B5BF4; }
+.cmpaw-page .cmpaw-sa-close { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+/* At a glance: matrix table on #F7F9FC; first body row shaded */
+.cmpaw-matrix { background: #F7F9FC; }
+/* Div tables: block (gap 11, padding 12/8) wraps the flush table + after-para */
+.cmpaw-table-block { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.cmpaw-table { display: flex; flex-direction: column; gap: 0; }
+.cmpaw-trow { display: flex; flex-direction: row; gap: 8px 10px; border-style: solid; border-width: 0 1px 1px; border-color: #E6EBF3; padding: 15px 20px; background: #fff; }
+.cmpaw-trow:nth-child(2), .cmpaw-trow:nth-child(4), .cmpaw-trow:nth-child(6), .cmpaw-trow:nth-child(8), .cmpaw-trow:nth-child(10) { background: #F7F9FC; }
+.cmpaw-trow.cmpaw-thead { background: #091325; border: none; border-radius: 14px 14px 0 0; padding: 14px 20px; gap: 0 10px; }
+.cmpaw-trow:last-child { border-radius: 0 0 14px 14px; }
+.cmpaw-trow p { width: 30%; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.55; color: #5D6675; margin: 0; text-align: center; }
+.cmpaw-trow p:first-child { width: 34%; font-weight: 700; color: #1B2437; text-align: left; }
+.cmpaw-thead p { font-size: 13.5px; font-weight: 700; line-height: 1.4; letter-spacing: .3px; color: #fff; text-align: left; }
+.cmpaw-trow.cmpaw-thead p:first-child { color: #fff; }
+.cmpaw-thead p:not(:first-child) { text-align: center; }
+.cmpaw-after-para { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Rounds: sticky left-rail TOC card + rounds column; round padding 30px 0, gap 18px */
+.cmpaw-rounds-row { display: flex; flex-direction: row; gap: 56px; align-items: flex-start; }
+.cmpaw-index { width: 26%; min-width: 220px; position: sticky; top: 110px; display: flex; flex-direction: column; gap: 16px; }
+.cmpaw-index-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.cmpaw-index-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.cmpaw-index ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 11px; }
+.cmpaw-index li { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; color: #1B2437; }
+.cmpaw-index a { color: #1B2437; text-decoration: none; }
+.cmpaw-index a:hover { color: #0A4ED4; }
+.cmpaw-index a strong { font-weight: 700; color: #0A4ED4; margin-right: 8px; }
+.cmpaw-rounds-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0; }
+.cmpaw-round { display: flex; flex-direction: column; gap: 18px; padding: 30px 0; }
+.cmpaw-round-eyebrow { display: flex; flex-direction: row; align-items: baseline; gap: 12px; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.cmpaw-round-time { color: #6B7280; font-weight: 700; }
+.cmpaw-page.section .cmpaw-round h2 { font-size: 29px; line-height: 1.28; letter-spacing: -.6px; text-align: left; }
+.cmpaw-round-intro { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.7; color: #1B2437; margin: 0; text-align: left; }
+.cmpaw-round-img { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.cmpaw-round-img img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.cmpaw-round-cap { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.cmpaw-round-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.cmpaw-round-col { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 12px; }
+.cmpaw-round-col h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.32; letter-spacing: -.35px; color: #0A4ED4; margin: 0; text-align: left; }
+.cmpaw-round-col .cmpaw-icon-list li i { color: #0A4ED4; }
+.cmpaw-callout { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; margin: 0; text-align: left; }
+.cmpaw-verdict { background: #F0FAF6; border-left: 4px solid #0D9668; border-radius: 4px 16px 16px 4px; padding: 20px 16px; display: flex; flex-direction: column; gap: 9px; }
+.cmpaw-page .cmpaw-verdict-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A7A55; margin: 0; text-align: left; }
+.cmpaw-verdict p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #1B2437; margin: 0; text-align: left; }
+.cmpaw-model { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 20px; display: flex; flex-direction: column; gap: 9px; }
+.cmpaw-page .cmpaw-model-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.cmpaw-model p { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; margin: 0; text-align: left; }
+.cmpaw-model p a { color: #0B5BF4; text-decoration: none; }
+.cmpaw-model p a:hover { text-decoration: underline; }
+.cmpaw-after-text { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.cmpaw-link-wrap { display: flex; }
+.cmpaw-steps { display: flex; flex-direction: column; gap: 18px; }
+.cmpaw-step { display: flex; flex-direction: row; align-items: flex-start; gap: 8px 14px; flex-wrap: nowrap; }
+.cmpaw-step-num { display: inline-flex; align-items: center; justify-content: center; width: 30px; min-width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.4; color: #0A4ED4; text-align: center; flex-shrink: 0; margin: 0; }
+.cmpaw-step-text { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+/* Decision framework: table + 3 icon cards on #F7F9FC */
+.cmpaw-framework { background: #F7F9FC; }
+.cmpaw-fw-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 24px; }
+.cmpaw-fw-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.cmpaw-fw-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.cmpaw-fw-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.cmpaw-fw-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+/* Next steps: 4-col grid; number chip + kicker + linked H3 + body + link */
+.cmpaw-ns-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.cmpaw-ns-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 11px; }
+.cmpaw-ns-num { display: inline-flex; align-items: center; justify-content: center; width: 34px; background: #EFF4FD; border-radius: 999px; padding: 5px 0; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.5; color: #0A4ED4; text-align: center; margin: 0; }
+.cmpaw-page .cmpaw-ns-kicker { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.cmpaw-ns-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.35px; color: #091325; margin: 0; text-align: left; }
+.cmpaw-ns-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.cmpaw-page .cmpaw-ns-link { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; }
+.cmpaw-ns-link a { color: #0A4ED4; text-decoration: none; }
+.cmpaw-ns-link a:hover { color: #0B5BF4; }
+/* FAQ: 70% / max-width 880px centred (inline LiteSpeed n-accordion rule), 88% at <=1024, 100% at <=640. Answers 15.5px/1.72, max-width 70ch. */
+.cmpaw-page.cmpaw-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.cmpaw-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.cmpaw-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.cmpaw-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.cmpaw-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.cmpaw-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.cmpaw-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.cmpaw-page .faq-a a { color: #0B5BF4; }
+/* Related services: icon sits ABOVE the H3 (own row); card padding 32px */
+.cmpaw-services { background: #F7F9FC; }
+.cmpaw-services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.cmpaw-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.cmpaw-service-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.cmpaw-service-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.cmpaw-service-card h3 a { color: #091325; text-decoration: none; }
+.cmpaw-service-card h3 a:hover { color: #0B5BF4; }
+.cmpaw-service-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.cmpaw-page .cmpaw-service-link { font-size: 14.5px; font-weight: 700; line-height: 1.5; }
+.cmpaw-service-link a { color: #0A4ED4; text-decoration: none; }
+.cmpaw-service-link a:hover { color: #0B5BF4; }
+/* Keep reading: image cards, natural aspect (live is mixed 3:2 / 16:10); card sides 18px */
+.cmpaw-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.cmpaw-related-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.cmpaw-related-img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.cmpaw-related-body { display: flex; flex-direction: column; gap: 10px; }
+.cmpaw-page .cmpaw-related-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.cmpaw-related-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.cmpaw-related-card h3 a { color: #091325; text-decoration: none; }
+.cmpaw-related-card h3 a:hover { color: #0B5BF4; }
+.cmpaw-related-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.cmpaw-related-cta { display: flex; justify-content: center; margin-top: 30px; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.cmpaw-cta .container { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.cmpaw-cta h2 { color: #fff; }
+.cmpaw-cta .container > p { color: #CFE0FE; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; text-align: center; margin: 0; }
+.cmpaw-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.cmpaw-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.cmpaw-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.cmpaw-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.cmpaw-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .cmpaw-page.section, .cmpaw-page.section#cmpaw-verdict, .cmpaw-page.section#cmpaw-rounds, .cmpaw-page.section#cmpaw-services, .cmpaw-page.section.cmpaw-cta { padding-top: 72px; padding-bottom: 72px; }
+  .cmpaw-hero { padding-top: 72px; padding-bottom: 72px; }
+  .cmpaw-page h2 { font-size: 36px; }
+  .cmpaw-hero h1 { font-size: 36px; }
+  .cmpaw-hero-intro { font-size: 18px; }
+  #cmpaw-verdict h2 { font-size: 25px; }
+  .cmpaw-page.section .cmpaw-round h2 { font-size: 26px; }
+  .cmpaw-round-col h3 { font-size: 18px; }
+  .cmpaw-fw-card h3 { font-size: 17px; }
+  .cmpaw-ns-card h3 { font-size: 17.5px; }
+  .cmpaw-service-card h3 { font-size: 18px; }
+  .cmpaw-related-card h3 { font-size: 17px; }
+  .cmpaw-index li { font-size: 15.5px; }
+  .cmpaw-rounds-row { flex-direction: column; gap: 32px; }
+  .cmpaw-index { position: static; width: 100%; min-width: 0; }
+  .cmpaw-sa-grid, .cmpaw-round-grid, .cmpaw-fw-grid, .cmpaw-services-grid, .cmpaw-related-grid { grid-template-columns: repeat(2, 1fr); }
+  .cmpaw-ns-grid { grid-template-columns: repeat(2, 1fr); }
+  .cmpaw-trow { flex-wrap: wrap; }
+  .cmpaw-trow p, .cmpaw-trow p:first-child { width: 100%; text-align: left; }
+  .cmpaw-thead p:not(:first-child) { text-align: left; }
+  .cmpaw-page.cmpaw-faq .faq-list { width: 88%; }
+  .cmpaw-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 767px) {
+  .cmpaw-page.section, .cmpaw-page.section#cmpaw-verdict, .cmpaw-page.section#cmpaw-rounds, .cmpaw-page.section#cmpaw-services, .cmpaw-page.section.cmpaw-cta { padding-top: 56px; padding-bottom: 56px; }
+  .cmpaw-hero { padding-top: 56px; padding-bottom: 56px; }
+  .cmpaw-page h2 { font-size: 30px; }
+  .cmpaw-hero h1 { font-size: 29px; }
+  .cmpaw-hero-intro { font-size: 18px; }
+  #cmpaw-verdict h2 { font-size: 22px; }
+  .cmpaw-page.section .cmpaw-round h2 { font-size: 23px; }
+  .cmpaw-round-col h3 { font-size: 17px; }
+  .cmpaw-fw-card h3 { font-size: 16px; }
+  .cmpaw-ns-card h3 { font-size: 17px; }
+  .cmpaw-service-card h3 { font-size: 17px; }
+  .cmpaw-related-card h3 { font-size: 17px; }
+  .cmpaw-round-intro { font-size: 17px; }
+  .cmpaw-step-text { font-size: 16.5px; }
+  .cmpaw-index li { font-size: 15.5px; }
+  .cmpaw-cta .container > p { font-size: 16px; }
+  .cmpaw-hero-cap { font-size: 15px; }
+  .cmpaw-round-cap { font-size: 15px; }
+  .cmpaw-page.cmpaw-faq .faq-list { width: 100%; }
+  .cmpaw-sa-grid, .cmpaw-round-grid, .cmpaw-fw-grid, .cmpaw-ns-grid, .cmpaw-services-grid, .cmpaw-related-grid { grid-template-columns: 1fr; }
+}
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
