@@ -16433,6 +16433,259 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .mpg-takeaway { padding: 20px; }
 }
 
+/* Customer Retention guide */
+.ret-page.section { padding-top: 100px; padding-bottom: 100px; }
+.ret-page.section#ret-summary { padding-top: 66px; padding-bottom: 24px; }
+.ret-page.section#ret-chapters { padding-top: 50px; padding-bottom: 40px; }
+.ret-page.section#ret-services { padding-top: 84px; padding-bottom: 84px; }
+.ret-page.section.ret-cta { padding-top: 90px; padding-bottom: 100px; }
+.ret-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.ret-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.ret-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.ret-eyebrow i { font-size: 16px; }
+.ret-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.ret-lead a { color: #0B5BF4; text-decoration: none; }
+.ret-lead a:hover { text-decoration: underline; }
+.ret-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.ret-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.ret-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.ret-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+/* Hero: 40/70 desktop, 72/72 <=1024, 56/56 <=767; H1 46px left, steps 36/29; meta strip BEFORE buttons in DOM */
+.ret-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.ret-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.ret-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.4; color: #6B7280; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+.ret-breadcrumb a { color: #0B5BF4; text-decoration: none; }
+.ret-breadcrumb a:hover { text-decoration: underline; }
+.ret-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.ret-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; width: fit-content; }
+.ret-pill:hover { color: #0B5BF4; text-decoration: none; }
+.ret-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 46px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.ret-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.ret-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.ret-meta { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.ret-meta-item { flex: 1 1 0; min-width: 150px; display: flex; flex-direction: column; gap: 2px; }
+.ret-meta-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.ret-meta-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; text-align: left; }
+.ret-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; }
+.ret-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.ret-caption { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Executive summary: pale-blue card with 4px blue left border; plain small-caps eyebrow (NOT a pill), H2 27px left, steps 25/22 */
+.ret-summary-card { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 20px 20px 4px; padding: 34px 38px 34px 34px; display: flex; flex-direction: column; gap: 14px; }
+.ret-plain-eyebrow { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+#ret-summary h2 { font-size: 27px; line-height: 1.3; letter-spacing: -.7px; text-align: left; }
+.ret-summary-intro { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.8; color: #1B2437; margin: 0; text-align: left; }
+.ret-summary-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.ret-summary-list li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.ret-summary-list li i { color: #0B5BF4; font-size: 19px; line-height: 1.6; }
+.ret-summary-close { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; margin: 0; text-align: left; }
+/* Contents: 2-col grid; card is a COLUMN (number bar above text), padding 22px, radius 18px; number is a full-width pale bar */
+.ret-contents-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.ret-contents-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.ret-contents-num { background: #EFF4FD; border-radius: 10px; padding: 5px 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.5; color: #0A4ED4; margin: 0; }
+.ret-contents-text { display: flex; flex-direction: column; gap: 6px; }
+.ret-contents-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17.5px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.ret-contents-card h3 a { color: #091325; text-decoration: none; }
+.ret-contents-card h3 a:hover { color: #0B5BF4; }
+.ret-contents-desc { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.ret-contents-time { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.4; color: #6B7280; margin: 0; text-align: left; }
+/* Before you start: icon sits LEFT of the H3 in a row (solid blue tile) */
+.ret-audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ret-audience-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; }
+.ret-audience-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.ret-audience-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.ret-audience-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ret-audience-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.ret-not-for { background: #FFF7ED; border-left: 4px solid #F97316; border-radius: 4px 16px 16px 4px; padding: 24px 26px; margin-top: 24px; display: flex; flex-direction: column; gap: 9px; }
+.ret-not-for-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #B45309; margin: 0; text-align: left; }
+.ret-not-for p { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.75; color: #1B2437; margin: 0; text-align: left; }
+/* Chapters: sticky left-rail index card + chapter column; NO chapter separators */
+.ret-chapters-row { display: flex; flex-direction: row; gap: 56px; align-items: flex-start; }
+.ret-index { width: 26%; min-width: 220px; position: sticky; top: 110px; display: flex; flex-direction: column; gap: 16px; }
+.ret-index-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.ret-index-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ret-index ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.ret-index li { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; color: #1B2437; }
+.ret-index a { color: #0B5BF4; text-decoration: none; }
+.ret-index a:hover { color: #0A4ED4; }
+.ret-index a strong { font-weight: 800; color: #0B5BF4; margin-right: 8px; }
+.ret-chapters-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0; }
+.ret-chapter { display: flex; flex-direction: column; gap: 18px; padding: 30px 0; }
+.ret-chapter-eyebrow { display: flex; flex-direction: row; align-items: baseline; gap: 12px; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ret-chapter-time { color: #6B7280; font-weight: 700; }
+.ret-page.section .ret-chapter h2 { font-size: 30px; line-height: 1.28; letter-spacing: -.6px; text-align: left; }
+.ret-standfirst { font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 400; line-height: 1.7; color: #1B2437; margin: 0; text-align: left; }
+.ret-chapter > p { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.ret-chapter h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 21px; font-weight: 800; line-height: 1.4; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.ret-stack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.ret-stack-card { border: 1px solid #E6EBF3; border-radius: 16px; padding: 20px; background: #fff; display: flex; flex-direction: column; gap: 5px; }
+.ret-stack-card h4 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 26px; font-weight: 800; line-height: 1.15; letter-spacing: -.8px; color: #0A4ED4; margin: 0; text-align: left; }
+.ret-stack-label { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #1B2437; margin: 0; text-align: left; }
+.ret-stack-note { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.55; color: #6B7280; margin: 0; text-align: left; }
+.ret-after-para { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.ret-takeaway { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 28px 24px 26px; display: flex; flex-direction: column; gap: 9px; }
+.ret-takeaway-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ret-takeaway p { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; margin: 0; text-align: left; }
+.ret-steps { display: flex; flex-direction: column; gap: 18px; }
+.ret-step { display: flex; flex-direction: row; align-items: flex-start; gap: 8px 14px; flex-wrap: nowrap; }
+.ret-step-num { display: inline-flex; align-items: center; justify-content: center; width: 30px; min-width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.4; color: #0A4ED4; text-align: center; flex-shrink: 0; margin: 0; }
+.ret-step-text { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.ret-link-row { background: #F7F9FC; border: 1px solid #E6EBF3; border-radius: 16px; padding: 22px 26px; display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 16px 22px; }
+.ret-link-row p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.65; color: #1B2437; margin: 0; text-align: left; }
+.ret-bullets { list-style: disc; padding-left: 22px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.ret-bullets li { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.ret-chapter-img { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.ret-chapter-img img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+/* Div tables: block (gap 11, padding 12/8) wraps the flush table + after-para/note */
+.ret-table-block { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.ret-table { display: flex; flex-direction: column; gap: 0; }
+.ret-trow { display: flex; flex-direction: row; gap: 8px 10px; border-style: solid; border-width: 0 1px 1px; border-color: #E6EBF3; padding: 15px 20px; background: #fff; }
+.ret-trow:nth-child(3), .ret-trow:nth-child(5) { background: #F7F9FC; }
+.ret-trow.ret-thead { background: #091325; border: none; border-radius: 14px 14px 0 0; padding: 14px 20px; gap: 0 10px; }
+.ret-trow:last-child { border-radius: 0 0 14px 14px; }
+.ret-trow p { width: 30%; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.55; color: #5D6675; margin: 0; text-align: center; }
+.ret-trow p:first-child { width: 34%; font-weight: 700; color: #1B2437; text-align: left; }
+.ret-thead p { font-size: 13.5px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; text-align: left; }
+.ret-trow.ret-thead p:first-child { color: #fff; }
+.ret-thead p:not(:first-child) { text-align: center; }
+/* Expert View (inside the chapter-06 container in control): navy card, padding 28/30/26 */
+.ret-expert { background: #091325; border-radius: 18px; padding: 28px 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.ret-expert-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #93B4FF; margin: 0; text-align: left; }
+.ret-expert-quote { font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: #fff; margin: 0; text-align: left; }
+.ret-expert-attr { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: #AEBBD2; margin: 0; text-align: left; }
+.ret-expert-attr strong { color: #fff; font-weight: 700; }
+/* Worked examples */
+.ret-examples-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.ret-example-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 12px; }
+.ret-example-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ret-example-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.ret-before-after { background: #F7F9FC; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.ret-example-pair { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.ret-example-pair:last-child { color: #1B2437; }
+.ret-example-outcome { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.ret-section-footnote { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+/* Three checklists: icon sits LEFT of the H3 in a row (solid blue tile); items green fa-circle-check */
+.ret-checklist-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.ret-checklist-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.ret-checklist-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.ret-checklist-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.ret-checklist-text { display: flex; flex-direction: column; gap: 2px; }
+.ret-checklist-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ret-checklist-sub { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.ret-checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.ret-checklist li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.ret-checklist li i { color: #0D9668; font-size: 19px; line-height: 1.6; }
+/* Frameworks: BOTH frameworks are white cards on this page */
+.ret-frameworks { display: flex; flex-direction: column; gap: 24px; }
+.ret-framework-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ret-framework-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 22px; font-weight: 800; line-height: 1.32; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ret-framework-intro { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.75; color: #5D6675; margin: 0; text-align: left; }
+.ret-fw-note { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.ret-framework-close { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.ret-framework-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 32px; display: flex; flex-direction: column; gap: 12px; }
+.ret-framework-card .ret-steps { gap: 12px; }
+/* In summary: closing line sits BELOW the card (separate widget in control), not inside it; left 14.5px */
+.ret-takeaways-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 32px 34px 30px; display: flex; flex-direction: column; gap: 16px; }
+.ret-takeaways-card .ret-steps { gap: 13px; padding: 2px 0 4px; }
+.ret-takeaways-close { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; text-align: left; margin: 24px 0 0; }
+/* Go deeper: icon sits LEFT of the H3 in a row (not above it) */
+.ret-services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ret-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.ret-service-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.ret-service-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.ret-service-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ret-service-card h3 a { color: #091325; text-decoration: none; }
+.ret-service-card h3 a:hover { color: #0B5BF4; }
+.ret-service-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.ret-service-link { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; text-decoration: none; }
+.ret-service-link:hover { color: #0B5BF4; }
+/* Related guides: intro sits INSIDE the head (no extra margin); card sides 18px */
+.ret-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ret-related-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.ret-related-img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.ret-related-body { display: flex; flex-direction: column; gap: 10px; }
+.ret-related-time { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.ret-related-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ret-related-card h3 a { color: #091325; text-decoration: none; }
+.ret-related-card h3 a:hover { color: #0B5BF4; }
+.ret-related-desc { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.ret-related-cta { display: flex; justify-content: center; margin-top: 30px; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.ret-cta .container { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.ret-cta h2 { color: #fff; }
+.ret-cta .container > p { color: #CFE0FE; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; text-align: center; margin: 0; }
+.ret-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.ret-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.ret-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.ret-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.ret-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .ret-page.section, .ret-page.section#ret-summary, .ret-page.section#ret-chapters, .ret-page.section#ret-services, .ret-page.section.ret-cta { padding-top: 72px; padding-bottom: 72px; }
+  .ret-hero { padding-top: 72px; padding-bottom: 72px; }
+  .ret-page h2 { font-size: 36px; }
+  .ret-hero h1 { font-size: 36px; }
+  .ret-hero-intro { font-size: 18px; }
+  #ret-summary h2 { font-size: 25px; }
+  .ret-page.section .ret-chapter h2 { font-size: 27px; }
+  .ret-chapter h3 { font-size: 20px; }
+  .ret-framework-card h3 { font-size: 21px; }
+  .ret-stack-card h4 { font-size: 24px; }
+  .ret-contents-card h3 { font-size: 17px; }
+  .ret-audience-card h3 { font-size: 17px; }
+  .ret-example-card h3 { font-size: 17.5px; }
+  .ret-checklist-card h3 { font-size: 17px; }
+  .ret-service-card h3 { font-size: 18px; }
+  .ret-index li { font-size: 15.5px; }
+  .ret-chapters-row { flex-direction: column; gap: 32px; }
+  .ret-index { position: static; width: 100%; min-width: 0; }
+  .ret-contents-grid, .ret-audience-grid, .ret-examples-grid, .ret-checklist-grid, .ret-services-grid, .ret-related-grid { grid-template-columns: repeat(2, 1fr); }
+  .ret-stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .ret-trow { flex-wrap: wrap; }
+  .ret-trow p, .ret-trow p:first-child { width: 100%; text-align: left; }
+  .ret-thead p:not(:first-child) { text-align: left; }
+  .ret-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 767px) {
+  .ret-page.section, .ret-page.section#ret-summary, .ret-page.section#ret-chapters, .ret-page.section#ret-services, .ret-page.section.ret-cta { padding-top: 56px; padding-bottom: 56px; }
+  .ret-hero { padding-top: 56px; padding-bottom: 56px; }
+  .ret-page h2 { font-size: 30px; }
+  .ret-hero h1 { font-size: 29px; }
+  .ret-hero-intro { font-size: 18px; }
+  #ret-summary h2 { font-size: 22px; }
+  .ret-page.section .ret-chapter h2 { font-size: 24px; }
+  .ret-chapter h3 { font-size: 19px; }
+  .ret-framework-card h3 { font-size: 20px; }
+  .ret-stack-card h4 { font-size: 23px; }
+  .ret-contents-card h3 { font-size: 16.5px; }
+  .ret-audience-card h3 { font-size: 16px; }
+  .ret-example-card h3 { font-size: 17px; }
+  .ret-checklist-card h3 { font-size: 16px; }
+  .ret-service-card h3 { font-size: 17px; }
+  .ret-related-card h3 { font-size: 17px; }
+  .ret-standfirst { font-size: 17px; }
+  .ret-step-text { font-size: 16.5px; }
+  .ret-bullets li { font-size: 16.5px; }
+  .ret-index li { font-size: 15.5px; }
+  .ret-cta .container > p { font-size: 16px; }
+  .ret-expert-quote { font-size: 17px; }
+  .ret-expert-attr { font-size: 15px; }
+  .ret-expert-label { font-size: 15px; }
+  .ret-takeaway p { font-size: 15.5px; }
+  .ret-chapter { padding: 24px 0; }
+  .ret-contents-grid, .ret-audience-grid, .ret-examples-grid, .ret-checklist-grid, .ret-services-grid, .ret-related-grid { grid-template-columns: 1fr; }
+  .ret-stack-grid { grid-template-columns: 1fr; }
+  .ret-meta-item { flex: 1 1 100%; }
+  .ret-contents-card { padding: 26px 24px; }
+  .ret-checklist-card { padding: 26px 24px; }
+  .ret-service-card { padding: 26px 24px; }
+  .ret-related-card { padding: 26px 24px; }
+  .ret-takeaways-card { padding: 24px 20px 26px; }
+  .ret-framework-card { padding: 24px 20px 26px; }
+  .ret-summary-card { padding: 26px 22px; }
+  .ret-trow { padding: 12px; }
+  .ret-link-row { flex-direction: column; align-items: flex-start; }
+  .ret-takeaway { padding: 20px; }
+}
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
