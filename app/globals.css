@@ -17211,6 +17211,272 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 }
 
 
+/* eCommerce SEO guide (.ecs-*) — mirrors the eCommerce PPC guide block 1:1 except:
+   meta strip padding 18px 22px (RET values, not PPC 16px); hero HAS a caption (.ecs-hero-cap,
+   centre 13px/15px mobile, #6B7280) inside the hero-img figure wrapper (padding-top 34px,
+   gap 10px) and NO pull-line; Contents cards are a COLUMN layout (RET-style full-width pale
+   number bar, no row/text wrappers); sticky index links are dark #1B2437 with a blue bold
+   number; related label 11.5px; Expert View sits inside chapter 03 with no wrapper margins;
+   section HTML ids stay ecs-* (ecs-hero, ecs-summary, ecs-contents, ecs-audience, ecs-chapters,
+   ecs-examples, ecs-checklists, ecs-frameworks, ecs-takeaways, ecs-services, ecs-related,
+   ecs-cta). */
+
+.ecs-page.section { padding-top: 100px; padding-bottom: 100px; }
+.ecs-page.section#ecs-summary { padding-top: 66px; padding-bottom: 24px; }
+.ecs-page.section#ecs-chapters { padding-top: 50px; padding-bottom: 40px; }
+.ecs-page.section#ecs-services { padding-top: 84px; padding-bottom: 84px; }
+.ecs-page.section.ecs-cta { padding-top: 90px; padding-bottom: 100px; }
+.ecs-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.ecs-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.ecs-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.ecs-eyebrow i { font-size: 16px; }
+.ecs-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.ecs-lead a { color: #0B5BF4; text-decoration: none; }
+.ecs-lead a:hover { text-decoration: underline; }
+.ecs-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.ecs-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.ecs-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.ecs-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+/* Hero: 40/70 desktop, 72/72 <=1024, 56/56 <=767; H1 46px left, steps 36/29; meta strip BEFORE buttons in DOM */
+.ecs-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.ecs-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.ecs-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.4; color: #6B7280; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+.ecs-breadcrumb a { color: #0B5BF4; text-decoration: none; }
+.ecs-breadcrumb a:hover { text-decoration: underline; }
+.ecs-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.ecs-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; width: fit-content; }
+.ecs-pill:hover { color: #0B5BF4; text-decoration: none; }
+.ecs-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 46px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.ecs-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; max-width: 800px; margin: 0; text-align: left; }
+.ecs-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.ecs-meta { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.ecs-meta-item { flex: 1 1 0; min-width: 150px; display: flex; flex-direction: column; gap: 2px; }
+.ecs-meta-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.ecs-meta-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; text-align: left; }
+.ecs-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; }
+.ecs-hero-img img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.ecs-hero-cap { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Executive summary: pale-blue card with 4px blue left border; plain small-caps eyebrow (NOT a pill), H2 27px left, steps 25/22 */
+.ecs-summary-card { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 20px 20px 4px; padding: 34px 38px 34px 34px; display: flex; flex-direction: column; gap: 14px; }
+.ecs-plain-eyebrow { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+#ecs-summary h2 { font-size: 27px; line-height: 1.3; letter-spacing: -.7px; text-align: left; }
+.ecs-summary-intro { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.8; color: #1B2437; margin: 0; text-align: left; }
+.ecs-summary-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.ecs-summary-list li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.ecs-summary-list li i { color: #0B5BF4; font-size: 19px; line-height: 1.6; }
+.ecs-summary-close { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; margin: 0; text-align: left; }
+/* Contents: 2-col grid; card is a ROW (38px pale number tile left + text column), radius 22px, padding 20px */
+.ecs-contents-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.ecs-contents-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.ecs-contents-num { background: #EFF4FD; border-radius: 10px; padding: 5px 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.5; color: #0A4ED4; margin: 0; width: 100%; }
+.ecs-contents-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17.5px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.ecs-contents-card h3 a { color: #091325; text-decoration: none; }
+.ecs-contents-card h3 a:hover { color: #0B5BF4; }
+.ecs-contents-desc { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.ecs-contents-time { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.4; color: #6B7280; margin: 0; text-align: left; }
+/* Before you start: icon sits LEFT of the H3 in a row (solid blue tile) */
+.ecs-audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ecs-audience-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; }
+.ecs-audience-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.ecs-audience-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.ecs-audience-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ecs-audience-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.ecs-not-for { background: #FFF7ED; border-left: 4px solid #F97316; border-radius: 4px 16px 16px 4px; padding: 24px 26px 24px 24px; margin-top: 24px; display: flex; flex-direction: column; gap: 9px; }
+.ecs-not-for-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #B45309; margin: 0; text-align: left; }
+.ecs-not-for p { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.75; color: #1B2437; margin: 0; text-align: left; }
+/* Chapters: sticky left-rail index card + chapter column; NO chapter separators */
+.ecs-chapters-row { display: flex; flex-direction: row; gap: 56px; align-items: flex-start; }
+.ecs-index { width: 26%; min-width: 220px; position: sticky; top: 110px; display: flex; flex-direction: column; gap: 16px; }
+.ecs-index-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.ecs-index-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ecs-index ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 11px; }
+.ecs-index li { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; color: #1B2437; }
+.ecs-index a { color: #1B2437; text-decoration: none; }
+.ecs-index a:hover { color: #0A4ED4; }
+.ecs-index a strong { font-weight: 700; color: #0A4ED4; margin-right: 8px; }
+.ecs-chapters-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0; }
+.ecs-chapter { display: flex; flex-direction: column; gap: 18px; padding: 30px 0; }
+.ecs-chapter-eyebrow { display: flex; flex-direction: row; align-items: baseline; gap: 12px; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ecs-chapter-time { color: #6B7280; font-weight: 700; }
+.ecs-page.section .ecs-chapter h2 { font-size: 30px; line-height: 1.28; letter-spacing: -.6px; text-align: left; }
+.ecs-standfirst { font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 400; line-height: 1.7; color: #1B2437; margin: 0; text-align: left; }
+.ecs-standfirst a { color: #0B5BF4; text-decoration: none; }
+.ecs-standfirst a:hover { text-decoration: underline; }
+.ecs-chapter > p { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.ecs-chapter h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 21px; font-weight: 800; line-height: 1.4; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.ecs-stack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.ecs-stack-card { border: 1px solid #E6EBF3; border-radius: 16px; padding: 20px; background: #fff; display: flex; flex-direction: column; gap: 5px; }
+.ecs-stack-card h4 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 26px; font-weight: 800; line-height: 1.15; letter-spacing: -.8px; color: #0A4ED4; margin: 0; text-align: left; }
+.ecs-stack-label { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #1B2437; margin: 0; text-align: left; }
+.ecs-stack-note { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.55; color: #6B7280; margin: 0; text-align: left; }
+.ecs-after-para { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.ecs-after-para a { color: #0B5BF4; text-decoration: none; }
+.ecs-after-para a:hover { text-decoration: underline; }
+.ecs-takeaway { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 28px 24px 26px; display: flex; flex-direction: column; gap: 9px; }
+.ecs-takeaway-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ecs-takeaway p { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; margin: 0; text-align: left; }
+.ecs-steps { display: flex; flex-direction: column; gap: 18px; }
+.ecs-step { display: flex; flex-direction: row; align-items: flex-start; gap: 8px 14px; flex-wrap: nowrap; }
+.ecs-step-num { display: inline-flex; align-items: center; justify-content: center; width: 30px; min-width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.4; color: #0A4ED4; text-align: center; flex-shrink: 0; margin: 0; }
+.ecs-step-text { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; margin: 0; text-align: left; }
+.ecs-link-wrap { display: flex; }
+.ecs-bullets { list-style: disc; padding-left: 22px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.ecs-bullets li { font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.ecs-chapter-img { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.ecs-chapter-img img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.ecs-chapter-cap { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Div tables: block (gap 11, padding 12/8) wraps the flush table + after-para/note */
+.ecs-table-block { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.ecs-table { display: flex; flex-direction: column; gap: 0; }
+.ecs-trow { display: flex; flex-direction: row; gap: 8px 10px; border-style: solid; border-width: 0 1px 1px; border-color: #E6EBF3; padding: 15px 20px; background: #fff; }
+.ecs-trow:nth-child(3), .ecs-trow:nth-child(5) { background: #F7F9FC; }
+.ecs-trow.ecs-thead { background: #091325; border: none; border-radius: 14px 14px 0 0; padding: 14px 20px; gap: 0 10px; }
+.ecs-trow:last-child { border-radius: 0 0 14px 14px; }
+.ecs-trow p { width: 30%; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.55; color: #5D6675; margin: 0; text-align: center; }
+.ecs-trow p:first-child { width: 34%; font-weight: 700; color: #1B2437; text-align: left; }
+.ecs-thead p { font-size: 13.5px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; text-align: left; }
+.ecs-trow.ecs-thead p:first-child { color: #fff; }
+.ecs-thead p:not(:first-child) { text-align: center; }
+/* Expert View (after chapter 08, inside the chapter column in control; its container 2313abc has 30px top/bottom padding, reproduced as margins) */
+.ecs-expert { background: #091325; border-radius: 18px; padding: 28px 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.ecs-expert-label { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #93B4FF; margin: 0; text-align: left; }
+.ecs-expert-quote { font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: #fff; margin: 0; text-align: left; }
+.ecs-expert-attr { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: #AEBBD2; margin: 0; text-align: left; }
+.ecs-expert-attr strong { color: #fff; font-weight: 700; }
+/* Worked examples */
+.ecs-examples-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.ecs-example-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 12px; }
+.ecs-example-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ecs-example-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.ecs-before-after { background: #F7F9FC; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.ecs-example-pair { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.ecs-example-pair:last-child { color: #1B2437; }
+.ecs-example-outcome { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.ecs-section-footnote { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+/* Three checklists: icon sits LEFT of the H3 in a row (solid blue tile); items green fa-circle-check */
+.ecs-checklist-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.ecs-checklist-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.ecs-checklist-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.ecs-checklist-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.ecs-checklist-text { display: flex; flex-direction: column; gap: 2px; }
+.ecs-checklist-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ecs-checklist-sub { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.ecs-checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.ecs-checklist li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.ecs-checklist li i { color: #0D9668; font-size: 19px; line-height: 1.6; }
+/* Frameworks: BOTH frameworks are white cards on this page; card padding 30/32/30/30 */
+.ecs-frameworks { display: flex; flex-direction: column; gap: 24px; }
+.ecs-framework-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.1; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.ecs-framework-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 22px; font-weight: 800; line-height: 1.32; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ecs-framework-intro { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.75; color: #5D6675; margin: 0; text-align: left; }
+.ecs-fw-note { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.ecs-framework-close { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+.ecs-framework-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 30px 32px; display: flex; flex-direction: column; gap: 12px; }
+.ecs-framework-card .ecs-steps { gap: 12px; }
+/* In summary: closing line sits BELOW the card (separate widget in control), not inside it; left 14.5px */
+.ecs-takeaways-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 32px 34px 30px; display: flex; flex-direction: column; gap: 16px; }
+.ecs-takeaways-card .ecs-steps { gap: 13px; padding: 2px 0 4px; }
+.ecs-takeaways-close { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; text-align: left; margin: 24px 0 0; }
+/* Go deeper: icon sits LEFT of the H3 in a row (not above it) */
+.ecs-services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ecs-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.ecs-service-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.ecs-service-icon { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; width: fit-content; }
+.ecs-service-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ecs-service-card h3 a { color: #091325; text-decoration: none; }
+.ecs-service-card h3 a:hover { color: #0B5BF4; }
+.ecs-service-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+.ecs-service-link { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; text-decoration: none; }
+.ecs-service-link:hover { color: #0B5BF4; }
+/* Related guides: intro sits INSIDE the head (no extra margin); card sides 18px */
+.ecs-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ecs-related-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.ecs-related-img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.ecs-related-body { display: flex; flex-direction: column; gap: 10px; }
+.ecs-related-time { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.ecs-related-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.ecs-related-card h3 a { color: #091325; text-decoration: none; }
+.ecs-related-card h3 a:hover { color: #0B5BF4; }
+.ecs-related-desc { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.ecs-related-cta { display: flex; justify-content: center; margin-top: 30px; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.ecs-cta .container { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.ecs-cta h2 { color: #fff; }
+.ecs-cta .container > p { color: #CFE0FE; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; text-align: center; margin: 0; }
+.ecs-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.ecs-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.ecs-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.ecs-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.ecs-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .ecs-page.section, .ecs-page.section#ecs-summary, .ecs-page.section#ecs-chapters, .ecs-page.section#ecs-services, .ecs-page.section.ecs-cta { padding-top: 72px; padding-bottom: 72px; }
+  .ecs-hero { padding-top: 72px; padding-bottom: 72px; }
+  .ecs-page h2 { font-size: 36px; }
+  .ecs-hero h1 { font-size: 36px; }
+  .ecs-hero-intro { font-size: 18px; }
+  #ecs-summary h2 { font-size: 25px; }
+  .ecs-page.section .ecs-chapter h2 { font-size: 27px; }
+  .ecs-chapter h3 { font-size: 20px; }
+  .ecs-framework-card h3 { font-size: 21px; }
+  .ecs-stack-card h4 { font-size: 24px; }
+  .ecs-contents-card h3 { font-size: 17px; }
+  .ecs-audience-card h3 { font-size: 17px; }
+  .ecs-example-card h3 { font-size: 17.5px; }
+  .ecs-checklist-card h3 { font-size: 17px; }
+  .ecs-service-card h3 { font-size: 18px; }
+  .ecs-index li { font-size: 15.5px; }
+  .ecs-chapters-row { flex-direction: column; gap: 32px; }
+  .ecs-index { position: static; width: 100%; min-width: 0; }
+  .ecs-contents-grid, .ecs-audience-grid, .ecs-examples-grid, .ecs-checklist-grid, .ecs-services-grid, .ecs-related-grid { grid-template-columns: repeat(2, 1fr); }
+  .ecs-stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .ecs-trow { flex-wrap: wrap; }
+  .ecs-trow p, .ecs-trow p:first-child { width: 100%; text-align: left; }
+  .ecs-thead p:not(:first-child) { text-align: left; }
+  .ecs-page.final-cta-blue .container { padding: 44px 24px; }
+}
+@media (max-width: 767px) {
+  .ecs-page.section, .ecs-page.section#ecs-summary, .ecs-page.section#ecs-chapters, .ecs-page.section#ecs-services, .ecs-page.section.ecs-cta { padding-top: 56px; padding-bottom: 56px; }
+  .ecs-hero { padding-top: 56px; padding-bottom: 56px; }
+  .ecs-page h2 { font-size: 30px; }
+  .ecs-hero h1 { font-size: 29px; }
+  .ecs-hero-intro { font-size: 18px; }
+  #ecs-summary h2 { font-size: 22px; }
+  .ecs-page.section .ecs-chapter h2 { font-size: 24px; }
+  .ecs-chapter h3 { font-size: 19px; }
+  .ecs-framework-card h3 { font-size: 20px; }
+  .ecs-stack-card h4 { font-size: 23px; }
+  .ecs-contents-card h3 { font-size: 16.5px; }
+  .ecs-audience-card h3 { font-size: 16px; }
+  .ecs-example-card h3 { font-size: 17px; }
+  .ecs-checklist-card h3 { font-size: 16px; }
+  .ecs-service-card h3 { font-size: 17px; }
+  .ecs-related-card h3 { font-size: 17px; }
+  .ecs-standfirst { font-size: 17px; }
+  .ecs-step-text { font-size: 16.5px; }
+  .ecs-bullets li { font-size: 16.5px; }
+  .ecs-index li { font-size: 15.5px; }
+  .ecs-cta .container > p { font-size: 16px; }
+  .ecs-expert-quote { font-size: 17px; }
+  .ecs-expert-attr { font-size: 15px; }
+  .ecs-expert-label { font-size: 15px; }
+  .ecs-hero-cap { font-size: 15px; }
+  .ecs-takeaway p { font-size: 15.5px; }
+  .ecs-chapter { padding: 24px 0; }
+  .ecs-contents-grid, .ecs-audience-grid, .ecs-examples-grid, .ecs-checklist-grid, .ecs-services-grid, .ecs-related-grid { grid-template-columns: 1fr; }
+  .ecs-stack-grid { grid-template-columns: 1fr; }
+  .ecs-meta-item { flex: 1 1 100%; }
+  .ecs-contents-card { padding: 26px 24px; }
+  .ecs-checklist-card { padding: 26px 24px; }
+  .ecs-service-card { padding: 26px 24px; }
+  .ecs-related-card { padding: 26px 24px; }
+  .ecs-takeaways-card { padding: 24px 20px 26px; }
+  .ecs-framework-card { padding: 24px 20px 26px; }
+  .ecs-summary-card { padding: 26px 22px; }
+  .ecs-trow { padding: 12px; }
+    .ecs-takeaway { padding: 20px; }
+}
+
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
