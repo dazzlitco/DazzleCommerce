@@ -470,3 +470,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 Glossary Average Order Value (142/177, Resources 14/35, run 3 page 1): code 98f7b41d (page 0fb812dc, globals bff9bc50, verified); copy 176/176, links 13/13, images 5/5 reuses, FAQ 8/8; extraction clone-plan/glossary-average-order-value-extraction.md.
 
 - 2026-12-13 Glossary eCommerce (143/177, Resources 15/35, run 3 page 2): code a22e7441 (page ec0652c5, globals 9cc0b102, verified); copy 165/165, links 13/13, images 4/4 reuses, FAQ 8/8; extraction clone-plan/glossary-ecommerce-extraction.md.
+
+- 2026-12-13 Glossary ROAS (144/177, Resources 16/35, run 3 page 3): code 17f70768 (page 47f0dc9b, globals aeef78c6, verified); copy 165/165, links 12/12, images 4/4 reuses, FAQ 8/8; extraction clone-plan/glossary-roas-extraction.md.
