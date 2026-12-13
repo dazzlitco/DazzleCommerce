@@ -482,3 +482,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 Templates index (148/177, Resources 20/35, run 3 page 7): code 4fcaa4fc (page 507f8652, globals ad497aa0, verified); copy 222/222, links 25/25, images 17/17 reuses, FAQ 8/8; extraction clone-plan/templates-index-extraction.md.
 
 - 2026-12-13 Competitor Analysis Template (149/177, Resources 21/35, run 3 page 8): code 3f0f0a54 (page 17311f8b, globals 3a0e89f8, verified); copy 179/179, links 12/12, images 5/5 reuses, FAQ 8/8; extraction clone-plan/competitor-analysis-template-extraction.md.
+
+- 2026-12-13 CRO Testing Template (150/177, Resources 22/35, run 3 page 9): code aaf53fa3 (page a807b224, globals 3e1417b8, verified); copy 203/203, links 12/12, images 5/5 reuses, FAQ 8/8; extraction clone-plan/cro-testing-template-extraction.md.
