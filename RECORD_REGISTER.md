@@ -496,3 +496,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 Email Calendar Template (155/177, Resources 27/35, run 4 page 4): code 6df927d8 (page 524c78c4, globals 79d5359d, verified); copy 218/218, links 11/11, images 5/5 reuses, FAQ 8/8; extraction clone-plan/email-calendar-template-extraction.md.
 
 - 2026-12-13 Google Shopping Campaign Template (156/177, Resources 28/35, run 4 page 5): code 29ad06e8 (page 2ad627ef, globals 120a7c5b, verified); copy 182/182, links 12/12, images 5/5 slots reuses, FAQ 8/8; extraction clone-plan/google-shopping-campaign-template-extraction.md.
+
+- 2026-12-13 International Expansion Template (157/177, Resources 29/35, run 4 page 6): code 739428ac (page d2c63696, globals 54963b88, verified); copy 181/181, links 11/11, images 5/5 reuses, FAQ 8/8; extraction clone-plan/international-expansion-template-extraction.md.
