@@ -500,3 +500,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 International Expansion Template (157/177, Resources 29/35, run 4 page 6): code 739428ac (page d2c63696, globals 54963b88, verified); copy 181/181, links 11/11, images 5/5 reuses, FAQ 8/8; extraction clone-plan/international-expansion-template-extraction.md.
 
 - 2026-12-13 Keyword Research Template (158/177, Resources 30/35, run 4 page 7): code ab80ff39 (page 6227948b, globals 5beba606, verified); copy 179/179, links 13/13, images 4/4 reuses, FAQ 8/8; extraction clone-plan/keyword-research-template-extraction.md.
+
+- 2026-12-13 Marketplace Listing Template (159/177, Resources 31/35, run 4 page 8): code ca9ec757 (page 72fd0cf8, globals 436729b9, verified); copy 202/202, links 12/12, images 5/5 reuses, FAQ 8/8; extraction clone-plan/marketplace-listing-template-extraction.md.
