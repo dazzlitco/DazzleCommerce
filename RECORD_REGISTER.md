@@ -458,3 +458,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 eCommerce SEO Checklist (136/177, Resources 8/35, run 2 page 5): code 09e209cf (page 26920cee, globals a7ed05b0, verified); copy 275/275, links 17/17, images 9/9 reuses, FAQ 8/8, 42 checks; extraction clone-plan/ecommerce-seo-checklist-extraction.md.
 
 - 2026-12-13 Product Page Optimization Checklist (137/177, Resources 9/35, run 2 page 6): images 61cdb44 (chkpdp-template, blob verified); code 7dd6cb21 (page d4ac8802, globals b4f53fd9, verified); copy 260/260, links 19/19, images 6/6 slots, FAQ 7/7, 42 checks; extraction clone-plan/product-page-optimization-checklist-extraction.md.
+
+- 2026-12-13 Shopify SEO Checklist (138/177, Resources 10/35, run 2 page 7): code 6653f23d (page 7f80d990, globals 2d97b06d, verified); copy 257/257, links 18/18, images 6/6 reuses, FAQ 7/7, 42 checks; extraction clone-plan/shopify-seo-checklist-extraction.md.
