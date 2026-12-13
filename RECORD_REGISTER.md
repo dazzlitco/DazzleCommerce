@@ -492,3 +492,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 eCommerce KPI Dashboard Template (153/177, Resources 25/35, run 4 page 2): code e5d9ca2d (page d12330de, globals 071b022d, verified); copy 199/199, links 11/11, images 5/5 reuses, FAQ 8/8; extraction clone-plan/ecommerce-kpi-dashboard-template-extraction.md.
 
 - 2026-12-13 eCommerce Marketing Plan Template (154/177, Resources 26/35, run 4 page 3): code 8d12fbb7 (page e35b9414, globals b0fa0f63, verified); copy 185/185, links 13/13, images 5/5 reuses, FAQ 8/8; extraction clone-plan/ecommerce-marketing-plan-template-extraction.md.
+
+- 2026-12-13 Email Calendar Template (155/177, Resources 27/35, run 4 page 4): code 6df927d8 (page 524c78c4, globals 79d5359d, verified); copy 218/218, links 11/11, images 5/5 reuses, FAQ 8/8; extraction clone-plan/email-calendar-template-extraction.md.
