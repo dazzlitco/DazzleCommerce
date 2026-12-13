@@ -476,3 +476,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 Statistics index (145/177, Resources 17/35, run 3 page 4): code 45c47396 (page cb295f65, globals 9c054a1b, verified); copy 386/386, links 19/19, images 8/8 reuses, FAQ 8/8; extraction clone-plan/statistics-index-extraction.md.
 
 - 2026-12-13 Cart Abandonment Statistics (146/177, Resources 18/35, run 3 page 5): code 42cdc342 (page dfd8ed74, globals eeb61406, verified); copy 238/238, links 14/14, images 5/5 reuses, FAQ 8/8; extraction clone-plan/cart-abandonment-statistics-extraction.md.
+
+- 2026-12-13 eCommerce Conversion Rate Statistics (147/177, Resources 19/35, run 3 page 6): code bbc25dc9 (page 6e29ffd7, globals 8afc5f8f, verified); copy 242/242, links 14/14, images 5/5 reuses, FAQ 8/8; extraction clone-plan/conversion-rate-statistics-extraction.md.
