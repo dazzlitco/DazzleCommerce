@@ -488,3 +488,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 eCommerce Audit Template (151/177, Resources 23/35, run 3 page 10/10 — run 3 complete): code 5b0453c5 (page 3f18127a, globals 67fb2344, verified); copy 201/201, links 12/12, images 5/5 reuses, FAQ 8/8; extraction clone-plan/ecommerce-audit-template-extraction.md. Remaining 26: Resources 12, Careers 3, Blogs 11.
 
 - 2026-12-13 eCommerce Content Calendar Template (152/177, Resources 24/35, run 4 page 1): code c5b2a9c4 (page 3343380e, globals db04640b, verified); copy 176/176, links 11/11, images 5/5 reuses, FAQ 8/8; extraction clone-plan/ecommerce-content-calendar-extraction.md.
+
+- 2026-12-13 eCommerce KPI Dashboard Template (153/177, Resources 25/35, run 4 page 2): code e5d9ca2d (page d12330de, globals 071b022d, verified); copy 199/199, links 11/11, images 5/5 reuses, FAQ 8/8; extraction clone-plan/ecommerce-kpi-dashboard-template-extraction.md.
