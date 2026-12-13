@@ -462,3 +462,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 Shopify SEO Checklist (138/177, Resources 10/35, run 2 page 7): code 6653f23d (page 7f80d990, globals 2d97b06d, verified); copy 257/257, links 18/18, images 6/6 reuses, FAQ 7/7, 42 checks; extraction clone-plan/shopify-seo-checklist-extraction.md.
 
 - 2026-12-13 Website Audit Checklist (139/177, Resources 11/35, run 2 page 8): code 6184f238 (page e62ee0ed, globals 14a0425b, verified); copy 254/254, links 16/16, images 6/6 reuses, FAQ 7/7, 42 checks; extraction clone-plan/website-audit-checklist-extraction.md.
+
+- 2026-12-13 Glossary index (140/177, Resources 12/35, run 2 page 9): images fad4fb09 (gls-howto 4031bc08, gls-aov 841a884f, verified); code 2c968f4b (page 9cd7160b, globals 5fb2dbf6, verified); copy 421/421, links 38/38, images 9/9, FAQ 8/8, term cards 105; extraction clone-plan/glossary-index-extraction.md.
