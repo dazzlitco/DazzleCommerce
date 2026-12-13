@@ -454,3 +454,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 eCommerce Migration Checklist (134/177, Resources 6/35, run 2 page 3): code f575be7e (page 482829f9, globals 3146d9eb, verified); copy 253/253, links 20/20, images 6/6 reuses, FAQ 7/7, 42 checks; extraction clone-plan/ecommerce-migration-checklist-extraction.md.
 
 - 2026-12-13 eCommerce PPC Checklist (135/177, Resources 7/35, run 2 page 4): code 1c8a59b0 (page 68958ea8, globals 30f690de, verified); copy 264/264, links 19/19, images 6/6 slots 5 reuses, FAQ 7/7, 42 checks; extraction clone-plan/ecommerce-ppc-checklist-extraction.md.
+
+- 2026-12-13 eCommerce SEO Checklist (136/177, Resources 8/35, run 2 page 5): code 09e209cf (page 26920cee, globals a7ed05b0, verified); copy 275/275, links 17/17, images 9/9 reuses, FAQ 8/8, 42 checks; extraction clone-plan/ecommerce-seo-checklist-extraction.md.
