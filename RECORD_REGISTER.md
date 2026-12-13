@@ -464,3 +464,5 @@ Last updated: 2026-11-30 — Affiliate Disclaimer redo pushed (code `8ef5657`). 
 - 2026-12-13 Website Audit Checklist (139/177, Resources 11/35, run 2 page 8): code 6184f238 (page e62ee0ed, globals 14a0425b, verified); copy 254/254, links 16/16, images 6/6 reuses, FAQ 7/7, 42 checks; extraction clone-plan/website-audit-checklist-extraction.md.
 
 - 2026-12-13 Glossary index (140/177, Resources 12/35, run 2 page 9): images fad4fb09 (gls-howto 4031bc08, gls-aov 841a884f, verified); code 2c968f4b (page 9cd7160b, globals 5fb2dbf6, verified); copy 421/421, links 38/38, images 9/9, FAQ 8/8, term cards 105; extraction clone-plan/glossary-index-extraction.md.
+
+- 2026-12-13 Glossary ACoS (141/177, Resources 13/35, run 2 page 10 COMPLETE): code 20bc8baf (page 1ac35a60, globals 5f3518fe, verified); copy 184/184, links 12/12, images 5/5 reuses, FAQ 8/8; extraction clone-plan/glossary-acos-extraction.md. Run 2 complete; remaining Resources 22, Careers 3, Blogs 11.
