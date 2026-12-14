@@ -534,3 +534,7 @@ Pushed and blob-verified on GitHub: images `647d1ccb` (`blog-ai.webp` blob `8c48
 ## 2026-12-14 — Abandoned Cart Flow Structure (page 168 of 177; Blogs 2 of 11; next-10 run 5 page 7)
 
 Pushed and blob-verified on GitHub: code `cc5b6b1b` (page blob `f64d31e4`, globals `2548f423`). Route `app/blog/abandoned-cart-flow-structure/page.tsx`, `.artcart-*`. Copy 146/146 scoped, links 27/27 DOM order (19 unique), images 7/7 reuses (0 new), no FAQ, verify PASS. Extraction note `clone-plan/blog-abandoned-cart-flow-extraction.md`. Sync 394+395. Next: Category Pages Are Undervalued in eCommerce SEO (169 of 177).
+
+## 2026-12-14 — Category Pages Are Undervalued in eCommerce SEO (page 169 of 177; Blogs 3 of 11; next-10 run 5 page 8)
+
+Pushed and blob-verified on GitHub: images `da25ea72` (`artcat-hero.webp` blob `d3f4b1f3`, `artcat-figure.webp` `39ad9627`), code `517a2594` (page blob `3b6f7202`, globals `71251d9f`). Route `app/blog/category-pages-are-undervalued-in-ecommerce-seo/page.tsx`, `.artcat-*`. Copy 170/170 scoped, links 27/27 DOM order (18 unique), images 7/7 (2 new + 5 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-category-pages-extraction.md`. Sync 396+397+398. Next: Cut Amazon ACoS Campaign Architecture (170 of 177).
