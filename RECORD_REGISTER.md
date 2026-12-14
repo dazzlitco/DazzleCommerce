@@ -542,3 +542,7 @@ Pushed and blob-verified on GitHub: images `da25ea72` (`artcat-hero.webp` blob `
 ## 2026-12-14 — Cut Amazon ACoS Campaign Architecture (page 170 of 177; Blogs 4 of 11; next-10 run 5 page 9)
 
 Pushed and blob-verified on GitHub: code `8209a7c5` (page blob `136356e2`, globals `716fb81d`). Route `app/blog/cut-amazon-acos-campaign-architecture/page.tsx`, `.artacos-*`. Copy 159/159 scoped, links 27/27 DOM order (18 unique), images 7/7 reuses (0 new), no FAQ, verify PASS. Extraction note `clone-plan/blog-cut-amazon-acos-extraction.md`. Sync 399+400. Next: Feed Optimisation for Google Shopping (171 of 177), last of run 5.
+
+## 2026-12-14 — Feed Optimisation for Google Shopping (page 171 of 177; Blogs 5 of 11; next-10 run 5 page 10 — RUN 5 COMPLETE)
+
+Pushed and blob-verified on GitHub: code `e49feec1` (page blob `52c2a057`, globals `e292ea8e`). Route `app/blog/feed-optimisation-google-shopping/page.tsx`, `.artfeed-*`. Copy 159/159 scoped, links 27/27 DOM order (19 unique), images 7/7 reuses (0 new), no FAQ, verify PASS. Extraction note `clone-plan/blog-feed-optimisation-extraction.md`. Sync 401+402. Run 5 complete at 171/177; remaining 6 blog posts (#172–177) await Alif's go-ahead.
