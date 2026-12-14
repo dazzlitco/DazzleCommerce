@@ -562,3 +562,7 @@ Pushed and blob-verified on GitHub: images `f0738b66` (`artnine-figure.webp` blo
 ## 2026-12-14 — When to Outsource eCommerce Management (page 175 of 177; Blogs 9 of 11; final-6 page 4)
 
 Pushed and blob-verified on GitHub: images `13aca8ce` (`artout-figure.webp` blob `e650ec59`), code `7ae64eaa` (page blob `f462668b`, globals `420fb116`). Route `app/blog/when-to-outsource-ecommerce-management/page.tsx`, `.artout-*`. Copy 163/163 scoped, links 27/27 DOM order (17 unique), images 7/7 (1 new + 6 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-outsource-extraction.md`. Sync 411+412+413. Next: Why eCommerce Audits Find the Wrong Problem (176 of 177).
+
+## 2026-12-14 — Why eCommerce Audits Find the Wrong Problem (page 176 of 177; Blogs 10 of 11; final-6 page 5)
+
+Pushed and blob-verified on GitHub: code `87258c45` (page blob `a713f019`, globals `1210f9a5`). Route `app/blog/why-ecommerce-audits-find-the-wrong-problem/page.tsx`, `.artaud-*`. Copy 175/175 scoped, links 28/28 DOM order (20 unique), images 7/7 reuses (0 new), no FAQ, verify PASS. Extraction note `clone-plan/blog-audits-wrong-extraction.md`. Sync 414+415. Next: Why ROAS Reports Hide Margin Problems (177 of 177), last page.
