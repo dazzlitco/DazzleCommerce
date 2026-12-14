@@ -26659,6 +26659,143 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .blogx-cta-inner h2 { font-size: 28px; }
 }
 
+/* Blog post: Abandoned Cart Flow Structure (.artcart-*) */
+.artcart-page .container { max-width: 1240px; padding: 0 20px; }
+.artcart-hero { background: #F7F9FC; padding: 40px 0 66px; }
+.artcart-hero-inner { display: flex; flex-direction: column; gap: 14px; }
+.artcart-breadcrumb { margin: 0; font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artcart-breadcrumb a { color: #6B7280; text-decoration: none; }
+.artcart-pill-wrap { padding-top: 14px; }
+.artcart-pill { display: inline-block; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.artcart-hero h1 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.14; letter-spacing: -1.4px; color: #091325; text-align: left; }
+.artcart-standfirst { margin: 0; max-width: 780px; font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; }
+.artcart-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 34px; margin-top: 6px; }
+.artcart-meta-author { display: flex; align-items: center; gap: 12px; }
+.artcart-brand-mark { width: 46px; height: 46px; border-radius: 999px; object-fit: cover; object-position: left center; }
+.artcart-meta-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; color: #5D6675; }
+.artcart-hero-media { padding-top: 30px; }
+.artcart-hero-media img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artcart-caption { margin: 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artcart-body { background: #FFF; padding: 58px 0 46px; }
+.artcart-body-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px; }
+.artcart-toc-col { width: 26%; }
+.artcart-article { width: 66%; display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+@media (min-width: 1025px) { .artcart-toc-col { position: sticky; top: 110px; } }
+.artcart-toc { background: #FFF; border: 1px solid #E6EBF3; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.artcart-toc-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artcart-toc-list { margin: 0; padding-left: 20px; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.5; color: #1B2437; }
+.artcart-toc-list li { margin: 0 0 11px 0; }
+.artcart-toc-list li:last-child { margin-bottom: 0; }
+.artcart-toc-list a { color: #1B2437; text-decoration: none; }
+.artcart-body-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.artcart-callout { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 28px 24px 26px; display: flex; flex-direction: column; gap: 9px; }
+.artcart-callout-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artcart-callout-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; }
+.artcart-block { padding-top: 18px; display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 110px; }
+.artcart-block h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 30px; font-weight: 800; line-height: 1.28; letter-spacing: -.6px; color: #091325; text-align: left; }
+.artcart-stats-wrap { padding: 12px 0 8px; display: flex; flex-direction: column; gap: 11px; }
+.artcart-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.artcart-stat { background: #FFF; border: 1px solid #E6EBF3; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 5px; }
+.artcart-stat h4 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 26px; font-weight: 800; line-height: 1.2; color: #0A4ED4; }
+.artcart-stat-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.45; color: #1B2437; }
+.artcart-stat-note { margin: 0; font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.5; color: #6B7280; }
+.artcart-footnote { margin: 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artcart-table-wrap { padding: 10px 0 6px; display: flex; flex-direction: column; gap: 11px; }
+.artcart-tr { display: flex; gap: 10px; padding: 15px 20px; background: #FFF; border: 0 solid #E6EBF3; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.55; color: #5D6675; }
+.artcart-tr-pale { background: #F7F9FC; }
+.artcart-tr-last { border-radius: 0 0 14px 14px; }
+.artcart-tr-head { background: #091325; border: 0; border-radius: 14px 14px 0 0; padding: 14px 20px; font-size: 13.5px; font-weight: 700; letter-spacing: .4px; color: #FFF; }
+.artcart-td-first { width: 34%; text-align: left; }
+.artcart-td-mid { width: 30%; text-align: center; }
+.artcart-td-strong { font-weight: 700; color: #1B2437; }
+.artcart-numbered { display: flex; flex-direction: column; gap: 13px; padding: 2px 0 4px; }
+.artcart-numbered-row { display: flex; align-items: flex-start; gap: 14px; }
+.artcart-badge { flex: 0 0 30px; width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.5; color: #0A4ED4; }
+.artcart-bullets { margin: 0; padding-left: 22px; font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.artcart-bullets li { margin-bottom: 10px; }
+.artcart-bullets li:last-child { margin-bottom: 0; }
+.artcart-figure { padding: 12px 0 8px; display: flex; flex-direction: column; gap: 11px; }
+.artcart-figure img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artcart-expert { background: #091325; border-radius: 18px; padding: 28px 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.artcart-expert-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #93B4FF; }
+.artcart-expert-quote { margin: 0; font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: #FFF; }
+.artcart-expert-attr { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: #AEBBD2; }
+.artcart-strip { background: #F7F9FC; border: 1px solid #E6EBF3; border-radius: 16px; padding: 22px 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 22px; }
+.artcart-strip-text { margin: 0; width: 62%; font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.65; color: #1B2437; }
+.artcart-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #091325; text-decoration: none; }
+.artcart-deeper { background: #FFF; padding: 84px 0; }
+.artcart-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; text-align: center; }
+.artcart-eyebrow { display: inline-flex; align-items: center; gap: 9px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; margin: 0 0 6px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; }
+.artcart-head h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.artcart-head-lead { margin: 0; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.65; color: #5D6675; text-align: center; }
+.artcart-service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.artcart-service-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.artcart-service-top { display: flex; align-items: center; gap: 13px; }
+.artcart-service-icon { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #0B5BF4; border-radius: 13px; color: #EFF4FD; font-size: 20px; }
+.artcart-service-card h3 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.3; color: #091325; }
+.artcart-service-card h3 a { color: #091325; text-decoration: none; }
+.artcart-service-copy { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; }
+.artcart-service-more { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; }
+.artcart-service-more a { color: #0A4ED4; text-decoration: none; }
+.artcart-author { background: #F7F9FC; padding: 70px 0; }
+.artcart-author-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px 36px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 22px 30px; }
+.artcart-author-mark { width: 96px; flex: 0 0 96px; }
+.artcart-brand-mark-lg { width: 96px; height: 96px; border-radius: 999px; object-fit: cover; object-position: left center; }
+.artcart-author-text { flex: 1; min-width: 260px; display: flex; flex-direction: column; gap: 10px; }
+.artcart-author-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artcart-author-text h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 24px; font-weight: 800; line-height: 1.25; color: #091325; }
+.artcart-author-role { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.5; color: #1B2437; }
+.artcart-author-bio { margin: 0; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.8; color: #5D6675; }
+.artcart-author-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.artcart-author-pill { display: inline-block; background: #FFF; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; text-decoration: none; }
+.artcart-related { background: #FFF; padding: 100px 0; }
+.artcart-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.artcart-related-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.artcart-related-card img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artcart-related-card h4 { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 1px; line-height: 1.5; text-transform: uppercase; color: #0B5BF4; }
+.artcart-related-card h3 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; color: #091325; }
+.artcart-related-card h3 a { color: #091325; text-decoration: none; }
+.artcart-related-copy { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; }
+.artcart-related-btn { margin-top: 30px; text-align: center; }
+.artcart-cta { background: #FFF; padding: 90px 0 100px; }
+.artcart-cta-panel { background: linear-gradient(125deg, #0B5BF4 0%, #0A44C4 100%); border-radius: 28px; padding: 72px 56px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.artcart-cta-panel h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #FFF; text-align: center; }
+.artcart-cta-lead { margin: 0; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.65; color: #CFE0FE; text-align: center; }
+.artcart-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 16px; }
+.artcart-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #0B5BF4; text-decoration: none; }
+.artcart-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #FFF; text-decoration: none; }
+@media (max-width: 1024px) {
+  .artcart-hero { padding: 72px 0; }
+  .artcart-body { padding: 72px 0; }
+  .artcart-deeper, .artcart-author, .artcart-related, .artcart-cta { padding: 72px 0; }
+  .artcart-hero h1 { font-size: 35px; }
+  .artcart-block h2 { font-size: 27px; }
+  .artcart-body-text, .artcart-bullets { font-size: 17px; }
+  .artcart-head h2 { font-size: 36px; }
+  .artcart-author-text h2 { font-size: 22px; }
+  .artcart-toc-col, .artcart-article { width: 100%; }
+  .artcart-stats, .artcart-service-grid, .artcart-related-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .artcart-page .container { padding: 0 18px; }
+  .artcart-hero, .artcart-body, .artcart-deeper, .artcart-author, .artcart-related, .artcart-cta { padding: 56px 0; }
+  .artcart-hero h1 { font-size: 29px; }
+  .artcart-standfirst { font-size: 18px; }
+  .artcart-block h2 { font-size: 24px; }
+  .artcart-body-text, .artcart-bullets { font-size: 16.5px; }
+  .artcart-head h2, .artcart-cta-panel h2 { font-size: 30px; }
+  .artcart-stats, .artcart-service-grid, .artcart-related-grid { grid-template-columns: 1fr; }
+  .artcart-callout { padding: 20px; }
+  .artcart-tr { padding: 12px; }
+  .artcart-expert { padding: 22px 20px; }
+  .artcart-expert-quote { font-size: 17px; }
+  .artcart-strip { padding: 20px; }
+  .artcart-strip-text { width: 100%; }
+  .artcart-service-card { padding: 26px; }
+  .artcart-author-card { padding: 26px 22px; }
+  .artcart-cta-panel { padding: 44px 24px; }
+}
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
