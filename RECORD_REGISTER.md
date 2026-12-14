@@ -514,3 +514,7 @@ Pushed and blob-verified on GitHub: code `19d243ea` (page blob `8eb8e152`, globa
 ## 2026-12-14 — SEO Audit Template (page 163 of 177; Resources templates 35 of 35 — Resources complete; next-10 run 5 page 2)
 
 Pushed and blob-verified on GitHub: code `456c978f` (page blob `1242eb85`, globals `d4fa3694`). Route `app/resources/templates/seo-audit-template/page.tsx`, `.tplsa-*`. Copy 194/194, links 13/13 unique (24 anchors), images 5/5 reuses (0 new), FAQ 8/8, div table 9 rows, verify PASS. DOCX href `/wp-content/uploads/2026/09/dazzle-seo-audit-template.docx` verbatim twice. Extraction note `clone-plan/resources-templates-seo-audit-extraction.md`. Sync 383+384. Next: eCommerce Account Manager, Careers (164 of 177).
+
+## 2026-12-14 — eCommerce Account Manager (page 164 of 177; Careers 1 of 3; next-10 run 5 page 3)
+
+Pushed and blob-verified on GitHub: code `73ac1c08` (page blob `c75e8939`, globals `91df512a`). Route `app/careers/ecommerce-account-manager/page.tsx`, `.cram-*`. Copy 35/35, links 2/2 unique (4 anchors), images 0, no FAQ, verify PASS. Extraction note `clone-plan/careers-ecommerce-account-manager-extraction.md`. Sync 385+386. Next: PPC Specialist, Careers (165 of 177).
