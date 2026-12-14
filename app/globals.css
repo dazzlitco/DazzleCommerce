@@ -26389,6 +26389,58 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .cram-cta-lead { font-size: 16px; }
 }
 
+/* PPC Specialist careers page (.crppc-*; live post-1195) */
+.crppc-hero { background: #F7F9FC; padding: 84px 0 72px; }
+.crppc-hero-inner { display: flex; flex-direction: column; gap: 16px; }
+.crppc-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.crppc-pill { display: inline-flex; align-items: center; background: #EFF4FD; color: #0B5BF4; border-radius: 999px; padding: 6px 14px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1; letter-spacing: .2px; margin: 0; }
+.crppc-pill-green { background: #E6F6F0; color: #0D9668; }
+.crppc-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 62px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; margin: 0; }
+.crppc-sub { font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.7; color: #6B7280; margin: 0; }
+.crppc-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; padding-top: 10px; }
+.crppc-btn-primary { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.crppc-btn-primary:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.crppc-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.crppc-btn-white:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.crppc-body { background: #fff; padding: 100px 0; }
+.crppc-body-inner { display: flex; flex-direction: column; gap: 44px; }
+.crppc-block { display: flex; flex-direction: column; gap: 16px; }
+.crppc-block h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 28px; font-weight: 800; line-height: 1.25; letter-spacing: -.7px; color: #091325; margin: 0; }
+.crppc-text { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.72; color: #5D6675; margin: 0; }
+.crppc-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
+.crppc-checks li { display: flex; align-items: flex-start; gap: 4.75px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.crppc-checks li:not(:last-child) { padding-bottom: 6.5px; }
+.crppc-checks li:not(:first-child) { margin-top: 6.5px; }
+.crppc-checks li i { color: #0D9668; font-size: 19px; line-height: 1.35; flex-shrink: 0; }
+.crppc-cta { padding-top: 90px; padding-bottom: 100px; background: #fff; }
+.crppc-cta-head { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.crppc-cta h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #fff; text-align: center; margin: 0; }
+.crppc-cta-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #CFE0FE; text-align: center; max-width: 640px; margin: 0; }
+.crppc-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.crppc-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.crppc-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.crppc-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.crppc-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .crppc-hero h1 { font-size: 44px; }
+  .crppc-body { padding: 72px 0; }
+  .crppc-block h2 { font-size: 26px; }
+  .crppc-cta { padding-top: 72px; padding-bottom: 72px; }
+  .crppc-cta h2 { font-size: 36px; }
+}
+@media (max-width: 767px) {
+  .crppc-hero { padding: 52px 0 46px; }
+  .crppc-hero h1 { font-size: 36px; }
+  .crppc-sub { font-size: 15px; }
+  .crppc-body { padding: 56px 0; }
+  .crppc-block h2 { font-size: 24px; }
+  .crppc-text { font-size: 16px; }
+  .crppc-cta { padding-top: 56px; padding-bottom: 56px; }
+  .crppc-cta .container { padding: 44px 24px; }
+  .crppc-cta h2 { font-size: 30px; }
+  .crppc-cta-lead { font-size: 16px; }
+}
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
