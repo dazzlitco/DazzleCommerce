@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 
 const DESC =
   "A free eCommerce audit template: a findings workbook that scores severity, confidence and effort, ranks automatically, and records what you did not audit.";
-const DOWNLOAD = "/wp-content/uploads/2026/09/dazzle-ecommerce-audit-template.xlsx";
+const DOWNLOAD = "/downloads/dazzle-ecommerce-audit-template.xlsx";
 
 export const metadata: Metadata = {
   title: "eCommerce Audit Template (XLSX, free)",

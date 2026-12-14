@@ -8,7 +8,8 @@ export type PlatformLogoKey =
   | "ebay"
   | "etsy"
   | "tiktok"
-  | "meta";
+  | "meta"
+  | "google";
 
 const LOGOS: Partial<
   Record<PlatformLogoKey, { src: string; width: number; height: number; alt: string }>
@@ -21,6 +22,7 @@ const LOGOS: Partial<
   walmart: { src: "/images/platform-walmart.webp", width: 474, height: 513, alt: "Walmart" },
   tiktok: { src: "/images/platform-tiktok.webp", width: 468, height: 512, alt: "TikTok" },
   meta: { src: "/images/brand-meta.webp", width: 770, height: 512, alt: "Meta" },
+  google: { src: "/images/platform-google.svg", width: 512, height: 512, alt: "Google" },
 };
 
 /**
@@ -28,8 +30,8 @@ const LOGOS: Partial<
  * brand mark renders: homepage "Platforms We Work With", the hero
  * dashboard tiles and Marketing Performance icons, and the Shopify/Amazon
  * partner badges. Meta's file had coloured glitch blocks baked in and was
- * cleaned (blue-only mask) before use; Google's file was corrupted the
- * same way and could not be cleaned, so it is not used yet.
+ * cleaned (blue-only mask) before use; Google's first files were corrupted
+ * the same way, clean SVG supplied 2026-12-14.
  */
 export default function PlatformLogo({
   brand,

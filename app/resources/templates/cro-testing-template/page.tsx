@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 
 const DESC =
   "A free CRO testing template that sizes a test before you run it and judges the result with a real two-proportion z test. Working XLSX, no email required.";
-const DOWNLOAD = "/wp-content/uploads/2026/09/dazzle-cro-testing-template.xlsx";
+const DOWNLOAD = "/downloads/dazzle-cro-testing-template.xlsx";
 
 export const metadata: Metadata = {
   title: "CRO Testing Template: Sizing and Significance (XLSX)",

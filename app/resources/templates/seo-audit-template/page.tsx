@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 
 const DESC =
   "A free SEO audit report template in eight sections: executive summary, five findings, what is working, and a ninety-day sequence with owners.";
-const DOWNLOAD = "/wp-content/uploads/2026/09/dazzle-seo-audit-template.docx";
+const DOWNLOAD = "/downloads/dazzle-seo-audit-template.docx";
 
 export const metadata: Metadata = {
   title: "SEO Audit Template: Report Format (DOCX, free)",

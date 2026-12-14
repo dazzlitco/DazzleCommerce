@@ -51,7 +51,7 @@ const heroStats = [
 const badges: { name: string; logo?: PlatformLogoKey; icon?: string; color?: string }[] = [
   { name: "Shopify Partner", logo: "shopify" },
   { name: "Amazon Ads Partner", logo: "amazon" },
-  { name: "Google Partner", icon: "fa-brands fa-google", color: "#4285f4" },
+  { name: "Google Partner", logo: "google" },
   { name: "Meta Business Partner", logo: "meta" },
   { name: "Microsoft Advertising Partner", icon: "fa-brands fa-microsoft", color: "#00a4ef" },
   { name: "LinkedIn Marketing Partner", icon: "fa-brands fa-linkedin-in", color: "#0a66c2" },

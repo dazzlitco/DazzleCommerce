@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 
 const DESC =
   "A free eCommerce content calendar template: 52 dated weeks, trading dates worked out, content pillars and status tracking. Working XLSX, no email required.";
-const DOWNLOAD = "/wp-content/uploads/2026/09/dazzle-ecommerce-content-calendar.xlsx";
+const DOWNLOAD = "/downloads/dazzle-ecommerce-content-calendar.xlsx";
 
 export const metadata: Metadata = {
   title: "eCommerce Content Calendar Template (XLSX, free)",

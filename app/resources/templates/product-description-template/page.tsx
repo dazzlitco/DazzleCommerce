@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 
 const DESC =
   "A free product description template structured in the order shoppers read, with a specification table, objection section and SEO fields. Working DOCX.";
-const DOWNLOAD = "/wp-content/uploads/2026/09/dazzle-product-description-template.docx";
+const DOWNLOAD = "/downloads/dazzle-product-description-template.docx";
 
 export const metadata: Metadata = {
   title: "Product Description Template (Free DOCX) | Dazzle Commerce",

@@ -6,7 +6,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 const DESC =
   "A free Google Shopping campaign template: six structure options, a build sheet, a naming convention and the five negative lists to create first. Working XLSX.";
 const DOWNLOAD =
-  "/wp-content/uploads/2026/09/dazzle-google-shopping-campaign-template.xlsx";
+  "/downloads/dazzle-google-shopping-campaign-template.xlsx";
 
 export const metadata: Metadata = {
   title: "Google Shopping Campaign Template (XLSX, free)",

@@ -6,7 +6,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 const DESC =
   "A free eCommerce competitor analysis template: ten competitors across fourteen dimensions, then gap scoring that tells you which gaps are worth closing.";
 const DOWNLOAD =
-  "/wp-content/uploads/2026/09/dazzle-competitor-analysis-template.xlsx";
+  "/downloads/dazzle-competitor-analysis-template.xlsx";
 
 export const metadata: Metadata = {
   title: "Competitor Analysis Template for eCommerce (XLSX)",

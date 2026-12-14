@@ -6,7 +6,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 const DESC =
   "A free email calendar template: a send plan with results beside it, a nine-flow lifecycle inventory, and the cadence rules that decide how often you can send.";
 const DOWNLOAD =
-  "/wp-content/uploads/2026/09/dazzle-email-calendar-template.xlsx";
+  "/downloads/dazzle-email-calendar-template.xlsx";
 
 export const metadata: Metadata = {
   title: "Email Calendar Template for eCommerce (XLSX, free)",

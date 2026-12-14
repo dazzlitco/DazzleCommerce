@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 
 const DESC =
   "A free PPC budget template with campaign-level pacing: expected spend to date, projected month end and variance, from two inputs you update weekly.";
-const DOWNLOAD = "/wp-content/uploads/2026/09/dazzle-ppc-budget-template.xlsx";
+const DOWNLOAD = "/downloads/dazzle-ppc-budget-template.xlsx";
 
 export const metadata: Metadata = {
   title: "PPC Budget Template: Pacing and Forecast (XLSX)",

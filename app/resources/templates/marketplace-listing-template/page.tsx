@@ -6,7 +6,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 const DESC =
   "A free marketplace listing template with live character checks against Amazon, eBay, Walmart and Etsy limits. One row per listing per marketplace.";
 const DOWNLOAD =
-  "/wp-content/uploads/2026/09/dazzle-marketplace-listing-template.xlsx";
+  "/downloads/dazzle-marketplace-listing-template.xlsx";
 
 export const metadata: Metadata = {
   title: "Marketplace Listing Template (XLSX, free)",

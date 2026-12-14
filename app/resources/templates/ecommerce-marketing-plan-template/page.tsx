@@ -6,9 +6,9 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 const DESC =
   "A free eCommerce marketing plan template: a nine-section plan document plus a twelve-month channel budget workbook that calculates implied revenue.";
 const DOWNLOAD_DOCX =
-  "/wp-content/uploads/2026/09/dazzle-ecommerce-marketing-plan-template.docx";
+  "/downloads/dazzle-ecommerce-marketing-plan-template.docx";
 const DOWNLOAD_XLSX =
-  "/wp-content/uploads/2026/09/dazzle-ecommerce-marketing-budget.xlsx";
+  "/downloads/dazzle-ecommerce-marketing-budget.xlsx";
 
 export const metadata: Metadata = {
   title: "eCommerce Marketing Plan Template (DOCX + XLSX)",

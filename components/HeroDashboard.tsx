@@ -80,7 +80,7 @@ const MARKETING: {
   delta: string;
   width: number;
 }[] = [
-  { name: "Google Ads", icon: "fa-brands fa-google", color: "#4285f4", spend: "$12,450", delta: "↑ 32%", width: 100 },
+  { name: "Google Ads", logo: "google", color: "#4285f4", spend: "$12,450", delta: "↑ 32%", width: 100 },
   { name: "Meta Ads", logo: "meta", color: "#0082fb", spend: "$9,200", delta: "↑ 28%", width: 74 },
   { name: "TikTok Ads", logo: "tiktok", color: "#111827", spend: "$4,870", delta: "↑ 42%", width: 39 },
   { name: "Email Campaigns", icon: "fa-solid fa-envelope", color: "#0b5bf4", spend: "$2,840", delta: "↑ 18%", width: 23 },

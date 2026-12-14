@@ -6,7 +6,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 const DESC =
   "A free market selection scorecard: six weighted criteria and eleven cost inputs that produce contribution margin and break-even ROAS for each candidate market.";
 const DOWNLOAD =
-  "/wp-content/uploads/2026/09/dazzle-international-expansion-template.xlsx";
+  "/downloads/dazzle-international-expansion-template.xlsx";
 
 export const metadata: Metadata = {
   title: "International Expansion Template (XLSX, free)",

@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 
 const DESC =
   "A free product page brief template: one brief per page covering copy, a shot list, variant behaviour, proof, search requirements and acceptance criteria.";
-const DOWNLOAD = "/wp-content/uploads/2026/09/dazzle-product-page-brief-template.docx";
+const DOWNLOAD = "/downloads/dazzle-product-page-brief-template.docx";
 
 export const metadata: Metadata = {
   title: "Product Page Brief Template (DOCX, free)",

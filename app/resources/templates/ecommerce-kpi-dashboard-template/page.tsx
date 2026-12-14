@@ -6,7 +6,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 const DESC =
   "A free eCommerce KPI dashboard template that calculates through to contribution margin, not just revenue and ROAS. Working XLSX, no email required.";
 const DOWNLOAD =
-  "/wp-content/uploads/2026/09/dazzle-ecommerce-kpi-dashboard-template.xlsx";
+  "/downloads/dazzle-ecommerce-kpi-dashboard-template.xlsx";
 
 export const metadata: Metadata = {
   title: "eCommerce KPI Dashboard Template (XLSX) | Dazzle Commerce",

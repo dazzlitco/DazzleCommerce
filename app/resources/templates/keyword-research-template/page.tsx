@@ -6,7 +6,7 @@ import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
 const DESC =
   "A free keyword research template for eCommerce: keyword list with opportunity scoring, page map and cluster view. Working XLSX, no email required.";
 const DOWNLOAD =
-  "/wp-content/uploads/2026/09/dazzle-keyword-research-template.xlsx";
+  "/downloads/dazzle-keyword-research-template.xlsx";
 
 export const metadata: Metadata = {
   title: "Keyword Research Template (Free XLSX) | Dazzle Commerce",

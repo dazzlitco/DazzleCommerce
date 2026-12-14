@@ -104,7 +104,7 @@ export default function ContactForm() {
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
       next.email = "That email address does not look right — please check it.";
     }
-    if (form.phone.trim() && !/^[0-9()#&+*\-.=]+$/.test(form.phone.trim())) {
+    if (form.phone.trim() && !/^[0-9()#&+*\-.=\s]+$/.test(form.phone.trim())) {
       next.phone = "Only numbers and phone characters (#, -, *, etc) are accepted.";
     }
     if (!form.website.trim()) {
