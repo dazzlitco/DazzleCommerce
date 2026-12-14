@@ -26933,6 +26933,143 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .artcat-cta-panel { padding: 44px 24px; }
 }
 
+/* Blog post: Cut Amazon ACoS (.artacos-*) */
+.artacos-page .container { max-width: 1240px; padding: 0 20px; }
+.artacos-hero { background: #F7F9FC; padding: 40px 0 66px; }
+.artacos-hero-inner { display: flex; flex-direction: column; gap: 14px; }
+.artacos-breadcrumb { margin: 0; font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artacos-breadcrumb a { color: #6B7280; text-decoration: none; }
+.artacos-pill-wrap { padding-top: 14px; }
+.artacos-pill { display: inline-block; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.artacos-hero h1 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.14; letter-spacing: -1.4px; color: #091325; text-align: left; }
+.artacos-standfirst { margin: 0; max-width: 780px; font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; }
+.artacos-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 34px; margin-top: 6px; }
+.artacos-meta-author { display: flex; align-items: center; gap: 12px; }
+.artacos-brand-mark { width: 46px; height: 46px; border-radius: 999px; object-fit: cover; object-position: left center; }
+.artacos-meta-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; color: #5D6675; }
+.artacos-hero-media { padding-top: 30px; }
+.artacos-hero-media img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artacos-caption { margin: 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artacos-body { background: #FFF; padding: 58px 0 46px; }
+.artacos-body-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px; }
+.artacos-toc-col { width: 26%; }
+.artacos-article { width: 66%; display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+@media (min-width: 1025px) { .artacos-toc-col { position: sticky; top: 110px; } }
+.artacos-toc { background: #FFF; border: 1px solid #E6EBF3; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.artacos-toc-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artacos-toc-list { margin: 0; padding-left: 20px; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.5; color: #1B2437; }
+.artacos-toc-list li { margin: 0 0 11px 0; }
+.artacos-toc-list li:last-child { margin-bottom: 0; }
+.artacos-toc-list a { color: #1B2437; text-decoration: none; }
+.artacos-body-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.artacos-callout { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 28px 24px 26px; display: flex; flex-direction: column; gap: 9px; }
+.artacos-callout-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artacos-callout-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; }
+.artacos-block { padding-top: 18px; display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 110px; }
+.artacos-block h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 30px; font-weight: 800; line-height: 1.28; letter-spacing: -.6px; color: #091325; text-align: left; }
+.artacos-stats-wrap { padding: 12px 0 8px; display: flex; flex-direction: column; gap: 11px; }
+.artacos-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.artacos-stat { background: #FFF; border: 1px solid #E6EBF3; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 5px; }
+.artacos-stat h4 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 26px; font-weight: 800; line-height: 1.2; color: #0A4ED4; }
+.artacos-stat-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.45; color: #1B2437; }
+.artacos-stat-note { margin: 0; font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.5; color: #6B7280; }
+.artacos-footnote { margin: 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artacos-table-wrap { padding: 10px 0 6px; display: flex; flex-direction: column; gap: 11px; }
+.artacos-tr { display: flex; gap: 10px; padding: 15px 20px; background: #FFF; border: 0 solid #E6EBF3; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.55; color: #5D6675; }
+.artacos-tr-pale { background: #F7F9FC; }
+.artacos-tr-last { border-radius: 0 0 14px 14px; }
+.artacos-tr-head { background: #091325; border: 0; border-radius: 14px 14px 0 0; padding: 14px 20px; font-size: 13.5px; font-weight: 700; letter-spacing: .4px; color: #FFF; }
+.artacos-td-first { width: 34%; text-align: left; }
+.artacos-td-mid { width: 30%; text-align: center; }
+.artacos-td-strong { font-weight: 700; color: #1B2437; }
+.artacos-numbered { display: flex; flex-direction: column; gap: 13px; padding: 2px 0 4px; }
+.artacos-numbered-row { display: flex; align-items: flex-start; gap: 14px; }
+.artacos-badge { flex: 0 0 30px; width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.5; color: #0A4ED4; }
+.artacos-bullets { margin: 0; padding-left: 22px; font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.artacos-bullets li { margin-bottom: 10px; }
+.artacos-bullets li:last-child { margin-bottom: 0; }
+.artacos-figure { padding: 12px 0 8px; display: flex; flex-direction: column; gap: 11px; }
+.artacos-figure img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artacos-expert { background: #091325; border-radius: 18px; padding: 28px 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.artacos-expert-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #93B4FF; }
+.artacos-expert-quote { margin: 0; font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: #FFF; }
+.artacos-expert-attr { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: #AEBBD2; }
+.artacos-strip { background: #F7F9FC; border: 1px solid #E6EBF3; border-radius: 16px; padding: 22px 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 22px; }
+.artacos-strip-text { margin: 0; width: 62%; font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.65; color: #1B2437; }
+.artacos-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #091325; text-decoration: none; }
+.artacos-deeper { background: #FFF; padding: 84px 0; }
+.artacos-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; text-align: center; }
+.artacos-eyebrow { display: inline-flex; align-items: center; gap: 9px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; margin: 0 0 6px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; }
+.artacos-head h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.artacos-head-lead { margin: 0; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.65; color: #5D6675; text-align: center; }
+.artacos-service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.artacos-service-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.artacos-service-top { display: flex; align-items: center; gap: 13px; }
+.artacos-service-icon { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #0B5BF4; border-radius: 13px; color: #EFF4FD; font-size: 20px; }
+.artacos-service-card h3 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.3; color: #091325; }
+.artacos-service-card h3 a { color: #091325; text-decoration: none; }
+.artacos-service-copy { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; }
+.artacos-service-more { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; }
+.artacos-service-more a { color: #0A4ED4; text-decoration: none; }
+.artacos-author { background: #F7F9FC; padding: 70px 0; }
+.artacos-author-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px 36px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 22px 30px; }
+.artacos-author-mark { width: 96px; flex: 0 0 96px; }
+.artacos-brand-mark-lg { width: 96px; height: 96px; border-radius: 999px; object-fit: cover; object-position: left center; }
+.artacos-author-text { flex: 1; min-width: 260px; display: flex; flex-direction: column; gap: 10px; }
+.artacos-author-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artacos-author-text h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 24px; font-weight: 800; line-height: 1.25; color: #091325; }
+.artacos-author-role { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.5; color: #1B2437; }
+.artacos-author-bio { margin: 0; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.8; color: #5D6675; }
+.artacos-author-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.artacos-author-pill { display: inline-block; background: #FFF; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; text-decoration: none; }
+.artacos-related { background: #FFF; padding: 100px 0; }
+.artacos-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.artacos-related-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.artacos-related-card img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artacos-related-card h4 { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 1px; line-height: 1.5; text-transform: uppercase; color: #0B5BF4; }
+.artacos-related-card h3 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; color: #091325; }
+.artacos-related-card h3 a { color: #091325; text-decoration: none; }
+.artacos-related-copy { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; }
+.artacos-related-btn { margin-top: 30px; text-align: center; }
+.artacos-cta { background: #FFF; padding: 90px 0 100px; }
+.artacos-cta-panel { background: linear-gradient(125deg, #0B5BF4 0%, #0A44C4 100%); border-radius: 28px; padding: 72px 56px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.artacos-cta-panel h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #FFF; text-align: center; }
+.artacos-cta-lead { margin: 0; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.65; color: #CFE0FE; text-align: center; }
+.artacos-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 16px; }
+.artacos-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #0B5BF4; text-decoration: none; }
+.artacos-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #FFF; text-decoration: none; }
+@media (max-width: 1024px) {
+  .artacos-hero { padding: 72px 0; }
+  .artacos-body { padding: 72px 0; }
+  .artacos-deeper, .artacos-author, .artacos-related, .artacos-cta { padding: 72px 0; }
+  .artacos-hero h1 { font-size: 35px; }
+  .artacos-block h2 { font-size: 27px; }
+  .artacos-body-text, .artacos-bullets { font-size: 17px; }
+  .artacos-head h2 { font-size: 36px; }
+  .artacos-author-text h2 { font-size: 22px; }
+  .artacos-toc-col, .artacos-article { width: 100%; }
+  .artacos-stats, .artacos-service-grid, .artacos-related-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .artacos-page .container { padding: 0 18px; }
+  .artacos-hero, .artacos-body, .artacos-deeper, .artacos-author, .artacos-related, .artacos-cta { padding: 56px 0; }
+  .artacos-hero h1 { font-size: 29px; }
+  .artacos-standfirst { font-size: 18px; }
+  .artacos-block h2 { font-size: 24px; }
+  .artacos-body-text, .artacos-bullets { font-size: 16.5px; }
+  .artacos-head h2, .artacos-cta-panel h2 { font-size: 30px; }
+  .artacos-stats, .artacos-service-grid, .artacos-related-grid { grid-template-columns: 1fr; }
+  .artacos-callout { padding: 20px; }
+  .artacos-tr { padding: 12px; }
+  .artacos-expert { padding: 22px 20px; }
+  .artacos-expert-quote { font-size: 17px; }
+  .artacos-strip { padding: 20px; }
+  .artacos-strip-text { width: 100%; }
+  .artacos-service-card { padding: 26px; }
+  .artacos-author-card { padding: 26px 22px; }
+  .artacos-cta-panel { padding: 44px 24px; }
+}
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
