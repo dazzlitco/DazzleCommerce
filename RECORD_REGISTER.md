@@ -518,3 +518,7 @@ Pushed and blob-verified on GitHub: code `456c978f` (page blob `1242eb85`, globa
 ## 2026-12-14 — eCommerce Account Manager (page 164 of 177; Careers 1 of 3; next-10 run 5 page 3)
 
 Pushed and blob-verified on GitHub: code `73ac1c08` (page blob `c75e8939`, globals `91df512a`). Route `app/careers/ecommerce-account-manager/page.tsx`, `.cram-*`. Copy 35/35, links 2/2 unique (4 anchors), images 0, no FAQ, verify PASS. Extraction note `clone-plan/careers-ecommerce-account-manager-extraction.md`. Sync 385+386. Next: PPC Specialist, Careers (165 of 177).
+
+## 2026-12-14 — PPC Specialist (page 165 of 177; Careers 2 of 3; next-10 run 5 page 4)
+
+Pushed and blob-verified on GitHub: code `47291174` (page blob `a628196a`, globals `3054cfad`). Route `app/careers/ppc-specialist/page.tsx`, `.crppc-*`. Copy 35/35, links 2/2 unique (4 anchors), images 0, no FAQ, verify PASS. Extraction note `clone-plan/careers-ppc-specialist-extraction.md`. Sync 387+388. Next: SEO Specialist, Careers (166 of 177).
