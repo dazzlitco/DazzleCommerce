@@ -554,3 +554,7 @@ Pushed and blob-verified on GitHub: code `3ef53472` (page blob `c8a319a8`, globa
 ## 2026-12-14 — Marketplace Expansion Checklist (page 173 of 177; Blogs 7 of 11; final-6 page 2)
 
 Pushed and blob-verified on GitHub: images `bcbcfa6e` (`artmkt-hero.webp` blob `b832de7c`), code `645b82eb` (page blob `3a41f57b`, globals `111e2e11`). Route `app/blog/marketplace-expansion-checklist/page.tsx`, `.artmkt-*`. Copy 168/168 scoped, links 30/30 DOM order (19 unique), images 7/7 (1 new + 6 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-marketplace-expansion-extraction.md`. Sync 405+406+407. Next: Nine Product Page Elements That Move Conversion (174 of 177).
+
+## 2026-12-14 — Nine Product Page Elements That Move Conversion (page 174 of 177; Blogs 8 of 11; final-6 page 3)
+
+Pushed and blob-verified on GitHub: images `f0738b66` (`artnine-figure.webp` blob `17bd5abf`), code `9c22918b` (page blob `7c65cf12`, globals `e68f7201`). Route `app/blog/nine-product-page-elements-that-move-conversion/page.tsx`, `.artnine-*`. Copy 165/165 scoped, links 28/28 DOM order (19 unique), images 7/7 (1 new + 6 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-nine-product-page-extraction.md`. Sync 408+409+410. Next: When to Outsource eCommerce Management (175 of 177).
