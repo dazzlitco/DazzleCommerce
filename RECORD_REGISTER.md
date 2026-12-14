@@ -566,3 +566,7 @@ Pushed and blob-verified on GitHub: images `13aca8ce` (`artout-figure.webp` blob
 ## 2026-12-14 — Why eCommerce Audits Find the Wrong Problem (page 176 of 177; Blogs 10 of 11; final-6 page 5)
 
 Pushed and blob-verified on GitHub: code `87258c45` (page blob `a713f019`, globals `1210f9a5`). Route `app/blog/why-ecommerce-audits-find-the-wrong-problem/page.tsx`, `.artaud-*`. Copy 175/175 scoped, links 28/28 DOM order (20 unique), images 7/7 reuses (0 new), no FAQ, verify PASS. Extraction note `clone-plan/blog-audits-wrong-extraction.md`. Sync 414+415. Next: Why ROAS Reports Hide Margin Problems (177 of 177), last page.
+
+## 2026-12-14 — Why ROAS Reports Hide Margin Problems (page 177 of 177; Blogs 11 of 11; final-6 page 6 — CLONE COMPLETE)
+
+Pushed and blob-verified on GitHub: images `23555f65` (`artroas-figure.webp` blob `8b9f964d`), code `27bf8a9e` (page blob `f89fab8a`, globals `2ae9d5ff`). Route `app/blog/why-roas-reports-hide-margin-problems/page.tsx`, `.artroas-*`. Copy 167/167 scoped, links 27/27 DOM order (18 unique), images 7/7 (1 new + 6 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-roas-margin-extraction.md`. Sync 416+417+418. **177 of 177 complete** — all batches done; deploy-ready static export, Alif deploys on Cloudflare himself.
