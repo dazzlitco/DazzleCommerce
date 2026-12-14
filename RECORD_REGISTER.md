@@ -558,3 +558,7 @@ Pushed and blob-verified on GitHub: images `bcbcfa6e` (`artmkt-hero.webp` blob `
 ## 2026-12-14 — Nine Product Page Elements That Move Conversion (page 174 of 177; Blogs 8 of 11; final-6 page 3)
 
 Pushed and blob-verified on GitHub: images `f0738b66` (`artnine-figure.webp` blob `17bd5abf`), code `9c22918b` (page blob `7c65cf12`, globals `e68f7201`). Route `app/blog/nine-product-page-elements-that-move-conversion/page.tsx`, `.artnine-*`. Copy 165/165 scoped, links 28/28 DOM order (19 unique), images 7/7 (1 new + 6 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-nine-product-page-extraction.md`. Sync 408+409+410. Next: When to Outsource eCommerce Management (175 of 177).
+
+## 2026-12-14 — When to Outsource eCommerce Management (page 175 of 177; Blogs 9 of 11; final-6 page 4)
+
+Pushed and blob-verified on GitHub: images `13aca8ce` (`artout-figure.webp` blob `e650ec59`), code `7ae64eaa` (page blob `f462668b`, globals `420fb116`). Route `app/blog/when-to-outsource-ecommerce-management/page.tsx`, `.artout-*`. Copy 163/163 scoped, links 27/27 DOM order (17 unique), images 7/7 (1 new + 6 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-outsource-extraction.md`. Sync 411+412+413. Next: Why eCommerce Audits Find the Wrong Problem (176 of 177).
