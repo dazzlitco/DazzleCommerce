@@ -538,3 +538,7 @@ Pushed and blob-verified on GitHub: code `cc5b6b1b` (page blob `f64d31e4`, globa
 ## 2026-12-14 — Category Pages Are Undervalued in eCommerce SEO (page 169 of 177; Blogs 3 of 11; next-10 run 5 page 8)
 
 Pushed and blob-verified on GitHub: images `da25ea72` (`artcat-hero.webp` blob `d3f4b1f3`, `artcat-figure.webp` `39ad9627`), code `517a2594` (page blob `3b6f7202`, globals `71251d9f`). Route `app/blog/category-pages-are-undervalued-in-ecommerce-seo/page.tsx`, `.artcat-*`. Copy 170/170 scoped, links 27/27 DOM order (18 unique), images 7/7 (2 new + 5 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-category-pages-extraction.md`. Sync 396+397+398. Next: Cut Amazon ACoS Campaign Architecture (170 of 177).
+
+## 2026-12-14 — Cut Amazon ACoS Campaign Architecture (page 170 of 177; Blogs 4 of 11; next-10 run 5 page 9)
+
+Pushed and blob-verified on GitHub: code `8209a7c5` (page blob `136356e2`, globals `716fb81d`). Route `app/blog/cut-amazon-acos-campaign-architecture/page.tsx`, `.artacos-*`. Copy 159/159 scoped, links 27/27 DOM order (18 unique), images 7/7 reuses (0 new), no FAQ, verify PASS. Extraction note `clone-plan/blog-cut-amazon-acos-extraction.md`. Sync 399+400. Next: Feed Optimisation for Google Shopping (171 of 177), last of run 5.
