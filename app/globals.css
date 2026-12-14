@@ -27755,6 +27755,145 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
   .artout-cta-panel { padding: 44px 24px; }
 }
 
+/* Blog post: Why eCommerce Audits Find the Wrong Problem (.artaud-*) */
+.artaud-page .container { max-width: 1240px; padding: 0 20px; }
+.artaud-hero { background: #F7F9FC; padding: 40px 0 66px; }
+.artaud-hero-inner { display: flex; flex-direction: column; gap: 14px; }
+.artaud-breadcrumb { margin: 0; font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artaud-breadcrumb a { color: #6B7280; text-decoration: none; }
+.artaud-pill-wrap { padding-top: 14px; }
+.artaud-pill { display: inline-block; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.artaud-hero h1 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.14; letter-spacing: -1.4px; color: #091325; text-align: left; }
+.artaud-standfirst { margin: 0; max-width: 780px; font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; }
+.artaud-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 34px; margin-top: 6px; }
+.artaud-meta-author { display: flex; align-items: center; gap: 12px; }
+.artaud-brand-mark { width: 46px; height: 46px; border-radius: 999px; object-fit: cover; object-position: left center; }
+.artaud-meta-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; color: #5D6675; }
+.artaud-hero-media { padding-top: 30px; }
+.artaud-hero-media img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artaud-caption { margin: 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artaud-body { background: #FFF; padding: 58px 0 46px; }
+.artaud-body-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px; }
+.artaud-toc-col { width: 26%; }
+.artaud-article { width: 66%; display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+@media (min-width: 1025px) { .artaud-toc-col { position: sticky; top: 110px; } }
+.artaud-toc { background: #FFF; border: 1px solid #E6EBF3; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.artaud-toc-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artaud-toc-list { margin: 0; padding-left: 20px; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.5; color: #1B2437; }
+.artaud-toc-list li { margin: 0 0 11px 0; }
+.artaud-toc-list li:last-child { margin-bottom: 0; }
+.artaud-toc-list a { color: #1B2437; text-decoration: none; }
+.artaud-body-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.artaud-callout { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 28px 24px 26px; display: flex; flex-direction: column; gap: 9px; }
+.artaud-callout-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artaud-callout-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; }
+.artaud-block { padding-top: 18px; display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 110px; }
+.artaud-block h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 30px; font-weight: 800; line-height: 1.28; letter-spacing: -.6px; color: #091325; text-align: left; }
+.artaud-stats-wrap { padding: 12px 0 8px; display: flex; flex-direction: column; gap: 11px; }
+.artaud-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.artaud-stat { background: #FFF; border: 1px solid #E6EBF3; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 5px; }
+.artaud-stat h4 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 26px; font-weight: 800; line-height: 1.2; color: #0A4ED4; }
+.artaud-stat-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.45; color: #1B2437; }
+.artaud-stat-note { margin: 0; font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.5; color: #6B7280; }
+.artaud-footnote { margin: 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artaud-table-wrap { padding: 10px 0 6px; display: flex; flex-direction: column; gap: 11px; }
+.artaud-tr { display: flex; gap: 10px; padding: 15px 20px; background: #FFF; border: 0 solid #E6EBF3; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.55; color: #5D6675; }
+.artaud-tr-pale { background: #F7F9FC; }
+.artaud-tr-last { border-radius: 0 0 14px 14px; }
+.artaud-tr-head { background: #091325; border: 0; border-radius: 14px 14px 0 0; padding: 14px 20px; font-size: 13.5px; font-weight: 700; letter-spacing: .4px; color: #FFF; }
+.artaud-td-first { width: 34%; text-align: left; }
+.artaud-td-mid { width: 30%; text-align: center; }
+.artaud-td-strong { font-weight: 700; color: #1B2437; }
+.artaud-numbered { display: flex; flex-direction: column; gap: 13px; padding: 2px 0 4px; }
+.artaud-numbered-row { display: flex; align-items: flex-start; gap: 14px; }
+.artaud-badge { flex: 0 0 30px; width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.5; color: #0A4ED4; }
+.artaud-bullets { margin: 0; padding-left: 22px; font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.artaud-bullets li { margin-bottom: 10px; }
+.artaud-bullets li:last-child { margin-bottom: 0; }
+.artaud-figure { padding: 12px 0 8px; display: flex; flex-direction: column; gap: 11px; }
+.artaud-figure img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artaud-expert { background: #091325; border-radius: 18px; padding: 28px 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.artaud-expert-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #93B4FF; }
+.artaud-expert-quote { margin: 0; font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: #FFF; }
+.artaud-expert-attr { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: #AEBBD2; }
+.artaud-strip { background: #F7F9FC; border: 1px solid #E6EBF3; border-radius: 16px; padding: 22px 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 22px; }
+.artaud-strip-text { margin: 0; width: 62%; font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.65; color: #1B2437; }
+.artaud-strip-text a { color: #0A4ED4; font-weight: 700; text-decoration: none; }
+.artaud-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #091325; text-decoration: none; }
+.artaud-deeper { background: #FFF; padding: 84px 0; }
+.artaud-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; text-align: center; }
+.artaud-eyebrow { display: inline-flex; align-items: center; gap: 9px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; margin: 0 0 6px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; }
+.artaud-head h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.artaud-head-lead { margin: 0; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.65; color: #5D6675; text-align: center; }
+.artaud-service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.artaud-service-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.artaud-service-top { display: flex; align-items: center; gap: 13px; }
+.artaud-service-icon { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #0B5BF4; border-radius: 13px; color: #EFF4FD; font-size: 20px; }
+.artaud-service-card h3 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.3; color: #091325; }
+.artaud-service-card h3 a { color: #091325; text-decoration: none; }
+.artaud-service-copy { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; }
+.artaud-service-more { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; }
+.artaud-service-more a { color: #0A4ED4; text-decoration: none; }
+.artaud-author { background: #F7F9FC; padding: 70px 0; }
+.artaud-author-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px 36px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 22px 30px; }
+.artaud-author-mark { width: 96px; flex: 0 0 96px; }
+.artaud-brand-mark-lg { width: 96px; height: 96px; border-radius: 999px; object-fit: cover; object-position: left center; }
+.artaud-author-text { flex: 1; min-width: 260px; display: flex; flex-direction: column; gap: 10px; }
+.artaud-author-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artaud-author-text h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 24px; font-weight: 800; line-height: 1.25; color: #091325; }
+.artaud-author-role { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.5; color: #1B2437; }
+.artaud-author-bio { margin: 0; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.8; color: #5D6675; }
+.artaud-author-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.artaud-author-pill { display: inline-block; background: #FFF; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; text-decoration: none; }
+.artaud-related { background: #FFF; padding: 100px 0; }
+.artaud-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.artaud-related-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.artaud-related-card img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artaud-related-card h4 { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 1px; line-height: 1.5; text-transform: uppercase; color: #0B5BF4; }
+.artaud-related-card h3 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; color: #091325; }
+.artaud-related-card h3 a { color: #091325; text-decoration: none; }
+.artaud-related-copy { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; }
+.artaud-related-btn { margin-top: 30px; text-align: center; }
+.artaud-cta { background: #FFF; padding: 90px 0 100px; }
+.artaud-cta-panel { background: linear-gradient(125deg, #0B5BF4 0%, #0A44C4 100%); border-radius: 28px; padding: 72px 56px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.artaud-cta-panel h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #FFF; text-align: center; }
+.artaud-cta-lead { margin: 0; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.65; color: #CFE0FE; text-align: center; }
+.artaud-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 16px; }
+.artaud-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #0B5BF4; text-decoration: none; }
+.artaud-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #FFF; text-decoration: none; }
+@media (max-width: 1024px) {
+  .artaud-hero { padding: 72px 0; }
+  .artaud-body { padding: 72px 0; }
+  .artaud-deeper, .artaud-author, .artaud-related, .artaud-cta { padding: 72px 0; }
+  .artaud-hero h1 { font-size: 35px; }
+  .artaud-block h2 { font-size: 27px; }
+  .artaud-body-text, .artaud-bullets { font-size: 17px; }
+  .artaud-head h2 { font-size: 36px; }
+  .artaud-author-text h2 { font-size: 22px; }
+  .artaud-toc-col, .artaud-article { width: 100%; }
+  .artaud-stats, .artaud-service-grid, .artaud-related-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .artaud-page .container { padding: 0 18px; }
+  .artaud-hero, .artaud-body, .artaud-deeper, .artaud-author, .artaud-related, .artaud-cta { padding: 56px 0; }
+  .artaud-hero h1 { font-size: 29px; }
+  .artaud-standfirst { font-size: 18px; }
+  .artaud-block h2 { font-size: 24px; }
+  .artaud-body-text, .artaud-bullets { font-size: 16.5px; }
+  .artaud-head h2, .artaud-cta-panel h2 { font-size: 30px; }
+  .artaud-stats, .artaud-service-grid, .artaud-related-grid { grid-template-columns: 1fr; }
+  .artaud-callout { padding: 20px; }
+  .artaud-tr { padding: 12px; }
+  .artaud-expert { padding: 22px 20px; }
+  .artaud-expert-quote { font-size: 17px; }
+  .artaud-strip { padding: 20px; }
+  .artaud-strip-text { width: 100%; }
+  .artaud-service-card { padding: 26px; }
+  .artaud-author-card { padding: 26px 22px; }
+  .artaud-cta-panel { padding: 44px 24px; }
+}
+
+
 /* Footer */
 .site-footer { background: var(--navy); color: #c6d2e4; padding: 64px 0 0; }
 .site-footer h2 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem; }
