@@ -570,3 +570,7 @@ Pushed and blob-verified on GitHub: code `87258c45` (page blob `a713f019`, globa
 ## 2026-12-14 — Why ROAS Reports Hide Margin Problems (page 177 of 177; Blogs 11 of 11; final-6 page 6 — CLONE COMPLETE)
 
 Pushed and blob-verified on GitHub: images `23555f65` (`artroas-figure.webp` blob `8b9f964d`), code `27bf8a9e` (page blob `f89fab8a`, globals `2ae9d5ff`). Route `app/blog/why-roas-reports-hide-margin-problems/page.tsx`, `.artroas-*`. Copy 167/167 scoped, links 27/27 DOM order (18 unique), images 7/7 (1 new + 6 reuse), no FAQ, verify PASS. Extraction note `clone-plan/blog-roas-margin-extraction.md`. Sync 416+417+418. **177 of 177 complete** — all batches done; deploy-ready static export, Alif deploys on Cloudflare himself.
+
+## 2026-12-14 — QA sweep fixes (post-177)
+
+Downloads self-hosted `7941046d`; code fixes `11aee90a` (sitemap/robots, phone spaces, Google+Meta logos, download links). Open: 7 category archives decision. Sync 419+420+421.
