@@ -584,3 +584,6 @@ Code ca325bd3: 8 forms → Resend Pages Function, both inboxes (hello@ + anjamja
 
 ### 2026-12-15 — Logo/favicon
 Supplied logo converted PNG→WebP, header + footer (white-text footer variant), icon as favicon. Images 258dc7f/040f6d2.
+
+### 2026-12-15 — Footer decoration
+Decorated footer + adjusted menus pushed per Alif. Header & megamenu decoration next.

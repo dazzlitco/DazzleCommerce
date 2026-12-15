@@ -94,7 +94,7 @@ export default function Footer() {
             <Link href="/" aria-label="Dazzle Commerce — home">
               <Image src="/images/logo-footer.webp" alt="Dazzle Commerce" width={141} height={44} />
             </Link>
-            <p className="footer-tagline" style={{ marginTop: "18px" }}>
+            <p className="footer-tagline">
               Scale. Optimize. Succeed.
             </p>
             <p>
@@ -126,11 +126,11 @@ export default function Footer() {
             </div>
           </div>
 
-          <div>
+          <div className="footer-company">
             <h2>Company</h2>
-            <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+            <ul className="footer-company-list">
               {[...companyLinks, ...resourcesLinks].map((l) => (
-                <li key={l.href + l.label} style={{ marginBottom: "0.45rem" }}>
+                <li key={l.href + l.label}>
                   <Link href={l.href}>{l.label}</Link>
                 </li>
               ))}
@@ -187,7 +187,7 @@ export default function Footer() {
           </div>
           <div>
             <h2>Platforms</h2>
-            <ul>
+            <ul className="footer-platforms-list">
               <li>
                 <Link href="/shopify-agency/">Shopify</Link>
               </li>
@@ -258,16 +258,13 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="footer-contact" style={{ paddingBottom: "8px" }}>
+        <div className="footer-mid">
+        <div className="footer-contact">
           <h2>Get in Touch</h2>
-          <p>1201 Commerce Street, Suite 480 Austin, TX 78701, United States</p>
-          <p>
-            <a href="tel:+15550102400">+1 (555) 010-2400</a>
-          </p>
-          <p>
-            <a href="mailto:hello@dazzlecommerce.com">hello@dazzlecommerce.com</a>
-          </p>
-          <p>Mon–Fri, 9:00–18:00 CT</p>
+          <p><span className="footer-contact-icon"><i className="fa-solid fa-location-dot" aria-hidden="true" /></span><span>1201 Commerce Street, Suite 480 Austin, TX 78701, United States</span></p>
+          <p><span className="footer-contact-icon"><i className="fa-solid fa-phone" aria-hidden="true" /></span><a href="tel:+15550102400">+1 (555) 010-2400</a></p>
+          <p><span className="footer-contact-icon"><i className="fa-solid fa-envelope" aria-hidden="true" /></span><a href="mailto:hello@dazzlecommerce.com">hello@dazzlecommerce.com</a></p>
+          <p><span className="footer-contact-icon"><i className="fa-solid fa-clock" aria-hidden="true" /></span><span>Mon–Fri, 9:00–18:00 CT</span></p>
         </div>
 
         <div className="newsletter">
@@ -305,6 +302,7 @@ export default function Footer() {
             Get the eCommerce benchmarks other agencies charge for
           </button>
         </div>
+        </div>
 
         <div className="footer-legal">
           <p style={{ margin: 0 }}>© 2022-2026 Dazzle Commerce. All rights reserved.</p>
@@ -315,6 +313,14 @@ export default function Footer() {
               </li>
             ))}
           </ul>
+          <button
+            className="footer-to-top"
+            type="button"
+            aria-label="Back to top"
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          >
+            <i className="fa-solid fa-arrow-up" aria-hidden="true" />
+          </button>
         </div>
       </div>
     </footer>

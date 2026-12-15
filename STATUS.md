@@ -484,3 +484,6 @@ Alif chose Resend via Cloudflare Pages Function, all forms to BOTH hello@dazzlec
 
 ### 2026-12-15 — Supplied logo + favicon
 Alif supplied logo/icon PNGs; converted to WebP before use (logo.webp header, logo-footer.webp white-text variant for navy footer, both 635x198), icon → app/icon.png 256 + app/apple-icon.png. Images 258dc7f + 040f6d2; Header/Footer point to webp 141x44. Verified render header/footer locally.
+
+### 2026-12-15 — Footer decorated + menus adjusted (Alif approved push)
+Premium navy footer: gradient/glows/dot texture, accent top line, logo 186px + tagline "Scale. Optimize. Succeed." 14px letterspaced under logo, glass socials, accent-bar headings, hover-slide links, contact icon chips, glass newsletter card, back-to-top. Menus: Company 3-col, unified link system, row-2 columns aligned top/bottom, dead space tightened. 100 links preserved, newsletter wiring untouched, overflow 0 @1440/390.
