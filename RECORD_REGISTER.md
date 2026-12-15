@@ -581,3 +581,6 @@ Pushed and blob-verified: code `7d7ffedb`. Extraction note `clone-plan/category-
 
 ### 2026-12-14 (late) — Forms + analytics
 Code ca325bd3: 8 forms → Resend Pages Function, both inboxes (hello@ + anjamjaved1@yahoo.com), CV attachment, honeypot; GT-KTPLL7DG gated to production hostname. Awaiting Alif Resend setup + env vars + live test. Domain swap still pending his word.
+
+### 2026-12-15 — Logo/favicon
+Supplied logo converted PNG→WebP, header + footer (white-text footer variant), icon as favicon. Images 258dc7f/040f6d2.

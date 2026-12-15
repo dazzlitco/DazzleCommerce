@@ -481,3 +481,6 @@ Routes `app/category/{ai-search,cro,ecommerce-seo,marketplaces,operations,ppc-pa
 
 ### 2026-12-14 (late) — Forms wired via Resend + analytics (code ca325bd3)
 Alif chose Resend via Cloudflare Pages Function, all forms to BOTH hello@dazzlecommerce.com and anjamjaved1@yahoo.com. functions/api/forms.ts (allowlist, honeypot, caps, CV pdf/doc/docx ≤5MB attachment, reply_to submitter, 503 without RESEND_API_KEY, 502 on Resend failure) + components/submitForm.tsx; all 8 forms wired (contact, careers CV, proposal, strategy-call, audit, blog newsletter, register, footer newsletter), validation/success UI unchanged, honest error on failure. Analytics GT-KTPLL7DG in layout gated to dazzlecommerce.com/www only. FORMS-SETUP.md: Alif to create Resend account, verify domain DNS, set CF Pages env RESEND_API_KEY/FORM_TO_EMAIL/FORM_FROM_EMAIL, redeploy, test both inboxes. Tests: build 0, function node tests 10/10, Playwright mocked 32/32. Not live-tested vs Resend (no key yet).
+
+### 2026-12-15 — Supplied logo + favicon
+Alif supplied logo/icon PNGs; converted to WebP before use (logo.webp header, logo-footer.webp white-text variant for navy footer, both 635x198), icon → app/icon.png 256 + app/apple-icon.png. Images 258dc7f + 040f6d2; Header/Footer point to webp 141x44. Verified render header/footer locally.

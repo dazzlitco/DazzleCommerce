@@ -69,7 +69,7 @@ export default function Header() {
       <div className="container header-bar">
         <div className="header-brand">
           <Link href="/" className="header-logo" aria-label="Dazzle Commerce — home">
-            <Image src="/images/logo.svg" alt="Dazzle Commerce" width={140} height={48} priority />
+            <Image src="/images/logo.webp" alt="Dazzle Commerce" width={141} height={44} priority />
           </Link>
           <p className="header-tagline">
             <strong>Scale. Optimize. Succeed.</strong>
