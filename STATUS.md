@@ -496,3 +496,6 @@ Real official logos: 1688, Made-in-China, DHgate, Daraz (webp in public/images, 
 
 ### 2026-12-15 — Tagline smaller than logo
 Header logo 48px, tagline 10px (83% of logo width); footer logo 214px, tagline 11px (83%). Was 115%/150%.
+
+### 2026-12-15 — Logo chips + menu collapse
+1688 background transparent, Made-in-China stacked lockup (upload dce550da). Megamenu/mobile collapse on link click, route change, Escape.

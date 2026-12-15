@@ -122,6 +122,10 @@ p { margin: 0 0 1rem; }
 .mega::before {
   content: ""; position: absolute; left: 0; right: 0; top: -16px; height: 30px;
 }
+.site-header.mega-suppressed .mega {
+  opacity: 0 !important; visibility: hidden !important; pointer-events: none !important;
+  transform: translate(-50%, 8px) !important;
+}
 .nav-item:hover .mega, .nav-item:focus-within .mega {
   opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0);
 }

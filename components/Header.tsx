@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   servicesLinks,
   platformsLinks,
@@ -439,9 +440,38 @@ function MegaFooter({ foot }: { foot: MegaFoot }) {
   );
 }
 
+// Survives Header remount on route change: menu stays collapsed after a
+// click until the pointer leaves the nav.
+let megaSuppressedPersist = false;
+let megaSuppressedAt = 0;
+
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  // Suppress the CSS-hover megamenu after a click / route change / Escape
+  // until the pointer leaves the nav, so it collapses immediately.
+  const [megaSuppressed, setMegaSuppressedState] = useState(megaSuppressedPersist);
+  const setMegaSuppressed = (v: boolean) => { megaSuppressedPersist = v; if (v) megaSuppressedAt = Date.now(); setMegaSuppressedState(v); };
+  const pathname = usePathname();
+
+  const firstPath = useRef(true);
+  useEffect(() => {
+    if (firstPath.current) { firstPath.current = false; return; }
+    setMobileOpen(false);
+    setMegaSuppressed(true);
+  }, [pathname]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setMobileOpen(false);
+        setMegaSuppressed(true);
+        (document.activeElement as HTMLElement | null)?.blur?.();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -451,7 +481,7 @@ export default function Header() {
   }, []);
 
   return (
-    <header className={`site-header${scrolled ? " scrolled" : ""}`}>
+    <header className={`site-header${scrolled ? " scrolled" : ""}${megaSuppressed ? " mega-suppressed" : ""}`}>
       <div className="container header-bar">
         <div className="header-brand">
           <Link href="/" className="header-logo" aria-label="Dazzle Commerce — home">
@@ -462,7 +492,19 @@ export default function Header() {
           </p>
         </div>
 
-        <nav className="main-nav" aria-label="Main navigation">
+        <nav
+          className="main-nav"
+          aria-label="Main navigation"
+          onClick={(e) => {
+            if ((e.target as HTMLElement).closest("a")) setMegaSuppressed(true);
+          }}
+          onMouseLeave={() => { if (Date.now() - megaSuppressedAt > 700) setMegaSuppressed(false); }}
+          onMouseOver={(e) => {
+            // Fresh hover intent after the collapse grace period re-arms menus.
+            if (megaSuppressedPersist && Date.now() - megaSuppressedAt > 700 &&
+                (e.target as HTMLElement).closest(".nav-link")) setMegaSuppressed(false);
+          }}
+        >
           <div className="nav-item">
             <Link className="nav-link" href="/services/">
               Services <span className="caret">▾</span>
