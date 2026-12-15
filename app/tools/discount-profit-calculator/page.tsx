@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "See what a discount does to your margin, how many extra units you need to stand still, and the deepest discount your expected uplift can support.",
   alternates: { canonical: "/tools/discount-profit-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Discount & Profit Calculator: Margin Impact | Free",
     description:
       "See what a discount does to your margin, how many extra units you need to stand still, and the deepest discount your expected uplift can support.",

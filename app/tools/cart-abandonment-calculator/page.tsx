@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work out what your abandoned checkouts are worth and what a realistic recovery is actually worth in contribution, not just revenue. Free, no email required.",
   alternates: { canonical: "/tools/cart-abandonment-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Cart Abandonment Calculator | Free, No Email",
     description:
       "Work out what your abandoned checkouts are worth and what a realistic recovery is actually worth in contribution, not just revenue. Free, no email required.",

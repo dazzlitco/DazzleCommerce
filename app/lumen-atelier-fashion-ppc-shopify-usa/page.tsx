@@ -11,6 +11,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/lumen-atelier-fashion-ppc-shopify-usa/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Lumen Atelier Case Study | Shopify PPC, Fashion, USA",
     description:
       "How Lumen Atelier cut cost per acquisition by 31% and the return rate by 9 points by fixing creative supply: weekly production, margin-based bidding and fit guidance.",
@@ -21,6 +23,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-11T10:36:22-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lumen Atelier Case Study | Shopify PPC, Fashion, USA",
+    description: "How Lumen Atelier cut cost per acquisition by 31% and the return rate by 9 points by fixing creative supply: weekly production, margin-based bidding and fit guidance.",
   },
 };
 

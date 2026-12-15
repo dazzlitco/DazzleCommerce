@@ -11,6 +11,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/nutriblend-supplements-retention-uk/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "NutriBlend Case Study | WooCommerce Retention, UK",
     description:
       "How a UK supplements brand lifted subscriber lifetime value 29% by fixing replenishment timing instead of buying more traffic. WooCommerce retention case study.",
@@ -21,6 +23,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-11T10:36:04-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "Less than a minute",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "NutriBlend Case Study | WooCommerce Retention, UK",
+    description: "How a UK supplements brand lifted subscriber lifetime value 29% by fixing replenishment timing instead of buying more traffic. WooCommerce retention case study.",
   },
 };
 

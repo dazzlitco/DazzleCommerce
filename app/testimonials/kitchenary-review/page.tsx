@@ -10,6 +10,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/testimonials/kitchenary-review/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Kitchenary on Working With Dazzle Commerce",
     description:
       "A US cookware brand with strong national demand and flat profit. Priya Raghavan on writing a brief to scale paid media and being told, politely, that it was the wrong thing to ask for.",
@@ -20,6 +22,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-12T00:26:32-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kitchenary on Working With Dazzle Commerce",
+    description: "A US cookware brand with strong national demand and flat profit. Priya Raghavan on writing a brief to scale paid media and being told, politely, that it was the wrong thing to ask for.",
   },
 };
 

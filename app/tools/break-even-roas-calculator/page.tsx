@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work out the return on ad spend you actually need to break even, after margin, delivery and returns. Free, no email, and the formula is printed on the page.",
   alternates: { canonical: "/tools/break-even-roas-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Break-Even ROAS Calculator | Free, No Email",
     description:
       "Work out the return on ad spend you actually need to break even, after margin, delivery and returns. Free, no email, and the formula is printed on the page.",

@@ -12,6 +12,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/b2b-wholesale-ecommerce-agency/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "B2B & Wholesale eCommerce Agency | Growth",
     description:
       "B2B & wholesale eCommerce agency for customer-specific pricing, quoting, buyer acquisition and account growth.",
@@ -22,6 +24,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-04T06:14:54-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "9 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "B2B & Wholesale eCommerce Agency | Growth",
+    description: "B2B & wholesale eCommerce agency for customer-specific pricing, quoting, buyer acquisition and account growth.",
   },
 };
 

@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Build revenue from sessions, conversion rate and average order value, then project it forward at your growth rate. Revenue per session and contribution included.",
   alternates: { canonical: "/tools/ecommerce-revenue-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "eCommerce Revenue Calculator & Forecast | Free",
     description:
       "Build revenue from sessions, conversion rate and average order value, then project it forward at your growth rate. Revenue per session and contribution included.",

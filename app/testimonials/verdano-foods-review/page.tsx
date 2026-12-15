@@ -10,6 +10,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/testimonials/verdano-foods-review/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Verdano Foods on Working With Dazzle Commerce",
     description:
       "William Josh, Operations Director at Verdano Foods, on being told to quote a longer delivery window, and why conversion rose when they did.",
@@ -20,6 +22,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-12T21:47:06-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Verdano Foods on Working With Dazzle Commerce",
+    description: "William Josh, Operations Director at Verdano Foods, on being told to quote a longer delivery window, and why conversion rose when they did.",
   },
 };
 

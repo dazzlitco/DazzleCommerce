@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "TACoS, ACoS and organic share from the same period, with the break-even TACoS your contribution margin can actually carry.",
   alternates: { canonical: "/tools/amazon-tacos-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Amazon TACoS Calculator: Total Ad Cost of Sale | Free",
     description:
       "TACoS, ACoS and organic share from the same period, with the break-even TACoS your contribution margin can actually carry.",

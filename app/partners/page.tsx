@@ -1,8 +1,35 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Pill } from "@/components/Pill";
 import PlatformLogo, { type PlatformLogoKey } from "@/components/PlatformLogo";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+
+export const metadata: Metadata = {
+  title: "eCommerce Agency Partner Program | Dazzle Commerce",
+  description:
+    "Partner with Dazzle Commerce: referral, white-label, technology and affiliate programmes for agencies, freelancers and platforms serving eCommerce brands.",
+  alternates: { canonical: "https://dazzlecommerce.com/partners/" },
+  openGraph: {
+    type: "article",
+    locale: "en_US",
+    url: "https://dazzlecommerce.com/partners/",
+    siteName: "Dazzle Commerce",
+    title: "eCommerce Agency Partner Program | Dazzle Commerce",
+    description:
+      "Partner with Dazzle Commerce: referral, white-label, technology and affiliate programmes for agencies, freelancers and platforms serving eCommerce brands.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "eCommerce Agency Partner Program | Dazzle Commerce",
+    description:
+      "Partner with Dazzle Commerce: referral, white-label, technology and affiliate programmes for agencies, freelancers and platforms serving eCommerce brands.",
+  },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+  },
+};
 
 // Live-page note: the live /partners/ page has no in-page application form —
 // its CTAs are links to /contact/, /pricing/, #become-a-partner and

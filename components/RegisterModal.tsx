@@ -30,11 +30,16 @@ export default function RegisterModal() {
   useEffect(() => {
     const onOpen = () => setOpen(true);
     window.addEventListener("open-register", onOpen);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
     // No auto-open: the live homepage shows no popup on load (verified
     // 2026-11-24 rendered walkthrough). The modal opens only from the
     // footer "Get the eCommerce benchmarks" trigger.
     return () => {
       window.removeEventListener("open-register", onOpen);
+      window.removeEventListener("keydown", onKey);
     };
   }, []);
 
@@ -101,6 +106,7 @@ export default function RegisterModal() {
               className="form-input"
               type="text"
               placeholder="Jordan Avery"
+              autoComplete="name"
               value={name}
               onChange={(e) => setName(e.target.value)}
               required
@@ -113,6 +119,7 @@ export default function RegisterModal() {
               className="form-input"
               type="text"
               placeholder="Your brand"
+              autoComplete="organization"
               value={company}
               onChange={(e) => setCompany(e.target.value)}
             />
@@ -126,6 +133,7 @@ export default function RegisterModal() {
               className="form-input"
               type="email"
               placeholder="you@yourbrand.com"
+              autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
@@ -165,7 +173,7 @@ export default function RegisterModal() {
             Create my free account
           </button>
           {message && (
-            <p className={`form-msg form-msg-dark ${message.ok ? "ok" : "err"}`} role="status">
+            <p className={`form-msg form-msg-dark ${message.ok ? "ok" : "err"}`} role={message.ok ? "status" : "alert"}>
               {message.text}
             </p>
           )}

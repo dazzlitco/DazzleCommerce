@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import Header from "../../components/Header";
-import Footer from "../../components/Footer";
 import { Pill } from "../../components/Pill";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 
@@ -558,8 +556,7 @@ const faqs: Faq[] = [
 
 export default function EmailRetentionMarketingPage() {
   return (
-    <main>
-      <Header />
+    <>
 
       {/* 1. Hero */}
       <section className="hero erm-page">
@@ -990,7 +987,6 @@ export default function EmailRetentionMarketingPage() {
         </div>
       </section>
 
-      <Footer />
-    </main>
+    </>
   );
 }

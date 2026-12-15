@@ -11,6 +11,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/sabaa-beauty-noon-seo-gcc/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Sabaa Beauty Case Study | Noon & Arabic SEO, Gulf",
     description:
       "How Sabaa Beauty rebuilt its Arabic experience as a first-class store, earned organic visibility in Arabic, and shifted the payment mix from cash on delivery to prepaid.",
@@ -21,6 +23,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-11T10:36:28-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sabaa Beauty Case Study | Noon & Arabic SEO, Gulf",
+    description: "How Sabaa Beauty rebuilt its Arabic experience as a first-class store, earned organic visibility in Arabic, and shifted the payment mix from cash on delivery to prepaid.",
   },
 };
 

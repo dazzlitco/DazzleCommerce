@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Project lifetime value from your repeat purchase rate instead of an assumed lifespan. LTV at any horizon, how much lands early, and the LTV to CAC ratio.",
   alternates: { canonical: "/tools/ltv-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "LTV Calculator: Cohort & Retention Curve | Free",
     description:
       "Project lifetime value from your repeat purchase rate instead of an assumed lifespan. LTV at any horizon, how much lands early, and the LTV to CAC ratio.",

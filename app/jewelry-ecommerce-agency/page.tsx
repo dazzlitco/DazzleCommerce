@@ -12,6 +12,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/jewelry-ecommerce-agency/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Jewelry eCommerce Agency | Accessories Growth",
     description:
       "Jewelry eCommerce agency for presentation-led merchandising, occasion gifting, acquisition, conversion and retention.",
@@ -22,6 +24,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-04T06:07:26-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "9 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Jewelry eCommerce Agency | Accessories Growth",
+    description: "Jewelry eCommerce agency for presentation-led merchandising, occasion gifting, acquisition, conversion and retention.",
   },
 };
 

@@ -11,6 +11,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/kitchenary-home-kitchen-shopify-usa/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Kitchenary Case Study | Shopify + Amazon, USA",
     description:
       "How Kitchenary recovered the margin a free-shipping promise was quietly eating: contribution margin up 38%, blended acquisition cost down 21%, in two quarters.",
@@ -21,6 +23,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-11T10:35:58-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kitchenary Case Study | Shopify + Amazon, USA",
+    description: "How Kitchenary recovered the margin a free-shipping promise was quietly eating: contribution margin up 38%, blended acquisition cost down 21%, in two quarters.",
   },
 };
 

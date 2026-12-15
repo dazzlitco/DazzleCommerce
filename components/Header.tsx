@@ -402,7 +402,7 @@ function MegaLinkList({ links }: { links: LinkItem[] }) {
   return (
     <div className="mega-list">
       {links.map((l) => (
-        <Link key={l.href + l.label} href={l.href}>
+        <Link prefetch={false} key={l.href + l.label} href={l.href}>
           <MegaLinkIcon label={l.label} />
           <span className="mega-link-text">
             <span className="mega-link-label">{l.label}</span>
@@ -449,7 +449,7 @@ function MegaFooter({ foot }: { foot: MegaFoot }) {
           <li key={b}>{b}</li>
         ))}
       </ul>
-      <Link href={foot.cta.href} className="mega-cta">
+      <Link prefetch={false} href={foot.cta.href} className="mega-cta">
         {foot.cta.label}
       </Link>
     </>
@@ -500,7 +500,7 @@ export default function Header() {
     <header className={`site-header${scrolled ? " scrolled" : ""}${megaSuppressed ? " mega-suppressed" : ""}`}>
       <div className="container header-bar">
         <div className="header-brand">
-          <Link href="/" className="header-logo" aria-label="Dazzle Commerce — home">
+          <Link prefetch={false} href="/" className="header-logo" aria-label="Dazzle Commerce — home">
             <Image src="/images/logo.webp" alt="Dazzle Commerce" width={141} height={44} priority />
           </Link>
           <p className="header-tagline">
@@ -522,7 +522,7 @@ export default function Header() {
           }}
         >
           <div className="nav-item">
-            <Link className="nav-link" href="/services/">
+            <Link prefetch={false} className="nav-link" href="/services/">
               Services <span className="caret">▾</span>
             </Link>
             <div className="mega mega-services">
@@ -542,7 +542,7 @@ export default function Header() {
                         We audit your store, ad accounts and marketplace health, then rank every
                         opportunity by revenue impact. Yours to keep.
                       </p>
-                      <Link href="/contact/" className="mega-cta">
+                      <Link prefetch={false} href="/contact/" className="mega-cta">
                         Book a free call
                       </Link>
                     </>
@@ -553,7 +553,7 @@ export default function Header() {
           </div>
 
           <div className="nav-item">
-            <Link className="nav-link" href="/platforms/">
+            <Link prefetch={false} className="nav-link" href="/platforms/">
               Platforms <span className="caret">▾</span>
             </Link>
             <div className="mega mega-platforms">
@@ -570,7 +570,7 @@ export default function Header() {
           </div>
 
           <div className="nav-item">
-            <Link className="nav-link" href="/industries/">
+            <Link prefetch={false} className="nav-link" href="/industries/">
               Industries <span className="caret">▾</span>
             </Link>
             <div className="mega mega-industries">
@@ -587,7 +587,7 @@ export default function Header() {
           </div>
 
           <div className="nav-item">
-            <Link className="nav-link" href="/locations-we-serve/">
+            <Link prefetch={false} className="nav-link" href="/locations-we-serve/">
               Locations <span className="caret">▾</span>
             </Link>
             <div className="mega mega-locations">
@@ -604,7 +604,7 @@ export default function Header() {
           </div>
 
           <div className="nav-item">
-            <Link className="nav-link" href="/resources/">
+            <Link prefetch={false} className="nav-link" href="/resources/">
               Resources <span className="caret">▾</span>
             </Link>
             <div className="mega mega-resources">
@@ -621,7 +621,7 @@ export default function Header() {
           </div>
 
           <div className="nav-item">
-            <Link className="nav-link" href="/contact/">
+            <Link prefetch={false} className="nav-link" href="/contact/">
               Contact
             </Link>
           </div>
@@ -651,42 +651,42 @@ export default function Header() {
       <nav id="mobile-nav" className={`mobile-nav${mobileOpen ? " open" : ""}`} aria-label="Mobile navigation">
         <p className="mobile-group">Services</p>
         {servicesLinks.map((l) => (
-          <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)}>
+          <Link prefetch={false} key={l.href} href={l.href} onClick={() => setMobileOpen(false)}>
             {l.label}
           </Link>
         ))}
         <p className="mobile-group">Platforms</p>
         {platformsLinks.map((l) => (
-          <Link key={l.href + l.label} href={l.href} onClick={() => setMobileOpen(false)}>
+          <Link prefetch={false} key={l.href + l.label} href={l.href} onClick={() => setMobileOpen(false)}>
             {l.label}
           </Link>
         ))}
         <p className="mobile-group">Industries</p>
         {industriesLinks.map((l) => (
-          <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)}>
+          <Link prefetch={false} key={l.href} href={l.href} onClick={() => setMobileOpen(false)}>
             {l.label}
           </Link>
         ))}
         <p className="mobile-group">Locations</p>
         {locationsLinks.map((l) => (
-          <Link key={l.href + l.label} href={l.href} onClick={() => setMobileOpen(false)}>
+          <Link prefetch={false} key={l.href + l.label} href={l.href} onClick={() => setMobileOpen(false)}>
             {l.label}
           </Link>
         ))}
         <p className="mobile-group">Resources</p>
         {resourcesGroups.flatMap((g) => g.links).map((l) => (
-          <Link key={l.href + l.label} href={l.href} onClick={() => setMobileOpen(false)}>
+          <Link prefetch={false} key={l.href + l.label} href={l.href} onClick={() => setMobileOpen(false)}>
             {l.label}
           </Link>
         ))}
         <p className="mobile-group">Company</p>
-        <Link href="/contact/" onClick={() => setMobileOpen(false)}>
+        <Link prefetch={false} href="/contact/" onClick={() => setMobileOpen(false)}>
           Contact
         </Link>
-        <Link href="/book-a-strategy-call/" onClick={() => setMobileOpen(false)}>
+        <Link prefetch={false} href="/book-a-strategy-call/" onClick={() => setMobileOpen(false)}>
           Book a Strategy Call
         </Link>
-        <Link href="/pricing/" onClick={() => setMobileOpen(false)}>
+        <Link prefetch={false} href="/pricing/" onClick={() => setMobileOpen(false)}>
           Pricing
         </Link>
         <a href="tel:+15550102400">+1 (555) 010-2400</a>

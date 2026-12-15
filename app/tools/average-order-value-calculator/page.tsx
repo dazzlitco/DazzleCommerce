@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work out your average order value, items per order and average item price, then price what a ten per cent lift would add at your own contribution margin.",
   alternates: { canonical: "/tools/average-order-value-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Average Order Value Calculator (AOV) | Free, No Email",
     description:
       "Work out your average order value, items per order and average item price, then price what a ten per cent lift would add at your own contribution margin.",

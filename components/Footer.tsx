@@ -91,7 +91,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer-top">
           <div className="footer-brand">
-            <Link href="/" aria-label="Dazzle Commerce — home">
+            <Link prefetch={false} href="/" aria-label="Dazzle Commerce — home">
               <Image src="/images/logo-footer.webp" alt="Dazzle Commerce" width={141} height={44} />
             </Link>
             <p className="footer-tagline">
@@ -131,7 +131,7 @@ export default function Footer() {
             <ul className="footer-company-list">
               {[...companyLinks, ...resourcesLinks].map((l) => (
                 <li key={l.href + l.label}>
-                  <Link href={l.href}>{l.label}</Link>
+                  <Link prefetch={false} href={l.href}>{l.label}</Link>
                 </li>
               ))}
             </ul>
@@ -144,11 +144,11 @@ export default function Footer() {
             <ul>
               {footerLocationsLinks.map((l) => (
                 <li key={l.href + l.label}>
-                  <Link href={l.href}>{l.label}</Link>
+                  <Link prefetch={false} href={l.href}>{l.label}</Link>
                 </li>
               ))}
               <li>
-                <Link href="/locations-we-serve/">All locations</Link>
+                <Link prefetch={false} href="/locations-we-serve/">All locations</Link>
               </li>
             </ul>
           </div>
@@ -159,16 +159,16 @@ export default function Footer() {
                 <li key={l.href}>
                   {/* Live footer shortens this one label to "Development & Tech";
                       the header mega-menu keeps the full "Development & Technology". */}
-                  <Link href={l.href}>
+                  <Link prefetch={false} href={l.href}>
                     {l.label === "Development & Technology" ? "Development & Tech" : l.label}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link href="/platforms/">Platforms We Support</Link>
+                <Link prefetch={false} href="/platforms/">Platforms We Support</Link>
               </li>
               <li>
-                <Link href="/services/">All Services</Link>
+                <Link prefetch={false} href="/services/">All Services</Link>
               </li>
             </ul>
           </div>
@@ -177,11 +177,11 @@ export default function Footer() {
             <ul>
               {industriesLinks.map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href}>{l.label}</Link>
+                  <Link prefetch={false} href={l.href}>{l.label}</Link>
                 </li>
               ))}
               <li>
-                <Link href="/industries/">All industries</Link>
+                <Link prefetch={false} href="/industries/">All industries</Link>
               </li>
             </ul>
           </div>
@@ -189,70 +189,70 @@ export default function Footer() {
             <h2>Platforms</h2>
             <ul className="footer-platforms-list">
               <li>
-                <Link href="/shopify-agency/">Shopify</Link>
+                <Link prefetch={false} href="/shopify-agency/">Shopify</Link>
               </li>
               <li>
-                <Link href="/woocommerce-agency/">WooCommerce</Link>
+                <Link prefetch={false} href="/woocommerce-agency/">WooCommerce</Link>
               </li>
               <li>
-                <Link href="/wix-agency/">Wix</Link>
+                <Link prefetch={false} href="/wix-agency/">Wix</Link>
               </li>
               <li>
-                <Link href="/squarespace-agency/">Squarespace</Link>
+                <Link prefetch={false} href="/squarespace-agency/">Squarespace</Link>
               </li>
               <li>
-                <Link href="/bigcommerce-agency/">BigCommerce</Link>
+                <Link prefetch={false} href="/bigcommerce-agency/">BigCommerce</Link>
               </li>
               <li>
-                <Link href="/adobe-commerce-agency/">Adobe Commerce</Link>
+                <Link prefetch={false} href="/adobe-commerce-agency/">Adobe Commerce</Link>
               </li>
               <li>
-                <Link href="/amazon-agency/">Amazon</Link>
+                <Link prefetch={false} href="/amazon-agency/">Amazon</Link>
               </li>
               <li>
-                <Link href="/walmart-marketplace-management/">Walmart</Link>
+                <Link prefetch={false} href="/walmart-marketplace-management/">Walmart</Link>
               </li>
               <li>
-                <Link href="/ebay-store-management/">eBay</Link>
+                <Link prefetch={false} href="/ebay-store-management/">eBay</Link>
               </li>
               <li>
-                <Link href="/etsy-shop-management/">Etsy</Link>
+                <Link prefetch={false} href="/etsy-shop-management/">Etsy</Link>
               </li>
               <li>
-                <Link href="/tiktok-shop-agency/">TikTok Shop</Link>
+                <Link prefetch={false} href="/tiktok-shop-agency/">TikTok Shop</Link>
               </li>
               <li>
-                <Link href="/daraz-seller-management/">Daraz</Link>
+                <Link prefetch={false} href="/daraz-seller-management/">Daraz</Link>
               </li>
               <li>
-                <Link href="/shopee-seller-management/">Shopee</Link>
+                <Link prefetch={false} href="/shopee-seller-management/">Shopee</Link>
               </li>
               <li>
-                <Link href="/lazada-seller-management/">Lazada</Link>
+                <Link prefetch={false} href="/lazada-seller-management/">Lazada</Link>
               </li>
               <li>
-                <Link href="/noon-seller-management/">noon</Link>
+                <Link prefetch={false} href="/noon-seller-management/">noon</Link>
               </li>
               <li>
-                <Link href="/jumia-seller-management/">Jumia</Link>
+                <Link prefetch={false} href="/jumia-seller-management/">Jumia</Link>
               </li>
               <li>
-                <Link href="/aliexpress-seller-management/">AliExpress</Link>
+                <Link prefetch={false} href="/aliexpress-seller-management/">AliExpress</Link>
               </li>
               <li>
-                <Link href="/alibaba-b2b-agency/">Alibaba.com</Link>
+                <Link prefetch={false} href="/alibaba-b2b-agency/">Alibaba.com</Link>
               </li>
               <li>
-                <Link href="/1688-b2b-agency/">1688</Link>
+                <Link prefetch={false} href="/1688-b2b-agency/">1688</Link>
               </li>
               <li>
-                <Link href="/made-in-china-b2b-agency/">Made-in-China</Link>
+                <Link prefetch={false} href="/made-in-china-b2b-agency/">Made-in-China</Link>
               </li>
               <li>
-                <Link href="/dhgate-b2b-agency/">DHgate</Link>
+                <Link prefetch={false} href="/dhgate-b2b-agency/">DHgate</Link>
               </li>
               <li>
-                <Link href="/platforms/">All Platforms</Link>
+                <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>
           </div>
@@ -309,7 +309,7 @@ export default function Footer() {
           <ul>
             {legalLinks.map((l) => (
               <li key={l.href}>
-                <Link href={l.href}>{l.label}</Link>
+                <Link prefetch={false} href={l.href}>{l.label}</Link>
               </li>
             ))}
           </ul>

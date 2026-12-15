@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work out lifetime contribution, its present value, the LTV to CAC ratio and how long acquisition takes to pay back. Free, no email, formula on the page.",
   alternates: { canonical: "/tools/customer-lifetime-value-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Customer Lifetime Value Calculator | Free, No Email",
     description:
       "Work out lifetime contribution, its present value, the LTV to CAC ratio and how long acquisition takes to pay back. Free, no email, formula on the page.",

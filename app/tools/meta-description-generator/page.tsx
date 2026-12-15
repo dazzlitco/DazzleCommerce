@@ -351,7 +351,7 @@ export default function MetaDescriptionGeneratorPage() {
       </section>
 
       {/* §7 Final CTA */}
-      <section className="section final-cta-blue tmd-page tmd-cta" id="tmd-cta">
+      <section className="section final-cta-blue tmd-page tmd-cta" id="tmd-final-cta">
         <div className="container">
           <div className="tmd-head">
             <h2>Ranking, but nobody is clicking?</h2>

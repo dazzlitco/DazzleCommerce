@@ -10,6 +10,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/testimonials/lumen-atelier-review/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Lumen Atelier on Working With Dazzle Commerce",
     description:
       "Violet Hina, Head of Growth at Lumen Atelier, on why three agencies restructured an ad account that was never the constraint holding the brand back.",
@@ -20,6 +22,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-12T21:47:05-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lumen Atelier on Working With Dazzle Commerce",
+    description: "Violet Hina, Head of Growth at Lumen Atelier, on why three agencies restructured an ad account that was never the constraint holding the brand back.",
   },
 };
 

@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work out ROAS per channel, across paid together, and blended against the revenue the business actually took.",
   alternates: { canonical: "/tools/roas-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "ROAS Calculator: Channel and Blended | Free, No Email",
     description:
       "Calculate ROAS per channel, combined paid ROAS and blended ROAS against total store revenue, and see how much of your revenue is being counted twice.",

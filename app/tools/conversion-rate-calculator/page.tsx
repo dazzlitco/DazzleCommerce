@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Conversion rate and the four step rates underneath it — product view, add to cart, checkout start and checkout finish — plus what a 10% lift is worth on your own traffic.",
   alternates: { canonical: "/tools/conversion-rate-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Conversion Rate Calculator: Full Funnel | Free, No Email",
     description:
       "Conversion rate and the four step rates underneath it — product view, add to cart, checkout start and checkout finish — plus what a 10% lift is worth on your own traffic.",

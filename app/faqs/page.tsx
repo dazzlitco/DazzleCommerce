@@ -1,6 +1,33 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Pill } from "@/components/Pill";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+
+export const metadata: Metadata = {
+  title: "eCommerce Agency FAQs | Dazzle Commerce",
+  description:
+    "Answers to 33 questions about eCommerce management and marketing services: scope, process, SEO, platforms, marketplaces, pricing, reporting and results.",
+  alternates: { canonical: "https://dazzlecommerce.com/faqs/" },
+  openGraph: {
+    type: "article",
+    locale: "en_US",
+    url: "https://dazzlecommerce.com/faqs/",
+    siteName: "Dazzle Commerce",
+    title: "eCommerce Agency FAQs | Dazzle Commerce",
+    description:
+      "Answers to 33 questions about eCommerce management and marketing services: scope, process, SEO, platforms, marketplaces, pricing, reporting and results.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "eCommerce Agency FAQs | Dazzle Commerce",
+    description:
+      "Answers to 33 questions about eCommerce management and marketing services: scope, process, SEO, platforms, marketplaces, pricing, reporting and results.",
+  },
+  other: {
+    "twitter:label1": "Time to read",
+    "twitter:data1": "Less than a minute",
+  },
+};
 
 // FAQs — /faqs/
 // Live source: https://dazzlecommerce.com/faqs/

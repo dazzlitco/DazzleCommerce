@@ -11,6 +11,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/verdano-foods-bigcommerce-cro-australia/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Verdano Foods Case Study | BigCommerce CRO, Australia",
     description:
       "How Verdano Foods stopped losing conversions at the last step by quoting honest delivery windows — an accurate promise, shown earlier, beat a faster one.",
@@ -21,6 +23,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-11T10:36:35-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Verdano Foods Case Study | BigCommerce CRO, Australia",
+    description: "How Verdano Foods stopped losing conversions at the last step by quoting honest delivery windows — an accurate promise, shown earlier, beat a faster one.",
   },
 };
 

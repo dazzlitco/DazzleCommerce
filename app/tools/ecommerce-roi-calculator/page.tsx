@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work out the real return on a marketing investment using contribution rather than revenue, and see how far it sits from the ROAS the platform reports.",
   alternates: { canonical: "/tools/ecommerce-roi-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "eCommerce ROI Calculator | Free, No Email",
     description:
       "Work out the real return on a marketing investment using contribution rather than revenue, and see how far it sits from the ROAS the platform reports.",

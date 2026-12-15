@@ -10,6 +10,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/testimonials/vac-vacuums-review/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Vac and Vacuums on Working With Dazzle Commerce",
     description:
       "Devin Okafor, founder of Vac and Vacuums, on discovering that a European price war and a climbing return rate were the same listing problem.",
@@ -20,6 +22,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-12T00:24:32-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vac and Vacuums on Working With Dazzle Commerce",
+    description: "Devin Okafor, founder of Vac and Vacuums, on discovering that a European price war and a climbing return rate were the same listing problem.",
   },
 };
 

@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work out blended and paid CAC, the break-even CAC your margin supports on one order and over a year, and whether you have headroom left to spend.",
   alternates: { canonical: "/tools/customer-acquisition-cost-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Customer Acquisition Cost Calculator | Free, No Email",
     description:
       "Work out blended and paid CAC, the break-even CAC your margin supports on one order and over a year, and whether you have headroom left to spend.",

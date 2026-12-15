@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work out gross margin, contribution margin and net profit per order after fees, fulfilment, returns and marketing. Free, no email, formula printed on the page.",
   alternates: { canonical: "/tools/ecommerce-profit-margin-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "eCommerce Profit Margin Calculator | Free, No Email",
     description:
       "Work out gross margin, contribution margin and net profit per order after fees, fulfilment, returns and marketing. Free, no email, formula printed on the page.",

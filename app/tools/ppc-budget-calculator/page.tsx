@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Work backwards from a revenue target to the paid media budget it needs, with the daily spend, cost per order and the break-even ROAS your margin has to beat.",
   alternates: { canonical: "/tools/ppc-budget-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "PPC Budget Calculator: Spend to Hit Target | Free",
     description:
       "Work backwards from a revenue target to the paid media budget it needs, with the daily spend, cost per order and the break-even ROAS your margin has to beat.",

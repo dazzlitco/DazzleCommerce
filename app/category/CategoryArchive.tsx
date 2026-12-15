@@ -17,7 +17,7 @@ export default function CategoryArchive({ posts }: { posts: CategoryPost[] }) {
   return (
     <div className="catx-main">
       <div className="catx-content">
-        {posts.map((post) => (
+        {posts.map((post, i) => (
           <article className="catx-post" key={post.href}>
             <h2 className="catx-title">
               <a href={post.href}>{post.title}</a>
@@ -31,6 +31,7 @@ export default function CategoryArchive({ posts }: { posts: CategoryPost[] }) {
                 width={post.width}
                 height={post.height}
                 decoding="async"
+                loading={i === 0 ? "eager" : "lazy"}
               />
             </a>
             <p className="catx-excerpt">{post.excerpt}</p>

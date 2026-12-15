@@ -10,6 +10,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/testimonials/nutriblend-review/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "NutriBlend on Working With Dazzle Commerce",
     description:
       "Marisa Chen, VP Growth at NutriBlend, on why a UK supplements brand planning to cut acquisition spend finished the quarter raising it instead.",
@@ -20,6 +22,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-12T00:10:39-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "NutriBlend on Working With Dazzle Commerce",
+    description: "Marisa Chen, VP Growth at NutriBlend, on why a UK supplements brand planning to cut acquisition spend finished the quarter raising it instead.",
   },
 };
 

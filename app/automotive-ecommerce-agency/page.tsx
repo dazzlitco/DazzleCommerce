@@ -12,6 +12,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/automotive-ecommerce-agency/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Automotive eCommerce Agency | Auto Parts Growth",
     description:
       "Automotive & parts eCommerce agency for fitment-first catalogs, vehicle-led acquisition, conversion and retention.",
@@ -22,6 +24,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-04T06:11:08-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "9 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Automotive eCommerce Agency | Auto Parts Growth",
+    description: "Automotive & parts eCommerce agency for fitment-first catalogs, vehicle-led acquisition, conversion and retention.",
   },
 };
 

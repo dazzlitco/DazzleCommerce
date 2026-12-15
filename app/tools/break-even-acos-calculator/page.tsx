@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     "Find your Amazon break-even ACoS after referral fees, FBA and returns, and what it means for a TACoS target. Free, no email, formula printed on the page.",
   alternates: { canonical: "/tools/break-even-acos-calculator/" },
   openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Break-Even ACoS Calculator for Amazon | Free",
     description:
       "Find your Amazon break-even ACoS after referral fees, FBA and returns, and what it means for a TACoS target. Free, no email, formula printed on the page.",

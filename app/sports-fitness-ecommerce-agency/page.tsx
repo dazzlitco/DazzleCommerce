@@ -12,6 +12,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/sports-fitness-ecommerce-agency/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Sports eCommerce Agency | Fitness Brand Growth",
     description:
       "Sports and fitness eCommerce agency for goal-led discovery, acquisition, conversion, community and retention.",
@@ -22,6 +24,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-04T06:03:39-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "9 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sports eCommerce Agency | Fitness Brand Growth",
+    description: "Sports and fitness eCommerce agency for goal-led discovery, acquisition, conversion, community and retention.",
   },
 };
 

@@ -28769,3 +28769,40 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 }
 
 .platform-logo { object-fit: contain; }
+
+/* ===== Responsive optimization pass 2026-12-15 ===== */
+/* Safety net after root-cause fixes below (clip preserves sticky header) */
+html, body { overflow-x: clip; }
+img, video, svg { max-width: 100%; }
+:focus-visible { outline: 3px solid rgb(11 91 244 / .55); outline-offset: 2px; }
+
+/* Careers: 3-col grids had no mobile override (369px overflow @320) */
+.cr-grid-3, .cr-role-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 960px) {
+  .cr-grid-3, .cr-role-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cr-values { flex-wrap: wrap; }
+  .cr-value { flex: 1 1 40%; }
+  .cr-talent { flex-direction: column; gap: 32px; }
+}
+@media (max-width: 640px) {
+  .cr-grid-3, .cr-role-grid { grid-template-columns: minmax(0, 1fr); }
+  .cr-value { flex: 1 1 100%; }
+}
+
+/* Min-content grid blowouts @320: allow tracks to shrink */
+.hero-grid, .split { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); }
+.split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.hero-grid > *, .split > * { min-width: 0; }
+.dub-market-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1024px) { .dub-market-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.shsg-examples-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.shsg-examples-grid > *, .dub-market-stats > * { min-width: 0; overflow-wrap: break-word; }
+
+/* Homepage hero floating chip clipped 4px @1024-1200 */
+@media (max-width: 1240px) { .chip-orders { right: -8px; } }
+
+/* Long words/URLs never push layout sideways on small screens */
+@media (max-width: 640px) {
+  h1, h2, h3, p, li, td, th { overflow-wrap: break-word; }
+  table { max-width: 100%; }
+}

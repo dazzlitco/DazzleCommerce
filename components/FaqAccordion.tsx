@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useId, useState, type ReactNode } from "react";
 
 export type Faq = { q: string; a: ReactNode };
 
@@ -15,6 +15,7 @@ export default function FaqAccordion({
   rotateIcon?: boolean;
 }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const uid = useId().replace(/[^a-zA-Z0-9_-]/g, "");
   return (
     <div className="faq-list">
       {faqs.map((f, i) => (
@@ -22,12 +23,13 @@ export default function FaqAccordion({
           className={
             "faq-item" + (rotateIcon && openIndex === i ? " open" : "")
           }
-          key={f.q}
+          key={`${i}-${f.q}`}
         >
           <button
             className="faq-q"
             type="button"
             aria-expanded={openIndex === i}
+            aria-controls={`${uid}-faq-${i}`}
             onClick={() => setOpenIndex(openIndex === i ? null : i)}
           >
             <span>{f.q}</span>
@@ -39,7 +41,7 @@ export default function FaqAccordion({
               <span aria-hidden="true">{openIndex === i ? "×" : "+"}</span>
             )}
           </button>
-          <div className="faq-a" hidden={openIndex !== i}>
+          <div className="faq-a" id={`${uid}-faq-${i}`} hidden={openIndex !== i}>
             {f.a}
           </div>
         </div>

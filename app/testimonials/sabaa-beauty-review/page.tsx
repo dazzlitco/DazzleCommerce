@@ -10,6 +10,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/testimonials/sabaa-beauty-review/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Sabaa Beauty on Working With Dazzle Commerce",
     description:
       "Shams Al-Gharbi, Managing Director at Sabaa Beauty, on the link between a half-translated Arabic site and a cash-on-delivery refusal rate.",
@@ -20,6 +22,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-12T21:47:05-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sabaa Beauty on Working With Dazzle Commerce",
+    description: "Shams Al-Gharbi, Managing Director at Sabaa Beauty, on the link between a half-translated Arabic site and a cash-on-delivery refusal rate.",
   },
 };
 

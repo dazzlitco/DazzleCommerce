@@ -11,6 +11,8 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/vac-vacuums-amazon-marketplace-europe/",
   },
   openGraph: {
+    locale: "en_US",
+    siteName: "Dazzle Commerce",
     title: "Vac & Vacuums Case Study | Amazon, Europe",
     description:
       "How Vac & Vacuums recovered buy-box share and cut returns by fixing the catalogue first: buy-box share up 44%, return rate down 17%, in two quarters.",
@@ -21,6 +23,11 @@ export const metadata: Metadata = {
     "article:modified_time": "2026-09-11T10:36:11-05:00",
     "twitter:label1": "Time to read",
     "twitter:data1": "10 minutes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vac & Vacuums Case Study | Amazon, Europe",
+    description: "How Vac & Vacuums recovered buy-box share and cut returns by fixing the catalogue first: buy-box share up 44%, return rate down 17%, in two quarters.",
   },
 };
 

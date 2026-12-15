@@ -3,3 +3,9 @@ https://dazzlecommerce.pages.dev/*
 
 https://*.dazzlecommerce.pages.dev/*
   X-Robots-Tag: noindex
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=2592000
