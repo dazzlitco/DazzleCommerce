@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { Honeypot, submitForm, FORM_ERROR_MESSAGE } from "@/components/submitForm";
 
 // NOTE: this file is a client component because the proposal form needs
 // client-side validation, localStorage persistence and a confirmation state.
@@ -349,6 +350,8 @@ export default function RequestProposalPage() {
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
   const [submitted, setSubmitted] = useState(false);
   const [submitError, setSubmitError] = useState("");
+  const [honeypot, setHoneypot] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
   function set<K extends keyof FormState>(key: K, value: FormState[K]) {
     setForm((f) => ({ ...f, [key]: value }));
@@ -392,18 +395,19 @@ export default function RequestProposalPage() {
     return Object.keys(next).length === 0;
   }
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setSubmitError("");
     if (!validate()) return;
+    setSubmitting(true);
     try {
-      const existing = JSON.parse(localStorage.getItem("dazzle-proposal-request") || "[]");
-      existing.push({ ...form, submittedAt: new Date().toISOString() });
-      localStorage.setItem("dazzle-proposal-request", JSON.stringify(existing));
+      await submitForm("proposal", { ...form }, honeypot);
       setSubmitted(true);
       document.getElementById("rp-form")?.scrollIntoView({ behavior: "smooth" });
     } catch {
-      setSubmitError("Something went wrong saving your request. Please try again.");
+      setSubmitError(FORM_ERROR_MESSAGE);
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -986,7 +990,8 @@ export default function RequestProposalPage() {
                     {errors.consent}
                   </p>
                 )}
-                <button className="tm-btn tm-btn-blue" type="submit">
+                <Honeypot value={honeypot} onChange={setHoneypot} />
+                <button className="tm-btn tm-btn-blue" type="submit" disabled={submitting}>
                   <i className="fa-regular fa-calendar-check" aria-hidden="true" />
                   Request My Proposal
                 </button>

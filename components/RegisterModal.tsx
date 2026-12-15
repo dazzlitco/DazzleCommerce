@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { Honeypot, submitForm, FORM_ERROR_MESSAGE } from "./submitForm";
 
 const PLATFORMS = [
   "Shopify / Shopify Plus",
@@ -23,6 +24,8 @@ export default function RegisterModal() {
   const [platform, setPlatform] = useState(PLATFORMS[0]);
   const [consent, setConsent] = useState(false);
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
+  const [honeypot, setHoneypot] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
     const onOpen = () => setOpen(true);
@@ -37,7 +40,7 @@ export default function RegisterModal() {
 
   if (!open) return null;
 
-  function submit(e: React.FormEvent) {
+  async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (!name.trim()) {
       setMessage({ ok: false, text: "Please enter your full name." });
@@ -51,12 +54,18 @@ export default function RegisterModal() {
       setMessage({ ok: false, text: "Please agree to the Privacy Policy to continue." });
       return;
     }
+    setSubmitting(true);
     try {
-      const existing = JSON.parse(localStorage.getItem("dazzle-register") || "[]");
-      existing.push({ name: name.trim(), company: company.trim(), email: email.trim(), platform, at: new Date().toISOString() });
-      localStorage.setItem("dazzle-register", JSON.stringify(existing));
+      await submitForm(
+        "register",
+        { name: name.trim(), company: company.trim(), email: email.trim(), platform },
+        honeypot,
+      );
     } catch {
-      // storage unavailable — still confirm
+      setMessage({ ok: false, text: FORM_ERROR_MESSAGE });
+      return;
+    } finally {
+      setSubmitting(false);
     }
     setMessage({
       ok: true,
@@ -151,7 +160,8 @@ export default function RegisterModal() {
               emails.
             </label>
           </div>
-          <button className="btn" type="submit">
+          <Honeypot value={honeypot} onChange={setHoneypot} />
+          <button className="btn" type="submit" disabled={submitting}>
             Create my free account
           </button>
           {message && (

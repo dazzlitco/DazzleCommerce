@@ -4,6 +4,7 @@ import { useRef, useState, type FormEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Pill } from "@/components/Pill";
+import { Honeypot, submitForm, FORM_ERROR_MESSAGE } from "@/components/submitForm";
 
 // NOTE: this file is a client component because the open-roles filter and the
 // general-application form need client-side state, validation, localStorage
@@ -259,6 +260,8 @@ export default function CareersPage() {
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
   const [submitted, setSubmitted] = useState(false);
   const [submitError, setSubmitError] = useState("");
+  const [honeypot, setHoneypot] = useState("");
+  const [submitting, setSubmitting] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const visibleRoles = roles.filter((r) => r.teams.includes(filter));
@@ -316,20 +319,20 @@ export default function CareersPage() {
     return Object.keys(next).length === 0;
   }
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setSubmitError("");
     if (!validate()) return;
+    setSubmitting(true);
     try {
-      const existing = JSON.parse(
-        localStorage.getItem("dazzle-careers-applications") || "[]",
-      );
-      existing.push({ ...form, submittedAt: new Date().toISOString() });
-      localStorage.setItem("dazzle-careers-applications", JSON.stringify(existing));
+      const cv = fileInputRef.current?.files?.[0] ?? null;
+      await submitForm("careers", { ...form }, honeypot, cv);
       setSubmitted(true);
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch {
-      setSubmitError("Something went wrong saving your application. Please try again.");
+      setSubmitError(FORM_ERROR_MESSAGE);
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -768,7 +771,8 @@ export default function CareersPage() {
                     )}
                   </div>
 
-                  <button className="tm-btn tm-btn-blue" type="submit">
+                  <Honeypot value={honeypot} onChange={setHoneypot} />
+                  <button className="tm-btn tm-btn-blue" type="submit" disabled={submitting}>
                     <i className="fa-solid fa-paper-plane" aria-hidden="true" />
                     Send My Application
                   </button>

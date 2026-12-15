@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Honeypot, submitForm, FORM_ERROR_MESSAGE } from "@/components/submitForm";
 
 // Blog index newsletter form (live Elementor form "Newsletter"): email field
 // with screen-reader label "Email address", placeholder you@yourbrand.com,
@@ -11,21 +12,23 @@ export default function NewsletterForm() {
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(
     null
   );
+  const [honeypot, setHoneypot] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
-  function subscribe(e: React.FormEvent) {
+  async function subscribe(e: React.FormEvent) {
     e.preventDefault();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       setMessage({ ok: false, text: "Please enter a valid email address." });
       return;
     }
+    setSubmitting(true);
     try {
-      const existing = JSON.parse(
-        localStorage.getItem("dazzle-newsletter") || "[]"
-      );
-      existing.push({ email: email.trim(), at: new Date().toISOString() });
-      localStorage.setItem("dazzle-newsletter", JSON.stringify(existing));
+      await submitForm("blog-newsletter", { email: email.trim() }, honeypot);
     } catch {
-      // storage unavailable — still confirm
+      setMessage({ ok: false, text: FORM_ERROR_MESSAGE });
+      return;
+    } finally {
+      setSubmitting(false);
     }
     setMessage({
       ok: true,
@@ -57,7 +60,8 @@ export default function NewsletterForm() {
           />
         </div>
         <div className="blogx-news-submit">
-          <button type="submit">Subscribe</button>
+          <Honeypot value={honeypot} onChange={setHoneypot} />
+          <button type="submit" disabled={submitting}>Subscribe</button>
         </div>
       </form>
       {message ? (

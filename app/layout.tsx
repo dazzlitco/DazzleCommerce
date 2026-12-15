@@ -40,6 +40,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
+        {/* Google tag GT-KTPLL7DG (same tag as the live WordPress site),
+            loaded only on the production hostname so preview traffic on
+            dazzlecommerce.pages.dev / localhost never pollutes analytics. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var h=location.hostname;if(h!=="dazzlecommerce.com"&&h!=="www.dazzlecommerce.com")return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=GT-KTPLL7DG";document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag("js",new Date());gtag("config","GT-KTPLL7DG");})();`,
+          }}
+        />
         <a href="#content" className="skip-link screen-reader-text">
           Skip to content
         </a>

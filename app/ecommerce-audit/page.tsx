@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { Honeypot, submitForm as sendForm, FORM_ERROR_MESSAGE } from "@/components/submitForm";
 
 // NOTE: this file is a client component because the audit request form needs
 // client-side validation, localStorage persistence and a confirmation state.
@@ -321,7 +322,6 @@ const SERVICES = [
   "Creative & Content Production",
 ];
 
-const FORM_STORAGE_KEY = "dazzle-ecommerce-audit-requests";
 
 export default function EcommerceAuditPage() {
   const [form, setForm] = useState({
@@ -339,6 +339,8 @@ export default function EcommerceAuditPage() {
   const [formErrors, setFormErrors] = useState<Partial<Record<string, string>>>({});
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [formError, setFormError] = useState("");
+  const [honeypot, setHoneypot] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
   function toggleService(service: string) {
     setForm((f) => ({
@@ -349,7 +351,7 @@ export default function EcommerceAuditPage() {
     }));
   }
 
-  function submitForm(e: FormEvent) {
+  async function submitForm(e: FormEvent) {
     e.preventDefault();
     const errors: Partial<Record<string, string>> = {};
     if (!form.name.trim()) errors.name = "Please enter your full name.";
@@ -365,13 +367,14 @@ export default function EcommerceAuditPage() {
       return;
     }
     setFormError("");
+    setSubmitting(true);
     try {
-      const existing = JSON.parse(localStorage.getItem(FORM_STORAGE_KEY) || "[]");
-      existing.push({ ...form, submittedAt: new Date().toISOString() });
-      localStorage.setItem(FORM_STORAGE_KEY, JSON.stringify(existing));
+      await sendForm("audit", { ...form }, honeypot);
     } catch {
-      setFormError("Your request could not be saved in this browser. Please try again.");
+      setFormError(FORM_ERROR_MESSAGE);
       return;
+    } finally {
+      setSubmitting(false);
     }
     setFormSubmitted(true);
   }
@@ -850,7 +853,8 @@ export default function EcommerceAuditPage() {
                     )}
                   </div>
                   {formError && <p className="form-msg form-msg-dark err">{formError}</p>}
-                  <button type="submit" className="tm-btn tm-btn-blue ea-submit">
+                  <Honeypot value={honeypot} onChange={setHoneypot} />
+                  <button type="submit" className="tm-btn tm-btn-blue ea-submit" disabled={submitting}>
                     <i className="fa-regular fa-calendar-check" aria-hidden="true" />
                     Request my free audit
                   </button>

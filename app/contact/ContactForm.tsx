@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
+import { Honeypot, submitForm, FORM_ERROR_MESSAGE } from "@/components/submitForm";
 
 const platforms = [
   "Shopify / Shopify Plus",
@@ -81,6 +82,8 @@ export default function ContactForm() {
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
   const [submitted, setSubmitted] = useState(false);
   const [submitError, setSubmitError] = useState("");
+  const [honeypot, setHoneypot] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
   function set<K extends keyof FormState>(key: K, value: FormState[K]) {
     setForm((f) => ({ ...f, [key]: value }));
@@ -126,18 +129,19 @@ export default function ContactForm() {
     return Object.keys(next).length === 0;
   }
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setSubmitError("");
     if (!validate()) return;
+    setSubmitting(true);
     try {
-      const existing = JSON.parse(localStorage.getItem("dazzle-contact-audit") || "[]");
-      existing.push({ ...form, submittedAt: new Date().toISOString() });
-      localStorage.setItem("dazzle-contact-audit", JSON.stringify(existing));
+      await submitForm("contact", { ...form }, honeypot);
       setSubmitted(true);
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch {
-      setSubmitError("Something went wrong saving your request. Please try again.");
+      setSubmitError(FORM_ERROR_MESSAGE);
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -411,7 +415,8 @@ export default function ContactForm() {
         )}
       </div>
 
-      <button className="btn" type="submit" style={{ width: "100%", justifyContent: "center" }}>
+      <Honeypot value={honeypot} onChange={setHoneypot} />
+      <button className="btn" type="submit" disabled={submitting} style={{ width: "100%", justifyContent: "center" }}>
         <i className="fa-solid fa-calendar-check" aria-hidden="true" /> Request My Free Audit
       </button>
       {submitError && (
