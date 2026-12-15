@@ -51,7 +51,7 @@ p { margin: 0 0 1rem; }
 .skip-link { position: absolute; left: -9999px; top: 0; z-index: 200; }
 .screen-reader-text { border: 0; clip: rect(1px, 1px, 1px, 1px); clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; padding: 0; position: absolute; width: 1px; white-space: nowrap; }
 .skip-link:focus { left: 8px; top: 8px; clip: auto; clip-path: none; height: auto; width: auto; margin: 0; padding: 0.6rem 1rem; background: var(--navy); color: #fff; font-weight: 700; border-radius: 0 0 8px 0; text-decoration: none; }
-.header-tagline { margin: 1px 0 0 2px; font-size: 0.72rem; line-height: 1.2; font-weight: 800; letter-spacing: 0.045em; color: #33507e; white-space: nowrap; }
+.header-tagline { margin: 1px 0 0 2px; font-size: 0.625rem; line-height: 1.2; font-weight: 800; letter-spacing: 0.02em; color: #33507e; white-space: nowrap; }
 .section { padding: 72px 0; }
 .section-soft { background: var(--bg-softer); }
 .section-blue { background: var(--navy); color: #fff; }
@@ -87,7 +87,7 @@ p { margin: 0 0 1rem; }
 .header-bar { display: flex; align-items: center; gap: 18px; height: 78px; }
 .header-brand { display: flex; flex-direction: column; justify-content: center; gap: 1px; flex-shrink: 0; }
 .header-logo { display: flex; align-items: center; flex-shrink: 0; border-radius: 10px; }
-.header-logo img { height: 42px; width: auto; }
+.header-logo img { height: 48px; width: auto; }
 .main-nav { display: flex; align-items: stretch; align-self: stretch; gap: 2px; margin-left: auto; }
 .nav-item { position: relative; }
 .nav-link {
@@ -28448,10 +28448,10 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 }
 .footer-top { display: grid; grid-template-columns: 0.82fr 1.68fr; gap: 56px; padding-bottom: 42px; align-items: start; }
 .footer-company { border-left: 1px solid rgba(255,255,255,0.08); padding-left: 44px; }
-.footer-brand img { width: 186px; height: auto; display: block; }
+.footer-brand img { width: 214px; height: auto; display: block; }
 .footer-brand p.footer-tagline {
-  font-family: "Plus Jakarta Sans", sans-serif; font-size: 14px; font-weight: 700;
-  letter-spacing: 0.22em; text-transform: uppercase; line-height: 1.4; margin: 14px 0 18px;
+  font-family: "Plus Jakarta Sans", sans-serif; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.07em; text-transform: uppercase; line-height: 1.4; margin: 12px 0 18px;
   color: #7db4ff;
 }
 .footer-brand p { color: #a9bad2; font-size: 16px; line-height: 1.75; max-width: 46ch; margin: 0; }
@@ -28584,8 +28584,8 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 }
 @media (max-width: 640px) {
   .site-footer { padding-top: 50px; }
-  .footer-brand img { width: 164px; }
-  .footer-tagline { font-size: 13px; letter-spacing: 0.18em; }
+  .footer-brand img { width: 188px; }
+  .footer-brand p.footer-tagline { font-size: 10px; letter-spacing: 0.05em; }
   .footer-company-list { columns: 2; column-gap: 24px; }
   .site-footer .footer-cols { grid-template-columns: 1fr 1fr; gap: 34px 20px; padding-top: 38px; }
   .footer-cols > div + div { padding-left: 18px; }

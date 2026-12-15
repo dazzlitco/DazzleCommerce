@@ -493,3 +493,6 @@ Sticky glass header, gradient top line, logo+tagline lockup, pill nav hovers. Ev
 
 ### 2026-12-15 — Megamenu fixes
 Real official logos: 1688, Made-in-China, DHgate, Daraz (webp in public/images, upload e1f6e861), noon (Wikimedia SVG inline). Europe icon → EU flag. Hover-gap bug fixed: full-height nav items + invisible bridge; mouse-tested all 5 dropdowns.
+
+### 2026-12-15 — Tagline smaller than logo
+Header logo 48px, tagline 10px (83% of logo width); footer logo 214px, tagline 11px (83%). Was 115%/150%.
