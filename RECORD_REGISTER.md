@@ -574,3 +574,7 @@ Pushed and blob-verified on GitHub: images `23555f65` (`artroas-figure.webp` blo
 ## 2026-12-14 — QA sweep fixes (post-177)
 
 Downloads self-hosted `7941046d`; code fixes `11aee90a` (sitemap/robots, phone spaces, Google+Meta logos, download links). Open: 7 category archives decision. Sync 419+420+421.
+
+## 2026-12-14 — Category archives (7 pages, QA follow-up)
+
+Pushed and blob-verified: code `7d7ffedb`. Extraction note `clone-plan/category-archives-extraction.md`. Sync 422+423. QA sweep closed; deploy-ready.
