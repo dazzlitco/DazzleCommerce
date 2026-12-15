@@ -490,3 +490,6 @@ Premium navy footer: gradient/glows/dot texture, accent top line, logo 186px + t
 
 ### 2026-12-15 — Header & megamenus decorated (Alif approved push)
 Sticky glass header, gradient top line, logo+tagline lockup, pill nav hovers. Every dropdown 4 columns: 3 link columns + animated motion-graphics panel (Services growth chart, Platforms orbiting real logos, Industries category cards, Locations dotted map pins, Resources gauge/checklist). Per-link coloured dynamic icons; Platforms real logos 13/21 + brand wordmark chips 8; Industries object icons; Locations flags for countries + map outlines for regions. 175 header hrefs preserved, overflow 0, reduced-motion respected, 1024 header overflow fixed.
+
+### 2026-12-15 — Megamenu fixes
+Real official logos: 1688, Made-in-China, DHgate, Daraz (webp in public/images, upload e1f6e861), noon (Wikimedia SVG inline). Europe icon → EU flag. Hover-gap bug fixed: full-height nav items + invisible bridge; mouse-tested all 5 dropdowns.

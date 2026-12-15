@@ -91,6 +91,18 @@ const LINK_LOGOS: Record<string, PlatformLogoKey> = {
   "TikTok Shop": "tiktok",
 };
 
+/* Real official logos obtained 2026-12-15 (Alif request): 1688 + DHgate
+   genuine logo artwork via Seeklogo, Made-in-China official header logo
+   (micstatic.com logo_pc.png), Daraz official brand-site icon
+   (discover.daraz.com), noon inline SVG below (Wikimedia Commons).
+   Raster logos trimmed + converted to WebP in public/images. */
+const LINK_LOGO_IMAGES: Record<string, string> = {
+  "1688.com": "/images/platform-1688.webp",
+  "Made-in-China": "/images/platform-made-in-china.webp",
+  "DHgate": "/images/platform-dhgate.webp",
+  "Daraz": "/images/platform-daraz.webp",
+};
+
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,
    CC0), embedded inline — no runtime dependency, no hotlinking. */
@@ -110,11 +122,6 @@ const LINK_WORDMARKS: Record<
   { text: string; bg: string; fg: string; size: string; ls?: string; italic?: boolean }
 > = {
   "Adobe Commerce": { text: "Adobe", bg: "#fdeceb", fg: "#eb1000", size: "0.58rem" },
-  "1688.com": { text: "1688", bg: "#ff5000", fg: "#fff", size: "0.8rem", italic: true },
-  "Made-in-China": { text: "Made-in-China", bg: "#c8102e", fg: "#fff", size: "0.34rem", ls: "-0.02em" },
-  "DHgate": { text: "DHgate", bg: "#1b6ac9", fg: "#fff", size: "0.55rem" },
-  "noon": { text: "noon", bg: "#feee00", fg: "#111", size: "0.78rem", ls: "-0.03em" },
-  "Daraz": { text: "daraz", bg: "#f85606", fg: "#fff", size: "0.7rem", ls: "-0.02em" },
   "Lazada": { text: "lazada", bg: "linear-gradient(120deg,#0f146d,#7b2ff7 60%,#f9376e)", fg: "#fff", size: "0.55rem", ls: "-0.02em" },
   "Jumia": { text: "JUMIA", bg: "#f68b1e", fg: "#fff", size: "0.55rem", ls: "0.04em" },
 };
@@ -122,7 +129,6 @@ const LINK_WORDMARKS: Record<
 /* Locations: countries get flag icons (below); regions keep recognisable
    simplified map outlines (viewBox 0 0 48 36) with an orange pin. */
 const LOCATION_MAPS: Record<string, { d: string[]; pin: [number, number]; color: string }> = {
-  "Europe": { d: ["M7 25.5 L7.5 20.5 L12 19.5 L14 15.5 L10.5 14 L13.5 10.5 L18.5 12 L21.5 9.5 L23.5 4 L28.5 2.8 L30.5 7.5 L35 9.5 L40.5 12 L41.5 16.5 L36.5 19 L33.5 17 L32.5 21.5 L34 27 L31 27.5 L29 22 L25.5 20 L28 25.5 L29.5 30 L26.5 31 L22 24 L16.5 26 L13 24 L9.5 26.5 Z"], pin: [20, 17], color: "#0284c7" },
   "MENA": { d: ["M3 14 L8 11 L16 10 L23 11 L27.5 9.5 L31 12.5 L36 14 L42 18.5 L43.5 23.5 L38 27.5 L31.5 25 L27 20.5 L21 22.5 L14 25.5 L6 25 L3.5 19.5 Z"], pin: [36, 19], color: "#b45309" },
   "Asia Pacific": { d: ["M12 5 L21 3.5 L28 6.5 L30.5 11.5 L26.5 15.5 L24.5 21.5 L21 16.5 L15 17.5 L11 12 Z", "M35 6.5 L38.5 10 L37 14.5 L34.5 11 Z", "M30 26.5 L36 24.5 L41 26 L42.5 30.5 L37 33 L31.5 31 Z"], pin: [24, 13], color: "#0891b2" },
   "Southeast Asia": { d: ["M12 5 L20 3.5 L26 6.5 L27 11.5 L23 15.5 L20 27 L17 17 L12 13.5 L9.5 8.5 Z", "M35.5 12 L38.5 16.5 L36.5 21.5 L34 16 Z", "M6 29.5 L13 28.5 L14 31.5 L7 32 Z", "M17 30.5 L25 29.5 L26 32.5 L18 33 Z", "M29 29.5 L38 28 L39.5 31 L30.5 32 Z"], pin: [19.5, 12.5], color: "#0d9668" },
@@ -224,6 +230,17 @@ const FLAG_ICONS: Record<string, React.ReactNode> = {
       <circle cx="37" cy="25.6" r="1.1" fill="#f97316" />
     </>
   ),
+  "Europe": (
+    <>
+      <rect width="44" height="32" fill="#039" />
+      {Array.from({ length: 12 }).map((_, i) => {
+        const a = (Math.PI / 6) * i - Math.PI / 2;
+        return (
+          <path key={i} d={starPath(22 + 9.5 * Math.cos(a), 16 + 9.5 * Math.sin(a), 1.8)} fill="#FC0" />
+        );
+      })}
+    </>
+  ),
 };
 
 function FlagIcon({ label }: { label: string }) {
@@ -254,12 +271,50 @@ function LocationMapIcon({ label }: { label: string }) {
   );
 }
 
+/* noon official logo (Wikimedia Commons "Noon Website Logo.svg"),
+   embedded inline; yellow field + grey crescent/wordmark. */
+function NoonLogo() {
+  return (
+    <svg className="mega-noon-logo" viewBox="0 0 800.4 371.5" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+      <rect width="800.4" height="371.5" fill="#FCE819" />
+      <g transform="translate(-99.8 -314.2)" fill="#4A4A4A">
+        <path d="m 842.3,399.3 v 22.5 c 0,11.9 -9.7,21.7 -21.6,21.7 H 710.4 l -0.8,-22.6 c -0.7,-20.3 -17.1,-36.1 -37.4,-36.1 -20.6,0 -37.4,16.8 -37.4,37.4 v 0.5 c 0,20.6 16.8,37.4 37.4,37.4 h 18.1 3.6 c -1.7,16.5 -15.6,29.4 -32.6,29.4 v 16.6 c 26.1,0 47.5,-20.3 49.2,-46 h 0.4 109.7 c 21.1,0 38.2,-17.1 38.2,-38.2 v -22.5 h -16.5 z m -151.9,44.1 h -18.1 c -11.5,0 -20.8,-9.3 -20.8,-20.8 v -0.5 c 0,-11.5 9.3,-20.8 20.8,-20.8 11.3,0 20.4,8.8 20.8,20.1 l 0.8,22 z" />
+        <path d="m 603.3,399.3 h -16.6 v 35.6 c 0,17.4 -14.1,31.5 -31.5,31.5 -17.4,0 -31.5,-14.1 -31.5,-31.5 v -35.6 h -16.6 v 35.6 c 0,26.5 21.6,48.1 48.1,48.1 26.5,0 48.1,-21.6 48.1,-48.1 z" />
+        <path d="M 377.6,385.2 353,427.4 c 20.8,18.3 34.5,43.3 34.5,73.2 0,55.3 -44.8,100.1 -100.1,100.1 -55.3,0 -101.8,-44.8 -101.8,-100.1 0,-7.5 0.6,-13.9 2.2,-20.9 L 141.1,507 c 0,74.5 62.3,140.1 146.3,140.1 80.9,0 146.5,-65.6 146.5,-146.5 0,-46.9 -22,-88.6 -56.3,-115.4 z" />
+        <path d="m 306.6,402.9 24.8,-42.6 c 0,0 -21.4,-12.3 -62.3,-5.3 l -31.2,54.5 c -0.1,0.1 26.1,-17.2 68.7,-6.6 z" />
+        <path d="m 634.5,534.4 c -18.1,0 -32.8,15.3 -32.8,34.2 0,18.9 14.7,34.2 32.8,34.2 18.1,0 32.8,-15.3 32.8,-34.2 0,-18.9 -14.7,-34.2 -32.8,-34.2 z m 0,52 c -9,0 -16.3,-8 -16.3,-17.9 0,-9.9 7.3,-17.9 16.3,-17.9 9,0 16.3,8 16.3,17.9 0,9.9 -7.3,17.9 -16.3,17.9 z" />
+        <path d="m 731.9,534.4 c -18.1,0 -32.8,15.3 -32.8,34.2 0,18.9 14.7,34.2 32.8,34.2 18.1,0 32.8,-15.3 32.8,-34.2 0,-18.9 -14.7,-34.2 -32.8,-34.2 z m 0,52 c -9,0 -16.3,-8 -16.3,-17.9 0,-9.9 7.3,-17.9 16.3,-17.9 9,0 16.3,8 16.3,17.9 0,9.9 -7.3,17.9 -16.3,17.9 z" />
+        <path d="m 833.1,534.4 c -12.4,0 -19.4,6.7 -19.4,6.7 l -1.6,-5.1 h -12.8 v 65.3 h 16.4 c 0,0 0,-22.7 0,-36.6 0,-13.9 14.9,-14 14.9,-14 11.3,0 11.8,12.1 11.8,12.1 v 38.6 h 16.1 v -41.8 c -1.9,-26.3 -25.4,-25.2 -25.4,-25.2 z" />
+        <path d="m 540.9,534.4 c -12.4,0 -19.4,6.7 -19.4,6.7 l -1.6,-5.1 h -12.8 v 65.3 h 16.4 c 0,0 0,-22.7 0,-36.6 0,-13.9 14.9,-14 14.9,-14 11.3,0 11.8,12.1 11.8,12.1 v 38.6 h 16.1 v -41.8 c -2,-26.3 -25.4,-25.2 -25.4,-25.2 z" />
+        <circle cx="555.2" cy="372.2" r="8.9" transform="matrix(0.9732 -0.2298 0.2298 0.9732 -70.6633 137.5185)" />
+        <circle cx="821.6" cy="372.2" r="8.9" />
+      </g>
+    </svg>
+  );
+}
+
 function MegaLinkIcon({ label }: { label: string }) {
   const logo = LINK_LOGOS[label];
   if (logo) {
     return (
       <span className="mega-link-icon is-logo" aria-hidden="true">
         <PlatformLogo brand={logo} size={18} />
+      </span>
+    );
+  }
+  if (label === "noon") {
+    return (
+      <span className="mega-link-icon is-logo is-noon" aria-hidden="true">
+        <NoonLogo />
+      </span>
+    );
+  }
+  const logoImg = LINK_LOGO_IMAGES[label];
+  if (logoImg) {
+    return (
+      <span className="mega-link-icon is-logo" aria-hidden="true">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={logoImg} alt="" className="mega-logo-img" />
       </span>
     );
   }
