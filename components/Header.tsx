@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -17,38 +17,361 @@ import {
   type MegaFoot,
   type NavGroup,
 } from "./nav";
+import {
+  ServicesMotion,
+  PlatformsMotion,
+  IndustriesMotion,
+  LocationsMotion,
+  ResourcesMotion,
+} from "./MegaMotion";
+import PlatformLogo, { type PlatformLogoKey } from "./PlatformLogo";
 
-function MegaLinks({ links }: { links: { label: string; href: string; desc?: string }[] }) {
+/* Related dynamic icon per megamenu link (Alif 2026-12-15): FA chip, or
+   the real platform logo where one exists. Keyed by label. */
+const LINK_ICONS: Record<string, [string, string]> = {
+  // Services
+  "eCommerce Management": ["fa-diagram-project", "#0b5bf4"],
+  "eCommerce Marketing": ["fa-bullhorn", "#e11d78"],
+  "eCommerce SEO": ["fa-magnifying-glass", "#2563eb"],
+  "PPC & Paid Advertising": ["fa-bullseye", "#f97316"],
+  "Conversion Optimization": ["fa-arrow-trend-up", "#0d9668"],
+  "Email & Retention": ["fa-envelope-open-text", "#d97706"],
+  "Development & Technology": ["fa-code", "#7c3aed"],
+  "Apps & Mobile": ["fa-mobile-screen", "#0891b2"],
+  "Web Design & UX": ["fa-pen-ruler", "#db2777"],
+  "Creative & Content": ["fa-wand-magic-sparkles", "#9333ea"],
+  "Product Photography": ["fa-camera", "#475569"],
+  "Marketplace Management": ["fa-store", "#ea580c"],
+  "International Expansion": ["fa-globe", "#0284c7"],
+  // Platforms without a supplied logo
+  // Industries
+  "Fashion & Apparel": ["fa-person-dress", "#db2777"],
+  "Beauty & Cosmetics": ["fa-spa", "#ec4899"],
+  "Health & Wellness": ["fa-heart-pulse", "#16a34a"],
+  "Home & Furniture": ["fa-couch", "#b45309"],
+  "Electronics & Tech": ["fa-microchip", "#7c3aed"],
+  "Food & Beverages": ["fa-utensils", "#dc2626"],
+  "Sports & Fitness": ["fa-dumbbell", "#0891b2"],
+  "Jewelry & Accessories": ["fa-gem", "#ca8a04"],
+  "Automotive & Parts": ["fa-car", "#334155"],
+  "B2B & Wholesale": ["fa-boxes-stacked", "#0f766e"],
+  // Locations
+  // Resources
+  "Insights": ["fa-newspaper", "#d97706"],
+  "Guides": ["fa-book-open", "#2563eb"],
+  "Comparisons": ["fa-scale-balanced", "#7c3aed"],
+  "Statistics": ["fa-chart-column", "#0891b2"],
+  "Glossary": ["fa-language", "#0f766e"],
+  "Checklists": ["fa-list-check", "#16a34a"],
+  "Templates": ["fa-clone", "#9333ea"],
+  "Tools & Calculators": ["fa-calculator", "#ea580c"],
+  "Case Studies": ["fa-folder-open", "#0b5bf4"],
+  "Portfolio": ["fa-images", "#db2777"],
+  "Testimonials": ["fa-comments", "#ca8a04"],
+  "Growth Assessment": ["fa-chart-line", "#0d9668"],
+  "Book a Strategy Call": ["fa-calendar-days", "#2563eb"],
+  "Request a Proposal": ["fa-file-signature", "#7c3aed"],
+  "Pricing": ["fa-tags", "#16a34a"],
+  "About": ["fa-users", "#0284c7"],
+  "How We Work": ["fa-gears", "#475569"],
+  "Technology Stack": ["fa-layer-group", "#0891b2"],
+  "Partners": ["fa-handshake", "#0f766e"],
+  "Careers": ["fa-user-tie", "#db2777"],
+  "FAQs": ["fa-circle-question", "#d97706"],
+  "Site Map": ["fa-sitemap", "#334155"],
+};
+
+const LINK_LOGOS: Record<string, PlatformLogoKey> = {
+  "Shopify & Plus": "shopify",
+  "WooCommerce": "woocommerce",
+  "Amazon": "amazon",
+  "Walmart": "walmart",
+  "eBay": "ebay",
+  "Etsy": "etsy",
+  "TikTok Shop": "tiktok",
+};
+
+/* Real brand logos for platforms without a supplied asset: SVG path data
+   from the open-source simple-icons package (https://simpleicons.org,
+   CC0), embedded inline — no runtime dependency, no hotlinking. */
+const LINK_BRAND_SVG: Record<string, { hex: string; path: string; wide?: boolean }> = {
+  "BigCommerce": { hex: "#121118", path: "M12.645 13.663h3.027c.861 0 1.406-.474 1.406-1.235 0-.717-.545-1.234-1.406-1.234h-3.027c-.1 0-.187.086-.187.172v2.125c.015.1.086.172.187.172zm0 4.896h3.128c.961 0 1.535-.488 1.535-1.35 0-.746-.545-1.35-1.535-1.35h-3.128c-.1 0-.187.087-.187.173v2.34c.015.115.086.187.187.187zM23.72.053l-8.953 8.93h1.464c2.281 0 3.63 1.435 3.63 3 0 1.235-.832 2.14-1.722 2.541-.143.058-.143.259.014.316 1.033.402 1.765 1.48 1.765 2.742 0 1.78-1.19 3.202-3.5 3.202h-6.342c-.1 0-.187-.086-.187-.172V13.85L.062 23.64c-.13.13-.043.359.143.359h23.631a.16.16 0 0 0 .158-.158V.182c.043-.158-.158-.244-.273-.13z" },
+  "Wix": { wide: true, hex: "#0c6efc", path: "m0 7.354 2.113 9.292h.801a1.54 1.54 0 0 0 1.506-1.218l1.351-6.34a.171.171 0 0 1 .167-.137c.08 0 .15.058.167.137l1.352 6.34a1.54 1.54 0 0 0 1.506 1.218h.805l2.113-9.292h-.565c-.62 0-1.159.43-1.296 1.035l-1.26 5.545-1.106-5.176a1.76 1.76 0 0 0-2.19-1.324c-.639.176-1.113.716-1.251 1.365l-1.094 5.127-1.26-5.537A1.33 1.33 0 0 0 .563 7.354H0zm13.992 0a.951.951 0 0 0-.951.95v8.342h.635a.952.952 0 0 0 .951-.95V7.353h-.635zm1.778 0 3.158 4.66-3.14 4.632h1.325c.368 0 .712-.181.918-.486l1.756-2.59a.12.12 0 0 1 .197 0l1.754 2.59c.206.305.55.486.918.486h1.326l-3.14-4.632L24 7.354h-1.326c-.368 0-.712.181-.918.486l-1.772 2.617a.12.12 0 0 1-.197 0L18.014 7.84a1.108 1.108 0 0 0-.918-.486H15.77z" },
+  "Squarespace": { hex: "#000000", path: "M22.655 8.719c-1.802-1.801-4.726-1.801-6.564 0l-7.351 7.35c-.45.45-.45 1.2 0 1.65.45.449 1.2.449 1.65 0l7.351-7.351c.899-.899 2.362-.899 3.264 0 .9.9.9 2.364 0 3.264l-7.239 7.239c.9.899 2.362.899 3.263 0l5.589-5.589c1.836-1.838 1.836-4.763.037-6.563zm-2.475 2.437c-.451-.45-1.201-.45-1.65 0l-7.354 7.389c-.9.899-2.361.899-3.262 0-.45-.45-1.2-.45-1.65 0s-.45 1.2 0 1.649c1.801 1.801 4.726 1.801 6.564 0l7.351-7.35c.449-.487.449-1.239.001-1.688zm-2.439-7.35c-1.801-1.801-4.726-1.801-6.564 0l-7.351 7.351c-.45.449-.45 1.199 0 1.649s1.2.45 1.65 0l7.395-7.351c.9-.899 2.371-.899 3.27 0 .451.45 1.201.45 1.65 0 .421-.487.421-1.199-.029-1.649h-.021zm-2.475 2.437c-.45-.45-1.2-.45-1.65 0l-7.351 7.389c-.899.9-2.363.9-3.265 0-.9-.899-.9-2.363 0-3.264l7.239-7.239c-.9-.9-2.362-.9-3.263 0L1.35 8.719c-1.8 1.8-1.8 4.725 0 6.563 1.801 1.801 4.725 1.801 6.564 0l7.35-7.351c.451-.488.451-1.238 0-1.688h.002z" },
+  "AliExpress": { wide: true, hex: "#ff4747", path: "M5.166 9.096a.022.022 0 0 0-.022.021c0 .396-.32.717-.713.717a.021.021 0 0 0-.021.022c0 .012.01.021.021.021.394 0 .713.322.713.718 0 .012.01.021.022.021.011 0 .021-.01.021-.021A.717.717 0 0 1 5.9 9.88a.021.021 0 0 0 0-.043.716.716 0 0 1-.713-.718v-.002a.021.021 0 0 0-.006-.015.022.022 0 0 0-.015-.006zm-3.693.526L0 13.462h.48l.355-.922h1.782l.354.922h.481L1.98 9.622zm2.264.002v3.838h.491V9.624zm2.375 0v3.838h2.413v-.502H6.613v-1.19H8.19v-.477H6.613v-1.166h1.773v-.502zm-4.386.592l.698 1.82H1.028zm14.689.402a1.466 1.466 0 0 0-.966.366V10.7h-.491v2.763h.49c.002-.477 0-.955.002-1.433a.969.969 0 0 1 .965-.918zm4.18.007c-.053 0-.105.003-.158.01-.315.031-.606.175-.753.377a.689.689 0 0 0-.14.465c.007.2.066.357.233.496.184.147.42.2.657.259.311.067.426.095.546.186.08.07.133.127.136.27 0 .25-.221.372-.42.41a.89.89 0 0 1-.894-.344l-.371.288c.33.382.777.505 1.09.5.54-.01.891-.217 1.029-.534.066-.153.063-.309.063-.38a.677.677 0 0 0-.267-.545c-.228-.177-.583-.228-.636-.242-.437-.078-.658-.196-.697-.341-.043-.192.102-.35.297-.411a.76.76 0 0 1 .857.277l.367-.247a1.166 1.166 0 0 0-.939-.494zm2.387 0c-.052 0-.105.003-.157.01-.316.031-.607.175-.753.377a.689.689 0 0 0-.14.465c.006.2.065.357.233.496.183.147.42.2.657.259.31.067.426.095.545.186.081.07.134.127.136.27.001.25-.221.372-.42.41a.89.89 0 0 1-.894-.344l-.371.288c.33.382.777.505 1.09.5.541-.01.891-.217 1.03-.534.065-.153.062-.309.062-.38a.677.677 0 0 0-.267-.545c-.227-.177-.583-.228-.636-.242-.437-.078-.658-.196-.696-.341-.043-.192.101-.35.297-.411a.76.76 0 0 1 .857.277l.367-.247a1.167 1.167 0 0 0-.94-.494zm-9.84.002a1.461 1.461 0 0 0-1.42 1.117 1.305 1.305 0 0 0-.041.327v2.833h.491v-1.813c.17.18.487.42.96.454a1.447 1.447 0 0 0 1.208-.627 1.457 1.457 0 0 0-1.199-2.292zm4.804 0a1.448 1.448 0 0 0-1.288 2.08c.255.53.811.87 1.412.833a1.452 1.452 0 0 0 1.012-.51l-.363-.291a.968.968 0 0 1-1.106.273 1.01 1.01 0 0 1-.602-.69h2.239l.002-.427a1.295 1.295 0 0 0-1.306-1.268zm-9.2.08l1.062 1.377-1.062 1.378h.581l.779-1.01.778 1.01h.581l-1.062-1.378 1.062-1.378h-.581l-.778 1.01-.779-1.01zm-3.825.015v2.74h.49v-2.74zm8.233.37a.96.96 0 0 1 .95.993.963.963 0 0 1-.863.998.962.962 0 0 1-1.034-.739c-.074-.382 0-.746.307-1.019a.959.959 0 0 1 .64-.233zm4.79.015a.823.823 0 0 1 .819.755h-1.76a.964.964 0 0 1 .94-.755z" },
+  "Alibaba.com": { wide: true, hex: "#ff6a00", path: "M14.391 16.22c-.963.044-.865-.459-.302-1.234 1.32-1.768 3.82-4.236 3.906-5.982.151-2.283-2.143-3.026-4.501-3.004-1.645.022-3.344.492-4.501.906C5 8.315 2.489 10.576.909 13.076-.768 15.554-.216 17.923 3.322 18c2.716-.109 4.48-.862 6.32-1.802.01 0-5.086 1.453-6.958.383l-.008-.002c-.193-.11-.404-.264-.457-.683-.012-.885 1.46-1.802 2.283-2.097v-1.533a5.374 5.374 0 0 0 1.955.366 5.378 5.378 0 0 0 3.472-1.265c.037.13.056.278.044.447h.371c.048-.394-.172-.706-.172-.706-.333-.529-.915-.52-.915-.52s.315.137.529.466a4.953 4.953 0 0 1-4.665.932l1.21-1.2-.336-.874c2.435-.852 4.48-1.507 7.812-2.085l-.746-.624.389-.24c2.01.568 3.325.985 3.253 2.051a2.672 2.672 0 0 1-.202.611c-.584 1.158-2.326 3.09-3.029 3.898-.465.535-.92 1.06-1.245 1.562-.335.503-.54.971-.551 1.42.043 3.504 10.334-1.64 12.324-3.003-2.943 1.266-6.113 2.489-9.609 2.718Z" },
+  "Shopee": { hex: "#ee4d2d", path: "M15.9414 17.9633c.229-1.879-.981-3.077-4.1758-4.0969-1.548-.528-2.277-1.22-2.26-2.1719.065-1.056 1.048-1.825 2.352-1.85a5.2898 5.2898 0 0 1 2.8838.89c.116.072.197.06.263-.039.09-.145.315-.494.39-.62.051-.081.061-.187-.068-.281-.185-.1369-.704-.4149-.983-.5319a6.4697 6.4697 0 0 0-2.5118-.514c-1.909.008-3.4129 1.215-3.5389 2.826-.082 1.1629.494 2.1078 1.73 2.8278.262.152 1.6799.716 2.2438.892 1.774.552 2.695 1.5419 2.478 2.6969-.197 1.047-1.299 1.7239-2.818 1.7439-1.2039-.046-2.2878-.537-3.1278-1.19l-.141-.11c-.104-.08-.218-.075-.287.03-.05.077-.376.547-.458.67-.077.108-.035.168.045.234.35.293.817.613 1.134.775a6.7097 6.7097 0 0 0 2.8289.727 4.9048 4.9048 0 0 0 2.0759-.354c1.095-.465 1.8029-1.394 1.9449-2.554zM11.9986 1.4009c-2.068 0-3.7539 1.95-3.8329 4.3899h7.6657c-.08-2.44-1.765-4.3899-3.8328-4.3899zm7.8516 22.5981-.08.001-15.7843-.002c-1.074-.04-1.863-.91-1.971-1.991l-.01-.195L1.298 6.2858a.459.459 0 0 1 .45-.494h4.9748C6.8448 2.568 9.1607 0 11.9996 0c2.8388 0 5.1537 2.5689 5.2757 5.7898h4.9678a.459.459 0 0 1 .458.483l-.773 15.5883-.007.131c-.094 1.094-.979 1.9769-2.0709 2.0059z" },
+};
+
+/* Brands not in simple-icons: brand-styled wordmark chip (brand colours +
+   actual wordmark casing) instead of a single-letter monogram. */
+const LINK_WORDMARKS: Record<
+  string,
+  { text: string; bg: string; fg: string; size: string; ls?: string; italic?: boolean }
+> = {
+  "Adobe Commerce": { text: "Adobe", bg: "#fdeceb", fg: "#eb1000", size: "0.58rem" },
+  "1688.com": { text: "1688", bg: "#ff5000", fg: "#fff", size: "0.8rem", italic: true },
+  "Made-in-China": { text: "Made-in-China", bg: "#c8102e", fg: "#fff", size: "0.34rem", ls: "-0.02em" },
+  "DHgate": { text: "DHgate", bg: "#1b6ac9", fg: "#fff", size: "0.55rem" },
+  "noon": { text: "noon", bg: "#feee00", fg: "#111", size: "0.78rem", ls: "-0.03em" },
+  "Daraz": { text: "daraz", bg: "#f85606", fg: "#fff", size: "0.7rem", ls: "-0.02em" },
+  "Lazada": { text: "lazada", bg: "linear-gradient(120deg,#0f146d,#7b2ff7 60%,#f9376e)", fg: "#fff", size: "0.55rem", ls: "-0.02em" },
+  "Jumia": { text: "JUMIA", bg: "#f68b1e", fg: "#fff", size: "0.55rem", ls: "0.04em" },
+};
+
+/* Locations: countries get flag icons (below); regions keep recognisable
+   simplified map outlines (viewBox 0 0 48 36) with an orange pin. */
+const LOCATION_MAPS: Record<string, { d: string[]; pin: [number, number]; color: string }> = {
+  "Europe": { d: ["M7 25.5 L7.5 20.5 L12 19.5 L14 15.5 L10.5 14 L13.5 10.5 L18.5 12 L21.5 9.5 L23.5 4 L28.5 2.8 L30.5 7.5 L35 9.5 L40.5 12 L41.5 16.5 L36.5 19 L33.5 17 L32.5 21.5 L34 27 L31 27.5 L29 22 L25.5 20 L28 25.5 L29.5 30 L26.5 31 L22 24 L16.5 26 L13 24 L9.5 26.5 Z"], pin: [20, 17], color: "#0284c7" },
+  "MENA": { d: ["M3 14 L8 11 L16 10 L23 11 L27.5 9.5 L31 12.5 L36 14 L42 18.5 L43.5 23.5 L38 27.5 L31.5 25 L27 20.5 L21 22.5 L14 25.5 L6 25 L3.5 19.5 Z"], pin: [36, 19], color: "#b45309" },
+  "Asia Pacific": { d: ["M12 5 L21 3.5 L28 6.5 L30.5 11.5 L26.5 15.5 L24.5 21.5 L21 16.5 L15 17.5 L11 12 Z", "M35 6.5 L38.5 10 L37 14.5 L34.5 11 Z", "M30 26.5 L36 24.5 L41 26 L42.5 30.5 L37 33 L31.5 31 Z"], pin: [24, 13], color: "#0891b2" },
+  "Southeast Asia": { d: ["M12 5 L20 3.5 L26 6.5 L27 11.5 L23 15.5 L20 27 L17 17 L12 13.5 L9.5 8.5 Z", "M35.5 12 L38.5 16.5 L36.5 21.5 L34 16 Z", "M6 29.5 L13 28.5 L14 31.5 L7 32 Z", "M17 30.5 L25 29.5 L26 32.5 L18 33 Z", "M29 29.5 L38 28 L39.5 31 L30.5 32 Z"], pin: [19.5, 12.5], color: "#0d9668" },
+  "Latin America": { d: ["M5 7 L13.5 5.5 L17.5 9.5 L16.5 13 L20 15 L27.5 13.5 L35.5 16.5 L37.5 21.5 L32 25.5 L27 29.5 L23.5 35 L20.5 28 L17.5 21 L13.5 15.5 L8.5 12 Z"], pin: [25, 20], color: "#16a34a" },
+};
+
+/* Country flags: hand-coded simplified inline SVGs (viewBox 0 0 44 32),
+   correct colours/layout, recognisable at chip size. */
+function starPath(cx: number, cy: number, r: number): string {
+  const pts: string[] = [];
+  for (let i = 0; i < 10; i++) {
+    const rad = i % 2 === 0 ? r : r * 0.45;
+    const a = (Math.PI / 5) * i - Math.PI / 2;
+    pts.push(`${(cx + rad * Math.cos(a)).toFixed(2)},${(cy + rad * Math.sin(a)).toFixed(2)}`);
+  }
+  return `M${pts.join(" L")} Z`;
+}
+
+function UnionJack({ x = 0, y = 0, w = 44, h = 32 }: { x?: number; y?: number; w?: number; h?: number }) {
   return (
-    <div className="mega-grid">
+    <g transform={`translate(${x} ${y}) scale(${w / 44} ${h / 32})`}>
+      <rect width="44" height="32" fill="#012169" />
+      <path d="M0 0 L44 32 M44 0 L0 32" stroke="#fff" strokeWidth="6.4" />
+      <path d="M0 0 L44 32 M44 0 L0 32" stroke="#C8102E" strokeWidth="2.1" />
+      <path d="M22 0 V32 M0 16 H44" stroke="#fff" strokeWidth="10.6" />
+      <path d="M22 0 V32 M0 16 H44" stroke="#C8102E" strokeWidth="6.4" />
+    </g>
+  );
+}
+
+const FLAG_ICONS: Record<string, React.ReactNode> = {
+  "United States": (
+    <>
+      <rect width="44" height="32" fill="#fff" />
+      {[0, 2, 4, 6, 8, 10, 12].map((i) => (
+        <rect key={i} y={(i * 32) / 13} width="44" height={32 / 13} fill="#B22234" />
+      ))}
+      <rect width="19" height={32 * 7 / 13} fill="#3C3B6E" />
+      {[0, 1, 2, 3].map((r) =>
+        [0, 1, 2, 3, 4].map((c) => (
+          <path key={`${r}-${c}`} d={starPath(2.4 + c * 3.6, 2.6 + r * 4.1, 1.25)} fill="#fff" />
+        )),
+      )}
+    </>
+  ),
+  "United Kingdom": <UnionJack />,
+  "Canada": (
+    <>
+      <rect width="44" height="32" fill="#fff" />
+      <rect width="11" height="32" fill="#FF0000" />
+      <rect x="33" width="11" height="32" fill="#FF0000" />
+      <path
+        d="M22 4 L24 9 L27.5 6.5 L26.8 11 L30.5 10.5 L27.8 14.5 L30 17 L25.5 16.8 L26 21 L23.2 18.8 L23.2 26 L20.8 26 L20.8 18.8 L18 21 L18.5 16.8 L14 17 L16.2 14.5 L13.5 10.5 L17.2 11 L16.5 6.5 L20 9 Z"
+        fill="#FF0000"
+      />
+    </>
+  ),
+  "Australia": (
+    <>
+      <rect width="44" height="32" fill="#00247D" />
+      <UnionJack w={22} h={16} />
+      <path d={starPath(11, 24.5, 3.4)} fill="#fff" />
+      <path d={starPath(33, 6, 1.9)} fill="#fff" />
+      <path d={starPath(38.5, 11, 1.9)} fill="#fff" />
+      <path d={starPath(33, 17, 1.9)} fill="#fff" />
+      <path d={starPath(28, 12, 1.6)} fill="#fff" />
+      <path d={starPath(35.5, 23.5, 1.9)} fill="#fff" />
+    </>
+  ),
+  "India": (
+    <>
+      <rect width="44" height="10.67" fill="#FF9932" />
+      <rect y="10.67" width="44" height="10.66" fill="#fff" />
+      <rect y="21.33" width="44" height="10.67" fill="#138808" />
+      <circle cx="22" cy="16" r="4.4" fill="none" stroke="#000080" strokeWidth="1.1" />
+      {Array.from({ length: 12 }).map((_, i) => {
+        const a = (Math.PI / 6) * i;
+        return (
+          <line key={i} x1="22" y1="16" x2={22 + 4.2 * Math.cos(a)} y2={16 + 4.2 * Math.sin(a)} stroke="#000080" strokeWidth="0.7" />
+        );
+      })}
+      <circle cx="22" cy="16" r="1" fill="#000080" />
+    </>
+  ),
+  "Dubai & UAE": (
+    <>
+      <rect width="44" height="10.67" fill="#00732F" />
+      <rect y="10.67" width="44" height="10.66" fill="#fff" />
+      <rect y="21.33" width="44" height="10.67" fill="#000" />
+      <path d="M0 0 H13 L9 16 L13 32 H0 Z" fill="#FF0000" />
+    </>
+  ),
+  "London & UK": (
+    <>
+      <rect width="44" height="32" fill="#fff" />
+      <path d="M22 0 V32 M0 16 H44" stroke="#CE1124" strokeWidth="6.4" />
+      <circle cx="37" cy="25" r="6" fill="#f97316" stroke="#fff" strokeWidth="1.6" />
+      <path d="M37 28.6 C34.9 26.4 34.9 23.4 37 23.4 C39.1 23.4 39.1 26.4 37 28.6 Z" fill="#fff" />
+      <circle cx="37" cy="25.6" r="1.1" fill="#f97316" />
+    </>
+  ),
+};
+
+function FlagIcon({ label }: { label: string }) {
+  return (
+    <svg className="mega-flag-icon" viewBox="0 0 44 32" aria-hidden="true" preserveAspectRatio="none">
+      {FLAG_ICONS[label]}
+    </svg>
+  );
+}
+
+function LocationMapIcon({ label }: { label: string }) {
+  const m = LOCATION_MAPS[label];
+  return (
+    <svg className="mega-map-icon" viewBox="0 0 48 36" aria-hidden="true">
+      {m.d.map((d, i) => (
+        <path key={i} d={d} fill={m.color} fillOpacity="0.3" stroke={m.color} strokeWidth="1.7" strokeLinejoin="round" />
+      ))}
+      <g className="mega-map-pin">
+        <path
+          d={`M${m.pin[0]} ${m.pin[1] + 6} C${m.pin[0] - 4} ${m.pin[1] + 1.7} ${m.pin[0] - 4} ${m.pin[1] - 4.3} ${m.pin[0]} ${m.pin[1] - 4.3} C${m.pin[0] + 4} ${m.pin[1] - 4.3} ${m.pin[0] + 4} ${m.pin[1] + 1.7} ${m.pin[0]} ${m.pin[1] + 6} Z`}
+          fill="#f97316"
+          stroke="#fff"
+          strokeWidth="1"
+        />
+        <circle cx={m.pin[0]} cy={m.pin[1] - 0.6} r="1.8" fill="#fff" />
+      </g>
+    </svg>
+  );
+}
+
+function MegaLinkIcon({ label }: { label: string }) {
+  const logo = LINK_LOGOS[label];
+  if (logo) {
+    return (
+      <span className="mega-link-icon is-logo" aria-hidden="true">
+        <PlatformLogo brand={logo} size={18} />
+      </span>
+    );
+  }
+  const brand = LINK_BRAND_SVG[label];
+  if (brand) {
+    return (
+      <span className="mega-link-icon is-logo" aria-hidden="true">
+        <svg className={`mega-brand-svg${brand.wide ? " is-wide" : ""}`} viewBox="0 0 24 24" aria-hidden="true">
+          <path d={brand.path} fill={brand.hex} />
+        </svg>
+      </span>
+    );
+  }
+  const word = LINK_WORDMARKS[label];
+  if (word) {
+    return (
+      <span
+        className="mega-link-icon is-wordmark"
+        aria-hidden="true"
+        style={{ background: word.bg, color: word.fg } as React.CSSProperties}
+      >
+        <span
+          className="mega-wordmark"
+          style={{
+            fontSize: word.size,
+            letterSpacing: word.ls,
+            fontStyle: word.italic ? "italic" : undefined,
+          }}
+        >
+          {word.text}
+        </span>
+      </span>
+    );
+  }
+  if (FLAG_ICONS[label]) {
+    return (
+      <span className="mega-link-icon is-flag" aria-hidden="true">
+        <FlagIcon label={label} />
+      </span>
+    );
+  }
+  if (LOCATION_MAPS[label]) {
+    return (
+      <span
+        className="mega-link-icon is-map"
+        aria-hidden="true"
+        style={{ "--ic": LOCATION_MAPS[label].color } as React.CSSProperties}
+      >
+        <LocationMapIcon label={label} />
+      </span>
+    );
+  }
+  const [icon, color] = LINK_ICONS[label] ?? ["fa-arrow-right", "#0b5bf4"];
+  return (
+    <span
+      className="mega-link-icon"
+      aria-hidden="true"
+      style={{ "--ic": color } as React.CSSProperties}
+    >
+      <i className={`fa-solid ${icon}`} />
+    </span>
+  );
+}
+
+type LinkItem = { label: string; href: string; desc?: string };
+
+function MegaLinkList({ links }: { links: LinkItem[] }) {
+  return (
+    <div className="mega-list">
       {links.map((l) => (
         <Link key={l.href + l.label} href={l.href}>
-          <span className="mega-link-label">{l.label}</span>
-          {l.desc ? <span className="mega-link-desc">{l.desc}</span> : null}
+          <MegaLinkIcon label={l.label} />
+          <span className="mega-link-text">
+            <span className="mega-link-label">{l.label}</span>
+            {l.desc ? <span className="mega-link-desc">{l.desc}</span> : null}
+          </span>
         </Link>
       ))}
     </div>
   );
 }
 
-function MegaGroups({ groups }: { groups: NavGroup[] }) {
+/* One of the 3 link columns; may hold several titled groups.
+   Columns are filled sequentially so DOM/href order is unchanged. */
+function MegaCol({ groups }: { groups: { title?: string; links: LinkItem[] }[] }) {
   return (
-    <>
-      {groups.map((g) => (
-        <div key={g.title}>
-          <p className="mega-col-title">{g.title}</p>
-          <MegaLinks links={g.links} />
+    <div className="mega-col">
+      {groups.map((g, i) => (
+        <div key={(g.title ?? "") + i} className="mega-group">
+          {g.title ? <p className="mega-col-title">{g.title}</p> : null}
+          <MegaLinkList links={g.links} />
         </div>
       ))}
-    </>
+    </div>
   );
+}
+
+function chunk<T>(arr: T[], sizes: number[]): T[][] {
+  const out: T[][] = [];
+  let at = 0;
+  for (const n of sizes) {
+    out.push(arr.slice(at, at + n));
+    at += n;
+  }
+  return out;
 }
 
 function MegaFooter({ foot }: { foot: MegaFoot }) {
   return (
-    <div className="mega-foot">
+    <>
       <p className="mega-foot-title">{foot.title}</p>
-      {foot.text ? <p>{foot.text}</p> : null}
+      {foot.text ? <p className="mega-foot-text">{foot.text}</p> : null}
       <ul>
         {foot.bullets.map((b) => (
           <li key={b}>{b}</li>
@@ -57,15 +380,23 @@ function MegaFooter({ foot }: { foot: MegaFoot }) {
       <Link href={foot.cta.href} className="mega-cta">
         {foot.cta.label}
       </Link>
-    </div>
+    </>
   );
 }
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
-    <header className="site-header">
+    <header className={`site-header${scrolled ? " scrolled" : ""}`}>
       <div className="container header-bar">
         <div className="header-brand">
           <Link href="/" className="header-logo" aria-label="Dazzle Commerce — home">
@@ -81,17 +412,29 @@ export default function Header() {
             <Link className="nav-link" href="/services/">
               Services <span className="caret">▾</span>
             </Link>
-            <div className="mega mega-wide">
-              <p className="mega-col-title">What we do</p>
-              <MegaLinks links={servicesLinks} />
-              <p className="mega-col-title">See how we work</p>
-              <div className="mega-card">
-                <p className="mega-card-title">Free growth audit</p>
-                <p>
-                  We audit your store, ad accounts and marketplace health, then rank every
-                  opportunity by revenue impact. Yours to keep.
-                </p>
-                <Link href="/contact/">Book a free call</Link>
+            <div className="mega mega-services">
+              <div className="mega-shell">
+                <div className="mega-cols">
+                  <p className="mega-head">What we do</p>
+                  {chunk(servicesLinks, [5, 4, 4]).map((links, i) => (
+                    <MegaCol key={i} groups={[{ links }]} />
+                  ))}
+                </div>
+                <ServicesMotion
+                  foot={
+                    <>
+                      <p className="mega-col-title mm-foot-eyebrow">See how we work</p>
+                      <p className="mega-foot-title">Free growth audit</p>
+                      <p className="mega-foot-text">
+                        We audit your store, ad accounts and marketplace health, then rank every
+                        opportunity by revenue impact. Yours to keep.
+                      </p>
+                      <Link href="/contact/" className="mega-cta">
+                        Book a free call
+                      </Link>
+                    </>
+                  }
+                />
               </div>
             </div>
           </div>
@@ -100,10 +443,16 @@ export default function Header() {
             <Link className="nav-link" href="/platforms/">
               Platforms <span className="caret">▾</span>
             </Link>
-            <div className="mega mega-wide">
-              <p className="mega-col-title">Where we work</p>
-              <MegaGroups groups={platformsGroups} />
-              <MegaFooter foot={platformsFoot} />
+            <div className="mega mega-platforms">
+              <div className="mega-shell">
+                <div className="mega-cols">
+                  <p className="mega-head">Where we work</p>
+                  <MegaCol groups={[platformsGroups[0]]} />
+                  <MegaCol groups={[platformsGroups[1], platformsGroups[2]]} />
+                  <MegaCol groups={[platformsGroups[3], platformsGroups[4]]} />
+                </div>
+                <PlatformsMotion foot={<MegaFooter foot={platformsFoot} />} />
+              </div>
             </div>
           </div>
 
@@ -111,10 +460,16 @@ export default function Header() {
             <Link className="nav-link" href="/industries/">
               Industries <span className="caret">▾</span>
             </Link>
-            <div className="mega">
-              <p className="mega-col-title">Categories we know properly</p>
-              <MegaLinks links={industriesLinks} />
-              <MegaFooter foot={industriesFoot} />
+            <div className="mega mega-industries">
+              <div className="mega-shell">
+                <div className="mega-cols">
+                  <p className="mega-head">Categories we know properly</p>
+                  {chunk(industriesLinks, [4, 3, 3]).map((links, i) => (
+                    <MegaCol key={i} groups={[{ links }]} />
+                  ))}
+                </div>
+                <IndustriesMotion foot={<MegaFooter foot={industriesFoot} />} />
+              </div>
             </div>
           </div>
 
@@ -122,10 +477,16 @@ export default function Header() {
             <Link className="nav-link" href="/locations-we-serve/">
               Locations <span className="caret">▾</span>
             </Link>
-            <div className="mega">
-              <p className="mega-col-title">Markets we serve</p>
-              <MegaLinks links={locationsLinks} />
-              <MegaFooter foot={locationsFoot} />
+            <div className="mega mega-locations">
+              <div className="mega-shell">
+                <div className="mega-cols">
+                  <p className="mega-head">Markets we serve</p>
+                  {chunk(locationsLinks, [4, 4, 4]).map((links, i) => (
+                    <MegaCol key={i} groups={[{ links }]} />
+                  ))}
+                </div>
+                <LocationsMotion foot={<MegaFooter foot={locationsFoot} />} />
+              </div>
             </div>
           </div>
 
@@ -133,19 +494,16 @@ export default function Header() {
             <Link className="nav-link" href="/resources/">
               Resources <span className="caret">▾</span>
             </Link>
-            <div className="mega mega-wide">
-              <p className="mega-col-title">The library</p>
-              {resourcesGroups.map((g) => (
-                <div key={g.title}>
-                  <p className="mega-col-title">{g.title}</p>
-                  {g.links.map((l) => (
-                    <Link key={l.href + l.label} href={l.href}>
-                      {l.label}
-                    </Link>
-                  ))}
+            <div className="mega mega-resources">
+              <div className="mega-shell">
+                <div className="mega-cols">
+                  <p className="mega-head">The library</p>
+                  <MegaCol groups={[resourcesGroups[0], resourcesGroups[1]]} />
+                  <MegaCol groups={[resourcesGroups[2], resourcesGroups[3]]} />
+                  <MegaCol groups={[resourcesGroups[4]]} />
                 </div>
-              ))}
-              <MegaFooter foot={resourcesFoot} />
+                <ResourcesMotion foot={<MegaFooter foot={resourcesFoot} />} />
+              </div>
             </div>
           </div>
 
@@ -169,13 +527,15 @@ export default function Header() {
           className="menu-toggle"
           type="button"
           aria-expanded={mobileOpen}
+          aria-controls="mobile-nav"
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
           onClick={() => setMobileOpen((v) => !v)}
         >
           {mobileOpen ? "Close ✕" : "Menu ☰"}
         </button>
       </div>
 
-      <nav className={`mobile-nav${mobileOpen ? " open" : ""}`} aria-label="Mobile navigation">
+      <nav id="mobile-nav" className={`mobile-nav${mobileOpen ? " open" : ""}`} aria-label="Mobile navigation">
         <p className="mobile-group">Services</p>
         {servicesLinks.map((l) => (
           <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)}>

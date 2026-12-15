@@ -587,3 +587,6 @@ Supplied logo converted PNG→WebP, header + footer (white-text footer variant),
 
 ### 2026-12-15 — Footer decoration
 Decorated footer + adjusted menus pushed per Alif. Header & megamenu decoration next.
+
+### 2026-12-15 — Header/megamenu decoration
+4-col megamenus with motion panels + per-link icons (flags countries, maps regions, real platform logos 13/21) pushed per Alif.

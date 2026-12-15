@@ -487,3 +487,6 @@ Alif supplied logo/icon PNGs; converted to WebP before use (logo.webp header, lo
 
 ### 2026-12-15 — Footer decorated + menus adjusted (Alif approved push)
 Premium navy footer: gradient/glows/dot texture, accent top line, logo 186px + tagline "Scale. Optimize. Succeed." 14px letterspaced under logo, glass socials, accent-bar headings, hover-slide links, contact icon chips, glass newsletter card, back-to-top. Menus: Company 3-col, unified link system, row-2 columns aligned top/bottom, dead space tightened. 100 links preserved, newsletter wiring untouched, overflow 0 @1440/390.
+
+### 2026-12-15 — Header & megamenus decorated (Alif approved push)
+Sticky glass header, gradient top line, logo+tagline lockup, pill nav hovers. Every dropdown 4 columns: 3 link columns + animated motion-graphics panel (Services growth chart, Platforms orbiting real logos, Industries category cards, Locations dotted map pins, Resources gauge/checklist). Per-link coloured dynamic icons; Platforms real logos 13/21 + brand wordmark chips 8; Industries object icons; Locations flags for countries + map outlines for regions. 175 header hrefs preserved, overflow 0, reduced-motion respected, 1024 header overflow fixed.
