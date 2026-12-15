@@ -499,3 +499,6 @@ Header logo 48px, tagline 10px (83% of logo width); footer logo 214px, tagline 1
 
 ### 2026-12-15 — Logo chips + menu collapse
 1688 background transparent, Made-in-China stacked lockup (upload dce550da). Megamenu/mobile collapse on link click, route change, Escape.
+
+### 2026-12-15 — Wide platform logos enlarged
+Made-in-China/1688/DHgate/AliExpress wide 64px tiles, hover contained (images bf101bba).

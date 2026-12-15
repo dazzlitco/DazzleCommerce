@@ -104,6 +104,10 @@ const LINK_LOGO_IMAGES: Record<string, string> = {
   "Daraz": "/images/platform-daraz.webp",
 };
 
+/* Wide wordmark logos that render illegibly small in the standard 44px
+   tile: these get a 64px tile with the logo filling its width. */
+const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com"]);
+
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,
    CC0), embedded inline — no runtime dependency, no hotlinking. */
@@ -313,7 +317,10 @@ function MegaLinkIcon({ label }: { label: string }) {
   const logoImg = LINK_LOGO_IMAGES[label];
   if (logoImg) {
     return (
-      <span className="mega-link-icon is-logo" aria-hidden="true">
+      <span
+        className={`mega-link-icon is-logo${WIDE_LOGO_LABELS.has(label) ? " is-wide-logo" : ""}`}
+        aria-hidden="true"
+      >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={logoImg} alt="" className="mega-logo-img" />
       </span>
@@ -321,9 +328,18 @@ function MegaLinkIcon({ label }: { label: string }) {
   }
   const brand = LINK_BRAND_SVG[label];
   if (brand) {
+    const wideLogo = WIDE_LOGO_LABELS.has(label);
+    const cropped = label === "AliExpress";
     return (
-      <span className="mega-link-icon is-logo" aria-hidden="true">
-        <svg className={`mega-brand-svg${brand.wide ? " is-wide" : ""}`} viewBox="0 0 24 24" aria-hidden="true">
+      <span
+        className={`mega-link-icon is-logo${wideLogo ? " is-wide-logo" : ""}`}
+        aria-hidden="true"
+      >
+        <svg
+          className={`mega-brand-svg${brand.wide ? " is-wide" : ""}${cropped ? " is-cropped" : ""}`}
+          viewBox={cropped ? "0 8.9 24 5.4" : "0 0 24 24"}
+          aria-hidden="true"
+        >
           <path d={brand.path} fill={brand.hex} />
         </svg>
       </span>
