@@ -232,11 +232,25 @@ const LINK_LOGO_IMAGES: Record<string, string> = {
   "Volusion": "/images/platform-volusion.webp",
   "Big Cartel": "/images/platform-big-cartel.webp",
   "Gumroad": "/images/platform-gumroad.webp",
+  "Wildberries": "/images/platform-wildberries.webp",
+  "Ozon": "/images/platform-ozon.webp",
+  "Yandex Market": "/images/platform-yandex-market.webp",
+  "MegaMarket": "/images/platform-megamarket.webp",
+  "Lamoda": "/images/platform-lamoda.webp",
+  "Avito": "/images/platform-avito.webp",
+  "VK Market": "/images/platform-vk-market.webp",
+  "M.Video": "/images/platform-mvideo.webp",
+  "Citilink": "/images/platform-citilink.webp",
+  "DNS Shop": "/images/platform-dns-shop.webp",
+  "Rozetka": "/images/platform-rozetka.webp",
+  "Prom.ua": "/images/platform-prom-ua.webp",
+  "Uzum Market": "/images/platform-uzum-market.webp",
+  "Satu.kz": "/images/platform-satu-kz.webp",
 };
 
 /* Wide wordmark logos that render illegibly small in the standard 44px
    tile: these get a 64px tile with the logo filling its width. */
-const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid", "YouTube Shopping", "Faire", "Ankorstore", "IndiaMART", "Chewy", "Mercari", "Depop", "Gmarket", "VTEX", "Poshmark", "StockX", "Houzz", "Instacart", "Blinkit", "Global Sources", "Europages", "Shopware", "commercetools", "Lightspeed", "Carousell", "Whatnot", "GOAT", "Zepto", "BigBasket", "Nykaa", "Ajio", "Trade Me", "ManoMano", "MediaMarkt", "Fnac", "Talabat", "Konga", "DoorDash", "Grailed", "iHerb", "Blibli", "11Street", "Yahoo Shopping Japan", "TradeIndia", "Leroy Merlin", "Decathlon Marketplace", "Taobao", "Americanas", "Linio", "Dafiti", "n11", "El Corte Inglés", "Worten", "Swiggy Instamart", "Mudah", "Sharaf DG", "Ounass", "Xiaohongshu (RED)", "Kuaishou", "EC21", "Kilimall", "Zando", "Next", "Hornbach", "Castorama", "Medusa", "Saleor", "Vendure", "SAP Commerce", "Duda", "Shift4Shop", "Volusion", "Big Cartel"]);
+const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid", "YouTube Shopping", "Faire", "Ankorstore", "IndiaMART", "Chewy", "Mercari", "Depop", "Gmarket", "VTEX", "Poshmark", "StockX", "Houzz", "Instacart", "Blinkit", "Global Sources", "Europages", "Shopware", "commercetools", "Lightspeed", "Carousell", "Whatnot", "GOAT", "Zepto", "BigBasket", "Nykaa", "Ajio", "Trade Me", "ManoMano", "MediaMarkt", "Fnac", "Talabat", "Konga", "DoorDash", "Grailed", "iHerb", "Blibli", "11Street", "Yahoo Shopping Japan", "TradeIndia", "Leroy Merlin", "Decathlon Marketplace", "Taobao", "Americanas", "Linio", "Dafiti", "n11", "El Corte Inglés", "Worten", "Swiggy Instamart", "Mudah", "Sharaf DG", "Ounass", "Xiaohongshu (RED)", "Kuaishou", "EC21", "Kilimall", "Zando", "Next", "Hornbach", "Castorama", "Medusa", "Saleor", "Vendure", "SAP Commerce", "Duda", "Shift4Shop", "Volusion", "Big Cartel", "Wildberries", "Ozon", "Yandex Market", "MegaMarket", "Lamoda", "Avito", "M.Video", "Citilink", "Rozetka", "Prom.ua", "Uzum Market", "Satu.kz"]);
 
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,
@@ -687,7 +701,7 @@ export default function Header() {
               Platforms <span className="caret">▾</span>
             </Link>
             <div className="mega mega-platforms">
-              {/* Phase 9: 151 platforms — 4 compact link columns + motion
+              {/* Russia/CIS: 165 platforms — 4 compact link columns + motion
                   panel (inline, globals.css untouched) so columns fit. */}
               <style>{`
                 .mega-platforms { width: min(1420px, calc(100vw - 24px)); }
@@ -697,7 +711,7 @@ export default function Header() {
                 .mega-platforms .mega-group + .mega-group { margin-top: 5px; }
                 .mega-platforms .mega-col-title { margin-bottom: 2px; font-size: 0.64rem; }
                 .mega-platforms .mega-list { gap: 0; }
-                .mega-platforms .mega-cols a { padding: 0 14px 0 4px; font-size: 0.72rem; line-height: 1.05; gap: 6px; white-space: nowrap; }
+                .mega-platforms .mega-cols a { padding: 0 14px 0 4px; font-size: 0.70rem; line-height: 1.0; gap: 6px; white-space: nowrap; }
                 .mega-platforms .mega-link-icon { width: 40px; height: 15px; }
                 .mega-platforms .mega-link-icon.is-wide-logo { width: 56px; }
                 .mega-platforms .mega-link-icon img.mega-logo-img { max-width: 36px; max-height: 15px; }
@@ -706,13 +720,13 @@ export default function Header() {
               <div className="mega-shell">
                 <div className="mega-cols">
                   <p className="mega-head">Where we work</p>
-                  {/* Phase 9 rebalance (151): Storefronts+Social 38,
-                      Global+LatAm/MENA/Africa 37, Europe 34,
-                      Asia-Pacific+B2B 42. */}
-                  <MegaCol groups={[platformsGroups[0], platformsGroups[2]]} />
-                  <MegaCol groups={[platformsGroups[1], platformsGroups[6]]} />
-                  <MegaCol groups={[platformsGroups[3]]} />
-                  <MegaCol groups={[platformsGroups[5], platformsGroups[4]]} />
+                  {/* Rebalance (165): Storefronts+B2B 41,
+                      Global+LatAm/MENA/Africa 37, Europe+Social 42,
+                      Asia-Pacific+Russia/CIS 45. */}
+                  <MegaCol groups={[platformsGroups[0], platformsGroups[4]]} />
+                  <MegaCol groups={[platformsGroups[1], platformsGroups[7]]} />
+                  <MegaCol groups={[platformsGroups[3], platformsGroups[2]]} />
+                  <MegaCol groups={[platformsGroups[5], platformsGroups[6]]} />
                 </div>
                 <PlatformsMotion foot={<MegaFooter foot={platformsFoot} />} />
               </div>

@@ -169,6 +169,20 @@ export const platformsLinks: NavLink[] = [
   { label: "Volusion", href: "/volusion-agency/" },
   { label: "Big Cartel", href: "/big-cartel-agency/" },
   { label: "Gumroad", href: "/gumroad-agency/" },
+  { label: "Wildberries", href: "/wildberries-seller-management/" },
+  { label: "Ozon", href: "/ozon-seller-management/" },
+  { label: "Yandex Market", href: "/yandex-market-seller-management/" },
+  { label: "MegaMarket", href: "/megamarket-seller-management/" },
+  { label: "Lamoda", href: "/lamoda-seller-management/" },
+  { label: "Avito", href: "/avito-seller-management/" },
+  { label: "VK Market", href: "/vk-market-seller-management/" },
+  { label: "M.Video", href: "/mvideo-seller-management/" },
+  { label: "Citilink", href: "/citilink-seller-management/" },
+  { label: "DNS Shop", href: "/dns-shop-seller-management/" },
+  { label: "Rozetka", href: "/rozetka-seller-management/" },
+  { label: "Prom.ua", href: "/prom-ua-seller-management/" },
+  { label: "Uzum Market", href: "/uzum-market-seller-management/" },
+  { label: "Satu.kz", href: "/satu-kz-seller-management/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -365,6 +379,25 @@ export const platformsGroups: NavGroup[] = [
     ],
   },
   {
+    title: "Russia & CIS",
+    links: [
+      { label: "Wildberries", href: "/wildberries-seller-management/" },
+      { label: "Ozon", href: "/ozon-seller-management/" },
+      { label: "Yandex Market", href: "/yandex-market-seller-management/" },
+      { label: "MegaMarket", href: "/megamarket-seller-management/" },
+      { label: "Lamoda", href: "/lamoda-seller-management/" },
+      { label: "Avito", href: "/avito-seller-management/" },
+      { label: "VK Market", href: "/vk-market-seller-management/" },
+      { label: "M.Video", href: "/mvideo-seller-management/" },
+      { label: "Citilink", href: "/citilink-seller-management/" },
+      { label: "DNS Shop", href: "/dns-shop-seller-management/" },
+      { label: "Rozetka", href: "/rozetka-seller-management/" },
+      { label: "Prom.ua", href: "/prom-ua-seller-management/" },
+      { label: "Uzum Market", href: "/uzum-market-seller-management/" },
+      { label: "Satu.kz", href: "/satu-kz-seller-management/" },
+    ],
+  },
+  {
     title: "LatAm, MENA & Africa",
     links: [
       { label: "Mercado Libre", href: "/mercado-libre-seller-management/" },
@@ -401,7 +434,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 151 platforms", href: "/platforms/" },
+  cta: { label: "See all 165 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {

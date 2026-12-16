@@ -642,6 +642,48 @@ export default function Footer() {
                 <Link prefetch={false} href="/gumroad-agency/">Gumroad</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/wildberries-seller-management/">Wildberries</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/ozon-seller-management/">Ozon</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/yandex-market-seller-management/">Yandex Market</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/megamarket-seller-management/">MegaMarket</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/lamoda-seller-management/">Lamoda</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/avito-seller-management/">Avito</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/vk-market-seller-management/">VK Market</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/mvideo-seller-management/">M.Video</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/citilink-seller-management/">Citilink</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/dns-shop-seller-management/">DNS Shop</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/rozetka-seller-management/">Rozetka</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/prom-ua-seller-management/">Prom.ua</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/uzum-market-seller-management/">Uzum Market</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/satu-kz-seller-management/">Satu.kz</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

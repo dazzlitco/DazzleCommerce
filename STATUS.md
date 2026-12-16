@@ -535,3 +535,6 @@ DoorDash, Grailed, iHerb, Blibli, 11Street, Yahoo Shopping Japan, TradeIndia, Co
 
 ### 2026-12-16 — Platform expansion Phase 9 (112→151, all remaining, no exclusions)
 26 marketplaces + 13 storefronts. Sitemap 307.
+
+### 2026-12-16 — Russia/CIS platforms (151→165)
+Wildberries, Ozon, Yandex Market, MegaMarket, Lamoda, Avito, VK Market, M.Video, Citilink, DNS Shop, Rozetka, Prom.ua, Uzum Market, Satu.kz. Sitemap 321.
