@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 88 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 100 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 88 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 100 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 88 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 100 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all eighty-eight platforms for one client?",
+    q: "Do you work on all one hundred platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,9 +77,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "88", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "100", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "17", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "62", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "74", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "9", label: "B2B marketplaces" },
 ];
 
@@ -657,6 +657,90 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Snapchat Shops and product catalogs — AR try-on, dynamic ads and Gen-Z discovery commerce, availability by country.",
     explore: "Snapchat Shopping services →",
   },
+  {
+    icon: "fa-solid fa-video",
+    name: "Whatnot",
+    href: "/whatnot-seller-management/",
+    body: "US live-shopping marketplace — seller approval, live show formats, auction pricing and fulfilment for collectibles and fashion.",
+    explore: "Whatnot services →",
+  },
+  {
+    icon: "fa-solid fa-shoe-prints",
+    name: "GOAT",
+    href: "/goat-seller-management/",
+    body: "Sneaker and luxury resale — authenticated consignment, pricing against verified demand and payout after verification.",
+    explore: "GOAT services →",
+  },
+  {
+    icon: "fa-solid fa-bolt",
+    name: "Zepto",
+    href: "/zepto-seller-management/",
+    body: "India quick commerce — dark-store ranging, availability, pricing and ads for 10-minute grocery delivery.",
+    explore: "Zepto services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "BigBasket",
+    href: "/bigbasket-seller-management/",
+    body: "India online grocery — assortment, city availability, private-label competition and retail-media growth.",
+    explore: "BigBasket services →",
+  },
+  {
+    icon: "fa-solid fa-wand-magic-sparkles",
+    name: "Nykaa",
+    href: "/nykaa-seller-management/",
+    body: "India beauty marketplace — curated onboarding, shade and ingredient content, sampling and negotiated-margin growth.",
+    explore: "Nykaa services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Ajio",
+    href: "/ajio-seller-management/",
+    body: "Reliance fashion platform — seller onboarding, size-run depth, sale-event planning and returns management.",
+    explore: "Ajio services →",
+  },
+  {
+    icon: "fa-solid fa-gavel",
+    name: "Trade Me",
+    href: "/trade-me-seller-management/",
+    body: "New Zealand's marketplace — auction and Buy Now strategy, success-fee economics, Motors and Property verticals.",
+    explore: "Trade Me services →",
+  },
+  {
+    icon: "fa-solid fa-screwdriver-wrench",
+    name: "ManoMano",
+    href: "/manomano-seller-management/",
+    body: "EU DIY, home and garden marketplace — local-language content, compatibility data and bulky-delivery operations.",
+    explore: "ManoMano services →",
+  },
+  {
+    icon: "fa-solid fa-tv",
+    name: "MediaMarkt",
+    href: "/mediamarkt-seller-management/",
+    body: "EU electronics marketplace — country eligibility, spec-complete local listings and VAT-ready operations.",
+    explore: "MediaMarkt services →",
+  },
+  {
+    icon: "fa-solid fa-book-open",
+    name: "Fnac",
+    href: "/fnac-seller-management/",
+    body: "France retail marketplace — native French content and service, soldes and rentrée calendar planning.",
+    explore: "Fnac services →",
+  },
+  {
+    icon: "fa-solid fa-motorcycle",
+    name: "Talabat",
+    href: "/talabat-seller-management/",
+    body: "MENA food and grocery delivery — partner onboarding, menu and catalog quality, prep-time and radius economics.",
+    explore: "Talabat services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Konga",
+    href: "/konga-seller-management/",
+    body: "Nigeria marketplace — naira pricing, regional delivery performance, failed-delivery costs and Yakata sale planning.",
+    explore: "Konga services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -926,8 +1010,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Eighty-eight platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — seventeen store platforms, sixty-two consumer marketplaces and nine
+                One hundred platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — seventeen store platforms, seventy-four consumer marketplaces and nine
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
