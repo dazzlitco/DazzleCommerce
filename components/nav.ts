@@ -39,6 +39,18 @@ export const platformsLinks: NavLink[] = [
   { label: "Shopee", href: "/shopee-seller-management/" },
   { label: "Lazada", href: "/lazada-seller-management/" },
   { label: "Jumia", href: "/jumia-seller-management/" },
+  { label: "Mercado Libre", href: "/mercado-libre-seller-management/" },
+  { label: "Temu", href: "/temu-seller-management/" },
+  { label: "Allegro", href: "/allegro-seller-management/" },
+  { label: "bol.com", href: "/bol-com-seller-management/" },
+  { label: "Zalando", href: "/zalando-seller-management/" },
+  { label: "OTTO", href: "/otto-seller-management/" },
+  { label: "Kaufland", href: "/kaufland-seller-management/" },
+  { label: "Trendyol", href: "/trendyol-seller-management/" },
+  { label: "Rakuten", href: "/rakuten-seller-management/" },
+  { label: "Coupang", href: "/coupang-seller-management/" },
+  { label: "Flipkart", href: "/flipkart-seller-management/" },
+  { label: "Tmall Global", href: "/tmall-global-seller-management/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -82,19 +94,26 @@ export const platformsGroups: NavGroup[] = [
     ],
   },
   {
-    title: "Marketplaces",
+    title: "Europe",
+    links: [
+      { label: "Allegro", href: "/allegro-seller-management/" },
+      { label: "bol.com", href: "/bol-com-seller-management/" },
+      { label: "Zalando", href: "/zalando-seller-management/" },
+      { label: "OTTO", href: "/otto-seller-management/" },
+      { label: "Kaufland", href: "/kaufland-seller-management/" },
+      { label: "Trendyol", href: "/trendyol-seller-management/" },
+    ],
+  },
+  {
+    title: "Global Marketplaces",
     links: [
       { label: "Amazon", href: "/amazon-agency/" },
       { label: "Walmart", href: "/walmart-marketplace-management/" },
       { label: "eBay", href: "/ebay-store-management/" },
       { label: "Etsy", href: "/etsy-shop-management/" },
-    ],
-  },
-  {
-    title: "Social & Emerging",
-    links: [
       { label: "TikTok Shop", href: "/tiktok-shop-agency/" },
       { label: "AliExpress", href: "/aliexpress-seller-management/" },
+      { label: "Temu", href: "/temu-seller-management/" },
     ],
   },
   {
@@ -107,12 +126,22 @@ export const platformsGroups: NavGroup[] = [
     ],
   },
   {
-    title: "Regional MPs",
+    title: "Asia-Pacific",
     links: [
-      { label: "noon", href: "/noon-seller-management/" },
-      { label: "Daraz", href: "/daraz-seller-management/" },
       { label: "Shopee", href: "/shopee-seller-management/" },
       { label: "Lazada", href: "/lazada-seller-management/" },
+      { label: "Daraz", href: "/daraz-seller-management/" },
+      { label: "Rakuten", href: "/rakuten-seller-management/" },
+      { label: "Coupang", href: "/coupang-seller-management/" },
+      { label: "Flipkart", href: "/flipkart-seller-management/" },
+      { label: "Tmall Global", href: "/tmall-global-seller-management/" },
+    ],
+  },
+  {
+    title: "LatAm, MENA & Africa",
+    links: [
+      { label: "Mercado Libre", href: "/mercado-libre-seller-management/" },
+      { label: "noon", href: "/noon-seller-management/" },
       { label: "Jumia", href: "/jumia-seller-management/" },
     ],
   },
@@ -131,7 +160,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 21 platforms", href: "/platforms/" },
+  cta: { label: "See all 33 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {

@@ -508,3 +508,6 @@ Responsive 220/220 zero overflow (was careers 369px phone overflow etc.); duplic
 
 ### 2026-12-15 — Amazon page placeholders fixed
 Creative/case tiles real images, B/u headings → Business goal/How we help.
+
+### 2026-12-15 — Platform expansion Phase 1 (21→33)
+12 new pages: Mercado Libre, Temu, Allegro, bol.com, Zalando, OTTO, Kaufland, Trendyol, Rakuten, Coupang, Flipkart, Tmall Global. Same design/flow, real logos, megamenu regrouped, counts 33, sitemap 189.

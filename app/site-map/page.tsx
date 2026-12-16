@@ -76,7 +76,7 @@ const groups: SitemapGroup[] = [
       { title: "Product Photography", href: "/ecommerce-product-photography/", desc: "Catalogue, lifestyle, 360 and fit imagery, shot to channel specs" },
       { title: "eCommerce App Development", href: "/ecommerce-app-development/", desc: "Shopping apps, progressive web apps and private platform apps" },
       { title: "eCommerce Web Design", href: "/ecommerce-web-design/", desc: "UX research, templates, design systems and accessibility" },
-      { title: "Platforms We Support", href: "/platforms/", desc: "All 21 store platforms and marketplaces, each with its own page" },
+      { title: "Platforms We Support", href: "/platforms/", desc: "All 33 store platforms and marketplaces, each with its own page" },
     ],
   },
   {

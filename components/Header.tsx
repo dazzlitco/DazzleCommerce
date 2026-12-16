@@ -102,11 +102,23 @@ const LINK_LOGO_IMAGES: Record<string, string> = {
   "Made-in-China": "/images/platform-made-in-china.webp",
   "DHgate": "/images/platform-dhgate.webp",
   "Daraz": "/images/platform-daraz.webp",
+  "Mercado Libre": "/images/platform-mercadolibre.webp",
+  "Temu": "/images/platform-temu.webp",
+  "Allegro": "/images/platform-allegro.webp",
+  "bol.com": "/images/platform-bol.webp",
+  "Zalando": "/images/platform-zalando.webp",
+  "OTTO": "/images/platform-otto.webp",
+  "Kaufland": "/images/platform-kaufland.webp",
+  "Trendyol": "/images/platform-trendyol.webp",
+  "Rakuten": "/images/platform-rakuten.webp",
+  "Coupang": "/images/platform-coupang.webp",
+  "Flipkart": "/images/platform-flipkart.webp",
+  "Tmall Global": "/images/platform-tmall-global.webp",
 };
 
 /* Wide wordmark logos that render illegibly small in the standard 44px
    tile: these get a 64px tile with the logo filling its width. */
-const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com"]);
+const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global"]);
 
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,
@@ -560,9 +572,9 @@ export default function Header() {
               <div className="mega-shell">
                 <div className="mega-cols">
                   <p className="mega-head">Where we work</p>
-                  <MegaCol groups={[platformsGroups[0]]} />
-                  <MegaCol groups={[platformsGroups[1], platformsGroups[2]]} />
-                  <MegaCol groups={[platformsGroups[3], platformsGroups[4]]} />
+                  <MegaCol groups={[platformsGroups[0], platformsGroups[1]]} />
+                  <MegaCol groups={[platformsGroups[2], platformsGroups[3]]} />
+                  <MegaCol groups={[platformsGroups[4], platformsGroups[5]]} />
                 </div>
                 <PlatformsMotion foot={<MegaFooter foot={platformsFoot} />} />
               </div>

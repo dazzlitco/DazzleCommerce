@@ -252,6 +252,42 @@ export default function Footer() {
                 <Link prefetch={false} href="/dhgate-b2b-agency/">DHgate</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/mercado-libre-seller-management/">Mercado Libre</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/temu-seller-management/">Temu</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/allegro-seller-management/">Allegro</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/bol-com-seller-management/">bol.com</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/zalando-seller-management/">Zalando</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/otto-seller-management/">OTTO</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kaufland-seller-management/">Kaufland</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/trendyol-seller-management/">Trendyol</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/rakuten-seller-management/">Rakuten</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/coupang-seller-management/">Coupang</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/flipkart-seller-management/">Flipkart</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/tmall-global-seller-management/">Tmall Global</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>
