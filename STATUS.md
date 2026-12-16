@@ -505,3 +505,6 @@ Made-in-China/1688/DHgate/AliExpress wide 64px tiles, hover contained (images bf
 
 ### 2026-12-15 — Full optimization audit + fixes
 Responsive 220/220 zero overflow (was careers 369px phone overflow etc.); duplicate titles 0, canonicals fixed, metadata added (Portfolio/Testimonials/Careers/Book-a-Call/FAQs/Partners/Audit/Proposal + OG/Twitter 31 pages), manifest+theme-color; double header/footer on email-retention fixed; DM Sans actually loaded; prefetch trimmed; cache headers; 237 images recompressed 170MB→58MB. Report ~/workspace/qa-optimize-2026-12-15/report.md. Remaining: og:image 152 routes, JSON-LD (phone discrepancy), CSS weight, nested main.
+
+### 2026-12-15 — Amazon page placeholders fixed
+Creative/case tiles real images, B/u headings → Business goal/How we help.

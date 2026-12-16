@@ -330,17 +330,17 @@ const healthLists: string[][] = [
   ],
 ];
 
-type CreativeTile = { title: string; search: string };
+type CreativeTile = { title: string; img: string; alt: string };
 
 const creativeTiles: CreativeTile[] = [
-  { title: "Main product image", search: "amazon product photography white background studio" },
-  { title: "Infographics", search: "product infographic feature callout design" },
-  { title: "Lifestyle images", search: "product lifestyle photography in use home" },
-  { title: "Comparison graphics", search: "product comparison chart graphic design" },
-  { title: "Listing video", search: "short form product demo video production" },
-  { title: "A+ / enhanced content", search: "brand story a plus content layout design" },
-  { title: "Brand Store creative", search: "ecommerce brand storefront page design mockup" },
-  { title: "Packaging & insert design", search: "product packaging design flat lay" },
+  { title: "Main product image", img: "/images/ecommerce-creative-content-product-images.webp", alt: "Studio product photography setup with white background for Amazon main image" },
+  { title: "Infographics", img: "/images/ecommerce-creative-content-infographics.webp", alt: "Designer creating product infographic feature callouts" },
+  { title: "Lifestyle images", img: "/images/ecommerce-creative-content-kitchenary-product.webp", alt: "Kitchenware lifestyle photography in a styled home kitchen" },
+  { title: "Comparison graphics", img: "/images/ecommerce-creative-content-category-content.webp", alt: "Product comparison charts and category data graphics" },
+  { title: "Listing video", img: "/images/ecommerce-creative-content-short-form-videos.webp", alt: "Short-form product demo video filmed on a phone tripod" },
+  { title: "A+ / enhanced content", img: "/images/ecommerce-creative-content-marketplace-listing-images.webp", alt: "Designer building A+ enhanced marketplace listing content" },
+  { title: "Brand Store creative", img: "/images/ecommerce-creative-content-landing-page-creative.webp", alt: "Brand Store storefront page design on a laptop" },
+  { title: "Packaging & insert design", img: "/images/ecommerce-creative-content-harvest-table.webp", alt: "Product packaging and insert design flat lay" },
 ];
 
 const creativeLists: string[][] = [
@@ -505,7 +505,8 @@ type CaseStudy = {
   name: string;
   sub: string;
   gallery: string;
-  search: string;
+  img: string;
+  alt: string;
   challenge: string;
   services: string;
   strategy: string;
@@ -518,7 +519,8 @@ const cases: CaseStudy[] = [
     name: "Nutriblend",
     sub: "Amazon US \u2014 supplements, 140 ASINs",
     gallery: "Nutriblend listing creative",
-    search: "supplement product photography lifestyle flat lay",
+    img: "/images/ecommerce-creative-content-nutriblend-product.webp",
+    alt: "Nutriblend supplement product photography",
     challenge:
       "ACOS looked healthy at 21% while TACOS had climbed to 34%. Organic rank had been eroding for a year and advertising was covering the gap.",
     services: "Account management, Amazon SEO, PPC and content.",
@@ -536,7 +538,8 @@ const cases: CaseStudy[] = [
     name: "Cadence Audio",
     sub: "Amazon US & EU \u2014 consumer electronics",
     gallery: "Cadence Audio gallery",
-    search: "headphones product photography detail shot",
+    img: "/images/ecommerce-creative-content-cadence-audio-product.webp",
+    alt: "Cadence Audio earbuds product photography",
     challenge:
       "Broken variation families splitting reviews across ASINs, and a main image that disappeared at thumbnail size against the category.",
     services: "Catalog management, content & creative, conversion optimization.",
@@ -554,7 +557,8 @@ const cases: CaseStudy[] = [
     name: "Kitchenary",
     sub: "Amazon UK & DE \u2014 kitchenware",
     gallery: "Kitchenary campaign creative",
-    search: "kitchen cookware lifestyle photography",
+    img: "/images/ecommerce-creative-content-kitchenary.webp",
+    alt: "Kitchenary cookware product photography",
     challenge:
       "One auto campaign doing everything, no negatives, and 41% of spend going to search terms with no sales in twelve months.",
     services: "PPC, account management and analytics.",
@@ -851,13 +855,8 @@ export default function AmazonAgencyPage() {
           <div className="amz-tiles-grid">
             {creativeTiles.map((t) => (
               <div className="amz-tile-card" key={t.title}>
-                <span className="amz-tile-image">
-                  <i className="fa-solid fa-image" aria-hidden="true" />
-                </span>
+                <Image className="amz-tile-img" src={t.img} alt={t.alt} width={560} height={360} />
                 <h4>{t.title}</h4>
-                <p className="amz-tile-search">
-                  Search: <strong>{t.search}</strong>
-                </p>
               </div>
             ))}
           </div>
@@ -985,8 +984,8 @@ export default function AmazonAgencyPage() {
             </p>
           </div>
           <div className="amz-compare-head">
-            <h4>B</h4>
-            <h4>u</h4>
+            <h4>Business goal</h4>
+            <h4>How we help</h4>
           </div>
           {fitRows.map((r, i) => (
             <div
@@ -1042,13 +1041,8 @@ export default function AmazonAgencyPage() {
               <article className="amz-case-card" key={c.name}>
                 <h3>{c.name}</h3>
                 <p className="amz-case-sub">{c.sub}</p>
-                <span className="amz-case-image">
-                  <i className="fa-solid fa-image" aria-hidden="true" />
-                </span>
+                <Image className="amz-case-img" src={c.img} alt={c.alt} width={720} height={460} />
                 <h4 className="amz-case-gallery">{c.gallery}</h4>
-                <p className="amz-case-search">
-                  Search: <strong>{c.search}</strong>
-                </p>
                 <div>
                   <p className="amz-case-label">CHALLENGE</p>
                   <p>{c.challenge}</p>
