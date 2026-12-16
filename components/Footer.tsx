@@ -417,6 +417,42 @@ export default function Footer() {
                 <Link prefetch={false} href="/vtex-agency/">VTEX</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/poshmark-seller-management/">Poshmark</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/stockx-seller-management/">StockX</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/houzz-seller-management/">Houzz</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/instacart-seller-management/">Instacart</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/blinkit-seller-management/">Blinkit</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/global-sources-b2b-agency/">Global Sources</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/europages-b2b-agency/">Europages</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/shopware-agency/">Shopware</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/commercetools-agency/">commercetools</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/lightspeed-agency/">Lightspeed</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/carousell-seller-management/">Carousell</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/snapchat-shopping-management/">Snapchat Shopping</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

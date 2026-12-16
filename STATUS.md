@@ -523,3 +523,6 @@ PrestaShop, OpenCart, Ecwid, Webflow, Salesforce Commerce Cloud, Salla, Zid. Sit
 
 ### 2026-12-15 — Platform expansion Phase 5 (64→76)
 Instagram/Facebook/Pinterest/YouTube Shopping, Faire, Ankorstore, IndiaMART, Chewy, Mercari, Depop, Gmarket, VTEX. Sitemap 232.
+
+### 2026-12-16 — Platform expansion Phase 6 (76→88)
+Poshmark, StockX, Houzz, Instacart, Blinkit, Global Sources, Europages, Shopware, commercetools, Lightspeed, Carousell, Snapchat Shopping. Sitemap 244.

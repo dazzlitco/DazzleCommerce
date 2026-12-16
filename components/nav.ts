@@ -86,14 +86,26 @@ export const platformsLinks: NavLink[] = [
   { label: "Facebook Shops", href: "/facebook-shops-management/" },
   { label: "Pinterest Shopping", href: "/pinterest-shopping-management/" },
   { label: "YouTube Shopping", href: "/youtube-shopping-management/" },
+      { label: "Snapchat Shopping", href: "/snapchat-shopping-management/" },
   { label: "Faire", href: "/faire-wholesale-management/" },
   { label: "Ankorstore", href: "/ankorstore-wholesale-management/" },
   { label: "IndiaMART", href: "/indiamart-b2b-agency/" },
+      { label: "Global Sources", href: "/global-sources-b2b-agency/" },
+      { label: "Europages", href: "/europages-b2b-agency/" },
   { label: "Chewy", href: "/chewy-seller-management/" },
+      { label: "Poshmark", href: "/poshmark-seller-management/" },
+      { label: "StockX", href: "/stockx-seller-management/" },
+      { label: "Houzz", href: "/houzz-seller-management/" },
+      { label: "Instacart", href: "/instacart-seller-management/" },
   { label: "Mercari", href: "/mercari-seller-management/" },
   { label: "Depop", href: "/depop-seller-management/" },
   { label: "Gmarket", href: "/gmarket-seller-management/" },
+      { label: "Blinkit", href: "/blinkit-seller-management/" },
+      { label: "Carousell", href: "/carousell-seller-management/" },
   { label: "VTEX", href: "/vtex-agency/" },
+      { label: "Shopware", href: "/shopware-agency/" },
+      { label: "commercetools", href: "/commercetools-agency/" },
+      { label: "Lightspeed", href: "/lightspeed-agency/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -142,6 +154,9 @@ export const platformsGroups: NavGroup[] = [
   { label: "Salla", href: "/salla-agency/" },
   { label: "Zid", href: "/zid-agency/" },
       { label: "VTEX", href: "/vtex-agency/" },
+      { label: "Shopware", href: "/shopware-agency/" },
+      { label: "commercetools", href: "/commercetools-agency/" },
+      { label: "Lightspeed", href: "/lightspeed-agency/" },
     ],
   },
   {
@@ -157,6 +172,10 @@ export const platformsGroups: NavGroup[] = [
       { label: "Shein Marketplace", href: "/shein-seller-management/" },
       { label: "Wayfair", href: "/wayfair-seller-management/" },
       { label: "Chewy", href: "/chewy-seller-management/" },
+      { label: "Poshmark", href: "/poshmark-seller-management/" },
+      { label: "StockX", href: "/stockx-seller-management/" },
+      { label: "Houzz", href: "/houzz-seller-management/" },
+      { label: "Instacart", href: "/instacart-seller-management/" },
     ],
   },
   {
@@ -166,6 +185,7 @@ export const platformsGroups: NavGroup[] = [
       { label: "Facebook Shops", href: "/facebook-shops-management/" },
       { label: "Pinterest Shopping", href: "/pinterest-shopping-management/" },
       { label: "YouTube Shopping", href: "/youtube-shopping-management/" },
+      { label: "Snapchat Shopping", href: "/snapchat-shopping-management/" },
     ],
   },
   {
@@ -198,6 +218,8 @@ export const platformsGroups: NavGroup[] = [
       { label: "Faire", href: "/faire-wholesale-management/" },
       { label: "Ankorstore", href: "/ankorstore-wholesale-management/" },
       { label: "IndiaMART", href: "/indiamart-b2b-agency/" },
+      { label: "Global Sources", href: "/global-sources-b2b-agency/" },
+      { label: "Europages", href: "/europages-b2b-agency/" },
     ],
   },
   {
@@ -221,6 +243,8 @@ export const platformsGroups: NavGroup[] = [
       { label: "Kogan", href: "/kogan-seller-management/" },
       { label: "Mercari", href: "/mercari-seller-management/" },
       { label: "Gmarket", href: "/gmarket-seller-management/" },
+      { label: "Blinkit", href: "/blinkit-seller-management/" },
+      { label: "Carousell", href: "/carousell-seller-management/" },
     ],
   },
   {
@@ -251,7 +275,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 76 platforms", href: "/platforms/" },
+  cta: { label: "See all 88 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {
