@@ -274,6 +274,20 @@ const groups: SitemapGroup[] = [
       { title: "Volusion", href: "/volusion-agency/", desc: "Volusion agency" },
       { title: "Big Cartel", href: "/big-cartel-agency/", desc: "Big Cartel agency" },
       { title: "Gumroad", href: "/gumroad-agency/", desc: "Gumroad agency" },
+      { title: "Wildberries", href: "/wildberries-seller-management/", desc: "Wildberries seller management" },
+      { title: "Ozon", href: "/ozon-seller-management/", desc: "Ozon seller management" },
+      { title: "Yandex Market", href: "/yandex-market-seller-management/", desc: "Yandex Market seller management" },
+      { title: "MegaMarket", href: "/megamarket-seller-management/", desc: "MegaMarket seller management" },
+      { title: "Lamoda", href: "/lamoda-seller-management/", desc: "Lamoda seller management" },
+      { title: "Avito", href: "/avito-seller-management/", desc: "Avito seller management" },
+      { title: "VK Market", href: "/vk-market-seller-management/", desc: "VK Market seller management" },
+      { title: "M.Video", href: "/mvideo-seller-management/", desc: "M.Video seller management" },
+      { title: "Citilink", href: "/citilink-seller-management/", desc: "Citilink seller management" },
+      { title: "DNS Shop", href: "/dns-shop-seller-management/", desc: "DNS Shop seller management" },
+      { title: "Rozetka", href: "/rozetka-seller-management/", desc: "Rozetka seller management" },
+      { title: "Prom.ua", href: "/prom-ua-seller-management/", desc: "Prom.ua seller management" },
+      { title: "Uzum Market", href: "/uzum-market-seller-management/", desc: "Uzum Market seller management" },
+      { title: "Satu.kz", href: "/satu-kz-seller-management/", desc: "Satu.kz seller management" },
     ],
   },
   {
@@ -444,7 +458,7 @@ export default function SiteMapPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               All Pages
             </Pill>
-            <h2 className="sm-h2">321 destinations across nine groups</h2>
+            <h2 className="sm-h2">335 destinations across nine groups</h2>
             <p className="sm-index-note">
               Human-readable version. Search engines should use the{" "}
               <Link href="/sitemap.xml">XML sitemap</Link>.

@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 151 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 165 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 151 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 165 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 151 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 165 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all one hundred and fifty-one platforms for one client?",
+    q: "Do you work on all one hundred and sixty-five platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,9 +77,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "151", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "165", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "30", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "110", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "124", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "11", label: "B2B marketplaces" },
 ];
 
@@ -1084,6 +1084,104 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "France and Poland DIY retail — curated supplier onboarding, French and Polish catalogue, project-based merchandising.",
     explore: "Castorama services →",
   },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Wildberries",
+    href: "/wildberries-seller-management/",
+    body: "Russia's fashion-led giant — pickup-point network, FBO/FBS models, Russian catalogue and EAC compliance.",
+    explore: "Wildberries services →",
+  },
+  {
+    icon: "fa-solid fa-box-open",
+    name: "Ozon",
+    href: "/ozon-seller-management/",
+    body: "Russia general marketplace — Ozon Global cross-border route, FBO/FBS/realFBS fulfilment and search-led catalogue.",
+    explore: "Ozon services →",
+  },
+  {
+    icon: "fa-solid fa-magnifying-glass",
+    name: "Yandex Market",
+    href: "/yandex-market-seller-management/",
+    body: "Russia marketplace inside the Yandex ecosystem — cross-border models, search demand and Russian content.",
+    explore: "Yandex Market services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "MegaMarket",
+    href: "/megamarket-seller-management/",
+    body: "Sber-backed Russian marketplace — shared product cards, bonus economics and curated supplier onboarding.",
+    explore: "MegaMarket services →",
+  },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Lamoda",
+    href: "/lamoda-seller-management/",
+    body: "Premium fashion across Russia and CIS — curated brand onboarding, sizing, fit and returns management.",
+    explore: "Lamoda services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Avito",
+    href: "/avito-seller-management/",
+    body: "Russia's classifieds leader with delivery and protected payment — city targeting, condition grading and promotion economics.",
+    explore: "Avito services →",
+  },
+  {
+    icon: "fa-solid fa-share-nodes",
+    name: "VK Market",
+    href: "/vk-market-seller-management/",
+    body: "Social commerce inside VK — community shops, Clips video and targeted advertising to Russian audiences.",
+    explore: "VK Market services →",
+  },
+  {
+    icon: "fa-solid fa-tv",
+    name: "M.Video",
+    href: "/mvideo-seller-management/",
+    body: "Russian electronics retail marketplace — specification content, warranty and EAC compliance.",
+    explore: "M.Video services →",
+  },
+  {
+    icon: "fa-solid fa-laptop",
+    name: "Citilink",
+    href: "/citilink-seller-management/",
+    body: "Russian electronics retailer — filter-led comparison shoppers, curated onboarding and specification depth.",
+    explore: "Citilink services →",
+  },
+  {
+    icon: "fa-solid fa-microchip",
+    name: "DNS Shop",
+    href: "/dns-shop-seller-management/",
+    body: "Russian PC and electronics retail — component compatibility, gaming ranges and specification-led listings.",
+    explore: "DNS Shop services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Rozetka",
+    href: "/rozetka-seller-management/",
+    body: "Ukraine's leading marketplace — Ukrainian-language catalogue, local entity and Nova Poshta delivery.",
+    explore: "Rozetka services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "Prom.ua",
+    href: "/prom-ua-seller-management/",
+    body: "Ukraine B2B and B2C marketplace — Ukrainian listings, company storefronts and lead generation.",
+    explore: "Prom.ua services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Uzum Market",
+    href: "/uzum-market-seller-management/",
+    body: "Uzbekistan marketplace in the Uzum fintech ecosystem — Uzbek and Russian catalogue, instalment merchandising.",
+    explore: "Uzum Market services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Satu.kz",
+    href: "/satu-kz-seller-management/",
+    body: "Kazakhstan B2B and B2C marketplace — Kazakh and Russian listings and regional delivery planning.",
+    explore: "Satu.kz services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -1367,8 +1465,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                One hundred and fifty-one platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — thirty store platforms, one hundred and ten consumer marketplaces and eleven
+                One hundred and sixty-five platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — thirty store platforms, one hundred and twenty-four consumer marketplaces and eleven
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
