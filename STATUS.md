@@ -511,3 +511,6 @@ Creative/case tiles real images, B/u headings → Business goal/How we help.
 
 ### 2026-12-15 — Platform expansion Phase 1 (21→33)
 12 new pages: Mercado Libre, Temu, Allegro, bol.com, Zalando, OTTO, Kaufland, Trendyol, Rakuten, Coupang, Flipkart, Tmall Global. Same design/flow, real logos, megamenu regrouped, counts 33, sitemap 189.
+
+### 2026-12-15 — Platform expansion Phase 2 (33→45)
+Shein, Wayfair, Cdiscount, eMAG, Hepsiburada, Vinted, JD Worldwide, Naver Shopping, Meesho, Tokopedia, Takealot, Kaspi. Sitemap 201.

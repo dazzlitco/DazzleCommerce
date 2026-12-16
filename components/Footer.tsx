@@ -288,6 +288,42 @@ export default function Footer() {
                 <Link prefetch={false} href="/tmall-global-seller-management/">Tmall Global</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/shein-seller-management/">Shein Marketplace</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/wayfair-seller-management/">Wayfair</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/cdiscount-seller-management/">Cdiscount</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/emag-seller-management/">eMAG</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/hepsiburada-seller-management/">Hepsiburada</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/vinted-seller-management/">Vinted</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/jd-worldwide-seller-management/">JD Worldwide</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/naver-shopping-seller-management/">Naver Shopping</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/meesho-seller-management/">Meesho</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/tokopedia-seller-management/">Tokopedia</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/takealot-seller-management/">Takealot</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kaspi-seller-management/">Kaspi</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

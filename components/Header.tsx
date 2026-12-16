@@ -114,11 +114,23 @@ const LINK_LOGO_IMAGES: Record<string, string> = {
   "Coupang": "/images/platform-coupang.webp",
   "Flipkart": "/images/platform-flipkart.webp",
   "Tmall Global": "/images/platform-tmall-global.webp",
+  "Shein Marketplace": "/images/platform-shein.webp",
+  "Wayfair": "/images/platform-wayfair.webp",
+  "Cdiscount": "/images/platform-cdiscount.webp",
+  "eMAG": "/images/platform-emag.webp",
+  "Hepsiburada": "/images/platform-hepsiburada.webp",
+  "Vinted": "/images/platform-vinted.webp",
+  "JD Worldwide": "/images/platform-jd-worldwide.webp",
+  "Naver Shopping": "/images/platform-naver-shopping.webp",
+  "Meesho": "/images/platform-meesho.webp",
+  "Tokopedia": "/images/platform-tokopedia.webp",
+  "Takealot": "/images/platform-takealot.webp",
+  "Kaspi": "/images/platform-kaspi.webp",
 };
 
 /* Wide wordmark logos that render illegibly small in the standard 44px
    tile: these get a 64px tile with the logo filling its width. */
-const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global"]);
+const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi"]);
 
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,

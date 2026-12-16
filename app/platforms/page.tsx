@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 33 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 45 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 33 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 45 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 33 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 45 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all thirty-three platforms for one client?",
+    q: "Do you work on all forty-five platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,9 +77,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "33", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "45", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "6", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "23", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "35", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "4", label: "B2B marketplaces" },
 ];
 
@@ -191,6 +191,20 @@ const globalMarketplaces: PlatformCard[] = [
     href: "/temu-seller-management/",
     body: "Fully-managed, semi-managed and local-to-local seller models, pricing and contribution modelling, catalog and promotions across the US, Europe and beyond.",
     explore: "Temu services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Shein Marketplace",
+    href: "/shein-seller-management/",
+    body: "Global fashion marketplace — seller onboarding, assortment and pricing for value fashion, content standards and campaign trading.",
+    explore: "Shein services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Wayfair",
+    href: "/wayfair-seller-management/",
+    body: "Home and furniture specialist across North America and Europe — catalog and imagery standards, Wayfair ads and delivery performance.",
+    explore: "Wayfair services →",
   },
 ];
 
@@ -306,6 +320,76 @@ const regionalMarketplaces: PlatformCard[] = [
     href: "/tmall-global-seller-management/",
     body: "China cross-border B2C — flagship stores, bonded-warehouse fulfilment, Chinese content and Singles' Day planning.",
     explore: "Tmall services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Cdiscount",
+    href: "/cdiscount-seller-management/",
+    body: "France's homegrown marketplace — Cdiscount Fulfilment, French listings, sponsored products and sale-event trading.",
+    explore: "Cdiscount services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "eMAG",
+    href: "/emag-seller-management/",
+    body: "Romania, Hungary and Bulgaria — Fulfilment by eMAG, local-language content and Black Friday campaign planning.",
+    explore: "eMAG services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Hepsiburada",
+    href: "/hepsiburada-seller-management/",
+    body: "Türkiye — Hepsiburada Lojistik, Turkish listings, sponsored advertising and campaign economics.",
+    explore: "Hepsiburada services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Vinted",
+    href: "/vinted-seller-management/",
+    body: "Europe and UK fashion resale — listing quality, pricing, wardrobe presentation and sell-through for professional sellers.",
+    explore: "Vinted services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "JD Worldwide",
+    href: "/jd-worldwide-seller-management/",
+    body: "China cross-border — JD Worldwide flagship presence, bonded logistics, Chinese content and major sale events.",
+    explore: "JD Worldwide services →",
+  },
+  {
+    icon: "fa-solid fa-magnifying-glass",
+    name: "Naver Shopping",
+    href: "/naver-shopping-seller-management/",
+    body: "South Korea — Smart Store operations, Naver search visibility, Korean content and shopping advertising.",
+    explore: "Naver services →",
+  },
+  {
+    icon: "fa-solid fa-mobile-screen",
+    name: "Meesho",
+    href: "/meesho-seller-management/",
+    body: "India value and social commerce — catalog and pricing for price-led demand, ads and seller performance.",
+    explore: "Meesho services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Tokopedia",
+    href: "/tokopedia-seller-management/",
+    body: "Indonesia — shop operations alongside TikTok Shop, campaigns, vouchers, ads and Indonesian listings.",
+    explore: "Tokopedia services →",
+  },
+  {
+    icon: "fa-solid fa-earth-africa",
+    name: "Takealot",
+    href: "/takealot-seller-management/",
+    body: "South Africa's leading marketplace — Seller Portal operations, Takealot delivery options, ads and promotions.",
+    explore: "Takealot services →",
+  },
+  {
+    icon: "fa-solid fa-mobile-screen",
+    name: "Kaspi",
+    href: "/kaspi-seller-management/",
+    body: "Kazakhstan's super-app marketplace — Kaspi.kz listings, Kaspi Delivery, ratings and campaign trading.",
+    explore: "Kaspi services →",
   },
 ];
 
@@ -541,8 +625,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Thirty-three platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — six store platforms, twenty-three consumer marketplaces and four
+                Forty-five platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — six store platforms, thirty-five consumer marketplaces and four
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
