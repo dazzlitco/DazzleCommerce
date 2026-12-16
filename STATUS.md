@@ -532,3 +532,6 @@ Whatnot, GOAT, Zepto, BigBasket, Nykaa, Ajio, Trade Me, ManoMano, MediaMarkt, Fn
 
 ### 2026-12-16 — Platform expansion Phase 8 (100→112)
 DoorDash, Grailed, iHerb, Blibli, 11Street, Yahoo Shopping Japan, TradeIndia, Coolblue, La Redoute, Leroy Merlin, Decathlon, Argos. Sitemap 268.
+
+### 2026-12-16 — Platform expansion Phase 9 (112→151, all remaining, no exclusions)
+26 marketplaces + 13 storefronts. Sitemap 307.

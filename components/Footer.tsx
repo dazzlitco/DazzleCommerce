@@ -525,6 +525,123 @@ export default function Footer() {
                 <Link prefetch={false} href="/argos-seller-management/">Argos</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/target-plus-seller-management/">Target Plus</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/taobao-seller-management/">Taobao</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/americanas-seller-management/">Americanas</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/linio-seller-management/">Linio</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/dafiti-seller-management/">Dafiti</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/n11-seller-management/">n11</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/el-corte-ingles-seller-management/">El Corte Inglés</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/worten-seller-management/">Worten</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/swiggy-instamart-seller-management/">Swiggy Instamart</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/mudah-seller-management/">Mudah</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/sharaf-dg-seller-management/">Sharaf DG</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/ounass-seller-management/">Ounass</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/carrefour-marketplace-management/">Carrefour Marketplace</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/xiaohongshu-seller-management/">Xiaohongshu (RED)</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kuaishou-seller-management/">Kuaishou</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/wechat-mini-programs-management/">WeChat Mini Programs</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/ec21-b2b-agency/">EC21</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/wehkamp-seller-management/">Wehkamp</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kilimall-seller-management/">Kilimall</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/zando-seller-management/">Zando</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/currys-seller-management/">Currys</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/john-lewis-seller-management/">John Lewis</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/next-seller-management/">Next</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/boots-seller-management/">Boots</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/hornbach-seller-management/">Hornbach</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/castorama-seller-management/">Castorama</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/medusa-agency/">Medusa</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/saleor-agency/">Saleor</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/vendure-agency/">Vendure</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/swell-agency/">Swell</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/elastic-path-agency/">Elastic Path</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/spryker-agency/">Spryker</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/sap-commerce-agency/">SAP Commerce</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/orocommerce-agency/">OroCommerce</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/duda-agency/">Duda</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/shift4shop-agency/">Shift4Shop</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/volusion-agency/">Volusion</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/big-cartel-agency/">Big Cartel</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/gumroad-agency/">Gumroad</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>
