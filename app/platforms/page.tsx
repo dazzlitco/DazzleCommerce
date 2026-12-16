@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 182 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 199 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 182 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 199 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 182 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 199 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all one hundred and eighty-two platforms for one client?",
+    q: "Do you work on all one hundred and ninety-nine platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,9 +77,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "182", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "199", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "30", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "141", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "158", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "11", label: "B2B marketplaces" },
 ];
 
@@ -1301,6 +1301,125 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "US local marketplace — pickup-first selling, shipping where eligible, safe-exchange routines.",
     explore: "OfferUp services →",
   },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Farfetch",
+    href: "/farfetch-seller-management/",
+    body: "Luxury fashion marketplace — boutique and brand network, curated assortment, sizing, duties and returns.",
+    explore: "Farfetch services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Mytheresa",
+    href: "/mytheresa-seller-management/",
+    body: "Luxury eCommerce — curated designer edit, editorial content, VIP service and international delivery.",
+    explore: "Mytheresa services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "SSENSE",
+    href: "/ssense-seller-management/",
+    body: "Luxury and streetwear — designer assortment, editorial discovery, pricing and seasonal sale strategy.",
+    explore: "SSENSE services →",
+  },
+  {
+    icon: "fa-solid fa-recycle",
+    name: "Vestiaire Collective",
+    href: "/vestiaire-collective-seller-management/",
+    body: "Pre-owned luxury resale — authentication, condition grading, pricing and seller performance.",
+    explore: "Vestiaire Collective services →",
+  },
+  {
+    icon: "fa-solid fa-certificate",
+    name: "The RealReal",
+    href: "/the-realreal-seller-management/",
+    body: "Authenticated luxury consignment — valuation, condition grading, pricing and sell-through.",
+    explore: "The RealReal services →",
+  },
+  {
+    icon: "fa-solid fa-rotate-left",
+    name: "ThredUp",
+    href: "/thredup-seller-management/",
+    body: "Secondhand fashion at scale — clean-out supply, listing quality, pricing and resale demand.",
+    explore: "ThredUp services →",
+  },
+  {
+    icon: "fa-solid fa-guitar",
+    name: "Reverb",
+    href: "/reverb-seller-management/",
+    body: "Musical instruments and gear — used and new listings, condition grading, offers and shipping.",
+    explore: "Reverb services →",
+  },
+  {
+    icon: "fa-solid fa-record-vinyl",
+    name: "Discogs",
+    href: "/discogs-seller-management/",
+    body: "Music marketplace — catalogue matching, grading, wantlist demand and international shipping.",
+    explore: "Discogs services →",
+  },
+  {
+    icon: "fa-solid fa-book-open",
+    name: "AbeBooks",
+    href: "/abebooks-seller-management/",
+    body: "Books marketplace — rare and used inventory, condition description, pricing and fulfilment.",
+    explore: "AbeBooks services →",
+  },
+  {
+    icon: "fa-solid fa-landmark",
+    name: "1stDibs",
+    href: "/1stdibs-seller-management/",
+    body: "Luxury design marketplace — antiques, furniture, art and jewellery, provenance and white-glove delivery.",
+    explore: "1stDibs services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Chairish",
+    href: "/chairish-seller-management/",
+    body: "Vintage and used furniture — curation, condition, pricing, offers and freight delivery.",
+    explore: "Chairish services →",
+  },
+  {
+    icon: "fa-solid fa-palette",
+    name: "Artsy",
+    href: "/artsy-seller-management/",
+    body: "Art marketplace — gallery inventory, artist pages, inquiries, offers and insured shipping.",
+    explore: "Artsy services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Redbubble",
+    href: "/redbubble-seller-management/",
+    body: "Print-on-demand art — artist designs across products, search tags, pricing and promotions.",
+    explore: "Redbubble services →",
+  },
+  {
+    icon: "fa-solid fa-image",
+    name: "Society6",
+    href: "/society6-seller-management/",
+    body: "Artist-led home and lifestyle — design catalogue, product fit, search and seasonal promotion.",
+    explore: "Society6 services →",
+  },
+  {
+    icon: "fa-solid fa-print",
+    name: "Zazzle",
+    href: "/zazzle-seller-management/",
+    body: "Custom print-on-demand — product templates, design tools, search visibility and royalties.",
+    explore: "Zazzle services →",
+  },
+  {
+    icon: "fa-solid fa-pen-nib",
+    name: "Creative Market",
+    href: "/creative-market-seller-management/",
+    body: "Digital design assets — fonts, graphics and templates, product pages, licensing and bundles.",
+    explore: "Creative Market services →",
+  },
+  {
+    icon: "fa-solid fa-code",
+    name: "Envato Market",
+    href: "/envato-market-seller-management/",
+    body: "Digital assets and themes — item quality, licensing, search ranking, updates and support.",
+    explore: "Envato Market services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -1584,8 +1703,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                One hundred and eighty-two platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — thirty store platforms, one hundred and forty-one consumer marketplaces and eleven
+                One hundred and ninety-nine platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — thirty store platforms, one hundred and fifty-eight consumer marketplaces and eleven
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
