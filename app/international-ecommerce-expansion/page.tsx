@@ -357,7 +357,7 @@ export default function InternationalEcommerceExpansionPage() {
               <p className="lead">
                 Entering a market is a fulfilment, tax and localisation decision before it is a
                 marketing one. We plan the sequence, choose the channels, localise the experience
-                and run the operating work — across ten markets and seventy-six platforms, with one
+                and run the operating work — across ten markets and eighty-eight platforms, with one
                 team and one set of numbers.
               </p>
               <ul className="check-list">

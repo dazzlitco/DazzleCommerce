@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 76 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 88 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 76 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 88 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 76 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 88 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all seventy-six platforms for one client?",
+    q: "Do you work on all eighty-eight platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,10 +77,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "76", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "14", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "55", label: "Marketplaces" },
-  { icon: "fa-solid fa-chart-column", value: "7", label: "B2B marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "88", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "17", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "62", label: "Marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "9", label: "B2B marketplaces" },
 ];
 
 const trustBadges = [
@@ -195,6 +195,27 @@ const storePlatforms: PlatformCard[] = [
     href: "/vtex-agency/",
     body: "Composable commerce for mid-market and enterprise brands — VTEX storefronts, marketplace and B2B modules, order management, marketing, SEO, PPC, CRO and retention.",
     explore: "VTEX agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Shopware",
+    href: "/shopware-agency/",
+    body: "Shopware store builds, migration and growth for DACH and European brands — Shopping Experiences, B2B suite, marketing, SEO, PPC and CRO.",
+    explore: "Shopware agency services →",
+  },
+  {
+    icon: "fa-solid fa-cubes",
+    name: "commercetools",
+    href: "/commercetools-agency/",
+    body: "Headless composable commerce on commercetools — architecture, storefront build, integrations, marketing, SEO, PPC and CRO for enterprise brands.",
+    explore: "commercetools agency services →",
+  },
+  {
+    icon: "fa-solid fa-cash-register",
+    name: "Lightspeed",
+    href: "/lightspeed-agency/",
+    body: "Lightspeed POS and eCommerce for retail and hospitality — unified inventory, online store growth, marketing, SEO, PPC and retention.",
+    explore: "Lightspeed agency services →",
   },
 ];
 
@@ -587,6 +608,55 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "South Korea — Gmarket seller operations, Korean listings, promotions and delivery performance alongside Coupang and Naver.",
     explore: "Gmarket services →",
   },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Poshmark",
+    href: "/poshmark-seller-management/",
+    body: "US social fashion resale — closet presentation, sharing and party strategy, offer pricing and sell-through for brands and resellers.",
+    explore: "Poshmark services →",
+  },
+  {
+    icon: "fa-solid fa-shoe-prints",
+    name: "StockX",
+    href: "/stockx-seller-management/",
+    body: "Sneaker and collectibles exchange — bid/ask pricing, authentication pass rates, fee-tier management and inventory velocity.",
+    explore: "StockX services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Houzz",
+    href: "/houzz-seller-management/",
+    body: "Home design marketplace — Houzz Shop listings and pro profile strategy for furniture, decor and renovation brands.",
+    explore: "Houzz services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Instacart",
+    href: "/instacart-seller-management/",
+    body: "US grocery marketplace — retailer onboarding, catalog and availability, Instacart Ads and retail-media growth for CPG brands.",
+    explore: "Instacart services →",
+  },
+  {
+    icon: "fa-solid fa-bolt",
+    name: "Blinkit",
+    href: "/blinkit-seller-management/",
+    body: "India quick commerce — dark-store availability, assortment and pricing, Blinkit ads and 10-minute delivery demand capture.",
+    explore: "Blinkit services →",
+  },
+  {
+    icon: "fa-solid fa-rotate",
+    name: "Carousell",
+    href: "/carousell-seller-management/",
+    body: "Southeast Asia peer resale — listing quality, Bump and Spotlight promotion, chat and offer conversion across SG, MY, HK and PH.",
+    explore: "Carousell services →",
+  },
+  {
+    icon: "fa-solid fa-ghost",
+    name: "Snapchat Shopping",
+    href: "/snapchat-shopping-management/",
+    body: "Snapchat Shops and product catalogs — AR try-on, dynamic ads and Gen-Z discovery commerce, availability by country.",
+    explore: "Snapchat Shopping services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -638,6 +708,20 @@ const b2bMarketplaces: PlatformCard[] = [
     href: "/indiamart-b2b-agency/",
     body: "India's largest B2B marketplace — supplier profile and catalog, buy-lead and inquiry handling, and domestic and export buyer acquisition.",
     explore: "IndiaMART B2B services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "Global Sources",
+    href: "/global-sources-b2b-agency/",
+    body: "China and Hong Kong B2B sourcing platform — supplier storefront, verified catalog, inquiry handling and international buyer acquisition.",
+    explore: "Global Sources B2B services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "Europages",
+    href: "/europages-b2b-agency/",
+    body: "European B2B directory and lead platform — multilingual company profile, catalog visibility and inquiry generation across EU markets.",
+    explore: "Europages B2B services →",
   },
 ];
 
@@ -842,8 +926,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Seventy-six platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — fourteen store platforms, fifty-five consumer marketplaces and seven
+                Eighty-eight platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — seventeen store platforms, sixty-two consumer marketplaces and nine
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
