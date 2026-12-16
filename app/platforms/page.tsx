@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 112 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 151 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 112 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 151 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 112 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 151 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all one hundred and twelve platforms for one client?",
+    q: "Do you work on all one hundred and fifty-one platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,10 +77,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "112", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "17", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "85", label: "Marketplaces" },
-  { icon: "fa-solid fa-chart-column", value: "10", label: "B2B marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "151", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "30", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "110", label: "Marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "11", label: "B2B marketplaces" },
 ];
 
 const trustBadges = [
@@ -217,6 +217,97 @@ const storePlatforms: PlatformCard[] = [
     body: "Lightspeed POS and eCommerce for retail and hospitality — unified inventory, online store growth, marketing, SEO, PPC and retention.",
     explore: "Lightspeed agency services →",
   },
+  {
+    icon: "fa-solid fa-code",
+    name: "Medusa",
+    href: "/medusa-agency/",
+    body: "Open-source headless commerce — Medusa build, hosting and Cloud choices, integrations, marketing and CRO.",
+    explore: "Medusa services →",
+  },
+  {
+    icon: "fa-solid fa-diagram-project",
+    name: "Saleor",
+    href: "/saleor-agency/",
+    body: "GraphQL-native commerce platform — Saleor build, channels and multi-currency, Cloud versus self-host economics.",
+    explore: "Saleor services →",
+  },
+  {
+    icon: "fa-solid fa-code",
+    name: "Vendure",
+    href: "/vendure-agency/",
+    body: "TypeScript commerce framework — Vendure plugins, B2B and omnichannel builds, hosting and growth services.",
+    explore: "Vendure services →",
+  },
+  {
+    icon: "fa-solid fa-repeat",
+    name: "Swell",
+    href: "/swell-agency/",
+    body: "SaaS commerce with native subscriptions and B2B — store build, migration, marketing, SEO and retention.",
+    explore: "Swell services →",
+  },
+  {
+    icon: "fa-solid fa-layer-group",
+    name: "Elastic Path",
+    href: "/elastic-path-agency/",
+    body: "Enterprise composable commerce — complex catalogs, price books and quoting, storefront build and optimisation.",
+    explore: "Elastic Path services →",
+  },
+  {
+    icon: "fa-solid fa-building",
+    name: "Spryker",
+    href: "/spryker-agency/",
+    body: "B2B and marketplace commerce platform — Spryker build, integrations, catalogue and channel growth.",
+    explore: "Spryker services →",
+  },
+  {
+    icon: "fa-solid fa-building",
+    name: "SAP Commerce",
+    href: "/sap-commerce-agency/",
+    body: "SAP Commerce Cloud for enterprise retail — build and migration, SAP estate integration, marketing and CRO.",
+    explore: "SAP Commerce services →",
+  },
+  {
+    icon: "fa-solid fa-briefcase",
+    name: "OroCommerce",
+    href: "/orocommerce-agency/",
+    body: "B2B commerce with CRM — OroCommerce build, account pricing and quoting, marketplace features and growth.",
+    explore: "OroCommerce services →",
+  },
+  {
+    icon: "fa-solid fa-window-maximize",
+    name: "Duda",
+    href: "/duda-agency/",
+    body: "Website and eCommerce builder — Duda store build, white-label and client-site programmes, SEO and conversion.",
+    explore: "Duda services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Shift4Shop",
+    href: "/shift4shop-agency/",
+    body: "Hosted store platform — Shift4Shop build and clean-up, payment economics, marketing and stay-or-migrate advice.",
+    explore: "Shift4Shop services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Volusion",
+    href: "/volusion-agency/",
+    body: "Hosted store platform — Volusion management, plan-limit planning, marketing and honest migration costing.",
+    explore: "Volusion services →",
+  },
+  {
+    icon: "fa-solid fa-palette",
+    name: "Big Cartel",
+    href: "/big-cartel-agency/",
+    body: "Stores for artists and makers — focused catalogs, product drops, email-led launches and channel comparison.",
+    explore: "Big Cartel services →",
+  },
+  {
+    icon: "fa-solid fa-download",
+    name: "Gumroad",
+    href: "/gumroad-agency/",
+    body: "Digital products and memberships — Gumroad store, percentage-fee maths, Discover, workflows and affiliates.",
+    explore: "Gumroad services →",
+  },
 ];
 
 const globalMarketplaces: PlatformCard[] = [
@@ -338,6 +429,13 @@ const globalMarketplaces: PlatformCard[] = [
     href: "/iherb-seller-management/",
     body: "Global wellness retail — curated brand onboarding, supplement-facts and claims compliance, wholesale margin modelling and cross-border shipping rules.",
     explore: "iHerb services →",
+  },
+  {
+    icon: "fa-solid fa-bullseye",
+    name: "Target Plus",
+    href: "/target-plus-seller-management/",
+    body: "Target's invite-only US marketplace — partner acceptance case, catalogue and content standards, fulfilment and returns economics.",
+    explore: "Target Plus services →",
   },
 ];
 
@@ -818,6 +916,174 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "UK retail within the Sainsbury's group — curated supplier onboarding, range fit, peak-season planning and fulfilment standards.",
     explore: "Argos services →",
   },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Taobao",
+    href: "/taobao-seller-management/",
+    body: "China's largest consumer marketplace — local-entity store setup, Chinese catalogue and search, livestream and campaign trading.",
+    explore: "Taobao services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Americanas",
+    href: "/americanas-seller-management/",
+    body: "Brazilian marketplace — seller onboarding, Portuguese catalogue, instalment pricing and national fulfilment.",
+    explore: "Americanas services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "Linio",
+    href: "/linio-seller-management/",
+    body: "Latin America marketplaces by country — local entity and tax setup, catalogue localisation and cross-border options.",
+    explore: "Linio services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Dafiti",
+    href: "/dafiti-seller-management/",
+    body: "LatAm fashion marketplace — curated brand onboarding, size and returns management, seasonal campaign trading.",
+    explore: "Dafiti services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "n11",
+    href: "/n11-seller-management/",
+    body: "Türkiye marketplace — seller setup, Turkish catalogue and search, campaign and coupon economics.",
+    explore: "n11 services →",
+  },
+  {
+    icon: "fa-solid fa-landmark",
+    name: "El Corte Inglés",
+    href: "/el-corte-ingles-seller-management/",
+    body: "Spain's department-store marketplace — curated supplier case, Spanish content standards and service expectations.",
+    explore: "El Corte Inglés services →",
+  },
+  {
+    icon: "fa-solid fa-plug",
+    name: "Worten",
+    href: "/worten-seller-management/",
+    body: "Portugal electronics marketplace — European Portuguese catalogue, energy-label and GPSR compliance, fulfilment standards.",
+    explore: "Worten services →",
+  },
+  {
+    icon: "fa-solid fa-bolt",
+    name: "Swiggy Instamart",
+    href: "/swiggy-instamart-seller-management/",
+    body: "India quick commerce — dark-store assortment, pack-size strategy, FSSAI compliance and availability management.",
+    explore: "Swiggy Instamart services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Mudah",
+    href: "/mudah-seller-management/",
+    body: "Malaysia classifieds and marketplace — listing quality, Bahasa Malaysia and English lead handling, trust and response speed.",
+    explore: "Mudah services →",
+  },
+  {
+    icon: "fa-solid fa-tv",
+    name: "Sharaf DG",
+    href: "/sharaf-dg-seller-management/",
+    body: "Gulf electronics retail — English and Arabic catalogue, warranty positioning and curated supplier onboarding.",
+    explore: "Sharaf DG services →",
+  },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Ounass",
+    href: "/ounass-seller-management/",
+    body: "Gulf luxury eCommerce — curated brand acceptance, presentation standards and full-price brand equity protection.",
+    explore: "Ounass services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Carrefour Marketplace",
+    href: "/carrefour-marketplace-management/",
+    body: "Carrefour marketplaces across Europe and the Gulf — multi-market onboarding, catalogue standards and grocery-adjacent ranging.",
+    explore: "Carrefour Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-book-open",
+    name: "Xiaohongshu (RED)",
+    href: "/xiaohongshu-seller-management/",
+    body: "China social commerce — seeding content, KOL and KOC programmes, store and livestream conversion.",
+    explore: "Xiaohongshu (RED) services →",
+  },
+  {
+    icon: "fa-solid fa-video",
+    name: "Kuaishou",
+    href: "/kuaishou-seller-management/",
+    body: "China live and short-video commerce — host selection, live-room operations and entity and licensing routes.",
+    explore: "Kuaishou services →",
+  },
+  {
+    icon: "fa-solid fa-comments",
+    name: "WeChat Mini Programs",
+    href: "/wechat-mini-programs-management/",
+    body: "WeChat commerce — Mini Program store build, official account funnels, payments and private-domain retention.",
+    explore: "WeChat Mini Programs services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Wehkamp",
+    href: "/wehkamp-seller-management/",
+    body: "Netherlands fashion and home marketplace — curated partner onboarding, Dutch content and returns management.",
+    explore: "Wehkamp services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Kilimall",
+    href: "/kilimall-seller-management/",
+    body: "Kenya and Africa eCommerce — seller setup, delivery economics and mobile-first catalogue.",
+    explore: "Kilimall services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Zando",
+    href: "/zando-seller-management/",
+    body: "South Africa fashion marketplace — curated brand onboarding, sizing and returns, seasonal trading.",
+    explore: "Zando services →",
+  },
+  {
+    icon: "fa-solid fa-plug",
+    name: "Currys",
+    href: "/currys-seller-management/",
+    body: "UK electronics retail marketplace — curated supplier case, specification content and peak-season trading.",
+    explore: "Currys services →",
+  },
+  {
+    icon: "fa-solid fa-landmark",
+    name: "John Lewis",
+    href: "/john-lewis-seller-management/",
+    body: "UK department-store retail — supplier acceptance case, service standards and premium presentation.",
+    explore: "John Lewis services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Next",
+    href: "/next-seller-management/",
+    body: "UK fashion and home retail — brand partner onboarding, size availability and seasonal range planning.",
+    explore: "Next services →",
+  },
+  {
+    icon: "fa-solid fa-pills",
+    name: "Boots",
+    href: "/boots-seller-management/",
+    body: "UK health and beauty retail — curated supplier onboarding, claims compliance and Advantage Card-era ranging.",
+    explore: "Boots services →",
+  },
+  {
+    icon: "fa-solid fa-screwdriver-wrench",
+    name: "Hornbach",
+    href: "/hornbach-seller-management/",
+    body: "European DIY marketplace — technical specifications, compatibility data and bulky-goods logistics by country.",
+    explore: "Hornbach services →",
+  },
+  {
+    icon: "fa-solid fa-hammer",
+    name: "Castorama",
+    href: "/castorama-seller-management/",
+    body: "France and Poland DIY retail — curated supplier onboarding, French and Polish catalogue, project-based merchandising.",
+    explore: "Castorama services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -890,6 +1156,13 @@ const b2bMarketplaces: PlatformCard[] = [
     href: "/tradeindia-b2b-agency/",
     body: "India B2B lead-generation directory — membership tiers, catalog and keyword visibility, enquiry quality and response-speed systems.",
     explore: "TradeIndia services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "EC21",
+    href: "/ec21-b2b-agency/",
+    body: "Korea-based global B2B platform — supplier storefront, product catalogues and inquiry generation, not checkout orders.",
+    explore: "EC21 services →",
   },
 ];
 
@@ -1094,8 +1367,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                One hundred and twelve platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — seventeen store platforms, eighty-five consumer marketplaces and ten
+                One hundred and fifty-one platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — thirty store platforms, one hundred and ten consumer marketplaces and eleven
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -1153,7 +1426,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the fourteen platforms we manage end to end —
+              data and the margin structure. These are the thirty platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">

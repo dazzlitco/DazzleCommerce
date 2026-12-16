@@ -235,6 +235,45 @@ const groups: SitemapGroup[] = [
       { title: "Leroy Merlin", href: "/leroy-merlin-seller-management/", desc: "Leroy Merlin seller management" },
       { title: "Decathlon Marketplace", href: "/decathlon-marketplace-management/", desc: "Decathlon Marketplace management" },
       { title: "Argos", href: "/argos-seller-management/", desc: "Argos seller management" },
+      { title: "Target Plus", href: "/target-plus-seller-management/", desc: "Target Plus seller management" },
+      { title: "Taobao", href: "/taobao-seller-management/", desc: "Taobao seller management" },
+      { title: "Americanas", href: "/americanas-seller-management/", desc: "Americanas seller management" },
+      { title: "Linio", href: "/linio-seller-management/", desc: "Linio seller management" },
+      { title: "Dafiti", href: "/dafiti-seller-management/", desc: "Dafiti seller management" },
+      { title: "n11", href: "/n11-seller-management/", desc: "n11 seller management" },
+      { title: "El Corte Inglés", href: "/el-corte-ingles-seller-management/", desc: "El Corte Inglés seller management" },
+      { title: "Worten", href: "/worten-seller-management/", desc: "Worten seller management" },
+      { title: "Swiggy Instamart", href: "/swiggy-instamart-seller-management/", desc: "Swiggy Instamart seller management" },
+      { title: "Mudah", href: "/mudah-seller-management/", desc: "Mudah seller management" },
+      { title: "Sharaf DG", href: "/sharaf-dg-seller-management/", desc: "Sharaf DG seller management" },
+      { title: "Ounass", href: "/ounass-seller-management/", desc: "Ounass seller management" },
+      { title: "Carrefour Marketplace", href: "/carrefour-marketplace-management/", desc: "Carrefour Marketplace seller management" },
+      { title: "Xiaohongshu (RED)", href: "/xiaohongshu-seller-management/", desc: "Xiaohongshu (RED) seller management" },
+      { title: "Kuaishou", href: "/kuaishou-seller-management/", desc: "Kuaishou seller management" },
+      { title: "WeChat Mini Programs", href: "/wechat-mini-programs-management/", desc: "WeChat Mini Programs seller management" },
+      { title: "EC21", href: "/ec21-b2b-agency/", desc: "EC21 seller management" },
+      { title: "Wehkamp", href: "/wehkamp-seller-management/", desc: "Wehkamp seller management" },
+      { title: "Kilimall", href: "/kilimall-seller-management/", desc: "Kilimall seller management" },
+      { title: "Zando", href: "/zando-seller-management/", desc: "Zando seller management" },
+      { title: "Currys", href: "/currys-seller-management/", desc: "Currys seller management" },
+      { title: "John Lewis", href: "/john-lewis-seller-management/", desc: "John Lewis seller management" },
+      { title: "Next", href: "/next-seller-management/", desc: "Next seller management" },
+      { title: "Boots", href: "/boots-seller-management/", desc: "Boots seller management" },
+      { title: "Hornbach", href: "/hornbach-seller-management/", desc: "Hornbach seller management" },
+      { title: "Castorama", href: "/castorama-seller-management/", desc: "Castorama seller management" },
+      { title: "Medusa", href: "/medusa-agency/", desc: "Medusa agency" },
+      { title: "Saleor", href: "/saleor-agency/", desc: "Saleor agency" },
+      { title: "Vendure", href: "/vendure-agency/", desc: "Vendure agency" },
+      { title: "Swell", href: "/swell-agency/", desc: "Swell agency" },
+      { title: "Elastic Path", href: "/elastic-path-agency/", desc: "Elastic Path agency" },
+      { title: "Spryker", href: "/spryker-agency/", desc: "Spryker agency" },
+      { title: "SAP Commerce", href: "/sap-commerce-agency/", desc: "SAP Commerce agency" },
+      { title: "OroCommerce", href: "/orocommerce-agency/", desc: "OroCommerce agency" },
+      { title: "Duda", href: "/duda-agency/", desc: "Duda agency" },
+      { title: "Shift4Shop", href: "/shift4shop-agency/", desc: "Shift4Shop agency" },
+      { title: "Volusion", href: "/volusion-agency/", desc: "Volusion agency" },
+      { title: "Big Cartel", href: "/big-cartel-agency/", desc: "Big Cartel agency" },
+      { title: "Gumroad", href: "/gumroad-agency/", desc: "Gumroad agency" },
     ],
   },
   {
@@ -405,7 +444,7 @@ export default function SiteMapPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               All Pages
             </Pill>
-            <h2 className="sm-h2">282 destinations across nine groups</h2>
+            <h2 className="sm-h2">321 destinations across nine groups</h2>
             <p className="sm-index-note">
               Human-readable version. Search engines should use the{" "}
               <Link href="/sitemap.xml">XML sitemap</Link>.
