@@ -63,6 +63,18 @@ export const platformsLinks: NavLink[] = [
   { label: "Tokopedia", href: "/tokopedia-seller-management/" },
   { label: "Takealot", href: "/takealot-seller-management/" },
   { label: "Kaspi", href: "/kaspi-seller-management/" },
+  { label: "Magalu", href: "/magalu-seller-management/" },
+  { label: "Falabella", href: "/falabella-seller-management/" },
+  { label: "Myntra", href: "/myntra-seller-management/" },
+  { label: "Pinduoduo", href: "/pinduoduo-seller-management/" },
+  { label: "Douyin", href: "/douyin-seller-management/" },
+  { label: "Tiki", href: "/tiki-seller-management/" },
+  { label: "Kogan", href: "/kogan-seller-management/" },
+  { label: "Namshi", href: "/namshi-seller-management/" },
+  { label: "Alza", href: "/alza-seller-management/" },
+  { label: "Digitec Galaxus", href: "/digitec-galaxus-seller-management/" },
+  { label: "ASOS Marketplace", href: "/asos-marketplace-seller-management/" },
+  { label: "About You", href: "/about-you-seller-management/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -132,6 +144,10 @@ export const platformsGroups: NavGroup[] = [
       { label: "eMAG", href: "/emag-seller-management/" },
       { label: "Hepsiburada", href: "/hepsiburada-seller-management/" },
       { label: "Vinted", href: "/vinted-seller-management/" },
+      { label: "Alza", href: "/alza-seller-management/" },
+      { label: "Digitec Galaxus", href: "/digitec-galaxus-seller-management/" },
+      { label: "ASOS Marketplace", href: "/asos-marketplace-seller-management/" },
+      { label: "About You", href: "/about-you-seller-management/" },
     ],
   },
   {
@@ -157,6 +173,11 @@ export const platformsGroups: NavGroup[] = [
       { label: "Naver Shopping", href: "/naver-shopping-seller-management/" },
       { label: "Meesho", href: "/meesho-seller-management/" },
       { label: "Tokopedia", href: "/tokopedia-seller-management/" },
+      { label: "Myntra", href: "/myntra-seller-management/" },
+      { label: "Pinduoduo", href: "/pinduoduo-seller-management/" },
+      { label: "Douyin", href: "/douyin-seller-management/" },
+      { label: "Tiki", href: "/tiki-seller-management/" },
+      { label: "Kogan", href: "/kogan-seller-management/" },
     ],
   },
   {
@@ -167,6 +188,9 @@ export const platformsGroups: NavGroup[] = [
       { label: "Jumia", href: "/jumia-seller-management/" },
       { label: "Takealot", href: "/takealot-seller-management/" },
       { label: "Kaspi", href: "/kaspi-seller-management/" },
+      { label: "Magalu", href: "/magalu-seller-management/" },
+      { label: "Falabella", href: "/falabella-seller-management/" },
+      { label: "Namshi", href: "/namshi-seller-management/" },
     ],
   },
 ];
@@ -184,7 +208,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 45 platforms", href: "/platforms/" },
+  cta: { label: "See all 57 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {

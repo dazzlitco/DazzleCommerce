@@ -324,6 +324,42 @@ export default function Footer() {
                 <Link prefetch={false} href="/kaspi-seller-management/">Kaspi</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/magalu-seller-management/">Magalu</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/falabella-seller-management/">Falabella</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/myntra-seller-management/">Myntra</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/pinduoduo-seller-management/">Pinduoduo</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/douyin-seller-management/">Douyin</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/tiki-seller-management/">Tiki</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kogan-seller-management/">Kogan</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/namshi-seller-management/">Namshi</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/alza-seller-management/">Alza</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/digitec-galaxus-seller-management/">Digitec Galaxus</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/asos-marketplace-seller-management/">ASOS Marketplace</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/about-you-seller-management/">About You</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

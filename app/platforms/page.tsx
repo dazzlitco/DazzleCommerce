@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 45 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 57 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 45 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 57 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 45 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 57 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all forty-five platforms for one client?",
+    q: "Do you work on all fifty-seven platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,9 +77,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "45", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "57", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "6", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "35", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "47", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "4", label: "B2B marketplaces" },
 ];
 
@@ -391,6 +391,90 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Kazakhstan's super-app marketplace — Kaspi.kz listings, Kaspi Delivery, ratings and campaign trading.",
     explore: "Kaspi services →",
   },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Magalu",
+    href: "/magalu-seller-management/",
+    body: "Brazil — Magalu Marketplace seller operations, Portuguese listings, Magalu Entregas fulfilment and campaign trading.",
+    explore: "Magalu services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Falabella",
+    href: "/falabella-seller-management/",
+    body: "Chile, Peru, Colombia and Mexico — Seller Center operations, Spanish listings, Falabella fulfilment and Cyber campaign planning.",
+    explore: "Falabella services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Myntra",
+    href: "/myntra-seller-management/",
+    body: "India fashion — brand onboarding, catalog and imagery standards, sale-event trading and returns management.",
+    explore: "Myntra services →",
+  },
+  {
+    icon: "fa-solid fa-mobile-screen",
+    name: "Pinduoduo",
+    href: "/pinduoduo-seller-management/",
+    body: "China value and social commerce — group-buying mechanics, pricing for price-led demand, Chinese content and promotions.",
+    explore: "Pinduoduo services →",
+  },
+  {
+    icon: "fa-solid fa-video",
+    name: "Douyin",
+    href: "/douyin-seller-management/",
+    body: "China short-video commerce — Douyin Shop operations, creator and livestream selling, Chinese content and campaign trading.",
+    explore: "Douyin services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Tiki",
+    href: "/tiki-seller-management/",
+    body: "Vietnam — Tiki Trading and marketplace seller operations, Vietnamese listings, TikiNOW delivery and sale campaigns.",
+    explore: "Tiki services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Kogan",
+    href: "/kogan-seller-management/",
+    body: "Australia — Kogan Marketplace seller operations, listing quality, promotions and delivery performance.",
+    explore: "Kogan services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Namshi",
+    href: "/namshi-seller-management/",
+    body: "Gulf fashion — Saudi Arabia, the UAE and Kuwait. Bilingual listings, brand presentation and regional campaign planning.",
+    explore: "Namshi services →",
+  },
+  {
+    icon: "fa-solid fa-cart-flatbed",
+    name: "Alza",
+    href: "/alza-seller-management/",
+    body: "Czechia, Slovakia and Central Europe — Alza Marketplace partner operations, local-language content and delivery economics.",
+    explore: "Alza services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "Digitec Galaxus",
+    href: "/digitec-galaxus-seller-management/",
+    body: "Switzerland and Europe — Galaxus and digitec marketplace partner operations, multilingual listings and fulfilment standards.",
+    explore: "Digitec Galaxus services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "ASOS Marketplace",
+    href: "/asos-marketplace-seller-management/",
+    body: "UK and global fashion resale and boutiques — listing quality, presentation standards and sell-through for professional sellers.",
+    explore: "ASOS Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "About You",
+    href: "/about-you-seller-management/",
+    body: "Pan-European fashion — partner onboarding, size and returns management, and localised content across European markets.",
+    explore: "About You services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -625,8 +709,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Forty-five platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — six store platforms, thirty-five consumer marketplaces and four
+                Fifty-seven platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — six store platforms, forty-seven consumer marketplaces and four
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
