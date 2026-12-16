@@ -223,6 +223,18 @@ const groups: SitemapGroup[] = [
       { title: "Fnac", href: "/fnac-seller-management/", desc: "Fnac seller management" },
       { title: "Talabat", href: "/talabat-seller-management/", desc: "Talabat seller management" },
       { title: "Konga", href: "/konga-seller-management/", desc: "Konga seller management" },
+      { title: "DoorDash", href: "/doordash-seller-management/", desc: "DoorDash seller management" },
+      { title: "Grailed", href: "/grailed-seller-management/", desc: "Grailed seller management" },
+      { title: "iHerb", href: "/iherb-seller-management/", desc: "iHerb seller management" },
+      { title: "Blibli", href: "/blibli-seller-management/", desc: "Blibli seller management" },
+      { title: "11Street", href: "/11street-seller-management/", desc: "11Street seller management" },
+      { title: "Yahoo Shopping Japan", href: "/yahoo-shopping-japan-management/", desc: "Yahoo Shopping Japan management" },
+      { title: "TradeIndia", href: "/tradeindia-b2b-agency/", desc: "TradeIndia B2B agency" },
+      { title: "Coolblue", href: "/coolblue-seller-management/", desc: "Coolblue seller management" },
+      { title: "La Redoute", href: "/la-redoute-seller-management/", desc: "La Redoute seller management" },
+      { title: "Leroy Merlin", href: "/leroy-merlin-seller-management/", desc: "Leroy Merlin seller management" },
+      { title: "Decathlon Marketplace", href: "/decathlon-marketplace-management/", desc: "Decathlon Marketplace management" },
+      { title: "Argos", href: "/argos-seller-management/", desc: "Argos seller management" },
     ],
   },
   {
@@ -393,7 +405,7 @@ export default function SiteMapPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               All Pages
             </Pill>
-            <h2 className="sm-h2">137 destinations across nine groups</h2>
+            <h2 className="sm-h2">282 destinations across nine groups</h2>
             <p className="sm-index-note">
               Human-readable version. Search engines should use the{" "}
               <Link href="/sitemap.xml">XML sitemap</Link>.

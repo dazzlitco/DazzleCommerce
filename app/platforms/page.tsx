@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 100 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 112 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 100 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 112 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 100 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 112 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all one hundred platforms for one client?",
+    q: "Do you work on all one hundred and twelve platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,10 +77,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "100", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "112", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "17", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "74", label: "Marketplaces" },
-  { icon: "fa-solid fa-chart-column", value: "9", label: "B2B marketplaces" },
+  { icon: "fa-solid fa-globe", value: "85", label: "Marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "10", label: "B2B marketplaces" },
 ];
 
 const trustBadges = [
@@ -317,6 +317,27 @@ const globalMarketplaces: PlatformCard[] = [
     href: "/chewy-seller-management/",
     body: "Pet-specialist marketplace across North America — catalog and content standards, Chewy advertising, Autoship economics and review management.",
     explore: "Chewy services →",
+  },
+  {
+    icon: "fa-solid fa-motorcycle",
+    name: "DoorDash",
+    href: "/doordash-seller-management/",
+    body: "Local delivery retail and restaurants across North America — merchant onboarding, menu and catalog quality, commission-plan economics and DashPass visibility.",
+    explore: "DoorDash services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Grailed",
+    href: "/grailed-seller-management/",
+    body: "Menswear resale marketplace — measurements and condition grading, offer-floor pricing, high-value authentication and net-payout modelling.",
+    explore: "Grailed services →",
+  },
+  {
+    icon: "fa-solid fa-leaf",
+    name: "iHerb",
+    href: "/iherb-seller-management/",
+    body: "Global wellness retail — curated brand onboarding, supplement-facts and claims compliance, wholesale margin modelling and cross-border shipping rules.",
+    explore: "iHerb services →",
   },
 ];
 
@@ -741,6 +762,62 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Nigeria marketplace — naira pricing, regional delivery performance, failed-delivery costs and Yakata sale planning.",
     explore: "Konga services →",
   },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Blibli",
+    href: "/blibli-seller-management/",
+    body: "Indonesia marketplace — official store operations, Bahasa Indonesia localisation, archipelago logistics and double-date campaign planning.",
+    explore: "Blibli services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "11Street",
+    href: "/11street-seller-management/",
+    body: "Korea open market — local seller requirements, Korean listings, deal and coupon economics and SK Planet channel operations.",
+    explore: "11Street services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Yahoo Shopping Japan",
+    href: "/yahoo-shopping-japan-management/",
+    body: "Japan storefronts under LY Corporation — Japanese-language operations, PayPay point ecosystem and local entity or agency routes.",
+    explore: "Yahoo Shopping Japan services →",
+  },
+  {
+    icon: "fa-solid fa-plug",
+    name: "Coolblue",
+    href: "/coolblue-seller-management/",
+    body: "Netherlands and Belgium electronics — curated partner onboarding, service-led delivery and returns, and Dutch-language content standards.",
+    explore: "Coolblue services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "La Redoute",
+    href: "/la-redoute-seller-management/",
+    body: "French fashion and home marketplace — French-native catalogue, EU labelling compliance, soldes calendar and returns management.",
+    explore: "La Redoute services →",
+  },
+  {
+    icon: "fa-solid fa-screwdriver-wrench",
+    name: "Leroy Merlin",
+    href: "/leroy-merlin-seller-management/",
+    body: "DIY and home-improvement marketplaces by country — technical specifications, compatibility data and bulky-goods logistics.",
+    explore: "Leroy Merlin services →",
+  },
+  {
+    icon: "fa-solid fa-dumbbell",
+    name: "Decathlon Marketplace",
+    href: "/decathlon-marketplace-management/",
+    body: "Sports marketplace beside Decathlon ranges — category fit by sport and level, sizing and returns, seasonal sporting calendar.",
+    explore: "Decathlon Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Argos",
+    href: "/argos-seller-management/",
+    body: "UK retail within the Sainsbury's group — curated supplier onboarding, range fit, peak-season planning and fulfilment standards.",
+    explore: "Argos services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -806,6 +883,13 @@ const b2bMarketplaces: PlatformCard[] = [
     href: "/europages-b2b-agency/",
     body: "European B2B directory and lead platform — multilingual company profile, catalog visibility and inquiry generation across EU markets.",
     explore: "Europages B2B services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "TradeIndia",
+    href: "/tradeindia-b2b-agency/",
+    body: "India B2B lead-generation directory — membership tiers, catalog and keyword visibility, enquiry quality and response-speed systems.",
+    explore: "TradeIndia services →",
   },
 ];
 
@@ -1010,8 +1094,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                One hundred platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — seventeen store platforms, seventy-four consumer marketplaces and nine
+                One hundred and twelve platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — seventeen store platforms, eighty-five consumer marketplaces and ten
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
