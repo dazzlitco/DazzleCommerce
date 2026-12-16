@@ -76,7 +76,7 @@ const groups: SitemapGroup[] = [
       { title: "Product Photography", href: "/ecommerce-product-photography/", desc: "Catalogue, lifestyle, 360 and fit imagery, shot to channel specs" },
       { title: "eCommerce App Development", href: "/ecommerce-app-development/", desc: "Shopping apps, progressive web apps and private platform apps" },
       { title: "eCommerce Web Design", href: "/ecommerce-web-design/", desc: "UX research, templates, design systems and accessibility" },
-      { title: "Platforms We Support", href: "/platforms/", desc: "All 57 store platforms and marketplaces, each with its own page" },
+      { title: "Platforms We Support", href: "/platforms/", desc: "All 64 store platforms and marketplaces, each with its own page" },
     ],
   },
   {
@@ -122,7 +122,7 @@ const groups: SitemapGroup[] = [
     icon: "fa-solid fa-store",
     id: "platforms-marketplaces",
     entries: [
-      { title: "Platforms We Work With", href: "/platforms/", desc: "All 57 store platforms and marketplaces we manage" },
+      { title: "Platforms We Work With", href: "/platforms/", desc: "All 64 store platforms and marketplaces we manage" },
       { title: "Shopify", href: "/shopify-agency/", desc: "Shopify and Shopify Plus management, marketing and development" },
       { title: "WooCommerce", href: "/woocommerce-agency/", desc: "WooCommerce store management, maintenance and growth" },
       { title: "BigCommerce", href: "/bigcommerce-agency/", desc: "BigCommerce management, multi-storefront and headless work" },
@@ -180,6 +180,13 @@ const groups: SitemapGroup[] = [
       { title: "Digitec Galaxus", href: "/digitec-galaxus-seller-management/", desc: "Digitec Galaxus seller management" },
       { title: "ASOS Marketplace", href: "/asos-marketplace-seller-management/", desc: "ASOS Marketplace seller management" },
       { title: "About You", href: "/about-you-seller-management/", desc: "About You seller management" },
+      { title: "PrestaShop", href: "/prestashop-agency/", desc: "PrestaShop store management, multilingual SEO and growth" },
+      { title: "OpenCart", href: "/opencart-agency/", desc: "OpenCart store management, extensions and growth" },
+      { title: "Ecwid", href: "/ecwid-agency/", desc: "Ecwid by Lightspeed store management and multichannel growth" },
+      { title: "Webflow Ecommerce", href: "/webflow-ecommerce-agency/", desc: "Webflow Ecommerce design, CMS builds, management and growth" },
+      { title: "Salesforce Commerce Cloud", href: "/salesforce-commerce-cloud-agency/", desc: "Salesforce Commerce Cloud B2C and B2B storefront management and growth" },
+      { title: "Salla", href: "/salla-agency/", desc: "Salla store management and growth in Saudi Arabia" },
+      { title: "Zid", href: "/zid-agency/", desc: "Zid store management and growth in Saudi Arabia" },
     ],
   },
   {

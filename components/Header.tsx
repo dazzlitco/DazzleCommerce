@@ -138,11 +138,18 @@ const LINK_LOGO_IMAGES: Record<string, string> = {
   "Digitec Galaxus": "/images/platform-digitec-galaxus.webp",
   "ASOS Marketplace": "/images/platform-asos-marketplace.webp",
   "About You": "/images/platform-about-you.webp",
+  "PrestaShop": "/images/platform-prestashop.webp",
+  "OpenCart": "/images/platform-opencart.webp",
+  "Ecwid": "/images/platform-ecwid.webp",
+  "Webflow Ecommerce": "/images/platform-webflow.webp",
+  "Salesforce Commerce Cloud": "/images/platform-salesforce.webp",
+  "Salla": "/images/platform-salla.webp",
+  "Zid": "/images/platform-zid.webp",
 };
 
 /* Wide wordmark logos that render illegibly small in the standard 44px
    tile: these get a 64px tile with the logo filling its width. */
-const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You"]);
+const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid"]);
 
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,
@@ -593,26 +600,26 @@ export default function Header() {
               Platforms <span className="caret">▾</span>
             </Link>
             <div className="mega mega-platforms">
-              {/* Phase 3: 57 platforms — compact rows (inline, globals.css
-                  untouched) so 20/17/20 columns fit without scrolling. */}
+              {/* Phase 4: 64 platforms — compact rows (inline, globals.css
+                  untouched) so 22/22/20 columns fit without scrolling. */}
               <style>{`
-                .mega-platforms .mega-shell { padding: 16px 20px 16px 24px; }
+                .mega-platforms .mega-shell { padding: 14px 20px 14px 24px; }
                 .mega-platforms .mega-head { margin-bottom: 6px; }
                 .mega-platforms .mega-group + .mega-group { margin-top: 7px; }
                 .mega-platforms .mega-col-title { margin-bottom: 3px; font-size: 0.68rem; }
                 .mega-platforms .mega-list { gap: 0; }
-                .mega-platforms .mega-cols a { padding: 1.5px 22px 1.5px 6px; font-size: 0.86rem; gap: 8px; }
-                .mega-platforms .mega-link-icon { height: 25px; }
-                .mega-platforms .mega-link-icon img.mega-logo-img { max-height: 22px; }
-                .mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-height: 23px; }
+                .mega-platforms .mega-cols a { padding: 1px 22px 1px 6px; font-size: 0.85rem; gap: 8px; }
+                .mega-platforms .mega-link-icon { height: 23px; }
+                .mega-platforms .mega-link-icon img.mega-logo-img { max-height: 20px; }
+                .mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-height: 21px; }
               `}</style>
               <div className="mega-shell">
                 <div className="mega-cols">
                   <p className="mega-head">Where we work</p>
-                  {/* Phase 3 rebalance (57): Storefronts+Europe 20,
-                      Global+LatAm/MENA/Africa 17, Asia-Pacific+B2B 20. */}
-                  <MegaCol groups={[platformsGroups[0], platformsGroups[2]]} />
-                  <MegaCol groups={[platformsGroups[1], platformsGroups[5]]} />
+                  {/* Phase 4 rebalance (64): Storefronts+Global 22,
+                      Europe+LatAm/MENA/Africa 22, Asia-Pacific+B2B 20. */}
+                  <MegaCol groups={[platformsGroups[0], platformsGroups[1]]} />
+                  <MegaCol groups={[platformsGroups[2], platformsGroups[5]]} />
                   <MegaCol groups={[platformsGroups[4], platformsGroups[3]]} />
                 </div>
                 <PlatformsMotion foot={<MegaFooter foot={platformsFoot} />} />

@@ -207,6 +207,27 @@ export default function Footer() {
                 <Link prefetch={false} href="/adobe-commerce-agency/">Adobe Commerce</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/prestashop-agency/">PrestaShop</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/opencart-agency/">OpenCart</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/ecwid-agency/">Ecwid</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/webflow-ecommerce-agency/">Webflow Ecommerce</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/salesforce-commerce-cloud-agency/">Salesforce Commerce Cloud</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/salla-agency/">Salla</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/zid-agency/">Zid</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/amazon-agency/">Amazon</Link>
               </li>
               <li>

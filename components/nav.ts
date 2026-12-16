@@ -24,6 +24,13 @@ export const platformsLinks: NavLink[] = [
   { label: "Adobe Commerce", href: "/adobe-commerce-agency/" },
   { label: "Wix", href: "/wix-agency/" },
   { label: "Squarespace", href: "/squarespace-agency/" },
+  { label: "PrestaShop", href: "/prestashop-agency/" },
+  { label: "OpenCart", href: "/opencart-agency/" },
+  { label: "Ecwid", href: "/ecwid-agency/" },
+  { label: "Webflow Ecommerce", href: "/webflow-ecommerce-agency/" },
+  { label: "Salesforce Commerce Cloud", href: "/salesforce-commerce-cloud-agency/" },
+  { label: "Salla", href: "/salla-agency/" },
+  { label: "Zid", href: "/zid-agency/" },
   { label: "Amazon", href: "/amazon-agency/" },
   { label: "Walmart", href: "/walmart-marketplace-management/" },
   { label: "eBay", href: "/ebay-store-management/" },
@@ -115,6 +122,13 @@ export const platformsGroups: NavGroup[] = [
       { label: "Adobe Commerce", href: "/adobe-commerce-agency/" },
       { label: "Wix", href: "/wix-agency/" },
       { label: "Squarespace", href: "/squarespace-agency/" },
+  { label: "PrestaShop", href: "/prestashop-agency/" },
+  { label: "OpenCart", href: "/opencart-agency/" },
+  { label: "Ecwid", href: "/ecwid-agency/" },
+  { label: "Webflow Ecommerce", href: "/webflow-ecommerce-agency/" },
+  { label: "Salesforce Commerce Cloud", href: "/salesforce-commerce-cloud-agency/" },
+  { label: "Salla", href: "/salla-agency/" },
+  { label: "Zid", href: "/zid-agency/" },
     ],
   },
   {
@@ -208,7 +222,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 57 platforms", href: "/platforms/" },
+  cta: { label: "See all 64 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {

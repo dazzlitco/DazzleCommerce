@@ -517,3 +517,6 @@ Shein, Wayfair, Cdiscount, eMAG, Hepsiburada, Vinted, JD Worldwide, Naver Shoppi
 
 ### 2026-12-15 — Platform expansion Phase 3 (45→57)
 Magalu, Falabella, Myntra, Pinduoduo, Douyin, Tiki, Kogan, Namshi, Alza, Digitec Galaxus, ASOS Marketplace, About You. Sitemap 213.
+
+### 2026-12-15 — Platform expansion Phase 4 storefronts (57→64)
+PrestaShop, OpenCart, Ecwid, Webflow, Salesforce Commerce Cloud, Salla, Zid. Sitemap 220.
