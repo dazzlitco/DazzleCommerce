@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 64 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 76 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 64 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 76 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 64 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 76 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all sixty-four platforms for one client?",
+    q: "Do you work on all seventy-six platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,10 +77,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "64", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "13", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "47", label: "Marketplaces" },
-  { icon: "fa-solid fa-chart-column", value: "4", label: "B2B marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "76", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "14", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "55", label: "Marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "7", label: "B2B marketplaces" },
 ];
 
 const trustBadges = [
@@ -189,6 +189,13 @@ const storePlatforms: PlatformCard[] = [
     body: "Zid store management and growth in Saudi Arabia — Zid Pay, Zid Ship and Arabic-first storefronts with marketing, SEO, PPC, CRO and retention.",
     explore: "Zid agency services →",
   },
+  {
+    icon: "fa-solid fa-layer-group",
+    name: "VTEX",
+    href: "/vtex-agency/",
+    body: "Composable commerce for mid-market and enterprise brands — VTEX storefronts, marketplace and B2B modules, order management, marketing, SEO, PPC, CRO and retention.",
+    explore: "VTEX agency services →",
+  },
 ];
 
 const globalMarketplaces: PlatformCard[] = [
@@ -254,6 +261,41 @@ const globalMarketplaces: PlatformCard[] = [
     href: "/wayfair-seller-management/",
     body: "Home and furniture specialist across North America and Europe — catalog and imagery standards, Wayfair ads and delivery performance.",
     explore: "Wayfair services →",
+  },
+  {
+    icon: "fa-brands fa-instagram",
+    name: "Instagram Shopping",
+    href: "/instagram-shopping-management/",
+    body: "Instagram Shop and product catalog setup, shoppable posts and Reels, creator and affiliate commerce, checkout optimisation and paid social that converts discovery into orders.",
+    explore: "Instagram Shopping services →",
+  },
+  {
+    icon: "fa-brands fa-facebook",
+    name: "Facebook Shops",
+    href: "/facebook-shops-management/",
+    body: "Facebook Shop and Commerce Manager operations, catalog quality, Advantage+ catalogue ads, Marketplace presence and retargeting across Meta surfaces.",
+    explore: "Facebook Shops services →",
+  },
+  {
+    icon: "fa-brands fa-pinterest",
+    name: "Pinterest Shopping",
+    href: "/pinterest-shopping-management/",
+    body: "Pinterest product catalogs, Shopping ads, Idea Pins and seasonal discovery planning for visual, intent-led categories like home, fashion and beauty.",
+    explore: "Pinterest Shopping services →",
+  },
+  {
+    icon: "fa-brands fa-youtube",
+    name: "YouTube Shopping",
+    href: "/youtube-shopping-management/",
+    body: "YouTube Shopping and product tagging, creator storefronts, shoppable video and Shorts, and demand generation that turns viewing into buying.",
+    explore: "YouTube Shopping services →",
+  },
+  {
+    icon: "fa-solid fa-paw",
+    name: "Chewy",
+    href: "/chewy-seller-management/",
+    body: "Pet-specialist marketplace across North America — catalog and content standards, Chewy advertising, Autoship economics and review management.",
+    explore: "Chewy services →",
   },
 ];
 
@@ -524,6 +566,27 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Pan-European fashion — partner onboarding, size and returns management, and localised content across European markets.",
     explore: "About You services →",
   },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Mercari",
+    href: "/mercari-seller-management/",
+    body: "Resale marketplace strength in the US and Japan — listing quality, pricing, promoted listings and sell-through for professional sellers.",
+    explore: "Mercari services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Depop",
+    href: "/depop-seller-management/",
+    body: "Gen-Z fashion resale across the UK, US and Europe — shop presentation, listing quality, pricing and community-led sell-through.",
+    explore: "Depop services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Gmarket",
+    href: "/gmarket-seller-management/",
+    body: "South Korea — Gmarket seller operations, Korean listings, promotions and delivery performance alongside Coupang and Naver.",
+    explore: "Gmarket services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -554,6 +617,27 @@ const b2bMarketplaces: PlatformCard[] = [
     href: "/dhgate-b2b-agency/",
     body: "Small-lot wholesale and cross-border dropshipping. Lot and tier pricing, sponsored ads, disputes and fulfilment strategy.",
     explore: "DHgate B2B services →",
+  },
+  {
+    icon: "fa-solid fa-boxes-packing",
+    name: "Faire",
+    href: "/faire-wholesale-management/",
+    body: "North American and European wholesale marketplace — brand storefront, retailer acquisition, Faire Direct, promotions and reorder economics.",
+    explore: "Faire wholesale services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Ankorstore",
+    href: "/ankorstore-wholesale-management/",
+    body: "European B2B wholesale marketplace — brand storefront, retailer matching, minimum-order strategy and cross-border wholesale growth.",
+    explore: "Ankorstore wholesale services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "IndiaMART",
+    href: "/indiamart-b2b-agency/",
+    body: "India's largest B2B marketplace — supplier profile and catalog, buy-lead and inquiry handling, and domestic and export buyer acquisition.",
+    explore: "IndiaMART B2B services →",
   },
 ];
 
@@ -758,8 +842,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Sixty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — thirteen store platforms, forty-seven consumer marketplaces and four
+                Seventy-six platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — fourteen store platforms, fifty-five consumer marketplaces and seven
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -817,7 +901,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the thirteen platforms we manage end to end —
+              data and the margin structure. These are the fourteen platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">
@@ -896,7 +980,7 @@ export default function PlatformsPage() {
             </Pill>
             <h2>B2B &amp; wholesale marketplaces</h2>
             <p className="lead">
-              B2B changes the funnel entirely. Four marketplaces, no cart and no checkout —
+              B2B changes the funnel entirely. Seven marketplaces, no cart and no checkout —
               there is a search result, an inquiry, a quotation, a negotiation and eventually a
               wholesale order. It needs a different playbook, and we run it as one.
             </p>

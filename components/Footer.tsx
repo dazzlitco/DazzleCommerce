@@ -381,6 +381,42 @@ export default function Footer() {
                 <Link prefetch={false} href="/about-you-seller-management/">About You</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/instagram-shopping-management/">Instagram Shopping</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/facebook-shops-management/">Facebook Shops</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/pinterest-shopping-management/">Pinterest Shopping</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/youtube-shopping-management/">YouTube Shopping</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/faire-wholesale-management/">Faire</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/ankorstore-wholesale-management/">Ankorstore</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/indiamart-b2b-agency/">IndiaMART</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/chewy-seller-management/">Chewy</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/mercari-seller-management/">Mercari</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/depop-seller-management/">Depop</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/gmarket-seller-management/">Gmarket</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/vtex-agency/">VTEX</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

@@ -82,6 +82,18 @@ export const platformsLinks: NavLink[] = [
   { label: "Digitec Galaxus", href: "/digitec-galaxus-seller-management/" },
   { label: "ASOS Marketplace", href: "/asos-marketplace-seller-management/" },
   { label: "About You", href: "/about-you-seller-management/" },
+  { label: "Instagram Shopping", href: "/instagram-shopping-management/" },
+  { label: "Facebook Shops", href: "/facebook-shops-management/" },
+  { label: "Pinterest Shopping", href: "/pinterest-shopping-management/" },
+  { label: "YouTube Shopping", href: "/youtube-shopping-management/" },
+  { label: "Faire", href: "/faire-wholesale-management/" },
+  { label: "Ankorstore", href: "/ankorstore-wholesale-management/" },
+  { label: "IndiaMART", href: "/indiamart-b2b-agency/" },
+  { label: "Chewy", href: "/chewy-seller-management/" },
+  { label: "Mercari", href: "/mercari-seller-management/" },
+  { label: "Depop", href: "/depop-seller-management/" },
+  { label: "Gmarket", href: "/gmarket-seller-management/" },
+  { label: "VTEX", href: "/vtex-agency/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -129,6 +141,7 @@ export const platformsGroups: NavGroup[] = [
   { label: "Salesforce Commerce Cloud", href: "/salesforce-commerce-cloud-agency/" },
   { label: "Salla", href: "/salla-agency/" },
   { label: "Zid", href: "/zid-agency/" },
+      { label: "VTEX", href: "/vtex-agency/" },
     ],
   },
   {
@@ -143,6 +156,16 @@ export const platformsGroups: NavGroup[] = [
       { label: "Temu", href: "/temu-seller-management/" },
       { label: "Shein Marketplace", href: "/shein-seller-management/" },
       { label: "Wayfair", href: "/wayfair-seller-management/" },
+      { label: "Chewy", href: "/chewy-seller-management/" },
+    ],
+  },
+  {
+    title: "Social Commerce",
+    links: [
+      { label: "Instagram Shopping", href: "/instagram-shopping-management/" },
+      { label: "Facebook Shops", href: "/facebook-shops-management/" },
+      { label: "Pinterest Shopping", href: "/pinterest-shopping-management/" },
+      { label: "YouTube Shopping", href: "/youtube-shopping-management/" },
     ],
   },
   {
@@ -162,6 +185,7 @@ export const platformsGroups: NavGroup[] = [
       { label: "Digitec Galaxus", href: "/digitec-galaxus-seller-management/" },
       { label: "ASOS Marketplace", href: "/asos-marketplace-seller-management/" },
       { label: "About You", href: "/about-you-seller-management/" },
+      { label: "Depop", href: "/depop-seller-management/" },
     ],
   },
   {
@@ -171,6 +195,9 @@ export const platformsGroups: NavGroup[] = [
       { label: "1688.com", href: "/1688-b2b-agency/" },
       { label: "Made-in-China", href: "/made-in-china-b2b-agency/" },
       { label: "DHgate", href: "/dhgate-b2b-agency/" },
+      { label: "Faire", href: "/faire-wholesale-management/" },
+      { label: "Ankorstore", href: "/ankorstore-wholesale-management/" },
+      { label: "IndiaMART", href: "/indiamart-b2b-agency/" },
     ],
   },
   {
@@ -192,6 +219,8 @@ export const platformsGroups: NavGroup[] = [
       { label: "Douyin", href: "/douyin-seller-management/" },
       { label: "Tiki", href: "/tiki-seller-management/" },
       { label: "Kogan", href: "/kogan-seller-management/" },
+      { label: "Mercari", href: "/mercari-seller-management/" },
+      { label: "Gmarket", href: "/gmarket-seller-management/" },
     ],
   },
   {
@@ -222,7 +251,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 64 platforms", href: "/platforms/" },
+  cta: { label: "See all 76 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {

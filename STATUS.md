@@ -520,3 +520,6 @@ Magalu, Falabella, Myntra, Pinduoduo, Douyin, Tiki, Kogan, Namshi, Alza, Digitec
 
 ### 2026-12-15 — Platform expansion Phase 4 storefronts (57→64)
 PrestaShop, OpenCart, Ecwid, Webflow, Salesforce Commerce Cloud, Salla, Zid. Sitemap 220.
+
+### 2026-12-15 — Platform expansion Phase 5 (64→76)
+Instagram/Facebook/Pinterest/YouTube Shopping, Faire, Ankorstore, IndiaMART, Chewy, Mercari, Depop, Gmarket, VTEX. Sitemap 232.

@@ -145,11 +145,23 @@ const LINK_LOGO_IMAGES: Record<string, string> = {
   "Salesforce Commerce Cloud": "/images/platform-salesforce.webp",
   "Salla": "/images/platform-salla.webp",
   "Zid": "/images/platform-zid.webp",
+  "Instagram Shopping": "/images/platform-instagram.webp",
+  "Facebook Shops": "/images/platform-facebook.webp",
+  "Pinterest Shopping": "/images/platform-pinterest.webp",
+  "YouTube Shopping": "/images/platform-youtube.webp",
+  "Faire": "/images/platform-faire.webp",
+  "Ankorstore": "/images/platform-ankorstore.webp",
+  "IndiaMART": "/images/platform-indiamart.webp",
+  "Chewy": "/images/platform-chewy.webp",
+  "Mercari": "/images/platform-mercari.webp",
+  "Depop": "/images/platform-depop.webp",
+  "Gmarket": "/images/platform-gmarket.webp",
+  "VTEX": "/images/platform-vtex.webp",
 };
 
 /* Wide wordmark logos that render illegibly small in the standard 44px
    tile: these get a 64px tile with the logo filling its width. */
-const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid"]);
+const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid", "YouTube Shopping", "Faire", "Ankorstore", "IndiaMART", "Chewy", "Mercari", "Depop", "Gmarket", "VTEX"]);
 
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,
@@ -600,27 +612,27 @@ export default function Header() {
               Platforms <span className="caret">▾</span>
             </Link>
             <div className="mega mega-platforms">
-              {/* Phase 4: 64 platforms — compact rows (inline, globals.css
-                  untouched) so 22/22/20 columns fit without scrolling. */}
+              {/* Phase 5: 76 platforms — compact rows (inline, globals.css
+                  untouched) so 25/25/26 columns fit without scrolling. */}
               <style>{`
-                .mega-platforms .mega-shell { padding: 14px 20px 14px 24px; }
-                .mega-platforms .mega-head { margin-bottom: 6px; }
-                .mega-platforms .mega-group + .mega-group { margin-top: 7px; }
-                .mega-platforms .mega-col-title { margin-bottom: 3px; font-size: 0.68rem; }
+                .mega-platforms .mega-shell { padding: 10px 18px 10px 22px; }
+                .mega-platforms .mega-head { margin-bottom: 4px; }
+                .mega-platforms .mega-group + .mega-group { margin-top: 5px; }
+                .mega-platforms .mega-col-title { margin-bottom: 2px; font-size: 0.66rem; }
                 .mega-platforms .mega-list { gap: 0; }
-                .mega-platforms .mega-cols a { padding: 1px 22px 1px 6px; font-size: 0.85rem; gap: 8px; }
-                .mega-platforms .mega-link-icon { height: 23px; }
-                .mega-platforms .mega-link-icon img.mega-logo-img { max-height: 20px; }
-                .mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-height: 21px; }
+                .mega-platforms .mega-cols a { padding: 0 20px 0 5px; font-size: 0.82rem; line-height: 1.2; gap: 7px; }
+                .mega-platforms .mega-link-icon { height: 20px; }
+                .mega-platforms .mega-link-icon img.mega-logo-img { max-height: 17px; }
+                .mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-height: 18px; }
               `}</style>
               <div className="mega-shell">
                 <div className="mega-cols">
                   <p className="mega-head">Where we work</p>
-                  {/* Phase 4 rebalance (64): Storefronts+Global 22,
-                      Europe+LatAm/MENA/Africa 22, Asia-Pacific+B2B 20. */}
-                  <MegaCol groups={[platformsGroups[0], platformsGroups[1]]} />
-                  <MegaCol groups={[platformsGroups[2], platformsGroups[5]]} />
-                  <MegaCol groups={[platformsGroups[4], platformsGroups[3]]} />
+                  {/* Phase 5 rebalance (76): Storefronts+Social+B2B 25,
+                      Global+Europe 25, Asia-Pacific+LatAm/MENA/Africa 26. */}
+                  <MegaCol groups={[platformsGroups[0], platformsGroups[2], platformsGroups[4]]} />
+                  <MegaCol groups={[platformsGroups[1], platformsGroups[3]]} />
+                  <MegaCol groups={[platformsGroups[5], platformsGroups[6]]} />
                 </div>
                 <PlatformsMotion foot={<MegaFooter foot={platformsFoot} />} />
               </div>
