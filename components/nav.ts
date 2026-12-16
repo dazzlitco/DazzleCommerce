@@ -183,6 +183,23 @@ export const platformsLinks: NavLink[] = [
   { label: "Prom.ua", href: "/prom-ua-seller-management/" },
   { label: "Uzum Market", href: "/uzum-market-seller-management/" },
   { label: "Satu.kz", href: "/satu-kz-seller-management/" },
+  { label: "Facebook Marketplace", href: "/facebook-marketplace-seller-management/" },
+  { label: "Craigslist", href: "/craigslist-seller-management/" },
+  { label: "Kijiji", href: "/kijiji-seller-management/" },
+  { label: "Leboncoin", href: "/leboncoin-seller-management/" },
+  { label: "OLX", href: "/olx-seller-management/" },
+  { label: "Gumtree", href: "/gumtree-seller-management/" },
+  { label: "Jiji", href: "/jiji-seller-management/" },
+  { label: "Sahibinden", href: "/sahibinden-seller-management/" },
+  { label: "Wallapop", href: "/wallapop-seller-management/" },
+  { label: "Xianyu", href: "/xianyu-seller-management/" },
+  { label: "Karrot", href: "/karrot-seller-management/" },
+  { label: "Dubizzle", href: "/dubizzle-seller-management/" },
+  { label: "Bikroy", href: "/bikroy-seller-management/" },
+  { label: "Haraj", href: "/haraj-seller-management/" },
+  { label: "Bob Shop", href: "/bob-shop-seller-management/" },
+  { label: "Catawiki", href: "/catawiki-seller-management/" },
+  { label: "OfferUp", href: "/offerup-seller-management/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -419,6 +436,28 @@ export const platformsGroups: NavGroup[] = [
       { label: "Zando", href: "/zando-seller-management/" },
     ],
   },
+  {
+    title: "Classifieds & Local",
+    links: [
+      { label: "Facebook Marketplace", href: "/facebook-marketplace-seller-management/" },
+      { label: "Craigslist", href: "/craigslist-seller-management/" },
+      { label: "Kijiji", href: "/kijiji-seller-management/" },
+      { label: "Leboncoin", href: "/leboncoin-seller-management/" },
+      { label: "OLX", href: "/olx-seller-management/" },
+      { label: "Gumtree", href: "/gumtree-seller-management/" },
+      { label: "Jiji", href: "/jiji-seller-management/" },
+      { label: "Sahibinden", href: "/sahibinden-seller-management/" },
+      { label: "Wallapop", href: "/wallapop-seller-management/" },
+      { label: "Xianyu", href: "/xianyu-seller-management/" },
+      { label: "Karrot", href: "/karrot-seller-management/" },
+      { label: "Dubizzle", href: "/dubizzle-seller-management/" },
+      { label: "Bikroy", href: "/bikroy-seller-management/" },
+      { label: "Haraj", href: "/haraj-seller-management/" },
+      { label: "Bob Shop", href: "/bob-shop-seller-management/" },
+      { label: "Catawiki", href: "/catawiki-seller-management/" },
+      { label: "OfferUp", href: "/offerup-seller-management/" },
+    ],
+  },
 ];
 
 // Footer blocks at the bottom of each live mega-menu (verified against the
@@ -434,7 +473,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 165 platforms", href: "/platforms/" },
+  cta: { label: "See all 182 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {

@@ -684,6 +684,57 @@ export default function Footer() {
                 <Link prefetch={false} href="/satu-kz-seller-management/">Satu.kz</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/craigslist-seller-management/">Craigslist</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kijiji-seller-management/">Kijiji</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/leboncoin-seller-management/">Leboncoin</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/olx-seller-management/">OLX</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/gumtree-seller-management/">Gumtree</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/jiji-seller-management/">Jiji</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/sahibinden-seller-management/">Sahibinden</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/wallapop-seller-management/">Wallapop</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/xianyu-seller-management/">Xianyu</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/karrot-seller-management/">Karrot</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/dubizzle-seller-management/">Dubizzle</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/bikroy-seller-management/">Bikroy</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/haraj-seller-management/">Haraj</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/bob-shop-seller-management/">Bob Shop</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/catawiki-seller-management/">Catawiki</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/offerup-seller-management/">OfferUp</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>
