@@ -288,6 +288,23 @@ const groups: SitemapGroup[] = [
       { title: "Prom.ua", href: "/prom-ua-seller-management/", desc: "Prom.ua seller management" },
       { title: "Uzum Market", href: "/uzum-market-seller-management/", desc: "Uzum Market seller management" },
       { title: "Satu.kz", href: "/satu-kz-seller-management/", desc: "Satu.kz seller management" },
+      { title: "Facebook Marketplace", href: "/facebook-marketplace-seller-management/", desc: "Facebook Marketplace seller management" },
+      { title: "Craigslist", href: "/craigslist-seller-management/", desc: "Craigslist seller management" },
+      { title: "Kijiji", href: "/kijiji-seller-management/", desc: "Kijiji seller management" },
+      { title: "Leboncoin", href: "/leboncoin-seller-management/", desc: "Leboncoin seller management" },
+      { title: "OLX", href: "/olx-seller-management/", desc: "OLX seller management" },
+      { title: "Gumtree", href: "/gumtree-seller-management/", desc: "Gumtree seller management" },
+      { title: "Jiji", href: "/jiji-seller-management/", desc: "Jiji seller management" },
+      { title: "Sahibinden", href: "/sahibinden-seller-management/", desc: "Sahibinden seller management" },
+      { title: "Wallapop", href: "/wallapop-seller-management/", desc: "Wallapop seller management" },
+      { title: "Xianyu", href: "/xianyu-seller-management/", desc: "Xianyu seller management" },
+      { title: "Karrot", href: "/karrot-seller-management/", desc: "Karrot seller management" },
+      { title: "Dubizzle", href: "/dubizzle-seller-management/", desc: "Dubizzle seller management" },
+      { title: "Bikroy", href: "/bikroy-seller-management/", desc: "Bikroy seller management" },
+      { title: "Haraj", href: "/haraj-seller-management/", desc: "Haraj seller management" },
+      { title: "Bob Shop", href: "/bob-shop-seller-management/", desc: "Bob Shop seller management" },
+      { title: "Catawiki", href: "/catawiki-seller-management/", desc: "Catawiki seller management" },
+      { title: "OfferUp", href: "/offerup-seller-management/", desc: "OfferUp seller management" },
     ],
   },
   {
@@ -458,7 +475,7 @@ export default function SiteMapPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               All Pages
             </Pill>
-            <h2 className="sm-h2">335 destinations across nine groups</h2>
+            <h2 className="sm-h2">352 destinations across nine groups</h2>
             <p className="sm-index-note">
               Human-readable version. Search engines should use the{" "}
               <Link href="/sitemap.xml">XML sitemap</Link>.

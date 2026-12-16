@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 165 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 182 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 165 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 182 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 165 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 182 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all one hundred and sixty-five platforms for one client?",
+    q: "Do you work on all one hundred and eighty-two platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,9 +77,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "165", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "182", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "30", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "124", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "141", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "11", label: "B2B marketplaces" },
 ];
 
@@ -1182,6 +1182,125 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Kazakhstan B2B and B2C marketplace — Kazakh and Russian listings and regional delivery planning.",
     explore: "Satu.kz services →",
   },
+  {
+    icon: "fa-brands fa-facebook",
+    name: "Facebook Marketplace",
+    href: "/facebook-marketplace-seller-management/",
+    body: "Local classifieds plus shipped Commerce listings — distinct from Facebook Shops, with Messenger-led selling and eligibility rules.",
+    explore: "Facebook Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-newspaper",
+    name: "Craigslist",
+    href: "/craigslist-seller-management/",
+    body: "City-by-city US classifieds — local pickup, no checkout, category posting discipline and scam screening.",
+    explore: "Craigslist services →",
+  },
+  {
+    icon: "fa-solid fa-leaf",
+    name: "Kijiji",
+    href: "/kijiji-seller-management/",
+    body: "Canada's local classifieds — city targeting, English and French listings, optional paid visibility.",
+    explore: "Kijiji services →",
+  },
+  {
+    icon: "fa-solid fa-bullhorn",
+    name: "Leboncoin",
+    href: "/leboncoin-seller-management/",
+    body: "France's leading classifieds — French copy, pro accounts, secure payment and delivery where eligible.",
+    explore: "Leboncoin services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "OLX",
+    href: "/olx-seller-management/",
+    body: "Country classifieds across India, Indonesia, Brazil, Poland and more — local language, chat-led deals.",
+    explore: "OLX services →",
+  },
+  {
+    icon: "fa-solid fa-tree",
+    name: "Gumtree",
+    href: "/gumtree-seller-management/",
+    body: "UK, Australia and South Africa local ads — motors, property and goods, distance-led search.",
+    explore: "Gumtree services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Jiji",
+    href: "/jiji-seller-management/",
+    body: "African classifieds led by Nigeria — mobile-first, call and chat, premium boosts.",
+    explore: "Jiji services →",
+  },
+  {
+    icon: "fa-solid fa-car",
+    name: "Sahibinden",
+    href: "/sahibinden-seller-management/",
+    body: "Türkiye's classifieds giant — Turkish ads for vehicles, property and goods, province targeting.",
+    explore: "Sahibinden services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Wallapop",
+    href: "/wallapop-seller-management/",
+    body: "Spain and Italy resale — local meetups plus shipped in-app payment, Spanish and Italian copy.",
+    explore: "Wallapop services →",
+  },
+  {
+    icon: "fa-solid fa-fish",
+    name: "Xianyu",
+    href: "/xianyu-seller-management/",
+    body: "Alibaba's China second-hand platform — real-name verification, Alipay escrow, local partner routes.",
+    explore: "Xianyu services →",
+  },
+  {
+    icon: "fa-solid fa-carrot",
+    name: "Karrot",
+    href: "/karrot-seller-management/",
+    body: "Korea's hyperlocal neighbourhood marketplace — verified radius, manner ratings, meetup-first.",
+    explore: "Karrot services →",
+  },
+  {
+    icon: "fa-solid fa-building",
+    name: "Dubizzle",
+    href: "/dubizzle-seller-management/",
+    body: "UAE and Gulf classifieds — motors, property and goods, qualified calls and viewings, no checkout.",
+    explore: "Dubizzle services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Bikroy",
+    href: "/bikroy-seller-management/",
+    body: "Bangladesh classifieds — Bangla and English search, city locality, inspect-and-collect selling.",
+    explore: "Bikroy services →",
+  },
+  {
+    icon: "fa-solid fa-mosque",
+    name: "Haraj",
+    href: "/haraj-seller-management/",
+    body: "Saudi classifieds — Arabic-first listings for cars, property and goods, district-level targeting.",
+    explore: "Haraj services →",
+  },
+  {
+    icon: "fa-solid fa-gavel",
+    name: "Bob Shop",
+    href: "/bob-shop-seller-management/",
+    body: "South Africa auction and marketplace — auction vs Buy Now formats, ratings and courier economics.",
+    explore: "Bob Shop services →",
+  },
+  {
+    icon: "fa-solid fa-landmark",
+    name: "Catawiki",
+    href: "/catawiki-seller-management/",
+    body: "EU curated auctions — expert review, provenance dossiers, estimates, reserves and insured shipping.",
+    explore: "Catawiki services →",
+  },
+  {
+    icon: "fa-solid fa-handshake",
+    name: "OfferUp",
+    href: "/offerup-seller-management/",
+    body: "US local marketplace — pickup-first selling, shipping where eligible, safe-exchange routines.",
+    explore: "OfferUp services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -1465,8 +1584,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                One hundred and sixty-five platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — thirty store platforms, one hundred and twenty-four consumer marketplaces and eleven
+                One hundred and eighty-two platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — thirty store platforms, one hundred and forty-one consumer marketplaces and eleven
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
