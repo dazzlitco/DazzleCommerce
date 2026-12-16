@@ -453,6 +453,42 @@ export default function Footer() {
                 <Link prefetch={false} href="/snapchat-shopping-management/">Snapchat Shopping</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/whatnot-seller-management/">Whatnot</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/goat-seller-management/">GOAT</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/zepto-seller-management/">Zepto</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/bigbasket-seller-management/">BigBasket</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/nykaa-seller-management/">Nykaa</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/ajio-seller-management/">Ajio</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/trade-me-seller-management/">Trade Me</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/manomano-seller-management/">ManoMano</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/mediamarkt-seller-management/">MediaMarkt</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/fnac-seller-management/">Fnac</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/talabat-seller-management/">Talabat</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/konga-seller-management/">Konga</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

@@ -526,3 +526,6 @@ Instagram/Facebook/Pinterest/YouTube Shopping, Faire, Ankorstore, IndiaMART, Che
 
 ### 2026-12-16 — Platform expansion Phase 6 (76→88)
 Poshmark, StockX, Houzz, Instacart, Blinkit, Global Sources, Europages, Shopware, commercetools, Lightspeed, Carousell, Snapchat Shopping. Sitemap 244.
+
+### 2026-12-16 — Platform expansion Phase 7 (88→100)
+Whatnot, GOAT, Zepto, BigBasket, Nykaa, Ajio, Trade Me, ManoMano, MediaMarkt, Fnac, Talabat, Konga. Sitemap 256.
