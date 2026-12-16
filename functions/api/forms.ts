@@ -14,11 +14,13 @@ interface Env {
   RESEND_API_KEY?: string;
   FORM_TO_EMAIL?: string;
   FORM_FROM_EMAIL?: string;
+  APPS_SCRIPT_URL?: string;
 }
 
 interface PagesContext {
   request: Request;
   env: Env;
+  waitUntil: (promise: Promise<unknown>) => void;
 }
 
 const FORM_SUBJECTS: Record<string, string> = {
@@ -211,6 +213,43 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
 
   if (!resendResponse.ok) {
     return json(502, { ok: false, error: "email_failed" });
+  }
+
+  // Mirror into the "Website Lead Intelligence" Google Sheet,
+  // "Dazzle Commerce" tab (fire-and-forget: a sheet problem must
+  // never fail a submission that already reached the inboxes).
+  if (env.APPS_SCRIPT_URL) {
+    const pick = (...keys: string[]): string => {
+      for (const k of keys) {
+        const hit = clean.find(([key]) => key.toLowerCase() === k);
+        if (hit && hit[1].trim()) return hit[1].trim();
+      }
+      return "";
+    };
+    const fullName =
+      pick("name", "fullname", "full_name") ||
+      [pick("firstname", "first_name"), pick("lastname", "last_name")]
+        .filter(Boolean)
+        .join(" ");
+    context.waitUntil(
+      fetch(env.APPS_SCRIPT_URL, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          submitted_at: new Date().toISOString(),
+          name: fullName,
+          email: submitterEmail,
+          phone: pick("phone", "whatsapp", "mobile"),
+          url: pick("website", "storeurl", "store_url", "url"),
+          business: lines.join("\n"),
+          managed: "",
+          services: formId,
+          page: request.headers.get("referer") || "",
+          source: "dazzlecommerce-" + formId,
+          website_tab: "Dazzle Commerce",
+        }),
+      }).catch(() => {}),
+    );
   }
 
   return json(200, { ok: true });
