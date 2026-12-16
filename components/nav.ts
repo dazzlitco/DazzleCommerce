@@ -200,6 +200,23 @@ export const platformsLinks: NavLink[] = [
   { label: "Bob Shop", href: "/bob-shop-seller-management/" },
   { label: "Catawiki", href: "/catawiki-seller-management/" },
   { label: "OfferUp", href: "/offerup-seller-management/" },
+  { label: "Farfetch", href: "/farfetch-seller-management/" },
+  { label: "Mytheresa", href: "/mytheresa-seller-management/" },
+  { label: "SSENSE", href: "/ssense-seller-management/" },
+  { label: "Vestiaire Collective", href: "/vestiaire-collective-seller-management/" },
+  { label: "The RealReal", href: "/the-realreal-seller-management/" },
+  { label: "ThredUp", href: "/thredup-seller-management/" },
+  { label: "Reverb", href: "/reverb-seller-management/" },
+  { label: "Discogs", href: "/discogs-seller-management/" },
+  { label: "AbeBooks", href: "/abebooks-seller-management/" },
+  { label: "1stDibs", href: "/1stdibs-seller-management/" },
+  { label: "Chairish", href: "/chairish-seller-management/" },
+  { label: "Artsy", href: "/artsy-seller-management/" },
+  { label: "Redbubble", href: "/redbubble-seller-management/" },
+  { label: "Society6", href: "/society6-seller-management/" },
+  { label: "Zazzle", href: "/zazzle-seller-management/" },
+  { label: "Creative Market", href: "/creative-market-seller-management/" },
+  { label: "Envato Market", href: "/envato-market-seller-management/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -458,6 +475,28 @@ export const platformsGroups: NavGroup[] = [
       { label: "OfferUp", href: "/offerup-seller-management/" },
     ],
   },
+  {
+    title: "Niche & Vertical",
+    links: [
+      { label: "Farfetch", href: "/farfetch-seller-management/" },
+      { label: "Mytheresa", href: "/mytheresa-seller-management/" },
+      { label: "SSENSE", href: "/ssense-seller-management/" },
+      { label: "Vestiaire Collective", href: "/vestiaire-collective-seller-management/" },
+      { label: "The RealReal", href: "/the-realreal-seller-management/" },
+      { label: "ThredUp", href: "/thredup-seller-management/" },
+      { label: "Reverb", href: "/reverb-seller-management/" },
+      { label: "Discogs", href: "/discogs-seller-management/" },
+      { label: "AbeBooks", href: "/abebooks-seller-management/" },
+      { label: "1stDibs", href: "/1stdibs-seller-management/" },
+      { label: "Chairish", href: "/chairish-seller-management/" },
+      { label: "Artsy", href: "/artsy-seller-management/" },
+      { label: "Redbubble", href: "/redbubble-seller-management/" },
+      { label: "Society6", href: "/society6-seller-management/" },
+      { label: "Zazzle", href: "/zazzle-seller-management/" },
+      { label: "Creative Market", href: "/creative-market-seller-management/" },
+      { label: "Envato Market", href: "/envato-market-seller-management/" },
+    ],
+  },
 ];
 
 // Footer blocks at the bottom of each live mega-menu (verified against the
@@ -473,7 +512,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 182 platforms", href: "/platforms/" },
+  cta: { label: "See all 199 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {

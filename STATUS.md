@@ -541,3 +541,6 @@ Wildberries, Ozon, Yandex Market, MegaMarket, Lamoda, Avito, VK Market, M.Video,
 
 ### 2026-12-16 — Classifieds/local platforms (165→182)
 Facebook Marketplace, Craigslist, Kijiji, Leboncoin, OLX, Gumtree, Jiji, Sahibinden, Wallapop, Xianyu, Karrot, Dubizzle, Bikroy, Haraj, Bob Shop, Catawiki, OfferUp. Sitemap 338.
+
+### 2026-12-16 — Niche/vertical platforms (182→199)
+Farfetch, Mytheresa, SSENSE, Vestiaire Collective, The RealReal, ThredUp, Reverb, Discogs, AbeBooks, 1stDibs, Chairish, Artsy, Redbubble, Society6, Zazzle, Creative Market, Envato Market. Sitemap 355.

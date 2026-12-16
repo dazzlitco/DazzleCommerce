@@ -735,6 +735,57 @@ export default function Footer() {
                 <Link prefetch={false} href="/offerup-seller-management/">OfferUp</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/farfetch-seller-management/">Farfetch</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/mytheresa-seller-management/">Mytheresa</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/ssense-seller-management/">SSENSE</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/vestiaire-collective-seller-management/">Vestiaire Collective</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/the-realreal-seller-management/">The RealReal</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/thredup-seller-management/">ThredUp</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/reverb-seller-management/">Reverb</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/discogs-seller-management/">Discogs</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/abebooks-seller-management/">AbeBooks</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/1stdibs-seller-management/">1stDibs</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/chairish-seller-management/">Chairish</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/artsy-seller-management/">Artsy</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/redbubble-seller-management/">Redbubble</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/society6-seller-management/">Society6</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/zazzle-seller-management/">Zazzle</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/creative-market-seller-management/">Creative Market</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/envato-market-seller-management/">Envato Market</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>
