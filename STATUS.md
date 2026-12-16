@@ -529,3 +529,6 @@ Poshmark, StockX, Houzz, Instacart, Blinkit, Global Sources, Europages, Shopware
 
 ### 2026-12-16 — Platform expansion Phase 7 (88→100)
 Whatnot, GOAT, Zepto, BigBasket, Nykaa, Ajio, Trade Me, ManoMano, MediaMarkt, Fnac, Talabat, Konga. Sitemap 256.
+
+### 2026-12-16 — Platform expansion Phase 8 (100→112)
+DoorDash, Grailed, iHerb, Blibli, 11Street, Yahoo Shopping Japan, TradeIndia, Coolblue, La Redoute, Leroy Merlin, Decathlon, Argos. Sitemap 268.

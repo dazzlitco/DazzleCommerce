@@ -489,6 +489,42 @@ export default function Footer() {
                 <Link prefetch={false} href="/konga-seller-management/">Konga</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/doordash-seller-management/">DoorDash</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/grailed-seller-management/">Grailed</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/iherb-seller-management/">iHerb</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/blibli-seller-management/">Blibli</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/11street-seller-management/">11Street</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/yahoo-shopping-japan-management/">Yahoo Shopping Japan</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/tradeindia-b2b-agency/">TradeIndia</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/coolblue-seller-management/">Coolblue</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/la-redoute-seller-management/">La Redoute</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/leroy-merlin-seller-management/">Leroy Merlin</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/decathlon-marketplace-management/">Decathlon Marketplace</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/argos-seller-management/">Argos</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

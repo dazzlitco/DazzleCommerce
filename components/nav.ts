@@ -118,6 +118,18 @@ export const platformsLinks: NavLink[] = [
       { label: "Shopware", href: "/shopware-agency/" },
       { label: "commercetools", href: "/commercetools-agency/" },
       { label: "Lightspeed", href: "/lightspeed-agency/" },
+  { label: "DoorDash", href: "/doordash-seller-management/" },
+  { label: "Grailed", href: "/grailed-seller-management/" },
+  { label: "iHerb", href: "/iherb-seller-management/" },
+  { label: "Blibli", href: "/blibli-seller-management/" },
+  { label: "11Street", href: "/11street-seller-management/" },
+  { label: "Yahoo Shopping Japan", href: "/yahoo-shopping-japan-management/" },
+  { label: "TradeIndia", href: "/tradeindia-b2b-agency/" },
+  { label: "Coolblue", href: "/coolblue-seller-management/" },
+  { label: "La Redoute", href: "/la-redoute-seller-management/" },
+  { label: "Leroy Merlin", href: "/leroy-merlin-seller-management/" },
+  { label: "Decathlon Marketplace", href: "/decathlon-marketplace-management/" },
+  { label: "Argos", href: "/argos-seller-management/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -190,6 +202,9 @@ export const platformsGroups: NavGroup[] = [
       { label: "Instacart", href: "/instacart-seller-management/" },
       { label: "Whatnot", href: "/whatnot-seller-management/" },
       { label: "GOAT", href: "/goat-seller-management/" },
+      { label: "DoorDash", href: "/doordash-seller-management/" },
+      { label: "Grailed", href: "/grailed-seller-management/" },
+      { label: "iHerb", href: "/iherb-seller-management/" },
     ],
   },
   {
@@ -223,6 +238,11 @@ export const platformsGroups: NavGroup[] = [
       { label: "ManoMano", href: "/manomano-seller-management/" },
       { label: "MediaMarkt", href: "/mediamarkt-seller-management/" },
       { label: "Fnac", href: "/fnac-seller-management/" },
+      { label: "Coolblue", href: "/coolblue-seller-management/" },
+      { label: "La Redoute", href: "/la-redoute-seller-management/" },
+      { label: "Leroy Merlin", href: "/leroy-merlin-seller-management/" },
+      { label: "Decathlon Marketplace", href: "/decathlon-marketplace-management/" },
+      { label: "Argos", href: "/argos-seller-management/" },
     ],
   },
   {
@@ -237,6 +257,7 @@ export const platformsGroups: NavGroup[] = [
       { label: "IndiaMART", href: "/indiamart-b2b-agency/" },
       { label: "Global Sources", href: "/global-sources-b2b-agency/" },
       { label: "Europages", href: "/europages-b2b-agency/" },
+      { label: "TradeIndia", href: "/tradeindia-b2b-agency/" },
     ],
   },
   {
@@ -267,6 +288,9 @@ export const platformsGroups: NavGroup[] = [
       { label: "Nykaa", href: "/nykaa-seller-management/" },
       { label: "Ajio", href: "/ajio-seller-management/" },
       { label: "Trade Me", href: "/trade-me-seller-management/" },
+      { label: "Blibli", href: "/blibli-seller-management/" },
+      { label: "11Street", href: "/11street-seller-management/" },
+      { label: "Yahoo Shopping Japan", href: "/yahoo-shopping-japan-management/" },
     ],
   },
   {
@@ -299,7 +323,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 100 platforms", href: "/platforms/" },
+  cta: { label: "See all 112 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {
