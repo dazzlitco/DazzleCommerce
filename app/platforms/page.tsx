@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 257 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 281 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 257 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 281 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 257 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 281 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all two hundred and fifty-seven platforms for one client?",
+    q: "Do you work on all two hundred and eighty-one platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,9 +77,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "257", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "281", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "54", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "183", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "207", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "20", label: "B2B marketplaces" },
 ];
 
@@ -1763,6 +1763,174 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "France's Darty — appliances and electronics marketplace, after-sales service positioning and French campaign planning.",
     explore: "Darty services →",
   },
+  {
+    icon: "fa-solid fa-shoe-prints",
+    name: "Spartoo",
+    href: "/spartoo-seller-management/",
+    body: "Europe's Spartoo — footwear and fashion marketplace, localised listings and seasonal trading across EU markets.",
+    explore: "Spartoo services →",
+  },
+  {
+    icon: "fa-solid fa-microchip",
+    name: "PcComponentes",
+    href: "/pccomponentes-seller-management/",
+    body: "Spain's PcComponentes — tech marketplace, Spanish catalogue content, pricing and promotion events.",
+    explore: "PcComponentes services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "CDON",
+    href: "/cdon-seller-management/",
+    body: "The Nordics' CDON marketplace — local-language listings, VAT handling and Nordic campaign planning.",
+    explore: "CDON services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Boozt",
+    href: "/boozt-seller-management/",
+    body: "Nordic fashion at Boozt — curated brand presentation, localised content and seasonal sell-through.",
+    explore: "Boozt services →",
+  },
+  {
+    icon: "fa-solid fa-book-open",
+    name: "Empik",
+    href: "/empik-seller-management/",
+    body: "Poland's Empik marketplace — Polish listings, category expansion and promotion calendar trading.",
+    explore: "Empik services →",
+  },
+  {
+    icon: "fa-solid fa-laptop",
+    name: "x-kom",
+    href: "/x-kom-seller-management/",
+    body: "Poland's x-kom — tech retail marketplace, specification-led content and price-led campaigns.",
+    explore: "x-kom services →",
+  },
+  {
+    icon: "fa-solid fa-magnifying-glass",
+    name: "Skroutz",
+    href: "/skroutz-seller-management/",
+    body: "Greece's Skroutz — comparison-led marketplace, feed quality, Greek listings and price competitiveness.",
+    explore: "Skroutz services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Kroger Marketplace",
+    href: "/kroger-seller-management/",
+    body: "Kroger's US marketplace — curated onboarding, grocery-adjacent range fit and fulfilment standards.",
+    explore: "Kroger Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-tv",
+    name: "Best Buy Marketplace",
+    href: "/best-buy-seller-management/",
+    body: "Best Buy's US marketplace — invite-led tech onboarding, specification content and service standards.",
+    explore: "Best Buy Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-hammer",
+    name: "Lowe's Marketplace",
+    href: "/lowes-seller-management/",
+    body: "Lowe's US marketplace — home-improvement range fit, curated onboarding and fulfilment readiness.",
+    explore: "Lowe's Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Macy's Marketplace",
+    href: "/macys-seller-management/",
+    body: "Macy's US marketplace — curated fashion and home onboarding, brand presentation and seasonal events.",
+    explore: "Macy's Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-computer",
+    name: "Newegg",
+    href: "/newegg-seller-management/",
+    body: "Newegg's tech marketplace — application-led onboarding, specification depth and US fulfilment options.",
+    explore: "Newegg services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Casas Bahia",
+    href: "/casas-bahia-seller-management/",
+    body: "Brazil's Casas Bahia marketplace — Portuguese listings, local tax/entity planning and promotion events.",
+    explore: "Casas Bahia services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Submarino",
+    href: "/submarino-seller-management/",
+    body: "Brazil's Submarino marketplace — Portuguese catalogue, pricing and campaign trading.",
+    explore: "Submarino services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Ripley",
+    href: "/ripley-seller-management/",
+    body: "Ripley in Chile and Peru — Spanish listings, local entity setup and department-store trading.",
+    explore: "Ripley services →",
+  },
+  {
+    icon: "fa-solid fa-screwdriver-wrench",
+    name: "Sodimac",
+    href: "/sodimac-seller-management/",
+    body: "Sodimac home improvement across Chile, Peru and Colombia — curated categories and local operations.",
+    explore: "Sodimac services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Liverpool",
+    href: "/liverpool-seller-management/",
+    body: "Mexico's Liverpool marketplace — Spanish listings, curated categories and seasonal department-store events.",
+    explore: "Liverpool services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Coppel",
+    href: "/coppel-seller-management/",
+    body: "Mexico's Coppel marketplace — Spanish catalogue, value-led range fit and fulfilment planning.",
+    explore: "Coppel services →",
+  },
+  {
+    icon: "fa-solid fa-plug",
+    name: "Elektra",
+    href: "/elektra-seller-management/",
+    body: "Mexico's Elektra marketplace — electronics and appliances, Spanish content and promotion trading.",
+    explore: "Elektra services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Superbalist",
+    href: "/superbalist-seller-management/",
+    body: "South Africa's Superbalist fashion — curated brand presentation and local fulfilment.",
+    explore: "Superbalist services →",
+  },
+  {
+    icon: "fa-solid fa-warehouse",
+    name: "Makro",
+    href: "/makro-seller-management/",
+    body: "South Africa's Makro — wholesale/retail marketplace range fit and local operations.",
+    explore: "Makro services →",
+  },
+  {
+    icon: "fa-solid fa-baby",
+    name: "Mumzworld",
+    href: "/mumzworld-seller-management/",
+    body: "The Gulf's Mumzworld — mother and baby curation, Arabic/English content and local fulfilment.",
+    explore: "Mumzworld services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "6thStreet",
+    href: "/6thstreet-seller-management/",
+    body: "The Gulf's 6thStreet fashion — curated brand acceptance, Arabic/English listings and seasonal trading.",
+    explore: "6thStreet services →",
+  },
+  {
+    icon: "fa-solid fa-boxes-stacked",
+    name: "Tradeling",
+    href: "/tradeling-seller-management/",
+    body: "Tradeling Gulf B2B wholesale — verified business buyers, bulk pricing and trade operations.",
+    explore: "Tradeling services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -2109,8 +2277,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Two hundred and fifty-seven platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — fifty-four store platforms, one hundred and eighty-three consumer marketplaces and twenty
+                Two hundred and eighty-one platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — fifty-four store platforms, two hundred and seven consumer marketplaces and twenty
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
