@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 232 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 257 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 232 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 257 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 232 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 257 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all two hundred and thirty-two platforms for one client?",
+    q: "Do you work on all two hundred and fifty-seven platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,9 +77,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "232", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "257", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "54", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "158", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "183", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "20", label: "B2B marketplaces" },
 ];
 
@@ -1588,6 +1588,181 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Digital assets and themes — item quality, licensing, search ranking, updates and support.",
     explore: "Envato Market services →",
   },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Digikala",
+    href: "/digikala-seller-management/",
+    body: "Iran's dominant marketplace — Persian listings, Digikala fulfilment, campaign calendar and payment/delivery economics planned around local constraints.",
+    explore: "Digikala services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "HKTVmall",
+    href: "/hktvmall-seller-management/",
+    body: "Hong Kong's leading online mall — HKTVmall store operations, Cantonese/English listings, promotions and delivery-slot performance.",
+    explore: "HKTVmall services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "PChome",
+    href: "/pchome-seller-management/",
+    body: "Taiwan's PChome 24h marketplace — Traditional Chinese listings, rapid-delivery promises, campaign events and search ranking.",
+    explore: "PChome services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Momo",
+    href: "/momo-seller-management/",
+    body: "Taiwan's momo shopping platform — TV-and-app commerce, Traditional Chinese content, promotions and member-day campaign planning.",
+    explore: "Momo services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "ZOZOTOWN",
+    href: "/zozotown-seller-management/",
+    body: "Japan's fashion destination — brand shop presentation, Japanese sizing/content, fit data and seasonal sale planning.",
+    explore: "ZOZOTOWN services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Musinsa",
+    href: "/musinsa-seller-management/",
+    body: "South Korea's fashion platform — Korean listings, drop and ranking mechanics, brand presentation and seasonal campaign planning.",
+    explore: "Musinsa services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "SSG.com",
+    href: "/ssg-seller-management/",
+    body: "South Korea's SSG.com — Shinsegae/Emart retail marketplace, Korean content, grocery-and-general-merchandise operations and promotions.",
+    explore: "SSG.com services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "LotteON",
+    href: "/lotteon-seller-management/",
+    body: "South Korea's LotteON — Lotte retail marketplace, Korean listings, department-store brand presentation and campaign events.",
+    explore: "LotteON services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Snapdeal",
+    href: "/snapdeal-seller-management/",
+    body: "India's value marketplace — price-led listings, Hindi/English content, COD economics and festive sale planning.",
+    explore: "Snapdeal services →",
+  },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Tata CLiQ",
+    href: "/tata-cliq-seller-management/",
+    body: "India's Tata CLiQ — curated fashion, electronics and luxury, brand-store presentation and omnichannel fulfilment.",
+    explore: "Tata CLiQ services →",
+  },
+  {
+    icon: "fa-solid fa-baby",
+    name: "FirstCry",
+    href: "/firstcry-seller-management/",
+    body: "India's baby and kids specialist — age-stage catalog structure, parent-focused content and repeat-purchase planning.",
+    explore: "FirstCry services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Pepperfry",
+    href: "/pepperfry-seller-management/",
+    body: "India's furniture marketplace — room-set merchandising, delivery/installation promises and high-consideration content.",
+    explore: "Pepperfry services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Vipshop",
+    href: "/vipshop-seller-management/",
+    body: "China's flash-sale platform — brand discount events, allocation planning and sell-through timing for Vipshop campaigns.",
+    explore: "Vipshop services →",
+  },
+  {
+    icon: "fa-solid fa-tv",
+    name: "Suning",
+    href: "/suning-seller-management/",
+    body: "China's Suning — electronics and appliances retail marketplace, Chinese listings, installation services and promotion events.",
+    explore: "Suning services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "Fruugo",
+    href: "/fruugo-seller-management/",
+    body: "UK-based global marketplace selling into dozens of countries — one feed, localised pricing, translation and cross-border delivery.",
+    explore: "Fruugo services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "OnBuy",
+    href: "/onbuy-seller-management/",
+    body: "UK marketplace — seller operations, buy-box competition, OnBuy advertising and peak-event campaign planning.",
+    explore: "OnBuy services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Debenhams",
+    href: "/debenhams-seller-management/",
+    body: "UK department-store marketplace — fashion, beauty and home brand presentation, promotions and seasonal trading.",
+    explore: "Debenhams services →",
+  },
+  {
+    icon: "fa-solid fa-screwdriver-wrench",
+    name: "B&Q",
+    href: "/bandq-seller-management/",
+    body: "UK DIY marketplace — B&Q range extension, project-led content, bulky delivery and seasonal garden/trade peaks.",
+    explore: "B&Q services →",
+  },
+  {
+    icon: "fa-solid fa-pills",
+    name: "Superdrug",
+    href: "/superdrug-seller-management/",
+    body: "UK health and beauty marketplace — brand presentation, Health & Beautycard promotions and category campaign planning.",
+    explore: "Superdrug services →",
+  },
+  {
+    icon: "fa-solid fa-scale-balanced",
+    name: "Check24",
+    href: "/check24-seller-management/",
+    body: "Germany's comparison and marketplace giant — price comparison visibility, German listings and CHECK24 shopping operations.",
+    explore: "Check24 services →",
+  },
+  {
+    icon: "fa-solid fa-microchip",
+    name: "Conrad",
+    href: "/conrad-seller-management/",
+    body: "Germany's electronics marketplace — technical catalog data, B2B/B2C listings and Conrad marketplace operations.",
+    explore: "Conrad services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Breuninger",
+    href: "/breuninger-seller-management/",
+    body: "Germany's premium fashion department store online — brand presentation, German content and seasonal fashion trading.",
+    explore: "Breuninger services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Auchan",
+    href: "/auchan-seller-management/",
+    body: "France's Auchan marketplace — hypermarket range online, French listings, grocery/general-merchandise promotions.",
+    explore: "Auchan services →",
+  },
+  {
+    icon: "fa-solid fa-tv",
+    name: "Boulanger",
+    href: "/boulanger-seller-management/",
+    body: "France's Boulanger — electronics and appliances marketplace, French content, services/installation and promotion events.",
+    explore: "Boulanger services →",
+  },
+  {
+    icon: "fa-solid fa-plug",
+    name: "Darty",
+    href: "/darty-seller-management/",
+    body: "France's Darty — appliances and electronics marketplace, after-sales service positioning and French campaign planning.",
+    explore: "Darty services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -1934,8 +2109,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Two hundred and eight platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — fifty-four store platforms, one hundred and fifty-eight consumer marketplaces and twenty
+                Two hundred and fifty-seven platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — fifty-four store platforms, one hundred and eighty-three consumer marketplaces and twenty
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
