@@ -76,7 +76,7 @@ const groups: SitemapGroup[] = [
       { title: "Product Photography", href: "/ecommerce-product-photography/", desc: "Catalogue, lifestyle, 360 and fit imagery, shot to channel specs" },
       { title: "eCommerce App Development", href: "/ecommerce-app-development/", desc: "Shopping apps, progressive web apps and private platform apps" },
       { title: "eCommerce Web Design", href: "/ecommerce-web-design/", desc: "UX research, templates, design systems and accessibility" },
-      { title: "Platforms We Support", href: "/platforms/", desc: "All 199 store platforms and marketplaces, each with its own page" },
+      { title: "Platforms We Support", href: "/platforms/", desc: "All 208 store platforms and marketplaces, each with its own page" },
     ],
   },
   {
@@ -122,7 +122,7 @@ const groups: SitemapGroup[] = [
     icon: "fa-solid fa-store",
     id: "platforms-marketplaces",
     entries: [
-      { title: "Platforms We Work With", href: "/platforms/", desc: "All 199 store platforms and marketplaces we manage" },
+      { title: "Platforms We Work With", href: "/platforms/", desc: "All 208 store platforms and marketplaces we manage" },
       { title: "Shopify", href: "/shopify-agency/", desc: "Shopify and Shopify Plus management, marketing and development" },
       { title: "WooCommerce", href: "/woocommerce-agency/", desc: "WooCommerce store management, maintenance and growth" },
       { title: "BigCommerce", href: "/bigcommerce-agency/", desc: "BigCommerce management, multi-storefront and headless work" },
@@ -322,6 +322,15 @@ const groups: SitemapGroup[] = [
       { title: "Zazzle", href: "/zazzle-seller-management/", desc: "Zazzle seller management" },
       { title: "Creative Market", href: "/creative-market-seller-management/", desc: "Creative Market seller management" },
       { title: "Envato Market", href: "/envato-market-seller-management/", desc: "Envato Market seller management" },
+      { title: "Thomasnet", href: "/thomasnet-b2b-agency/", desc: "Thomasnet B2B agency" },
+      { title: "TradeWheel", href: "/tradewheel-b2b-agency/", desc: "TradeWheel B2B agency" },
+      { title: "ExportHub", href: "/exporthub-b2b-agency/", desc: "ExportHub B2B agency" },
+      { title: "Go4WorldBusiness", href: "/go4worldbusiness-b2b-agency/", desc: "Go4WorldBusiness B2B agency" },
+      { title: "wlw", href: "/wlw-b2b-agency/", desc: "wlw B2B agency" },
+      { title: "Kompass", href: "/kompass-b2b-agency/", desc: "Kompass B2B agency" },
+      { title: "Xometry", href: "/xometry-b2b-agency/", desc: "Xometry B2B agency" },
+      { title: "Qogita", href: "/qogita-b2b-agency/", desc: "Qogita B2B agency" },
+      { title: "RangeMe", href: "/rangeme-b2b-agency/", desc: "RangeMe B2B agency" },
     ],
   },
   {

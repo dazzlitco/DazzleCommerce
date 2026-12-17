@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 199 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 208 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 199 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 208 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 199 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 208 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all one hundred and ninety-nine platforms for one client?",
+    q: "Do you work on all two hundred and eight platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,10 +77,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "199", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "208", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "30", label: "Store platforms" },
   { icon: "fa-solid fa-globe", value: "158", label: "Marketplaces" },
-  { icon: "fa-solid fa-chart-column", value: "11", label: "B2B marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "20", label: "B2B marketplaces" },
 ];
 
 const trustBadges = [
@@ -1500,6 +1500,69 @@ const b2bMarketplaces: PlatformCard[] = [
     body: "Korea-based global B2B platform — supplier storefront, product catalogues and inquiry generation, not checkout orders.",
     explore: "EC21 services →",
   },
+  {
+    icon: "fa-solid fa-industry",
+    name: "Thomasnet",
+    href: "/thomasnet-b2b-agency/",
+    body: "North American industrial sourcing directory — supplier profile, catalog and category visibility for engineers and procurement teams, RFQ handling and advertising.",
+    explore: "Thomasnet B2B services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "TradeWheel",
+    href: "/tradewheel-b2b-agency/",
+    body: "Global B2B trade platform — storefront, product listings, buying-lead targeting and inquiry qualification for manufacturers and exporters.",
+    explore: "TradeWheel B2B services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "ExportHub",
+    href: "/exporthub-b2b-agency/",
+    body: "Export lead platform — supplier storefront, product catalogue, buyer-lead generation and membership strategy for manufacturers and exporters.",
+    explore: "ExportHub B2B services →",
+  },
+  {
+    icon: "fa-solid fa-circle-check",
+    name: "Go4WorldBusiness",
+    href: "/go4worldbusiness-b2b-agency/",
+    body: "Verified buy-lead platform — supplier profile, matched requirements, lead qualification and premium membership economics.",
+    explore: "Go4WorldBusiness B2B services →",
+  },
+  {
+    icon: "fa-solid fa-map-location-dot",
+    name: "wlw",
+    href: "/wlw-b2b-agency/",
+    body: "Wer liefert was — DACH supplier search. German company profile, product groups, category visibility and inquiry handling for Germany, Austria and Switzerland.",
+    explore: "wlw B2B services →",
+  },
+  {
+    icon: "fa-solid fa-sitemap",
+    name: "Kompass",
+    href: "/kompass-b2b-agency/",
+    body: "Global company directory — classification accuracy, company profile, Booster visibility and inquiry generation across country sites.",
+    explore: "Kompass B2B services →",
+  },
+  {
+    icon: "fa-solid fa-gears",
+    name: "Xometry",
+    href: "/xometry-b2b-agency/",
+    body: "On-demand manufacturing marketplace — partner capability profile, job matching, quality and delivery performance for CNC, additive and sheet-metal partners.",
+    explore: "Xometry B2B services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Qogita",
+    href: "/qogita-b2b-agency/",
+    body: "European wholesale marketplace — catalogue and pricing, retailer acquisition, compliance and reorder growth, strongest in health and beauty.",
+    explore: "Qogita B2B services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "RangeMe",
+    href: "/rangeme-b2b-agency/",
+    body: "Retail buyer discovery by ECRM — brand page, wholesale pricing proof, sample requests and retail listing growth for consumer brands.",
+    explore: "RangeMe B2B services →",
+  },
 ];
 
 type WorkGroup = { icon: string; title: string; items: string[] };
@@ -1703,8 +1766,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                One hundred and ninety-nine platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — thirty store platforms, one hundred and fifty-eight consumer marketplaces and eleven
+                Two hundred and eight platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — thirty store platforms, one hundred and fifty-eight consumer marketplaces and twenty
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -1841,9 +1904,10 @@ export default function PlatformsPage() {
             </Pill>
             <h2>B2B &amp; wholesale marketplaces</h2>
             <p className="lead">
-              B2B changes the funnel entirely. Seven marketplaces, no cart and no checkout —
-              there is a search result, an inquiry, a quotation, a negotiation and eventually a
-              wholesale order. It needs a different playbook, and we run it as one.
+              B2B changes the funnel entirely. Twenty platforms — directories, lead marketplaces
+              and transactional wholesale — where the path runs search, inquiry or order,
+              quotation, negotiation and eventually a wholesale relationship. It needs a
+              different playbook, and we run it as one.
             </p>
           </div>
           <div className="plt-b2b-grid">
