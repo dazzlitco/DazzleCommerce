@@ -556,3 +556,6 @@ Digikala, HKTVmall, PChome, Momo, ZOZOTOWN, Musinsa, SSG.com, LotteON, Snapdeal,
 
 ### 2026-12-16 — Regional retail Batch 2 (257→281, final group)
 Spartoo, PcComponentes, CDON, Boozt, Empik, x-kom, Skroutz, Kroger, Best Buy, Lowe's, Macy's, Newegg, Casas Bahia, Submarino, Ripley, Sodimac, Liverpool, Coppel, Elektra, Superbalist, Makro, Mumzworld, 6thStreet, Tradeling. Sitemap 437. All 130 long-tail platforms built.
+
+### 2026-12-16 — Platforms megamenu redesign
+4 columns like other dropdowns: 3 category columns (32 top links) + motion panel, "View All 281 Platforms" button. Hub search/filter added, 281 cards.

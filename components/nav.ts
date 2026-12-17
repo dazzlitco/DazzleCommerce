@@ -666,6 +666,64 @@ export const platformsGroups: NavGroup[] = [
 // Footer blocks at the bottom of each live mega-menu (verified against the
 // fetched homepage HTML 2026-11-23). The live Services mega-menu has NO
 // footer block — only the "Free growth audit" card under "See how we work".
+
+/* Platforms megamenu (Alif 2026-12-16): top links only, category-wise,
+   3 link columns + motion panel like every other dropdown. Every platform
+   stays on the /platforms/ hub (and footer / site-map / sitemap). Links are
+   picked by label from platformsLinks so hrefs can never drift, and the
+   count is derived, so adding a platform updates the button automatically. */
+export const PLATFORM_COUNT = platformsLinks.length;
+
+function pickPlatforms(labels: string[]): NavLink[] {
+  return labels.map((label) => {
+    const link = platformsLinks.find((l) => l.label === label);
+    if (!link) throw new Error(`Platforms megamenu: unknown platform "${label}"`);
+    return link;
+  });
+}
+
+export const platformsMegaColumns: NavGroup[][] = [
+  [
+    {
+      title: "Storefronts",
+      links: pickPlatforms([
+        "Shopify & Plus", "WooCommerce", "BigCommerce",
+        "Adobe Commerce", "Wix", "Squarespace",
+      ]),
+    },
+    {
+      title: "Social Commerce",
+      links: pickPlatforms([
+        "TikTok Shop", "Instagram Shopping", "Facebook Shops",
+        "Pinterest Shopping", "YouTube Shopping",
+      ]),
+    },
+  ],
+  [
+    {
+      title: "Global Marketplaces",
+      links: pickPlatforms([
+        "Amazon", "Walmart", "eBay", "Etsy", "AliExpress", "Temu",
+      ]),
+    },
+    {
+      title: "B2B & Wholesale",
+      links: pickPlatforms([
+        "Alibaba.com", "1688.com", "Made-in-China", "DHgate", "IndiaMART",
+      ]),
+    },
+  ],
+  [
+    {
+      title: "Regional Marketplaces",
+      links: pickPlatforms([
+        "Mercado Libre", "Shopee", "Lazada", "Allegro", "Trendyol",
+        "Rakuten", "Coupang", "Flipkart", "noon", "Daraz",
+      ]),
+    },
+  ],
+];
+
 export type MegaFoot = {
   title: string;
   text?: string;
@@ -676,7 +734,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 281 platforms", href: "/platforms/" },
+  cta: { label: `View All ${PLATFORM_COUNT} Platforms`, href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {

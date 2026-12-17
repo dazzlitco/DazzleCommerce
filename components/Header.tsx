@@ -6,8 +6,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   servicesLinks,
-  platformsLinks,
-  platformsGroups,
+  platformsMegaColumns,
+  PLATFORM_COUNT,
   platformsFoot,
   industriesLinks,
   industriesFoot,
@@ -16,7 +16,6 @@ import {
   resourcesGroups,
   resourcesFoot,
   type MegaFoot,
-  type NavGroup,
 } from "./nav";
 import {
   ServicesMotion,
@@ -699,16 +698,6 @@ function chunk<T>(arr: T[], sizes: number[]): T[][] {
   return out;
 }
 
-/* Slice of a platform group for the 6-column platforms layout;
-   continuation fragments repeat the group title so every link stays
-   labelled under its region/type. */
-function groupPart(group: NavGroup, start: number, end?: number) {
-  return {
-    title: start ? `${group.title} (cont.)` : group.title,
-    links: group.links.slice(start, end),
-  };
-}
-
 function MegaFooter({ foot }: { foot: MegaFoot }) {
   return (
     <>
@@ -827,63 +816,33 @@ export default function Header() {
               Platforms <span className="caret">▾</span>
             </Link>
             <div className="mega mega-platforms">
-              {/* Regional Retail Batch 2: 281 platforms — 6 compact link
-                  columns + motion panel (inline, globals.css untouched).
-                  Columns fill sequentially through platformsGroups, splitting
-                  only the large groups: 46 / 47 / 46 / 47 / 47 / 48 links.
-                  Tallest column: 48 rows x 14px + 3 group titles + head +
-                  shell padding ~= 779px, inside the 788px shell cap at a
-                  900px viewport (header 78px + 14px hover bridge). */}
-              <style>{`
-                .mega-platforms { width: min(1580px, calc(100vw - 20px)); }
-                .mega-platforms .mega-shell { grid-template-columns: minmax(0, 1fr) 216px; gap: 16px; padding: 10px 14px 10px 18px; }
-                .mega-platforms .mega-cols { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0 14px; }
-                .mega-platforms .mega-head { margin-bottom: 5px; font-size: 0.66rem; }
-                .mega-platforms .mega-head::after, .mega-platforms .mega-col-title::after { display: none; }
-                .mega-platforms .mega-group + .mega-group { margin-top: 5px; }
-                .mega-platforms .mega-col-title { margin-bottom: 2px; font-size: 0.60rem; letter-spacing: 0.07em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-                .mega-platforms .mega-list { gap: 0; }
-                .mega-platforms .mega-cols a { height: 14px; padding: 0 4px 0 3px; font-size: 0.72rem; line-height: 1.12; gap: 6px; white-space: nowrap; border-radius: 5px; }
-                .mega-platforms .mega-cols a::after { display: none; }
-                .mega-platforms .mega-link-text { overflow: hidden; }
-                .mega-platforms .mega-link-label { overflow: hidden; text-overflow: ellipsis; }
-                .mega-platforms .mega-link-icon { width: 28px; height: 13px; border-radius: 4px; font-size: 0.60rem; }
-                .mega-platforms .mega-link-icon.is-wide-logo, .mega-platforms .mega-link-icon.is-wordmark { width: 42px; }
-                .mega-platforms .mega-link-icon img { max-height: 11px; width: auto; }
-                .mega-platforms .mega-link-icon img.mega-logo-img { max-width: 24px; max-height: 11px; }
-                .mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-width: 38px; max-height: 11px; }
-                .mega-platforms .mega-brand-svg { width: 11px; height: 11px; }
-                .mega-platforms .mega-brand-svg.is-wide { width: 34px; height: 11px; }
-                .mega-platforms .mega-brand-svg.is-wide.is-cropped { width: 38px; height: 8.5px; }
-                .mega-platforms .mega-wordmark { font-size: 0.48rem !important; }
-                .mega-platforms .mega-motion { padding: 16px 16px 14px; }
-                .mega-platforms .mm-stage { min-height: 120px; }
-                @media (max-width: 1280px) {
-                  .mega-platforms .mega-shell { grid-template-columns: minmax(0, 1fr) 184px; }
-                  .mega-platforms .mega-cols a { font-size: 0.66rem; gap: 5px; }
-                  .mega-platforms .mega-link-icon { width: 24px; }
-                  .mega-platforms .mega-link-icon.is-wide-logo, .mega-platforms .mega-link-icon.is-wordmark { width: 36px; }
-                  .mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-width: 32px; }
-                }
-                @media (max-width: 1120px) {
-                  .mega-platforms .mega-shell { grid-template-columns: minmax(0, 1fr) 158px; gap: 12px; }
-                  .mega-platforms .mega-cols { gap: 0 10px; }
-                  .mega-platforms .mega-cols a { font-size: 0.62rem; }
-                  .mega-platforms .mega-link-icon.is-wide-logo, .mega-platforms .mega-link-icon.is-wordmark { width: 32px; }
-                  .mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-width: 28px; }
-                }
-              `}</style>
+              {/* Alif 2026-12-16: same 4 columns as every other dropdown —
+                  3 category columns with the top links only, the animated
+                  motion panel 4th, and one View All button. All platform
+                  cards live on the /platforms/ hub. */}
               <div className="mega-shell">
                 <div className="mega-cols">
                   <p className="mega-head">Where we work</p>
-                  <MegaCol groups={[groupPart(platformsGroups[0], 0, 46)]} />
-                  <MegaCol groups={[groupPart(platformsGroups[0], 46), platformsGroups[1], platformsGroups[2], groupPart(platformsGroups[3], 0, 6)]} />
-                  <MegaCol groups={[groupPart(platformsGroups[3], 6)]} />
-                  <MegaCol groups={[platformsGroups[4], groupPart(platformsGroups[5], 0, 27)]} />
-                  <MegaCol groups={[groupPart(platformsGroups[5], 27), platformsGroups[6], groupPart(platformsGroups[7], 0, 16)]} />
-                  <MegaCol groups={[groupPart(platformsGroups[7], 16), platformsGroups[8], platformsGroups[9]]} />
+                  {platformsMegaColumns.map((groups, i) => (
+                    <MegaCol key={i} groups={groups} />
+                  ))}
+                  <Link prefetch={false} href="/platforms/" className="mega-view-all">
+                    View All {PLATFORM_COUNT} Platforms
+                    <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  </Link>
                 </div>
-                <PlatformsMotion foot={<MegaFooter foot={platformsFoot} />} />
+                <PlatformsMotion
+                  foot={
+                    <>
+                      <p className="mega-foot-title">{platformsFoot.title}</p>
+                      <ul>
+                        {platformsFoot.bullets.map((b) => (
+                          <li key={b}>{b}</li>
+                        ))}
+                      </ul>
+                    </>
+                  }
+                />
               </div>
             </div>
           </div>
@@ -975,11 +934,20 @@ export default function Header() {
           </Link>
         ))}
         <p className="mobile-group">Platforms</p>
-        {platformsLinks.map((l) => (
-          <Link prefetch={false} key={l.href + l.label} href={l.href} onClick={() => setMobileOpen(false)}>
-            {l.label}
-          </Link>
+        {platformsMegaColumns.flat().map((g) => (
+          <div key={g.title}>
+            <p className="mobile-subgroup">{g.title}</p>
+            {g.links.map((l) => (
+              <Link prefetch={false} key={l.href + l.label} href={l.href} onClick={() => setMobileOpen(false)}>
+                {l.label}
+              </Link>
+            ))}
+          </div>
         ))}
+        <Link prefetch={false} href="/platforms/" className="mobile-view-all" onClick={() => setMobileOpen(false)}>
+          View All {PLATFORM_COUNT} Platforms
+          <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+        </Link>
         <p className="mobile-group">Industries</p>
         {industriesLinks.map((l) => (
           <Link prefetch={false} key={l.href} href={l.href} onClick={() => setMobileOpen(false)}>
