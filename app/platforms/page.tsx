@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 281 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 284 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 281 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 284 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 281 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 284 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all two hundred and eighty-one platforms for one client?",
+    q: "Do you work on all two hundred and eighty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,9 +78,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "281", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "54", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "207", label: "Marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "284", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "55", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "209", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "20", label: "B2B marketplaces" },
 ];
 
@@ -477,6 +477,13 @@ const storePlatforms: PlatformCard[] = [
     body: "Enterprise commerce — HCL Commerce+ modernisation from WebSphere heritage.",
     explore: "HCL Commerce services →",
   },
+  {
+    icon: "fa-solid fa-cloud",
+    name: "Tiendanube / Nuvemshop",
+    href: "/tiendanube-agency/",
+    body: "Latin America's Tiendanube (Nuvemshop in Brazil) — store management, SEO, PPC, CRO and retention, with local payments, shipping and honest plan advice.",
+    explore: "Tiendanube / Nuvemshop agency services →",
+  },
 ];
 
 const globalMarketplaces: PlatformCard[] = [
@@ -605,6 +612,13 @@ const globalMarketplaces: PlatformCard[] = [
     href: "/target-plus-seller-management/",
     body: "Target's invite-only US marketplace — partner acceptance case, catalogue and content standards, fulfilment and returns economics.",
     explore: "Target Plus services →",
+  },
+  {
+    icon: "fa-solid fa-magnifying-glass",
+    name: "Google Merchant Center",
+    href: "/google-merchant-center-management/",
+    body: "Google Shopping and free listings — product feed optimisation, Performance Max, disapproval and suspension recovery, and GTIN, shipping and tax data quality.",
+    explore: "Google Merchant Center services →",
   },
 ];
 
@@ -1932,6 +1946,13 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Tradeling Gulf B2B wholesale — verified business buyers, bulk pricing and trade operations.",
     explore: "Tradeling services →",
   },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Tesco Marketplace",
+    href: "/tesco-seller-management/",
+    body: "The UK's Tesco Marketplace — curated application support, tesco.com catalogue content, Clubcard-audience trading, seller fulfilment and promotions.",
+    explore: "Tesco Marketplace services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -2281,8 +2302,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Two hundred and eighty-one platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — fifty-four store platforms, two hundred and seven consumer marketplaces and twenty
+                Two hundred and eighty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — fifty-five store platforms, two hundred and nine consumer marketplaces and twenty
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -2341,7 +2362,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the fifty-four platforms we manage end to end —
+              data and the margin structure. These are the fifty-five platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">

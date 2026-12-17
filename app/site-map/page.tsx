@@ -76,7 +76,7 @@ const groups: SitemapGroup[] = [
       { title: "Product Photography", href: "/ecommerce-product-photography/", desc: "Catalogue, lifestyle, 360 and fit imagery, shot to channel specs" },
       { title: "eCommerce App Development", href: "/ecommerce-app-development/", desc: "Shopping apps, progressive web apps and private platform apps" },
       { title: "eCommerce Web Design", href: "/ecommerce-web-design/", desc: "UX research, templates, design systems and accessibility" },
-      { title: "Platforms We Support", href: "/platforms/", desc: "All 281 store platforms and marketplaces, each with its own page" },
+      { title: "Platforms We Support", href: "/platforms/", desc: "All 284 store platforms and marketplaces, each with its own page" },
     ],
   },
   {
@@ -122,7 +122,7 @@ const groups: SitemapGroup[] = [
     icon: "fa-solid fa-store",
     id: "platforms-marketplaces",
     entries: [
-      { title: "Platforms We Work With", href: "/platforms/", desc: "All 281 store platforms and marketplaces we manage" },
+      { title: "Platforms We Work With", href: "/platforms/", desc: "All 284 store platforms and marketplaces we manage" },
       { title: "Shopify", href: "/shopify-agency/", desc: "Shopify and Shopify Plus management, marketing and development" },
       { title: "WooCommerce", href: "/woocommerce-agency/", desc: "WooCommerce store management, maintenance and growth" },
       { title: "BigCommerce", href: "/bigcommerce-agency/", desc: "BigCommerce management, multi-storefront and headless work" },
@@ -404,6 +404,9 @@ const groups: SitemapGroup[] = [
       { title: "Mumzworld", href: "/mumzworld-seller-management/", desc: "Mumzworld seller management" },
       { title: "6thStreet", href: "/6thstreet-seller-management/", desc: "6thStreet seller management" },
       { title: "Tradeling", href: "/tradeling-seller-management/", desc: "Tradeling seller management" },
+      { title: "Google Merchant Center", href: "/google-merchant-center-management/", desc: "Google Merchant Center management" },
+      { title: "Tiendanube / Nuvemshop", href: "/tiendanube-agency/", desc: "Tiendanube and Nuvemshop agency" },
+      { title: "Tesco Marketplace", href: "/tesco-seller-management/", desc: "Tesco Marketplace seller management" },
     ],
   },
   {
