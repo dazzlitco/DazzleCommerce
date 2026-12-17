@@ -982,6 +982,9 @@ export default function Footer() {
                 <Link prefetch={false} href="/mumzworld-seller-management/">Mumzworld</Link>
                 <Link prefetch={false} href="/6thstreet-seller-management/">6thStreet</Link>
                 <Link prefetch={false} href="/tradeling-seller-management/">Tradeling</Link>
+                <Link prefetch={false} href="/google-merchant-center-management/">Google Merchant Center</Link>
+                <Link prefetch={false} href="/tiendanube-agency/">Tiendanube / Nuvemshop</Link>
+                <Link prefetch={false} href="/tesco-seller-management/">Tesco Marketplace</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>

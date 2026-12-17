@@ -299,6 +299,9 @@ export const platformsLinks: NavLink[] = [
   { label: "Mumzworld", href: "/mumzworld-seller-management/" },
   { label: "6thStreet", href: "/6thstreet-seller-management/" },
   { label: "Tradeling", href: "/tradeling-seller-management/" },
+  { label: "Google Merchant Center", href: "/google-merchant-center-management/" },
+  { label: "Tiendanube / Nuvemshop", href: "/tiendanube-agency/" },
+  { label: "Tesco Marketplace", href: "/tesco-seller-management/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -387,6 +390,7 @@ export const platformsGroups: NavGroup[] = [
       { label: "Microsoft Dynamics Commerce", href: "/microsoft-dynamics-commerce-agency/" },
       { label: "Oracle Commerce", href: "/oracle-commerce-agency/" },
       { label: "HCL Commerce", href: "/hcl-commerce-agency/" },
+      { label: "Tiendanube / Nuvemshop", href: "/tiendanube-agency/" },
     ],
   },
   {
@@ -417,6 +421,7 @@ export const platformsGroups: NavGroup[] = [
       { label: "Lowe's Marketplace", href: "/lowes-seller-management/" },
       { label: "Macy's Marketplace", href: "/macys-seller-management/" },
       { label: "Newegg", href: "/newegg-seller-management/" },
+      { label: "Google Merchant Center", href: "/google-merchant-center-management/" },
     ],
   },
   {
@@ -487,6 +492,7 @@ export const platformsGroups: NavGroup[] = [
       { label: "Empik", href: "/empik-seller-management/" },
       { label: "x-kom", href: "/x-kom-seller-management/" },
       { label: "Skroutz", href: "/skroutz-seller-management/" },
+      { label: "Tesco Marketplace", href: "/tesco-seller-management/" },
     ],
   },
   {

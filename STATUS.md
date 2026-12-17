@@ -559,3 +559,6 @@ Spartoo, PcComponentes, CDON, Boozt, Empik, x-kom, Skroutz, Kroger, Best Buy, Lo
 
 ### 2026-12-16 — Platforms megamenu redesign
 4 columns like other dropdowns: 3 category columns (32 top links) + motion panel, "View All 281 Platforms" button. Hub search/filter added, 281 cards.
+
+### 2026-12-17 — Round 2 first 3 (281→284)
+Google Merchant Center, Tiendanube/Nuvemshop, Tesco Marketplace. Sitemap 440. 200 of 203 remain.
