@@ -181,17 +181,22 @@ p { margin: 0 0 1rem; }
 .mega-link-icon img { max-width: 24px; object-fit: contain; transition: transform 0.28s cubic-bezier(0.34,1.56,0.64,1); }
 .mega-link-icon.is-logo { background: #fff; box-shadow: inset 0 0 0 1px #e2eaf6; }
 .mega-platforms .mega-link-icon { width: 44px; height: 34px; border-radius: 10px; }
-/* Phase 2: 45 platforms — wider shell, compact rows so 15/14/16 columns fit */
-.mega-platforms { width: min(1280px, calc(100vw - 32px)); }
-.mega-platforms .mega-shell { grid-template-columns: minmax(0, 1fr) 292px; padding: 20px 22px 20px 26px; }
-.mega-platforms .mega-head { margin-bottom: 8px; }
-.mega-platforms .mega-group + .mega-group { margin-top: 10px; }
-.mega-platforms .mega-col-title { margin-bottom: 5px; }
-.mega-platforms .mega-list { gap: 1px; }
-.mega-platforms .mega-cols a { padding: 3px 24px 3px 7px; font-size: 0.9rem; gap: 9px; }
-.mega-platforms .mega-link-icon { height: 29px; }
-.mega-platforms .mega-link-icon img.mega-logo-img { max-height: 25px; }
-.mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-height: 26px; }
+/* Platforms (Alif 2026-12-16): same shell, columns and row size as the
+   other dropdowns — top links per category only, all cards on the hub,
+   one View All button under the link columns. */
+.mega-cols a.mega-view-all {
+  grid-column: 1 / -1; justify-content: center; gap: 10px; margin-top: 18px;
+  min-height: 48px; padding: 11px 22px; border-radius: 999px;
+  background: linear-gradient(90deg, #0b5bf4, #0a44c4); color: #fff;
+  font-size: 0.96rem; font-weight: 800; line-height: 1.2;
+  box-shadow: 0 10px 24px rgba(11,91,244,0.30);
+}
+.mega-cols a.mega-view-all::after { content: none; }
+.mega-cols a.mega-view-all:hover, .mega-cols a.mega-view-all:focus-visible {
+  background: linear-gradient(90deg, #0a4ed4, #083a9e); color: #fff; transform: translateY(-1px);
+}
+.mega-cols a.mega-view-all i { font-size: 0.85rem; transition: transform 0.16s ease; }
+.mega-cols a.mega-view-all:hover i { transform: translateX(3px); }
 .mega-link-icon img.mega-logo-img { max-width: 40px; max-height: 30px; width: auto; height: auto; object-fit: contain; }
 /* Wide wordmarks (1688 / Made-in-China / DHgate / AliExpress): 64px tile,
    logo fills the width, hover contained inside the tile (no spill). */
@@ -471,6 +476,16 @@ p { margin: 0 0 1rem; }
   content: ""; display: block; width: 28px; height: 3px; border-radius: 3px; margin-top: 6px;
   background: linear-gradient(90deg, #0b5bf4, #0ea5e9);
 }
+.mobile-nav .mobile-subgroup {
+  font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em;
+  color: #64748b; padding: 14px 12px 2px; margin: 0;
+}
+.mobile-nav a.mobile-view-all {
+  justify-content: center; gap: 10px; margin-top: 16px; border-bottom: 0; border-radius: 999px;
+  color: #fff; font-weight: 800; min-height: 50px;
+  background: linear-gradient(90deg, #0b5bf4, #0a44c4); box-shadow: 0 10px 24px rgba(11,91,244,0.30);
+}
+.mobile-nav a.mobile-view-all:hover, .mobile-nav a.mobile-view-all:focus-visible { background: linear-gradient(90deg, #0a4ed4, #083a9e); color: #fff; }
 .mobile-nav a[href^="https://calendly"] {
   justify-content: center; margin-top: 14px; border-bottom: 0; color: #fff; font-weight: 800;
   background: linear-gradient(90deg, #0b5bf4, #0a44c4); box-shadow: 0 10px 24px rgba(11,91,244,0.30);
@@ -3769,6 +3784,20 @@ a.ega-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
 .plt-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
 .plt-card .plt-explore { font-size: 14.5px; line-height: 1.5; }
 .plt-card .plt-explore a { color: #0B5BF4; }
+/* Hub search/filter (Alif 2026-12-16): same card/pill language as the page */
+.plt-filter { margin-top: 48px; background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 22px; box-shadow: 0 18px 44px -18px rgb(9 19 37 / .18); }
+.plt-filter-search { display: flex; align-items: center; gap: 12px; border: 1px solid #D7E3F5; border-radius: 999px; padding: 0 8px 0 20px; background: #F7F9FC; }
+.plt-filter-search:focus-within { border-color: #0B5BF4; background: #fff; box-shadow: 0 0 0 3px rgb(11 91 244 / .14); }
+.plt-filter-search i { color: #0B5BF4; font-size: 16px; flex-shrink: 0; }
+.plt-filter-search input { flex: 1 1 auto; min-width: 0; border: 0; background: transparent; font: inherit; font-size: 16px; color: #091325; padding: 15px 0; outline: none; }
+.plt-filter-search input::placeholder { color: #7A8699; }
+.plt-filter-clear { flex-shrink: 0; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #EFF4FD; color: #0B5BF4; font-size: 14px; cursor: pointer; }
+.plt-filter-chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+.plt-filter-chip { border: 1px solid #D7E3F5; background: #fff; color: #33507E; font: inherit; font-size: 14.5px; font-weight: 750; padding: 9px 17px; border-radius: 999px; cursor: pointer; transition: background .16s ease, color .16s ease, border-color .16s ease; }
+.plt-filter-chip:hover { border-color: #B9D2FB; background: #F4F8FF; color: #0B5BF4; }
+.plt-filter-chip.is-active { background: linear-gradient(90deg, #0b5bf4, #0a44c4); border-color: transparent; color: #fff; box-shadow: 0 8px 20px rgb(11 91 244 / .28); }
+.plt-filter-count { margin: 14px 2px 0; font-size: 14.5px; color: #5D6675; }
+@media (max-width: 640px) { .plt-filter { padding: 16px; margin-top: 36px; } .plt-filter-chip { font-size: 13.5px; padding: 8px 14px; } }
 .plt-work-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
 .plt-work-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
 .plt-work-card .check-list { margin: 0; }
