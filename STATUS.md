@@ -553,3 +553,6 @@ Square Online, Kajabi, Teachable, Podia, SamCart, ThriveCart, ClickFunnels, GoHi
 
 ### 2026-12-16 — Regional retail Batch 1 (232→257)
 Digikala, HKTVmall, PChome, Momo, ZOZOTOWN, Musinsa, SSG.com, LotteON, Snapdeal, Tata CLiQ, FirstCry, Pepperfry, Vipshop, Suning, Fruugo, OnBuy, Debenhams, B&Q, Superdrug, Check24, Conrad, Breuninger, Auchan, Boulanger, Darty. Megamenu 6 columns. Sitemap 413.
+
+### 2026-12-16 — Regional retail Batch 2 (257→281, final group)
+Spartoo, PcComponentes, CDON, Boozt, Empik, x-kom, Skroutz, Kroger, Best Buy, Lowe's, Macy's, Newegg, Casas Bahia, Submarino, Ripley, Sodimac, Liverpool, Coppel, Elektra, Superbalist, Makro, Mumzworld, 6thStreet, Tradeling. Sitemap 437. All 130 long-tail platforms built.

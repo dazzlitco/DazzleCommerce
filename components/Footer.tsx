@@ -958,6 +958,30 @@ export default function Footer() {
               </li>
               <li>
                 <Link prefetch={false} href="/darty-seller-management/">Darty</Link>
+                <Link prefetch={false} href="/spartoo-seller-management/">Spartoo</Link>
+                <Link prefetch={false} href="/pccomponentes-seller-management/">PcComponentes</Link>
+                <Link prefetch={false} href="/cdon-seller-management/">CDON</Link>
+                <Link prefetch={false} href="/boozt-seller-management/">Boozt</Link>
+                <Link prefetch={false} href="/empik-seller-management/">Empik</Link>
+                <Link prefetch={false} href="/x-kom-seller-management/">x-kom</Link>
+                <Link prefetch={false} href="/skroutz-seller-management/">Skroutz</Link>
+                <Link prefetch={false} href="/kroger-seller-management/">Kroger Marketplace</Link>
+                <Link prefetch={false} href="/best-buy-seller-management/">Best Buy Marketplace</Link>
+                <Link prefetch={false} href="/lowes-seller-management/">Lowe's Marketplace</Link>
+                <Link prefetch={false} href="/macys-seller-management/">Macy's Marketplace</Link>
+                <Link prefetch={false} href="/newegg-seller-management/">Newegg</Link>
+                <Link prefetch={false} href="/casas-bahia-seller-management/">Casas Bahia</Link>
+                <Link prefetch={false} href="/submarino-seller-management/">Submarino</Link>
+                <Link prefetch={false} href="/ripley-seller-management/">Ripley</Link>
+                <Link prefetch={false} href="/sodimac-seller-management/">Sodimac</Link>
+                <Link prefetch={false} href="/liverpool-seller-management/">Liverpool</Link>
+                <Link prefetch={false} href="/coppel-seller-management/">Coppel</Link>
+                <Link prefetch={false} href="/elektra-seller-management/">Elektra</Link>
+                <Link prefetch={false} href="/superbalist-seller-management/">Superbalist</Link>
+                <Link prefetch={false} href="/makro-seller-management/">Makro</Link>
+                <Link prefetch={false} href="/mumzworld-seller-management/">Mumzworld</Link>
+                <Link prefetch={false} href="/6thstreet-seller-management/">6thStreet</Link>
+                <Link prefetch={false} href="/tradeling-seller-management/">Tradeling</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>

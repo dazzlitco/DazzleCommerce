@@ -338,11 +338,35 @@ const LINK_LOGO_IMAGES: Record<string, string> = {
   "Auchan": "/images/platform-auchan.webp",
   "Boulanger": "/images/platform-boulanger.webp",
   "Darty": "/images/platform-darty.webp",
+  "Spartoo": "/images/platform-spartoo.webp",
+  "PcComponentes": "/images/platform-pccomponentes.webp",
+  "CDON": "/images/platform-cdon.webp",
+  "Boozt": "/images/platform-boozt.webp",
+  "Empik": "/images/platform-empik.webp",
+  "x-kom": "/images/platform-x-kom.webp",
+  "Skroutz": "/images/platform-skroutz.webp",
+  "Kroger Marketplace": "/images/platform-kroger.webp",
+  "Best Buy Marketplace": "/images/platform-best-buy.webp",
+  "Lowe's Marketplace": "/images/platform-lowes.webp",
+  "Macy's Marketplace": "/images/platform-macys.webp",
+  "Newegg": "/images/platform-newegg.webp",
+  "Casas Bahia": "/images/platform-casas-bahia.webp",
+  "Submarino": "/images/platform-submarino.webp",
+  "Ripley": "/images/platform-ripley.webp",
+  "Sodimac": "/images/platform-sodimac.webp",
+  "Liverpool": "/images/platform-liverpool.webp",
+  "Coppel": "/images/platform-coppel.webp",
+  "Elektra": "/images/platform-elektra.webp",
+  "Superbalist": "/images/platform-superbalist.webp",
+  "Makro": "/images/platform-makro.webp",
+  "Mumzworld": "/images/platform-mumzworld.webp",
+  "6thStreet": "/images/platform-6thstreet.webp",
+  "Tradeling": "/images/platform-tradeling.webp",
 };
 
 /* Wide wordmark logos that render illegibly small in the standard 44px
    tile: these get a 64px tile with the logo filling its width. */
-const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid", "YouTube Shopping", "Faire", "Ankorstore", "IndiaMART", "Chewy", "Mercari", "Depop", "Gmarket", "VTEX", "Poshmark", "StockX", "Houzz", "Instacart", "Blinkit", "Global Sources", "Europages", "Shopware", "commercetools", "Lightspeed", "Carousell", "Whatnot", "GOAT", "Zepto", "BigBasket", "Nykaa", "Ajio", "Trade Me", "ManoMano", "MediaMarkt", "Fnac", "Talabat", "Konga", "DoorDash", "Grailed", "iHerb", "Blibli", "11Street", "Yahoo Shopping Japan", "TradeIndia", "Leroy Merlin", "Decathlon Marketplace", "Taobao", "Americanas", "Linio", "Dafiti", "n11", "El Corte Inglés", "Worten", "Swiggy Instamart", "Mudah", "Sharaf DG", "Ounass", "Xiaohongshu (RED)", "Kuaishou", "EC21", "Kilimall", "Zando", "Next", "Hornbach", "Castorama", "Medusa", "Saleor", "Vendure", "SAP Commerce", "Duda", "Shift4Shop", "Volusion", "Big Cartel", "Wildberries", "Ozon", "Yandex Market", "MegaMarket", "Lamoda", "Avito", "M.Video", "Citilink", "Rozetka", "Prom.ua", "Uzum Market", "Satu.kz", "Craigslist", "Kijiji", "Leboncoin", "OLX", "Gumtree", "Wallapop", "Karrot", "Dubizzle", "Bikroy", "Catawiki", "OfferUp", "Bob Shop", "Farfetch", "Mytheresa", "SSENSE", "Vestiaire Collective", "The RealReal", "ThredUp", "Reverb", "Discogs", "AbeBooks", "1stDibs", "Chairish", "Artsy", "Redbubble", "Society6", "Zazzle", "Creative Market", "Envato Market", "Thomasnet", "ExportHub", "wlw", "Kompass", "Xometry", "RangeMe", "Square Online", "Kajabi", "Teachable", "Podia", "SamCart", "ThriveCart", "ClickFunnels", "GoHighLevel", "Weebly", "Jimdo", "Framer", "Commerce Layer", "Fabric", "Bloomreach", "Sylius", "Spree", "Bagisto", "CS-Cart", "X-Cart", "Drupal Commerce", "Microsoft Dynamics Commerce", "Oracle Commerce", "HCL Commerce", "Digikala", "HKTVmall", "PChome", "ZOZOTOWN", "Musinsa", "SSG.com", "LotteON", "Tata CLiQ", "FirstCry", "Pepperfry", "Vipshop", "Suning", "Fruugo", "OnBuy", "Debenhams", "Superdrug", "Check24", "Conrad", "Breuninger", "Auchan", "Boulanger"]);
+const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid", "YouTube Shopping", "Faire", "Ankorstore", "IndiaMART", "Chewy", "Mercari", "Depop", "Gmarket", "VTEX", "Poshmark", "StockX", "Houzz", "Instacart", "Blinkit", "Global Sources", "Europages", "Shopware", "commercetools", "Lightspeed", "Carousell", "Whatnot", "GOAT", "Zepto", "BigBasket", "Nykaa", "Ajio", "Trade Me", "ManoMano", "MediaMarkt", "Fnac", "Talabat", "Konga", "DoorDash", "Grailed", "iHerb", "Blibli", "11Street", "Yahoo Shopping Japan", "TradeIndia", "Leroy Merlin", "Decathlon Marketplace", "Taobao", "Americanas", "Linio", "Dafiti", "n11", "El Corte Inglés", "Worten", "Swiggy Instamart", "Mudah", "Sharaf DG", "Ounass", "Xiaohongshu (RED)", "Kuaishou", "EC21", "Kilimall", "Zando", "Next", "Hornbach", "Castorama", "Medusa", "Saleor", "Vendure", "SAP Commerce", "Duda", "Shift4Shop", "Volusion", "Big Cartel", "Wildberries", "Ozon", "Yandex Market", "MegaMarket", "Lamoda", "Avito", "M.Video", "Citilink", "Rozetka", "Prom.ua", "Uzum Market", "Satu.kz", "Craigslist", "Kijiji", "Leboncoin", "OLX", "Gumtree", "Wallapop", "Karrot", "Dubizzle", "Bikroy", "Catawiki", "OfferUp", "Bob Shop", "Farfetch", "Mytheresa", "SSENSE", "Vestiaire Collective", "The RealReal", "ThredUp", "Reverb", "Discogs", "AbeBooks", "1stDibs", "Chairish", "Artsy", "Redbubble", "Society6", "Zazzle", "Creative Market", "Envato Market", "Thomasnet", "ExportHub", "wlw", "Kompass", "Xometry", "RangeMe", "Square Online", "Kajabi", "Teachable", "Podia", "SamCart", "ThriveCart", "ClickFunnels", "GoHighLevel", "Weebly", "Jimdo", "Framer", "Commerce Layer", "Fabric", "Bloomreach", "Sylius", "Spree", "Bagisto", "CS-Cart", "X-Cart", "Drupal Commerce", "Microsoft Dynamics Commerce", "Oracle Commerce", "HCL Commerce", "Digikala", "HKTVmall", "PChome", "ZOZOTOWN", "Musinsa", "SSG.com", "LotteON", "Tata CLiQ", "FirstCry", "Pepperfry", "Vipshop", "Suning", "Fruugo", "OnBuy", "Debenhams", "Superdrug", "Check24", "Conrad", "Breuninger", "Auchan", "Boulanger", "Spartoo", "PcComponentes", "Boozt", "Empik", "x-kom", "Skroutz", "Best Buy Marketplace", "Lowe's Marketplace", "Macy's Marketplace", "Newegg", "Casas Bahia", "Submarino", "Ripley", "Sodimac", "Liverpool", "Coppel", "Elektra", "Superbalist", "Makro", "Mumzworld", "6thStreet", "Tradeling"]);
 
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,
@@ -803,11 +827,11 @@ export default function Header() {
               Platforms <span className="caret">▾</span>
             </Link>
             <div className="mega mega-platforms">
-              {/* Regional Retail Batch 1: 257 platforms — 6 compact link
+              {/* Regional Retail Batch 2: 281 platforms — 6 compact link
                   columns + motion panel (inline, globals.css untouched).
                   Columns fill sequentially through platformsGroups, splitting
-                  only the large groups: 42 / 40 / 42 / 42 / 45 / 46 links.
-                  Tallest column: 46 rows x 15px + 3 group titles + head +
+                  only the large groups: 46 / 47 / 46 / 47 / 47 / 48 links.
+                  Tallest column: 48 rows x 14px + 3 group titles + head +
                   shell padding ~= 779px, inside the 788px shell cap at a
                   900px viewport (header 78px + 14px hover bridge). */}
               <style>{`
@@ -819,7 +843,7 @@ export default function Header() {
                 .mega-platforms .mega-group + .mega-group { margin-top: 5px; }
                 .mega-platforms .mega-col-title { margin-bottom: 2px; font-size: 0.60rem; letter-spacing: 0.07em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
                 .mega-platforms .mega-list { gap: 0; }
-                .mega-platforms .mega-cols a { height: 15px; padding: 0 4px 0 3px; font-size: 0.72rem; line-height: 1.12; gap: 6px; white-space: nowrap; border-radius: 5px; }
+                .mega-platforms .mega-cols a { height: 14px; padding: 0 4px 0 3px; font-size: 0.72rem; line-height: 1.12; gap: 6px; white-space: nowrap; border-radius: 5px; }
                 .mega-platforms .mega-cols a::after { display: none; }
                 .mega-platforms .mega-link-text { overflow: hidden; }
                 .mega-platforms .mega-link-label { overflow: hidden; text-overflow: ellipsis; }
@@ -852,12 +876,12 @@ export default function Header() {
               <div className="mega-shell">
                 <div className="mega-cols">
                   <p className="mega-head">Where we work</p>
-                  <MegaCol groups={[groupPart(platformsGroups[0], 0, 42)]} />
-                  <MegaCol groups={[groupPart(platformsGroups[0], 42), platformsGroups[1], platformsGroups[2]]} />
-                  <MegaCol groups={[groupPart(platformsGroups[3], 0, 42)]} />
-                  <MegaCol groups={[groupPart(platformsGroups[3], 42), platformsGroups[4], groupPart(platformsGroups[5], 0, 19)]} />
-                  <MegaCol groups={[groupPart(platformsGroups[5], 19), platformsGroups[6], groupPart(platformsGroups[7], 0, 6)]} />
-                  <MegaCol groups={[groupPart(platformsGroups[7], 6), platformsGroups[8], platformsGroups[9]]} />
+                  <MegaCol groups={[groupPart(platformsGroups[0], 0, 46)]} />
+                  <MegaCol groups={[groupPart(platformsGroups[0], 46), platformsGroups[1], platformsGroups[2], groupPart(platformsGroups[3], 0, 6)]} />
+                  <MegaCol groups={[groupPart(platformsGroups[3], 6)]} />
+                  <MegaCol groups={[platformsGroups[4], groupPart(platformsGroups[5], 0, 27)]} />
+                  <MegaCol groups={[groupPart(platformsGroups[5], 27), platformsGroups[6], groupPart(platformsGroups[7], 0, 16)]} />
+                  <MegaCol groups={[groupPart(platformsGroups[7], 16), platformsGroups[8], platformsGroups[9]]} />
                 </div>
                 <PlatformsMotion foot={<MegaFooter foot={platformsFoot} />} />
               </div>
