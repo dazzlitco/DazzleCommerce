@@ -642,6 +642,78 @@ export default function Footer() {
                 <Link prefetch={false} href="/gumroad-agency/">Gumroad</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/square-online-agency/">Square Online</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kajabi-agency/">Kajabi</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/teachable-agency/">Teachable</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/podia-agency/">Podia</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/samcart-agency/">SamCart</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/thrivecart-agency/">ThriveCart</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/clickfunnels-agency/">ClickFunnels</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/gohighlevel-agency/">GoHighLevel</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/weebly-agency/">Weebly</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/jimdo-agency/">Jimdo</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/framer-agency/">Framer</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/commerce-layer-agency/">Commerce Layer</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/fabric-agency/">Fabric</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kibo-agency/">Kibo</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/bloomreach-agency/">Bloomreach</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/sylius-agency/">Sylius</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/spree-agency/">Spree</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/bagisto-agency/">Bagisto</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/cs-cart-agency/">CS-Cart</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/x-cart-agency/">X-Cart</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/drupal-commerce-agency/">Drupal Commerce</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/microsoft-dynamics-commerce-agency/">Microsoft Dynamics Commerce</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/oracle-commerce-agency/">Oracle Commerce</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/hcl-commerce-agency/">HCL Commerce</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/wildberries-seller-management/">Wildberries</Link>
               </li>
               <li>

@@ -547,3 +547,6 @@ Farfetch, Mytheresa, SSENSE, Vestiaire Collective, The RealReal, ThredUp, Reverb
 
 ### 2026-12-16 — B2B platforms (199→208)
 Thomasnet, TradeWheel, ExportHub, Go4WorldBusiness, wlw, Kompass, Xometry, Qogita, RangeMe. Sitemap 364.
+
+### 2026-12-16 — Storefront/creator platforms (208→232)
+Square Online, Kajabi, Teachable, Podia, SamCart, ThriveCart, ClickFunnels, GoHighLevel, Weebly, Jimdo, Framer, Commerce Layer, Fabric, Kibo, Bloomreach, Sylius, Spree, Bagisto, CS-Cart, X-Cart, Drupal Commerce, Microsoft Dynamics Commerce, Oracle Commerce, HCL Commerce. Sitemap 388.
