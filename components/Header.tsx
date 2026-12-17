@@ -280,11 +280,20 @@ const LINK_LOGO_IMAGES: Record<string, string> = {
   "Zazzle": "/images/platform-zazzle.webp",
   "Creative Market": "/images/platform-creative-market.webp",
   "Envato Market": "/images/platform-envato-market.webp",
+  "Thomasnet": "/images/platform-thomasnet.webp",
+  "TradeWheel": "/images/platform-tradewheel.webp",
+  "ExportHub": "/images/platform-exporthub.webp",
+  "Go4WorldBusiness": "/images/platform-go4worldbusiness.webp",
+  "wlw": "/images/platform-wlw.webp",
+  "Kompass": "/images/platform-kompass.webp",
+  "Xometry": "/images/platform-xometry.webp",
+  "Qogita": "/images/platform-qogita.webp",
+  "RangeMe": "/images/platform-rangeme.webp",
 };
 
 /* Wide wordmark logos that render illegibly small in the standard 44px
    tile: these get a 64px tile with the logo filling its width. */
-const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid", "YouTube Shopping", "Faire", "Ankorstore", "IndiaMART", "Chewy", "Mercari", "Depop", "Gmarket", "VTEX", "Poshmark", "StockX", "Houzz", "Instacart", "Blinkit", "Global Sources", "Europages", "Shopware", "commercetools", "Lightspeed", "Carousell", "Whatnot", "GOAT", "Zepto", "BigBasket", "Nykaa", "Ajio", "Trade Me", "ManoMano", "MediaMarkt", "Fnac", "Talabat", "Konga", "DoorDash", "Grailed", "iHerb", "Blibli", "11Street", "Yahoo Shopping Japan", "TradeIndia", "Leroy Merlin", "Decathlon Marketplace", "Taobao", "Americanas", "Linio", "Dafiti", "n11", "El Corte Inglés", "Worten", "Swiggy Instamart", "Mudah", "Sharaf DG", "Ounass", "Xiaohongshu (RED)", "Kuaishou", "EC21", "Kilimall", "Zando", "Next", "Hornbach", "Castorama", "Medusa", "Saleor", "Vendure", "SAP Commerce", "Duda", "Shift4Shop", "Volusion", "Big Cartel", "Wildberries", "Ozon", "Yandex Market", "MegaMarket", "Lamoda", "Avito", "M.Video", "Citilink", "Rozetka", "Prom.ua", "Uzum Market", "Satu.kz", "Craigslist", "Kijiji", "Leboncoin", "OLX", "Gumtree", "Wallapop", "Karrot", "Dubizzle", "Bikroy", "Catawiki", "OfferUp", "Bob Shop", "Farfetch", "Mytheresa", "SSENSE", "Vestiaire Collective", "The RealReal", "ThredUp", "Reverb", "Discogs", "AbeBooks", "1stDibs", "Chairish", "Artsy", "Redbubble", "Society6", "Zazzle", "Creative Market", "Envato Market"]);
+const WIDE_LOGO_LABELS = new Set(["1688.com", "Made-in-China", "DHgate", "AliExpress", "Alibaba.com", "Mercado Libre", "Temu", "Allegro", "Trendyol", "Coupang", "Flipkart", "Tmall Global", "Shein Marketplace", "Wayfair", "Cdiscount", "eMAG", "Hepsiburada", "Vinted", "JD Worldwide", "Naver Shopping", "Tokopedia", "Takealot", "Kaspi", "Magalu", "Falabella", "Myntra", "Pinduoduo", "Douyin", "Tiki", "Kogan", "Alza", "Digitec Galaxus", "ASOS Marketplace", "About You", "PrestaShop", "OpenCart", "Ecwid", "Salla", "Zid", "YouTube Shopping", "Faire", "Ankorstore", "IndiaMART", "Chewy", "Mercari", "Depop", "Gmarket", "VTEX", "Poshmark", "StockX", "Houzz", "Instacart", "Blinkit", "Global Sources", "Europages", "Shopware", "commercetools", "Lightspeed", "Carousell", "Whatnot", "GOAT", "Zepto", "BigBasket", "Nykaa", "Ajio", "Trade Me", "ManoMano", "MediaMarkt", "Fnac", "Talabat", "Konga", "DoorDash", "Grailed", "iHerb", "Blibli", "11Street", "Yahoo Shopping Japan", "TradeIndia", "Leroy Merlin", "Decathlon Marketplace", "Taobao", "Americanas", "Linio", "Dafiti", "n11", "El Corte Inglés", "Worten", "Swiggy Instamart", "Mudah", "Sharaf DG", "Ounass", "Xiaohongshu (RED)", "Kuaishou", "EC21", "Kilimall", "Zando", "Next", "Hornbach", "Castorama", "Medusa", "Saleor", "Vendure", "SAP Commerce", "Duda", "Shift4Shop", "Volusion", "Big Cartel", "Wildberries", "Ozon", "Yandex Market", "MegaMarket", "Lamoda", "Avito", "M.Video", "Citilink", "Rozetka", "Prom.ua", "Uzum Market", "Satu.kz", "Craigslist", "Kijiji", "Leboncoin", "OLX", "Gumtree", "Wallapop", "Karrot", "Dubizzle", "Bikroy", "Catawiki", "OfferUp", "Bob Shop", "Farfetch", "Mytheresa", "SSENSE", "Vestiaire Collective", "The RealReal", "ThredUp", "Reverb", "Discogs", "AbeBooks", "1stDibs", "Chairish", "Artsy", "Redbubble", "Society6", "Zazzle", "Creative Market", "Envato Market", "Thomasnet", "ExportHub", "wlw", "Kompass", "Xometry", "RangeMe"]);
 
 /* Real brand logos for platforms without a supplied asset: SVG path data
    from the open-source simple-icons package (https://simpleicons.org,
@@ -735,7 +744,7 @@ export default function Header() {
               Platforms <span className="caret">▾</span>
             </Link>
             <div className="mega mega-platforms">
-              {/* Niche & Vertical: 199 platforms — 4 compact link columns + motion
+              {/* B2B expansion: 208 platforms — 4 compact link columns + motion
                   panel (inline, globals.css untouched) so columns fit. */}
               <style>{`
                 .mega-platforms { width: min(1420px, calc(100vw - 24px)); }
@@ -745,8 +754,8 @@ export default function Header() {
                 .mega-platforms .mega-group + .mega-group { margin-top: 3px; }
                 .mega-platforms .mega-col-title { margin-bottom: 2px; font-size: 0.64rem; }
                 .mega-platforms .mega-list { gap: 0; }
-                .mega-platforms .mega-cols a { padding: 0 14px 0 4px; font-size: 0.66rem; line-height: 0.95; gap: 6px; white-space: nowrap; }
-                .mega-platforms .mega-link-icon { width: 38px; height: 12px; }
+                .mega-platforms .mega-cols a { padding: 0 14px 0 4px; font-size: 0.64rem; line-height: 0.92; gap: 6px; white-space: nowrap; }
+                .mega-platforms .mega-link-icon { width: 38px; height: 11px; }
                 .mega-platforms .mega-link-icon.is-wide-logo { width: 56px; }
                 .mega-platforms .mega-link-icon img.mega-logo-img { max-width: 34px; max-height: 12px; }
                 .mega-platforms .mega-link-icon.is-wide-logo img.mega-logo-img { max-width: 50px; max-height: 12px; }
@@ -754,12 +763,12 @@ export default function Header() {
               <div className="mega-shell">
                 <div className="mega-cols">
                   <p className="mega-head">Where we work</p>
-                  {/* Rebalance (199): Storefronts+Global 50, Europe+Niche & Vertical 51,
-                      Social+B2B+Asia-Pacific 50, Russia & CIS+LatAm/MENA/Africa+Classifieds 48. */}
+                  {/* Rebalance (208): Storefronts+Global 50, Europe+B2B 54,
+                      Asia-Pacific+Social+Russia & CIS 53, LatAm/MENA/Africa+Classifieds+Niche 51. */}
                   <MegaCol groups={[platformsGroups[0], platformsGroups[1]]} />
-                  <MegaCol groups={[platformsGroups[3], platformsGroups[9]]} />
-                  <MegaCol groups={[platformsGroups[2], platformsGroups[4], platformsGroups[5]]} />
-                  <MegaCol groups={[platformsGroups[6], platformsGroups[7], platformsGroups[8]]} />
+                  <MegaCol groups={[platformsGroups[3], platformsGroups[4]]} />
+                  <MegaCol groups={[platformsGroups[5], platformsGroups[2], platformsGroups[6]]} />
+                  <MegaCol groups={[platformsGroups[7], platformsGroups[8], platformsGroups[9]]} />
                 </div>
                 <PlatformsMotion foot={<MegaFooter foot={platformsFoot} />} />
               </div>

@@ -544,3 +544,6 @@ Facebook Marketplace, Craigslist, Kijiji, Leboncoin, OLX, Gumtree, Jiji, Sahibin
 
 ### 2026-12-16 — Niche/vertical platforms (182→199)
 Farfetch, Mytheresa, SSENSE, Vestiaire Collective, The RealReal, ThredUp, Reverb, Discogs, AbeBooks, 1stDibs, Chairish, Artsy, Redbubble, Society6, Zazzle, Creative Market, Envato Market. Sitemap 355.
+
+### 2026-12-16 — B2B platforms (199→208)
+Thomasnet, TradeWheel, ExportHub, Go4WorldBusiness, wlw, Kompass, Xometry, Qogita, RangeMe. Sitemap 364.

@@ -786,6 +786,33 @@ export default function Footer() {
                 <Link prefetch={false} href="/envato-market-seller-management/">Envato Market</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/thomasnet-b2b-agency/">Thomasnet</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/tradewheel-b2b-agency/">TradeWheel</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/exporthub-b2b-agency/">ExportHub</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/go4worldbusiness-b2b-agency/">Go4WorldBusiness</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/wlw-b2b-agency/">wlw</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/kompass-b2b-agency/">Kompass</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/xometry-b2b-agency/">Xometry</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/qogita-b2b-agency/">Qogita</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/rangeme-b2b-agency/">RangeMe</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

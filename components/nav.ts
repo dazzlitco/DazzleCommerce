@@ -217,6 +217,15 @@ export const platformsLinks: NavLink[] = [
   { label: "Zazzle", href: "/zazzle-seller-management/" },
   { label: "Creative Market", href: "/creative-market-seller-management/" },
   { label: "Envato Market", href: "/envato-market-seller-management/" },
+  { label: "Thomasnet", href: "/thomasnet-b2b-agency/" },
+  { label: "TradeWheel", href: "/tradewheel-b2b-agency/" },
+  { label: "ExportHub", href: "/exporthub-b2b-agency/" },
+  { label: "Go4WorldBusiness", href: "/go4worldbusiness-b2b-agency/" },
+  { label: "wlw", href: "/wlw-b2b-agency/" },
+  { label: "Kompass", href: "/kompass-b2b-agency/" },
+  { label: "Xometry", href: "/xometry-b2b-agency/" },
+  { label: "Qogita", href: "/qogita-b2b-agency/" },
+  { label: "RangeMe", href: "/rangeme-b2b-agency/" },
 ];
 
 export const industriesLinks: NavLink[] = [
@@ -374,6 +383,15 @@ export const platformsGroups: NavGroup[] = [
       { label: "Europages", href: "/europages-b2b-agency/" },
       { label: "TradeIndia", href: "/tradeindia-b2b-agency/" },
       { label: "EC21", href: "/ec21-b2b-agency/" },
+      { label: "Thomasnet", href: "/thomasnet-b2b-agency/" },
+      { label: "TradeWheel", href: "/tradewheel-b2b-agency/" },
+      { label: "ExportHub", href: "/exporthub-b2b-agency/" },
+      { label: "Go4WorldBusiness", href: "/go4worldbusiness-b2b-agency/" },
+      { label: "wlw", href: "/wlw-b2b-agency/" },
+      { label: "Kompass", href: "/kompass-b2b-agency/" },
+      { label: "Xometry", href: "/xometry-b2b-agency/" },
+      { label: "Qogita", href: "/qogita-b2b-agency/" },
+      { label: "RangeMe", href: "/rangeme-b2b-agency/" },
     ],
   },
   {
@@ -512,7 +530,7 @@ export type MegaFoot = {
 export const platformsFoot: MegaFoot = {
   title: "Selling on more than one channel?",
   bullets: ["One team, one forecast", "Buy Box defence built in", "Feeds and catalog kept clean"],
-  cta: { label: "See all 199 platforms", href: "/platforms/" },
+  cta: { label: "See all 208 platforms", href: "/platforms/" },
 };
 
 export const industriesFoot: MegaFoot = {
