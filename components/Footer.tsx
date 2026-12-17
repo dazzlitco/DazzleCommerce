@@ -885,6 +885,81 @@ export default function Footer() {
                 <Link prefetch={false} href="/rangeme-b2b-agency/">RangeMe</Link>
               </li>
               <li>
+                <Link prefetch={false} href="/digikala-seller-management/">Digikala</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/hktvmall-seller-management/">HKTVmall</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/pchome-seller-management/">PChome</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/momo-seller-management/">Momo</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/zozotown-seller-management/">ZOZOTOWN</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/musinsa-seller-management/">Musinsa</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/ssg-seller-management/">SSG.com</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/lotteon-seller-management/">LotteON</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/snapdeal-seller-management/">Snapdeal</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/tata-cliq-seller-management/">Tata CLiQ</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/firstcry-seller-management/">FirstCry</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/pepperfry-seller-management/">Pepperfry</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/vipshop-seller-management/">Vipshop</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/suning-seller-management/">Suning</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/fruugo-seller-management/">Fruugo</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/onbuy-seller-management/">OnBuy</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/debenhams-seller-management/">Debenhams</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/bandq-seller-management/">B&amp;Q</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/superdrug-seller-management/">Superdrug</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/check24-seller-management/">Check24</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/conrad-seller-management/">Conrad</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/breuninger-seller-management/">Breuninger</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/auchan-seller-management/">Auchan</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/boulanger-seller-management/">Boulanger</Link>
+              </li>
+              <li>
+                <Link prefetch={false} href="/darty-seller-management/">Darty</Link>
+              </li>
+              <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
               </li>
             </ul>

@@ -550,3 +550,6 @@ Thomasnet, TradeWheel, ExportHub, Go4WorldBusiness, wlw, Kompass, Xometry, Qogit
 
 ### 2026-12-16 — Storefront/creator platforms (208→232)
 Square Online, Kajabi, Teachable, Podia, SamCart, ThriveCart, ClickFunnels, GoHighLevel, Weebly, Jimdo, Framer, Commerce Layer, Fabric, Kibo, Bloomreach, Sylius, Spree, Bagisto, CS-Cart, X-Cart, Drupal Commerce, Microsoft Dynamics Commerce, Oracle Commerce, HCL Commerce. Sitemap 388.
+
+### 2026-12-16 — Regional retail Batch 1 (232→257)
+Digikala, HKTVmall, PChome, Momo, ZOZOTOWN, Musinsa, SSG.com, LotteON, Snapdeal, Tata CLiQ, FirstCry, Pepperfry, Vipshop, Suning, Fruugo, OnBuy, Debenhams, B&Q, Superdrug, Check24, Conrad, Breuninger, Auchan, Boulanger, Darty. Megamenu 6 columns. Sitemap 413.
