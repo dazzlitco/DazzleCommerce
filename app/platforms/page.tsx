@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
@@ -2243,11 +2244,14 @@ const whyUs = [
   },
 ];
 
-function PlatformCards({ cards }: { cards: PlatformCard[] }) {
+const PLATFORM_CARD_TOTAL =
+  storePlatforms.length + globalMarketplaces.length + regionalMarketplaces.length + b2bMarketplaces.length;
+
+function PlatformCards({ cards, category }: { cards: PlatformCard[]; category: string }) {
   return (
     <>
       {cards.map((c) => (
-        <article className="plt-card" key={c.name}>
+        <article className="plt-card" key={c.name} data-platform-card data-platform-category={category} data-platform-name={c.name.toLowerCase()}>
           <div className="plt-card-head">
             <span className="plt-tile plt-tile-blue">
               <i className={c.icon} aria-hidden="true" />
@@ -2323,11 +2327,12 @@ export default function PlatformsPage() {
               </div>
             </div>
           </div>
+          <PlatformsHubFilter total={PLATFORM_CARD_TOTAL} />
         </div>
       </section>
 
       {/* 2. Store platforms */}
-      <section className="section section-soft plt-page">
+      <section className="section section-soft plt-page" data-platform-section>
         <div className="container">
           <div className="plt-head">
             <Pill icon="fa-solid fa-layer-group" center>
@@ -2346,7 +2351,7 @@ export default function PlatformsPage() {
             </p>
           </div>
           <div className="plt-store-grid">
-            <PlatformCards cards={storePlatforms} />
+            <PlatformCards cards={storePlatforms} category="store" />
           </div>
           <p className="plt-closing">
             Every store platform page links through to the specialist service behind it —{" "}
@@ -2363,7 +2368,7 @@ export default function PlatformsPage() {
       </section>
 
       {/* 3. Global marketplaces */}
-      <section className="section plt-page">
+      <section className="section plt-page" data-platform-section>
         <div className="container">
           <div className="plt-head">
             <Pill icon="fa-solid fa-headset" center>
@@ -2377,13 +2382,13 @@ export default function PlatformsPage() {
             </p>
           </div>
           <div className="plt-mkt-grid">
-            <PlatformCards cards={globalMarketplaces} />
+            <PlatformCards cards={globalMarketplaces} category="global" />
           </div>
         </div>
       </section>
 
       {/* 4. Regional marketplaces */}
-      <section className="section section-soft plt-page">
+      <section className="section section-soft plt-page" data-platform-section>
         <div className="container">
           <div className="plt-head">
             <Pill icon="fa-solid fa-store" center>
@@ -2397,7 +2402,7 @@ export default function PlatformsPage() {
             </p>
           </div>
           <div className="plt-mkt-grid">
-            <PlatformCards cards={regionalMarketplaces} />
+            <PlatformCards cards={regionalMarketplaces} category="regional" />
           </div>
           <p className="plt-closing">
             Selling across two or more regions? The catalog, pricing and campaign calendars are
@@ -2407,7 +2412,7 @@ export default function PlatformsPage() {
       </section>
 
       {/* 5. B2B & wholesale marketplaces */}
-      <section className="section plt-page">
+      <section className="section plt-page" data-platform-section>
         <div className="container">
           <div className="plt-head">
             <Pill icon="fa-solid fa-users" center>
@@ -2422,7 +2427,7 @@ export default function PlatformsPage() {
             </p>
           </div>
           <div className="plt-b2b-grid">
-            <PlatformCards cards={b2bMarketplaces} />
+            <PlatformCards cards={b2bMarketplaces} category="b2b" />
           </div>
           <p className="plt-closing">
             The core funnel here is visibility → buyer inquiry or RFQ → qualified lead →
