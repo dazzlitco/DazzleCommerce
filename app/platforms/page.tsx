@@ -8,7 +8,7 @@ import { Pill } from "@/components/Pill";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 208 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 232 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 208 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 232 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 208 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 232 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -42,7 +42,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all two hundred and eight platforms for one client?",
+    q: "Do you work on all two hundred and thirty-two platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -77,8 +77,8 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "208", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "30", label: "Store platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "232", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "54", label: "Store platforms" },
   { icon: "fa-solid fa-globe", value: "158", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "20", label: "B2B marketplaces" },
 ];
@@ -307,6 +307,174 @@ const storePlatforms: PlatformCard[] = [
     href: "/gumroad-agency/",
     body: "Digital products and memberships — Gumroad store, percentage-fee maths, Discover, workflows and affiliates.",
     explore: "Gumroad services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Square Online",
+    href: "/square-online-agency/",
+    body: "POS-synced online store — Square Online setup, catalog sync, marketing and honest fit advice.",
+    explore: "Square Online services →",
+  },
+  {
+    icon: "fa-solid fa-graduation-cap",
+    name: "Kajabi",
+    href: "/kajabi-agency/",
+    body: "Courses and coaching — Kajabi offers, funnels, email and membership growth.",
+    explore: "Kajabi services →",
+  },
+  {
+    icon: "fa-solid fa-chalkboard-user",
+    name: "Teachable",
+    href: "/teachable-agency/",
+    body: "Online courses — Teachable school setup, pricing, affiliates and student retention.",
+    explore: "Teachable services →",
+  },
+  {
+    icon: "fa-solid fa-download",
+    name: "Podia",
+    href: "/podia-agency/",
+    body: "Digital products and courses — Podia storefront, email and memberships without transaction-fee surprises.",
+    explore: "Podia services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "SamCart",
+    href: "/samcart-agency/",
+    body: "Checkout-first selling — SamCart pages, bumps, upsells and subscription recovery.",
+    explore: "SamCart services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "ThriveCart",
+    href: "/thrivecart-agency/",
+    body: "Cart and funnels — ThriveCart checkout, affiliates, Learn courses and payment recovery.",
+    explore: "ThriveCart services →",
+  },
+  {
+    icon: "fa-solid fa-filter",
+    name: "ClickFunnels",
+    href: "/clickfunnels-agency/",
+    body: "Sales funnels — ClickFunnels builds, offer testing, email and honest storefront-fit advice.",
+    explore: "ClickFunnels services →",
+  },
+  {
+    icon: "fa-solid fa-chart-line",
+    name: "GoHighLevel",
+    href: "/gohighlevel-agency/",
+    body: "CRM and funnels — GoHighLevel pipelines, automations, payments and agency snapshots.",
+    explore: "GoHighLevel services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "Weebly",
+    href: "/weebly-agency/",
+    body: "Builder storefront — Weebly store management, Square sync, marketing and migration costing.",
+    explore: "Weebly services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "Jimdo",
+    href: "/jimdo-agency/",
+    body: "Small-business builder — Jimdo shop setup, legal texts, SEO and growth within its ceiling.",
+    explore: "Jimdo services →",
+  },
+  {
+    icon: "fa-solid fa-pen-nib",
+    name: "Framer",
+    href: "/framer-agency/",
+    body: "Design-led sites — Framer experience with a real checkout behind it, SEO and conversion.",
+    explore: "Framer services →",
+  },
+  {
+    icon: "fa-solid fa-code",
+    name: "Commerce Layer",
+    href: "/commerce-layer-agency/",
+    body: "Headless commerce API — Commerce Layer markets, pricing, checkout and surrounding stack.",
+    explore: "Commerce Layer services →",
+  },
+  {
+    icon: "fa-solid fa-layer-group",
+    name: "Fabric",
+    href: "/fabric-agency/",
+    body: "Modular headless commerce — Fabric XM, PIM and OMS implementation and merchandising.",
+    explore: "Fabric services →",
+  },
+  {
+    icon: "fa-solid fa-cubes",
+    name: "Kibo",
+    href: "/kibo-agency/",
+    body: "Composable unified commerce — Kibo storefront, OMS routing and B2B/B2C operations.",
+    explore: "Kibo services →",
+  },
+  {
+    icon: "fa-solid fa-magnifying-glass",
+    name: "Bloomreach",
+    href: "/bloomreach-agency/",
+    body: "Discovery and engagement — Bloomreach search, merchandising, CDP and proven personalization.",
+    explore: "Bloomreach services →",
+  },
+  {
+    icon: "fa-solid fa-code-branch",
+    name: "Sylius",
+    href: "/sylius-agency/",
+    body: "Symfony commerce framework — Sylius builds, Plus licensing and developer-capacity planning.",
+    explore: "Sylius services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Spree",
+    href: "/spree-agency/",
+    body: "Open-source headless commerce — Spree multi-store, marketplace and B2B builds.",
+    explore: "Spree services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Bagisto",
+    href: "/bagisto-agency/",
+    body: "Laravel open-source commerce — Bagisto packages, marketplace editions and hosting.",
+    explore: "Bagisto services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "CS-Cart",
+    href: "/cs-cart-agency/",
+    body: "Licensed store and multi-vendor platform — CS-Cart editions, add-ons and upgrades.",
+    explore: "CS-Cart services →",
+  },
+  {
+    icon: "fa-solid fa-car",
+    name: "X-Cart",
+    href: "/x-cart-agency/",
+    body: "Automotive commerce — X-Cart fitment data, catalog and cloud or self-hosted plans.",
+    explore: "X-Cart services →",
+  },
+  {
+    icon: "fa-solid fa-droplet",
+    name: "Drupal Commerce",
+    href: "/drupal-commerce-agency/",
+    body: "Content-led commerce — Drupal Commerce builds, modules and total-cost planning.",
+    explore: "Drupal Commerce services →",
+  },
+  {
+    icon: "fa-solid fa-building",
+    name: "Microsoft Dynamics Commerce",
+    href: "/microsoft-dynamics-commerce-agency/",
+    body: "Unified retail — Dynamics 365 Commerce storefront, POS and order management.",
+    explore: "Microsoft Dynamics Commerce services →",
+  },
+  {
+    icon: "fa-solid fa-database",
+    name: "Oracle Commerce",
+    href: "/oracle-commerce-agency/",
+    body: "Enterprise CX Commerce — Oracle implementation, ATG migration and licence economics.",
+    explore: "Oracle Commerce services →",
+  },
+  {
+    icon: "fa-solid fa-server",
+    name: "HCL Commerce",
+    href: "/hcl-commerce-agency/",
+    body: "Enterprise commerce — HCL Commerce+ modernisation from WebSphere heritage.",
+    explore: "HCL Commerce services →",
   },
 ];
 
@@ -1767,7 +1935,7 @@ export default function PlatformsPage() {
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
                 Two hundred and eight platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — thirty store platforms, one hundred and fifty-eight consumer marketplaces and twenty
+                how we work on it — fifty-four store platforms, one hundred and fifty-eight consumer marketplaces and twenty
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -1825,7 +1993,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the thirty platforms we manage end to end —
+              data and the margin structure. These are the fifty-four platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">
