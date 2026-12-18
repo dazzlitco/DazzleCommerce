@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 444 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 464 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 444 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 464 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 444 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 464 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all four hundred and forty-four platforms for one client?",
+    q: "Do you work on all four hundred and sixty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,9 +78,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "444", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "464", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "69", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "347", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "367", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "28", label: "B2B marketplaces" },
 ];
 
@@ -3015,6 +3015,146 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Dolap secondhand fashion in Turkey — Turkish listings, condition and authenticity, TRY pricing, shipping and buyer trust.",
     explore: "Dolap services →",
   },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Letgo Turkey",
+    href: "/letgo-turkey-seller-management/",
+    body: "Letgo Turkey local classifieds and secondhand goods — Turkish listings, condition honesty, safe meetups and cargo, and scam prevention.",
+    explore: "Letgo Turkey services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Divar",
+    href: "/divar-seller-management/",
+    body: "Divar Persian classifieds for local Iranian entities only — listings and scam prevention, with sanctions and payment restrictions stated first.",
+    explore: "Divar services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Sheypoor",
+    href: "/sheypoor-seller-management/",
+    body: "Sheypoor Persian classifieds for local Iranian entities only — smaller reach than Divar, with sanctions and banking restrictions stated first.",
+    explore: "Sheypoor services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Basalam",
+    href: "/basalam-seller-management/",
+    body: "Basalam for local Iranian producers only — Persian listings for regional food and handmade goods, with sanctions and payment restrictions first.",
+    explore: "Basalam services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Yad2",
+    href: "/yad2-seller-management/",
+    body: "Yad2 Israeli classifieds — Hebrew listings for vehicles, property and secondhand goods, business rules and scam prevention.",
+    explore: "Yad2 services →",
+  },
+  {
+    icon: "fa-solid fa-plug",
+    name: "B.TECH",
+    href: "/btech-seller-management/",
+    body: "B.TECH Egypt electronics and appliances — curated approval, Arabic listings, EGP pricing, warranty, cash on delivery and bulky delivery.",
+    explore: "B.TECH services →",
+  },
+  {
+    icon: "fa-solid fa-rotate",
+    name: "Cartlow",
+    href: "/cartlow-seller-management/",
+    body: "Cartlow refurbished electronics in the UAE and Gulf — honest grading, warranty, battery and IMEI checks, VAT and counterfeit risk.",
+    explore: "Cartlow services →",
+  },
+  {
+    icon: "fa-solid fa-plug",
+    name: "eXtra",
+    href: "/extra-saudi-seller-management/",
+    body: "eXtra Saudi Arabia — retailer-first curated route, Arabic listings, SAR pricing, VAT, SASO and SABER compliance and installation.",
+    explore: "eXtra services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Avito.ma",
+    href: "/avito-ma-seller-management/",
+    body: "Avito.ma Morocco, distinct from Russia's Avito — French, Arabic and Darija listings, cash on delivery, meetup safety and business rules.",
+    explore: "Avito.ma services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Tayara",
+    href: "/tayara-seller-management/",
+    body: "Tayara Tunisia classifieds — French and Arabic listings, small-market C2C, cash and meetups, payment limits and scam prevention.",
+    explore: "Tayara services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Ouedkniss",
+    href: "/ouedkniss-seller-management/",
+    body: "Ouedkniss Algeria classifieds — French and Arabic listings, cash on delivery, wilaya delivery, import and payment restrictions.",
+    explore: "Ouedkniss services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "PigiaMe",
+    href: "/pigiame-seller-management/",
+    body: "PigiaMe Kenya classifieds — English and Swahili listings, M-Pesa discipline, meetup safety and the local C2C ceiling.",
+    explore: "PigiaMe services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Afrikrea",
+    href: "/afrikrea-seller-management/",
+    body: "Afrikrea made-in-Africa fashion and design — curated listings, sizing, lead times, cross-border shipping, duties and print authenticity.",
+    explore: "Afrikrea services →",
+  },
+  {
+    icon: "fa-solid fa-hand",
+    name: "Livemaster",
+    href: "/livemaster-seller-management/",
+    body: "Livemaster handmade in Russia — Russian listings and maker capacity, with sanctions, payment and shipping restrictions and lawful planning only.",
+    explore: "Livemaster services →",
+  },
+  {
+    icon: "fa-solid fa-seedling",
+    name: "Flowwow",
+    href: "/flowwow-seller-management/",
+    body: "Flowwow florists and gift shops — same-day delivery radius, freshness, perishable stock, peak dates and honest shop economics.",
+    explore: "Flowwow services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Kufar",
+    href: "/kufar-seller-management/",
+    body: "Kufar Belarus classifieds — Russian and Belarusian listings, local C2C, sanctions and payment restrictions and scam prevention.",
+    explore: "Kufar services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "999.md",
+    href: "/999-md-seller-management/",
+    body: "999.md Moldova — Romanian and Russian listings, Chișinău-first classifieds, honest condition and small-market economics.",
+    explore: "999.md services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "List.am",
+    href: "/list-am-seller-management/",
+    body: "List.am Armenia — Armenian and Russian listings, Yerevan-first classifieds, dram pricing, safe handover and scam prevention.",
+    explore: "List.am services →",
+  },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Tap.az",
+    href: "/tap-az-seller-management/",
+    body: "Tap.az Azerbaijan — Azerbaijani and Russian listings, Baku-first classifieds, manat pricing and realistic scale.",
+    explore: "Tap.az services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Extra.ge",
+    href: "/extra-ge-seller-management/",
+    body: "Extra.ge Georgia — Georgian listings, curated onboarding to verify, lari pricing and tax, Tbilisi delivery and returns.",
+    explore: "Extra.ge services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -3419,8 +3559,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Four hundred and forty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — sixty-nine store platforms, three hundred and forty-seven consumer marketplaces and twenty-eight
+                Four hundred and sixty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — sixty-nine store platforms, three hundred and sixty-seven consumer marketplaces and twenty-eight
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
