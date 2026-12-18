@@ -577,3 +577,6 @@ Kmart AU, Myer, THE ICONIC, Mighty Ape, Warehouse NZ, The Range, Mountain Wareho
 
 ### 2026-12-18 — Round 2 next 20 (364→384, 103/203)
 BestSecret, Redcare, Fressnapf, zooplus, AUTODOC, refurbed, Manor, ricardo.ch, willhaben, Shpock, Veepee, Showroomprive, Galeries Lafayette, Printemps, Maisons du Monde, Cultura, Alltricks, Conforama, E.Leclerc, Bricomarche. Sitemap 540.
+
+### 2026-12-18 — Round 2 next 20 (384→404, 123/203)
+Tradera, Blocket, FINN.no, DBA, Tori, Fyndiq, MODIVO, Erli, CEL.ro, Altex, Subito, ePRICE, Privalia, Bloomingdales, JCPenney, UO MRKT, Belk, Bed Bath & Beyond, Joom, Microsoft Merchant Center. Sitemap 560.

@@ -1085,6 +1085,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/conforama-seller-management/">Conforama</Link>
                 <Link prefetch={false} href="/e-leclerc-seller-management/">E.Leclerc</Link>
                 <Link prefetch={false} href="/bricomarche-seller-management/">Bricomarché</Link>
+                <Link prefetch={false} href="/tradera-seller-management/">Tradera</Link>
+                <Link prefetch={false} href="/blocket-seller-management/">Blocket</Link>
+                <Link prefetch={false} href="/finn-no-seller-management/">FINN.no</Link>
+                <Link prefetch={false} href="/dba-dk-seller-management/">DBA</Link>
+                <Link prefetch={false} href="/tori-seller-management/">Tori</Link>
+                <Link prefetch={false} href="/fyndiq-seller-management/">Fyndiq</Link>
+                <Link prefetch={false} href="/modivo-seller-management/">MODIVO</Link>
+                <Link prefetch={false} href="/erli-seller-management/">Erli</Link>
+                <Link prefetch={false} href="/cel-ro-seller-management/">CEL.ro</Link>
+                <Link prefetch={false} href="/altex-seller-management/">Altex</Link>
+                <Link prefetch={false} href="/subito-seller-management/">Subito</Link>
+                <Link prefetch={false} href="/eprice-seller-management/">ePRICE</Link>
+                <Link prefetch={false} href="/privalia-seller-management/">Privalia</Link>
+                <Link prefetch={false} href="/bloomingdales-seller-management/">Bloomingdale's</Link>
+                <Link prefetch={false} href="/jcpenney-seller-management/">JCPenney</Link>
+                <Link prefetch={false} href="/uo-mrkt-seller-management/">UO MRKT</Link>
+                <Link prefetch={false} href="/belk-seller-management/">Belk</Link>
+                <Link prefetch={false} href="/bed-bath-and-beyond-seller-management/">Bed Bath &amp; Beyond</Link>
+                <Link prefetch={false} href="/joom-seller-management/">Joom</Link>
+                <Link prefetch={false} href="/microsoft-merchant-center-management/">Microsoft Merchant Center</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
