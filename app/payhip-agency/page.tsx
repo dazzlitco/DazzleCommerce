@@ -306,7 +306,7 @@ export default function PayhipAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="pyh-closing">Comparing platforms? See <Link href="/gumroad-agency/">Gumroad</Link>, <Link href="/sellfy-agency/">Sellfy</Link>, <Link href="/podia-agency/">Podia</Link> or <Link href="/platforms/">all four hundred and sixty-four platforms we support</Link> — 464 in total: 69 storefronts, 367 consumer marketplaces and 28 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
+          <p className="pyh-closing">Comparing platforms? See <Link href="/gumroad-agency/">Gumroad</Link>, <Link href="/sellfy-agency/">Sellfy</Link>, <Link href="/podia-agency/">Podia</Link> or <Link href="/platforms/">all four hundred and eighty-four platforms we support</Link> — 484 in total: 76 storefronts, 371 consumer marketplaces and 37 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 

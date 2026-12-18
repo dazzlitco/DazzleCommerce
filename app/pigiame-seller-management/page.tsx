@@ -819,7 +819,7 @@ export default function PigiaMeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="pig-closing">Choosing Kenyan channels? Compare <Link href="/jiji-seller-management/">Jiji</Link>, <Link href="/jumia-seller-management/">Jumia</Link>, <Link href="/kilimall-seller-management/">Kilimall</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="pig-closing">Choosing Kenyan channels? Compare <Link href="/jiji-seller-management/">Jiji</Link>, <Link href="/jumia-seller-management/">Jumia</Link>, <Link href="/kilimall-seller-management/">Kilimall</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

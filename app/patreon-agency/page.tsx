@@ -306,7 +306,7 @@ export default function PatreonAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="pat-closing">Comparing routes? See <Link href="/ko-fi-agency/">Ko-fi</Link>, <Link href="/fourthwall-agency/">Fourthwall</Link>, <Link href="/podia-agency/">Podia</Link> or <Link href="/platforms/">all four hundred and sixty-four platforms we support</Link> — 464 in total: 69 storefronts, 367 consumer marketplaces and 28 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
+          <p className="pat-closing">Comparing routes? See <Link href="/ko-fi-agency/">Ko-fi</Link>, <Link href="/fourthwall-agency/">Fourthwall</Link>, <Link href="/podia-agency/">Podia</Link> or <Link href="/platforms/">all four hundred and eighty-four platforms we support</Link> — 484 in total: 76 storefronts, 371 consumer marketplaces and 37 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 
