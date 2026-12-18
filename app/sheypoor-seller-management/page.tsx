@@ -819,7 +819,7 @@ export default function SheypoorSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="shy-closing">Comparing lawful local options? See <Link href="/divar-seller-management/">Divar</Link>, <Link href="/digikala-seller-management/">Digikala</Link>, <Link href="/olx-seller-management/">OLX</Link> and <Link href="/dubizzle-seller-management/">dubizzle</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="shy-closing">Comparing lawful local options? See <Link href="/divar-seller-management/">Divar</Link>, <Link href="/digikala-seller-management/">Digikala</Link>, <Link href="/olx-seller-management/">OLX</Link> and <Link href="/dubizzle-seller-management/">dubizzle</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

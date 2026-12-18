@@ -819,7 +819,7 @@ export default function SteamSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="stm-closing">Planning beyond Steam? See <Link href="/platforms/">all 464 platforms we support</Link>, including <Link href="/epic-games-store-seller-management/">Epic Games Store</Link> and <Link href="/itch-io-seller-management/">itch.io management</Link>.</p>
+          <p className="stm-closing">Planning beyond Steam? See <Link href="/platforms/">all 484 platforms we support</Link>, including <Link href="/epic-games-store-seller-management/">Epic Games Store</Link> and <Link href="/itch-io-seller-management/">itch.io management</Link>.</p>
         </div>
       </section>
 
