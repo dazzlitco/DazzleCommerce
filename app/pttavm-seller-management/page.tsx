@@ -819,7 +819,7 @@ export default function PttAVMSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ptt-closing">Planning Turkey properly? Compare <Link href="/trendyol-seller-management/">Trendyol</Link>, <Link href="/hepsiburada-seller-management/">Hepsiburada</Link>, <Link href="/n11-seller-management/">n11</Link> and <Link href="/dolap-seller-management/">Dolap</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="ptt-closing">Planning Turkey properly? Compare <Link href="/trendyol-seller-management/">Trendyol</Link>, <Link href="/hepsiburada-seller-management/">Hepsiburada</Link>, <Link href="/n11-seller-management/">n11</Link> and <Link href="/dolap-seller-management/">Dolap</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
