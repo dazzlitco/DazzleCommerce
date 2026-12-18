@@ -819,7 +819,7 @@ export default function BtechSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="btc-closing">Selling across the region too? Compare <Link href="/noon-seller-management/">noon</Link>, <Link href="/jumia-seller-management/">Jumia</Link>, <Link href="/sharaf-dg-seller-management/">Sharaf DG</Link> and <Link href="/amazon-agency/">Amazon</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="btc-closing">Selling across the region too? Compare <Link href="/noon-seller-management/">noon</Link>, <Link href="/jumia-seller-management/">Jumia</Link>, <Link href="/sharaf-dg-seller-management/">Sharaf DG</Link> and <Link href="/amazon-agency/">Amazon</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

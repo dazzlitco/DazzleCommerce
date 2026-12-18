@@ -819,7 +819,7 @@ export default function BasalamSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bas-closing">Comparing lawful local options? See <Link href="/digikala-seller-management/">Digikala</Link>, <Link href="/divar-seller-management/">Divar</Link>, <Link href="/etsy-shop-management/">Etsy</Link> and <Link href="/olx-seller-management/">OLX</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="bas-closing">Comparing lawful local options? See <Link href="/digikala-seller-management/">Digikala</Link>, <Link href="/divar-seller-management/">Divar</Link>, <Link href="/etsy-shop-management/">Etsy</Link> and <Link href="/olx-seller-management/">OLX</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

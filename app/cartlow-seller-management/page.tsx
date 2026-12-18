@@ -819,7 +819,7 @@ export default function CartlowSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="crl-closing">Comparing refurbished and Gulf channels? See <Link href="/back-market-seller-management/">Back Market</Link>, <Link href="/refurbed-seller-management/">refurbed</Link>, <Link href="/swappa-seller-management/">Swappa</Link> and <Link href="/noon-seller-management/">noon</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="crl-closing">Comparing refurbished and Gulf channels? See <Link href="/back-market-seller-management/">Back Market</Link>, <Link href="/refurbed-seller-management/">refurbed</Link>, <Link href="/swappa-seller-management/">Swappa</Link> and <Link href="/noon-seller-management/">noon</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
