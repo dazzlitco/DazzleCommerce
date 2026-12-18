@@ -819,7 +819,7 @@ export default function AvitoMaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="avm-closing">Comparing channels? Note that <Link href="/avito-seller-management/">Russia's Avito</Link> is a different site entirely; closer comparisons are <Link href="/dubizzle-seller-management/">Dubizzle</Link>, <Link href="/leboncoin-seller-management/">Leboncoin</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="avm-closing">Comparing channels? Note that <Link href="/avito-seller-management/">Russia's Avito</Link> is a different site entirely; closer comparisons are <Link href="/dubizzle-seller-management/">Dubizzle</Link>, <Link href="/leboncoin-seller-management/">Leboncoin</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

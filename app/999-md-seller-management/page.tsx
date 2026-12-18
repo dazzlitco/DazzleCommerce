@@ -819,7 +819,7 @@ export default function NineNineNineMdSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="nmd-closing">Selling beyond Moldova too? Compare <Link href="/olx-seller-management/">OLX</Link>, <Link href="/emag-seller-management/">eMAG</Link>, <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link> and <Link href="/avito-seller-management/">Avito</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="nmd-closing">Selling beyond Moldova too? Compare <Link href="/olx-seller-management/">OLX</Link>, <Link href="/emag-seller-management/">eMAG</Link>, <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link> and <Link href="/avito-seller-management/">Avito</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

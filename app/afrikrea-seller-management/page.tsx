@@ -819,7 +819,7 @@ export default function AfrikreaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="afk-closing">Selling African design elsewhere too? Compare <Link href="/etsy-shop-management/">Etsy</Link>, <Link href="/jumia-seller-management/">Jumia</Link>, <Link href="/farfetch-seller-management/">Farfetch</Link> and <Link href="/faire-wholesale-management/">Faire</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="afk-closing">Selling African design elsewhere too? Compare <Link href="/etsy-shop-management/">Etsy</Link>, <Link href="/jumia-seller-management/">Jumia</Link>, <Link href="/farfetch-seller-management/">Farfetch</Link> and <Link href="/faire-wholesale-management/">Faire</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
