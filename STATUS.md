@@ -574,3 +574,6 @@ STORES.jp, MakeShop, Zigzag, Ohouse, Bunjang, KREAM, idus, Kurly, Pinkoi, Ruten,
 
 ### 2026-12-18 — Round 2 next 20 (344→364, 83/203)
 Kmart AU, Myer, THE ICONIC, Mighty Ape, Warehouse NZ, The Range, Mountain Warehouse, Halfords, NOTHS, Wolf & Badger, Secret Sales, BrandAlley, Folksy, Harvey Nichols, GALERIA, OBI, BAUHAUS, home24, XXXLutz, limango. Sitemap 520.
+
+### 2026-12-18 — Round 2 next 20 (364→384, 103/203)
+BestSecret, Redcare, Fressnapf, zooplus, AUTODOC, refurbed, Manor, ricardo.ch, willhaben, Shpock, Veepee, Showroomprive, Galeries Lafayette, Printemps, Maisons du Monde, Cultura, Alltricks, Conforama, E.Leclerc, Bricomarche. Sitemap 540.

@@ -1065,6 +1065,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/home24-seller-management/">home24</Link>
                 <Link prefetch={false} href="/xxxlutz-seller-management/">XXXLutz</Link>
                 <Link prefetch={false} href="/limango-seller-management/">limango</Link>
+                <Link prefetch={false} href="/bestsecret-seller-management/">BestSecret</Link>
+                <Link prefetch={false} href="/redcare-seller-management/">Redcare Pharmacy</Link>
+                <Link prefetch={false} href="/fressnapf-seller-management/">Fressnapf</Link>
+                <Link prefetch={false} href="/zooplus-seller-management/">zooplus</Link>
+                <Link prefetch={false} href="/autodoc-seller-management/">AUTODOC</Link>
+                <Link prefetch={false} href="/refurbed-seller-management/">refurbed</Link>
+                <Link prefetch={false} href="/manor-seller-management/">Manor</Link>
+                <Link prefetch={false} href="/ricardo-ch-seller-management/">ricardo.ch</Link>
+                <Link prefetch={false} href="/willhaben-seller-management/">willhaben</Link>
+                <Link prefetch={false} href="/shpock-seller-management/">Shpock</Link>
+                <Link prefetch={false} href="/veepee-seller-management/">Veepee</Link>
+                <Link prefetch={false} href="/showroomprive-seller-management/">Showroomprivé</Link>
+                <Link prefetch={false} href="/galeries-lafayette-seller-management/">Galeries Lafayette</Link>
+                <Link prefetch={false} href="/printemps-seller-management/">Printemps</Link>
+                <Link prefetch={false} href="/maisons-du-monde-seller-management/">Maisons du Monde</Link>
+                <Link prefetch={false} href="/cultura-seller-management/">Cultura</Link>
+                <Link prefetch={false} href="/alltricks-seller-management/">Alltricks</Link>
+                <Link prefetch={false} href="/conforama-seller-management/">Conforama</Link>
+                <Link prefetch={false} href="/e-leclerc-seller-management/">E.Leclerc</Link>
+                <Link prefetch={false} href="/bricomarche-seller-management/">Bricomarché</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
