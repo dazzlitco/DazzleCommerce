@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 424 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 444 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 424 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 444 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 424 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 444 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all four hundred and twenty-four platforms for one client?",
+    q: "Do you work on all four hundred and forty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,9 +78,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "424", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "64", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "332", label: "Marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "444", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "69", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "347", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "28", label: "B2B marketplaces" },
 ];
 
@@ -545,6 +545,41 @@ const storePlatforms: PlatformCard[] = [
     href: "/dukaan-agency/",
     body: "Dukaan for Indian SMBs and D2C brands — store setup and management, UPI and COD optimization, WhatsApp retention, SEO and ads.",
     explore: "Dukaan agency services →",
+  },
+  {
+    icon: "fa-solid fa-download",
+    name: "Payhip",
+    href: "/payhip-agency/",
+    body: "Payhip digital products and courses — store setup, checkout and taxes, affiliates, email marketing and conversion.",
+    explore: "Payhip agency services →",
+  },
+  {
+    icon: "fa-solid fa-download",
+    name: "Sellfy",
+    href: "/sellfy-agency/",
+    body: "Sellfy creator stores — digital and print-on-demand products, checkout, upsells, email and conversion growth.",
+    explore: "Sellfy agency services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Fourthwall",
+    href: "/fourthwall-agency/",
+    body: "Fourthwall creator shops — merch ranges, memberships, donations, shop design, launches and fan conversion.",
+    explore: "Fourthwall agency services →",
+  },
+  {
+    icon: "fa-solid fa-mug-hot",
+    name: "Ko-fi",
+    href: "/ko-fi-agency/",
+    body: "Ko-fi tips, memberships and shop — page setup, membership tiers, digital products, commissions and supporter growth.",
+    explore: "Ko-fi agency services →",
+  },
+  {
+    icon: "fa-solid fa-heart",
+    name: "Patreon",
+    href: "/patreon-agency/",
+    body: "Patreon memberships — tier design, content calendars, churn and retention, free-to-paid conversion and creator growth.",
+    explore: "Patreon agency services →",
   },
 ];
 
@@ -2875,6 +2910,111 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Best Buy Canada Marketplace — approved electronics and home sellers, CAD pricing, English and French content, warranty, delivery and returns.",
     explore: "Best Buy Canada services →",
   },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Complex Shop",
+    href: "/complex-shop-seller-management/",
+    body: "Complex Shop streetwear and sneakers in the US — curated drops, brand fit, launch calendars, sell-through and fulfilment operations.",
+    explore: "Complex Shop services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Spreadshop",
+    href: "/spreadshop-seller-management/",
+    body: "Spreadshop print-on-demand merch — shop setup, design ranges, product and pricing strategy, promotion and creator merch operations.",
+    explore: "Spreadshop services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "TeePublic",
+    href: "/teepublic-seller-management/",
+    body: "TeePublic print-on-demand designs — artwork compliance, tags and search, design volume, pricing and portfolio growth.",
+    explore: "TeePublic services →",
+  },
+  {
+    icon: "fa-solid fa-gamepad",
+    name: "Steam",
+    href: "/steam-seller-management/",
+    body: "Steam PC games — Steam Direct, store pages and capsules, wishlists, festivals, pricing, reviews and launch operations.",
+    explore: "Steam services →",
+  },
+  {
+    icon: "fa-solid fa-gamepad",
+    name: "Epic Games Store",
+    href: "/epic-games-store-seller-management/",
+    body: "Epic Games Store self-publishing — store pages, ratings and review, pricing, promotions, free-game and launch strategy.",
+    explore: "Epic Games Store services →",
+  },
+  {
+    icon: "fa-solid fa-gamepad",
+    name: "itch.io",
+    href: "/itch-io-seller-management/",
+    body: "itch.io indie games and assets — page design, pricing and bundles, game jams, community and direct-to-player sales.",
+    explore: "itch.io services →",
+  },
+  {
+    icon: "fa-solid fa-cubes",
+    name: "Roblox",
+    href: "/roblox-seller-management/",
+    body: "Roblox experiences and UGC — discovery, monetisation, avatar items, safety and moderation, analytics and live operations.",
+    explore: "Roblox services →",
+  },
+  {
+    icon: "fa-solid fa-cubes",
+    name: "Minecraft Marketplace",
+    href: "/minecraft-marketplace-seller-management/",
+    body: "Minecraft Marketplace for approved partners — content pipelines, certification, Minecoin pricing, placement and updates.",
+    explore: "Minecraft Marketplace services →",
+  },
+  {
+    icon: "fa-solid fa-cube",
+    name: "Fab",
+    href: "/fab-seller-management/",
+    body: "Fab, Epic's digital asset marketplace — Unreal and 3D assets, listing quality, licensing, pricing and sales events.",
+    explore: "Fab services →",
+  },
+  {
+    icon: "fa-solid fa-cube",
+    name: "Unity Asset Store",
+    href: "/unity-asset-store-seller-management/",
+    body: "Unity Asset Store publishers — asset submission and review, documentation, support, pricing, sales and version updates.",
+    explore: "Unity Asset Store services →",
+  },
+  {
+    icon: "fa-solid fa-cube",
+    name: "CGTrader",
+    href: "/cgtrader-seller-management/",
+    body: "CGTrader 3D models — catalogue quality, formats and previews, licensing, pricing, royalties and buyer support.",
+    explore: "CGTrader services →",
+  },
+  {
+    icon: "fa-solid fa-cube",
+    name: "TurboSquid",
+    href: "/turbosquid-seller-management/",
+    body: "TurboSquid professional 3D models — CheckMate standards, editorial licensing, catalogue accuracy, pricing and royalties.",
+    explore: "TurboSquid services →",
+  },
+  {
+    icon: "fa-solid fa-cube",
+    name: "Superhive",
+    href: "/superhive-seller-management/",
+    body: "Superhive Blender addons and assets — product pages, documentation, compatibility updates, pricing and creator support.",
+    explore: "Superhive services →",
+  },
+  {
+    icon: "fa-solid fa-box",
+    name: "PttAVM",
+    href: "/pttavm-seller-management/",
+    body: "PttAVM, Turkey's postal marketplace — Turkish listings, TRY pricing, PTT delivery, campaigns, returns and seller operations.",
+    explore: "PttAVM services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Dolap",
+    href: "/dolap-seller-management/",
+    body: "Dolap secondhand fashion in Turkey — Turkish listings, condition and authenticity, TRY pricing, shipping and buyer trust.",
+    explore: "Dolap services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -3279,8 +3419,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Four hundred and twenty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — sixty-four store platforms, three hundred and thirty-two consumer marketplaces and twenty-eight
+                Four hundred and forty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — sixty-nine store platforms, three hundred and forty-seven consumer marketplaces and twenty-eight
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -3339,7 +3479,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the sixty-four platforms we manage end to end —
+              data and the margin structure. These are the sixty-nine platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">
