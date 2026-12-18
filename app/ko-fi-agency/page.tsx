@@ -306,7 +306,7 @@ export default function KofiAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="kof-closing">Comparing routes? See <Link href="/patreon-agency/">Patreon</Link>, <Link href="/payhip-agency/">Payhip</Link>, <Link href="/etsy-shop-management/">Etsy</Link> or <Link href="/platforms/">all four hundred and forty-four platforms we support</Link> — 444 in total: 69 storefronts, 347 consumer marketplaces and 28 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
+          <p className="kof-closing">Comparing routes? See <Link href="/patreon-agency/">Patreon</Link>, <Link href="/payhip-agency/">Payhip</Link>, <Link href="/etsy-shop-management/">Etsy</Link> or <Link href="/platforms/">all four hundred and sixty-four platforms we support</Link> — 464 in total: 69 storefronts, 367 consumer marketplaces and 28 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 

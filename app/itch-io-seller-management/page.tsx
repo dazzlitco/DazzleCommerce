@@ -819,7 +819,7 @@ export default function ItchIoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="itc-closing">Publishing wider? Compare our <Link href="/steam-seller-management/">Steam</Link>, <Link href="/epic-games-store-seller-management/">Epic Games Store</Link>, <Link href="/payhip-agency/">Payhip</Link> and <Link href="/patreon-agency/">Patreon</Link> services, or see <Link href="/platforms/">all 444 platforms we support</Link>.</p>
+          <p className="itc-closing">Publishing wider? Compare our <Link href="/steam-seller-management/">Steam</Link>, <Link href="/epic-games-store-seller-management/">Epic Games Store</Link>, <Link href="/payhip-agency/">Payhip</Link> and <Link href="/patreon-agency/">Patreon</Link> services, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
         </div>
       </section>
 
