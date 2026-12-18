@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 324 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 344 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 324 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 344 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 324 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 344 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all three hundred and twenty-four platforms for one client?",
+    q: "Do you work on all three hundred and forty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,10 +78,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "324", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "61", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "243", label: "Marketplaces" },
-  { icon: "fa-solid fa-chart-column", value: "20", label: "B2B marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "344", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "64", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "257", label: "Marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "23", label: "B2B marketplaces" },
 ];
 
 const trustBadges = [
@@ -525,6 +525,26 @@ const storePlatforms: PlatformCard[] = [
     href: "/base-japan-agency/",
     body: "BASE Japan — Japanese store setup, local payments and shipping, SEO, social and retention, with honest SME platform-limit advice.",
     explore: "BASE Japan agency services →",
+  },  {
+    icon: "fa-solid fa-store",
+    name: "STORES.jp",
+    href: "/stores-japan-agency/",
+    body: "STORES.jp in Japan — STORES net shop setup and management, Japanese SEO, ads, CRO and retention, with honest plan, payment and customization advice.",
+    explore: "STORES.jp agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "MakeShop",
+    href: "/makeshop-agency/",
+    body: "MakeShop (makeshop byGMO) in Japan — store build and management, Japanese SEO, Rakuten and Amazon operations, CRO and retention.",
+    explore: "MakeShop agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Dukaan",
+    href: "/dukaan-agency/",
+    body: "Dukaan for Indian SMBs and D2C brands — store setup and management, UPI and COD optimization, WhatsApp retention, SEO and ads.",
+    explore: "Dukaan agency services →",
   },
 ];
 
@@ -2232,6 +2252,103 @@ const regionalMarketplaces: PlatformCard[] = [
     href: "/snkrdunk-seller-management/",
     body: "SNKRDUNK for Japan sneaker and streetwear resale — authentication readiness, condition grading, market pricing, size liquidity, shipping and account health.",
     explore: "SNKRDUNK services →",
+  },  {
+    icon: "fa-solid fa-shirt",
+    name: "Zigzag",
+    href: "/zigzag-seller-management/",
+    body: "Zigzag for Korean women's fashion — Korean-language listings, curation and ranking, seasonal drops, promotions, fulfilment and honest local-entity guidance.",
+    explore: "Zigzag services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Ohouse",
+    href: "/ohouse-seller-management/",
+    body: "Ohouse (Today's House) in Korea — interior community content, Korean furniture and home listings, delivery and installation, promotions and local-entity guidance.",
+    explore: "Ohouse services →",
+  },
+  {
+    icon: "fa-solid fa-recycle",
+    name: "Bunjang",
+    href: "/bunjang-seller-management/",
+    body: "Bunjang for Korean secondhand and resale shops — Korean listings, condition grading, safe payment, pricing and local-entity guidance.",
+    explore: "Bunjang services →",
+  },
+  {
+    icon: "fa-solid fa-shoe-prints",
+    name: "KREAM",
+    href: "/kream-seller-management/",
+    body: "KREAM in Korea — authenticated sneaker, streetwear and luxury resale, bid and ask pricing, inspection readiness and Korean operations.",
+    explore: "KREAM services →",
+  },
+  {
+    icon: "fa-solid fa-scissors",
+    name: "idus",
+    href: "/idus-seller-management/",
+    body: "idus for Korean handmade and craft brands — maker shop setup, Korean listings, made-to-order operations, gifting campaigns and honest local-market advice.",
+    explore: "idus services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Kurly",
+    href: "/kurly-seller-management/",
+    body: "Kurly for premium food and grocery brands in Korea — MD approval readiness, cold-chain operations, Korean product content, freshness and campaign trading.",
+    explore: "Kurly services →",
+  },
+  {
+    icon: "fa-solid fa-palette",
+    name: "Pinkoi",
+    href: "/pinkoi-seller-management/",
+    body: "Pinkoi for design and handmade brands — curated shop application, multilingual listings for Taiwan and Asia, gifting campaigns and cross-border operations.",
+    explore: "Pinkoi services →",
+  },
+  {
+    icon: "fa-solid fa-gavel",
+    name: "Ruten",
+    href: "/ruten-seller-management/",
+    body: "Ruten in Taiwan — local entity and Traditional Chinese listings, auctions and fixed-price trading, convenience-store pickup and campaigns.",
+    explore: "Ruten services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Zalora",
+    href: "/zalora-seller-management/",
+    body: "Zalora for approved fashion and beauty brands — curated application support, localised catalogues, sizing and returns, campaigns and fulfilment across Southeast Asia.",
+    explore: "Zalora services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Cho Tot",
+    href: "/cho-tot-seller-management/",
+    body: "Cho Tot classifieds in Vietnam — Vietnamese listings, local pricing, condition photography, featured ads, scam prevention and enquiry handling.",
+    explore: "Cho Tot services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Kaidee",
+    href: "/kaidee-seller-management/",
+    body: "Kaidee classifieds in Thailand — Thai-language listings, local pricing, condition photography, featured ads, scam prevention and enquiry handling.",
+    explore: "Kaidee services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "ikman",
+    href: "/ikman-seller-management/",
+    body: "ikman.lk in Sri Lanka — Sinhala, Tamil and English listings, local pricing, condition photography, featured ads and enquiry handling.",
+    explore: "ikman services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Hamrobazar",
+    href: "/hamrobazar-seller-management/",
+    body: "Hamrobazar in Nepal — classified ad strategy, listing content and photos, featured promotions, buyer inquiry handling and trust building.",
+    explore: "Hamrobazar services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Pickaboo",
+    href: "/pickaboo-seller-management/",
+    body: "Pickaboo in Bangladesh — curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign trading and returns discipline.",
+    explore: "Pickaboo services →",
   },
 ];
 
@@ -2375,6 +2492,26 @@ const b2bMarketplaces: PlatformCard[] = [
     href: "/rangeme-b2b-agency/",
     body: "Retail buyer discovery by ECRM — brand page, wholesale pricing proof, sample requests and retail listing growth for consumer brands.",
     explore: "RangeMe B2B services →",
+  },  {
+    icon: "fa-solid fa-store",
+    name: "Udaan",
+    href: "/udaan-b2b-agency/",
+    body: "Udaan for Indian brands and distributors — B2B catalogue and case-pack pricing, GST-ready onboarding, kirana and retailer demand, credit-aware trading and collections discipline.",
+    explore: "Udaan B2B services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "Moglix",
+    href: "/moglix-b2b-agency/",
+    body: "Moglix for Indian industrial suppliers — MRO catalogue and specification listings, GST-ready onboarding, OEM authorisation, enterprise procurement and SLA discipline.",
+    explore: "Moglix B2B services →",
+  },
+  {
+    icon: "fa-solid fa-landmark",
+    name: "GeM India",
+    href: "/gem-india-b2b-agency/",
+    body: "GeM, India's Government e-Marketplace — seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order operations, with no tender guarantees.",
+    explore: "GeM India B2B services →",
   },
 ];
 
@@ -2582,8 +2719,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Three hundred and twenty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — sixty-one store platforms, two hundred and forty-three consumer marketplaces and twenty
+                Three hundred and forty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — sixty-four store platforms, two hundred and fifty-seven consumer marketplaces and twenty-three
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -2642,7 +2779,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the sixty-one platforms we manage end to end —
+              data and the margin structure. These are the sixty-four platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">
@@ -2721,7 +2858,7 @@ export default function PlatformsPage() {
             </Pill>
             <h2>B2B &amp; wholesale marketplaces</h2>
             <p className="lead">
-              B2B changes the funnel entirely. Twenty platforms — directories, lead marketplaces
+              B2B changes the funnel entirely. Twenty-three platforms — directories, lead marketplaces
               and transactional wholesale — where the path runs search, inquiry or order,
               quotation, negotiation and eventually a wholesale relationship. It needs a
               different playbook, and we run it as one.
