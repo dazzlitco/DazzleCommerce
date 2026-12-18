@@ -819,7 +819,7 @@ export default function OuedknissSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="oud-closing">Comparing classifieds? See <Link href="/olx-seller-management/">OLX</Link>, <Link href="/dubizzle-seller-management/">Dubizzle</Link>, <Link href="/leboncoin-seller-management/">Leboncoin</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="oud-closing">Comparing classifieds? See <Link href="/olx-seller-management/">OLX</Link>, <Link href="/dubizzle-seller-management/">Dubizzle</Link>, <Link href="/leboncoin-seller-management/">Leboncoin</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

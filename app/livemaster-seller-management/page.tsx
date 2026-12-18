@@ -819,7 +819,7 @@ export default function LivemasterSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="lvm-closing">Comparing handmade and regional routes? See <Link href="/etsy-shop-management/">Etsy</Link>, <Link href="/ozon-seller-management/">Ozon</Link>, <Link href="/wildberries-seller-management/">Wildberries</Link> and <Link href="/avito-seller-management/">Avito</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="lvm-closing">Comparing handmade and regional routes? See <Link href="/etsy-shop-management/">Etsy</Link>, <Link href="/ozon-seller-management/">Ozon</Link>, <Link href="/wildberries-seller-management/">Wildberries</Link> and <Link href="/avito-seller-management/">Avito</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

@@ -819,7 +819,7 @@ export default function MinecraftMarketplaceSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mcm-closing">Building across game platforms? Compare our <Link href="/roblox-seller-management/">Roblox</Link>, <Link href="/steam-seller-management/">Steam</Link>, <Link href="/itch-io-seller-management/">itch.io</Link> and <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link> services, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="mcm-closing">Building across game platforms? Compare our <Link href="/roblox-seller-management/">Roblox</Link>, <Link href="/steam-seller-management/">Steam</Link>, <Link href="/itch-io-seller-management/">itch.io</Link> and <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link> services, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
