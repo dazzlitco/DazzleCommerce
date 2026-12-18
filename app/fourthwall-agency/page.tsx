@@ -306,7 +306,7 @@ export default function FourthwallAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ftw-closing">Comparing routes? See <Link href="/youtube-shopping-management/">YouTube Shopping</Link>, <Link href="/spreadshop-seller-management/">Spreadshop</Link>, <Link href="/shopify-agency/">Shopify</Link> or <Link href="/platforms/">all four hundred and sixty-four platforms we support</Link> — 464 in total: 69 storefronts, 367 consumer marketplaces and 28 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
+          <p className="ftw-closing">Comparing routes? See <Link href="/youtube-shopping-management/">YouTube Shopping</Link>, <Link href="/spreadshop-seller-management/">Spreadshop</Link>, <Link href="/shopify-agency/">Shopify</Link> or <Link href="/platforms/">all four hundred and eighty-four platforms we support</Link> — 484 in total: 76 storefronts, 371 consumer marketplaces and 37 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 
