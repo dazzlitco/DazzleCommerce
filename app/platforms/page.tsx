@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 344 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 364 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 344 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 364 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 344 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 364 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all three hundred and forty-four platforms for one client?",
+    q: "Do you work on all three hundred and sixty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,9 +78,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "344", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "364", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "64", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "257", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "277", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "23", label: "B2B marketplaces" },
 ];
 
@@ -2350,6 +2350,146 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Pickaboo in Bangladesh — curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign trading and returns discipline.",
     explore: "Pickaboo services →",
   },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Kmart Australia",
+    href: "/kmart-australia-seller-management/",
+    body: "Kmart Australia marketplace — curated seller approval readiness, value-led range and pricing, Australian catalogue content, delivery and returns discipline, and peak-season trading.",
+    explore: "Kmart Australia services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Myer",
+    href: "/myer-seller-management/",
+    body: "Myer Market in Australia — curated brand approval, department-store catalogue and imagery standards, sizing and returns for fashion and beauty, and sale-event trading.",
+    explore: "Myer services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "THE ICONIC",
+    href: "/the-iconic-seller-management/",
+    body: "THE ICONIC for approved fashion, beauty and lifestyle brands in Australia and New Zealand — curated onboarding, fit and sizing content, fast-delivery promises and returns discipline.",
+    explore: "THE ICONIC services →",
+  },
+  {
+    icon: "fa-solid fa-gamepad",
+    name: "Mighty Ape",
+    href: "/mighty-ape-seller-management/",
+    body: "Mighty Ape Marketplace in New Zealand — seller approval, gaming, collectibles and lifestyle catalogue content, local pricing, dispatch performance and campaign trading.",
+    explore: "Mighty Ape services →",
+  },
+  {
+    icon: "fa-solid fa-warehouse",
+    name: "The Warehouse NZ",
+    href: "/the-warehouse-nz-seller-management/",
+    body: "The Warehouse marketplace in New Zealand — curated seller onboarding, value-led general-merchandise range, local catalogue content, delivery promises and returns handling.",
+    explore: "The Warehouse NZ services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "The Range",
+    href: "/the-range-seller-management/",
+    body: "The Range marketplace in the UK — approved-seller onboarding, home, garden and leisure catalogue content, seasonal peaks, bulky delivery and returns discipline.",
+    explore: "The Range services →",
+  },
+  {
+    icon: "fa-solid fa-mountain",
+    name: "Mountain Warehouse",
+    href: "/mountain-warehouse-seller-management/",
+    body: "Mountain Warehouse marketplace for approved outdoor brands — curated application support, technical product content and sizing, seasonal trading and returns management.",
+    explore: "Mountain Warehouse services →",
+  },
+  {
+    icon: "fa-solid fa-car",
+    name: "Halfords",
+    href: "/halfords-seller-management/",
+    body: "Halfords marketplace in the UK — approved motoring, cycling and leisure sellers, fitment and compatibility content, safety and compliance checks, and peak-season trading.",
+    explore: "Halfords services →",
+  },
+  {
+    icon: "fa-solid fa-gift",
+    name: "Not On The High Street",
+    href: "/not-on-the-high-street-seller-management/",
+    body: "Not On The High Street for UK creative businesses — curated application support, personalised-gift listings and imagery, gifting-peak planning and honest fit advice.",
+    explore: "Not On The High Street services →",
+  },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Wolf & Badger",
+    href: "/wolf-and-badger-seller-management/",
+    body: "Wolf & Badger for independent fashion, beauty and home brands — curated application and sustainability-criteria readiness, editorial catalogue content and international fulfilment.",
+    explore: "Wolf & Badger services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Secret Sales",
+    href: "/secret-sales-seller-management/",
+    body: "Secret Sales off-price fashion in the UK — approved-brand onboarding, discount and stock strategy that protects full-price channels, catalogue content and campaign trading.",
+    explore: "Secret Sales services →",
+  },
+  {
+    icon: "fa-solid fa-bolt",
+    name: "BrandAlley",
+    href: "/brandalley-seller-management/",
+    body: "BrandAlley flash sales in the UK — curated designer and brand campaigns, off-price stock planning, sale-window content and delivery expectations set honestly.",
+    explore: "BrandAlley services →",
+  },
+  {
+    icon: "fa-solid fa-scissors",
+    name: "Folksy",
+    href: "/folksy-seller-management/",
+    body: "Folksy for UK-based makers — handmade shop setup, craft listings and photography, made-to-order operations, gifting campaigns and realistic volume advice.",
+    explore: "Folksy services →",
+  },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Harvey Nichols",
+    href: "/harvey-nichols-seller-management/",
+    body: "Harvey Nichols luxury partner readiness — concession and curated-brand application support, luxury catalogue and imagery standards, service levels and returns discipline.",
+    explore: "Harvey Nichols services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "GALERIA",
+    href: "/galeria-seller-management/",
+    body: "GALERIA marketplace in Germany — curated department-store seller approval, German catalogue content, fashion and home range planning, delivery and returns.",
+    explore: "GALERIA services →",
+  },
+  {
+    icon: "fa-solid fa-hammer",
+    name: "OBI",
+    href: "/obi-seller-management/",
+    body: "OBI marketplace for DIY and garden brands in Germany — approved-seller onboarding, German project-led content, bulky delivery, seasonal peaks and returns.",
+    explore: "OBI services →",
+  },
+  {
+    icon: "fa-solid fa-screwdriver-wrench",
+    name: "BAUHAUS",
+    href: "/bauhaus-seller-management/",
+    body: "BAUHAUS partner range in Germany and Europe — curated supplier readiness, DIY catalogue and technical content, trade and project demand, and logistics planning.",
+    explore: "BAUHAUS services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "home24",
+    href: "/home24-seller-management/",
+    body: "home24 furniture and home marketplace in Europe — partner approval, German catalogue content, room and dimension imagery, bulky delivery and damage-rate control.",
+    explore: "home24 services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "XXXLutz",
+    href: "/xxxlutz-seller-management/",
+    body: "XXXLutz online partner range in Germany, Austria and beyond — curated furniture and home onboarding, German content, bulky logistics and sale-event trading.",
+    explore: "XXXLutz services →",
+  },
+  {
+    icon: "fa-solid fa-baby",
+    name: "limango",
+    href: "/limango-seller-management/",
+    body: "limango off-price family and children's fashion in Germany — curated brand campaigns, discount stock planning, German catalogue content and returns discipline.",
+    explore: "limango services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -2719,8 +2859,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Three hundred and forty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — sixty-four store platforms, two hundred and fifty-seven consumer marketplaces and twenty-three
+                Three hundred and sixty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — sixty-four store platforms, two hundred and seventy-seven consumer marketplaces and twenty-three
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
