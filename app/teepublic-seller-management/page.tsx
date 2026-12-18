@@ -819,7 +819,7 @@ export default function TeePublicSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="tee-closing">Comparing print routes? See <Link href="/platforms/">all 464 platforms we support</Link>, including <Link href="/spreadshop-seller-management/">Spreadshop management</Link> and <Link href="/ko-fi-agency/">Ko-fi</Link> for direct supporters.</p>
+          <p className="tee-closing">Comparing print routes? See <Link href="/platforms/">all 484 platforms we support</Link>, including <Link href="/spreadshop-seller-management/">Spreadshop management</Link> and <Link href="/ko-fi-agency/">Ko-fi</Link> for direct supporters.</p>
         </div>
       </section>
 
