@@ -819,7 +819,7 @@ export default function ListAmSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="lam-closing">Comparing neighbouring routes? See <Link href="/olx-seller-management/">OLX</Link>, <Link href="/avito-seller-management/">Avito</Link>, <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link> and <Link href="/wildberries-seller-management/">Wildberries</Link>, or browse <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="lam-closing">Comparing neighbouring routes? See <Link href="/olx-seller-management/">OLX</Link>, <Link href="/avito-seller-management/">Avito</Link>, <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link> and <Link href="/wildberries-seller-management/">Wildberries</Link>, or browse <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

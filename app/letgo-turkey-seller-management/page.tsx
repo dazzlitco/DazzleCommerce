@@ -819,7 +819,7 @@ export default function LetgoTurkeySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ltg-closing">Comparing Turkish channels? See <Link href="/sahibinden-seller-management/">Sahibinden</Link>, <Link href="/dolap-seller-management/">Dolap</Link>, <Link href="/trendyol-seller-management/">Trendyol</Link> and <Link href="/olx-seller-management/">OLX</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="ltg-closing">Comparing Turkish channels? See <Link href="/sahibinden-seller-management/">Sahibinden</Link>, <Link href="/dolap-seller-management/">Dolap</Link>, <Link href="/trendyol-seller-management/">Trendyol</Link> and <Link href="/olx-seller-management/">OLX</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

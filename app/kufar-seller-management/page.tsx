@@ -819,7 +819,7 @@ export default function KufarSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="kuf-closing">Comparing classifieds and regional routes? See <Link href="/olx-seller-management/">OLX</Link>, <Link href="/avito-seller-management/">Avito</Link>, <Link href="/kaspi-seller-management/">Kaspi</Link> and <Link href="/allegro-seller-management/">Allegro</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="kuf-closing">Comparing classifieds and regional routes? See <Link href="/olx-seller-management/">OLX</Link>, <Link href="/avito-seller-management/">Avito</Link>, <Link href="/kaspi-seller-management/">Kaspi</Link> and <Link href="/allegro-seller-management/">Allegro</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
