@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 364 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 384 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 364 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 384 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 364 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 384 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all three hundred and sixty-four platforms for one client?",
+    q: "Do you work on all three hundred and eighty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,9 +78,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "364", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "384", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "64", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "277", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "297", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "23", label: "B2B marketplaces" },
 ];
 
@@ -2490,6 +2490,146 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "limango off-price family and children's fashion in Germany — curated brand campaigns, discount stock planning, German catalogue content and returns discipline.",
     explore: "limango services →",
   },
+  {
+    icon: "fa-solid fa-tags",
+    name: "BestSecret",
+    href: "/bestsecret-seller-management/",
+    body: "BestSecret members-only off-price fashion in Germany and Europe — curated designer and brand campaigns, discount stock planning that protects full-price channels, catalogue content and returns discipline.",
+    explore: "BestSecret services →",
+  },
+  {
+    icon: "fa-solid fa-mortar-pestle",
+    name: "Redcare Pharmacy",
+    href: "/redcare-seller-management/",
+    body: "Redcare Pharmacy online pharmacy range in Germany and Europe — regulated health and beauty catalogue compliance, German product content, trust signals and careful claims discipline.",
+    explore: "Redcare Pharmacy services →",
+  },
+  {
+    icon: "fa-solid fa-paw",
+    name: "Fressnapf",
+    href: "/fressnapf-seller-management/",
+    body: "Fressnapf pet marketplace in Germany and Europe — approved-seller onboarding, German pet-category content, repeat-purchase ranges, delivery of bulky consumables and returns.",
+    explore: "Fressnapf services →",
+  },
+  {
+    icon: "fa-solid fa-paw",
+    name: "zooplus",
+    href: "/zooplus-seller-management/",
+    body: "zooplus pet range across Europe — curated supplier readiness, local-language pet content, subscription and repeat-purchase economics, and multi-country logistics planning.",
+    explore: "zooplus services →",
+  },
+  {
+    icon: "fa-solid fa-car",
+    name: "AUTODOC",
+    href: "/autodoc-seller-management/",
+    body: "AUTODOC car parts across Europe — vehicle fitment and compatibility data, OE and reference-number accuracy, local-language catalogue content and returns-rate control.",
+    explore: "AUTODOC services →",
+  },
+  {
+    icon: "fa-solid fa-rotate",
+    name: "refurbed",
+    href: "/refurbed-seller-management/",
+    body: "refurbed for professional refurbishers in Europe — device grading and quality standards, catalogue accuracy, warranty and returns discipline, and multi-country growth.",
+    explore: "refurbed services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Manor",
+    href: "/manor-seller-management/",
+    body: "Manor marketplace in Switzerland — curated department-store seller approval, German, French and Italian catalogue content, Swiss delivery, customs and returns planning.",
+    explore: "Manor services →",
+  },
+  {
+    icon: "fa-solid fa-gavel",
+    name: "ricardo.ch",
+    href: "/ricardo-ch-seller-management/",
+    body: "ricardo.ch auctions and marketplace in Switzerland — professional seller setup, auction and fixed-price strategy, local-language listings, Swiss payment and delivery discipline.",
+    explore: "ricardo.ch services →",
+  },
+  {
+    icon: "fa-solid fa-rectangle-ad",
+    name: "willhaben",
+    href: "/willhaben-seller-management/",
+    body: "willhaben classifieds and marketplace in Austria — professional seller presence, German listings and imagery, category visibility, secure payment where eligible and scam screening.",
+    explore: "willhaben services →",
+  },
+  {
+    icon: "fa-solid fa-mobile-screen",
+    name: "Shpock",
+    href: "/shpock-seller-management/",
+    body: "Shpock second-hand app in Austria and Germany — realistic volume advice, condition-honest listings, local pickup and shipping discipline, and category pricing.",
+    explore: "Shpock services →",
+  },
+  {
+    icon: "fa-solid fa-bolt",
+    name: "Veepee",
+    href: "/veepee-seller-management/",
+    body: "Veepee flash sales in France and Europe — curated brand campaigns, off-price stock and allocation planning, sale-window content and delivery expectations set honestly.",
+    explore: "Veepee services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Showroomprivé",
+    href: "/showroomprive-seller-management/",
+    body: "Showroomprivé private sales in France — curated fashion and home campaigns, discount stock planning, French catalogue content, sell-through timing and returns.",
+    explore: "Showroomprivé services →",
+  },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Galeries Lafayette",
+    href: "/galeries-lafayette-seller-management/",
+    body: "Galeries Lafayette partner range in France — curated fashion, beauty and home brand readiness, French luxury catalogue standards, service levels and returns discipline.",
+    explore: "Galeries Lafayette services →",
+  },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Printemps",
+    href: "/printemps-seller-management/",
+    body: "Printemps luxury partner readiness in France — concession and curated-brand application support, luxury catalogue and imagery standards, and client-service expectations.",
+    explore: "Printemps services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Maisons du Monde",
+    href: "/maisons-du-monde-seller-management/",
+    body: "Maisons du Monde home marketplace in France and Europe — partner approval, French furniture and decor content, room and dimension imagery, bulky delivery and damage-rate control.",
+    explore: "Maisons du Monde services →",
+  },
+  {
+    icon: "fa-solid fa-book-open",
+    name: "Cultura",
+    href: "/cultura-seller-management/",
+    body: "Cultura marketplace in France — books, culture, creative and leisure ranges, French catalogue content, category fit, seasonal peaks and delivery discipline.",
+    explore: "Cultura services →",
+  },
+  {
+    icon: "fa-solid fa-bicycle",
+    name: "Alltricks",
+    href: "/alltricks-seller-management/",
+    body: "Alltricks cycling and outdoor marketplace in France — compatibility and sizing content, French specialist catalogue, seasonal sporting calendar and returns control.",
+    explore: "Alltricks services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Conforama",
+    href: "/conforama-seller-management/",
+    body: "Conforama furniture and home marketplace in France — partner onboarding, French catalogue content, bulky-goods delivery, sale-event trading and returns.",
+    explore: "Conforama services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "E.Leclerc",
+    href: "/e-leclerc-seller-management/",
+    body: "E.Leclerc online partner range in France — curated supplier readiness, French catalogue content, grocery-adjacent and general-merchandise category fit, and logistics planning.",
+    explore: "E.Leclerc services →",
+  },
+  {
+    icon: "fa-solid fa-hammer",
+    name: "Bricomarché",
+    href: "/bricomarche-seller-management/",
+    body: "Bricomarché DIY and garden range in France — project-led French content, technical specifications and compatibility data, bulky delivery and seasonal peaks.",
+    explore: "Bricomarché services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -2859,8 +2999,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Three hundred and sixty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — sixty-four store platforms, two hundred and seventy-seven consumer marketplaces and twenty-three
+                Three hundred and eighty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — sixty-four store platforms, two hundred and ninety-seven consumer marketplaces and twenty-three
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
