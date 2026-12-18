@@ -583,3 +583,6 @@ Tradera, Blocket, FINN.no, DBA, Tori, Fyndiq, MODIVO, Erli, CEL.ro, Altex, Subit
 
 ### 2026-12-18 — Round 2 next 20 (404→424, 143/203)
 AptDeco, VarageSale, Swappa, TCGplayer, Fanatics Live, Palmstreet, CommentSold, FashionGo, JOOR, NuORDER, Mable, Airgoods, Enjoei, KaBuM, Claroshop, Paris.cl, Exito, iFood, Rappi, Best Buy Canada. Sitemap 580.
+
+### 2026-12-18 — Round 2 next 20 (424→444, 163/203)
+Complex Shop (replaces NTWRK), Payhip, Sellfy, Fourthwall, Ko-fi, Patreon, Spreadshop, TeePublic, Steam, Epic, itch.io, Roblox, Minecraft Marketplace, Fab, Unity Asset Store, CGTrader, TurboSquid, Superhive, PttAVM, Dolap. Sitemap 600.

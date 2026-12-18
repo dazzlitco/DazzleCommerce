@@ -1125,6 +1125,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/nuorder-b2b-agency/">NuORDER</Link>
                 <Link prefetch={false} href="/mable-b2b-agency/">Mable</Link>
                 <Link prefetch={false} href="/airgoods-b2b-agency/">Airgoods</Link>
+                <Link prefetch={false} href="/complex-shop-seller-management/">Complex Shop</Link>
+                <Link prefetch={false} href="/spreadshop-seller-management/">Spreadshop</Link>
+                <Link prefetch={false} href="/teepublic-seller-management/">TeePublic</Link>
+                <Link prefetch={false} href="/steam-seller-management/">Steam</Link>
+                <Link prefetch={false} href="/epic-games-store-seller-management/">Epic Games Store</Link>
+                <Link prefetch={false} href="/itch-io-seller-management/">itch.io</Link>
+                <Link prefetch={false} href="/roblox-seller-management/">Roblox</Link>
+                <Link prefetch={false} href="/minecraft-marketplace-seller-management/">Minecraft Marketplace</Link>
+                <Link prefetch={false} href="/fab-seller-management/">Fab</Link>
+                <Link prefetch={false} href="/unity-asset-store-seller-management/">Unity Asset Store</Link>
+                <Link prefetch={false} href="/cgtrader-seller-management/">CGTrader</Link>
+                <Link prefetch={false} href="/turbosquid-seller-management/">TurboSquid</Link>
+                <Link prefetch={false} href="/superhive-seller-management/">Superhive</Link>
+                <Link prefetch={false} href="/pttavm-seller-management/">PttAVM</Link>
+                <Link prefetch={false} href="/dolap-seller-management/">Dolap</Link>
+                <Link prefetch={false} href="/payhip-agency/">Payhip</Link>
+                <Link prefetch={false} href="/sellfy-agency/">Sellfy</Link>
+                <Link prefetch={false} href="/fourthwall-agency/">Fourthwall</Link>
+                <Link prefetch={false} href="/ko-fi-agency/">Ko-fi</Link>
+                <Link prefetch={false} href="/patreon-agency/">Patreon</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
