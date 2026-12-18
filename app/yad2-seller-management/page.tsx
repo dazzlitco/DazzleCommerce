@@ -819,7 +819,7 @@ export default function Yad2SellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yd2-closing">Comparing classifieds and regional channels? See <Link href="/dubizzle-seller-management/">dubizzle</Link>, <Link href="/opensooq-seller-management/">OpenSooq</Link>, <Link href="/olx-seller-management/">OLX</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="yd2-closing">Comparing classifieds and regional channels? See <Link href="/dubizzle-seller-management/">dubizzle</Link>, <Link href="/opensooq-seller-management/">OpenSooq</Link>, <Link href="/olx-seller-management/">OLX</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
