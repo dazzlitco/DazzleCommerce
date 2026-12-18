@@ -819,7 +819,7 @@ export default function SpreadshopSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sps-closing">Comparing print routes? See <Link href="/platforms/">all 444 platforms we support</Link>, including <Link href="/teepublic-seller-management/">TeePublic management</Link> and <Link href="/fourthwall-agency/">Fourthwall</Link> for creators.</p>
+          <p className="sps-closing">Comparing print routes? See <Link href="/platforms/">all 464 platforms we support</Link>, including <Link href="/teepublic-seller-management/">TeePublic management</Link> and <Link href="/fourthwall-agency/">Fourthwall</Link> for creators.</p>
         </div>
       </section>
 
