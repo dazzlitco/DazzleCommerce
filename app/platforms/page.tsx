@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 384 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 404 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 384 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 404 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 384 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 404 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all three hundred and eighty-four platforms for one client?",
+    q: "Do you work on all four hundred and four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,9 +78,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "384", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "404", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "64", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "297", label: "Marketplaces" },
+  { icon: "fa-solid fa-globe", value: "317", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "23", label: "B2B marketplaces" },
 ];
 
@@ -709,6 +709,20 @@ const globalMarketplaces: PlatformCard[] = [
     href: "/chrono24-seller-management/",
     body: "Chrono24 for watch dealers — vetted dealer setup, reference-accurate listings, authentication and trust, Trusted Checkout escrow, pricing and global shipping.",
     explore: "Chrono24 services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "Joom",
+    href: "/joom-seller-management/",
+    body: "Joom cross-border value marketplace — shipping times, product safety and GPSR, price pressure, localisation, payouts and net margin.",
+    explore: "Joom services →",
+  },
+  {
+    icon: "fa-solid fa-magnifying-glass",
+    name: "Microsoft Merchant Center",
+    href: "/microsoft-merchant-center-management/",
+    body: "Microsoft Merchant Center and Bing Shopping — product feeds, Microsoft Advertising Shopping campaigns, eligibility, disapprovals and feed quality.",
+    explore: "Microsoft Merchant Center services →",
   },
 ];
 
@@ -2630,6 +2644,132 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Bricomarché DIY and garden range in France — project-led French content, technical specifications and compatibility data, bulky delivery and seasonal peaks.",
     explore: "Bricomarché services →",
   },
+  {
+    icon: "fa-solid fa-gavel",
+    name: "Tradera",
+    href: "/tradera-seller-management/",
+    body: "Tradera auctions and fixed-price sales in Sweden — Swedish listings, collectibles and used goods, condition grading, fees, shipping and scam prevention.",
+    explore: "Tradera services →",
+  },
+  {
+    icon: "fa-solid fa-newspaper",
+    name: "Blocket",
+    href: "/blocket-seller-management/",
+    body: "Blocket local classifieds in Sweden — Swedish ads for furniture, cars, electronics and used goods, business eligibility, safe payment and collection logistics.",
+    explore: "Blocket services →",
+  },
+  {
+    icon: "fa-solid fa-newspaper",
+    name: "FINN.no",
+    href: "/finn-no-seller-management/",
+    body: "FINN.no Torget classifieds in Norway — Norwegian copy, cars and used goods, NOK pricing, customs and VAT outside the EU, safe payment and logistics.",
+    explore: "FINN.no services →",
+  },
+  {
+    icon: "fa-solid fa-newspaper",
+    name: "DBA",
+    href: "/dba-dk-seller-management/",
+    body: "DBA (Den Blå Avis) classifieds in Denmark — Danish ads for furniture, cars, electronics and used goods, business eligibility, safe payment and local logistics.",
+    explore: "DBA services →",
+  },
+  {
+    icon: "fa-solid fa-newspaper",
+    name: "Tori",
+    href: "/tori-seller-management/",
+    body: "Tori.fi classifieds in Finland — Finnish ads, used and new goods, local pickup, scam-safe messaging, pricing, consumer law, VAT and DAC7.",
+    explore: "Tori services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Fyndiq",
+    href: "/fyndiq-seller-management/",
+    body: "Fyndiq bargain marketplace in Sweden — Swedish listings, deal campaigns, product quality, returns, SEK margins, VAT, EPR, GPSR and DAC7.",
+    explore: "Fyndiq services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "MODIVO",
+    href: "/modivo-seller-management/",
+    body: "MODIVO fashion marketplace in Central and Eastern Europe — brand approval, local languages and currencies, sizing, returns and compliance.",
+    explore: "MODIVO services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Erli",
+    href: "/erli-seller-management/",
+    body: "Erli.pl marketplace in Poland — Polish listings, price competition beyond Allegro, parcel-locker delivery, PLN margins and compliance.",
+    explore: "Erli services →",
+  },
+  {
+    icon: "fa-solid fa-laptop",
+    name: "CEL.ro",
+    href: "/cel-ro-seller-management/",
+    body: "CEL.ro marketplace in Romania — Romanian listings in RON, electronics and home catalogue, VAT, EPR, GPSR, warranty, cash-on-delivery and returns.",
+    explore: "CEL.ro services →",
+  },
+  {
+    icon: "fa-solid fa-tv",
+    name: "Altex",
+    href: "/altex-seller-management/",
+    body: "Altex partner range in Romania — curated retailer-first route, Romanian electronics catalogue, RON pricing, VAT, EPR, WEEE, warranty and service.",
+    explore: "Altex services →",
+  },
+  {
+    icon: "fa-solid fa-newspaper",
+    name: "Subito",
+    href: "/subito-seller-management/",
+    body: "Subito classifieds in Italy — Italian listings, local and shipped sales, professional sellers, scam prevention and honest condition grading.",
+    explore: "Subito services →",
+  },
+  {
+    icon: "fa-solid fa-laptop",
+    name: "ePRICE",
+    href: "/eprice-seller-management/",
+    body: "ePRICE marketplace in Italy — Italian electronics and home listings, EUR pricing, VAT, EPR, WEEE, GPSR, warranty, delivery and returns.",
+    explore: "ePRICE services →",
+  },
+  {
+    icon: "fa-solid fa-bolt",
+    name: "Privalia",
+    href: "/privalia-seller-management/",
+    body: "Privalia flash-sale fashion in Spain, Italy, Mexico and Brazil — campaign slots, stock commitment, reference-price law, sizing and returns.",
+    explore: "Privalia services →",
+  },
+  {
+    icon: "fa-solid fa-gem",
+    name: "Bloomingdale's",
+    href: "/bloomingdales-seller-management/",
+    body: "Bloomingdale's curated luxury marketplace in the US — brand approval, editorial presentation, pricing integrity, fulfilment and returns.",
+    explore: "Bloomingdale's services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "JCPenney",
+    href: "/jcpenney-seller-management/",
+    body: "JCPenney curated US retail marketplace — value-minded family brands, coupons and sale pricing, sizing, home and apparel ranges, fulfilment and returns.",
+    explore: "JCPenney services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "UO MRKT",
+    href: "/uo-mrkt-seller-management/",
+    body: "UO MRKT, Urban Outfitters' invite-only marketplace — vintage and independent sellers, one-of-one listings, condition, authenticity, shipping and returns.",
+    explore: "UO MRKT services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Belk",
+    href: "/belk-seller-management/",
+    body: "Belk department-store marketplace in the US — apparel, shoes, beauty and home brands, curated fit, US sizing, drop-ship service, promotions and returns.",
+    explore: "Belk services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "Bed Bath & Beyond",
+    href: "/bed-bath-and-beyond-seller-management/",
+    body: "Bed Bath & Beyond supplier and drop-ship home retail — the Overstock-era online brand, supplier-first routes, home catalogue, freight and returns.",
+    explore: "Bed Bath & Beyond services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -2999,8 +3139,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Three hundred and eighty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — sixty-four store platforms, two hundred and ninety-seven consumer marketplaces and twenty-three
+                Four hundred and four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — sixty-four store platforms, three hundred and seventeen consumer marketplaces and twenty-three
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
