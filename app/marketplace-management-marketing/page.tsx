@@ -859,7 +859,7 @@ export default function MarketplaceManagementMarketingPage() {
             <Link href="/woocommerce-agency/">WooCommerce</Link>,{" "}
             <Link href="/bigcommerce-agency/">BigCommerce</Link> and{" "}
             <Link href="/adobe-commerce-agency/">Adobe Commerce</Link>, or{" "}
-            <Link href="/platforms/">all three hundred and four platforms we support</Link>.
+            <Link href="/platforms/">all three hundred and twenty-four platforms we support</Link>.
           </p>
         </div>
       </section>

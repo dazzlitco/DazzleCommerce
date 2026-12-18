@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 304 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 324 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 304 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 324 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 304 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 324 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all three hundred and four platforms for one client?",
+    q: "Do you work on all three hundred and twenty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,9 +78,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "304", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "57", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "227", label: "Marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "324", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "61", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "243", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "20", label: "B2B marketplaces" },
 ];
 
@@ -497,6 +497,34 @@ const storePlatforms: PlatformCard[] = [
     href: "/shopline-agency/",
     body: "SHOPLINE across Hong Kong, Taiwan and Southeast Asia — store management, social and live commerce, SEO, PPC, CRO, POS and retention.",
     explore: "SHOPLINE agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Youzan",
+    href: "/youzan-agency/",
+    body: "Youzan for China — WeChat mini-program stores, social commerce, Chinese content, CRM and operations, with honest entity, ICP and eligibility advice.",
+    explore: "Youzan agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Weimob",
+    href: "/weimob-agency/",
+    body: "Weimob for China smart retail — WeChat mini-programs, SCRM, store and offline integration, Chinese operations and honest enterprise platform advice.",
+    explore: "Weimob agency services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "SHOPLAZZA",
+    href: "/shoplazza-agency/",
+    body: "SHOPLAZZA for cross-border DTC — store management, SEO, PPC, CRO and retention, with honest app-ecosystem, payments and Shopify-comparison advice.",
+    explore: "SHOPLAZZA agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "BASE Japan",
+    href: "/base-japan-agency/",
+    body: "BASE Japan — Japanese store setup, local payments and shipping, SEO, social and retention, with honest SME platform-limit advice.",
+    explore: "BASE Japan agency services →",
   },
 ];
 
@@ -2093,6 +2121,118 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "India's JioMart — Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered sellers.",
     explore: "JioMart services →",
   },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Woolworths MarketPlus",
+    href: "/woolworths-marketplus-seller-management/",
+    body: "Woolworths MarketPlus in Australia — curated application support, catalogue content, GST-ready pricing, seller fulfilment, promotions and compliance.",
+    explore: "Woolworths MarketPlus services →",
+  },
+  {
+    icon: "fa-solid fa-hammer",
+    name: "Bunnings",
+    href: "/bunnings-seller-management/",
+    body: "Bunnings marketplace in Australia and New Zealand — curated range applications, DIY catalogue data, safety compliance, bulky delivery and promotions.",
+    explore: "Bunnings services →",
+  },
+  {
+    icon: "fa-solid fa-shoe-prints",
+    name: "Netshoes",
+    href: "/netshoes-seller-management/",
+    body: "Netshoes in Brazil — Portuguese sporting-goods catalogue, CNPJ and nota fiscal readiness, Pix-era pricing, sizing, freight and campaigns.",
+    explore: "Netshoes services →",
+  },
+  {
+    icon: "fa-solid fa-couch",
+    name: "MadeiraMadeira",
+    href: "/madeiramadeira-seller-management/",
+    body: "MadeiraMadeira in Brazil — Portuguese furniture catalogue, CNPJ and nota fiscal readiness, bulky logistics, assembly clarity and campaigns.",
+    explore: "MadeiraMadeira services →",
+  },
+  {
+    icon: "fa-solid fa-spa",
+    name: "ÇiçekSepeti",
+    href: "/ciceksepeti-seller-management/",
+    body: "ÇiçekSepeti in Türkiye — Turkish occasion listings, florist and gift catalogue, same-day local delivery discipline, peak planning and margin control.",
+    explore: "ÇiçekSepeti services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Pazarama",
+    href: "/pazarama-seller-management/",
+    body: "Pazarama in Türkiye — Turkish listings, İş Bankası ecosystem shoppers, category fit, instalment-led pricing, cargo discipline and campaign planning.",
+    explore: "Pazarama services →",
+  },
+  {
+    icon: "fa-solid fa-bullhorn",
+    name: "OpenSooq",
+    href: "/opensooq-seller-management/",
+    body: "OpenSooq across Jordan and the Gulf — Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand capture.",
+    explore: "OpenSooq services →",
+  },
+  {
+    icon: "fa-solid fa-book",
+    name: "Dangdang",
+    href: "/dangdang-seller-management/",
+    body: "Dangdang in China — Chinese book and media listings, local entity or partner readiness, publisher catalogue discipline, campaigns and compliance.",
+    explore: "Dangdang services →",
+  },
+  {
+    icon: "fa-solid fa-recycle",
+    name: "Zhuanzhuan",
+    href: "/zhuanzhuan-seller-management/",
+    body: "Zhuanzhuan in China — local-entity readiness, Chinese listings, inspection and grading discipline, pricing, courier operations and compliance for secondhand sellers.",
+    explore: "Zhuanzhuan services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Rakuten Rakuma",
+    href: "/rakuma-seller-management/",
+    body: "Rakuten Rakuma in Japan — local readiness, Japanese listings, condition honesty, Rakuten-points shoppers, anonymous delivery and C2C limits handled honestly.",
+    explore: "Rakuten Rakuma services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Yahoo! Fleamarket Japan",
+    href: "/yahoo-fleamarket-japan-seller-management/",
+    body: "Yahoo! Fleamarket Japan — local readiness, Japanese listings, PayPay shoppers, coupons, anonymous delivery and honest C2C limits.",
+    explore: "Yahoo! Fleamarket Japan services →",
+  },
+  {
+    icon: "fa-solid fa-gavel",
+    name: "Yahoo! Auctions Japan",
+    href: "/yahoo-auctions-japan-seller-management/",
+    body: "Yahoo! Auctions Japan — Japanese entity readiness, auction and fixed-price strategy, condition evidence, ratings and compliance.",
+    explore: "Yahoo! Auctions Japan services →",
+  },
+  {
+    icon: "fa-solid fa-palette",
+    name: "minne",
+    href: "/minne-seller-management/",
+    body: "minne for handmade makers in Japan — Japanese listings, maker storytelling, seasonal features, domestic shipping, pricing after commission and repeat buyers.",
+    explore: "minne services →",
+  },
+  {
+    icon: "fa-solid fa-scissors",
+    name: "Creema",
+    href: "/creema-seller-management/",
+    body: "Creema for creators in Japan — Japanese handmade listings, editorial feature readiness, custom orders, domestic shipping, pricing and follower growth.",
+    explore: "Creema services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "BUYMA",
+    href: "/buyma-seller-management/",
+    body: "BUYMA for personal shoppers and fashion sellers — authentic sourcing, Japanese listings, size and duty clarity, cross-border shipping, pricing and trust.",
+    explore: "BUYMA services →",
+  },
+  {
+    icon: "fa-solid fa-shoe-prints",
+    name: "SNKRDUNK",
+    href: "/snkrdunk-seller-management/",
+    body: "SNKRDUNK for Japan sneaker and streetwear resale — authentication readiness, condition grading, market pricing, size liquidity, shipping and account health.",
+    explore: "SNKRDUNK services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -2442,8 +2582,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Three hundred and four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — fifty-seven store platforms, two hundred and twenty-seven consumer marketplaces and twenty
+                Three hundred and twenty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — sixty-one store platforms, two hundred and forty-three consumer marketplaces and twenty
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -2502,7 +2642,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the fifty-seven platforms we manage end to end —
+              data and the margin structure. These are the sixty-one platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">
