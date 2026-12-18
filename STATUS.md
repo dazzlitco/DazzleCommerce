@@ -580,3 +580,6 @@ BestSecret, Redcare, Fressnapf, zooplus, AUTODOC, refurbed, Manor, ricardo.ch, w
 
 ### 2026-12-18 — Round 2 next 20 (384→404, 123/203)
 Tradera, Blocket, FINN.no, DBA, Tori, Fyndiq, MODIVO, Erli, CEL.ro, Altex, Subito, ePRICE, Privalia, Bloomingdales, JCPenney, UO MRKT, Belk, Bed Bath & Beyond, Joom, Microsoft Merchant Center. Sitemap 560.
+
+### 2026-12-18 — Round 2 next 20 (404→424, 143/203)
+AptDeco, VarageSale, Swappa, TCGplayer, Fanatics Live, Palmstreet, CommentSold, FashionGo, JOOR, NuORDER, Mable, Airgoods, Enjoei, KaBuM, Claroshop, Paris.cl, Exito, iFood, Rappi, Best Buy Canada. Sitemap 580.

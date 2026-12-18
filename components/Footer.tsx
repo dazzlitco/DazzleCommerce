@@ -1105,6 +1105,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/bed-bath-and-beyond-seller-management/">Bed Bath &amp; Beyond</Link>
                 <Link prefetch={false} href="/joom-seller-management/">Joom</Link>
                 <Link prefetch={false} href="/microsoft-merchant-center-management/">Microsoft Merchant Center</Link>
+                <Link prefetch={false} href="/aptdeco-seller-management/">AptDeco</Link>
+                <Link prefetch={false} href="/varagesale-seller-management/">VarageSale</Link>
+                <Link prefetch={false} href="/swappa-seller-management/">Swappa</Link>
+                <Link prefetch={false} href="/tcgplayer-seller-management/">TCGplayer</Link>
+                <Link prefetch={false} href="/fanatics-live-seller-management/">Fanatics Live</Link>
+                <Link prefetch={false} href="/palmstreet-seller-management/">Palmstreet</Link>
+                <Link prefetch={false} href="/commentsold-seller-management/">CommentSold</Link>
+                <Link prefetch={false} href="/enjoei-seller-management/">Enjoei</Link>
+                <Link prefetch={false} href="/kabum-seller-management/">KaBuM!</Link>
+                <Link prefetch={false} href="/claroshop-seller-management/">Claroshop</Link>
+                <Link prefetch={false} href="/paris-cl-seller-management/">Paris.cl</Link>
+                <Link prefetch={false} href="/exito-seller-management/">Éxito</Link>
+                <Link prefetch={false} href="/ifood-seller-management/">iFood</Link>
+                <Link prefetch={false} href="/rappi-seller-management/">Rappi</Link>
+                <Link prefetch={false} href="/best-buy-canada-seller-management/">Best Buy Canada</Link>
+                <Link prefetch={false} href="/fashiongo-b2b-agency/">FashionGo</Link>
+                <Link prefetch={false} href="/joor-b2b-agency/">JOOR</Link>
+                <Link prefetch={false} href="/nuorder-b2b-agency/">NuORDER</Link>
+                <Link prefetch={false} href="/mable-b2b-agency/">Mable</Link>
+                <Link prefetch={false} href="/airgoods-b2b-agency/">Airgoods</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
