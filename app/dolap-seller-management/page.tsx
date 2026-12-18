@@ -819,7 +819,7 @@ export default function DolapSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dol-closing">Selling fashion in Turkey at real scale too? Compare <Link href="/trendyol-seller-management/">Trendyol</Link>, <Link href="/pttavm-seller-management/">PttAVM</Link>, <Link href="/vinted-seller-management/">Vinted</Link> and <Link href="/depop-seller-management/">Depop</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="dol-closing">Selling fashion in Turkey at real scale too? Compare <Link href="/trendyol-seller-management/">Trendyol</Link>, <Link href="/pttavm-seller-management/">PttAVM</Link>, <Link href="/vinted-seller-management/">Vinted</Link> and <Link href="/depop-seller-management/">Depop</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

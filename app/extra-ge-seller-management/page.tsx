@@ -819,7 +819,7 @@ export default function ExtraGeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="exg-closing">Comparing routes into Georgia? See <Link href="/trendyol-seller-management/">Trendyol</Link>, <Link href="/temu-seller-management/">Temu</Link>, <Link href="/aliexpress-seller-management/">AliExpress</Link> and <Link href="/olx-seller-management/">OLX</Link>, or browse <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="exg-closing">Comparing routes into Georgia? See <Link href="/trendyol-seller-management/">Trendyol</Link>, <Link href="/temu-seller-management/">Temu</Link>, <Link href="/aliexpress-seller-management/">AliExpress</Link> and <Link href="/olx-seller-management/">OLX</Link>, or browse <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
