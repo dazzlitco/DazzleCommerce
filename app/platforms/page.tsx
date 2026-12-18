@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 284 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 304 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 284 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 304 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 284 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 304 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all two hundred and eighty-four platforms for one client?",
+    q: "Do you work on all three hundred and four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,9 +78,9 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "284", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "55", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "209", label: "Marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "304", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "57", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "227", label: "Marketplaces" },
   { icon: "fa-solid fa-chart-column", value: "20", label: "B2B marketplaces" },
 ];
 
@@ -484,6 +484,20 @@ const storePlatforms: PlatformCard[] = [
     body: "Latin America's Tiendanube (Nuvemshop in Brazil) — store management, SEO, PPC, CRO and retention, with local payments, shipping and honest plan advice.",
     explore: "Tiendanube / Nuvemshop agency services →",
   },
+  {
+    icon: "fa-solid fa-store",
+    name: "Cafe24",
+    href: "/cafe24-agency/",
+    body: "Korea's Cafe24 for K-brand stores — management, Naver and Google SEO, PPC, CRO, retention and integrations, with honest advice on Korea's SaaS ecosystem.",
+    explore: "Cafe24 agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "SHOPLINE",
+    href: "/shopline-agency/",
+    body: "SHOPLINE across Hong Kong, Taiwan and Southeast Asia — store management, social and live commerce, SEO, PPC, CRO, POS and retention.",
+    explore: "SHOPLINE agency services →",
+  },
 ];
 
 const globalMarketplaces: PlatformCard[] = [
@@ -619,6 +633,34 @@ const globalMarketplaces: PlatformCard[] = [
     href: "/google-merchant-center-management/",
     body: "Google Shopping and free listings — product feed optimisation, Performance Max, disapproval and suspension recovery, and GTIN, shipping and tax data quality.",
     explore: "Google Merchant Center services →",
+  },
+  {
+    icon: "fa-solid fa-tags",
+    name: "Groupon",
+    href: "/groupon-seller-management/",
+    body: "Groupon deals and Goods — offer construction, honest discount economics, catalogue content, fulfilment, vouchers, returns and peak promotions.",
+    explore: "Groupon services →",
+  },
+  {
+    icon: "fa-solid fa-star",
+    name: "Wish",
+    href: "/wish-seller-management/",
+    body: "Wish with eyes open — invite-only onboarding, feed-led discovery, low-price catalogue economics, shipping performance and plain payout-risk guidance.",
+    explore: "Wish services →",
+  },
+  {
+    icon: "fa-solid fa-rotate",
+    name: "Back Market",
+    href: "/back-market-seller-management/",
+    body: "Back Market for professional refurbishers — quality grading, battery and cosmetic standards, catalogue accuracy, returns, warranty and multi-country growth.",
+    explore: "Back Market services →",
+  },
+  {
+    icon: "fa-solid fa-clock",
+    name: "Chrono24",
+    href: "/chrono24-seller-management/",
+    body: "Chrono24 for watch dealers — vetted dealer setup, reference-accurate listings, authentication and trust, Trusted Checkout escrow, pricing and global shipping.",
+    explore: "Chrono24 services →",
   },
 ];
 
@@ -1953,6 +1995,104 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "The UK's Tesco Marketplace — curated application support, tesco.com catalogue content, Clubcard-audience trading, seller fulfilment and promotions.",
     explore: "Tesco Marketplace services →",
   },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Nordstrom",
+    href: "/nordstrom-seller-management/",
+    body: "Nordstrom Marketplace in the US — curated application support, catalog and fit content, Nordy Club audience trading, fulfilment, promotions and returns.",
+    explore: "Nordstrom services →",
+  },
+  {
+    icon: "fa-solid fa-wand-magic-sparkles",
+    name: "Ulta",
+    href: "/ulta-seller-management/",
+    body: "Ulta UB Marketplace for beauty brands — curated application, shade and ingredient catalog content, Ultamate Rewards audience, US fulfilment and compliance.",
+    explore: "Ulta services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Kohl's",
+    href: "/kohls-seller-management/",
+    body: "Kohl's Marketplace in the US — curated application support, catalog content for family shoppers, value and promotion planning, seller fulfilment and peak seasons.",
+    explore: "Kohl's services →",
+  },
+  {
+    icon: "fa-solid fa-palette",
+    name: "Michaels",
+    href: "/michaels-seller-management/",
+    body: "Michaels Marketplace and MakerPlace — project-led catalog content for craft and maker brands, seasonal crafting peaks, US fulfilment and promotions.",
+    explore: "Michaels services →",
+  },
+  {
+    icon: "fa-solid fa-scale-balanced",
+    name: "Heureka",
+    href: "/heureka-seller-management/",
+    body: "Heureka across Czechia, Slovakia and CEE — XML feed quality, price-comparison and marketplace trading, local language, VAT, delivery and CPC economics.",
+    explore: "Heureka services →",
+  },
+  {
+    icon: "fa-solid fa-bullhorn",
+    name: "Kleinanzeigen",
+    href: "/kleinanzeigen-seller-management/",
+    body: "Germany's Kleinanzeigen — German-language classified ads, business seller setup, local search visibility, safe payment, messaging and pickup or shipping.",
+    explore: "Kleinanzeigen services →",
+  },
+  {
+    icon: "fa-solid fa-bullhorn",
+    name: "Marktplaats",
+    href: "/marktplaats-seller-management/",
+    body: "The Netherlands' Marktplaats — Dutch-language classified ads, business seller setup, local search, Gelijk Oversteken safe payment and messaging.",
+    explore: "Marktplaats services →",
+  },
+  {
+    icon: "fa-solid fa-wand-magic-sparkles",
+    name: "Douglas",
+    href: "/douglas-seller-management/",
+    body: "Douglas marketplace for beauty brands — curated partner application, premium catalogue content, EU cosmetics compliance, VAT, EPR and gifting peaks.",
+    explore: "Douglas services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Qoo10 Japan",
+    href: "/qoo10-seller-management/",
+    body: "Qoo10 Japan — Japanese listings, Mega Wari campaigns, coupons, K-beauty and fashion merchandising, cross-border shipping and compliance.",
+    explore: "Qoo10 Japan services →",
+  },
+  {
+    icon: "fa-solid fa-shoe-prints",
+    name: "Dewu / POIZON",
+    href: "/dewu-poizon-seller-management/",
+    body: "Dewu and POIZON — authentication-ready sneakers, streetwear and luxury, bid pricing, brand authorization and honest local-entity and cross-border limits.",
+    explore: "Dewu / POIZON services →",
+  },
+  {
+    icon: "fa-solid fa-gavel",
+    name: "Auction.co.kr",
+    href: "/auction-korea-seller-management/",
+    body: "Auction.co.kr in Korea — Korean listings, ESM operations alongside Gmarket, coupons, Smile Delivery readiness, local registration and campaign trading.",
+    explore: "Auction.co.kr services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Ably",
+    href: "/ably-seller-management/",
+    body: "Ably for Korean fashion — AI-recommendation discovery, Korean styling content, free-shipping economics, sizing and returns, and seasonal drops.",
+    explore: "Ably services →",
+  },
+  {
+    icon: "fa-solid fa-diagram-project",
+    name: "ONDC",
+    href: "/ondc-seller-management/",
+    body: "India's ONDC open network — seller-app selection and onboarding, catalog, logistics, pricing and compliance, honestly not a single marketplace.",
+    explore: "ONDC services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "JioMart",
+    href: "/jiomart-seller-management/",
+    body: "India's JioMart — Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered sellers.",
+    explore: "JioMart services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -2302,8 +2442,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Two hundred and eighty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — fifty-five store platforms, two hundred and nine consumer marketplaces and twenty
+                Three hundred and four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — fifty-seven store platforms, two hundred and twenty-seven consumer marketplaces and twenty
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -2362,7 +2502,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the fifty-five platforms we manage end to end —
+              data and the margin structure. These are the fifty-seven platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">
