@@ -985,6 +985,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/google-merchant-center-management/">Google Merchant Center</Link>
                 <Link prefetch={false} href="/tiendanube-agency/">Tiendanube / Nuvemshop</Link>
                 <Link prefetch={false} href="/tesco-seller-management/">Tesco Marketplace</Link>
+                <Link prefetch={false} href="/nordstrom-seller-management/">Nordstrom</Link>
+                <Link prefetch={false} href="/ulta-seller-management/">Ulta</Link>
+                <Link prefetch={false} href="/kohls-seller-management/">Kohl's</Link>
+                <Link prefetch={false} href="/michaels-seller-management/">Michaels</Link>
+                <Link prefetch={false} href="/groupon-seller-management/">Groupon</Link>
+                <Link prefetch={false} href="/wish-seller-management/">Wish</Link>
+                <Link prefetch={false} href="/back-market-seller-management/">Back Market</Link>
+                <Link prefetch={false} href="/heureka-seller-management/">Heureka</Link>
+                <Link prefetch={false} href="/kleinanzeigen-seller-management/">Kleinanzeigen</Link>
+                <Link prefetch={false} href="/marktplaats-seller-management/">Marktplaats</Link>
+                <Link prefetch={false} href="/chrono24-seller-management/">Chrono24</Link>
+                <Link prefetch={false} href="/douglas-seller-management/">Douglas</Link>
+                <Link prefetch={false} href="/qoo10-seller-management/">Qoo10 Japan</Link>
+                <Link prefetch={false} href="/dewu-poizon-seller-management/">Dewu / POIZON</Link>
+                <Link prefetch={false} href="/auction-korea-seller-management/">Auction.co.kr</Link>
+                <Link prefetch={false} href="/ably-seller-management/">Ably</Link>
+                <Link prefetch={false} href="/cafe24-agency/">Cafe24</Link>
+                <Link prefetch={false} href="/shopline-agency/">SHOPLINE</Link>
+                <Link prefetch={false} href="/ondc-seller-management/">ONDC</Link>
+                <Link prefetch={false} href="/jiomart-seller-management/">JioMart</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>

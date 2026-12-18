@@ -562,3 +562,6 @@ Spartoo, PcComponentes, CDON, Boozt, Empik, x-kom, Skroutz, Kroger, Best Buy, Lo
 
 ### 2026-12-17 — Round 2 first 3 (281→284)
 Google Merchant Center, Tiendanube/Nuvemshop, Tesco Marketplace. Sitemap 440. 200 of 203 remain.
+
+### 2026-12-17 — Round 2 next 20 (284→304, 23/203)
+Nordstrom, Ulta, Kohl's, Michaels, Groupon, Wish, Back Market, Heureka, Kleinanzeigen, Marktplaats, Chrono24, Douglas, Qoo10, Dewu/POIZON, Auction.co.kr, Ably, Cafe24, SHOPLINE, ONDC, JioMart. Sitemap 460.
