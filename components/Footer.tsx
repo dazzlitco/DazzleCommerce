@@ -1045,6 +1045,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/stores-japan-agency/">STORES.jp</Link>
                 <Link prefetch={false} href="/makeshop-agency/">MakeShop</Link>
                 <Link prefetch={false} href="/dukaan-agency/">Dukaan</Link>
+                <Link prefetch={false} href="/kmart-australia-seller-management/">Kmart Australia</Link>
+                <Link prefetch={false} href="/myer-seller-management/">Myer</Link>
+                <Link prefetch={false} href="/the-iconic-seller-management/">THE ICONIC</Link>
+                <Link prefetch={false} href="/mighty-ape-seller-management/">Mighty Ape</Link>
+                <Link prefetch={false} href="/the-warehouse-nz-seller-management/">The Warehouse NZ</Link>
+                <Link prefetch={false} href="/the-range-seller-management/">The Range</Link>
+                <Link prefetch={false} href="/mountain-warehouse-seller-management/">Mountain Warehouse</Link>
+                <Link prefetch={false} href="/halfords-seller-management/">Halfords</Link>
+                <Link prefetch={false} href="/not-on-the-high-street-seller-management/">Not On The High Street</Link>
+                <Link prefetch={false} href="/wolf-and-badger-seller-management/">Wolf &amp; Badger</Link>
+                <Link prefetch={false} href="/secret-sales-seller-management/">Secret Sales</Link>
+                <Link prefetch={false} href="/brandalley-seller-management/">BrandAlley</Link>
+                <Link prefetch={false} href="/folksy-seller-management/">Folksy</Link>
+                <Link prefetch={false} href="/harvey-nichols-seller-management/">Harvey Nichols</Link>
+                <Link prefetch={false} href="/galeria-seller-management/">GALERIA</Link>
+                <Link prefetch={false} href="/obi-seller-management/">OBI</Link>
+                <Link prefetch={false} href="/bauhaus-seller-management/">BAUHAUS</Link>
+                <Link prefetch={false} href="/home24-seller-management/">home24</Link>
+                <Link prefetch={false} href="/xxxlutz-seller-management/">XXXLutz</Link>
+                <Link prefetch={false} href="/limango-seller-management/">limango</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
