@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 404 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 424 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 404 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 424 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 404 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 424 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all four hundred and four platforms for one client?",
+    q: "Do you work on all four hundred and twenty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,10 +78,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "404", label: "Platforms" },
+  { icon: "fa-solid fa-diagram-project", value: "424", label: "Platforms" },
   { icon: "fa-solid fa-store", value: "64", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "317", label: "Marketplaces" },
-  { icon: "fa-solid fa-chart-column", value: "23", label: "B2B marketplaces" },
+  { icon: "fa-solid fa-globe", value: "332", label: "Marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "28", label: "B2B marketplaces" },
 ];
 
 const trustBadges = [
@@ -2770,6 +2770,111 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Bed Bath & Beyond supplier and drop-ship home retail — the Overstock-era online brand, supplier-first routes, home catalogue, freight and returns.",
     explore: "Bed Bath & Beyond services →",
   },
+  {
+    icon: "fa-solid fa-couch",
+    name: "AptDeco",
+    href: "/aptdeco-seller-management/",
+    body: "AptDeco second-hand furniture in the US — condition-honest listings, realistic resale pricing, local delivery and pickup, and buyer messages.",
+    explore: "AptDeco services →",
+  },
+  {
+    icon: "fa-solid fa-users",
+    name: "VarageSale",
+    href: "/varagesale-seller-management/",
+    body: "VarageSale local community marketplace in Canada and the US — verified-member groups, local listings, pickup discipline and honest condition grading.",
+    explore: "VarageSale services →",
+  },
+  {
+    icon: "fa-solid fa-mobile-screen",
+    name: "Swappa",
+    href: "/swappa-seller-management/",
+    body: "Swappa used tech in the US — phones, tablets and laptops with IMEI checks, strict condition grading, no broken devices, pricing and shipping.",
+    explore: "Swappa services →",
+  },
+  {
+    icon: "fa-solid fa-layer-group",
+    name: "TCGplayer",
+    href: "/tcgplayer-seller-management/",
+    body: "TCGplayer trading cards — Magic, Pokémon and Yu-Gi-Oh! inventory, condition grading, pricing tools, Direct eligibility and order operations.",
+    explore: "TCGplayer services →",
+  },
+  {
+    icon: "fa-solid fa-video",
+    name: "Fanatics Live",
+    href: "/fanatics-live-seller-management/",
+    body: "Fanatics Live live shopping for sports cards and collectibles — livestream breaks and auctions, seller approval, fulfilment and audience building.",
+    explore: "Fanatics Live services →",
+  },
+  {
+    icon: "fa-solid fa-leaf",
+    name: "Palmstreet",
+    href: "/palmstreet-seller-management/",
+    body: "Palmstreet live shopping in the US, rooted in rare plants — livestream selling, plant and hobby listings, packing fragile stock and shipping.",
+    explore: "Palmstreet services →",
+  },
+  {
+    icon: "fa-solid fa-comments",
+    name: "CommentSold",
+    href: "/commentsold-seller-management/",
+    body: "CommentSold live and social selling for retailers — live sales, comment-to-cart checkout, shopping apps, inventory and fulfilment operations.",
+    explore: "CommentSold services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Enjoei",
+    href: "/enjoei-seller-management/",
+    body: "Enjoei second-hand fashion in Brazil — Portuguese listings, condition and authenticity, BRL pricing, shipping labels and buyer trust.",
+    explore: "Enjoei services →",
+  },
+  {
+    icon: "fa-solid fa-gamepad",
+    name: "KaBuM!",
+    href: "/kabum-seller-management/",
+    body: "KaBuM! tech and gaming retail in Brazil — hardware and gaming catalogue, Portuguese content, BRL pricing, instalments and delivery discipline.",
+    explore: "KaBuM! services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Claroshop",
+    href: "/claroshop-seller-management/",
+    body: "Claroshop marketplace in Mexico, from the Claro group — Spanish listings, MXN pricing, catalogue quality, fulfilment and returns.",
+    explore: "Claroshop services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Paris.cl",
+    href: "/paris-cl-seller-management/",
+    body: "Paris.cl, Cencosud's department-store marketplace in Chile — Spanish catalogue, CLP pricing, curated retail fit, delivery and returns.",
+    explore: "Paris.cl services →",
+  },
+  {
+    icon: "fa-solid fa-cart-shopping",
+    name: "Éxito",
+    href: "/exito-seller-management/",
+    body: "Éxito marketplace in Colombia — Grupo Éxito retail reach, Spanish listings, COP pricing, grocery and general-merchandise ranges, fulfilment.",
+    explore: "Éxito services →",
+  },
+  {
+    icon: "fa-solid fa-motorcycle",
+    name: "iFood",
+    href: "/ifood-seller-management/",
+    body: "iFood delivery in Brazil — restaurants, grocery and pharmacy, Portuguese menus and catalogue, local ranking, promotions and delivery operations.",
+    explore: "iFood services →",
+  },
+  {
+    icon: "fa-solid fa-basket-shopping",
+    name: "Rappi",
+    href: "/rappi-seller-management/",
+    body: "Rappi delivery super-app across Latin America — restaurants, grocery and retail, local-language catalogue, promotions and store operations by country.",
+    explore: "Rappi services →",
+  },
+  {
+    icon: "fa-solid fa-tv",
+    name: "Best Buy Canada",
+    href: "/best-buy-canada-seller-management/",
+    body: "Best Buy Canada Marketplace — approved electronics and home sellers, CAD pricing, English and French content, warranty, delivery and returns.",
+    explore: "Best Buy Canada services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -2932,6 +3037,41 @@ const b2bMarketplaces: PlatformCard[] = [
     href: "/gem-india-b2b-agency/",
     body: "GeM, India's Government e-Marketplace — seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order operations, with no tender guarantees.",
     explore: "GeM India B2B services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "FashionGo",
+    href: "/fashiongo-b2b-agency/",
+    body: "FashionGo wholesale fashion in the US — brands and Los Angeles fashion vendors selling to boutiques, linesheets, minimums, reorders and retailer acquisition.",
+    explore: "FashionGo B2B services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "JOOR",
+    href: "/joor-b2b-agency/",
+    body: "JOOR wholesale platform for fashion brands and retailers — digital linesheets, showroom presentation, orders, terms and retailer relationships.",
+    explore: "JOOR B2B services →",
+  },
+  {
+    icon: "fa-solid fa-boxes-stacked",
+    name: "NuORDER",
+    href: "/nuorder-b2b-agency/",
+    body: "NuORDER B2B commerce by Lightspeed — wholesale catalogues, linesheets, pre-orders and reorders, retailer onboarding and order operations.",
+    explore: "NuORDER B2B services →",
+  },
+  {
+    icon: "fa-solid fa-warehouse",
+    name: "Mable",
+    href: "/mable-b2b-agency/",
+    body: "Mable wholesale marketplace in Australia — brands and suppliers selling to independent retailers, case pricing, minimums, fulfilment and reorders.",
+    explore: "Mable B2B services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Airgoods",
+    href: "/airgoods-b2b-agency/",
+    body: "Airgoods wholesale for independent retailers in the US, strongest in food and beverage — brand storefront, case pricing, samples and reorder growth.",
+    explore: "Airgoods B2B services →",
   },
 ];
 
@@ -3139,8 +3279,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Four hundred and four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — sixty-four store platforms, three hundred and seventeen consumer marketplaces and twenty-three
+                Four hundred and twenty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — sixty-four store platforms, three hundred and thirty-two consumer marketplaces and twenty-eight
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -3278,7 +3418,7 @@ export default function PlatformsPage() {
             </Pill>
             <h2>B2B &amp; wholesale marketplaces</h2>
             <p className="lead">
-              B2B changes the funnel entirely. Twenty-three platforms — directories, lead marketplaces
+              B2B changes the funnel entirely. Twenty-eight platforms — directories, lead marketplaces
               and transactional wholesale — where the path runs search, inquiry or order,
               quotation, negotiation and eventually a wholesale relationship. It needs a
               different playbook, and we run it as one.
