@@ -819,7 +819,7 @@ export default function SuperhiveSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sph-closing">Selling assets more widely too? Compare <Link href="/fab-seller-management/">Fab</Link>, <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link> and <Link href="/cgtrader-seller-management/">CGTrader</Link>, or see <Link href="/platforms/">all 444 platforms we support</Link> (69 storefronts, 347 consumer marketplaces, 28 B2B).</p>
+          <p className="sph-closing">Selling assets more widely too? Compare <Link href="/fab-seller-management/">Fab</Link>, <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link> and <Link href="/cgtrader-seller-management/">CGTrader</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link> (69 storefronts, 367 consumer marketplaces, 28 B2B).</p>
         </div>
       </section>
 
