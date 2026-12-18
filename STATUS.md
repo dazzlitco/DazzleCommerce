@@ -568,3 +568,6 @@ Nordstrom, Ulta, Kohl's, Michaels, Groupon, Wish, Back Market, Heureka, Kleinanz
 
 ### 2026-12-17 — Round 2 next 20 (304→324, 43/203)
 Woolworths MarketPlus, Bunnings, Netshoes, MadeiraMadeira, CicekSepeti, Pazarama, OpenSooq, Dangdang, Zhuanzhuan, Youzan, Weimob, SHOPLAZZA, Rakuma, Yahoo Fleamarket/Auctions JP, minne, Creema, BUYMA, SNKRDUNK, BASE. Sitemap 480.
+
+### 2026-12-18 — Round 2 next 20 (324→344, 63/203)
+STORES.jp, MakeShop, Zigzag, Ohouse, Bunjang, KREAM, idus, Kurly, Pinkoi, Ruten, Zalora, Cho Tot, Kaidee, Udaan, Moglix, GeM, Dukaan, ikman, Hamrobazar, Pickaboo. Sitemap 500.

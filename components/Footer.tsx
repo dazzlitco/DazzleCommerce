@@ -1025,6 +1025,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/weimob-agency/">Weimob</Link>
                 <Link prefetch={false} href="/shoplazza-agency/">SHOPLAZZA</Link>
                 <Link prefetch={false} href="/base-japan-agency/">BASE Japan</Link>
+                <Link prefetch={false} href="/zigzag-seller-management/">Zigzag</Link>
+                <Link prefetch={false} href="/ohouse-seller-management/">Ohouse</Link>
+                <Link prefetch={false} href="/bunjang-seller-management/">Bunjang</Link>
+                <Link prefetch={false} href="/kream-seller-management/">KREAM</Link>
+                <Link prefetch={false} href="/idus-seller-management/">idus</Link>
+                <Link prefetch={false} href="/kurly-seller-management/">Kurly</Link>
+                <Link prefetch={false} href="/pinkoi-seller-management/">Pinkoi</Link>
+                <Link prefetch={false} href="/ruten-seller-management/">Ruten</Link>
+                <Link prefetch={false} href="/zalora-seller-management/">Zalora</Link>
+                <Link prefetch={false} href="/cho-tot-seller-management/">Cho Tot</Link>
+                <Link prefetch={false} href="/kaidee-seller-management/">Kaidee</Link>
+                <Link prefetch={false} href="/ikman-seller-management/">ikman</Link>
+                <Link prefetch={false} href="/hamrobazar-seller-management/">Hamrobazar</Link>
+                <Link prefetch={false} href="/pickaboo-seller-management/">Pickaboo</Link>
+                <Link prefetch={false} href="/udaan-b2b-agency/">Udaan</Link>
+                <Link prefetch={false} href="/moglix-b2b-agency/">Moglix</Link>
+                <Link prefetch={false} href="/gem-india-b2b-agency/">GeM India</Link>
+                <Link prefetch={false} href="/stores-japan-agency/">STORES.jp</Link>
+                <Link prefetch={false} href="/makeshop-agency/">MakeShop</Link>
+                <Link prefetch={false} href="/dukaan-agency/">Dukaan</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
