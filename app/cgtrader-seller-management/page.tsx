@@ -819,7 +819,7 @@ export default function CGTraderSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cgt-closing">Selling beyond CGTrader too — <Link href="/turbosquid-seller-management/">TurboSquid</Link>, <Link href="/fab-seller-management/">Fab</Link>, <Link href="/superhive-seller-management/">Superhive</Link> and <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link>? See <Link href="/platforms/">all 464 platforms we support</Link> (69 storefronts / 367 consumer / 28 B2B) for the wider picture.</p>
+          <p className="cgt-closing">Selling beyond CGTrader too — <Link href="/turbosquid-seller-management/">TurboSquid</Link>, <Link href="/fab-seller-management/">Fab</Link>, <Link href="/superhive-seller-management/">Superhive</Link> and <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link>? See <Link href="/platforms/">all 484 platforms we support</Link> (76 storefronts / 371 consumer / 37 B2B) for the wider picture.</p>
         </div>
       </section>
 

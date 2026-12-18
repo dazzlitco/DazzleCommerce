@@ -819,7 +819,7 @@ export default function DivarSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="div-closing">Comparing lawful options? See <Link href="/digikala-seller-management/">Digikala</Link>, <Link href="/olx-seller-management/">OLX</Link>, <Link href="/dubizzle-seller-management/">dubizzle</Link> and <Link href="/avito-seller-management/">Avito</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="div-closing">Comparing lawful options? See <Link href="/digikala-seller-management/">Digikala</Link>, <Link href="/olx-seller-management/">OLX</Link>, <Link href="/dubizzle-seller-management/">dubizzle</Link> and <Link href="/avito-seller-management/">Avito</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

@@ -819,7 +819,7 @@ export default function ComplexShopSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cpx-closing">Weighing curated drops against print-on-demand or your own store? See <Link href="/platforms/">all 464 platforms we support</Link> and our <Link href="/spreadshop-seller-management/">Spreadshop management</Link> for the opposite end of the spectrum.</p>
+          <p className="cpx-closing">Weighing curated drops against print-on-demand or your own store? See <Link href="/platforms/">all 484 platforms we support</Link> and our <Link href="/spreadshop-seller-management/">Spreadshop management</Link> for the opposite end of the spectrum.</p>
         </div>
       </section>
 
