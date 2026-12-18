@@ -586,3 +586,6 @@ AptDeco, VarageSale, Swappa, TCGplayer, Fanatics Live, Palmstreet, CommentSold, 
 
 ### 2026-12-18 — Round 2 next 20 (424→444, 163/203)
 Complex Shop (replaces NTWRK), Payhip, Sellfy, Fourthwall, Ko-fi, Patreon, Spreadshop, TeePublic, Steam, Epic, itch.io, Roblox, Minecraft Marketplace, Fab, Unity Asset Store, CGTrader, TurboSquid, Superhive, PttAVM, Dolap. Sitemap 600.
+
+### 2026-12-18 — Round 2 next 20 (444→464, 183/203)
+Letgo Turkey, Divar, Sheypoor, Basalam, Yad2, B.TECH, Cartlow, eXtra, Avito.ma, Tayara, Ouedkniss, PigiaMe, Afrikrea, Livemaster, Flowwow, Kufar, 999.md, List.am, Tap.az, Extra.ge. Sitemap 620.

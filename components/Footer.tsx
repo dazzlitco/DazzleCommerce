@@ -1145,6 +1145,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/fourthwall-agency/">Fourthwall</Link>
                 <Link prefetch={false} href="/ko-fi-agency/">Ko-fi</Link>
                 <Link prefetch={false} href="/patreon-agency/">Patreon</Link>
+                <Link prefetch={false} href="/letgo-turkey-seller-management/">Letgo Turkey</Link>
+                <Link prefetch={false} href="/divar-seller-management/">Divar</Link>
+                <Link prefetch={false} href="/sheypoor-seller-management/">Sheypoor</Link>
+                <Link prefetch={false} href="/basalam-seller-management/">Basalam</Link>
+                <Link prefetch={false} href="/yad2-seller-management/">Yad2</Link>
+                <Link prefetch={false} href="/btech-seller-management/">B.TECH</Link>
+                <Link prefetch={false} href="/cartlow-seller-management/">Cartlow</Link>
+                <Link prefetch={false} href="/extra-saudi-seller-management/">eXtra</Link>
+                <Link prefetch={false} href="/avito-ma-seller-management/">Avito.ma</Link>
+                <Link prefetch={false} href="/tayara-seller-management/">Tayara</Link>
+                <Link prefetch={false} href="/ouedkniss-seller-management/">Ouedkniss</Link>
+                <Link prefetch={false} href="/pigiame-seller-management/">PigiaMe</Link>
+                <Link prefetch={false} href="/afrikrea-seller-management/">Afrikrea</Link>
+                <Link prefetch={false} href="/livemaster-seller-management/">Livemaster</Link>
+                <Link prefetch={false} href="/flowwow-seller-management/">Flowwow</Link>
+                <Link prefetch={false} href="/kufar-seller-management/">Kufar</Link>
+                <Link prefetch={false} href="/999-md-seller-management/">999.md</Link>
+                <Link prefetch={false} href="/list-am-seller-management/">List.am</Link>
+                <Link prefetch={false} href="/tap-az-seller-management/">Tap.az</Link>
+                <Link prefetch={false} href="/extra-ge-seller-management/">Extra.ge</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>
