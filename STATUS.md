@@ -589,3 +589,6 @@ Complex Shop (replaces NTWRK), Payhip, Sellfy, Fourthwall, Ko-fi, Patreon, Sprea
 
 ### 2026-12-18 — Round 2 next 20 (444→464, 183/203)
 Letgo Turkey, Divar, Sheypoor, Basalam, Yad2, B.TECH, Cartlow, eXtra, Avito.ma, Tayara, Ouedkniss, PigiaMe, Afrikrea, Livemaster, Flowwow, Kufar, 999.md, List.am, Tap.az, Extra.ge. Sitemap 620.
+
+### 2026-12-18 — Round 2 final 20 (464→484, 203/203 COMPLETE)
+Lalafo, Epicentr, Shafa.ua, Kasta, ExportersIndia, Fibre2Fashion, HKTDC, Taiwantrade, DirectIndustry, Sary, Fictiv, Hubs, OrangeShine (replaces closed LAShowroom), Jumpseller, ExpandCart, Wuilt, YouCan, Tray, Loja Integrada, Shopier. Sitemap 640. 484 platforms total.
