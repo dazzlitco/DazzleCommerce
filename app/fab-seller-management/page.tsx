@@ -819,7 +819,7 @@ export default function FabSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="fbx-closing">Selling beyond Fab too — <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link>, <Link href="/epic-games-store-seller-management/">Epic Games Store</Link>, <Link href="/cgtrader-seller-management/">CGTrader</Link> and <Link href="/turbosquid-seller-management/">TurboSquid</Link>? See <Link href="/platforms/">all 444 platforms we support</Link> (69 storefronts / 347 consumer / 28 B2B) for the wider picture.</p>
+          <p className="fbx-closing">Selling beyond Fab too — <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link>, <Link href="/epic-games-store-seller-management/">Epic Games Store</Link>, <Link href="/cgtrader-seller-management/">CGTrader</Link> and <Link href="/turbosquid-seller-management/">TurboSquid</Link>? See <Link href="/platforms/">all 464 platforms we support</Link> (69 storefronts / 367 consumer / 28 B2B) for the wider picture.</p>
         </div>
       </section>
 

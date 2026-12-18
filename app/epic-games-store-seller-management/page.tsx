@@ -819,7 +819,7 @@ export default function EpicGamesStoreSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="egs-closing">Publishing across PC storefronts? Compare our <Link href="/steam-seller-management/">Steam</Link>, <Link href="/itch-io-seller-management/">itch.io</Link> and <Link href="/fab-seller-management/">Fab</Link> services, or see <Link href="/platforms/">all 444 platforms we support</Link> — four hundred and forty-four in total.</p>
+          <p className="egs-closing">Publishing across PC storefronts? Compare our <Link href="/steam-seller-management/">Steam</Link>, <Link href="/itch-io-seller-management/">itch.io</Link> and <Link href="/fab-seller-management/">Fab</Link> services, or see <Link href="/platforms/">all 464 platforms we support</Link> — four hundred and sixty-four in total.</p>
         </div>
       </section>
 
