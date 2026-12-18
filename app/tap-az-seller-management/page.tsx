@@ -819,7 +819,7 @@ export default function TapAzSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="taz-closing">Weighing regional options? Compare <Link href="/trendyol-seller-management/">Trendyol</Link>, <Link href="/hepsiburada-seller-management/">Hepsiburada</Link>, <Link href="/olx-seller-management/">OLX</Link> and <Link href="/dubizzle-seller-management/">Dubizzle</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="taz-closing">Weighing regional options? Compare <Link href="/trendyol-seller-management/">Trendyol</Link>, <Link href="/hepsiburada-seller-management/">Hepsiburada</Link>, <Link href="/olx-seller-management/">OLX</Link> and <Link href="/dubizzle-seller-management/">Dubizzle</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

@@ -819,7 +819,7 @@ export default function TayaraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="tay-closing">Comparing classifieds? See <Link href="/leboncoin-seller-management/">Leboncoin</Link>, <Link href="/dubizzle-seller-management/">Dubizzle</Link>, <Link href="/olx-seller-management/">OLX</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="tay-closing">Comparing classifieds? See <Link href="/leboncoin-seller-management/">Leboncoin</Link>, <Link href="/dubizzle-seller-management/">Dubizzle</Link>, <Link href="/olx-seller-management/">OLX</Link> and <Link href="/facebook-marketplace-seller-management/">Facebook Marketplace</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
