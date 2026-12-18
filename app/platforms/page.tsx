@@ -9,7 +9,7 @@ import PlatformsHubFilter from "../../components/PlatformsHubFilter";
 export const metadata: Metadata = {
   title: "eCommerce Platforms & Marketplaces We Support",
   description:
-    "The 464 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+    "The 484 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   alternates: { canonical: "https://dazzlecommerce.com/platforms/" },
   openGraph: {
     type: "article",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 464 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 484 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
     modifiedTime: "2026-09-03T12:06:39-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eCommerce Platforms & Marketplaces We Support",
     description:
-      "The 464 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
+      "The 484 store platforms and marketplaces we manage: Shopify, WooCommerce, Amazon, Walmart, TikTok Shop, Mercado Libre, Temu, Allegro, Rakuten, Alibaba and more.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -43,7 +43,7 @@ const faqs: Faq[] = [
     a: "Usually both, for different reasons. Your own store is where you own the customer relationship, the data and the best margin, so it is the long-term asset. Marketplaces bring volume and put you in front of people already searching to buy, at the cost of margin and customer ownership. The mix depends on your category, your margin structure and how much demand actually exists for your brand name.",
   },
   {
-    q: "Do you work on all four hundred and sixty-four platforms for one client?",
+    q: "Do you work on all four hundred and eighty-four platforms for one client?",
     a: "No, and we would talk you out of it. Most of our clients run between one and four channels. The list above is the range we can support, not a recommendation to be everywhere. A channel audit normally ends with us suggesting you drop one as often as add one.",
   },
   {
@@ -78,10 +78,10 @@ const faqs: Faq[] = [
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-diagram-project", value: "464", label: "Platforms" },
-  { icon: "fa-solid fa-store", value: "69", label: "Store platforms" },
-  { icon: "fa-solid fa-globe", value: "367", label: "Marketplaces" },
-  { icon: "fa-solid fa-chart-column", value: "28", label: "B2B marketplaces" },
+  { icon: "fa-solid fa-diagram-project", value: "484", label: "Platforms" },
+  { icon: "fa-solid fa-store", value: "76", label: "Store platforms" },
+  { icon: "fa-solid fa-globe", value: "371", label: "Marketplaces" },
+  { icon: "fa-solid fa-chart-column", value: "37", label: "B2B marketplaces" },
 ];
 
 const trustBadges = [
@@ -580,6 +580,55 @@ const storePlatforms: PlatformCard[] = [
     href: "/patreon-agency/",
     body: "Patreon memberships — tier design, content calendars, churn and retention, free-to-paid conversion and creator growth.",
     explore: "Patreon agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Jumpseller",
+    href: "/jumpseller-agency/",
+    body: "Jumpseller for Latin American brands — Spanish-language stores, local payments and couriers, SEO, ads and CRO, with honest ceilings versus Shopify.",
+    explore: "Jumpseller agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "ExpandCart",
+    href: "/expandcart-agency/",
+    body: "ExpandCart for MENA brands — Arabic RTL stores, local gateways, cash on delivery, couriers, SEO and ads, with honest platform ceilings.",
+    explore: "ExpandCart agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Wuilt",
+    href: "/wuilt-agency/",
+    body: "Wuilt for Egyptian and Arabic sellers — no-code Arabic stores, cash on delivery, local shipping, social selling and ads.",
+    explore: "Wuilt agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "YouCan",
+    href: "/youcan-agency/",
+    body: "YouCan for Moroccan and MENA COD sellers — Arabic and French stores, cash-on-delivery funnels, confirmation, couriers and ads.",
+    explore: "YouCan agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Tray",
+    href: "/tray-agency/",
+    body: "Tray for Brazilian brands — Portuguese stores, Pix, boleto and instalments, nota fiscal integrations, frete, marketplaces and SEO.",
+    explore: "Tray agency services →",
+  },
+  {
+    icon: "fa-solid fa-store",
+    name: "Loja Integrada",
+    href: "/loja-integrada-agency/",
+    body: "Loja Integrada for Brazilian SMBs — Portuguese stores, Pix and instalments, nota fiscal integrations, frete, marketplaces and SEO.",
+    explore: "Loja Integrada agency services →",
+  },
+  {
+    icon: "fa-solid fa-bag-shopping",
+    name: "Shopier",
+    href: "/shopier-agency/",
+    body: "Shopier for Turkish social sellers — link-in-bio shops, card payments, cargo, KDV and invoicing honesty, and when to step up to a full store.",
+    explore: "Shopier agency services →",
   },
 ];
 
@@ -3155,6 +3204,34 @@ const regionalMarketplaces: PlatformCard[] = [
     body: "Extra.ge Georgia — Georgian listings, curated onboarding to verify, lari pricing and tax, Tbilisi delivery and returns.",
     explore: "Extra.ge services →",
   },
+  {
+    icon: "fa-solid fa-location-dot",
+    name: "Lalafo",
+    href: "/lalafo-seller-management/",
+    body: "Lalafo Kyrgyzstan and CIS classifieds — Russian and Kyrgyz listings in som, scam prevention, safe meetups and an honest C2C ceiling, with no escrow assumed.",
+    explore: "Lalafo services →",
+  },
+  {
+    icon: "fa-solid fa-screwdriver-wrench",
+    name: "Epicentr",
+    href: "/epicentr-seller-management/",
+    body: "Epicentr Ukraine DIY and home — Ukrainian listings in hryvnia, bulky-goods logistics and honest wartime safety, power and delivery limits.",
+    explore: "Epicentr services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Shafa.ua",
+    href: "/shafa-ua-seller-management/",
+    body: "Shafa.ua Ukrainian fashion resale — Ukrainian listings in hryvnia, sizing and condition discipline, parcel and COD routines, and honest wartime limits.",
+    explore: "Shafa.ua services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Kasta",
+    href: "/kasta-seller-management/",
+    body: "Kasta.ua Ukrainian fashion — Ukrainian listings in hryvnia, sizing and returns, parcel delivery and honest wartime operating limits.",
+    explore: "Kasta services →",
+  },
 ];
 
 const b2bMarketplaces: PlatformCard[] = [
@@ -3352,6 +3429,69 @@ const b2bMarketplaces: PlatformCard[] = [
     href: "/airgoods-b2b-agency/",
     body: "Airgoods wholesale for independent retailers in the US, strongest in food and beverage — brand storefront, case pricing, samples and reorder growth.",
     explore: "Airgoods B2B services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "ExportersIndia",
+    href: "/exportersindia-b2b-agency/",
+    body: "ExportersIndia for Indian manufacturers and exporters — verified supplier profiles, export product listings, buy-lead triage and enquiry management, as directory leads, not guaranteed orders.",
+    explore: "ExportersIndia B2B services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "Fibre2Fashion",
+    href: "/fibre2fashion-b2b-agency/",
+    body: "Fibre2Fashion textile and apparel B2B — supplier profiles, fabric and garment listings, sampling and trade-lead management, not guaranteed orders.",
+    explore: "Fibre2Fashion B2B services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "HKTDC Sourcing",
+    href: "/hktdc-b2b-agency/",
+    body: "HKTDC Sourcing Hong Kong — supplier profiles, product catalogues and enquiry management linked to Hong Kong trade fairs, as trade promotion, not guaranteed orders.",
+    explore: "HKTDC Sourcing B2B services →",
+  },
+  {
+    icon: "fa-solid fa-globe",
+    name: "Taiwantrade",
+    href: "/taiwantrade-b2b-agency/",
+    body: "Taiwantrade, the TAITRA portal — Taiwan supplier profiles, product catalogues and enquiry management, as trade promotion and leads, not guaranteed orders.",
+    explore: "Taiwantrade B2B services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "DirectIndustry",
+    href: "/directindustry-b2b-agency/",
+    body: "DirectIndustry industrial listings — product catalogues, technical data, datasheets and quote-request management for manufacturers, as lead generation, not guaranteed orders.",
+    explore: "DirectIndustry B2B services →",
+  },
+  {
+    icon: "fa-solid fa-warehouse",
+    name: "Sary",
+    href: "/sary-b2b-agency/",
+    body: "Sary Saudi B2B wholesale — FMCG catalogue, case pricing, delivery coverage and retailer operations, with local entity and eligibility first.",
+    explore: "Sary B2B services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "Fictiv",
+    href: "/fictiv-b2b-agency/",
+    body: "Fictiv manufacturing partners — capability profile, capacity, quality systems, quoting discipline and job delivery, with acceptance and orders never promised.",
+    explore: "Fictiv B2B services →",
+  },
+  {
+    icon: "fa-solid fa-industry",
+    name: "Hubs",
+    href: "/hubs-b2b-agency/",
+    body: "Hubs, the Protolabs Network — manufacturing partner readiness, capability, quality, quoting and delivery in a vetted network, with acceptance never promised.",
+    explore: "Hubs B2B services →",
+  },
+  {
+    icon: "fa-solid fa-shirt",
+    name: "OrangeShine",
+    href: "/orangeshine-b2b-agency/",
+    body: "OrangeShine Los Angeles wholesale fashion — catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel vendors.",
+    explore: "OrangeShine B2B services →",
   },
 ];
 
@@ -3559,8 +3699,8 @@ export default function PlatformsPage() {
               <Pill icon="fa-solid fa-screwdriver-wrench">Platforms &amp; Marketplaces</Pill>
               <h1>eCommerce Platforms and Marketplaces We Work With</h1>
               <p className="lead">
-                Four hundred and sixty-four platforms, each with a dedicated team and a page explaining exactly
-                how we work on it — sixty-nine store platforms, three hundred and sixty-seven consumer marketplaces and twenty-eight
+                Four hundred and eighty-four platforms, each with a dedicated team and a page explaining exactly
+                how we work on it — seventy-six store platforms, three hundred and seventy-one consumer marketplaces and thirty-seven
                 B2B wholesale marketplaces, managed under one strategy rather than as separate
                 silos.
               </p>
@@ -3619,7 +3759,7 @@ export default function PlatformsPage() {
             <h2>Store platforms</h2>
             <p className="lead">
               Your own store is the only channel where you own the customer relationship, the
-              data and the margin structure. These are the sixty-nine platforms we manage end to end —
+              data and the margin structure. These are the seventy-six platforms we manage end to end —
               store operations, marketing, SEO, paid media, CRO, retention and development. If
               the choice is still open, our comparison of{" "}
               <Link href="/guides/comparisons/best-ecommerce-platform-for-seo/">
@@ -3698,7 +3838,7 @@ export default function PlatformsPage() {
             </Pill>
             <h2>B2B &amp; wholesale marketplaces</h2>
             <p className="lead">
-              B2B changes the funnel entirely. Twenty-eight platforms — directories, lead marketplaces
+              B2B changes the funnel entirely. Thirty-seven platforms — directories, lead marketplaces
               and transactional wholesale — where the path runs search, inquiry or order,
               quotation, negotiation and eventually a wholesale relationship. It needs a
               different playbook, and we run it as one.
