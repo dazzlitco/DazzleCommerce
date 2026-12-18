@@ -819,7 +819,7 @@ export default function TurboSquidSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="tbs-closing">Selling beyond TurboSquid too — <Link href="/cgtrader-seller-management/">CGTrader</Link>, <Link href="/fab-seller-management/">Fab</Link>, <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link> and <Link href="/superhive-seller-management/">Superhive</Link>? See <Link href="/platforms/">all 444 platforms we support</Link> (69 storefronts / 347 consumer / 28 B2B) for the wider picture.</p>
+          <p className="tbs-closing">Selling beyond TurboSquid too — <Link href="/cgtrader-seller-management/">CGTrader</Link>, <Link href="/fab-seller-management/">Fab</Link>, <Link href="/unity-asset-store-seller-management/">Unity Asset Store</Link> and <Link href="/superhive-seller-management/">Superhive</Link>? See <Link href="/platforms/">all 464 platforms we support</Link> (69 storefronts / 367 consumer / 28 B2B) for the wider picture.</p>
         </div>
       </section>
 
