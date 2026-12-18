@@ -819,7 +819,7 @@ export default function ExtraSaudiSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="exs-closing">Planning the wider Saudi and Gulf mix? Compare <Link href="/noon-seller-management/">noon</Link>, <Link href="/sharaf-dg-seller-management/">Sharaf DG</Link>, <Link href="/haraj-seller-management/">Haraj</Link> and <Link href="/amazon-agency/">Amazon</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="exs-closing">Planning the wider Saudi and Gulf mix? Compare <Link href="/noon-seller-management/">noon</Link>, <Link href="/sharaf-dg-seller-management/">Sharaf DG</Link>, <Link href="/haraj-seller-management/">Haraj</Link> and <Link href="/amazon-agency/">Amazon</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 

@@ -819,7 +819,7 @@ export default function FlowwowSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="flw-closing">Selling gifts and flowers elsewhere too? Compare <Link href="/ciceksepeti-seller-management/">ÇiçekSepeti</Link>, <Link href="/etsy-shop-management/">Etsy</Link>, <Link href="/kaspi-seller-management/">Kaspi</Link> and <Link href="/ozon-seller-management/">Ozon</Link>, or see <Link href="/platforms/">all 464 platforms we support</Link>.</p>
+          <p className="flw-closing">Selling gifts and flowers elsewhere too? Compare <Link href="/ciceksepeti-seller-management/">ÇiçekSepeti</Link>, <Link href="/etsy-shop-management/">Etsy</Link>, <Link href="/kaspi-seller-management/">Kaspi</Link> and <Link href="/ozon-seller-management/">Ozon</Link>, or see <Link href="/platforms/">all 484 platforms we support</Link>.</p>
         </div>
       </section>
 
