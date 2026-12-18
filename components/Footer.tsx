@@ -1005,6 +1005,26 @@ export default function Footer() {
                 <Link prefetch={false} href="/shopline-agency/">SHOPLINE</Link>
                 <Link prefetch={false} href="/ondc-seller-management/">ONDC</Link>
                 <Link prefetch={false} href="/jiomart-seller-management/">JioMart</Link>
+                <Link prefetch={false} href="/woolworths-marketplus-seller-management/">Woolworths MarketPlus</Link>
+                <Link prefetch={false} href="/bunnings-seller-management/">Bunnings</Link>
+                <Link prefetch={false} href="/netshoes-seller-management/">Netshoes</Link>
+                <Link prefetch={false} href="/madeiramadeira-seller-management/">MadeiraMadeira</Link>
+                <Link prefetch={false} href="/ciceksepeti-seller-management/">ÇiçekSepeti</Link>
+                <Link prefetch={false} href="/pazarama-seller-management/">Pazarama</Link>
+                <Link prefetch={false} href="/opensooq-seller-management/">OpenSooq</Link>
+                <Link prefetch={false} href="/dangdang-seller-management/">Dangdang</Link>
+                <Link prefetch={false} href="/zhuanzhuan-seller-management/">Zhuanzhuan</Link>
+                <Link prefetch={false} href="/rakuma-seller-management/">Rakuten Rakuma</Link>
+                <Link prefetch={false} href="/yahoo-fleamarket-japan-seller-management/">Yahoo! Fleamarket Japan</Link>
+                <Link prefetch={false} href="/yahoo-auctions-japan-seller-management/">Yahoo! Auctions Japan</Link>
+                <Link prefetch={false} href="/minne-seller-management/">minne</Link>
+                <Link prefetch={false} href="/creema-seller-management/">Creema</Link>
+                <Link prefetch={false} href="/buyma-seller-management/">BUYMA</Link>
+                <Link prefetch={false} href="/snkrdunk-seller-management/">SNKRDUNK</Link>
+                <Link prefetch={false} href="/youzan-agency/">Youzan</Link>
+                <Link prefetch={false} href="/weimob-agency/">Weimob</Link>
+                <Link prefetch={false} href="/shoplazza-agency/">SHOPLAZZA</Link>
+                <Link prefetch={false} href="/base-japan-agency/">BASE Japan</Link>
               </li>
               <li>
                 <Link prefetch={false} href="/platforms/">All Platforms</Link>

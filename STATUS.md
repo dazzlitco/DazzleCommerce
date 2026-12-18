@@ -565,3 +565,6 @@ Google Merchant Center, Tiendanube/Nuvemshop, Tesco Marketplace. Sitemap 440. 20
 
 ### 2026-12-17 — Round 2 next 20 (284→304, 23/203)
 Nordstrom, Ulta, Kohl's, Michaels, Groupon, Wish, Back Market, Heureka, Kleinanzeigen, Marktplaats, Chrono24, Douglas, Qoo10, Dewu/POIZON, Auction.co.kr, Ably, Cafe24, SHOPLINE, ONDC, JioMart. Sitemap 460.
+
+### 2026-12-17 — Round 2 next 20 (304→324, 43/203)
+Woolworths MarketPlus, Bunnings, Netshoes, MadeiraMadeira, CicekSepeti, Pazarama, OpenSooq, Dangdang, Zhuanzhuan, Youzan, Weimob, SHOPLAZZA, Rakuma, Yahoo Fleamarket/Auctions JP, minne, Creema, BUYMA, SNKRDUNK, BASE. Sitemap 480.
