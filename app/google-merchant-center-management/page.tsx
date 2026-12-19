@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Google Merchant Center Management Agency | Google Shopping Growth",
-  description: "Google Merchant Center management: product feed optimisation, free listings, Shopping and Performance Max ads, disapproval and suspension recovery, GTIN, shipping and tax data quality.",
+  description: "Google Merchant Center management: product feed optimisation, free listings, Shopping and Performance Max ads, disapproval and suspension recovery, GTIN.",
   alternates: { canonical: "https://dazzlecommerce.com/google-merchant-center-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/google-merchant-center-management/",
     siteName: "Dazzle Commerce",
     title: "Google Merchant Center Management Agency | Google Shopping Growth",
-    description: "Google Merchant Center management: product feed optimisation, free listings, Shopping and Performance Max ads, disapproval and suspension recovery, GTIN, shipping and tax data quality.",
+    description: "Google Merchant Center management: product feed optimisation, free listings, Shopping and Performance Max ads, disapproval and suspension recovery, GTIN.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Google Merchant Center Management Agency | Google Shopping Growth",
-    description: "Google Merchant Center management: product feed optimisation, free listings, Shopping and Performance Max ads, disapproval and suspension recovery, GTIN, shipping and tax data quality.",
+    description: "Google Merchant Center management: product feed optimisation, free listings, Shopping and Performance Max ads, disapproval and suspension recovery, GTIN.",
   },
   other: {
     "twitter:label1": "Time to read",

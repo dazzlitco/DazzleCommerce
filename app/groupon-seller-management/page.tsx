@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Groupon Seller Management Agency | Deals, Goods & Offer Growth",
-  description: "Groupon seller management for brands and merchants: deal and Goods offer construction, honest discount economics, catalogue content, fulfilment, vouchers, returns and peak promotions.",
+  description: "Groupon seller management for brands and merchants: deal and Goods offer construction, honest discount economics, catalogue content, fulfilment, vouchers.",
   alternates: { canonical: "https://dazzlecommerce.com/groupon-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/groupon-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Groupon Seller Management Agency | Deals, Goods & Offer Growth",
-    description: "Groupon seller management for brands and merchants: deal and Goods offer construction, honest discount economics, catalogue content, fulfilment, vouchers, returns and peak promotions.",
+    description: "Groupon seller management for brands and merchants: deal and Goods offer construction, honest discount economics, catalogue content, fulfilment, vouchers.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Groupon Seller Management Agency | Deals, Goods & Offer Growth",
-    description: "Groupon seller management for brands and merchants: deal and Goods offer construction, honest discount economics, catalogue content, fulfilment, vouchers, returns and peak promotions.",
+    description: "Groupon seller management for brands and merchants: deal and Goods offer construction, honest discount economics, catalogue content, fulfilment, vouchers.",
   },
   other: {
     "twitter:label1": "Time to read",

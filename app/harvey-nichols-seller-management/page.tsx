@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Harvey Nichols Brand & Concession Management Agency | Luxury UK",
-  description: "Harvey Nichols brand management for approved luxury labels: concession readiness, catalogue and imagery standards, seasonal trading and full-price sell-through. No open marketplace, no listing promises.",
+  description: "Harvey Nichols brand management for approved luxury labels: concession readiness, catalogue and imagery standards, seasonal trading and full-price.",
   alternates: { canonical: "https://dazzlecommerce.com/harvey-nichols-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/harvey-nichols-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Harvey Nichols Brand & Concession Management Agency | Luxury UK",
-    description: "Harvey Nichols brand management for approved luxury labels: concession readiness, catalogue and imagery standards, seasonal trading and full-price sell-through. No open marketplace, no listing promises.",
+    description: "Harvey Nichols brand management for approved luxury labels: concession readiness, catalogue and imagery standards, seasonal trading and full-price.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Harvey Nichols Brand & Concession Management Agency | Luxury UK",
-    description: "Harvey Nichols brand management for approved luxury labels: concession readiness, catalogue and imagery standards, seasonal trading and full-price sell-through. No open marketplace, no listing promises.",
+    description: "Harvey Nichols brand management for approved luxury labels: concession readiness, catalogue and imagery standards, seasonal trading and full-price.",
   },
   other: {
     "twitter:label1": "Time to read",

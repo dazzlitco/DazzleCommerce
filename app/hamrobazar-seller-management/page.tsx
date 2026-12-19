@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Hamrobazar Seller Management Agency | Nepal Classifieds Growth",
-  description: "Hamrobazar seller management in Nepal: classified ad strategy, listing content and photos, featured promotions, buyer inquiry handling and trust building for shops, dealers and service businesses.",
+  description: "Hamrobazar seller management in Nepal: classified ad strategy, listing content and photos, featured promotions, buyer inquiry handling and trust building.",
   alternates: { canonical: "https://dazzlecommerce.com/hamrobazar-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/hamrobazar-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Hamrobazar Seller Management Agency | Nepal Classifieds Growth",
-    description: "Hamrobazar seller management in Nepal: classified ad strategy, listing content and photos, featured promotions, buyer inquiry handling and trust building for shops, dealers and service businesses.",
+    description: "Hamrobazar seller management in Nepal: classified ad strategy, listing content and photos, featured promotions, buyer inquiry handling and trust building.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Hamrobazar Seller Management Agency | Nepal Classifieds Growth",
-    description: "Hamrobazar seller management in Nepal: classified ad strategy, listing content and photos, featured promotions, buyer inquiry handling and trust building for shops, dealers and service businesses.",
+    description: "Hamrobazar seller management in Nepal: classified ad strategy, listing content and photos, featured promotions, buyer inquiry handling and trust building.",
   },
   other: {
     "twitter:label1": "Time to read",

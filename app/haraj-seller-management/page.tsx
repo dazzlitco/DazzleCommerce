@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Haraj Seller Management Agency | Saudi Classifieds Growth",
-  description: "Haraj seller management for Saudi businesses: Arabic-first listings, cars and goods classifieds, local inspection trust, promoted visibility and safe handover across the Kingdom.",
+  description: "Haraj seller management for Saudi businesses: Arabic-first listings, cars and goods classifieds, local inspection trust, promoted visibility and safe handover.",
   alternates: { canonical: "https://dazzlecommerce.com/haraj-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/haraj-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Haraj Seller Management Agency | Saudi Classifieds Growth",
-    description: "Haraj seller management for Saudi businesses: Arabic-first listings, cars and goods classifieds, local inspection trust, promoted visibility and safe handover across the Kingdom.",
+    description: "Haraj seller management for Saudi businesses: Arabic-first listings, cars and goods classifieds, local inspection trust, promoted visibility and safe handover.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Haraj Seller Management Agency | Saudi Classifieds Growth",
-    description: "Haraj seller management for Saudi businesses: Arabic-first listings, cars and goods classifieds, local inspection trust, promoted visibility and safe handover across the Kingdom.",
+    description: "Haraj seller management for Saudi businesses: Arabic-first listings, cars and goods classifieds, local inspection trust, promoted visibility and safe handover.",
   },
   other: {
     "twitter:label1": "Time to read",

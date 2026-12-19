@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "GOAT Seller Management Agency | Sneaker Resale Growth",
-  description: "GOAT seller management for sneaker, streetwear and luxury resale: authentication-ready listings, pricing against the resale market, consignment and seller operations, and payout management.",
+  description: "GOAT seller management for sneaker, streetwear and luxury resale: authentication-ready listings, pricing against the resale market, consignment and seller.",
   alternates: { canonical: "https://dazzlecommerce.com/goat-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/goat-seller-management/",
     siteName: "Dazzle Commerce",
     title: "GOAT Seller Management Agency | Sneaker Resale Growth",
-    description: "GOAT seller management for sneaker, streetwear and luxury resale: authentication-ready listings, pricing against the resale market, consignment and seller operations, and payout management.",
+    description: "GOAT seller management for sneaker, streetwear and luxury resale: authentication-ready listings, pricing against the resale market, consignment and seller.",
   },
   twitter: {
     card: "summary_large_image",
     title: "GOAT Seller Management Agency | Sneaker Resale Growth",
-    description: "GOAT seller management for sneaker, streetwear and luxury resale: authentication-ready listings, pricing against the resale market, consignment and seller operations, and payout management.",
+    description: "GOAT seller management for sneaker, streetwear and luxury resale: authentication-ready listings, pricing against the resale market, consignment and seller.",
   },
   other: {
     "twitter:label1": "Time to read",

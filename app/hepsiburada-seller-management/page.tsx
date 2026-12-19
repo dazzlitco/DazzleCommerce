@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Hepsiburada Seller Management Agency | Türkiye",
-  description: "Hepsiburada seller management in Türkiye: marketplace account operations, Turkish listings, HepsiJet delivery, Hepsiburada advertising, campaign planning, pricing discipline and growth.",
+  description: "Hepsiburada seller management in Türkiye: marketplace account operations, Turkish listings, HepsiJet delivery, Hepsiburada advertising, campaign planning.",
   alternates: { canonical: "https://dazzlecommerce.com/hepsiburada-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/hepsiburada-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Hepsiburada Seller Management Agency | Türkiye",
-    description: "Hepsiburada seller management in Türkiye: marketplace account operations, Turkish listings, HepsiJet delivery, Hepsiburada advertising, campaign planning, pricing discipline and growth.",
+    description: "Hepsiburada seller management in Türkiye: marketplace account operations, Turkish listings, HepsiJet delivery, Hepsiburada advertising, campaign planning.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Hepsiburada Seller Management Agency | Türkiye",
-    description: "Hepsiburada seller management in Türkiye: marketplace account operations, Turkish listings, HepsiJet delivery, Hepsiburada advertising, campaign planning, pricing discipline and growth.",
+    description: "Hepsiburada seller management in Türkiye: marketplace account operations, Turkish listings, HepsiJet delivery, Hepsiburada advertising, campaign planning.",
   },
   other: {
     "twitter:label1": "Time to read",

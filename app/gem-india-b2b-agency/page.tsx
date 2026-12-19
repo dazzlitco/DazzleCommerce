@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "GeM Agency India | Government e-Marketplace Seller Services",
-  description: "GeM agency services in India: Government e-Marketplace seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order operations — no tender guarantees.",
+  description: "GeM agency services in India: Government e-Marketplace seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order.",
   alternates: { canonical: "https://dazzlecommerce.com/gem-india-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/gem-india-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "GeM Agency India | Government e-Marketplace Seller Services", description: "GeM agency services in India: Government e-Marketplace seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order operations — no tender guarantees.",
+    title: "GeM Agency India | Government e-Marketplace Seller Services", description: "GeM agency services in India: Government e-Marketplace seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order.",
   },
   twitter: {
-    card: "summary_large_image", title: "GeM Agency India | Government e-Marketplace Seller Services", description: "GeM agency services in India: Government e-Marketplace seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order operations — no tender guarantees.",
+    card: "summary_large_image", title: "GeM Agency India | Government e-Marketplace Seller Services", description: "GeM agency services in India: Government e-Marketplace seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

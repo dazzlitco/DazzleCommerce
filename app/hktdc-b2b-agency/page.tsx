@@ -6,69 +6,69 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "HKTDC Sourcing Agency | Hong Kong Supplier Listings & Buyer Enquiries",
-  description: "HKTDC Sourcing agency services: supplier profiles, product catalogues and enquiry management linked to Hong Kong trade fairs — trade promotion and leads, not guaranteed orders.",
+  title: "HKTDC Sourcing Agency | Hong Kong Suppliers & Trade Fairs",
+  description: "List on HKTDC Sourcing with verified Hong Kong supplier profiles, fair-ready catalogues and buyer enquiry follow-up. Lead generation, not checkout.",
   alternates: { canonical: "https://dazzlecommerce.com/hktdc-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/hktdc-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "HKTDC Sourcing Agency | Hong Kong Supplier Listings & Buyer Enquiries", description: "HKTDC Sourcing agency services: supplier profiles, product catalogues and enquiry management linked to Hong Kong trade fairs — trade promotion and leads, not guaranteed orders.",
+    title: "HKTDC Sourcing Agency | Hong Kong Suppliers & Trade Fairs", description: "List on HKTDC Sourcing with verified Hong Kong supplier profiles, fair-ready catalogues and buyer enquiry follow-up. Lead generation, not checkout.",
   },
   twitter: {
-    card: "summary_large_image", title: "HKTDC Sourcing Agency | Hong Kong Supplier Listings & Buyer Enquiries", description: "HKTDC Sourcing agency services: supplier profiles, product catalogues and enquiry management linked to Hong Kong trade fairs — trade promotion and leads, not guaranteed orders.",
+    card: "summary_large_image", title: "HKTDC Sourcing Agency | Hong Kong Suppliers & Trade Fairs", description: "List on HKTDC Sourcing with verified Hong Kong supplier profiles, fair-ready catalogues and buyer enquiry follow-up. Lead generation, not checkout.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 
-const faqs: Faq[] = [{"q": "What is HKTDC Sourcing, exactly?", "a": "It is the online sourcing platform run by the Hong Kong Trade Development Council, the statutory body that promotes Hong Kong's trade and organises major Hong Kong trade fairs. Suppliers publish company profiles and product listings, and international buyers search, shortlist and send enquiries — often around the fairs themselves. Contracts, payment, inspection and shipping are arranged directly between supplier and buyer."}, {"q": "Who is eligible to list?", "a": "Eligibility, verification and package terms are set by HKTDC and change over time; the platform exists to promote Hong Kong trade, so Hong Kong suppliers and exhibitors are its core. We check your company against the current rules first and tell you plainly if you do not qualify, rather than selling catalogue work you cannot publish."}, {"q": "Is it a transactional marketplace?", "a": "No. Think trade promotion plus lead generation with a credible institutional name behind it. That credibility helps a buyer shortlist you, but there is no platform checkout holding the buyer's money, and an enquiry still has to survive samples, compliance and price negotiation."}, {"q": "Can you guarantee orders or fair buyers?", "a": "No. Buyers choose on product, certification for their market, MOQ, lead time, price and trust. We make the catalogue searchable and complete, align it with the fairs you exhibit at, and follow up enquiries while buyers are still deciding. Anyone guaranteeing HKTDC orders is misusing the name."}, {"q": "What does it cost in general?", "a": "Costs generally sit in sourcing packages, advertising or related HKTDC services, and for many suppliers in trade-fair participation itself, all under current published or quoted terms. We model the online package and the fair spend together, because judging either alone hides where buyers actually came from."}, {"q": "How good are the enquiries?", "a": "Better anchored than an anonymous directory, still mixed: serious importers and retailers alongside price-fishing and occasional spam. We qualify on company, market, quantity and certification needs before samples ship, and we report qualified buyers, not profile views."}, {"q": "We exhibit at Hong Kong fairs — what changes online?", "a": "The listing should do the work before and after the booth: buyers plan fair visits from online catalogues and check suppliers again once home. Models, specifications and new products need to be current before the fair, and fair leads and online enquiries belong in one followed-up pipeline."}, {"q": "Who owns the account and the leads?", "a": "Your company does, under HKTDC's terms. The profile, catalogue and buyer correspondence stay in your legal name; we work under granted access and document the setup so your team can run it without us."}];
+const faqs: Faq[] = [{"q": "How do I sell on HKTDC Sourcing — where do I start?", "a": "Start with eligibility and a supplier account under the Hong Kong Trade Development Council's current rules, then build the company profile, publish products by model, and work the enquiries that follow. There is no basket to check out of: a buyer finds you in sourcing search or around a Hong Kong fair, messages you, and samples, contract, payment and freight are settled directly between your two companies."}, {"q": "How do I list on HKTDC Sourcing if we already exhibit?", "a": "Your exhibitor presence and your online catalogue should be one story, not two. We align booth lines, new launches and model numbers with what is published online before buyers plan their Hong Kong itinerary, then keep both current after the show so a buyer who collected your card can verify the exact item at home."}, {"q": "Who is eligible — is it only for Hong Kong companies?", "a": "HKTDC exists to promote Hong Kong trade, so Hong Kong-registered suppliers and its exhibitors are the core, including Hong Kong firms whose production sits across the border in mainland China. Package, verification and category rules change, so we confirm your business registration and standing against the live criteria before quoting any catalogue work — and say so plainly if you do not qualify."}, {"q": "What are the HKTDC Sourcing fees and membership costs in general?", "a": "Expect some combination of a sourcing or advertising package, optional promotional placements, and — for exhibitors — booth, travel and sample costs that usually dwarf the online fee. Exact prices are published or quoted by HKTDC and vary by package and fair. We budget the online and fair spend together and judge renewal on qualified buyers met, not impressions."}, {"q": "Does a listing mean HKTDC endorses or guarantees us?", "a": "No. Verification and a statutory trade body's platform lend credibility, but HKTDC is not a party to your contract and does not hold the buyer's money. Buyers still audit factories, test samples and check certificates for their own market. We never present a listing as an endorsement, and you should be wary of anyone who does."}, {"q": "Which products suit this channel best?", "a": "The fair calendar tells you: electronics, toys and games, gifts and premium, houseware, jewellery, watches, lighting, fashion and licensed goods are natural territory, especially ODM consumer lines where design, packaging and seasonal timing matter. A commodity sold purely on the lowest ex-works price will usually find a harder fight elsewhere."}, {"q": "How should we handle enquiries during fair week?", "a": "Fast, and in one queue. Buyers compare suppliers in hotel rooms between appointments; an answer that arrives after they fly home competes with shortlists already made. We triage online messages alongside booth leads, book meetings where useful, and log sample and quotation promises while the conversation is fresh."}, {"q": "Can you promise orders from Hong Kong buyers?", "a": "No — and that honesty is deliberate. Orders turn on design, compliance in the destination market, MOQ, tooling, lead time and price. What we control is being findable, complete and quick to respond, with reporting that shows enquiries, qualified buyers, samples and quotations separately."}];
 
-const heroStats = [{"icon": "fa-solid fa-location-dot", "value": "Hong Kong", "label": "Trade promotion by HKTDC"}, {"icon": "fa-solid fa-people-group", "value": "Trade fairs", "label": "Listings beside the fair calendar"}, {"icon": "fa-solid fa-envelope-open-text", "value": "Enquiries", "label": "Sourcing leads, not checkout"}, {"icon": "fa-solid fa-id-card", "value": "Eligibility", "label": "Under current HKTDC rules"}];
+const heroStats = [{"icon": "fa-solid fa-location-dot", "value": "Hong Kong", "label": "HKTDC trade-promotion platform"}, {"icon": "fa-solid fa-people-group", "value": "HKCEC fairs", "label": "Electronics to gifts and jewellery"}, {"icon": "fa-solid fa-envelope-open-text", "value": "Enquiries", "label": "Buyer messages, never a checkout"}, {"icon": "fa-solid fa-id-card", "value": "HK suppliers", "label": "Eligibility checked before build"}];
 
-const heroChecks = ["Honest model first: HKTDC Sourcing is trade promotion and enquiry generation — negotiation, payment and shipment happen between you and the buyer", "Eligibility and verification checked against current HKTDC rules before any catalogue work is sold to you", "Listings, fair presence and buyer follow-up run as one system, so a fair conversation and an online enquiry land in the same pipeline"];
+const heroChecks = ["Built for Hong Kong suppliers and exhibitors — including HK firms manufacturing in the Greater Bay Area — not sold to anyone with a credit card", "Catalogue timed to the fair diary, so buyers find your new lines before they board a flight to Hong Kong", "Plain about the model: HKTDC introduces buyers; samples, terms, payment and shipment remain yours to win"];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
-const problems: ProblemCard[] = [{"icon": "fa-solid fa-door-closed", "title": "Fair stand, dead listing", "body": "A booth staffed for four days and an online catalogue untouched for a year."}, {"icon": "fa-solid fa-file-circle-exclamation", "title": "Eligibility assumed", "body": "Catalogue work planned before anyone checks current HKTDC supplier rules."}, {"icon": "fa-solid fa-certificate", "title": "Only hero products listed", "body": "Five showcase items where buyers search by model and specification."}, {"icon": "fa-solid fa-gavel", "title": "Certificates for the wrong market", "body": "Test reports shown without regard to the buyer's destination rules."}, {"icon": "fa-solid fa-dollar-sign", "title": "MOQs hidden", "body": "Retailers and importers left to guess whether a trial order is possible."}, {"icon": "fa-solid fa-clock", "title": "OEM and ODM vague", "body": "Customisation claimed with no tooling, minimum or timeline behind it."}, {"icon": "fa-solid fa-file-invoice", "title": "Enquiries answered after the fair", "body": "Online leads opened once buyers have flown home and shortlisted."}, {"icon": "fa-solid fa-truck-fast", "title": "Price-only requests", "body": "Every enquiry quoted at full effort, qualified or not."}, {"icon": "fa-solid fa-shield-halved", "title": "Duplicate models", "body": "The same product listed under three names with three specifications."}, {"icon": "fa-solid fa-box-open", "title": "Shipping terms vague", "body": "No trade-term basis, port or lead time attached to the offer."}, {"icon": "fa-solid fa-chart-pie", "title": "No fair follow-up system", "body": "Business cards in a drawer, online enquiries in another inbox."}, {"icon": "fa-solid fa-handshake", "title": "Package renewed blind", "body": "Renewal judged on profile views rather than qualified buyers."}];
+const problems: ProblemCard[] = [{"icon": "fa-solid fa-door-closed", "title": "New booth, last year's catalogue", "body": "Buyers research online first and find discontinued models."}, {"icon": "fa-solid fa-file-circle-exclamation", "title": "Hong Kong eligibility assumed", "body": "Work scoped before anyone reads the current supplier rules."}, {"icon": "fa-solid fa-certificate", "title": "Showcase-only listings", "body": "A handful of hero items where buyers search by model and feature."}, {"icon": "fa-solid fa-gavel", "title": "Certificates for the wrong destination", "body": "A test report displayed with no thought for EU, US or Gulf rules."}, {"icon": "fa-solid fa-dollar-sign", "title": "Retail MOQs left to guesswork", "body": "Chain buyers cannot tell if a trial quantity is even possible."}, {"icon": "fa-solid fa-clock", "title": "ODM claims without tooling detail", "body": "Customisation promised, mould cost and timeline nowhere."}, {"icon": "fa-solid fa-file-invoice", "title": "Inbox opened after the fair", "body": "Messages answered once buyers are home and committed elsewhere."}, {"icon": "fa-solid fa-truck-fast", "title": "Every message quoted in full", "body": "Price-fishers consuming the week your real buyers needed."}, {"icon": "fa-solid fa-shield-halved", "title": "One product, three identities", "body": "Duplicate listings with conflicting dimensions and materials."}, {"icon": "fa-solid fa-box-open", "title": "FOB where, exactly?", "body": "No port, trade term or production window attached to the price."}, {"icon": "fa-solid fa-chart-pie", "title": "Cards in a drawer", "body": "Booth contacts and online enquiries never sharing a pipeline."}, {"icon": "fa-solid fa-handshake", "title": "Renewed on page views", "body": "A package judged by traffic instead of buyers worth meeting."}];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
-const services: ServiceCard[] = [{"num": "01", "icon": "fa-solid fa-gears", "title": "HKTDC Sourcing Account Management", "href": "/ecommerce-management/", "body": "Setup, eligibility and verification checks, package configuration, and the weekly supplier profile and sourcing catalogue and enquiry rhythm."}, {"num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Sourcing Catalogue And Listings", "body": "Your export product range structured by model, specification, certification and MOQ, with MOQs, OEM or ODM terms, lead times and payment terms stated up front rather than extracted by email."}, {"num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Buyer & Category Research", "href": "/ecommerce-seo/", "body": "Which international importers, retailers and distributors actually search this range, in which countries, at what specification and price."}, {"num": "04", "icon": "fa-solid fa-handshake", "title": "Enquiry Triage & Fair Follow-Up", "body": "Enquiries qualified against price-only enquiries, unverified buyers and fair leads that go cold, answered fast when real, and followed to sample, quote or a polite no."}, {"num": "05", "icon": "fa-solid fa-calculator", "title": "Pricing & Terms", "body": "Margin, an HKTDC Sourcing package, fair participation or related service under current terms, freight, credit and working capital modelled together before a price is published."}, {"num": "06", "icon": "fa-solid fa-camera", "title": "Product Content & Imagery", "href": "/ecommerce-creative-content/", "body": "Imagery, datasheets and documents a buyer can shortlist a supplier from."}, {"num": "07", "icon": "fa-solid fa-truck-fast", "title": "Order Operations", "body": "Production, quality control, export packing and shipment against confirmed orders, with changes and problems owned end to end."}, {"num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & B2B Expansion", "href": "/ecommerce-marketing/", "body": "Qualified leads, quotes, orders and contribution by market, plus adjacent B2B routes."}];
+const services: ServiceCard[] = [{"num": "01", "icon": "fa-solid fa-gears", "title": "HKTDC Sourcing Account Management", "href": "/ecommerce-management/", "body": "Eligibility, verification documents, package settings and a weekly rhythm for profile, listings and messages — heavier in the run-up to your fairs."}, {"num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Fair-Ready Product Catalogue", "body": "Models, materials, dimensions, packaging, MOQs and ODM terms published in searchable text, with launches live before the show opens."}, {"num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Buyer And Category Research", "href": "/ecommerce-seo/", "body": "Which importers, chains and premium buyers actually attend Hong Kong for your category, and what they compare you against."}, {"num": "04", "icon": "fa-solid fa-handshake", "title": "Enquiry Triage & Fair Follow-Up", "body": "Online messages and booth leads screened together, meetings booked, samples chased and polite noes sent early."}, {"num": "05", "icon": "fa-solid fa-calculator", "title": "Pricing, Tooling & Terms", "body": "Mould amortisation, packaging, freight from Hong Kong or Shenzhen, payment terms and package cost in one margin model."}, {"num": "06", "icon": "fa-solid fa-camera", "title": "Product Photography & Sell Sheets", "href": "/ecommerce-creative-content/", "body": "Lifestyle and detail imagery, gift-box and retail-pack shots, and line sheets a buyer can forward internally."}, {"num": "07", "icon": "fa-solid fa-truck-fast", "title": "Sample To Shipment Operations", "body": "Sample approval, production checks, export packing and dispatch tracked against the buyer's in-store date."}, {"num": "08", "icon": "fa-solid fa-chart-column", "title": "Reporting & Adjacent Channels", "href": "/ecommerce-marketing/", "body": "Qualified buyers by fair and by month, then sensible additions such as Global Sources or direct outreach."}];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
-const catalogCards: OpsCard[] = [{"icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Category and buyer demand among international importers, retailers and distributors", "Competitor ranges, specifications and price positions reviewed", "Requirements by model, specification, certification and MOQ checked before upload"]}, {"icon": "fa-solid fa-align-left", "title": "Catalog Content", "items": ["Titles, specifications and model, specification, certification and MOQ complete per item", "MOQs, OEM or ODM terms, lead times and payment terms stated, not implied", "Certifications and product data buyers can verify, in scope and current", "Copy written for a buying decision, not consumers"]}, {"icon": "fa-solid fa-sitemap", "title": "Catalog Structure", "items": ["Your export product range in the categories buyers actually search", "Variants by real buying unit, not marketing names", "Eligibility, verification and package limits respected", "New lines added and discontinued items removed on a calendar"]}, {"icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Rejected, hidden or incomplete items fixed at data level", "Margin and landed cost reviewed against the market", "Slow lines pruned, proven ones deepened", "Availability, documents and dates maintained, not remembered"]}];
+const catalogCards: OpsCard[] = [{"icon": "fa-solid fa-magnifying-glass", "title": "Fair-Led Research", "items": ["Your category mapped against the Hong Kong fair that draws its buyers", "Exhibitor neighbours compared on design, MOQ and price architecture", "Seasonal deadlines worked backwards from in-store dates"]}, {"icon": "fa-solid fa-align-left", "title": "Listing Content", "items": ["Model number, materials, dimensions and functions in plain text", "Retail packaging, carton quantities and barcode readiness stated", "Certificates matched to the markets they actually cover", "ODM and private-label options with real minimums"]}, {"icon": "fa-solid fa-sitemap", "title": "Catalogue Structure", "items": ["Ranges grouped the way a chain buyer builds a shelf", "Colour and size variants kept under one honest model", "New launches flagged; retired lines taken down promptly", "Package listing limits spent on lines that can ship"]}, {"icon": "fa-solid fa-wand-magic-sparkles", "title": "Ongoing Optimisation", "items": ["Incomplete or rejected listings repaired at source", "Enquiry patterns reviewed after every fair", "Weak lines swapped for proven sellers", "Prices revisited when freight or currency moves"]}];
 
-const operationsLists: string[][] = [["Account management — supplier profile and sourcing catalogue, terms and package settings", "Catalogue and document maintenance included", "Buyer, category and competitor monitoring"], ["Enquiries answered to a service level, qualified before quoting", "Samples, datasheets and document requests tracked to outcome", "Spam and price-fishing filtered out of the sales queue"], ["Order coordination — production, quality control, export packing and shipment", "Invoice, payment and credit follow-up", "Weekly pipeline reporting with owners and dates"]];
+const operationsLists: string[][] = [["Profile, package and verification documents kept current", "Listings refreshed ahead of each relevant fair", "Competitor exhibitors watched between shows"], ["Messages answered within an agreed window, fair week included", "Sample and line-sheet requests logged with owners", "Spam and copycat fishing kept away from your sales team"], ["Production and inspection milestones chased to the ship date", "Invoices, deposits and balances followed up", "One weekly pipeline: booth, online and repeat buyers"]];
 
-const organicLists: string[][] = [["Placement international importers, retailers and distributors actually browse, search and filter by", "Completeness by model, specification, certification and MOQ against platform requirements", "Data in text a search can read, not locked in brochure images"], ["Discovery built on sourcing search, category placement and the buyer audience HKTDC trade fairs attract", "Verification, certifications and availability as trust inputs", "Evidence of capacity and delivery where it is genuine"], ["Countries, categories and capability stated accurately", "The supplier profile and sourcing catalogue refreshed as ranges and rules change", "Competitor tracking across your B2B channels"]];
+const organicLists: string[][] = [["Categories and keywords buyers use when planning a Hong Kong trip", "Model-level completeness rather than brochure screenshots", "English copy a European or American buyer can act on"], ["Visibility earned through sourcing search and fair-season attention", "Verified company details and current certificates as trust signals", "Factory and showroom evidence where it is genuinely yours"], ["Hong Kong office and mainland production described accurately", "Launches timed to when buyers start shortlisting", "Rival listings checked before each show, not after"]];
 
-const paidLists: string[][] = [["Real costs first: an HKTDC Sourcing package, fair participation or related service under current terms, catalogue build, imagery, documents and any translation work", "No package presented as guaranteed distribution or orders", "Samples and promotions tied to qualified buyers"], ["First-order economics separated from repeat-order economics", "Discount floors agreed before negotiations start", "Freight and credit costed by destination and order size"], ["Working capital reserved for production before payment", "Spend judged on qualified leads, orders and contribution", "Renewal reviewed against pipeline, never profile views"]];
+const paidLists: string[][] = [["The full bill: sourcing package, booth, samples, photography and freight", "Promotional placements bought only where the category justifies them", "No placement sold to you as guaranteed orders"], ["Tooling and packaging costs separated from unit price", "Discount floors agreed before a chain buyer negotiates", "Freight costed from the actual port of loading"], ["Deposits and credit terms set before production starts", "Spend measured in qualified meetings and quotations", "Renewal decided after the fair debrief, with numbers"]];
 
-const healthLists: string[][] = [["Account, verification and document expiry monitoring", "Catalogue status — rejected, hidden or incomplete items", "Enquiries, samples, quotes and deadlines tracked"], ["Lead and delivery monitoring — price-only enquiries, unverified buyers and fair leads that go cold", "Payment, credit and dispute exposure", "Competitor pricing and specification in your categories"], ["Certification, label and authorisation validity where relevant", "The Hong Kong fair calendar and seasonal sourcing windows awareness", "Exception reporting, not a data dump"]];
+const healthLists: string[][] = [["Verification, certificates and package expiry diarised", "Hidden, duplicate or incomplete listings flagged", "Sample, quotation and ship-date deadlines tracked"], ["Copycat and price-only enquiries screened out", "Deposit, credit and chargeback exposure watched", "Neighbouring exhibitors' prices and designs noted"], ["Safety and labelling rules checked by destination", "Fair dates and seasonal cut-offs in the calendar", "Exceptions reported briefly, with a recommended fix"]];
 
-const creativeLists: string[][] = [["Clean product photography per model, specification, certification and MOQ", "Detail imagery buyers can judge quality from", "Production and quality-control imagery that proves capacity", "Certificates and compliance documents presented legibly and in scope"], ["Price lists, terms, datasheets and sell sheets organised by buyer type", "Capacity, range and delivery evidence where genuine", "Samples and documents tracked to outcome", "A versioned asset library, dated and owned"]];
+const creativeLists: string[][] = [["Clean packshots plus in-use imagery for every hero model", "Detail shots that show finish, stitching or mechanism", "Showroom and production photographs that prove scale", "Certificates legible, in scope and in date"], ["Line sheets and price lists by buyer type", "Gift-box, display and carton options photographed", "Sample kits tracked to the person who received them", "One dated asset library your team can reuse at the booth"]];
 
 type CreativeTile = { img: string; alt: string; title: string };
 
-const creativeTiles: CreativeTile[] = [{"img": "/images/mic-tile-factory.webp", "alt": "Products moving along a factory conveyor", "title": "Production & supply"}, {"img": "/images/mic-tile-main.webp", "alt": "Products arranged for a B2B catalogue photograph", "title": "Catalogue imagery"}, {"img": "/images/mic-tile-cert.webp", "alt": "Certification documents and quality seals", "title": "Compliance & documents"}, {"img": "/images/mic-tile-quality.webp", "alt": "A worker folding and inspecting fabric in a factory", "title": "Quality control"}, {"img": "/images/b2b-capabilities.webp", "alt": "A team reviewing manufacturing capabilities", "title": "Supplier capability"}, {"img": "/images/b2b-demand.webp", "alt": "Charts showing global product demand", "title": "Buyer demand"}, {"img": "/images/mic-tile-packaging.webp", "alt": "Rows of pallets in a distribution warehouse", "title": "Packing & dispatch"}, {"img": "/images/mic-tile-video.webp", "alt": "Filming a factory tour video", "title": "Factory video"}];
+const creativeTiles: CreativeTile[] = [{"img": "/images/mic-tile-factory.webp", "alt": "Products moving along a factory conveyor", "title": "Greater Bay production"}, {"img": "/images/mic-tile-main.webp", "alt": "Products arranged for a B2B catalogue photograph", "title": "Retail-ready packshots"}, {"img": "/images/mic-tile-cert.webp", "alt": "Certification documents and quality seals", "title": "Test reports & certificates"}, {"img": "/images/mic-tile-quality.webp", "alt": "A worker folding and inspecting fabric in a factory", "title": "Pre-shipment inspection"}, {"img": "/images/b2b-capabilities.webp", "alt": "A team reviewing manufacturing capabilities", "title": "Showroom & capability"}, {"img": "/images/b2b-demand.webp", "alt": "Charts showing global product demand", "title": "Fair-season demand"}, {"img": "/images/mic-tile-packaging.webp", "alt": "Rows of pallets in a distribution warehouse", "title": "Cartons & dispatch"}, {"img": "/images/mic-tile-video.webp", "alt": "Filming a factory tour video", "title": "Booth and factory video"}];
 
-const journeyLabels = ["Supplier found", "Enquiry qualified", "Sample approved", "Shipment delivered"];
+const journeyLabels = ["Found before the fair", "Met or messaged", "Sample approved", "In store on time"];
 
 type ConversionCard = { title: string; items: string[] };
 
-const conversionCards: ConversionCard[] = [{"title": "Ready", "items": ["The supplier profile and sourcing catalogue complete and accurate", "MOQs, OEM or ODM terms, lead times and payment terms stated", "Verification and documents buyers can trust"]}, {"title": "Chosen", "items": ["Specification and margin clear for international importers, retailers and distributors", "Imagery and data that answer questions", "Enquiries qualified and answered fast"]}, {"title": "Ordered", "items": ["Minimums a first order can meet", "Landed cost known before commitment", "Credit and payment terms unambiguous"]}, {"title": "Reordered", "items": ["Production, quality control, export packing and shipment on time", "Problems fixed without argument", "Repeat orders prompted on rhythm"]}];
+const conversionCards: ConversionCard[] = [{"title": "Discoverable", "items": ["Current range online before buyers travel", "MOQs and ODM terms visible without asking", "Verified Hong Kong company details"]}, {"title": "Shortlisted", "items": ["Design and packaging a chain can picture on shelf", "Certificates right for the buyer's market", "Replies while the buyer is still in town"]}, {"title": "Ordered", "items": ["Tooling, deposit and lead time unambiguous", "Landed cost known before sign-off", "Trial quantities where they make sense"]}, {"title": "Reordered", "items": ["Seasonal deadlines hit without drama", "Defects handled, not argued about", "Next season's lines shown early"]}];
 
-const campaignTimeline = ["Plan", "Profile", "Listings", "Fairs", "Shipment", "Review"];
+const campaignTimeline = ["Fair diary", "Catalogue", "Samples", "Show week", "Shipment", "Debrief"];
 
-const campaignCards: OpsCard[] = [{"icon": "fa-solid fa-calendar-days", "title": "Buying Calendar", "items": ["The Hong Kong fair calendar and seasonal sourcing windows planned ahead", "Catalogue and samples ready before buyers commit", "Capacity checked against likely orders"]}, {"icon": "fa-solid fa-handshake", "title": "Buyer Mechanics", "items": ["Enquiries prioritised by fit, market and margin", "Qualification and follow-up with named owners", "Samples, quotes and terms never left dangling"]}, {"icon": "fa-solid fa-bullhorn", "title": "Range Focus", "items": ["Proven lines deepened first", "New lines entered with evidence", "Territories and distributor rights respected"]}, {"icon": "fa-solid fa-chart-line", "title": "Post-Cycle", "items": ["Qualified leads, quotes and orders by market", "Contribution after package, freight and samples", "Learnings fed into the next cycle"]}];
+const campaignCards: OpsCard[] = [{"icon": "fa-solid fa-calendar-days", "title": "The Fair Diary", "items": ["Electronics, toys, gifts or jewellery dates planned a year out", "Listings and samples ready before buyers book flights", "Factory capacity checked against seasonal peaks"]}, {"icon": "fa-solid fa-handshake", "title": "Show-Week Mechanics", "items": ["Meetings booked from online enquiries in advance", "Booth leads captured with what was promised", "Quotations sent while buyers are still comparing"]}, {"icon": "fa-solid fa-bullhorn", "title": "Range Focus", "items": ["New designs led with, proven lines kept visible", "Licensing and territory restrictions respected", "Private-label offers aimed at chains, not everyone"]}, {"icon": "fa-solid fa-chart-line", "title": "After The Show", "items": ["Qualified buyers, samples and orders by market", "Contribution after booth, package and samples", "Lessons carried into the next fair's range"]}];
 
 type Step = { num: string; title: string; body: string };
 
-const steps: Step[] = [{"num": "01", "title": "Audit", "body": "Eligibility, account, supplier profile and sourcing catalogue, pricing, terms, lead quality and past orders. You keep the document either way."}, {"num": "02", "title": "Research", "body": "Buyer and category demand among international importers, retailers and distributors, with unit economics and working capital in it."}, {"num": "03", "title": "Build the Strategy", "body": "Twelve months around the Hong Kong fair calendar and seasonal sourcing windows, with target markets and named owners."}, {"num": "04", "title": "Set Up Properly", "body": "Verification, supplier profile and sourcing catalogue, documents and terms before any buyer is chased."}, {"num": "05", "title": "Sell with Discipline", "body": "Qualified enquiries only, priced to deliver, followed up on schedule."}, {"num": "06", "title": "Deliver & Scale", "body": "Repeat orders protected first, then adjacent categories, markets or B2B channels."}];
+const steps: Step[] = [{"num": "01", "title": "Eligibility Audit", "body": "Hong Kong registration, package, profile, listings and past enquiries reviewed. If you do not qualify, we tell you before charging for a build."}, {"num": "02", "title": "Category Research", "body": "Who flies in for your category, what they buy, and where your price and MOQ sit against exhibitor neighbours."}, {"num": "03", "title": "Fair-Year Plan", "body": "Twelve months built around your shows and seasonal cut-offs, with named owners for catalogue, samples and follow-up."}, {"num": "04", "title": "Catalogue Build", "body": "Verified profile, model-level listings, certificates and terms published well ahead of the next fair."}, {"num": "05", "title": "Work The Enquiries", "body": "Screened messages, booked meetings, tracked samples and quotations with floors you agreed in advance."}, {"num": "06", "title": "Ship And Return", "body": "In-store dates protected first; then the next season, the next fair or an adjacent B2B channel."}];
 
-const fitRows = [{"goal": "Set up HKTDC Sourcing correctly", "fit": "Eligibility, verification, supplier profile and sourcing catalogue and terms in your legal name, configured once."}, {"goal": "Get the catalogue complete", "fit": "Data, imagery and model, specification, certification and MOQ fixed together, not piecemeal."}, {"goal": "Stop losing on terms", "fit": "MOQs, OEM or ODM terms, lead times and payment terms plain before the first quote."}, {"goal": "Reach fitted buyers", "fit": "Listings and follow-up aimed at international importers, retailers and distributors who can actually buy the range."}, {"goal": "Filter the inbox", "fit": "Qualification rules that keep price-only enquiries, unverified buyers and fair leads that go cold out of the sales queue."}, {"goal": "Price B2B safely", "fit": "Margin, platform costs, freight and credit in every price."}, {"goal": "Deliver without drama", "fit": "Production, quality control, export packing and shipment, tracked to the buyer."}, {"goal": "Expand B2B beyond HKTDC Sourcing", "fit": "Global Sources, Alibaba and direct wholesale on one catalogue plan — part of the 484 platforms we support (76 storefronts, 371 consumer marketplaces and 37 B2B)."}];
+const fitRows = [{"goal": "Get listed properly in Hong Kong", "fit": "Eligibility, verification and a verified supplier profile in your company's legal name."}, {"goal": "Make the booth pay twice", "fit": "The same range selling online before, during and long after fair week."}, {"goal": "Stop losing on compliance", "fit": "Certificates mapped to destination markets before samples ship."}, {"goal": "Reach chain and premium buyers", "fit": "Listings written for importers and retailers, not casual browsers."}, {"goal": "Tame fair-week chaos", "fit": "Booth cards and online messages in one followed-up pipeline."}, {"goal": "Price ODM safely", "fit": "Tooling, packaging, freight and credit inside every quotation."}, {"goal": "Hit seasonal dates", "fit": "Production and inspection tracked backwards from in-store deadlines."}, {"goal": "Add channels beyond HKTDC", "fit": "Global Sources, Alibaba and direct wholesale on one plan — part of the 484 platforms we support (76 storefronts, 371 consumer marketplaces and 37 B2B)."}];
 
-const whyUs = [{"icon": "fa-solid fa-store", "title": "B2B, Not Retail", "body": "HKTDC Sourcing buyers commit working capital; we work to sourcing logic, not consumer habits."}, {"icon": "fa-solid fa-handshake", "title": "No Order Guarantees", "body": "Anyone guaranteeing orders from a directory or lead platform is selling something else. We say so plainly."}, {"icon": "fa-solid fa-filter", "title": "Lead Triage", "body": "Qualified buyers separated from spam and price-fishing before sales time is spent."}, {"icon": "fa-solid fa-file-invoice", "title": "Data Discipline", "body": "Shortlists are won in the supplier profile and sourcing catalogue long before the quotation."}, {"icon": "fa-solid fa-calculator", "title": "Unit Economics", "body": "Package costs, samples, freight, credit and returns in every price."}, {"icon": "fa-solid fa-calendar-days", "title": "Cycle Systems", "body": "The Hong Kong fair calendar and seasonal sourcing windows tracked, not remembered."}, {"icon": "fa-solid fa-shield-halved", "title": "Your Account", "body": "Your company, your data, an audit trail on every change."}, {"icon": "fa-solid fa-layer-group", "title": "Multi-Channel B2B", "body": "HKTDC Sourcing alongside Global Sources and direct wholesale, one catalogue and pipeline."}];
+const whyUs = [{"icon": "fa-solid fa-store", "title": "Hong Kong Logic", "body": "Re-export, ODM and fair-driven buying — not generic marketplace habits transplanted."}, {"icon": "fa-solid fa-handshake", "title": "No Order Promises", "body": "HKTDC introduces buyers; anyone guaranteeing orders is misusing its name."}, {"icon": "fa-solid fa-filter", "title": "Fair-Week Speed", "body": "Replies and quotations while buyers are still in Hong Kong."}, {"icon": "fa-solid fa-file-invoice", "title": "Model-Level Data", "body": "Shortlists are made on dimensions, packaging and MOQs, not slogans."}, {"icon": "fa-solid fa-calculator", "title": "Honest Costing", "body": "Booth and package judged together, because that is how buyers arrive."}, {"icon": "fa-solid fa-calendar-days", "title": "Seasonal Discipline", "body": "Cut-offs for Christmas, spring and back-to-school diarised, not remembered."}, {"icon": "fa-solid fa-shield-halved", "title": "Your Registration", "body": "Account and leads stay in your Hong Kong company's name."}, {"icon": "fa-solid fa-layer-group", "title": "Beyond One Platform", "body": "HKTDC alongside Global Sources and direct buyers, one catalogue."}];
 
 type CaseStudy = {
   name: string; href?: string; sub: string; img: string; alt: string; gallery: string;
@@ -76,7 +76,7 @@ type CaseStudy = {
   metrics: { value: string; label: string }[];
 };
 
-const cases: CaseStudy[] = [{"name": "Illustrative: Hong Kong Electronics Supplier", "sub": "HKTDC Sourcing — consumer electronics, importers", "img": "/images/mic-case-kaisen.webp", "alt": "Wholesale supplier catalog programme", "gallery": "Catalogue and certification programme", "challenge": "Showcase listings with marketing claims, test reports unmatched to destination markets.", "services": "Model-level catalogue, certification mapping and enquiry triage.", "strategy": "Each model listed with specification, MOQ and the approvals genuinely held.", "result": "Buyers could shortlist by market instead of discovering compliance gaps after samples.", "metrics": [{"value": "By model", "label": "Listings"}, {"value": "Mapped", "label": "Approvals"}, {"value": "Qualified", "label": "Enquiries"}]}, {"name": "Illustrative: Gifts And Houseware Exhibitor", "sub": "HKTDC Sourcing — gifts and houseware, fair buyers", "img": "/images/mic-case-nordray.webp", "alt": "Wholesale supplier operations", "gallery": "Fair and online alignment", "challenge": "A busy booth, a stale online catalogue and fair leads followed up from memory.", "services": "Pre-fair catalogue update and one lead pipeline.", "strategy": "New lines live before the fair, booth and online enquiries tracked together.", "result": "Buyers who found the company online arrived at the stand already shortlisting.", "metrics": [{"value": "Pre-fair", "label": "Catalogue"}, {"value": "One", "label": "Pipeline"}, {"value": "Followed up", "label": "Leads"}]}, {"name": "Illustrative: Jewellery Supplier", "sub": "HKTDC Sourcing — jewellery, retailers and distributors", "img": "/images/mic-case-weiland.webp", "alt": "A wholesale team at work", "gallery": "Terms and trust setup", "challenge": "Beautiful imagery, no materials, weights, MOQs or customisation terms stated.", "services": "Listing data, terms and qualification rules.", "strategy": "Materials and specifications stated per design, samples gated on trade credentials.", "result": "Serious retailers could cost a range; casual enquiries were filtered politely and early.", "metrics": [{"value": "Stated", "label": "Materials"}, {"value": "Gated", "label": "Samples"}, {"value": "Filtered", "label": "Noise"}]}];
+const cases: CaseStudy[] = [{"name": "Illustrative: Consumer Electronics Exhibitor", "sub": "HKTDC Sourcing — audio and smart-home lines, chain buyers", "img": "/images/mic-case-kaisen.webp", "alt": "Wholesale supplier catalog programme", "gallery": "Catalogue before the Electronics Fair", "challenge": "A smart booth and an online range two seasons old, certificates unmatched to markets.", "services": "Model-level listings, compliance mapping and fair-week triage.", "strategy": "Launches published before buyers travelled; approvals shown per destination.", "result": "Meetings were booked from online enquiries instead of hoped for at the aisle.", "metrics": [{"value": "Pre-fair", "label": "Launches"}, {"value": "By market", "label": "Approvals"}, {"value": "Booked", "label": "Meetings"}]}, {"name": "Illustrative: Gifts And Premium Supplier", "sub": "HKTDC Sourcing — corporate gifts, premium buyers", "img": "/images/mic-case-nordray.webp", "alt": "Wholesale supplier operations", "gallery": "ODM terms made plain", "challenge": "Attractive designs, but tooling, logo methods and minimums nowhere to be found.", "services": "Listing data, packaging photography and quotation floors.", "strategy": "Customisation options stated with real minimums and timelines.", "result": "Premium buyers could cost a campaign without a week of email tennis.", "metrics": [{"value": "Stated", "label": "Tooling"}, {"value": "Real", "label": "Minimums"}, {"value": "Faster", "label": "Quotes"}]}, {"name": "Illustrative: Jewellery House", "sub": "HKTDC Sourcing — fine and fashion jewellery, retailers", "img": "/images/mic-case-weiland.webp", "alt": "A wholesale team at work", "gallery": "Trust and materials setup", "challenge": "Beautiful imagery with no metals, weights, stones or sample policy.", "services": "Specification data, trade screening and sample tracking.", "strategy": "Materials declared per design; samples gated on credentials.", "result": "Serious retailers got answers quickly; casual enquiries were filtered politely.", "metrics": [{"value": "Declared", "label": "Materials"}, {"value": "Gated", "label": "Samples"}, {"value": "Screened", "label": "Enquiries"}]}];
 
 function CheckList({ items }: { items: string[] }) {
   return (
@@ -120,8 +120,8 @@ export default function HktdcB2bAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">HKTDC Sourcing B2B Agency</Pill>
-              <h1>HKTDC Sourcing Agency for Hong Kong Suppliers Connecting Listings to Trade-Fair Buyers</h1>
-              <p className="lead">HKTDC Sourcing is the online sourcing platform of the Hong Kong Trade Development Council, the body that promotes Hong Kong trade and runs its major trade fairs. Supplier profiles and product listings sit alongside that fair calendar and draw enquiries from international buyers. It is trade promotion and lead generation, not a transactional checkout — and eligibility follows HKTDC rules, not an agency promise.</p>
+              <h1>HKTDC Sourcing Agency: Hong Kong Listings That Work Before, During and After the Fair</h1>
+              <p className="lead">The Hong Kong Trade Development Council promotes the city's trade and stages fairs that pull buyers in from every continent. HKTDC Sourcing is its online counterpart: verified Hong Kong supplier profiles and product listings that buyers search while planning a trip, during fair week and once they are home. We build and work that presence — as lead generation, honestly, because there is no checkout and no guaranteed order at the end of it.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -171,8 +171,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>HKTDC Sourcing challenges we solve</h2>
-            <p className="lead">HKTDC Sourcing rewards complete data, clear terms and fast, qualified follow-up. Most accounts we inherit are listed but incomplete, priced without freight, or treating every enquiry from international importers, retailers and distributors — and everyone else — as a buyer.</p>
+            <h2>Where Hong Kong supplier listings usually fall down</h2>
+            <p className="lead">Most underperforming accounts are not bad companies. They are good exhibitors whose online range is stale, whose certificates do not match the buyer's market, or whose inbox goes quiet exactly when buyers are in town.</p>
           </div>
           <div className="hkd-prob-grid">
             {problems.map((pr) => (
@@ -197,8 +197,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our HKTDC Sourcing services</h2>
-            <p className="lead">Eight services covering the whole B2B operation. Eligibility, the supplier profile and sourcing catalogue and your terms gate everything else, so that is where the work starts.</p>
+            <h2>What we run for HKTDC Sourcing suppliers</h2>
+            <p className="lead">Eight services, sequenced the way Hong Kong buying actually happens: eligibility and catalogue first, then the fair, then the follow-up that decides whether either was worth it.</p>
           </div>
           <div className="hkd-services-grid">
             {services.map((sv) => (
@@ -209,7 +209,7 @@ export default function HktdcB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hkd-closing">Running B2B elsewhere too? See <Link href="/global-sources-b2b-agency/">Global Sources</Link>, <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all 484 platforms we support</Link> (76 storefronts, 371 consumer marketplaces and 37 B2B).</p>
+          <p className="hkd-closing">Also selling elsewhere? See <Link href="/global-sources-b2b-agency/">Global Sources</Link>, <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all 484 platforms we support</Link> (76 storefronts, 371 consumer marketplaces and 37 B2B).</p>
         </div>
       </section>
 
@@ -220,11 +220,11 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>HKTDC Sourcing account &amp; enquiry management</h2>
-            <p className="lead">The daily work: buyer enquiries triaged before quoting, catalogue accuracy, samples, orders and dispatch. Response speed is part of the product here.</p>
+            <h2>Enquiries, booth leads and the week that matters</h2>
+            <p className="lead">Response speed is a competitive weapon here. A buyer comparing five suppliers over dinner will shortlist the ones who answered with prices, MOQs and a sample date.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="hkd-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to B2B deadlines.</p>
+          <p className="hkd-closing">The same disciplined operating rhythm as our <Link href="/ecommerce-management/">eCommerce management</Link> service, bent around fair dates.</p>
         </div>
       </section>
 
@@ -235,8 +235,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Supplier profile and sourcing catalogue, data &amp; terms</h2>
-            <p className="lead">Catalogue work is buying work. International importers, retailers and distributors validate the model, specification, certification and MOQ, margin and terms before committing working capital.</p>
+            <h2>A catalogue buyers can plan a trip around</h2>
+            <p className="lead">Chain and premium buyers do their homework. Model numbers, materials, packaging and minimums in searchable text are what get you onto an itinerary.</p>
           </div>
           <div className="hkd-ops-grid">
             {catalogCards.map((c) => (
@@ -246,7 +246,7 @@ export default function HktdcB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hkd-closing">In most B2B accounts we audit, the blockers are data, document and terms problems, not product problems. Fixing them together is the work.</p>
+          <p className="hkd-closing">When we audit Hong Kong accounts, the blocker is rarely the product. It is currency, compliance or terms — all fixable before the next show.</p>
         </div>
       </section>
 
@@ -257,11 +257,11 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>HKTDC Sourcing visibility &amp; buyer discovery</h2>
-            <p className="lead">There is no shortcut to B2B demand. Discovery comes from sourcing search, category placement and the buyer audience HKTDC trade fairs attract, and a price buyers can justify.</p>
+            <h2>Being found in sourcing search</h2>
+            <p className="lead">No tricks: complete listings, the right categories, current certificates and timing your launches to when buyers start looking.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="hkd-closing">Portal discovery and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="hkd-closing">Sourcing search is not Google. For the web side, see our <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -272,11 +272,11 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>HKTDC Sourcing costs, pricing &amp; B2B economics</h2>
-            <p className="lead">Paid growth here means an HKTDC Sourcing package, fair participation or related service under current terms, catalogue build, imagery, documents and lead follow-up — modelled per line, not discovered after the first order.</p>
+            <h2>Package, booth and the real cost of a buyer</h2>
+            <p className="lead">Judge the online package and the booth together. Separating them flatters whichever one you are trying to defend.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="hkd-closing">No agency can buy distribution or guarantee B2B orders from a directory or lead platform. Our wider paid media work, where ads do exist, is on the <Link href="/ecommerce-ppc/">PPC page</Link>.</p>
+          <p className="hkd-closing">Nobody can buy you a chain listing. Where advertising genuinely exists, our approach is on the <Link href="/ecommerce-ppc/">PPC page</Link>.</p>
         </div>
       </section>
 
@@ -287,8 +287,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; buyer documents</h2>
-            <p className="lead">Presentation is evidence in B2B sourcing. Eight asset types below, in the order buyers usually need them.</p>
+            <h2>Imagery for design-led consumer goods</h2>
+            <p className="lead">Design-led goods are bought with the eyes first and the spreadsheet second. Eight asset types, in the order buyers ask for them.</p>
           </div>
           <div className="hkd-tiles-grid">
             {creativeTiles.map((t) => (
@@ -305,7 +305,7 @@ export default function HktdcB2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="hkd-closing">Full creative process on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="hkd-closing">How we shoot and organise it all is on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -316,8 +316,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>From catalogue to repeat buyer</h2>
-            <p className="lead">You do not control the buyer, the project or the shortlist. You control readiness, terms, your floor price and whether delivery earns the repeat order.</p>
+            <h2>From hotel-room shortlist to repeat season</h2>
+            <p className="lead">You cannot control a chain's range review. You can control being current, compliant, quick and easy to reorder from.</p>
           </div>
           <div className="hkd-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -341,7 +341,7 @@ export default function HktdcB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hkd-closing hkd-closing-navy">A supplier that chases every enquiry drowns in price-only enquiries, unverified buyers and fair leads that go cold. Qualification and repeat-order discipline are worth more.</p>
+          <p className="hkd-closing hkd-closing-navy">Chasing every message equally is how fair week gets wasted. Screen hard, answer the real buyers first.</p>
         </div>
       </section>
 
@@ -352,8 +352,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>HKTDC Sourcing operations, delivery &amp; compliance</h2>
-            <p className="lead">The monitoring layer: verification and document expiry, catalogue status, price-only enquiries, unverified buyers and fair leads that go cold, credit and dispute exposure.</p>
+            <h2>Verification, certificates and seasonal risk</h2>
+            <p className="lead">The quiet monitoring that prevents expensive surprises: expiring documents, duplicate listings, copycat enquiries and seasonal cut-offs.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -366,8 +366,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Buying cycles &amp; sourcing seasons</h2>
-            <p className="lead">B2B demand follows the Hong Kong fair calendar and seasonal sourcing windows. Catalogue, samples and capacity ready before buyers commit decide how much of it you can win.</p>
+            <h2>The Hong Kong fair year, planned properly</h2>
+            <p className="lead">Hong Kong demand arrives in waves around its fairs. Preparation before each wave beats frantic uploads during it.</p>
           </div>
           <div className="hkd-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -387,7 +387,7 @@ export default function HktdcB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hkd-closing">Buying cycles are won on catalogue, sample and capacity preparation, not last-minute uploads.</p>
+          <p className="hkd-closing">Fairs are won in the eight weeks before them, not in the four days of them.</p>
         </div>
       </section>
 
@@ -398,8 +398,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our HKTDC Sourcing growth process</h2>
-            <p className="lead">Six steps. Setup and catalogue sit at the front, because no outreach survives unclear terms.</p>
+            <h2>How an engagement runs</h2>
+            <p className="lead">Six steps, with eligibility deliberately first — there is no point polishing a catalogue you are not entitled to publish.</p>
           </div>
           <div className="hkd-steps-grid">
             {steps.map((st) => (
@@ -410,7 +410,7 @@ export default function HktdcB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hkd-closing">Chasing buyers with an incomplete catalogue — or an unqualified inbox — is the most common wasted effort on HKTDC Sourcing. Foundations first.</p>
+          <p className="hkd-closing">An incomplete catalogue plus a slow inbox is the most expensive combination in Hong Kong sourcing. Fix foundations first.</p>
         </div>
       </section>
 
@@ -421,8 +421,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>HKTDC Sourcing services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most suppliers need catalogue completeness and lead discipline, not more listings.</p>
+            <h2>Start from the problem you actually have</h2>
+            <p className="lead">Pick the outcome for this season. Most suppliers need currency and follow-up, not more listings.</p>
           </div>
           <div className="hkd-compare-head">
             <h4>Business goal</h4>
@@ -444,8 +444,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for HKTDC Sourcing</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why Hong Kong suppliers use us</h2>
+            <p className="lead">Eight checkable reasons, none of them a promise of orders.</p>
           </div>
           <div className="hkd-why-grid">
             {whyUs.map((w) => (
@@ -465,8 +465,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>HKTDC Sourcing programmes &amp; illustrative cases</h2>
-            <p className="lead">Three illustrative programmes with the baseline, the work and the outcome — reported without invented statistics, named clients or order guarantees.</p>
+            <h2>Illustrative HKTDC programmes</h2>
+            <p className="lead">Three illustrative programmes, described without invented clients, statistics or HKTDC endorsement.</p>
           </div>
           <div className="hkd-case-grid">
             {cases.map((c) => (
@@ -520,8 +520,8 @@ export default function HktdcB2bAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>HKTDC Sourcing FAQs</h2>
-            <p className="lead">Eight questions that come up in most HKTDC Sourcing conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>HKTDC Sourcing questions, answered straight</h2>
+            <p className="lead">Eligibility, fees, how to list and what enquiries are really worth. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -530,8 +530,8 @@ export default function HktdcB2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section hkd-page final-cta-blue hkd-cta">
         <div className="container">
-          <h2>Find out whether your range fits HKTDC Sourcing</h2>
-          <p className="lead">Book a HKTDC Sourcing audit. We will review eligibility and fit, the supplier profile and sourcing catalogue, MOQs, OEM or ODM terms, lead times and payment terms, lead quality, fulfilment and pricing, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Check your eligibility before you spend anything</h2>
+          <p className="lead">Book an HKTDC Sourcing audit. We will check your Hong Kong eligibility, profile, catalogue currency, certificates, MOQs and fair follow-up, then name the two fixes that matter most — whether or not you hire us.</p>
           <div className="btn-row hkd-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your HKTDC Sourcing audit

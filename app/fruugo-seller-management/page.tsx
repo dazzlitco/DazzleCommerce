@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Fruugo Seller Management Agency | Global Cross-Border Marketplace Growth",
-  description: "Fruugo seller management for brands selling cross-border from the UK and beyond: feed and catalogue quality, localised listings, delivery promises, returns and multi-country growth.",
+  title: "Fruugo Seller Management Agency | Global Cross-Border Marketplace",
+  description: "Fruugo seller management for brands selling cross-border from the UK and beyond: feed and catalogue quality, localised listings, delivery promises, returns.",
   alternates: { canonical: "https://dazzlecommerce.com/fruugo-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/fruugo-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Fruugo Seller Management Agency | Global Cross-Border Marketplace Growth",
-    description: "Fruugo seller management for brands selling cross-border from the UK and beyond: feed and catalogue quality, localised listings, delivery promises, returns and multi-country growth.",
+    title: "Fruugo Seller Management Agency | Global Cross-Border Marketplace",
+    description: "Fruugo seller management for brands selling cross-border from the UK and beyond: feed and catalogue quality, localised listings, delivery promises, returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fruugo Seller Management Agency | Global Cross-Border Marketplace Growth",
-    description: "Fruugo seller management for brands selling cross-border from the UK and beyond: feed and catalogue quality, localised listings, delivery promises, returns and multi-country growth.",
+    title: "Fruugo Seller Management Agency | Global Cross-Border Marketplace",
+    description: "Fruugo seller management for brands selling cross-border from the UK and beyond: feed and catalogue quality, localised listings, delivery promises, returns.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fressnapf Seller Management Agency | Pet Retail Germany & Europe",
-  description: "Fressnapf seller management for pet brands in Germany and Europe: retailer-first and curated partner routes, pet food regulation, heavy delivery, subscriptions, VAT and EPR.",
+  description: "Fressnapf seller management for pet brands in Germany and Europe: retailer-first and curated partner routes, pet food regulation, heavy delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/fressnapf-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/fressnapf-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Fressnapf Seller Management Agency | Pet Retail Germany & Europe",
-    description: "Fressnapf seller management for pet brands in Germany and Europe: retailer-first and curated partner routes, pet food regulation, heavy delivery, subscriptions, VAT and EPR.",
+    description: "Fressnapf seller management for pet brands in Germany and Europe: retailer-first and curated partner routes, pet food regulation, heavy delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Fressnapf Seller Management Agency | Pet Retail Germany & Europe",
-    description: "Fressnapf seller management for pet brands in Germany and Europe: retailer-first and curated partner routes, pet food regulation, heavy delivery, subscriptions, VAT and EPR.",
+    description: "Fressnapf seller management for pet brands in Germany and Europe: retailer-first and curated partner routes, pet food regulation, heavy delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

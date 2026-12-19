@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "home24 Seller Management Agency | Furniture Marketplace Europe",
-  description: "home24 seller management for furniture and home brands in Europe: marketplace catalogue data, room imagery, bulky delivery, damage and returns, country languages and seasonal campaigns.",
+  description: "home24 seller management for furniture and home brands in Europe: marketplace catalogue data, room imagery, bulky delivery, damage and returns, country.",
   alternates: { canonical: "https://dazzlecommerce.com/home24-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/home24-seller-management/",
     siteName: "Dazzle Commerce",
     title: "home24 Seller Management Agency | Furniture Marketplace Europe",
-    description: "home24 seller management for furniture and home brands in Europe: marketplace catalogue data, room imagery, bulky delivery, damage and returns, country languages and seasonal campaigns.",
+    description: "home24 seller management for furniture and home brands in Europe: marketplace catalogue data, room imagery, bulky delivery, damage and returns, country.",
   },
   twitter: {
     card: "summary_large_image",
     title: "home24 Seller Management Agency | Furniture Marketplace Europe",
-    description: "home24 seller management for furniture and home brands in Europe: marketplace catalogue data, room imagery, bulky delivery, damage and returns, country languages and seasonal campaigns.",
+    description: "home24 seller management for furniture and home brands in Europe: marketplace catalogue data, room imagery, bulky delivery, damage and returns, country.",
   },
   other: {
     "twitter:label1": "Time to read",

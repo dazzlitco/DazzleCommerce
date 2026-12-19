@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Grailed Seller Management Agency | Menswear Resale Growth",
-  description: "Grailed seller management for menswear resale and designer brands: listing quality, authentication readiness, pricing and offers strategy, staff-pick discovery, shipping and seller operations.",
+  description: "Grailed seller management for menswear resale and designer brands: listing quality, authentication readiness, pricing and offers strategy, staff-pick.",
   alternates: { canonical: "https://dazzlecommerce.com/grailed-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/grailed-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Grailed Seller Management Agency | Menswear Resale Growth",
-    description: "Grailed seller management for menswear resale and designer brands: listing quality, authentication readiness, pricing and offers strategy, staff-pick discovery, shipping and seller operations.",
+    description: "Grailed seller management for menswear resale and designer brands: listing quality, authentication readiness, pricing and offers strategy, staff-pick.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Grailed Seller Management Agency | Menswear Resale Growth",
-    description: "Grailed seller management for menswear resale and designer brands: listing quality, authentication readiness, pricing and offers strategy, staff-pick discovery, shipping and seller operations.",
+    description: "Grailed seller management for menswear resale and designer brands: listing quality, authentication readiness, pricing and offers strategy, staff-pick.",
   },
   other: {
     "twitter:label1": "Time to read",

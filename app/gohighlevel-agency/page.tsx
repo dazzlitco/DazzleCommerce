@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "GoHighLevel Agency | CRM, Funnels & Automation Growth",
-  description: "GoHighLevel agency for CRM, pipelines, funnels, email and SMS automation, calendars and reviews \u2014 setup, migration, marketing and honest advice on fit and usage costs.",
+  description: "GoHighLevel agency for CRM, pipelines, funnels, email and SMS automation, calendars and reviews \u2014 setup, migration, marketing and honest advice on fit.",
   alternates: { canonical: "https://dazzlecommerce.com/gohighlevel-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/gohighlevel-agency/",
     siteName: "Dazzle Commerce",
     title: "GoHighLevel Agency | CRM, Funnels & Automation Growth",
-    description: "GoHighLevel agency for CRM, pipelines, funnels, email and SMS automation, calendars and reviews \u2014 setup, migration, marketing and honest advice on fit and usage costs.",
+    description: "GoHighLevel agency for CRM, pipelines, funnels, email and SMS automation, calendars and reviews \u2014 setup, migration, marketing and honest advice on fit.",
   },
   twitter: {
     card: "summary_large_image",
     title: "GoHighLevel Agency | CRM, Funnels & Automation Growth",
-    description: "GoHighLevel agency for CRM, pipelines, funnels, email and SMS automation, calendars and reviews \u2014 setup, migration, marketing and honest advice on fit and usage costs.",
+    description: "GoHighLevel agency for CRM, pipelines, funnels, email and SMS automation, calendars and reviews \u2014 setup, migration, marketing and honest advice on fit.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Gumtree Seller Management Agency | UK, Australia & South Africa Classifieds",
-  description: "Gumtree seller management for local dealers and businesses: UK, Australian and South African classifieds listings, motors and property ads, featured boosts, chat response and safe local pickup.",
+  title: "Gumtree Seller Management Agency | UK, Australia & South Africa",
+  description: "Gumtree seller management for local dealers and businesses: UK, Australian and South African classifieds listings, motors and property ads, featured boosts.",
   alternates: { canonical: "https://dazzlecommerce.com/gumtree-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/gumtree-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Gumtree Seller Management Agency | UK, Australia & South Africa Classifieds",
-    description: "Gumtree seller management for local dealers and businesses: UK, Australian and South African classifieds listings, motors and property ads, featured boosts, chat response and safe local pickup.",
+    title: "Gumtree Seller Management Agency | UK, Australia & South Africa",
+    description: "Gumtree seller management for local dealers and businesses: UK, Australian and South African classifieds listings, motors and property ads, featured boosts.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gumtree Seller Management Agency | UK, Australia & South Africa Classifieds",
-    description: "Gumtree seller management for local dealers and businesses: UK, Australian and South African classifieds listings, motors and property ads, featured boosts, chat response and safe local pickup.",
+    title: "Gumtree Seller Management Agency | UK, Australia & South Africa",
+    description: "Gumtree seller management for local dealers and businesses: UK, Australian and South African classifieds listings, motors and property ads, featured boosts.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Heureka Seller Management Agency | Czech & Slovak Marketplace Growth",
-  description: "Heureka seller management for Czechia, Slovakia and CEE: XML feed quality, price-comparison and marketplace trading, Verified by Customers ratings, local language, VAT, delivery and CPC economics.",
+  title: "Heureka Seller Management Agency | Czech & Slovak Marketplace",
+  description: "Heureka seller management for Czechia, Slovakia and CEE: XML feed quality, price-comparison and marketplace trading, Verified by Customers ratings, local.",
   alternates: { canonical: "https://dazzlecommerce.com/heureka-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/heureka-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Heureka Seller Management Agency | Czech & Slovak Marketplace Growth",
-    description: "Heureka seller management for Czechia, Slovakia and CEE: XML feed quality, price-comparison and marketplace trading, Verified by Customers ratings, local language, VAT, delivery and CPC economics.",
+    title: "Heureka Seller Management Agency | Czech & Slovak Marketplace",
+    description: "Heureka seller management for Czechia, Slovakia and CEE: XML feed quality, price-comparison and marketplace trading, Verified by Customers ratings, local.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Heureka Seller Management Agency | Czech & Slovak Marketplace Growth",
-    description: "Heureka seller management for Czechia, Slovakia and CEE: XML feed quality, price-comparison and marketplace trading, Verified by Customers ratings, local language, VAT, delivery and CPC economics.",
+    title: "Heureka Seller Management Agency | Czech & Slovak Marketplace",
+    description: "Heureka seller management for Czechia, Slovakia and CEE: XML feed quality, price-comparison and marketplace trading, Verified by Customers ratings, local.",
   },
   other: {
     "twitter:label1": "Time to read",

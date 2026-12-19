@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Galeries Lafayette Seller Management Agency | French Department Store",
+  title: "Galeries Lafayette Seller Management | French Luxury",
   description: "Galeries Lafayette marketplace seller management for approved fashion, beauty and home brands: French catalogue, curation case, VAT, EPR, GPSR and seasonal trading.",
   alternates: { canonical: "https://dazzlecommerce.com/galeries-lafayette-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/galeries-lafayette-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Galeries Lafayette Seller Management Agency | French Department Store",
+    title: "Galeries Lafayette Seller Management | French Luxury",
     description: "Galeries Lafayette marketplace seller management for approved fashion, beauty and home brands: French catalogue, curation case, VAT, EPR, GPSR and seasonal trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Galeries Lafayette Seller Management Agency | French Department Store",
+    title: "Galeries Lafayette Seller Management | French Luxury",
     description: "Galeries Lafayette marketplace seller management for approved fashion, beauty and home brands: French catalogue, curation case, VAT, EPR, GPSR and seasonal trading.",
   },
   other: {

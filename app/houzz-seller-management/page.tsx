@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Houzz Seller Management Agency | Home Brand Growth",
-  description: "Houzz seller and pro management for home brands and professionals: Houzz Shop catalog and content, pro profile and reviews, Houzz advertising, lead quality and project-driven growth.",
+  description: "Houzz seller and pro management for home brands and professionals: Houzz Shop catalog and content, pro profile and reviews, Houzz advertising, lead quality.",
   alternates: { canonical: "https://dazzlecommerce.com/houzz-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/houzz-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Houzz Seller Management Agency | Home Brand Growth",
-    description: "Houzz seller and pro management for home brands and professionals: Houzz Shop catalog and content, pro profile and reviews, Houzz advertising, lead quality and project-driven growth.",
+    description: "Houzz seller and pro management for home brands and professionals: Houzz Shop catalog and content, pro profile and reviews, Houzz advertising, lead quality.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Houzz Seller Management Agency | Home Brand Growth",
-    description: "Houzz seller and pro management for home brands and professionals: Houzz Shop catalog and content, pro profile and reviews, Houzz advertising, lead quality and project-driven growth.",
+    description: "Houzz seller and pro management for home brands and professionals: Houzz Shop catalog and content, pro profile and reviews, Houzz advertising, lead quality.",
   },
   other: {
     "twitter:label1": "Time to read",

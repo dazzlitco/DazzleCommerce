@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Global Sources B2B Agency | Supplier Lead Generation",
-  description: "Global Sources B2B agency for manufacturers and exporters: verified supplier profile and product catalog, sourcing enquiry strategy, subscription and trade-show visibility planning, and lead-quality reporting.",
+  description: "Global Sources B2B agency for manufacturers and exporters: verified supplier profile and product catalog, sourcing enquiry strategy, subscription.",
   alternates: { canonical: "https://dazzlecommerce.com/global-sources-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/global-sources-b2b-agency/",
     siteName: "Dazzle Commerce",
     title: "Global Sources B2B Agency | Supplier Lead Generation",
-    description: "Global Sources B2B agency for manufacturers and exporters: verified supplier profile and product catalog, sourcing enquiry strategy, subscription and trade-show visibility planning, and lead-quality reporting.",
+    description: "Global Sources B2B agency for manufacturers and exporters: verified supplier profile and product catalog, sourcing enquiry strategy, subscription.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Global Sources B2B Agency | Supplier Lead Generation",
-    description: "Global Sources B2B agency for manufacturers and exporters: verified supplier profile and product catalog, sourcing enquiry strategy, subscription and trade-show visibility planning, and lead-quality reporting.",
+    description: "Global Sources B2B agency for manufacturers and exporters: verified supplier profile and product catalog, sourcing enquiry strategy, subscription.",
   },
   other: {
     "twitter:label1": "Time to read",

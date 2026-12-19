@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "HKTVmall Seller Management Agency | Hong Kong Marketplace Growth",
-  description: "HKTVmall seller management for Hong Kong brands: merchant onboarding readiness, Traditional Chinese catalogue content, supermarket and general-merchandise discovery, promotions, live commerce and fulfilment.",
+  description: "HKTVmall seller management for Hong Kong brands: merchant onboarding readiness, Traditional Chinese catalogue content, supermarket and general-merchandise.",
   alternates: { canonical: "https://dazzlecommerce.com/hktvmall-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/hktvmall-seller-management/",
     siteName: "Dazzle Commerce",
     title: "HKTVmall Seller Management Agency | Hong Kong Marketplace Growth",
-    description: "HKTVmall seller management for Hong Kong brands: merchant onboarding readiness, Traditional Chinese catalogue content, supermarket and general-merchandise discovery, promotions, live commerce and fulfilment.",
+    description: "HKTVmall seller management for Hong Kong brands: merchant onboarding readiness, Traditional Chinese catalogue content, supermarket and general-merchandise.",
   },
   twitter: {
     card: "summary_large_image",
     title: "HKTVmall Seller Management Agency | Hong Kong Marketplace Growth",
-    description: "HKTVmall seller management for Hong Kong brands: merchant onboarding readiness, Traditional Chinese catalogue content, supermarket and general-merchandise discovery, promotions, live commerce and fulfilment.",
+    description: "HKTVmall seller management for Hong Kong brands: merchant onboarding readiness, Traditional Chinese catalogue content, supermarket and general-merchandise.",
   },
   other: {
     "twitter:label1": "Time to read",
