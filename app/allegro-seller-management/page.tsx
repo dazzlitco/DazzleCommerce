@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Allegro Seller Management Agency | Poland & CEE",
   description:
-    "Allegro seller management for Poland and Central Europe: account operations, Polish listings, Allegro One Fulfillment, Smart delivery, Allegro Ads, campaigns and growth.",
+    "Allegro seller management for Poland and Central Europe: account operations, Polish listings, Allegro One Fulfillment, Smart delivery, Allegro Ads, campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/allegro-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Allegro Seller Management Agency | Poland & CEE",
     description:
-      "Allegro seller management for Poland and Central Europe: account operations, Polish listings, Allegro One Fulfillment, Smart delivery, Allegro Ads, campaigns and growth.",
+      "Allegro seller management for Poland and Central Europe: account operations, Polish listings, Allegro One Fulfillment, Smart delivery, Allegro Ads, campaigns.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Allegro Seller Management Agency | Poland & CEE",
     description:
-      "Allegro seller management for Poland and Central Europe: account operations, Polish listings, Allegro One Fulfillment, Smart delivery, Allegro Ads, campaigns and growth.",
+      "Allegro seller management for Poland and Central Europe: account operations, Polish listings, Allegro One Fulfillment, Smart delivery, Allegro Ads, campaigns.",
   },
   other: {
     "twitter:label1": "Time to read",

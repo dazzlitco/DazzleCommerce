@@ -8,7 +8,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Ankorstore Wholesale Management Agency | Europe",
   description:
-    "Ankorstore wholesale management for brands selling to independent retailers across Europe: brand approval, multilingual catalog, wholesale pricing, payment terms, fulfilment and reorders.",
+    "Ankorstore wholesale management for brands selling to independent retailers across Europe: brand approval, multilingual catalog, wholesale pricing, payment.",
   alternates: { canonical: "https://dazzlecommerce.com/ankorstore-wholesale-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Ankorstore Wholesale Management Agency | Europe",
     description:
-      "Ankorstore wholesale management for brands selling to independent retailers across Europe: brand approval, multilingual catalog, wholesale pricing, payment terms, fulfilment and reorders.",
+      "Ankorstore wholesale management for brands selling to independent retailers across Europe: brand approval, multilingual catalog, wholesale pricing, payment.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ankorstore Wholesale Management Agency | Europe",
     description:
-      "Ankorstore wholesale management for brands selling to independent retailers across Europe: brand approval, multilingual catalog, wholesale pricing, payment terms, fulfilment and reorders.",
+      "Ankorstore wholesale management for brands selling to independent retailers across Europe: brand approval, multilingual catalog, wholesale pricing, payment.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Back Market Seller Management Agency | Refurbished Tech Growth",
-  description: "Back Market seller management for professional refurbishers: quality grading, battery and cosmetic standards, catalogue accuracy, returns and warranty operations, pricing and multi-country growth.",
+  description: "Back Market seller management for professional refurbishers: quality grading, battery and cosmetic standards, catalogue accuracy, returns and warranty.",
   alternates: { canonical: "https://dazzlecommerce.com/back-market-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/back-market-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Back Market Seller Management Agency | Refurbished Tech Growth",
-    description: "Back Market seller management for professional refurbishers: quality grading, battery and cosmetic standards, catalogue accuracy, returns and warranty operations, pricing and multi-country growth.",
+    description: "Back Market seller management for professional refurbishers: quality grading, battery and cosmetic standards, catalogue accuracy, returns and warranty.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Back Market Seller Management Agency | Refurbished Tech Growth",
-    description: "Back Market seller management for professional refurbishers: quality grading, battery and cosmetic standards, catalogue accuracy, returns and warranty operations, pricing and multi-country growth.",
+    description: "Back Market seller management for professional refurbishers: quality grading, battery and cosmetic standards, catalogue accuracy, returns and warranty.",
   },
   other: {
     "twitter:label1": "Time to read",

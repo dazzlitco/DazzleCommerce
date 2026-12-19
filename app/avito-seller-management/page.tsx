@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Avito Seller Management Agency | Classifieds & Marketplace Growth in Russia",
-  description: "Avito seller management for businesses in Russia: Russian-language listings, category and city targeting, Avito Delivery readiness, promotion economics, ratings and safe-deal conversion.",
+  title: "Avito Seller Management Agency | Classifieds & Growth in Russia",
+  description: "Avito seller management for businesses in Russia: Russian-language listings, category and city targeting, Avito Delivery readiness, promotion economics.",
   alternates: { canonical: "https://dazzlecommerce.com/avito-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/avito-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Avito Seller Management Agency | Classifieds & Marketplace Growth in Russia",
-    description: "Avito seller management for businesses in Russia: Russian-language listings, category and city targeting, Avito Delivery readiness, promotion economics, ratings and safe-deal conversion.",
+    title: "Avito Seller Management Agency | Classifieds & Growth in Russia",
+    description: "Avito seller management for businesses in Russia: Russian-language listings, category and city targeting, Avito Delivery readiness, promotion economics.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Avito Seller Management Agency | Classifieds & Marketplace Growth in Russia",
-    description: "Avito seller management for businesses in Russia: Russian-language listings, category and city targeting, Avito Delivery readiness, promotion economics, ratings and safe-deal conversion.",
+    title: "Avito Seller Management Agency | Classifieds & Growth in Russia",
+    description: "Avito seller management for businesses in Russia: Russian-language listings, category and city targeting, Avito Delivery readiness, promotion economics.",
   },
   other: {
     "twitter:label1": "Time to read",

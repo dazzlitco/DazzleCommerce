@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Afrikrea Seller Management | African Fashion Marketplace",
-  description: "Afrikrea seller management for made-in-Africa fashion and design: curated listings, sizing, lead times, cross-border shipping and duties, print authenticity, and honest channel planning.",
+  description: "Afrikrea seller management for made-in-Africa fashion and design: curated listings, sizing, lead times, cross-border shipping and duties, print authenticity.",
   alternates: { canonical: "https://dazzlecommerce.com/afrikrea-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/afrikrea-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Afrikrea Seller Management | African Fashion Marketplace",
-    description: "Afrikrea seller management for made-in-Africa fashion and design: curated listings, sizing, lead times, cross-border shipping and duties, print authenticity, and honest channel planning.",
+    description: "Afrikrea seller management for made-in-Africa fashion and design: curated listings, sizing, lead times, cross-border shipping and duties, print authenticity.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Afrikrea Seller Management | African Fashion Marketplace",
-    description: "Afrikrea seller management for made-in-Africa fashion and design: curated listings, sizing, lead times, cross-border shipping and duties, print authenticity, and honest channel planning.",
+    description: "Afrikrea seller management for made-in-Africa fashion and design: curated listings, sizing, lead times, cross-border shipping and duties, print authenticity.",
   },
   other: {
     "twitter:label1": "Time to read",

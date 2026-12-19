@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Artsy Seller Management Agency | Gallery & Art Market Growth",
-  description: "Artsy seller management for galleries and art sellers: partner onboarding readiness, artwork listings, provenance and condition detail, pricing, fairs and collector demand.",
+  description: "Artsy seller management for galleries and art sellers: partner onboarding readiness, artwork listings, provenance and condition detail, pricing, fairs.",
   alternates: { canonical: "https://dazzlecommerce.com/artsy-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/artsy-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Artsy Seller Management Agency | Gallery & Art Market Growth",
-    description: "Artsy seller management for galleries and art sellers: partner onboarding readiness, artwork listings, provenance and condition detail, pricing, fairs and collector demand.",
+    description: "Artsy seller management for galleries and art sellers: partner onboarding readiness, artwork listings, provenance and condition detail, pricing, fairs.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Artsy Seller Management Agency | Gallery & Art Market Growth",
-    description: "Artsy seller management for galleries and art sellers: partner onboarding readiness, artwork listings, provenance and condition detail, pricing, fairs and collector demand.",
+    description: "Artsy seller management for galleries and art sellers: partner onboarding readiness, artwork listings, provenance and condition detail, pricing, fairs.",
   },
   other: {
     "twitter:label1": "Time to read",

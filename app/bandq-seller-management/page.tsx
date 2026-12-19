@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "B&Q Seller Management Agency | UK DIY Marketplace Growth",
-  description: "B&Q Marketplace seller management on diy.com for UK home and garden brands: verified-seller onboarding readiness, catalogue content, delivery, returns and seasonal peaks.",
+  description: "B&Q Marketplace seller management on diy.com for UK home and garden brands: verified-seller onboarding readiness, catalogue content, delivery, returns.",
   alternates: { canonical: "https://dazzlecommerce.com/bandq-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/bandq-seller-management/",
     siteName: "Dazzle Commerce",
     title: "B&Q Seller Management Agency | UK DIY Marketplace Growth",
-    description: "B&Q Marketplace seller management on diy.com for UK home and garden brands: verified-seller onboarding readiness, catalogue content, delivery, returns and seasonal peaks.",
+    description: "B&Q Marketplace seller management on diy.com for UK home and garden brands: verified-seller onboarding readiness, catalogue content, delivery, returns.",
   },
   twitter: {
     card: "summary_large_image",
     title: "B&Q Seller Management Agency | UK DIY Marketplace Growth",
-    description: "B&Q Marketplace seller management on diy.com for UK home and garden brands: verified-seller onboarding readiness, catalogue content, delivery, returns and seasonal peaks.",
+    description: "B&Q Marketplace seller management on diy.com for UK home and garden brands: verified-seller onboarding readiness, catalogue content, delivery, returns.",
   },
   other: {
     "twitter:label1": "Time to read",

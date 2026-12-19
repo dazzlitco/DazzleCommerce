@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "999.md Seller Management | Moldova Classifieds",
-  description: "999.md seller management for Moldova: Romanian and Russian listings, Chișinău-first classifieds, honest condition, local payment and delivery, scam prevention, and small-market economics counted plainly.",
+  description: "999.md seller management for Moldova: Romanian and Russian listings, Chișinău-first classifieds, honest condition, local payment and delivery, scam prevention.",
   alternates: { canonical: "https://dazzlecommerce.com/999-md-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/999-md-seller-management/",
     siteName: "Dazzle Commerce",
     title: "999.md Seller Management | Moldova Classifieds",
-    description: "999.md seller management for Moldova: Romanian and Russian listings, Chișinău-first classifieds, honest condition, local payment and delivery, scam prevention, and small-market economics counted plainly.",
+    description: "999.md seller management for Moldova: Romanian and Russian listings, Chișinău-first classifieds, honest condition, local payment and delivery, scam prevention.",
   },
   twitter: {
     card: "summary_large_image",
     title: "999.md Seller Management | Moldova Classifieds",
-    description: "999.md seller management for Moldova: Romanian and Russian listings, Chișinău-first classifieds, honest condition, local payment and delivery, scam prevention, and small-market economics counted plainly.",
+    description: "999.md seller management for Moldova: Romanian and Russian listings, Chișinău-first classifieds, honest condition, local payment and delivery, scam prevention.",
   },
   other: {
     "twitter:label1": "Time to read",

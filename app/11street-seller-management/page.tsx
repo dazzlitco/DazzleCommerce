@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "11Street Seller Management Agency | Korea Marketplace Growth",
-  description: "11Street seller management for brands entering South Korea: local seller readiness, Korean listings, deal campaigns, advertising, fulfilment and open-market operations.",
+  description: "11Street seller management for brands entering South Korea: local seller readiness, Korean listings, deal campaigns, advertising, fulfilment and open-market.",
   alternates: { canonical: "https://dazzlecommerce.com/11street-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/11street-seller-management/",
     siteName: "Dazzle Commerce",
     title: "11Street Seller Management Agency | Korea Marketplace Growth",
-    description: "11Street seller management for brands entering South Korea: local seller readiness, Korean listings, deal campaigns, advertising, fulfilment and open-market operations.",
+    description: "11Street seller management for brands entering South Korea: local seller readiness, Korean listings, deal campaigns, advertising, fulfilment and open-market.",
   },
   twitter: {
     card: "summary_large_image",
     title: "11Street Seller Management Agency | Korea Marketplace Growth",
-    description: "11Street seller management for brands entering South Korea: local seller readiness, Korean listings, deal campaigns, advertising, fulfilment and open-market operations.",
+    description: "11Street seller management for brands entering South Korea: local seller readiness, Korean listings, deal campaigns, advertising, fulfilment and open-market.",
   },
   other: {
     "twitter:label1": "Time to read",

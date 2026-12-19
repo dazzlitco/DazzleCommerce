@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Alltricks Marketplace Seller Management Agency | Cycling & Outdoor France",
+  title: "Alltricks Seller Management Agency | Cycling & Outdoor France",
   description: "Alltricks seller management for cycling and outdoor brands: curated marketplace readiness, bike compatibility and safety data, French content, VAT, EPR and GPSR.",
   alternates: { canonical: "https://dazzlecommerce.com/alltricks-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/alltricks-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Alltricks Marketplace Seller Management Agency | Cycling & Outdoor France",
+    title: "Alltricks Seller Management Agency | Cycling & Outdoor France",
     description: "Alltricks seller management for cycling and outdoor brands: curated marketplace readiness, bike compatibility and safety data, French content, VAT, EPR and GPSR.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alltricks Marketplace Seller Management Agency | Cycling & Outdoor France",
+    title: "Alltricks Seller Management Agency | Cycling & Outdoor France",
     description: "Alltricks seller management for cycling and outdoor brands: curated marketplace readiness, bike compatibility and safety data, French content, VAT, EPR and GPSR.",
   },
   other: {

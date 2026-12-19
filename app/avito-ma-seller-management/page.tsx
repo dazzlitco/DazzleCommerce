@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Avito.ma Seller Management | Morocco Classifieds",
-  description: "Avito.ma seller management in Morocco — distinct from Russia's Avito: French, Arabic and Darija listings, local C2C, cash on delivery, meetup safety, scams and business rules.",
+  description: "Avito.ma seller management in Morocco — distinct from Russia's Avito: French, Arabic and Darija listings, local C2C, cash on delivery, meetup safety, scams.",
   alternates: { canonical: "https://dazzlecommerce.com/avito-ma-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/avito-ma-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Avito.ma Seller Management | Morocco Classifieds",
-    description: "Avito.ma seller management in Morocco — distinct from Russia's Avito: French, Arabic and Darija listings, local C2C, cash on delivery, meetup safety, scams and business rules.",
+    description: "Avito.ma seller management in Morocco — distinct from Russia's Avito: French, Arabic and Darija listings, local C2C, cash on delivery, meetup safety, scams.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Avito.ma Seller Management | Morocco Classifieds",
-    description: "Avito.ma seller management in Morocco — distinct from Russia's Avito: French, Arabic and Darija listings, local C2C, cash on delivery, meetup safety, scams and business rules.",
+    description: "Avito.ma seller management in Morocco — distinct from Russia's Avito: French, Arabic and Darija listings, local C2C, cash on delivery, meetup safety, scams.",
   },
   other: {
     "twitter:label1": "Time to read",

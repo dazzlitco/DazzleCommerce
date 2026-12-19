@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Airgoods Agency | Wholesale Marketplace for Independent Retailers",
-  description: "Airgoods agency services for CPG brands: verified independent retailers, low minimums, samples, Net terms and dropship operations — continental US, no guaranteed orders.",
+  description: "Airgoods agency services for CPG brands: verified independent retailers, low minimums, samples, Net terms and dropship operations — continental US, no.",
   alternates: { canonical: "https://dazzlecommerce.com/airgoods-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/airgoods-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "Airgoods Agency | Wholesale Marketplace for Independent Retailers", description: "Airgoods agency services for CPG brands: verified independent retailers, low minimums, samples, Net terms and dropship operations — continental US, no guaranteed orders.",
+    title: "Airgoods Agency | Wholesale Marketplace for Independent Retailers", description: "Airgoods agency services for CPG brands: verified independent retailers, low minimums, samples, Net terms and dropship operations — continental US, no.",
   },
   twitter: {
-    card: "summary_large_image", title: "Airgoods Agency | Wholesale Marketplace for Independent Retailers", description: "Airgoods agency services for CPG brands: verified independent retailers, low minimums, samples, Net terms and dropship operations — continental US, no guaranteed orders.",
+    card: "summary_large_image", title: "Airgoods Agency | Wholesale Marketplace for Independent Retailers", description: "Airgoods agency services for CPG brands: verified independent retailers, low minimums, samples, Net terms and dropship operations — continental US, no.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

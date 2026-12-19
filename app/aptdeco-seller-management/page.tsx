@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "AptDeco Seller Management | Secondhand Designer Furniture",
-  description: "AptDeco seller management for US secondhand designer furniture: curation and condition grading, local delivery and bulky logistics, pricing against retail, photography and returns.",
+  description: "AptDeco seller management for US secondhand designer furniture: curation and condition grading, local delivery and bulky logistics, pricing against retail.",
   alternates: { canonical: "https://dazzlecommerce.com/aptdeco-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/aptdeco-seller-management/",
     siteName: "Dazzle Commerce",
     title: "AptDeco Seller Management | Secondhand Designer Furniture",
-    description: "AptDeco seller management for US secondhand designer furniture: curation and condition grading, local delivery and bulky logistics, pricing against retail, photography and returns.",
+    description: "AptDeco seller management for US secondhand designer furniture: curation and condition grading, local delivery and bulky logistics, pricing against retail.",
   },
   twitter: {
     card: "summary_large_image",
     title: "AptDeco Seller Management | Secondhand Designer Furniture",
-    description: "AptDeco seller management for US secondhand designer furniture: curation and condition grading, local delivery and bulky logistics, pricing against retail, photography and returns.",
+    description: "AptDeco seller management for US secondhand designer furniture: curation and condition grading, local delivery and bulky logistics, pricing against retail.",
   },
   other: {
     "twitter:label1": "Time to read",

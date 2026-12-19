@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "AbeBooks Seller Management Agency | Rare & Used Book Growth",
-  description: "AbeBooks seller management for booksellers: catalogue and ISBN data quality, condition grading, pricing, want-match visibility, shipping and ratings for rare, used and collectible books.",
+  description: "AbeBooks seller management for booksellers: catalogue and ISBN data quality, condition grading, pricing, want-match visibility, shipping and ratings for rare.",
   alternates: { canonical: "https://dazzlecommerce.com/abebooks-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/abebooks-seller-management/",
     siteName: "Dazzle Commerce",
     title: "AbeBooks Seller Management Agency | Rare & Used Book Growth",
-    description: "AbeBooks seller management for booksellers: catalogue and ISBN data quality, condition grading, pricing, want-match visibility, shipping and ratings for rare, used and collectible books.",
+    description: "AbeBooks seller management for booksellers: catalogue and ISBN data quality, condition grading, pricing, want-match visibility, shipping and ratings for rare.",
   },
   twitter: {
     card: "summary_large_image",
     title: "AbeBooks Seller Management Agency | Rare & Used Book Growth",
-    description: "AbeBooks seller management for booksellers: catalogue and ISBN data quality, condition grading, pricing, want-match visibility, shipping and ratings for rare, used and collectible books.",
+    description: "AbeBooks seller management for booksellers: catalogue and ISBN data quality, condition grading, pricing, want-match visibility, shipping and ratings for rare.",
   },
   other: {
     "twitter:label1": "Time to read",

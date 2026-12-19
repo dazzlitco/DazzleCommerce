@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "6thStreet Seller Management Agency | Gulf Fashion & Beauty Growth",
-  description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns operations, promotions and compliance.",
+  description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/6thstreet-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/6thstreet-seller-management/",
     siteName: "Dazzle Commerce",
     title: "6thStreet Seller Management Agency | Gulf Fashion & Beauty Growth",
-    description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns operations, promotions and compliance.",
+    description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns.",
   },
   twitter: {
     card: "summary_large_image",
     title: "6thStreet Seller Management Agency | Gulf Fashion & Beauty Growth",
-    description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns operations, promotions and compliance.",
+    description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns.",
   },
   other: {
     "twitter:label1": "Time to read",

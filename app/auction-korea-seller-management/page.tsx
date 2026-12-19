@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Auction.co.kr Seller Management Agency | Korean Open-Market Growth with Gmarket",
-  description: "Auction.co.kr seller management in Korea: Korean listings, ESM operations alongside Gmarket, coupons, Smile Delivery readiness, local registration, compliance and campaign trading.",
+  title: "Auction.co.kr Seller Management Agency | Korean Open-Market",
+  description: "Auction.co.kr seller management in Korea: Korean listings, ESM operations alongside Gmarket, coupons, Smile Delivery readiness, local registration, compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/auction-korea-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/auction-korea-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Auction.co.kr Seller Management Agency | Korean Open-Market Growth with Gmarket",
-    description: "Auction.co.kr seller management in Korea: Korean listings, ESM operations alongside Gmarket, coupons, Smile Delivery readiness, local registration, compliance and campaign trading.",
+    title: "Auction.co.kr Seller Management Agency | Korean Open-Market",
+    description: "Auction.co.kr seller management in Korea: Korean listings, ESM operations alongside Gmarket, coupons, Smile Delivery readiness, local registration, compliance.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Auction.co.kr Seller Management Agency | Korean Open-Market Growth with Gmarket",
-    description: "Auction.co.kr seller management in Korea: Korean listings, ESM operations alongside Gmarket, coupons, Smile Delivery readiness, local registration, compliance and campaign trading.",
+    title: "Auction.co.kr Seller Management Agency | Korean Open-Market",
+    description: "Auction.co.kr seller management in Korea: Korean listings, ESM operations alongside Gmarket, coupons, Smile Delivery readiness, local registration, compliance.",
   },
   other: {
     "twitter:label1": "Time to read",

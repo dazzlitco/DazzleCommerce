@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Auchan Seller Management Agency | France Retail & Marketplace Growth",
-  description: "Auchan seller management for brands in France: curated marketplace and retail onboarding readiness, French catalogue content, promotions, drive and delivery operations and compliance.",
+  title: "Auchan Seller Management Agency | France Retail & Marketplace",
+  description: "Auchan seller management for brands in France: curated marketplace and retail onboarding readiness, French catalogue content, promotions, drive and delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/auchan-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/auchan-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Auchan Seller Management Agency | France Retail & Marketplace Growth",
-    description: "Auchan seller management for brands in France: curated marketplace and retail onboarding readiness, French catalogue content, promotions, drive and delivery operations and compliance.",
+    title: "Auchan Seller Management Agency | France Retail & Marketplace",
+    description: "Auchan seller management for brands in France: curated marketplace and retail onboarding readiness, French catalogue content, promotions, drive and delivery.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Auchan Seller Management Agency | France Retail & Marketplace Growth",
-    description: "Auchan seller management for brands in France: curated marketplace and retail onboarding readiness, French catalogue content, promotions, drive and delivery operations and compliance.",
+    title: "Auchan Seller Management Agency | France Retail & Marketplace",
+    description: "Auchan seller management for brands in France: curated marketplace and retail onboarding readiness, French catalogue content, promotions, drive and delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

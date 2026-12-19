@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "1stDibs Seller Management Agency | Luxury Dealer Growth",
-  description: "1stDibs seller management for vetted dealers: curated onboarding readiness, luxury furniture, art and jewellery listings, provenance copy, pricing, shipping and collector trust.",
+  description: "1stDibs seller management for vetted dealers: curated onboarding readiness, luxury furniture, art and jewellery listings, provenance copy, pricing, shipping.",
   alternates: { canonical: "https://dazzlecommerce.com/1stdibs-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/1stdibs-seller-management/",
     siteName: "Dazzle Commerce",
     title: "1stDibs Seller Management Agency | Luxury Dealer Growth",
-    description: "1stDibs seller management for vetted dealers: curated onboarding readiness, luxury furniture, art and jewellery listings, provenance copy, pricing, shipping and collector trust.",
+    description: "1stDibs seller management for vetted dealers: curated onboarding readiness, luxury furniture, art and jewellery listings, provenance copy, pricing, shipping.",
   },
   twitter: {
     card: "summary_large_image",
     title: "1stDibs Seller Management Agency | Luxury Dealer Growth",
-    description: "1stDibs seller management for vetted dealers: curated onboarding readiness, luxury furniture, art and jewellery listings, provenance copy, pricing, shipping and collector trust.",
+    description: "1stDibs seller management for vetted dealers: curated onboarding readiness, luxury furniture, art and jewellery listings, provenance copy, pricing, shipping.",
   },
   other: {
     "twitter:label1": "Time to read",

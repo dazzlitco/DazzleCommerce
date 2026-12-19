@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ajio Seller Management Agency | Fashion Growth in India",
-  description: "Ajio seller management for fashion brands in India: Reliance-platform onboarding readiness, catalogue and size content, search visibility, sale-event campaigns, returns and repeat-purchase operations.",
+  description: "Ajio seller management for fashion brands in India: Reliance-platform onboarding readiness, catalogue and size content, search visibility, sale-event.",
   alternates: { canonical: "https://dazzlecommerce.com/ajio-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/ajio-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Ajio Seller Management Agency | Fashion Growth in India",
-    description: "Ajio seller management for fashion brands in India: Reliance-platform onboarding readiness, catalogue and size content, search visibility, sale-event campaigns, returns and repeat-purchase operations.",
+    description: "Ajio seller management for fashion brands in India: Reliance-platform onboarding readiness, catalogue and size content, search visibility, sale-event.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ajio Seller Management Agency | Fashion Growth in India",
-    description: "Ajio seller management for fashion brands in India: Reliance-platform onboarding readiness, catalogue and size content, search visibility, sale-event campaigns, returns and repeat-purchase operations.",
+    description: "Ajio seller management for fashion brands in India: Reliance-platform onboarding readiness, catalogue and size content, search visibility, sale-event.",
   },
   other: {
     "twitter:label1": "Time to read",

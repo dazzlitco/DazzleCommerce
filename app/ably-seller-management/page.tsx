@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ably Seller Management Agency | Korean Women's Fashion App Growth",
-  description: "Ably seller management for Korean fashion: AI-recommendation discovery, Korean styling content, free-shipping economics, sizing and returns, local registration and seasonal drops.",
+  description: "Ably seller management for Korean fashion: AI-recommendation discovery, Korean styling content, free-shipping economics, sizing and returns, local registration.",
   alternates: { canonical: "https://dazzlecommerce.com/ably-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/ably-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Ably Seller Management Agency | Korean Women's Fashion App Growth",
-    description: "Ably seller management for Korean fashion: AI-recommendation discovery, Korean styling content, free-shipping economics, sizing and returns, local registration and seasonal drops.",
+    description: "Ably seller management for Korean fashion: AI-recommendation discovery, Korean styling content, free-shipping economics, sizing and returns, local registration.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ably Seller Management Agency | Korean Women's Fashion App Growth",
-    description: "Ably seller management for Korean fashion: AI-recommendation discovery, Korean styling content, free-shipping economics, sizing and returns, local registration and seasonal drops.",
+    description: "Ably seller management for Korean fashion: AI-recommendation discovery, Korean styling content, free-shipping economics, sizing and returns, local registration.",
   },
   other: {
     "twitter:label1": "Time to read",
