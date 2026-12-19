@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Zazzle Seller Management Agency | Custom Gifts & Print-on-Demand Growth",
-  description: "Zazzle seller management for designers and gift brands: customisable product design, template quality, occasion-led discovery, royalty pricing and seasonal collections.",
+  title: "Zazzle Seller Management Agency | Custom Gifts & Print-on-Demand",
+  description: "Zazzle seller management for designers and gift brands: customisable product design, template quality, occasion-led discovery, royalty pricing and seasonal.",
   alternates: { canonical: "https://dazzlecommerce.com/zazzle-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/zazzle-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Zazzle Seller Management Agency | Custom Gifts & Print-on-Demand Growth",
-    description: "Zazzle seller management for designers and gift brands: customisable product design, template quality, occasion-led discovery, royalty pricing and seasonal collections.",
+    title: "Zazzle Seller Management Agency | Custom Gifts & Print-on-Demand",
+    description: "Zazzle seller management for designers and gift brands: customisable product design, template quality, occasion-led discovery, royalty pricing and seasonal.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zazzle Seller Management Agency | Custom Gifts & Print-on-Demand Growth",
-    description: "Zazzle seller management for designers and gift brands: customisable product design, template quality, occasion-led discovery, royalty pricing and seasonal collections.",
+    title: "Zazzle Seller Management Agency | Custom Gifts & Print-on-Demand",
+    description: "Zazzle seller management for designers and gift brands: customisable product design, template quality, occasion-led discovery, royalty pricing and seasonal.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Xiaohongshu Seller Management Agency | China Social Commerce & RED Growth",
-  description: "Xiaohongshu (RED) seller management for brands in China: content seeding, KOL and KOC collaboration, store operations, search visibility and social commerce conversion.",
+  title: "Xiaohongshu Seller Management Agency | China Social Commerce",
+  description: "Xiaohongshu (RED) seller management for brands in China: content seeding, KOL and KOC collaboration, store operations, search visibility and social commerce.",
   alternates: { canonical: "https://dazzlecommerce.com/xiaohongshu-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/xiaohongshu-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Xiaohongshu Seller Management Agency | China Social Commerce & RED Growth",
-    description: "Xiaohongshu (RED) seller management for brands in China: content seeding, KOL and KOC collaboration, store operations, search visibility and social commerce conversion.",
+    title: "Xiaohongshu Seller Management Agency | China Social Commerce",
+    description: "Xiaohongshu (RED) seller management for brands in China: content seeding, KOL and KOC collaboration, store operations, search visibility and social commerce.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Xiaohongshu Seller Management Agency | China Social Commerce & RED Growth",
-    description: "Xiaohongshu (RED) seller management for brands in China: content seeding, KOL and KOC collaboration, store operations, search visibility and social commerce conversion.",
+    title: "Xiaohongshu Seller Management Agency | China Social Commerce",
+    description: "Xiaohongshu (RED) seller management for brands in China: content seeding, KOL and KOC collaboration, store operations, search visibility and social commerce.",
   },
   other: {
     "twitter:label1": "Time to read",

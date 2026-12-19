@@ -8,7 +8,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Zalando Seller Management Agency | Pan-European Fashion",
   description:
-    "Zalando Partner Programme management for fashion brands across Europe: assortment and article data, ZFS fulfilment, size and returns management, localised content and sponsored product advertising.",
+    "Zalando Partner Programme management for fashion brands across Europe: assortment and article data, ZFS fulfilment, size and returns management, localised.",
   alternates: { canonical: "https://dazzlecommerce.com/zalando-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Zalando Seller Management Agency | Pan-European Fashion",
     description:
-      "Zalando Partner Programme management for fashion brands across Europe: assortment and article data, ZFS fulfilment, size and returns management, localised content and sponsored product advertising.",
+      "Zalando Partner Programme management for fashion brands across Europe: assortment and article data, ZFS fulfilment, size and returns management, localised.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Zalando Seller Management Agency | Pan-European Fashion",
     description:
-      "Zalando Partner Programme management for fashion brands across Europe: assortment and article data, ZFS fulfilment, size and returns management, localised content and sponsored product advertising.",
+      "Zalando Partner Programme management for fashion brands across Europe: assortment and article data, ZFS fulfilment, size and returns management, localised.",
   },
   other: {
     "twitter:label1": "Time to read",

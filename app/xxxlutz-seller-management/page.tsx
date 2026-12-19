@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "XXXLutz Seller Management Agency | Furniture DACH & Central Europe",
-  description: "XXXLutz seller management for furniture brands in DACH and Central Europe: curated supplier approval, German catalogue data, bulky delivery, assembly, returns and seasonal campaigns.",
+  title: "XXXLutz Seller Management Agency | DACH Furniture",
+  description: "XXXLutz seller management for furniture brands in DACH and Central Europe: curated supplier approval, German catalogue data, bulky delivery, assembly, returns.",
   alternates: { canonical: "https://dazzlecommerce.com/xxxlutz-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/xxxlutz-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "XXXLutz Seller Management Agency | Furniture DACH & Central Europe",
-    description: "XXXLutz seller management for furniture brands in DACH and Central Europe: curated supplier approval, German catalogue data, bulky delivery, assembly, returns and seasonal campaigns.",
+    title: "XXXLutz Seller Management Agency | DACH Furniture",
+    description: "XXXLutz seller management for furniture brands in DACH and Central Europe: curated supplier approval, German catalogue data, bulky delivery, assembly, returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "XXXLutz Seller Management Agency | Furniture DACH & Central Europe",
-    description: "XXXLutz seller management for furniture brands in DACH and Central Europe: curated supplier approval, German catalogue data, bulky delivery, assembly, returns and seasonal campaigns.",
+    title: "XXXLutz Seller Management Agency | DACH Furniture",
+    description: "XXXLutz seller management for furniture brands in DACH and Central Europe: curated supplier approval, German catalogue data, bulky delivery, assembly, returns.",
   },
   other: {
     "twitter:label1": "Time to read",

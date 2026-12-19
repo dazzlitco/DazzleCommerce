@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Zhuanzhuan Seller Management Agency | 转转 Secondhand Marketplace China",
-  description: "Zhuanzhuan (转转) seller management in China: local-entity readiness, Chinese listings, inspection and grading discipline, pricing, courier operations and compliance for secondhand sellers.",
+  title: "Zhuanzhuan Seller Management Agency | 转转 Secondhand China",
+  description: "Zhuanzhuan (转转) seller management in China: local-entity readiness, Chinese listings, inspection and grading discipline, pricing, courier operations.",
   alternates: { canonical: "https://dazzlecommerce.com/zhuanzhuan-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/zhuanzhuan-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Zhuanzhuan Seller Management Agency | 转转 Secondhand Marketplace China",
-    description: "Zhuanzhuan (转转) seller management in China: local-entity readiness, Chinese listings, inspection and grading discipline, pricing, courier operations and compliance for secondhand sellers.",
+    title: "Zhuanzhuan Seller Management Agency | 转转 Secondhand China",
+    description: "Zhuanzhuan (转转) seller management in China: local-entity readiness, Chinese listings, inspection and grading discipline, pricing, courier operations.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zhuanzhuan Seller Management Agency | 转转 Secondhand Marketplace China",
-    description: "Zhuanzhuan (转转) seller management in China: local-entity readiness, Chinese listings, inspection and grading discipline, pricing, courier operations and compliance for secondhand sellers.",
+    title: "Zhuanzhuan Seller Management Agency | 转转 Secondhand China",
+    description: "Zhuanzhuan (转转) seller management in China: local-entity readiness, Chinese listings, inspection and grading discipline, pricing, courier operations.",
   },
   other: {
     "twitter:label1": "Time to read",

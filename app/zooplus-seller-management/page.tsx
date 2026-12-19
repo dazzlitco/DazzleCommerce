@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "zooplus Seller Management Agency | Online Pet Retail Across Europe",
-  description: "zooplus seller management for pet brands across Europe: retailer-first curated routes, multilingual catalogues, pet food regulation, heavy delivery, repeat orders, VAT and EPR.",
+  title: "zooplus Seller Management Agency | Online Pet Retail",
+  description: "zooplus seller management for pet brands across Europe: retailer-first curated routes, multilingual catalogues, pet food regulation, heavy delivery, repeat.",
   alternates: { canonical: "https://dazzlecommerce.com/zooplus-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/zooplus-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "zooplus Seller Management Agency | Online Pet Retail Across Europe",
-    description: "zooplus seller management for pet brands across Europe: retailer-first curated routes, multilingual catalogues, pet food regulation, heavy delivery, repeat orders, VAT and EPR.",
+    title: "zooplus Seller Management Agency | Online Pet Retail",
+    description: "zooplus seller management for pet brands across Europe: retailer-first curated routes, multilingual catalogues, pet food regulation, heavy delivery, repeat.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "zooplus Seller Management Agency | Online Pet Retail Across Europe",
-    description: "zooplus seller management for pet brands across Europe: retailer-first curated routes, multilingual catalogues, pet food regulation, heavy delivery, repeat orders, VAT and EPR.",
+    title: "zooplus Seller Management Agency | Online Pet Retail",
+    description: "zooplus seller management for pet brands across Europe: retailer-first curated routes, multilingual catalogues, pet food regulation, heavy delivery, repeat.",
   },
   other: {
     "twitter:label1": "Time to read",

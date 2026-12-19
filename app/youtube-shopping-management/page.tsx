@@ -8,7 +8,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "YouTube Shopping Management Agency | Store & Affiliate",
   description:
-    "YouTube Shopping management for brands and creators: store linking and product tagging, eligibility checks, shoppable video and Shorts, live shopping, affiliate strategy and reporting.",
+    "YouTube Shopping management for brands and creators: store linking and product tagging, eligibility checks, shoppable video and Shorts, live shopping.",
   alternates: { canonical: "https://dazzlecommerce.com/youtube-shopping-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "YouTube Shopping Management Agency | Store & Affiliate",
     description:
-      "YouTube Shopping management for brands and creators: store linking and product tagging, eligibility checks, shoppable video and Shorts, live shopping, affiliate strategy and reporting.",
+      "YouTube Shopping management for brands and creators: store linking and product tagging, eligibility checks, shoppable video and Shorts, live shopping.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "YouTube Shopping Management Agency | Store & Affiliate",
     description:
-      "YouTube Shopping management for brands and creators: store linking and product tagging, eligibility checks, shoppable video and Shorts, live shopping, affiliate strategy and reporting.",
+      "YouTube Shopping management for brands and creators: store linking and product tagging, eligibility checks, shoppable video and Shorts, live shopping.",
   },
   other: {
     "twitter:label1": "Time to read",

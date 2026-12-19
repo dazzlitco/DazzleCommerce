@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Xianyu Seller Management Agency | China Second-Hand Growth",
-  description: "Xianyu seller management for China: Alibaba's second-hand marketplace, Chinese listing copy, Alipay and entity readiness, condition grading, pricing, safety and account health.",
+  description: "Xianyu seller management for China: Alibaba's second-hand marketplace, Chinese listing copy, Alipay and entity readiness, condition grading, pricing, safety.",
   alternates: { canonical: "https://dazzlecommerce.com/xianyu-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/xianyu-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Xianyu Seller Management Agency | China Second-Hand Growth",
-    description: "Xianyu seller management for China: Alibaba's second-hand marketplace, Chinese listing copy, Alipay and entity readiness, condition grading, pricing, safety and account health.",
+    description: "Xianyu seller management for China: Alibaba's second-hand marketplace, Chinese listing copy, Alipay and entity readiness, condition grading, pricing, safety.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Xianyu Seller Management Agency | China Second-Hand Growth",
-    description: "Xianyu seller management for China: Alibaba's second-hand marketplace, Chinese listing copy, Alipay and entity readiness, condition grading, pricing, safety and account health.",
+    description: "Xianyu seller management for China: Alibaba's second-hand marketplace, Chinese listing copy, Alipay and entity readiness, condition grading, pricing, safety.",
   },
   other: {
     "twitter:label1": "Time to read",

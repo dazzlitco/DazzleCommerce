@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Zando Seller Management Agency | South Africa Fashion Marketplace",
-  description: "Zando seller management for fashion brands in South Africa: marketplace onboarding readiness, catalogue and sizing content, search visibility, promotions, delivery and returns operations.",
+  description: "Zando seller management for fashion brands in South Africa: marketplace onboarding readiness, catalogue and sizing content, search visibility, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/zando-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/zando-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Zando Seller Management Agency | South Africa Fashion Marketplace",
-    description: "Zando seller management for fashion brands in South Africa: marketplace onboarding readiness, catalogue and sizing content, search visibility, promotions, delivery and returns operations.",
+    description: "Zando seller management for fashion brands in South Africa: marketplace onboarding readiness, catalogue and sizing content, search visibility, promotions.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Zando Seller Management Agency | South Africa Fashion Marketplace",
-    description: "Zando seller management for fashion brands in South Africa: marketplace onboarding readiness, catalogue and sizing content, search visibility, promotions, delivery and returns operations.",
+    description: "Zando seller management for fashion brands in South Africa: marketplace onboarding readiness, catalogue and sizing content, search visibility, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

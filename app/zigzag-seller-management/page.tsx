@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Zigzag Seller Management Agency | Korean Women's Fashion Growth",
-  description: "Zigzag (Kakao Style) seller management in Korea: Korean-language fashion listings, curation and ranking, seasonal drops, promotions, fulfilment and honest local-entity guidance.",
+  description: "Zigzag (Kakao Style) seller management in Korea: Korean-language fashion listings, curation and ranking, seasonal drops, promotions, fulfilment and honest.",
   alternates: { canonical: "https://dazzlecommerce.com/zigzag-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/zigzag-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Zigzag Seller Management Agency | Korean Women's Fashion Growth",
-    description: "Zigzag (Kakao Style) seller management in Korea: Korean-language fashion listings, curation and ranking, seasonal drops, promotions, fulfilment and honest local-entity guidance.",
+    description: "Zigzag (Kakao Style) seller management in Korea: Korean-language fashion listings, curation and ranking, seasonal drops, promotions, fulfilment and honest.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Zigzag Seller Management Agency | Korean Women's Fashion Growth",
-    description: "Zigzag (Kakao Style) seller management in Korea: Korean-language fashion listings, curation and ranking, seasonal drops, promotions, fulfilment and honest local-entity guidance.",
+    description: "Zigzag (Kakao Style) seller management in Korea: Korean-language fashion listings, curation and ranking, seasonal drops, promotions, fulfilment and honest.",
   },
   other: {
     "twitter:label1": "Time to read",

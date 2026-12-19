@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "ZOZOTOWN Seller Management Agency | Japan Fashion Marketplace Growth",
-  description: "ZOZOTOWN seller management for fashion brands selling in Japan: brand-shop onboarding readiness, Japanese catalogue content, sizing and fit detail, seasonal sale planning, promotions and returns.",
+  title: "ZOZOTOWN Seller Management Agency | Japan Fashion Marketplace",
+  description: "ZOZOTOWN seller management for fashion brands selling in Japan: brand-shop onboarding readiness, Japanese catalogue content, sizing and fit detail, seasonal.",
   alternates: { canonical: "https://dazzlecommerce.com/zozotown-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/zozotown-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "ZOZOTOWN Seller Management Agency | Japan Fashion Marketplace Growth",
-    description: "ZOZOTOWN seller management for fashion brands selling in Japan: brand-shop onboarding readiness, Japanese catalogue content, sizing and fit detail, seasonal sale planning, promotions and returns.",
+    title: "ZOZOTOWN Seller Management Agency | Japan Fashion Marketplace",
+    description: "ZOZOTOWN seller management for fashion brands selling in Japan: brand-shop onboarding readiness, Japanese catalogue content, sizing and fit detail, seasonal.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ZOZOTOWN Seller Management Agency | Japan Fashion Marketplace Growth",
-    description: "ZOZOTOWN seller management for fashion brands selling in Japan: brand-shop onboarding readiness, Japanese catalogue content, sizing and fit detail, seasonal sale planning, promotions and returns.",
+    title: "ZOZOTOWN Seller Management Agency | Japan Fashion Marketplace",
+    description: "ZOZOTOWN seller management for fashion brands selling in Japan: brand-shop onboarding readiness, Japanese catalogue content, sizing and fit detail, seasonal.",
   },
   other: {
     "twitter:label1": "Time to read",

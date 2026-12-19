@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Zalora Seller Management Agency | Curated Fashion in Southeast Asia",
-  description: "Zalora seller management for approved fashion and beauty brands: curated application support, localised catalogues, sizing and returns, campaigns and fulfilment across Southeast Asia.",
+  title: "Zalora Seller Management Agency | Southeast Asia Fashion",
+  description: "Zalora seller management for approved fashion and beauty brands: curated application support, localised catalogues, sizing and returns, campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/zalora-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/zalora-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Zalora Seller Management Agency | Curated Fashion in Southeast Asia",
-    description: "Zalora seller management for approved fashion and beauty brands: curated application support, localised catalogues, sizing and returns, campaigns and fulfilment across Southeast Asia.",
+    title: "Zalora Seller Management Agency | Southeast Asia Fashion",
+    description: "Zalora seller management for approved fashion and beauty brands: curated application support, localised catalogues, sizing and returns, campaigns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zalora Seller Management Agency | Curated Fashion in Southeast Asia",
-    description: "Zalora seller management for approved fashion and beauty brands: curated application support, localised catalogues, sizing and returns, campaigns and fulfilment across Southeast Asia.",
+    title: "Zalora Seller Management Agency | Southeast Asia Fashion",
+    description: "Zalora seller management for approved fashion and beauty brands: curated application support, localised catalogues, sizing and returns, campaigns.",
   },
   other: {
     "twitter:label1": "Time to read",

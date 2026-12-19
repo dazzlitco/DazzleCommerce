@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Yad2 Seller Management | Israel Classifieds & Secondhand",
-  description: "Yad2 seller management for Israeli classifieds: Hebrew listings for vehicles, property and secondhand goods, local C2C realities, business rules, scam prevention and honest small-market limits.",
+  description: "Yad2 seller management for Israeli classifieds: Hebrew listings for vehicles, property and secondhand goods, local C2C realities, business rules, scam.",
   alternates: { canonical: "https://dazzlecommerce.com/yad2-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/yad2-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Yad2 Seller Management | Israel Classifieds & Secondhand",
-    description: "Yad2 seller management for Israeli classifieds: Hebrew listings for vehicles, property and secondhand goods, local C2C realities, business rules, scam prevention and honest small-market limits.",
+    description: "Yad2 seller management for Israeli classifieds: Hebrew listings for vehicles, property and secondhand goods, local C2C realities, business rules, scam.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Yad2 Seller Management | Israel Classifieds & Secondhand",
-    description: "Yad2 seller management for Israeli classifieds: Hebrew listings for vehicles, property and secondhand goods, local C2C realities, business rules, scam prevention and honest small-market limits.",
+    description: "Yad2 seller management for Israeli classifieds: Hebrew listings for vehicles, property and secondhand goods, local C2C realities, business rules, scam.",
   },
   other: {
     "twitter:label1": "Time to read",

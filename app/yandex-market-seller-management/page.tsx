@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Yandex Market Seller Management Agency | Russia Marketplace Growth",
-  description: "Yandex Market seller management for brands selling in Russia: cross-border FBS and FBP routes, Russian-language listings, Yandex ecosystem visibility, boost advertising and pickup-point delivery.",
+  title: "Yandex Market Seller Management Agency | Russia Marketplace",
+  description: "Yandex Market seller management for brands selling in Russia: cross-border FBS and FBP routes, Russian-language listings, Yandex ecosystem visibility, boost.",
   alternates: { canonical: "https://dazzlecommerce.com/yandex-market-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/yandex-market-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Yandex Market Seller Management Agency | Russia Marketplace Growth",
-    description: "Yandex Market seller management for brands selling in Russia: cross-border FBS and FBP routes, Russian-language listings, Yandex ecosystem visibility, boost advertising and pickup-point delivery.",
+    title: "Yandex Market Seller Management Agency | Russia Marketplace",
+    description: "Yandex Market seller management for brands selling in Russia: cross-border FBS and FBP routes, Russian-language listings, Yandex ecosystem visibility, boost.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yandex Market Seller Management Agency | Russia Marketplace Growth",
-    description: "Yandex Market seller management for brands selling in Russia: cross-border FBS and FBP routes, Russian-language listings, Yandex ecosystem visibility, boost advertising and pickup-point delivery.",
+    title: "Yandex Market Seller Management Agency | Russia Marketplace",
+    description: "Yandex Market seller management for brands selling in Russia: cross-border FBS and FBP routes, Russian-language listings, Yandex ecosystem visibility, boost.",
   },
   other: {
     "twitter:label1": "Time to read",
