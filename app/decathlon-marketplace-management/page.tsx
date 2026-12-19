@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Decathlon Marketplace Management Agency | Sports Seller Growth",
   description: "Decathlon Marketplace management for sports brands: curated seller onboarding, category-fit range planning, technical product content, listing SEO, seasonal campaigns and marketplace operations.",
   alternates: { canonical: "https://dazzlecommerce.com/decathlon-marketplace-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/decathlon-marketplace-management/",

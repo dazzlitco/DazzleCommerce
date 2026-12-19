@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Yahoo Shopping Japan Seller Management Agency | Japan Growth",
   description: "Yahoo Shopping Japan store management for brands entering Japan: LY Corporation store setup, Japanese listings, PayPay campaigns, advertising and local operations.",
   alternates: { canonical: "https://dazzlecommerce.com/yahoo-shopping-japan-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/yahoo-shopping-japan-management/",

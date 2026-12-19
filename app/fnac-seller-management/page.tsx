@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fnac Seller Management Agency | France Marketplace Growth",
   description: "Fnac seller management for brands selling on the Fnac marketplace in France: French-language listings, catalogue and attribute quality, price and delivery discipline, promotions where eligible, and marketplace operations.",
   alternates: { canonical: "https://dazzlecommerce.com/fnac-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/fnac-seller-management/",

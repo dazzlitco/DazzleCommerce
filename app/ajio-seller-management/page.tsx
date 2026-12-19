@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ajio Seller Management Agency | Fashion Growth in India",
   description: "Ajio seller management for fashion brands in India: Reliance-platform onboarding readiness, catalogue and size content, search visibility, sale-event campaigns, returns and repeat-purchase operations.",
   alternates: { canonical: "https://dazzlecommerce.com/ajio-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ajio-seller-management/",

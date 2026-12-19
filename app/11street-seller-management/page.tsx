@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "11Street Seller Management Agency | Korea Marketplace Growth",
   description: "11Street seller management for brands entering South Korea: local seller readiness, Korean listings, deal campaigns, advertising, fulfilment and open-market operations.",
   alternates: { canonical: "https://dazzlecommerce.com/11street-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/11street-seller-management/",

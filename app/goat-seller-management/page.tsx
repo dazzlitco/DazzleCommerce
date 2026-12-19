@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "GOAT Seller Management Agency | Sneaker Resale Growth",
   description: "GOAT seller management for sneaker, streetwear and luxury resale: authentication-ready listings, pricing against the resale market, consignment and seller operations, and payout management.",
   alternates: { canonical: "https://dazzlecommerce.com/goat-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/goat-seller-management/",

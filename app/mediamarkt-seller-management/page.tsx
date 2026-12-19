@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "MediaMarkt Seller Management Agency | EU Electronics Marketplace",
   description: "MediaMarkt seller management for electronics and appliance brands selling across Europe: marketplace listings, local-language content, price and availability discipline, retail media where eligible, and EU fulfilment operations.",
   alternates: { canonical: "https://dazzlecommerce.com/mediamarkt-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/mediamarkt-seller-management/",

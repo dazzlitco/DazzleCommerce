@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "La Redoute Seller Management Agency | French Fashion & Home Growth",
   description: "La Redoute seller management for fashion and home brands: curated marketplace onboarding, French catalogue localisation, EU compliance readiness, listing SEO, promotions and returns operations.",
   alternates: { canonical: "https://dazzlecommerce.com/la-redoute-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/la-redoute-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Leroy Merlin Seller Management Agency | DIY & Home Improvement Growth",
   description: "Leroy Merlin seller management for DIY and home-improvement brands: marketplace onboarding by country, technical catalogue content, bulky logistics, listing SEO and seller operations.",
   alternates: { canonical: "https://dazzlecommerce.com/leroy-merlin-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/leroy-merlin-seller-management/",

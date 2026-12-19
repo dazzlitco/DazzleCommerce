@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Zepto Seller Management Agency | Quick Commerce Growth in India",
   description: "Zepto seller and brand management for quick commerce in India: onboarding readiness, catalogue and pack-size strategy, dark-store availability, search visibility, offers and retail media.",
   alternates: { canonical: "https://dazzlecommerce.com/zepto-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/zepto-seller-management/",

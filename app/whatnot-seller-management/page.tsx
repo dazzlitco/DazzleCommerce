@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Whatnot Seller Management Agency | Live Selling Growth",
   description: "Whatnot seller management for live-selling brands and collectibles sellers: seller approval readiness, show formats, auction and Buy It Now listings, audience growth, fulfilment and live commerce operations.",
   alternates: { canonical: "https://dazzlecommerce.com/whatnot-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/whatnot-seller-management/",

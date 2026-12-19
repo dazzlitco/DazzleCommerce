@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Grailed Seller Management Agency | Menswear Resale Growth",
   description: "Grailed seller management for menswear resale and designer brands: listing quality, authentication readiness, pricing and offers strategy, staff-pick discovery, shipping and seller operations.",
   alternates: { canonical: "https://dazzlecommerce.com/grailed-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/grailed-seller-management/",

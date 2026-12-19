@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Nykaa Seller Management Agency | Beauty Brand Growth in India",
   description: "Nykaa seller management for beauty and personal-care brands in India: curated onboarding readiness, catalogue and shade content, search visibility, campaigns, sampling and repeat-purchase operations.",
   alternates: { canonical: "https://dazzlecommerce.com/nykaa-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/nykaa-seller-management/",

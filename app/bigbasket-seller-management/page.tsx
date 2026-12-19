@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "BigBasket Seller Management Agency | Online Grocery Growth in India",
   description: "BigBasket seller and brand management for online grocery in India: onboarding readiness, catalogue and pack-size strategy, search visibility, offers, availability and retail media.",
   alternates: { canonical: "https://dazzlecommerce.com/bigbasket-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/bigbasket-seller-management/",
