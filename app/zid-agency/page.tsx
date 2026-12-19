@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Zid Agency | Store Management & Growth in Saudi Arabia | Dazzle Commerce",
   description: "Zid agency for Saudi store management, marketing, SEO, PPC, CRO and retention. Zid Pay, Zid Ship and Arabic-first storefronts run end to end by one team.",
   alternates: { canonical: "https://dazzlecommerce.com/zid-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/zid-agency/",

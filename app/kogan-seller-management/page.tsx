@@ -4,12 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kogan Marketplace Seller Management Agency | Australia",
   description: "Kogan Marketplace seller management for Australia: curated seller onboarding, electronics and home listings, pricing, promotion, campaign planning and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/kogan-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kogan-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "PrestaShop Agency | Management & Growth | Dazzle Commerce",
   description: "PrestaShop agency for store management, multilingual SEO, PPC, CRO, retention, modules and performance. One team running your PrestaShop store end to end.",
   alternates: { canonical: "https://dazzlecommerce.com/prestashop-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/prestashop-agency/",

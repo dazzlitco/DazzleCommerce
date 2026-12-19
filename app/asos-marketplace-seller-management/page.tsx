@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ASOS Marketplace Seller Management Agency | Fashion Boutiques",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "ASOS Marketplace seller management: boutique application support, fashion listings, sizing and returns control, editorial imagery, promotion and campaign growth.",
   alternates: { canonical: "https://dazzlecommerce.com/asos-marketplace-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/asos-marketplace-seller-management/",

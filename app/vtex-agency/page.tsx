@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "VTEX Agency | Enterprise Commerce Management & Growth",
   description: "VTEX agency for enterprise commerce: implementation support, storefront, OMS, marketplace and B2B operations, SEO, PPC, CRO and retention, run end to end.",
   alternates: { canonical: "https://dazzlecommerce.com/vtex-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/vtex-agency/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Magalu Seller Management Agency | Brazil Marketplace Growth",
   description: "Magalu seller management for Brazil: Portuguese listings, Magalu Entregas fulfilment, instalment pricing, Magalu Ads, campaign planning and account operations.",
   alternates: { canonical: "https://dazzlecommerce.com/magalu-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/magalu-seller-management/",

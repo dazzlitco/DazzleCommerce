@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Depop Seller Management Agency | Fashion Resale Growth",
   description: "Depop seller management for fashion resale and vintage shops: listings, photos, pricing, offers, Boosted Listings, shipping and reviews, run as a real channel.",
   alternates: { canonical: "https://dazzlecommerce.com/depop-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/depop-seller-management/",

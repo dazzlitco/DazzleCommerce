@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Gmarket Seller Management Agency | South Korea Marketplace",
   description: "Gmarket seller management for South Korea: seller setup, Korean listings, ESM Plus operations, advertising, coupons, Smile Club promotions and local fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/gmarket-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/gmarket-seller-management/",

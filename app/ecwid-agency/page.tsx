@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ecwid Agency | Management & Growth | Dazzle Commerce",
   description: "Ecwid agency for store management, marketing, SEO, PPC, CRO, retention and multichannel selling. One team running your Ecwid by Lightspeed store end to end.",
   alternates: { canonical: "https://dazzlecommerce.com/ecwid-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecwid-agency/",

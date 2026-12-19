@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Falabella Seller Management Agency | Chile, Peru & Colombia",
   description: "Falabella seller management across Chile, Peru and Colombia: Spanish listings, department-store merchandising, fulfilment, sponsored products, campaigns and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/falabella-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/falabella-seller-management/",

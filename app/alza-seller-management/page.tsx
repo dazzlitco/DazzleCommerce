@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Alza Seller Management Agency | Czech & Slovak Marketplace",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Alza seller management for Czech and Slovak shoppers: partner onboarding support, electronics-led listings, Czech and Slovak content, pricing, fulfilment and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/alza-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/alza-seller-management/",

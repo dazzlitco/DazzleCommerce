@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Instagram Shopping Management Agency | Shops & Product Tags",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Instagram Shopping management: Meta Commerce Manager catalogs, product tags in posts, Reels and Stories, shop collections, creator content and Advantage+ catalog ads that turn discovery into sales.",
   alternates: { canonical: "https://dazzlecommerce.com/instagram-shopping-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/instagram-shopping-management/",
