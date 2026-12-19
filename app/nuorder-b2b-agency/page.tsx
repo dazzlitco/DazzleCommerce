@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "NuORDER Agency | B2B Wholesale Ordering & Catalogue Services",
-  description: "NuORDER by Lightspeed agency services: B2B catalogues, retailer ordering, ERP integration and wholesale operations for brands — subscription software, no guaranteed orders.",
+  description: "NuORDER by Lightspeed agency services: B2B catalogues, retailer ordering, ERP integration and wholesale operations for brands — subscription software, no.",
   alternates: { canonical: "https://dazzlecommerce.com/nuorder-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/nuorder-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "NuORDER Agency | B2B Wholesale Ordering & Catalogue Services", description: "NuORDER by Lightspeed agency services: B2B catalogues, retailer ordering, ERP integration and wholesale operations for brands — subscription software, no guaranteed orders.",
+    title: "NuORDER Agency | B2B Wholesale Ordering & Catalogue Services", description: "NuORDER by Lightspeed agency services: B2B catalogues, retailer ordering, ERP integration and wholesale operations for brands — subscription software, no.",
   },
   twitter: {
-    card: "summary_large_image", title: "NuORDER Agency | B2B Wholesale Ordering & Catalogue Services", description: "NuORDER by Lightspeed agency services: B2B catalogues, retailer ordering, ERP integration and wholesale operations for brands — subscription software, no guaranteed orders.",
+    card: "summary_large_image", title: "NuORDER Agency | B2B Wholesale Ordering & Catalogue Services", description: "NuORDER by Lightspeed agency services: B2B catalogues, retailer ordering, ERP integration and wholesale operations for brands — subscription software, no.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

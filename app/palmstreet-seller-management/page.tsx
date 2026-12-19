@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Palmstreet Seller Management | Live Plant & Collectibles Selling",
-  description: "Palmstreet seller management: seller approval, live shows for plants, crystals and collectibles, exact-plant listings, weather-safe shipping of live plants, community trust and repeat buyers.",
+  description: "Palmstreet seller management: seller approval, live shows for plants, crystals and collectibles, exact-plant listings, weather-safe shipping of live plants.",
   alternates: { canonical: "https://dazzlecommerce.com/palmstreet-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/palmstreet-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Palmstreet Seller Management | Live Plant & Collectibles Selling",
-    description: "Palmstreet seller management: seller approval, live shows for plants, crystals and collectibles, exact-plant listings, weather-safe shipping of live plants, community trust and repeat buyers.",
+    description: "Palmstreet seller management: seller approval, live shows for plants, crystals and collectibles, exact-plant listings, weather-safe shipping of live plants.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Palmstreet Seller Management | Live Plant & Collectibles Selling",
-    description: "Palmstreet seller management: seller approval, live shows for plants, crystals and collectibles, exact-plant listings, weather-safe shipping of live plants, community trust and repeat buyers.",
+    description: "Palmstreet seller management: seller approval, live shows for plants, crystals and collectibles, exact-plant listings, weather-safe shipping of live plants.",
   },
   other: {
     "twitter:label1": "Time to read",

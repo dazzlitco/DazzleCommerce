@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Naver Shopping Seller Management Agency | South Korea",
-  description: "Naver Shopping seller management for South Korea: Smart Store and Brand Store operations, Korean listings, Naver search and Shopping ads, Shopping Live, reviews and growth.",
+  description: "Naver Shopping seller management for South Korea: Smart Store and Brand Store operations, Korean listings, Naver search and Shopping ads, Shopping Live.",
   alternates: { canonical: "https://dazzlecommerce.com/naver-shopping-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/naver-shopping-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Naver Shopping Seller Management Agency | South Korea",
-    description: "Naver Shopping seller management for South Korea: Smart Store and Brand Store operations, Korean listings, Naver search and Shopping ads, Shopping Live, reviews and growth.",
+    description: "Naver Shopping seller management for South Korea: Smart Store and Brand Store operations, Korean listings, Naver search and Shopping ads, Shopping Live.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Naver Shopping Seller Management Agency | South Korea",
-    description: "Naver Shopping seller management for South Korea: Smart Store and Brand Store operations, Korean listings, Naver search and Shopping ads, Shopping Live, reviews and growth.",
+    description: "Naver Shopping seller management for South Korea: Smart Store and Brand Store operations, Korean listings, Naver search and Shopping ads, Shopping Live.",
   },
   other: {
     "twitter:label1": "Time to read",

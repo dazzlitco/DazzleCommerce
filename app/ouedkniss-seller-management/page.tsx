@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ouedkniss Seller Management | Algeria Classifieds",
-  description: "Ouedkniss seller management in Algeria: French and Arabic classifieds, cash-on-delivery culture, wilaya delivery, import and payment restrictions, scams and scale limits.",
+  description: "Ouedkniss seller management in Algeria: French and Arabic classifieds, cash-on-delivery culture, wilaya delivery, import and payment restrictions, scams.",
   alternates: { canonical: "https://dazzlecommerce.com/ouedkniss-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/ouedkniss-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Ouedkniss Seller Management | Algeria Classifieds",
-    description: "Ouedkniss seller management in Algeria: French and Arabic classifieds, cash-on-delivery culture, wilaya delivery, import and payment restrictions, scams and scale limits.",
+    description: "Ouedkniss seller management in Algeria: French and Arabic classifieds, cash-on-delivery culture, wilaya delivery, import and payment restrictions, scams.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ouedkniss Seller Management | Algeria Classifieds",
-    description: "Ouedkniss seller management in Algeria: French and Arabic classifieds, cash-on-delivery culture, wilaya delivery, import and payment restrictions, scams and scale limits.",
+    description: "Ouedkniss seller management in Algeria: French and Arabic classifieds, cash-on-delivery culture, wilaya delivery, import and payment restrictions, scams.",
   },
   other: {
     "twitter:label1": "Time to read",

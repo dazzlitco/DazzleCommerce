@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Next Seller Management Agency | UK Fashion & Home Marketplace Growth",
+  title: "Next Seller Management Agency | UK Fashion & Home Marketplace",
   description: "Next seller management for fashion and home brands: Next Label and THE BRANDS readiness, sizing content, seasonal drops and returns control.",
   alternates: { canonical: "https://dazzlecommerce.com/next-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/next-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Next Seller Management Agency | UK Fashion & Home Marketplace Growth",
+    title: "Next Seller Management Agency | UK Fashion & Home Marketplace",
     description: "Next seller management for fashion and home brands: Next Label and THE BRANDS readiness, sizing content, seasonal drops and returns control.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Next Seller Management Agency | UK Fashion & Home Marketplace Growth",
+    title: "Next Seller Management Agency | UK Fashion & Home Marketplace",
     description: "Next seller management for fashion and home brands: Next Label and THE BRANDS readiness, sizing content, seasonal drops and returns control.",
   },
   other: {

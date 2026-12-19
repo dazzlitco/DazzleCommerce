@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ozon Seller Management Agency | Ozon Global & Russia Growth",
-  description: "Ozon seller management including Ozon Global for foreign companies: Russian-language listings, FBO, FBS and realFBS fulfilment, Ozon advertising, promotions and pickup-point delivery across Russia.",
+  description: "Ozon seller management including Ozon Global for foreign companies: Russian-language listings, FBO, FBS and realFBS fulfilment, Ozon advertising, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/ozon-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/ozon-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Ozon Seller Management Agency | Ozon Global & Russia Growth",
-    description: "Ozon seller management including Ozon Global for foreign companies: Russian-language listings, FBO, FBS and realFBS fulfilment, Ozon advertising, promotions and pickup-point delivery across Russia.",
+    description: "Ozon seller management including Ozon Global for foreign companies: Russian-language listings, FBO, FBS and realFBS fulfilment, Ozon advertising, promotions.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ozon Seller Management Agency | Ozon Global & Russia Growth",
-    description: "Ozon seller management including Ozon Global for foreign companies: Russian-language listings, FBO, FBS and realFBS fulfilment, Ozon advertising, promotions and pickup-point delivery across Russia.",
+    description: "Ozon seller management including Ozon Global for foreign companies: Russian-language listings, FBO, FBS and realFBS fulfilment, Ozon advertising, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

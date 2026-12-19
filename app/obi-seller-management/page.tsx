@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OBI Marketplace Seller Management Agency | DIY Germany & Europe",
-  description: "OBI marketplace seller management for DIY and garden brands in Germany and Europe: curated partner range, German listings, standards, bulky delivery and seasonal projects.",
+  description: "OBI marketplace seller management for DIY and garden brands in Germany and Europe: curated partner range, German listings, standards, bulky delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/obi-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/obi-seller-management/",
     siteName: "Dazzle Commerce",
     title: "OBI Marketplace Seller Management Agency | DIY Germany & Europe",
-    description: "OBI marketplace seller management for DIY and garden brands in Germany and Europe: curated partner range, German listings, standards, bulky delivery and seasonal projects.",
+    description: "OBI marketplace seller management for DIY and garden brands in Germany and Europe: curated partner range, German listings, standards, bulky delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "OBI Marketplace Seller Management Agency | DIY Germany & Europe",
-    description: "OBI marketplace seller management for DIY and garden brands in Germany and Europe: curated partner range, German listings, standards, bulky delivery and seasonal projects.",
+    description: "OBI marketplace seller management for DIY and garden brands in Germany and Europe: curated partner range, German listings, standards, bulky delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OrangeShine Agency | LA Wholesale Fashion Marketplace Services",
-  description: "OrangeShine agency services: Los Angeles wholesale fashion catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel vendors.",
+  description: "OrangeShine agency services: Los Angeles wholesale fashion catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel.",
   alternates: { canonical: "https://dazzlecommerce.com/orangeshine-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/orangeshine-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "OrangeShine Agency | LA Wholesale Fashion Marketplace Services", description: "OrangeShine agency services: Los Angeles wholesale fashion catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel vendors.",
+    title: "OrangeShine Agency | LA Wholesale Fashion Marketplace Services", description: "OrangeShine agency services: Los Angeles wholesale fashion catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel.",
   },
   twitter: {
-    card: "summary_large_image", title: "OrangeShine Agency | LA Wholesale Fashion Marketplace Services", description: "OrangeShine agency services: Los Angeles wholesale fashion catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel vendors.",
+    card: "summary_large_image", title: "OrangeShine Agency | LA Wholesale Fashion Marketplace Services", description: "OrangeShine agency services: Los Angeles wholesale fashion catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

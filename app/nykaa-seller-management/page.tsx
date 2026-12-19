@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Nykaa Seller Management Agency | Beauty Brand Growth in India",
-  description: "Nykaa seller management for beauty and personal-care brands in India: curated onboarding readiness, catalogue and shade content, search visibility, campaigns, sampling and repeat-purchase operations.",
+  description: "Nykaa seller management for beauty and personal-care brands in India: curated onboarding readiness, catalogue and shade content, search visibility, campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/nykaa-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/nykaa-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Nykaa Seller Management Agency | Beauty Brand Growth in India",
-    description: "Nykaa seller management for beauty and personal-care brands in India: curated onboarding readiness, catalogue and shade content, search visibility, campaigns, sampling and repeat-purchase operations.",
+    description: "Nykaa seller management for beauty and personal-care brands in India: curated onboarding readiness, catalogue and shade content, search visibility, campaigns.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Nykaa Seller Management Agency | Beauty Brand Growth in India",
-    description: "Nykaa seller management for beauty and personal-care brands in India: curated onboarding readiness, catalogue and shade content, search visibility, campaigns, sampling and repeat-purchase operations.",
+    description: "Nykaa seller management for beauty and personal-care brands in India: curated onboarding readiness, catalogue and shade content, search visibility, campaigns.",
   },
   other: {
     "twitter:label1": "Time to read",

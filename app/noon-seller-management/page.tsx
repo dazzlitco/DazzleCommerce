@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "noon Seller Management Agency | KSA, UAE & Egypt",
   description:
-    "noon seller management for Saudi Arabia, the UAE and Egypt: Seller Lab operations, catalog and listings, Sponsored Products, campaign planning, bilingual Arabic and English content and growth.",
+    "noon seller management for Saudi Arabia, the UAE and Egypt: Seller Lab operations, catalog and listings, Sponsored Products, campaign planning, bilingual.",
   alternates: { canonical: "https://dazzlecommerce.com/noon-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "noon Seller Management Agency | KSA, UAE & Egypt",
     description:
-      "noon seller management for Saudi Arabia, the UAE and Egypt: Seller Lab operations, catalog and listings, Sponsored Products, campaign planning, bilingual Arabic and English content and growth.",
+      "noon seller management for Saudi Arabia, the UAE and Egypt: Seller Lab operations, catalog and listings, Sponsored Products, campaign planning, bilingual.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "noon Seller Management Agency | KSA, UAE & Egypt",
     description:
-      "noon seller management for Saudi Arabia, the UAE and Egypt: Seller Lab operations, catalog and listings, Sponsored Products, campaign planning, bilingual Arabic and English content and growth.",
+      "noon seller management for Saudi Arabia, the UAE and Egypt: Seller Lab operations, catalog and listings, Sponsored Products, campaign planning, bilingual.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Newegg Seller Management Agency | US Tech Marketplace Growth",
-  description: "Newegg seller management for tech brands: marketplace application and approval readiness, specification-led catalogue content, US fulfilment options, promotions and performance operations.",
+  description: "Newegg seller management for tech brands: marketplace application and approval readiness, specification-led catalogue content, US fulfilment options.",
   alternates: { canonical: "https://dazzlecommerce.com/newegg-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/newegg-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Newegg Seller Management Agency | US Tech Marketplace Growth",
-    description: "Newegg seller management for tech brands: marketplace application and approval readiness, specification-led catalogue content, US fulfilment options, promotions and performance operations.",
+    description: "Newegg seller management for tech brands: marketplace application and approval readiness, specification-led catalogue content, US fulfilment options.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Newegg Seller Management Agency | US Tech Marketplace Growth",
-    description: "Newegg seller management for tech brands: marketplace application and approval readiness, specification-led catalogue content, US fulfilment options, promotions and performance operations.",
+    description: "Newegg seller management for tech brands: marketplace application and approval readiness, specification-led catalogue content, US fulfilment options.",
   },
   other: {
     "twitter:label1": "Time to read",

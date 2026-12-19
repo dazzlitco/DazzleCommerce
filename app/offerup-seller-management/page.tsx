@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OfferUp Seller Management Agency | US Local Marketplace Growth",
-  description: "OfferUp seller management for US local sellers: local pickup listings, shipping-eligible products, promoted visibility, ratings and safe meetups from neighbourhood to nationwide.",
+  description: "OfferUp seller management for US local sellers: local pickup listings, shipping-eligible products, promoted visibility, ratings and safe meetups from.",
   alternates: { canonical: "https://dazzlecommerce.com/offerup-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/offerup-seller-management/",
     siteName: "Dazzle Commerce",
     title: "OfferUp Seller Management Agency | US Local Marketplace Growth",
-    description: "OfferUp seller management for US local sellers: local pickup listings, shipping-eligible products, promoted visibility, ratings and safe meetups from neighbourhood to nationwide.",
+    description: "OfferUp seller management for US local sellers: local pickup listings, shipping-eligible products, promoted visibility, ratings and safe meetups from.",
   },
   twitter: {
     card: "summary_large_image",
     title: "OfferUp Seller Management Agency | US Local Marketplace Growth",
-    description: "OfferUp seller management for US local sellers: local pickup listings, shipping-eligible products, promoted visibility, ratings and safe meetups from neighbourhood to nationwide.",
+    description: "OfferUp seller management for US local sellers: local pickup listings, shipping-eligible products, promoted visibility, ratings and safe meetups from.",
   },
   other: {
     "twitter:label1": "Time to read",

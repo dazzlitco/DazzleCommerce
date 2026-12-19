@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ONDC Seller Management Agency | India Open Network Commerce",
-  description: "ONDC seller management in India: seller-app selection and onboarding, catalog, logistics, pricing and compliance on the open network \u2014 honestly, not a single marketplace.",
+  description: "ONDC seller management in India: seller-app selection and onboarding, catalog, logistics, pricing and compliance on the open network \u2014 honestly, not.",
   alternates: { canonical: "https://dazzlecommerce.com/ondc-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/ondc-seller-management/", siteName: "Dazzle Commerce",
-    title: "ONDC Seller Management Agency | India Open Network Commerce", description: "ONDC seller management in India: seller-app selection and onboarding, catalog, logistics, pricing and compliance on the open network \u2014 honestly, not a single marketplace.",
+    title: "ONDC Seller Management Agency | India Open Network Commerce", description: "ONDC seller management in India: seller-app selection and onboarding, catalog, logistics, pricing and compliance on the open network \u2014 honestly, not.",
   },
   twitter: {
-    card: "summary_large_image", title: "ONDC Seller Management Agency | India Open Network Commerce", description: "ONDC seller management in India: seller-app selection and onboarding, catalog, logistics, pricing and compliance on the open network \u2014 honestly, not a single marketplace.",
+    card: "summary_large_image", title: "ONDC Seller Management Agency | India Open Network Commerce", description: "ONDC seller management in India: seller-app selection and onboarding, catalog, logistics, pricing and compliance on the open network \u2014 honestly, not.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

@@ -8,7 +8,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "OTTO Seller Management Agency | Germany",
   description:
-    "OTTO partner management for Germany: curated marketplace onboarding, German product content, home and fashion assortment, fulfilment and delivery performance, sponsored advertising and campaign planning.",
+    "OTTO partner management for Germany: curated marketplace onboarding, German product content, home and fashion assortment, fulfilment and delivery performance.",
   alternates: { canonical: "https://dazzlecommerce.com/otto-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "OTTO Seller Management Agency | Germany",
     description:
-      "OTTO partner management for Germany: curated marketplace onboarding, German product content, home and fashion assortment, fulfilment and delivery performance, sponsored advertising and campaign planning.",
+      "OTTO partner management for Germany: curated marketplace onboarding, German product content, home and fashion assortment, fulfilment and delivery performance.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "OTTO Seller Management Agency | Germany",
     description:
-      "OTTO partner management for Germany: curated marketplace onboarding, German product content, home and fashion assortment, fulfilment and delivery performance, sponsored advertising and campaign planning.",
+      "OTTO partner management for Germany: curated marketplace onboarding, German product content, home and fashion assortment, fulfilment and delivery performance.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,10 +7,10 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OpenSooq Seller Management Agency | MENA Classifieds Growth",
-  description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand capture.",
+  description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand.",
   alternates: { canonical: "https://dazzlecommerce.com/opensooq-seller-management/" },
-  openGraph: { images: ogDefaultImages, type: "article", locale: "en_US", url: "https://dazzlecommerce.com/opensooq-seller-management/", siteName: "Dazzle Commerce", title: "OpenSooq Seller Management Agency | MENA Classifieds Growth", description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand capture." },
-  twitter: { card: "summary_large_image", title: "OpenSooq Seller Management Agency | MENA Classifieds Growth", description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand capture." },
+  openGraph: { images: ogDefaultImages, type: "article", locale: "en_US", url: "https://dazzlecommerce.com/opensooq-seller-management/", siteName: "Dazzle Commerce", title: "OpenSooq Seller Management Agency | MENA Classifieds Growth", description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand." },
+  twitter: { card: "summary_large_image", title: "OpenSooq Seller Management Agency | MENA Classifieds Growth", description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand." },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 

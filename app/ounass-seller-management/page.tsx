@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ounass Seller Management Agency | Gulf Luxury E-Commerce Growth",
-  description: "Ounass seller management for luxury and premium brands in the Gulf: curated onboarding readiness, English and Arabic product content, presentation, service and seasonal campaigns.",
+  description: "Ounass seller management for luxury and premium brands in the Gulf: curated onboarding readiness, English and Arabic product content, presentation, service.",
   alternates: { canonical: "https://dazzlecommerce.com/ounass-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/ounass-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Ounass Seller Management Agency | Gulf Luxury E-Commerce Growth",
-    description: "Ounass seller management for luxury and premium brands in the Gulf: curated onboarding readiness, English and Arabic product content, presentation, service and seasonal campaigns.",
+    description: "Ounass seller management for luxury and premium brands in the Gulf: curated onboarding readiness, English and Arabic product content, presentation, service.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ounass Seller Management Agency | Gulf Luxury E-Commerce Growth",
-    description: "Ounass seller management for luxury and premium brands in the Gulf: curated onboarding readiness, English and Arabic product content, presentation, service and seasonal campaigns.",
+    description: "Ounass seller management for luxury and premium brands in the Gulf: curated onboarding readiness, English and Arabic product content, presentation, service.",
   },
   other: {
     "twitter:label1": "Time to read",

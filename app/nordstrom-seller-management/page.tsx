@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Nordstrom Marketplace Seller Management Agency | Curated US Fashion Growth",
-  description: "Nordstrom Marketplace seller management for fashion, shoe and beauty brands: curated application support, catalog and fit content, Nordy Club audience trading, US fulfilment, promotions and returns.",
+  title: "Nordstrom Seller Management Agency | Curated US Fashion",
+  description: "Nordstrom Marketplace seller management for fashion, shoe and beauty brands: curated application support, catalog and fit content, Nordy Club audience trading.",
   alternates: { canonical: "https://dazzlecommerce.com/nordstrom-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/nordstrom-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Nordstrom Marketplace Seller Management Agency | Curated US Fashion Growth",
-    description: "Nordstrom Marketplace seller management for fashion, shoe and beauty brands: curated application support, catalog and fit content, Nordy Club audience trading, US fulfilment, promotions and returns.",
+    title: "Nordstrom Seller Management Agency | Curated US Fashion",
+    description: "Nordstrom Marketplace seller management for fashion, shoe and beauty brands: curated application support, catalog and fit content, Nordy Club audience trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nordstrom Marketplace Seller Management Agency | Curated US Fashion Growth",
-    description: "Nordstrom Marketplace seller management for fashion, shoe and beauty brands: curated application support, catalog and fit content, Nordy Club audience trading, US fulfilment, promotions and returns.",
+    title: "Nordstrom Seller Management Agency | Curated US Fashion",
+    description: "Nordstrom Marketplace seller management for fashion, shoe and beauty brands: curated application support, catalog and fit content, Nordy Club audience trading.",
   },
   other: {
     "twitter:label1": "Time to read",

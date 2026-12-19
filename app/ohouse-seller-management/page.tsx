@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Ohouse Seller Management Agency | Today's House Korea Home & Interior",
-  description: "Ohouse (Today's House) seller management in Korea: interior community content, Korean furniture and home listings, delivery and installation, promotions and local-entity guidance.",
+  title: "Ohouse Seller Management Agency | Korea Home & Interior",
+  description: "Ohouse (Today's House) seller management in Korea: interior community content, Korean furniture and home listings, delivery and installation, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/ohouse-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ohouse-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Ohouse Seller Management Agency | Today's House Korea Home & Interior",
-    description: "Ohouse (Today's House) seller management in Korea: interior community content, Korean furniture and home listings, delivery and installation, promotions and local-entity guidance.",
+    title: "Ohouse Seller Management Agency | Korea Home & Interior",
+    description: "Ohouse (Today's House) seller management in Korea: interior community content, Korean furniture and home listings, delivery and installation, promotions.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ohouse Seller Management Agency | Today's House Korea Home & Interior",
-    description: "Ohouse (Today's House) seller management in Korea: interior community content, Korean furniture and home listings, delivery and installation, promotions and local-entity guidance.",
+    title: "Ohouse Seller Management Agency | Korea Home & Interior",
+    description: "Ohouse (Today's House) seller management in Korea: interior community content, Korean furniture and home listings, delivery and installation, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

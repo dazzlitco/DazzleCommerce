@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Paris.cl Seller Management | Chile Marketplace Agency",
-  description: "Paris.cl seller management in Chile: curated Cencosud department-store marketplace, Spanish listings, RUT and local entity checks, CLP pricing, Cyber events and Chilean logistics.",
+  description: "Paris.cl seller management in Chile: curated Cencosud department-store marketplace, Spanish listings, RUT and local entity checks, CLP pricing, Cyber events.",
   alternates: { canonical: "https://dazzlecommerce.com/paris-cl-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/paris-cl-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Paris.cl Seller Management | Chile Marketplace Agency",
-    description: "Paris.cl seller management in Chile: curated Cencosud department-store marketplace, Spanish listings, RUT and local entity checks, CLP pricing, Cyber events and Chilean logistics.",
+    description: "Paris.cl seller management in Chile: curated Cencosud department-store marketplace, Spanish listings, RUT and local entity checks, CLP pricing, Cyber events.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Paris.cl Seller Management | Chile Marketplace Agency",
-    description: "Paris.cl seller management in Chile: curated Cencosud department-store marketplace, Spanish listings, RUT and local entity checks, CLP pricing, Cyber events and Chilean logistics.",
+    description: "Paris.cl seller management in Chile: curated Cencosud department-store marketplace, Spanish listings, RUT and local entity checks, CLP pricing, Cyber events.",
   },
   other: {
     "twitter:label1": "Time to read",
