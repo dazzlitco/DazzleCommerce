@@ -819,7 +819,7 @@ export default function StockXSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="stx-closing">Selling on eBay too? Most resellers do. See <Link href="/ebay-seller-management/">eBay</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="stx-closing">Selling on eBay too? Most resellers do. See <Link href="/ebay-store-management/">eBay</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 

@@ -819,7 +819,7 @@ export default function PoshmarkSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="psh-closing">Selling pre-owned elsewhere too? See <Link href="/ebay-seller-management/">eBay</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="psh-closing">Selling pre-owned elsewhere too? See <Link href="/ebay-store-management/">eBay</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 
