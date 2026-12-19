@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bed Bath & Beyond Seller Management | Supplier & Drop-Ship Home Retail",
   description: "Bed Bath & Beyond seller and supplier management: the Overstock-era online brand, supplier-first routes, home catalogue, freight, returns and margin.",
   alternates: { canonical: "https://dazzlecommerce.com/bed-bath-and-beyond-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/bed-bath-and-beyond-seller-management/",

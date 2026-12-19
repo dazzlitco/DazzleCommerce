@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bloomingdale's Seller Management | Curated Luxury Marketplace US",
   description: "Bloomingdale's seller management for approved luxury and premium brands: curation and brand approval, editorial presentation, pricing integrity, fulfilment and returns in the United States.",
   alternates: { canonical: "https://dazzlecommerce.com/bloomingdales-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/bloomingdales-seller-management/",

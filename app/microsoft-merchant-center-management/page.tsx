@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Microsoft Merchant Center Management | Bing Shopping Product Feeds",
   description: "Microsoft Merchant Center management: Bing Shopping product feeds, Microsoft Advertising Shopping campaigns, eligibility, disapprovals and feed quality.",
   alternates: { canonical: "https://dazzlecommerce.com/microsoft-merchant-center-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/microsoft-merchant-center-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "CEL.ro Seller Management | Romanian Marketplace Agency",
   description: "CEL.ro seller management in Romania: Romanian listings in RON, electronics and home catalogue, VAT, EPR, GPSR, warranty, cash-on-delivery and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/cel-ro-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/cel-ro-seller-management/",

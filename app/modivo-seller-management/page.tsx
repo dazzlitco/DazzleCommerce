@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "MODIVO Seller Management | CEE Fashion Marketplace Agency",
   description: "MODIVO seller management for Central and Eastern Europe: fashion brand approval, local languages and currencies, sizing, returns, VAT, EPR, GPSR and DAC7.",
   alternates: { canonical: "https://dazzlecommerce.com/modivo-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/modivo-seller-management/",

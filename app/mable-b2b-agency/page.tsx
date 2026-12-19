@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Mable Agency | Wholesale Grocery & Distributor Marketplace Services",
   description: "Mable agency services for CPG brands: independent grocery and distributor marketplaces, dropship catalog, case pricing and order operations — no guaranteed distribution.",
   alternates: { canonical: "https://dazzlecommerce.com/mable-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/mable-b2b-agency/", siteName: "Dazzle Commerce",
     title: "Mable Agency | Wholesale Grocery & Distributor Marketplace Services", description: "Mable agency services for CPG brands: independent grocery and distributor marketplaces, dropship catalog, case pricing and order operations — no guaranteed distribution.",
   },

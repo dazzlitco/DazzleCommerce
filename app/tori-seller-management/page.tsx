@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tori Seller Management | Tori.fi Classifieds Finland Agency",
   description: "Tori.fi seller management for Finland: Finnish classified ads, used and new goods, local pickup, scam-safe messaging, pricing, consumer law, VAT and DAC7.",
   alternates: { canonical: "https://dazzlecommerce.com/tori-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tori-seller-management/",

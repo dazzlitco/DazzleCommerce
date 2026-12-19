@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "NuORDER Agency | B2B Wholesale Ordering & Catalogue Services",
   description: "NuORDER by Lightspeed agency services: B2B catalogues, retailer ordering, ERP integration and wholesale operations for brands — subscription software, no guaranteed orders.",
   alternates: { canonical: "https://dazzlecommerce.com/nuorder-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/nuorder-b2b-agency/", siteName: "Dazzle Commerce",
     title: "NuORDER Agency | B2B Wholesale Ordering & Catalogue Services", description: "NuORDER by Lightspeed agency services: B2B catalogues, retailer ordering, ERP integration and wholesale operations for brands — subscription software, no guaranteed orders.",
   },

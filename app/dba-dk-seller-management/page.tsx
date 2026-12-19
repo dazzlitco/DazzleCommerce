@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "DBA Seller Management | Danish Classifieds Agency (Den Blå Avis)",
   description: "DBA seller management for Denmark: Den Blå Avis classifieds for furniture, cars, electronics and used goods, Danish ads, business eligibility, safe payment, VAT, DAC7 and local logistics.",
   alternates: { canonical: "https://dazzlecommerce.com/dba-dk-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/dba-dk-seller-management/",

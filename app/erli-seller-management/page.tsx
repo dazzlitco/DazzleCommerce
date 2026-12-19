@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Erli Seller Management | Erli.pl Polish Marketplace Agency",
   description: "Erli.pl seller management for Poland: Polish listings, price competition beyond Allegro, parcel-locker delivery, PLN margins, VAT, EPR, GPSR and DAC7.",
   alternates: { canonical: "https://dazzlecommerce.com/erli-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/erli-seller-management/",

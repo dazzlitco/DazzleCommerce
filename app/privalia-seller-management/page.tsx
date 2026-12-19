@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Privalia Seller Management | Flash-Sale Fashion Spain, Italy, Mexico & Brazil",
   description: "Privalia seller management for flash-sale fashion brands: campaign slots, stock commitment, reference-price law, brand authorisation, sizing and returns in Spain, Italy, Mexico and Brazil.",
   alternates: { canonical: "https://dazzlecommerce.com/privalia-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/privalia-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "FashionGo Agency | US Wholesale Fashion Marketplace Services",
   description: "FashionGo agency services: wholesale fashion catalog, pack and MOQ strategy, imagery, buyer outreach and order operations for verified US retailers — no guaranteed orders.",
   alternates: { canonical: "https://dazzlecommerce.com/fashiongo-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/fashiongo-b2b-agency/", siteName: "Dazzle Commerce",
     title: "FashionGo Agency | US Wholesale Fashion Marketplace Services", description: "FashionGo agency services: wholesale fashion catalog, pack and MOQ strategy, imagery, buyer outreach and order operations for verified US retailers — no guaranteed orders.",
   },

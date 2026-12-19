@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "JCPenney Seller Management | Curated US Retail Marketplace",
   description: "JCPenney seller management for value-minded family brands: curated approval, US entity and tax, coupons and sale pricing, sizing, home and apparel ranges, fulfilment and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/jcpenney-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/jcpenney-seller-management/",

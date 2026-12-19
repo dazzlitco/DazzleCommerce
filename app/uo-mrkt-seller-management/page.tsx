@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "UO MRKT Seller Management | Urban Outfitters Invite-Only Marketplace",
   description: "UO MRKT seller management for vintage and independent sellers: invite-only curation, one-of-one listings, condition and authenticity, Gen Z presentation, shipping and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/uo-mrkt-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/uo-mrkt-seller-management/",

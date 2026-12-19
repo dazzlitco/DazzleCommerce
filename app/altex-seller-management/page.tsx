@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Altex Seller Management | Romanian Electronics Retail Partner",
   description: "Altex seller and partner management in Romania: curated retailer-first route, Romanian electronics catalogue, RON pricing, VAT, EPR, WEEE, warranty and service.",
   alternates: { canonical: "https://dazzlecommerce.com/altex-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/altex-seller-management/",

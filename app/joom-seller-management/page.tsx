@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Joom Seller Management | Cross-Border Value Marketplace",
   description: "Joom seller management: cross-border value ranges, shipping times, product safety and GPSR, price pressure, localisation, payouts and net margin.",
   alternates: { canonical: "https://dazzlecommerce.com/joom-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/joom-seller-management/",
