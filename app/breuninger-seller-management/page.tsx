@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Breuninger Seller Management Agency | Germany Premium Fashion Growth",
   description: "Breuninger seller management for premium fashion and lifestyle brands in Germany: curated brand onboarding readiness, German catalogue content, sizing, returns and seasonal trading.",
   alternates: { canonical: "https://dazzlecommerce.com/breuninger-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/breuninger-seller-management/",

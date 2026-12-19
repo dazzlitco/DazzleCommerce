@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "FirstCry Seller Management Agency | Baby, Kids & Maternity India",
   description: "FirstCry seller management for baby, kids and maternity brands in India: curated onboarding readiness, age-stage catalogues, safety compliance, search, promotions and repeat-purchase growth.",
   alternates: { canonical: "https://dazzlecommerce.com/firstcry-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/firstcry-seller-management/",

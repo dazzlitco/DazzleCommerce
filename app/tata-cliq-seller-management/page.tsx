@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tata CLiQ Seller Management Agency | India Fashion Marketplace Growth",
   description: "Tata CLiQ seller management for fashion brands in India: curated brand onboarding readiness, size-and-fit listing content, premium presentation, returns discipline and festive campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/tata-cliq-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tata-cliq-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "LotteON Seller Management Agency | Lotte Korea Marketplace Growth",
   description: "LotteON seller management in Korea: Lotte department-store, mart and homeshopping audiences plus open-market sellers, Korean listing content, L.POINT-aware promotions and seasonal campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/lotteon-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/lotteon-seller-management/",

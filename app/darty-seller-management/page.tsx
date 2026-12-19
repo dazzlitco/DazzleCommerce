@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Darty Seller Management Agency | France Appliance & Electronics Growth",
-  description: "Darty seller management for appliance and electronics brands in France: curated Fnac Darty marketplace onboarding, French catalogue content, service-led operations, promotions and compliance.",
+  description: "Darty seller management in France: sell on Darty — Fnac Darty marketplace, Darty Max after-sales expectations, kitchens and appliance service.",
   alternates: { canonical: "https://dazzlecommerce.com/darty-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/darty-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Darty Seller Management Agency | France Appliance & Electronics Growth",
-    description: "Darty seller management for appliance and electronics brands in France: curated Fnac Darty marketplace onboarding, French catalogue content, service-led operations, promotions and compliance.",
+    description: "Darty seller management in France: sell on Darty — Fnac Darty marketplace, Darty Max after-sales expectations, kitchens and appliance service.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Darty Seller Management Agency | France Appliance & Electronics Growth",
-    description: "Darty seller management for appliance and electronics brands in France: curated Fnac Darty marketplace onboarding, French catalogue content, service-led operations, promotions and compliance.",
+    description: "Darty seller management in France: sell on Darty — Fnac Darty marketplace, Darty Max after-sales expectations, kitchens and appliance service.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,74 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Darty?",
-    "a": "No. Darty is a curated French appliance and electronics retailer within the Fnac Darty group, and marketplace acceptance, category access and range fit sit with Darty. We prepare the range case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on Darty in France?",
+    "a": "As a vendeur partenaire on the Fnac Darty marketplace or through supplier routes, subject to category fit, French requirements and service capability. We prepare the dossier; Darty decides on acceptance."
   },
   {
-    "q": "How do Darty fees work?",
-    "a": "Expect category-dependent commission and possible service or fulfilment costs under the terms Darty offers you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product on the actual terms before any range is committed."
+    "q": "What are Darty seller fees?",
+    "a": "Commissions and any logistics or promotional charges vary by category and agreement, and installation, reprise and service provision belong in the margin too. We model actual offered terms, never invented percentages."
   },
   {
-    "q": "What do we need for France specifically?",
-    "a": "Plan for an EU or French VAT setup as applicable, French-language listings and customer care, energy labelling where relevant, and producer-responsibility registrations — WEEE/DEEE for electrical equipment, batteries and packaging EPR. We map them for your range before applying."
+    "q": "Who is eligible to sell on Darty?",
+    "a": "Businesses that can trade properly for France, meet labelling and safety rules, and service what they sell. For appliances, credible French repair and spare parts are effectively part of eligibility."
   },
   {
-    "q": "What categories fit Darty best?",
-    "a": "Large and small appliances, TV and audio, computing, phones, smart home and accessories with a clear specification and service story. Lines outside home technology rarely fit; we will say so before you spend on onboarding."
+    "q": "What is Darty Max and why should sellers care?",
+    "a": "Darty’s subscription repair service for household appliances. Subscribers think in years of working machines, so repairability, parts and longevity outsell small discounts."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually specification and trust clarity: missing dimensions, energy class or warranty detail, weak imagery, or delivery terms that lose against established brands. Darty shoppers weigh after-sales service heavily on big-ticket items."
+    "q": "How do soldes and Black Friday work at Darty?",
+    "a": "Soldes periods and reference prices are legally framed in France; Black Friday is a separate commercial peak. Both need stock, installers and lawful pricing planned early."
   },
   {
-    "q": "Who handles delivery, installation and after-sales?",
-    "a": "That depends on the model agreed with Darty, but its service reputation — delivery, installation and repair — sets a high bar for marketplace sellers too. We coordinate operations so the service promised on the listing is the service delivered."
+    "q": "Who installs appliances and takes the old one away?",
+    "a": "It depends on category and agreement, but livraison, installation and reprise must be answered on the listing. We make the route explicit and track failures."
   },
   {
-    "q": "Who owns the Darty account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "What fits Darty best?",
+    "a": "Électroménager, kitchens, televisions, computing and the accessories, parts and care around them — purchases where trust and service decide."
   },
   {
-    "q": "Can you run Darty alongside Fnac, Boulanger and Amazon.fr?",
-    "a": "Yes. One catalogue and stock pool can serve several French channels, with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Can Darty sit beside Fnac and Amazon.fr?",
+    "a": "Yes, with fascia discipline. Darty should carry the service-led expression of the range, priced coherently with Fnac and the generalists."
+  },
+  {
+    "q": "How does Darty Cuisine change appliance selling?",
+    "a": "It turns ovens, hobs, refrigeration and dishwashers into kitchen projects with design, fitting and installation attached. Brands that supply exact built-in dimensions, project imagery and installer-friendly documentation fit that world; loose-box listings do not."
+  },
+  {
+    "q": "What happens when a Darty customer needs a spare part in year five?",
+    "a": "That moment decides whether the contrat de confiance was real. We check parts availability and repair routes before launch, state them honestly on listings, and track SAV cases so year-five problems are answered rather than discovered in reviews."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Seller onboarding"
+    "value": "Trust",
+    "label": "Contrat de confiance"
   },
   {
     "icon": "fa-solid fa-bolt",
-    "value": "Fnac Darty",
-    "label": "Group reach"
+    "value": "Darty Max",
+    "label": "Repair subscribers"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Service-led",
-    "label": "Trust & after-sales"
+    "value": "SAV",
+    "label": "Service after sale"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Steadier",
-    "label": "Peak sell-through"
+    "value": "Cuisine",
+    "label": "Kitchen projects"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Darty marketplace access is curated within the Fnac Darty group — category fit and service standards decide acceptance, and Darty makes that call",
-  "Catalogue written in French for shoppers comparing specification, energy class and after-sales service, with delivery promises kept honest",
-  "Pricing modelled after commission, fulfilment, returns and French EPR costs, so a busy soldes period is also a profitable one"
+  "French service, spare-parts and guarantee arrangements tested before a single listing promises them",
+  "Darty Max-aware pricing: years of use and repairability sold alongside the ticket price",
+  "Kitchen, laundry and multimedia content in French, with installation and reprise answered"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +106,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Darty with a generic deck and no category-fit or service case, then hearing nothing back."
+    "title": "Service promise with nobody behind it",
+    "body": "Guarantee copy copied from home markets, no French repair route."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Compliance gaps",
-    "body": "Missing energy labels, DEEE registration or French documentation stalling seller setup."
+    "title": "Spare parts unmentionable",
+    "body": "No parts availability in a country legislating for durability."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Brand jargon instead of the product and specification terms French shoppers type."
+    "title": "Darty Max customers misunderstood",
+    "body": "Repair subscribers sold impulse discounts instead of longevity."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich appliance content, quietly losing every comparison."
+    "title": "Kitchen lines sold as loose boxes",
+    "body": "Ovens and hobs with no project, fitting or Darty Cuisine context."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during soldes and Black Friday because full-price listings never earned visibility."
+    "title": "Installation assumed, never arranged",
+    "body": "Built-in and heavy appliances delivered to bewildered households."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Delivery and installation times that do not match what the listing promised."
+    "title": "Breakdown demand out of stock",
+    "body": "Refrigerators and washers unavailable precisely when old ones die."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "Soldes, rentrée and Christmas arriving with no stock, content or promo plan."
+    "title": "Reviews full of SAV stories",
+    "body": "Reliability complaints unanswered while rivals look safer."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Bulky appliance returns and failed deliveries unplanned in pricing."
+    "title": "Energy and repairability gaps",
+    "body": "Mandatory French information missing or stale."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Warranty and installation questions answered late or in English only."
+    "title": "Dimensions that fail French kitchens",
+    "body": "Width, depth and door swing wrong for real homes."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero models out of stock in peak while slow variants tie up the warehouse."
+    "title": "Soldes improvisation",
+    "body": "Reference prices and periods handled without French law in mind."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-line models never marked down or re-presented, cash stuck in old stock."
+    "title": "Old appliance left behind",
+    "body": "Reprise unclear, customers stuck with the dead machine."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Accessories unattached",
-    "body": "Cables, mounts, filters, warranties and consumables never merchandised with the main product."
+    "title": "Fnac overlap unplanned",
+    "body": "Multimedia ranges priced incoherently across the group’s fascias."
   }
 ];
 
@@ -162,55 +172,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Darty Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "Darty Marketplace Onboarding",
+    "body": "Vendeur partenaire requirements, tax and category approval.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "French titles, specifications, energy data and imagery completed to retail standard."
+    "title": "French Technical Catalogue",
+    "body": "Energy, repairability, dimensions and guarantee data verified."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Darty SEO & Discovery",
-    "body": "Keyword research for how French shoppers search appliances and specifications.",
+    "title": "Darty.com Discovery",
+    "body": "Filters, brands and reliability signals matched to shoppers.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Soldes and deal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Darty Max-Aware Promotion",
+    "body": "Longevity, guarantee and lawful soldes mechanics.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Soldes, rentrée, Black Friday and Christmas planned with stock ready."
+    "title": "Delivery, Installation & Reprise",
+    "body": "Heavy-goods logistics with old appliances removed."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery, dimension graphics and content that survives comparison.",
+    "title": "Kitchen & Home Creative",
+    "body": "Room sets, scale diagrams and connection detail.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, accessory attachment and availability that complete baskets.",
+    "title": "Peace-of-Mind Conversion",
+    "body": "Parts, repair and service proof on the page.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by model and season, plus a route across French retail channels.",
+    "title": "After-Sales Analytics",
+    "body": "Repair, returns and complaint themes, plus channel advice.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +230,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Trust Research",
     "items": [
-      "Keyword research from French shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "Category, energy-label and attribute requirement mapping"
+      "Rival reliability reviews and service offers compared",
+      "Parts and repair coverage mapped by region",
+      "Kitchen and laundry project demand by season"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Pages SAV Can Keep",
     "items": [
-      "French titles with brand, model and key specification clear",
-      "Full dimensions, capacity, energy class and compatibility detail",
-      "Warranty, installation and what's-in-the-box information",
-      "Copy written for shoppers comparing across French appliance retail"
+      "Guarantee length and claim route in plain French",
+      "Spare-parts availability stated honestly",
+      "Dimensions, capacity, noise and energy complete",
+      "Installation and reprise terms before checkout"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — capacity, colour, size",
-      "Category placement matched to Darty's range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core models versus promotional heroes"
+      "Kitchens grouped as projects, not loose SKUs",
+      "Filters fed with capacity, width and energy",
+      "Built-in and freestanding never confused",
+      "Accessories and care attached to machines"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Longevity Care",
     "items": [
-      "Sell-through tracking by model, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Repair themes traced back to listing claims",
+      "Label and regulation changes applied promptly",
+      "Successor models linked, parts for old ones signposted",
+      "Seasonal content refreshed for projects and peaks"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across French appliance retail"
+    "Delivery and installation slots kept truthful",
+    "Reprise of old appliances coordinated",
+    "Breakdown-season availability protected"
   ],
   [
-    "Customer service coordination in French within retail response standards",
-    "Operational monitoring — dispatch, delivery, installation and ratings",
-    "Returns handling and root-cause tracking by product"
+    "French SAV triage with named owners",
+    "Repair and parts cases tracked to closure",
+    "Kitchen project orders watched end to end"
   ],
   [
-    "Promotion and deal-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Soldes, rentrée and project calendars aligned",
+    "Reporting on installed orders and service outcomes",
+    "Weekly fixes ranked by trust at risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from French shopper search behaviour",
-    "Title optimization with product and specification terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "French terms, brands and model references covered",
+    "Filter attributes complete for capacity and energy",
+    "Reliability and repairability visible where compared"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Room-scale first images for kitchens and laundry",
+    "Reviews answered, not merely accumulated",
+    "Project, rentrée and breakdown terms in season"
   ],
   [
-    "Price position against comparable French appliance ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across French marketplaces and retailers"
+    "Parts and accessories findable from the machine",
+    "Built-in dimensions unambiguous in search",
+    "Retired models pointing to successors and parts"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Deal-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories, warranties and consumables"
+    "Offers framed in years of use for Darty Max households",
+    "Lawful soldes and Black Friday mechanics",
+    "Installation, reprise and guarantee bundles"
   ],
   [
-    "Campaign timing built around soldes, rentrée and Black Friday",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Kitchen project campaigns in renovation season",
+    "Rentrée computing and first-flat lines",
+    "Emergency-replacement availability advertised honestly"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Darty and other French channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Margin after delivery, installation and service provision",
+    "Spend balanced across Fnac, Darty and generalists",
+    "Judged on kept orders and quiet SAV inboxes"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and installation performance tracking"
+    "SAV complaint themes read weekly in French",
+    "Repair times and parts delays tracked",
+    "Installation failure and damage monitored"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by model and season",
-    "Pricing monitoring across French appliance competitors"
+    "Guarantee case ageing with escalation rules",
+    "Stock for breakdown categories protected",
+    "Label, index and regulation changes watched"
   ],
   [
-    "Energy-label, DEEE and product-data maintenance",
-    "Soldes and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Kitchen project milestones and delivery dates",
+    "Soldes and seasonal calendar awareness",
+    "Exceptions owned, dated and closed"
   ]
 ];
 
@@ -378,107 +388,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and capacity graphics that prevent returns",
-    "Energy-class and what's-in-the-box visuals",
-    "Lifestyle context for appliance lines"
+    "Kitchen room sets with fitting detail",
+    "Laundry scale, connections and door swing",
+    "Television viewing distance and mounts",
+    "Control panels and interiors in French"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Soldes and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led models"
+    "Dimension diagrams for built-in appliances",
+    "Repairability and parts graphics where earned",
+    "Installation and reprise steps visualised",
+    "Care and accessory imagery for long ownership"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Specification check",
-  "Service check",
-  "Repeat purchase"
+  "Choose the retailer",
+  "Compare reliability",
+  "Book installation",
+  "Repaired for years"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "The Name Behind It",
     "items": [
-      "Price against comparable French appliance ranges",
-      "Range architecture, core models beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Darty trust transferred carefully",
+      "Reviews that mention service kindly",
+      "Guarantee without small-print games"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "The Right Fit",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, dimension and energy clarity",
-      "Stock availability kept honest in peak"
+      "Kitchen and laundry dimensions certain",
+      "Capacity for the household",
+      "Energy and noise for French homes"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Arrival and Removal",
     "items": [
-      "Ratings and responsive French customer care",
-      "Delivery and installation promises kept",
-      "Warranty and returns process explained before purchase"
+      "Delivery window kept",
+      "Installed and connected",
+      "Old machine taken away"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Years of Use",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Filter, accessory and consumable replenishment",
-      "Quality that earns the second purchase"
+      "Darty Max and repair routes",
+      "Spare parts when needed",
+      "Next project bought in trust"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Soldes peak",
-  "Post-peak"
+  "Service audit",
+  "Compliance & catalogue",
+  "Logistics proof",
+  "Launch",
+  "Projects / peaks",
+  "SAV review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "French Retail Calendar",
+    "title": "Darty’s Year",
     "items": [
-      "Soldes, rentrée, Black Friday and Christmas planned ahead",
-      "Ranges built around seasonal appliance demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Spring kitchen and renovation projects",
+      "Rentrée computing and small appliances",
+      "Black Friday screens, January soldes"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Trust Mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by model, not blanket cuts",
-      "Price monitoring across French channels during events"
+      "Longevity and guarantee before blunt discounts",
+      "Lawful reference prices in soldes",
+      "Installation and reprise bundles"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Peak and Breakdown Ops",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-model support inside event traffic"
+      "Installers and trucks booked for volume",
+      "Emergency categories never left empty",
+      "French SAV staffed for the surge after"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Peak",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Installed orders and repair themes together",
+      "Which promises customers believed",
+      "Range lessons for Fnac Darty reviews"
     ]
   }
 ];
@@ -488,111 +498,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Service Verdict",
+    "body": "French repair, parts and guarantee capability tested first."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "French keyword research, competitor range analysis, plus a margin model with fees, delivery and EPR costs in it."
+    "title": "Compliance & Setup",
+    "body": "Vendeur partenaire, tax and labelling requirements."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the French retail calendar, with named owners and target metrics."
+    "title": "Catalogue Build",
+    "body": "French pages SAV can keep, model by model."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before pushing promotions."
+    "title": "Logistics Proof",
+    "body": "Delivery, installation and reprise on real orders."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Deal events and visibility timed to peak, scaled into demand."
+    "title": "Trade Projects and Peaks",
+    "body": "Kitchens, rentrée, Black Friday and soldes."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent French channels."
+    "title": "Earn the Trust",
+    "body": "Range widened where service outcomes justify it."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file."
+    "goal": "Become a vendeur partenaire",
+    "fit": "Service audit, compliance and French catalogue."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, energy data, imagery and variants."
+    "goal": "Rescue after-sales ratings",
+    "fit": "SAV triage, parts clarity and review answers."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Darty SEO plus category placement and attribute completeness."
+    "goal": "Sell kitchen projects",
+    "fit": "Room sets, fitting detail and project timing."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Win breakdown demand",
+    "fit": "Availability, fast delivery and reprise."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for soldes and Black Friday."
+    "goal": "Run lawful soldes",
+    "fit": "Reference prices and French promotional rules."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "French customer care, delivery discipline and service promises kept."
+    "goal": "Speak to Darty Max households",
+    "fit": "Longevity and repairability-led offers."
   },
   {
-    "goal": "Clear end-of-line models",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Cut installation failures",
+    "fit": "Dimensions, built-in clarity and booked installers."
   },
   {
-    "goal": "Expand across France",
-    "fit": "Multi-channel strategy across Darty, Fnac and Amazon.fr on one catalogue plan."
+    "goal": "Balance Fnac and Darty",
+    "fit": "Group fascias priced and ranged coherently."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "French Appliance Focus",
-    "body": "Darty shoppers compare on specification, energy class and after-sales service, and we build listings that win that comparison."
+    "title": "Service First, Always",
+    "body": "No listing promises repair nobody will perform."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Darty; we prepare you properly and say so before you spend anything."
+    "title": "Contrat de Confiance Understood",
+    "body": "Trust treated as the product, machines included."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Darty Max Fluency",
+    "body": "Years of use sold to subscription households."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates big-ticket buying."
+    "title": "Kitchen Project Sense",
+    "body": "Appliances merchandised as rooms, not boxes."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Soldes Calendar Discipline",
-    "body": "Soldes, rentrée and Black Friday planned well ahead rather than reactively."
+    "title": "French Compliance Care",
+    "body": "Labels, indices and soldes law handled properly."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "SAV Data in Reporting",
+    "body": "Repair times and complaints beside revenue."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery and returns — less flattering, more useful."
+    "title": "Breakdown Availability",
+    "body": "Emergency categories protected all year."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Darty alongside Fnac and Amazon.fr, with catalogue and pricing kept in harmony."
+    "title": "Honest Refusals",
+    "body": "Unserviceable ranges flagged before onboarding."
   }
 ];
 
@@ -612,77 +622,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Cuisine Claire",
-    "sub": "Darty — small kitchen appliances",
+    "name": "Illustrative: laundry manufacturer",
+    "sub": "Darty — reliability scenario",
     "img": "/images/uk-case-kitchenary.webp",
     "alt": "Red cookware on a hob in a bright kitchen with wooden shelves",
-    "gallery": "Cuisine Claire specification rebuild",
-    "challenge": "Strong product, thin content: no dimension or energy detail and imagery that lost every comparison.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rebuild listings in French with full specifications and retail-grade imagery, then plan soldes stock a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core models.",
+    "gallery": "SAV and parts rebuild",
+    "challenge": "Good machines with guarantee copy from another market and no visible French repair route.",
+    "services": "Service mapping, catalogue and review care.",
+    "strategy": "Plain-French guarantee, parts availability, installation and reprise bundles.",
+    "result": "The intended direction: ratings that mention service kindly and fewer anxious returns.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Clearer",
+        "label": "Guarantee"
       },
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "Faster",
+        "label": "Repair routes"
       },
       {
         "value": "Steadier",
-        "label": "Full-price sales"
+        "label": "Ratings"
       }
     ]
   },
   {
-    "name": "Sonore Audio",
-    "sub": "Darty — headphones & audio",
+    "name": "Illustrative: built-in kitchen brand",
+    "sub": "Darty — Cuisine scenario",
     "img": "/images/elc-acquisition-2.webp",
     "alt": "Wireless headphones beside a closed laptop and phone",
-    "gallery": "Sonore seasonal range edit",
-    "challenge": "Slow variants tying up cash and rentrée moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
-    "metrics": [
-      {
-        "value": "Lower",
-        "label": "Stock age"
-      },
-      {
-        "value": "Higher",
-        "label": "Margin/season"
-      },
-      {
-        "value": "More",
-        "label": "Repeat buyers"
-      }
-    ]
-  },
-  {
-    "name": "Maison Connectée",
-    "sub": "Darty — smart home & living",
-    "img": "/images/fur-acquisition.webp",
-    "alt": "A furnished living room with artwork on the wall",
-    "gallery": "Maison Connectée deal-event creative",
-    "challenge": "Sales only on deal events, with accessories unattached and hero models unavailable in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Accessory attachment, peak availability planning, and promotion timing matched to the retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
+    "gallery": "Project merchandising",
+    "challenge": "Ovens and hobs listed as loose SKUs, fitting dimensions ambiguous, no room context.",
+    "services": "Kitchen architecture, creative and operations.",
+    "strategy": "Project groupings, dimension diagrams and installer coordination.",
+    "result": "The intended direction: kitchens bought as projects, fitted without rework.",
     "metrics": [
       {
         "value": "Larger",
-        "label": "Basket size"
+        "label": "Project baskets"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Fewer",
+        "label": "Fitting errors"
       },
+      {
+        "value": "Better",
+        "label": "Installation"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: refrigeration range",
+    "sub": "Darty — breakdown scenario",
+    "img": "/images/fur-acquisition.webp",
+    "alt": "A furnished living room with artwork on the wall",
+    "gallery": "Availability and reprise",
+    "challenge": "Refrigerators out of stock in summer breakdown season, old-appliance removal unclear.",
+    "services": "Stock planning, logistics and content.",
+    "strategy": "Protected emergency stock, honest delivery windows and reprise on the page.",
+    "result": "The intended direction: the brand households can actually get when the old fridge dies.",
+    "metrics": [
       {
         "value": "Higher",
-        "label": "Peak availability"
+        "label": "Availability"
+      },
+      {
+        "value": "Faster",
+        "label": "Replacement"
+      },
+      {
+        "value": "Quieter",
+        "label": "SAV inbox"
       }
     ]
   }
@@ -731,7 +741,7 @@ export default function DartySellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">Darty Seller Management</Pill>
               <h1>Darty Seller Management for Appliance Brands in France</h1>
-              <p className="lead">Darty is France's service-led appliance and electronics retailer, part of the Fnac Darty group, and marketplace access is curated rather than open. Category fit, specification quality and after-sales standards decide who trades, and presentation decides who sells. We prepare brands for that bar and run the catalogue like a French appliance concession, soldes included.</p>
+              <p className="lead">Darty built its name on the contrat de confiance and the red trucks: delivery, installation, reprise and a service après-vente French households actually believe in. Inside Fnac Darty today, with Darty Max subscription repair, Darty Cuisine studios and a marketplace of vendeurs partenaires, that promise has only sharpened. Brands that sell on Darty are not compared with anonymous sellers; they are compared with Darty itself. We manage ranges that can survive that comparison.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +791,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Darty seller challenges we solve</h2>
-            <p className="lead">Darty rewards brands that fit its home-technology architecture and can match its service reputation. Most stalled sellers have an onboarding, specification or delivery problem long before price is the issue.</p>
+            <h2>The contrat de confiance still sets the test at Darty</h2>
+            <p className="lead">A Darty customer has often chosen the retailer before the brand. Disappoint the service expectation and the listing, not just the order, is finished.</p>
           </div>
           <div className="dty-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +817,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Darty services</h2>
-            <p className="lead">Eight services covering the whole French appliance operation. On Darty, acceptance, specification depth and service capability gate everything else, so that is where the work starts.</p>
+            <h2>Darty services for brands that can be serviced</h2>
+            <p className="lead">Marketplace entry, French technical content, kitchen and appliance merchandising, and above all an after-sales story that holds up when a machine stops in year three.</p>
           </div>
           <div className="dty-services-grid">
             {services.map((sv) => (
@@ -819,7 +829,7 @@ export default function DartySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dty-closing">Selling in France elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider French picture.</p>
+          <p className="dty-closing">Darty is the trust-led leg of a French mix — see <Link href="/platforms/">all platforms we support</Link> for the others.</p>
         </div>
       </section>
 
@@ -830,11 +840,11 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery and installation reliability are the two things that most often hold a seller back.</p>
+            <h2>Seller operations under Fnac Darty standards</h2>
+            <p className="lead">Delivery windows, installation, removal of the old appliance, spare parts and repair routes. Darty operations begin where ordinary eCommerce thinks the job ended.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="dty-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Darty.</p>
+          <p className="dty-closing">Underneath sits our <Link href="/ecommerce-management/">eCommerce management</Link> discipline, extended into after-sales.</p>
         </div>
       </section>
 
@@ -845,8 +855,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and specification-led comparison both judge the listing before the shopper does.</p>
+            <h2>Darty product pages that promise only what SAV can keep</h2>
+            <p className="lead">Dimensions, capacity, energy, noise, repairability and guarantee — written in French, checked against manufacturer documents, and never promising service nobody will provide.</p>
           </div>
           <div className="dty-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +866,7 @@ export default function DartySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dty-closing">On the last few appliance brands we took on, most listings had no warranty or energy information. Adding it is usually free conversion and fewer returns.</p>
+          <p className="dty-closing">A guarantee claim with no French service route behind it is the fastest way to fail the contrat de confiance.</p>
         </div>
       </section>
 
@@ -867,11 +877,11 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Darty search &amp; organic visibility</h2>
-            <p className="lead">Darty discovery mixes site search, category browsing, deal events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Finding products on Darty.com</h2>
+            <p className="lead">Darty.com shoppers filter by brand, capacity, energy and availability, then read reviews for reliability. Attributes and honest ratings do the discovery work.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="dty-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="dty-closing">Darty.com reliability reviews and Google France need different work; our web method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +892,11 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Darty advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Darty centre on soldes, deal events and sponsored visibility where eligible. Timing them to the French retail calendar matters more than spend.</p>
+            <h2>Darty Max, guarantees and promotional economics</h2>
+            <p className="lead">Darty Max changes the maths: customers subscribed to repair think in years of use, not ticket price. Promotions, soldes and Black Friday offers should speak that language.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="dty-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="dty-closing">Soldes and Black Friday media still need discipline — see <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -897,8 +907,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in appliance comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Imagery for kitchens, laundry and living rooms</h2>
+            <p className="lead">Kitchens deserve room sets, laundry deserves scale and connections, televisions deserve viewing distance. Every image should reduce a service call.</p>
           </div>
           <div className="dty-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +925,7 @@ export default function DartySellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="dty-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="dty-closing">Kitchen sets and dimension diagrams come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -926,8 +936,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Darty, specification clarity, price and service do much of the selling.</p>
+            <h2>Why Darty customers pay for peace of mind</h2>
+            <p className="lead">Peace of mind closes Darty baskets: the right machine, installed properly, repairable for years, with a known name behind it.</p>
           </div>
           <div className="dty-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +961,7 @@ export default function DartySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dty-closing dty-closing-navy">A brand that only trades during soldes quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="dty-closing dty-closing-navy">A Darty Max household is buying years of working laundry. Sell longevity, not just a discount.</p>
         </div>
       </section>
 
@@ -962,8 +972,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>After-sales performance, watched like a hawk</h2>
+            <p className="lead">Repair times, parts availability, installation failures and complaint themes are seller health here. We watch them before Fnac Darty needs to ask.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +986,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The French retail calendar concentrates around soldes, rentrée, Black Friday and Christmas. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>Kitchens, rentrée and Black Friday at Darty</h2>
+            <p className="lead">Kitchen projects in spring, rentrée computing, autumn cooking, Black Friday screens, January soldes — and breakdowns all year, when availability wins.</p>
           </div>
           <div className="dty-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +1007,7 @@ export default function DartySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dty-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating soldes as a normal week is the common mistake.</p>
+          <p className="dty-closing">When a refrigerator dies in August, the brand in stock with fast delivery wins. Availability is a campaign.</p>
         </div>
       </section>
 
@@ -1008,8 +1018,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Darty growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>Becoming a vendeur partenaire, step by step</h2>
+            <p className="lead">Service capability first, compliance and catalogue next, campaigns last. Six stages in Darty’s own order of priorities.</p>
           </div>
           <div className="dty-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1030,7 @@ export default function DartySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dty-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="dty-closing">Service, parts and honest data first; promotion once the promise is true.</p>
         </div>
       </section>
 
@@ -1031,8 +1041,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Darty services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Darty help by brand objective</h2>
+            <p className="lead">Entry, after-sales rescue, kitchen growth or a Black Friday — the objective shapes the work.</p>
           </div>
           <div className="dty-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1064,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Darty</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>We manage Darty as a service company that sells</h2>
+            <p className="lead">Fnac Darty sells confidence with products attached. We manage brands accordingly, and flag ranges that cannot be serviced in France.</p>
           </div>
           <div className="dty-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1085,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Darty results &amp; case studies</h2>
-            <p className="lead">Three appliance brands in France with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Darty scenarios, honestly illustrative</h2>
+            <p className="lead">Illustrative scenarios, not client claims: typical Darty situations, the intervention needed and the direction it should move. No precise statistics invented.</p>
           </div>
           <div className="dty-case-grid">
             {cases.map((c) => (
@@ -1130,8 +1140,8 @@ export default function DartySellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Darty FAQs</h2>
-            <p className="lead">Eight questions that come up in most Darty conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Darty questions from appliance brands</h2>
+            <p className="lead">Vendeur partenaire eligibility, Darty Max and French rules raise the questions below. General matters live on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1140,8 +1150,8 @@ export default function DartySellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section dty-page final-cta-blue dty-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Darty</h2>
-          <p className="lead">Book a Darty audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Earn a place behind the red Darty trucks</h2>
+          <p className="lead">To sell on Darty, send your range and, just as importantly, your French service and spare-parts arrangements. We will test the promise before the paperwork.</p>
           <div className="btn-row dty-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Darty audit

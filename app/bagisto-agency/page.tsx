@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bagisto Agency | Laravel eCommerce Development, SEO & Growth",
   description: "Bagisto agency for Laravel-based stores: development, management, SEO, PPC and CRO, with honest advice on extensions, marketplace editions and hosting.",
   alternates: { canonical: "https://dazzlecommerce.com/bagisto-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/bagisto-agency/",

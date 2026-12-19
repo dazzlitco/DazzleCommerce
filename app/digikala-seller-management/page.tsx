@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Digikala Seller Management Agency | Iran Marketplace Growth",
   description: "Digikala seller management for brands selling in Iran: Persian catalogue content, seller onboarding readiness, promotions, fulfilment and honest guidance on local entity, import and payment constraints.",
   alternates: { canonical: "https://dazzlecommerce.com/digikala-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/digikala-seller-management/",

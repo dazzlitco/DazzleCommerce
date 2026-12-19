@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "CS-Cart Agency | Store & Multi-Vendor Marketplace Growth",
   description: "CS-Cart agency for stores and Multi-Vendor marketplaces: management, SEO, PPC, CRO and development, with honest advice on editions, add-ons and hosting.",
   alternates: { canonical: "https://dazzlecommerce.com/cs-cart-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/cs-cart-agency/",

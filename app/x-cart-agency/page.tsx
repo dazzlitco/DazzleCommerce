@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "X-Cart Agency | Automotive eCommerce Development & Growth",
   description: "X-Cart agency for automotive and general stores: development, management, SEO, PPC and CRO, with honest advice on editions, add-ons and legacy upgrades.",
   alternates: { canonical: "https://dazzlecommerce.com/x-cart-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/x-cart-agency/",

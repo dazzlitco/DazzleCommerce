@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Spree Agency | Spree Commerce Development, SEO & Growth",
   description: "Spree agency for Spree Commerce stores: headless development, management, SEO, PPC and CRO, with honest advice on self-hosting, Rails talent and total cost.",
   alternates: { canonical: "https://dazzlecommerce.com/spree-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/spree-agency/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Auchan Seller Management Agency | France Retail & Marketplace Growth",
   description: "Auchan seller management for brands in France: curated marketplace and retail onboarding readiness, French catalogue content, promotions, drive and delivery operations and compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/auchan-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/auchan-seller-management/",

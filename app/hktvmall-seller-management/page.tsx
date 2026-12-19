@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "HKTVmall Seller Management Agency | Hong Kong Marketplace Growth",
   description: "HKTVmall seller management for Hong Kong brands: merchant onboarding readiness, Traditional Chinese catalogue content, supermarket and general-merchandise discovery, promotions, live commerce and fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/hktvmall-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/hktvmall-seller-management/",

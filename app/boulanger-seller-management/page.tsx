@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Boulanger Seller Management Agency | France Appliance & Electronics Growth",
-  description: "Boulanger seller management for appliance and electronics brands in France: curated marketplace onboarding, French catalogue content, energy-label compliance, promotions and service operations.",
+  description: "Boulanger seller management in France: sell on Boulanger — marketplace onboarding, French appliance listings, energy labels and soldes trading.",
   alternates: { canonical: "https://dazzlecommerce.com/boulanger-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/boulanger-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Boulanger Seller Management Agency | France Appliance & Electronics Growth",
-    description: "Boulanger seller management for appliance and electronics brands in France: curated marketplace onboarding, French catalogue content, energy-label compliance, promotions and service operations.",
+    description: "Boulanger seller management in France: sell on Boulanger — marketplace onboarding, French appliance listings, energy labels and soldes trading.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Boulanger Seller Management Agency | France Appliance & Electronics Growth",
-    description: "Boulanger seller management for appliance and electronics brands in France: curated marketplace onboarding, French catalogue content, energy-label compliance, promotions and service operations.",
+    description: "Boulanger seller management in France: sell on Boulanger — marketplace onboarding, French appliance listings, energy labels and soldes trading.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,74 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Boulanger?",
-    "a": "No. Boulanger is a curated French appliance and electronics retailer, and marketplace acceptance, category access and range fit sit with Boulanger. We prepare the range case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on Boulanger in France?",
+    "a": "Through its marketplace and supplier routes, subject to category fit, French business and tax requirements and complete product compliance. We prepare the dossier and catalogue; Boulanger decides on acceptance."
   },
   {
-    "q": "How do Boulanger fees work?",
-    "a": "Expect category-dependent commission and possible service or fulfilment costs under the terms Boulanger offers you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product on the actual terms before any range is committed."
+    "q": "What are Boulanger seller fees?",
+    "a": "Commissions and any logistics or promotional charges vary by category and agreement, with éco-participation and service costs on top for appliances. We model margin on actual offered terms, never invented rates."
   },
   {
-    "q": "What do we need for France specifically?",
-    "a": "Plan for an EU or French VAT setup as applicable, French-language listings and customer care, energy labelling where relevant, and producer-responsibility registrations — WEEE/DEEE for electrical equipment, batteries and packaging EPR. We map them for your range before applying."
+    "q": "Who is eligible to sell on Boulanger?",
+    "a": "Businesses that can trade and invoice properly for France, meet labelling and safety rules, and deliver and service products reliably. Heavy appliances also need credible installation and reprise answers."
   },
   {
-    "q": "What categories fit Boulanger best?",
-    "a": "Large and small appliances, TV and audio, computing, phones, smart home and related accessories with a clear specification and service story. Lines outside home technology rarely fit; we will say so before you spend on onboarding."
+    "q": "Why do energy labels and the indice de réparabilité matter so much?",
+    "a": "They are mandatory or expected information in France and real comparison tools for shoppers. Missing or wrong data can block listings and certainly loses trust."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually specification and total-cost clarity: missing dimensions, energy class or compatibility, weak imagery, or delivery and installation terms that lose against established brands. Boulanger shoppers compare carefully on big-ticket items."
+    "q": "How do French soldes rules affect Boulanger sellers?",
+    "a": "Sale periods and reference prices are legally framed, so discounts must be built lawfully and in advance. French Days and Black Friday sit alongside, with their own mechanics."
   },
   {
-    "q": "Who handles delivery, installation and returns?",
-    "a": "That depends on the model agreed with Boulanger, but delivery, installation, old-appliance removal and after-sales expectations are high in French appliance retail. We coordinate operations so the service promised on the listing is the service delivered."
+    "q": "Who installs appliances and removes the old one?",
+    "a": "It depends on category and agreement, but customers expect livraison, installation and reprise to be answered on the listing. We make the route explicit and track outcomes."
   },
   {
-    "q": "Who owns the Boulanger account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "What sells best at Boulanger?",
+    "a": "Électroménager, televisions, computing, phones, small appliances and the services and accessories around them — considered purchases where advice beats impulse."
   },
   {
-    "q": "Can you run Boulanger alongside Darty and Amazon.fr?",
-    "a": "Yes. One catalogue and stock pool can serve several French channels, with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Can Boulanger sit beside Amazon.fr and Cdiscount?",
+    "a": "Yes. Boulanger is the specialist, service-led expression of the range, provided prices and soldes discipline stay coherent across channels."
+  },
+  {
+    "q": "What about rental, reconditioned and second-life lines at Boulanger?",
+    "a": "Boulanger has leaned into services, repair, rental and reconditioned products alongside new ranges, reflecting French durability expectations. If your brand can support parts, refurbishment or long guarantees, that story belongs in the range case, with condition and warranty stated without ambiguity."
+  },
+  {
+    "q": "How important is retrait en magasin on Boulanger.fr?",
+    "a": "Important for multimedia and small appliances especially. French shoppers check store availability before travelling, so stock data, collection times and store-level accuracy are conversion work, not logistics footnotes."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Seller onboarding"
+    "value": "Specialist",
+    "label": "Électroménager & multimédia"
   },
   {
     "icon": "fa-solid fa-bolt",
-    "value": "Appliances",
-    "label": "French specialism"
+    "value": "Advice",
+    "label": "In store and online"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Service-led",
-    "label": "Delivery & installation"
+    "value": "Services",
+    "label": "Installation & reprise"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Steadier",
-    "label": "Peak sell-through"
+    "value": "Regulated",
+    "label": "Labels & repairability"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Boulanger marketplace access is curated, not open registration — category fit and service capability decide acceptance, and Boulanger makes that call",
-  "Catalogue written in French for shoppers comparing specification, energy class and total cost, with delivery and installation promises kept honest",
-  "Pricing modelled after commission, fulfilment, returns and French EPR costs, so a busy soldes period is also a profitable one"
+  "French product sheets with classe énergétique, indice de réparabilité, capacity, noise and dimensions complete",
+  "Delivery, installation, reprise of the old appliance and guarantee answers on every heavy line",
+  "Soldes, French Days and Black Friday planned inside French promotional rules, éco-participation included"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +106,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Boulanger with a generic deck and no category-fit or service case, then hearing nothing back."
+    "title": "Energy label missing or outdated",
+    "body": "Appliances blocked or distrusted because mandatory information is wrong."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Compliance gaps",
-    "body": "Missing energy labels, DEEE registration or French documentation stalling seller setup."
+    "title": "Repairability index ignored",
+    "body": "French shoppers compare indice de réparabilité; blank fields lose the argument."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Brand jargon instead of the product and specification terms French shoppers type."
+    "title": "Dimensions in the wrong spirit",
+    "body": "Depth, door swing and staircase access never considered until delivery day."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich appliance content, quietly losing every comparison."
+    "title": "No installation or reprise answer",
+    "body": "Customers unsure who connects the machine and removes the old one."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during soldes and Black Friday because full-price listings never earned visibility."
+    "title": "English leftovers in French sheets",
+    "body": "Programme names, units and warnings copied from another market."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Delivery and installation times that do not match what the listing promised."
+    "title": "Noise and capacity buried",
+    "body": "The two facts apartment dwellers filter by, hidden in prose."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "Soldes, rentrée and Christmas arriving with no stock, content or promo plan."
+    "title": "Soldes rules treated casually",
+    "body": "Reference prices and sale periods handled as if France had no law."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Bulky appliance returns and failed deliveries unplanned in pricing."
+    "title": "Television specs without usage",
+    "body": "Panel and refresh stated, gaming, sport and room size never advised."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Specification and installation questions answered late or in English only."
+    "title": "Student rentrée missed",
+    "body": "Laptops, small appliances and first-flat lines arriving after September."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero models out of stock in peak while slow variants tie up the warehouse."
+    "title": "Spare parts silence",
+    "body": "No parts availability story in a country that legislates for repair."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-line models never marked down or re-presented, cash stuck in old stock."
+    "title": "Reconditioned lines confused with new",
+    "body": "Condition and guarantee unclear beside Boulanger’s own offers."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Accessories unattached",
-    "body": "Cables, mounts, filters, warranties and consumables never merchandised with the main product."
+    "title": "Retrait en magasin forgotten",
+    "body": "Availability written only for home delivery shoppers."
   }
 ];
 
@@ -162,55 +172,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Boulanger Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "Boulanger Marketplace Onboarding",
+    "body": "French business, tax and category requirements handled in order.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "French titles, specifications, energy data and imagery completed to retail standard."
+    "title": "Technical French Catalogue",
+    "body": "Energy, repairability, capacity, noise and dimension data verified."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Boulanger SEO & Discovery",
-    "body": "Keyword research for how French shoppers search appliances and specifications.",
+    "title": "Boulanger Filters & Discovery",
+    "body": "Attributes and categories matched to how France shops appliances.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Soldes and deal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Lawful Promotion Design",
+    "body": "Soldes, French Days and Black Friday inside French rules.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Soldes, rentrée, Black Friday and Christmas planned with stock ready."
+    "title": "Installation & Reprise Coordination",
+    "body": "Heavy delivery, connection and old-appliance removal."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery, dimension graphics and content that survives comparison.",
+    "title": "Advice-Grade Creative",
+    "body": "Scale, interior, controls and connection imagery in French.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, accessory attachment and availability that complete baskets.",
+    "title": "Considered-Purchase Conversion",
+    "body": "Ten-year confidence: guarantee, parts and repairability.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by model and season, plus a route across French retail channels.",
+    "title": "French Channel Analytics",
+    "body": "Sell-through by season and service outcome, plus next steps.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +230,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Specialist Research",
     "items": [
-      "Keyword research from French shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "Category, energy-label and attribute requirement mapping"
+      "Rival machines compared on capacity, noise and energy",
+      "French household sizes and apartment constraints",
+      "Price points after éco-participation"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Fiches Produits in French",
     "items": [
-      "French titles with brand, model and key specification clear",
-      "Full dimensions, capacity, energy class and compatibility detail",
-      "Warranty, installation and what's-in-the-box information",
-      "Copy written for shoppers comparing across French appliance retail"
+      "Classe énergétique and indice de réparabilité displayed",
+      "Dimensions, weight, programmes and consumption",
+      "Guarantee, spare parts and installation terms",
+      "Manufacturer documentation matched exactly"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — capacity, colour, size",
-      "Category placement matched to Boulanger's range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core models versus promotional heroes"
+      "Filters fed: width, capacity, energy, brand",
+      "New, reconditioned and rental-adjacent lines kept clear",
+      "Accessories attached: hoses, mounts, filters",
+      "Student and first-flat groupings for la rentrée"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Compliance Care",
     "items": [
-      "Sell-through tracking by model, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Label and regulation changes applied promptly",
+      "Model successors linked, dead models retired",
+      "Returns traced to dimension or advice gaps",
+      "Seasonal sheets refreshed before each peak"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across French appliance retail"
+    "Stock and delivery slots accurate for heavy goods",
+    "Installation and reprise partners coordinated",
+    "Retrait en magasin expectations kept honest"
   ],
   [
-    "Customer service coordination in French within retail response standards",
-    "Operational monitoring — dispatch, delivery, installation and ratings",
-    "Returns handling and root-cause tracking by product"
+    "French customer care for delivery and guarantee questions",
+    "Damage and failed-installation cases tracked",
+    "Spare-parts and repair routes signposted"
   ],
   [
-    "Promotion and deal-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Soldes and rentrée calendars on one operating page",
+    "Reporting on kept, installed orders",
+    "Weekly fixes ranked by staircase failures avoided"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from French shopper search behaviour",
-    "Title optimization with product and specification terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "French product terms and model references both covered",
+    "Every filterable attribute completed, because filters are search",
+    "Energy and repairability data present where shoppers compare"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "First image showing true scale in a French home",
+    "Ratings protected by accurate noise and capacity claims",
+    "Rentrée, heating and cooling terms in season"
   ],
   [
-    "Price position against comparable French appliance ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across French marketplaces and retailers"
+    "Accessories surfaced beside the machines they fit",
+    "Reconditioned condition stated without ambiguity",
+    "Discontinued models tidied so advice stays current"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Deal-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories, warranties and consumables"
+    "Soldes offers built on lawful reference prices",
+    "French Days and Black Friday mechanics separated by intent",
+    "Bundles with installation, reprise and extended guarantee"
   ],
   [
-    "Campaign timing built around soldes, rentrée and Black Friday",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Student and first-flat campaigns before la rentrée",
+    "Television demand around sport and Black Friday",
+    "Energy-saving angles where the label earns them"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Boulanger and other French channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Margin tested after delivery, installation and éco-participation",
+    "Spend weighed across French specialist and generalist channels",
+    "Judged on installed orders, not clicks"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and installation performance tracking"
+    "Reviews read for noise, reliability and service themes",
+    "Compliance flags and label requests cleared fast",
+    "Delivery, installation and reprise completion tracked"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by model and season",
-    "Pricing monitoring across French appliance competitors"
+    "Damage by carrier, region and model",
+    "Guarantee and repair case ageing watched",
+    "Stock age before model years and labels change"
   ],
   [
-    "Energy-label, DEEE and product-data maintenance",
-    "Soldes and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "French regulatory changes monitored continuously",
+    "Soldes, rentrée and weather calendar awareness",
+    "Exceptions with named owners"
   ]
 ];
 
@@ -378,107 +388,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and capacity graphics that prevent returns",
-    "Energy-class and what's-in-the-box visuals",
-    "Lifestyle context for appliance lines"
+    "Machines at scale in French kitchens and laundry rooms",
+    "Interior, drum, shelf and control-panel detail",
+    "Dimension and door-swing diagrams",
+    "Connection and installation photography"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Soldes and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led models"
+    "Television size against sofas and room distances",
+    "Noise, capacity and energy graphics in French",
+    "Student first-flat sets where relevant",
+    "Reconditioned condition shown honestly"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Specification check",
-  "Delivery / installation check",
-  "Repeat purchase"
+  "Filter by need",
+  "Compare labels",
+  "Book delivery",
+  "Installed at home"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "The Right Machine",
     "items": [
-      "Price against comparable French appliance ranges",
-      "Range architecture, core models beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Capacity and dimensions for the household",
+      "Noise and energy for apartment life",
+      "Programmes people will actually use"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Ten-Year Confidence",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, dimension and energy clarity",
-      "Stock availability kept honest in peak"
+      "Repairability index and spare parts",
+      "Guarantee explained in French",
+      "Brand service network visible"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Arrival Without Drama",
     "items": [
-      "Ratings and responsive French customer care",
-      "Delivery and installation promises kept",
-      "Returns and warranty process explained before purchase"
+      "Delivery slot, staircase and installation",
+      "Old appliance taken away",
+      "Packaging and connection handled"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Living With It",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Filter, accessory and consumable replenishment",
-      "Quality that earns the second purchase"
+      "Filters, accessories and care products",
+      "Repair rather than replacement",
+      "Next appliance bought with advice"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Soldes peak",
-  "Post-peak"
+  "Compliance",
+  "French catalogue",
+  "Logistics proof",
+  "Launch",
+  "Rentrée / soldes",
+  "Service review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "French Retail Calendar",
+    "title": "The French Specialist Year",
     "items": [
-      "Soldes, rentrée, Black Friday and Christmas planned ahead",
-      "Ranges built around seasonal appliance demand",
-      "Stock and delivery capacity planned against peak demand"
+      "La rentrée: laptops and first flats",
+      "Black Friday televisions and multimedia",
+      "January and summer soldes, lawfully run"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Promotional Rules",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by model, not blanket cuts",
-      "Price monitoring across French channels during events"
+      "Reference prices and sale periods respected",
+      "Éco-participation clear in every price",
+      "Installation and reprise bundles over blunt cuts"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Peak Operations",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-model support inside event traffic"
+      "Two-person delivery and installers booked for volume",
+      "Regional stock, north to south",
+      "French care staffed for delivery questions"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Peak",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Installed orders once returns settle",
+      "Which labels and indices shoppers chose",
+      "Range lessons for the next season"
     ]
   }
 ];
@@ -488,111 +498,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Compliance Audit",
+    "body": "Labels, repairability, documents and French obligations checked."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "French keyword research, competitor range analysis, plus a margin model with fees, delivery and EPR costs in it."
+    "title": "Seller Setup",
+    "body": "Business, tax and marketplace requirements assembled."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the French retail calendar, with named owners and target metrics."
+    "title": "Advice-Grade Build",
+    "body": "Fiches produits, diagrams and French creative per model."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before pushing promotions."
+    "title": "Logistics Proof",
+    "body": "Delivery, installation and reprise tested for real."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Deal events and visibility timed to peak, scaled into demand."
+    "title": "Seasonal Trading",
+    "body": "Rentrée, Black Friday and soldes layered in."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent French channels."
+    "title": "Widen the Range",
+    "body": "Categories added where service can follow."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file."
+    "goal": "Enter the Boulanger marketplace",
+    "fit": "French compliance, catalogue and logistics proof."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, energy data, imagery and variants."
+    "goal": "Fix blocked appliance listings",
+    "fit": "Energy labels, repairability and attribute completion."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Boulanger SEO plus category placement and attribute completeness."
+    "goal": "Be found in the filters",
+    "fit": "Capacity, width, noise and energy data."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Run lawful soldes",
+    "fit": "Reference prices, stock and French rules."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for soldes and Black Friday."
+    "goal": "Win la rentrée",
+    "fit": "Student and first-flat ranges stocked in summer."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "French customer care, delivery discipline and installation promises kept."
+    "goal": "Cut failed deliveries",
+    "fit": "Dimensions, staircase checks and installation clarity."
   },
   {
-    "goal": "Clear end-of-line models",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Sell repairability",
+    "fit": "Index, spare parts and guarantee storytelling."
   },
   {
-    "goal": "Expand across France",
-    "fit": "Multi-channel strategy across Boulanger, Darty and Amazon.fr on one catalogue plan."
+    "goal": "Balance French channels",
+    "fit": "Specialist and generalist prices kept coherent."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "French Appliance Focus",
-    "body": "Boulanger shoppers compare on specification, energy class and service, and we build listings that win that comparison."
+    "title": "Specialist Respect",
+    "body": "Boulanger managed as an adviser, not a bazaar."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Boulanger; we prepare you properly and say so before you spend anything."
+    "title": "French Compliance Fluency",
+    "body": "Labels, indices, éco-participation and soldes law in the plan."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Advice-Grade Content",
+    "body": "Product sheets that answer a vendeur’s questions."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates big-ticket buying."
+    "title": "Heavy-Goods Realism",
+    "body": "Staircases, installation and reprise considered early."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Soldes Calendar Discipline",
-    "body": "Soldes, rentrée and Black Friday planned well ahead rather than reactively."
+    "title": "Repair Culture Understood",
+    "body": "Spare parts and longevity sold as virtues."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Seasonal French Timing",
+    "body": "Rentrée and soldes prepared, not chased."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery and returns — less flattering, more useful."
+    "title": "Installed-Order Reporting",
+    "body": "Delivery and service outcomes included."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Boulanger alongside Darty and Amazon.fr, with catalogue and pricing kept in harmony."
+    "title": "Honest Range Advice",
+    "body": "Lines that cannot be serviced are flagged first."
   }
 ];
 
@@ -612,77 +622,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Sonore Audio",
-    "sub": "Boulanger — headphones & audio",
+    "name": "Illustrative: laundry brand",
+    "sub": "Boulanger — washing machines scenario",
     "img": "/images/elc-insight-seo.webp",
     "alt": "A desk with a monitor, keyboard and headphones under pink light",
-    "gallery": "Sonore specification rebuild",
-    "challenge": "Strong product, thin content: no specification tables and imagery that lost every grid comparison.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rebuild listings in French with full specifications and retail-grade imagery, then plan Black Friday stock a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core models.",
+    "gallery": "Labels and filter rebuild",
+    "challenge": "Capable machines invisible in filters, energy and repairability data incomplete, noise buried.",
+    "services": "Compliance, technical catalogue and creative.",
+    "strategy": "Complete French fiches, dimension diagrams and installation-plus-reprise bundles.",
+    "result": "The intended direction: machines found, compared fairly and installed without drama.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Complete",
+        "label": "Labels"
       },
       {
         "value": "Fewer",
-        "label": "Returns"
+        "label": "Failed deliveries"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price sales"
+        "value": "Stronger",
+        "label": "Filter visibility"
       }
     ]
   },
   {
-    "name": "Cuisine Claire",
-    "sub": "Boulanger — small kitchen appliances",
+    "name": "Illustrative: television range",
+    "sub": "Boulanger — multimédia scenario",
     "img": "/images/uk-case-kitchenary.webp",
     "alt": "Red cookware on a hob in a bright kitchen with wooden shelves",
-    "gallery": "Cuisine Claire seasonal range edit",
-    "challenge": "Slow variants tying up cash and rentrée moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
+    "gallery": "Room-size advice and Black Friday",
+    "challenge": "Panels sold on inches alone, no gaming or sport guidance, mounts unattached.",
+    "services": "Advice content, bundles and peak stock.",
+    "strategy": "Viewing-distance graphics, usage-led French copy and mount bundles before Black Friday.",
+    "result": "The intended direction: right-sized televisions and larger, calmer baskets.",
     "metrics": [
       {
-        "value": "Lower",
-        "label": "Stock age"
+        "value": "Clearer",
+        "label": "Advice"
       },
       {
-        "value": "Higher",
-        "label": "Margin/season"
+        "value": "Larger",
+        "label": "Baskets"
       },
       {
-        "value": "More",
-        "label": "Repeat buyers"
+        "value": "Fewer",
+        "label": "Size returns"
       }
     ]
   },
   {
-    "name": "Foyer Connecté",
-    "sub": "Boulanger — smart home & accessories",
+    "name": "Illustrative: small-appliance maker",
+    "sub": "Boulanger — rentrée scenario",
     "img": "/images/lon-case-kitchenary.webp",
     "alt": "A bright kitchen with red cookware on a gas hob",
-    "gallery": "Foyer Connecté deal-event creative",
-    "challenge": "Sales only on deal events, with accessories unattached and hero models unavailable in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Accessory attachment, peak availability planning, and promotion timing matched to the retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
+    "gallery": "First-flat range",
+    "challenge": "Kettles, coffee and cooking lines never grouped for students or stocked for September.",
+    "services": "Seasonal range, creative and operations.",
+    "strategy": "First-flat sets, rentrée timing and retrait-aware availability.",
+    "result": "The intended direction: September met ready instead of apologised for.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Earlier",
+        "label": "Rentrée readiness"
+      },
+      {
+        "value": "Better",
+        "label": "Sets"
       },
       {
         "value": "Steadier",
-        "label": "Full-price mix"
-      },
-      {
-        "value": "Higher",
-        "label": "Peak availability"
+        "label": "Availability"
       }
     ]
   }
@@ -731,7 +741,7 @@ export default function BoulangerSellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">Boulanger Seller Management</Pill>
               <h1>Boulanger Seller Management for Appliance Brands in France</h1>
-              <p className="lead">Boulanger is France's appliance and electronics specialist — stores, services and a curated marketplace — and third-party access is selected rather than open. Category fit, specification quality and service capability decide who trades, and presentation decides who sells. We prepare brands for that bar and run the catalogue like a French appliance concession, soldes included.</p>
+              <p className="lead">Boulanger grew out of the north of France, within the Mulliez family orbit that also produced Auchan, Decathlon and Leroy Merlin, and it still behaves like a specialist: électroménager and multimédia sold with advice, installation, reprise of the old machine, repair, rental and reconditioned lines alongside new ones. Shoppers come to choose a washing machine or television properly, not to gamble on a listing. If you sell on Boulanger, your French product sheet must advise as well as an in-store vendeur — that is the standard we work to.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +791,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Boulanger seller challenges we solve</h2>
-            <p className="lead">Boulanger rewards brands that fit its home-technology architecture and can service French shoppers at retail speed. Most stalled sellers have an onboarding, specification or delivery problem long before price is the issue.</p>
+            <h2>What French appliance brands get wrong at Boulanger</h2>
+            <p className="lead">French appliance buying is regulated, considered and service-heavy. Missing energy labels, vague dimensions or no installation answer do not merely hurt conversion; they can keep a product off the site.</p>
           </div>
           <div className="blg-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +817,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Boulanger services</h2>
-            <p className="lead">Eight services covering the whole French appliance operation. On Boulanger, acceptance, specification depth and service capability gate everything else, so that is where the work starts.</p>
+            <h2>Boulanger marketplace services, advice included</h2>
+            <p className="lead">Marketplace onboarding, technical French content, compliance, seasonal trading and after-sales coordination for appliances, multimedia and the home.</p>
           </div>
           <div className="blg-services-grid">
             {services.map((sv) => (
@@ -819,7 +829,7 @@ export default function BoulangerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="blg-closing">Selling in France elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider French picture.</p>
+          <p className="blg-closing">Boulanger is the specialist leg of a French mix — see <Link href="/platforms/">all platforms we support</Link> for the generalists.</p>
         </div>
       </section>
 
@@ -830,11 +840,11 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery and installation reliability are the two things that most often hold a seller back.</p>
+            <h2>Running a Boulanger seller account properly</h2>
+            <p className="lead">A Boulanger order may involve a two-person delivery, installation, removal of the old appliance and a guarantee conversation. Operations are planned around the staircase, not just the warehouse.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="blg-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Boulanger.</p>
+          <p className="blg-closing">The backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to heavy French goods.</p>
         </div>
       </section>
 
@@ -845,8 +855,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and specification-led comparison both judge the listing before the shopper does.</p>
+            <h2>French product sheets Boulanger advisers would approve</h2>
+            <p className="lead">Capacité, niveau sonore, classe énergétique, indice de réparabilité, dimensions and programme detail — complete, in French, and consistent with the manufacturer’s own documentation.</p>
           </div>
           <div className="blg-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +866,7 @@ export default function BoulangerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="blg-closing">On the last few appliance brands we took on, most listings had no dimension or energy information. Adding it is usually free conversion and fewer returns.</p>
+          <p className="blg-closing">A washing machine without noise level, capacity or energy class cannot be filtered, advised on or confidently bought.</p>
         </div>
       </section>
 
@@ -867,11 +877,11 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Boulanger search &amp; organic visibility</h2>
-            <p className="lead">Boulanger discovery mixes site search, category browsing, deal events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Discovery on Boulanger.fr: filters, labels, advice</h2>
+            <p className="lead">Boulanger.fr shoppers filter hard: capacity, width, energy class, brand, price and availability for retrait en magasin. Complete attributes are visibility.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="blg-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="blg-closing">Boulanger.fr filters and Google France reward different work; our web method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +892,11 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Boulanger advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Boulanger centre on soldes, deal events and sponsored visibility where eligible. Timing them to the French retail calendar matters more than spend.</p>
+            <h2>Soldes, French Days and Boulanger promotions</h2>
+            <p className="lead">Soldes are legally framed in France, French Days and Black Friday add their own peaks, and éco-participation sits in the price. Promotion needs French rules in the room.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="blg-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="blg-closing">Soldes and French Days media belong in a lawful plan — see <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -897,8 +907,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in appliance comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography for kitchens, laundry and living rooms</h2>
+            <p className="lead">Show the machine in a French kitchen or laundry room, at scale, with controls, interior and connections visible. Glamour matters less than certainty.</p>
           </div>
           <div className="blg-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +925,7 @@ export default function BoulangerSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="blg-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="blg-closing">Dimension diagrams and French graphics come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -926,8 +936,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Boulanger, specification clarity, price and service do much of the selling.</p>
+            <h2>Helping a Boulanger shopper choose once, well</h2>
+            <p className="lead">The Boulanger customer wants the right appliance for ten years, delivered, installed and repairable. We optimise for that confidence rather than impulse.</p>
           </div>
           <div className="blg-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +961,7 @@ export default function BoulangerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="blg-closing blg-closing-navy">A brand that only trades during soldes quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="blg-closing blg-closing-navy">French shoppers keep appliances for years. Repairability and spare parts outsell a slightly deeper discount.</p>
         </div>
       </section>
 
@@ -962,8 +972,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Energy labels, repairability and seller health</h2>
+            <p className="lead">Energy and repairability information, delivery performance, installation outcomes and returns are monitored because French regulators and customers both care.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +986,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The French retail calendar concentrates around soldes, rentrée, Black Friday and Christmas. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>Rentrée, Black Friday and the Boulanger year</h2>
+            <p className="lead">Rentrée for students and laptops, autumn heating and cooking, Black Friday televisions, January soldes, spring home projects. Stock follows French life.</p>
           </div>
           <div className="blg-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +1007,7 @@ export default function BoulangerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="blg-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating soldes as a normal week is the common mistake.</p>
+          <p className="blg-closing">Student laptops for la rentrée are stocked in summer, not discovered in September.</p>
         </div>
       </section>
 
@@ -1008,8 +1018,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Boulanger growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>From SIRET to first Boulanger order</h2>
+            <p className="lead">French business and product compliance first, catalogue second, campaigns third. Six stages without regulatory surprises.</p>
           </div>
           <div className="blg-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1030,7 @@ export default function BoulangerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="blg-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="blg-closing">Compliance, advice-grade content and installation first; promotion afterwards.</p>
         </div>
       </section>
 
@@ -1031,8 +1041,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Boulanger services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Boulanger support matched to your objective</h2>
+            <p className="lead">Entry, compliance rescue, or a soldes that clears without breaking rules — choose the objective.</p>
           </div>
           <div className="blg-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1064,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Boulanger</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>A northern, service-led retailer — managed that way</h2>
+            <p className="lead">We manage Boulanger as a service-led specialist, not as a generalist marketplace with appliances attached.</p>
           </div>
           <div className="blg-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1085,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Boulanger results &amp; case studies</h2>
-            <p className="lead">Three appliance brands in France with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Boulanger scenarios, clearly illustrative</h2>
+            <p className="lead">Illustrative scenarios only: typical Boulanger situations and the work they need. No invented clients or precise statistics.</p>
           </div>
           <div className="blg-case-grid">
             {cases.map((c) => (
@@ -1130,8 +1140,8 @@ export default function BoulangerSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Boulanger FAQs</h2>
-            <p className="lead">Eight questions that come up in most Boulanger conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Boulanger seller questions from brands</h2>
+            <p className="lead">Marketplace eligibility, labels and French sale rules prompt the questions below. General matters are on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1140,8 +1150,8 @@ export default function BoulangerSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section blg-page final-cta-blue blg-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Boulanger</h2>
-          <p className="lead">Book a Boulanger audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Bring your appliances to Boulanger’s customers</h2>
+          <p className="lead">To sell on Boulanger, send your range, French documentation and delivery capability. We will check labels, repairability data and installation answers before onboarding.</p>
           <div className="btn-row blg-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Boulanger audit

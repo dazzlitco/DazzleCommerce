@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Musinsa Seller Management Agency | Korea Fashion Marketplace Growth",
   description: "Musinsa seller management for fashion, beauty and lifestyle brands in Korea: curated brand onboarding readiness, Korean listing content, styling-led creative, drops and seasonal campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/musinsa-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/musinsa-seller-management/",

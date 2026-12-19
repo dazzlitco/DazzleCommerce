@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Snapdeal Seller Management Agency | India Value Marketplace Growth",
   description: "Snapdeal seller management for value-led brands in India: seller onboarding readiness, price-and-spec listing content, regional demand, COD and returns discipline, and festival campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/snapdeal-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/snapdeal-seller-management/",

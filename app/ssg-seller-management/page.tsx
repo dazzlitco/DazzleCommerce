@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "SSG.com Seller Management Agency | Shinsegae & E-mart Korea Growth",
   description: "SSG.com seller management in Korea: Shinsegae department-store and E-mart grocery audiences, Korean vendor onboarding readiness, premium listing content, delivery promises and seasonal campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/ssg-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ssg-seller-management/",
