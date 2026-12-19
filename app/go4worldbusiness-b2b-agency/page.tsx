@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Go4WorldBusiness B2B Agency | Verified Buyer Lead Generation",
   description: "Go4WorldBusiness agency services for exporters and manufacturers: supplier profile and product listings, verified buy-lead targeting, inquiry management and premium membership strategy.",
   alternates: { canonical: "https://dazzlecommerce.com/go4worldbusiness-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/go4worldbusiness-b2b-agency/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Thomasnet B2B Agency | Industrial Supplier Marketing on Thomas",
   description: "Thomasnet agency services for North American industrial suppliers: Thomas profile and catalog listings, category visibility, RFQ and inquiry management, and supplier marketing that engineers and procurement teams actually find.",
   alternates: { canonical: "https://dazzlecommerce.com/thomasnet-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/thomasnet-b2b-agency/",

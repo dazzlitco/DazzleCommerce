@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Artsy Seller Management Agency | Gallery & Art Market Growth",
   description: "Artsy seller management for galleries and art sellers: partner onboarding readiness, artwork listings, provenance and condition detail, pricing, fairs and collector demand.",
   alternates: { canonical: "https://dazzlecommerce.com/artsy-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/artsy-seller-management/",

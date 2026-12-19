@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "wlw B2B Agency | Wer Liefert Was Supplier Marketing (DACH)",
   description: "wlw (Wer liefert was) agency services for suppliers selling into Germany, Austria and Switzerland: German company profile and product listings, category visibility, inquiry management and premium package strategy.",
   alternates: { canonical: "https://dazzlecommerce.com/wlw-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/wlw-b2b-agency/",

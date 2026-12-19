@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Envato Market Seller Management Agency | ThemeForest & CodeCanyon Authors",
   description: "Envato Market author management for ThemeForest, CodeCanyon and more: item approval readiness, exclusivity and author-tier economics, presentation, support and updates.",
   alternates: { canonical: "https://dazzlecommerce.com/envato-market-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/envato-market-seller-management/",

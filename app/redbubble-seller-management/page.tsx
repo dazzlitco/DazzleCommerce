@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Redbubble Seller Management Agency | Print-on-Demand Growth",
   description: "Redbubble seller management for artists and designers: print-on-demand design catalogue, tags and titles, royalty margin settings, product fit and seasonal demand.",
   alternates: { canonical: "https://dazzlecommerce.com/redbubble-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/redbubble-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Xometry B2B Agency | Manufacturing Partner & Marketplace Growth",
   description: "Xometry agency services for manufacturers: Xometry partner onboarding and capability profile, instant-quote job flow, quality and delivery performance, and manufacturing marketplace growth.",
   alternates: { canonical: "https://dazzlecommerce.com/xometry-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/xometry-b2b-agency/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "1stDibs Seller Management Agency | Luxury Dealer Growth",
   description: "1stDibs seller management for vetted dealers: curated onboarding readiness, luxury furniture, art and jewellery listings, provenance copy, pricing, shipping and collector trust.",
   alternates: { canonical: "https://dazzlecommerce.com/1stdibs-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/1stdibs-seller-management/",

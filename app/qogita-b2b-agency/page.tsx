@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Qogita B2B Agency | European Wholesale Marketplace Growth",
   description: "Qogita agency services for health, beauty and consumer-goods suppliers: Qogita catalogue and pricing, European retailer acquisition, wholesale order operations and reorder growth.",
   alternates: { canonical: "https://dazzlecommerce.com/qogita-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/qogita-b2b-agency/",

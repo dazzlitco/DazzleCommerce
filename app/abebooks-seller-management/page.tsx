@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "AbeBooks Seller Management Agency | Rare & Used Book Growth",
   description: "AbeBooks seller management for booksellers: catalogue and ISBN data quality, condition grading, pricing, want-match visibility, shipping and ratings for rare, used and collectible books.",
   alternates: { canonical: "https://dazzlecommerce.com/abebooks-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/abebooks-seller-management/",

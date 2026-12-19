@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Chairish Seller Management Agency | Vintage Furniture Growth",
   description: "Chairish seller management for vintage and designer furniture dealers: curated listing standards, condition and dimension detail, pricing, shipping and designer demand.",
   alternates: { canonical: "https://dazzlecommerce.com/chairish-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/chairish-seller-management/",

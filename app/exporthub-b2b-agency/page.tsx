@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ExportHub B2B Agency | Export Lead Generation for Suppliers",
   description: "ExportHub agency services for manufacturers and exporters: ExportHub storefront and product listings, buyer-lead generation, inquiry management and membership strategy for global trade.",
   alternates: { canonical: "https://dazzlecommerce.com/exporthub-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/exporthub-b2b-agency/",

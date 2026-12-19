@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "The RealReal Seller Management Agency | Luxury Consignment Growth",
   description: "The RealReal consignor management for luxury resale: authentication-ready intake, pricing against commission tiers, markdown timing and sell-through for designer brands.",
   alternates: { canonical: "https://dazzlecommerce.com/the-realreal-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/the-realreal-seller-management/",
