@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "VK Market Seller Management Agency | Social Commerce Growth Inside VK",
-  description: "VK Market seller management for brands in Russia: community shop setup, Russian-language catalogue content, VK Clips and community-driven discovery, targeted advertising and delivery-ready operations.",
+  title: "VK Market Seller Management Agency | Social Commerce Growth",
+  description: "VK Market seller management for brands in Russia: community shop setup, Russian-language catalogue content, VK Clips and community-driven discovery, targeted.",
   alternates: { canonical: "https://dazzlecommerce.com/vk-market-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/vk-market-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "VK Market Seller Management Agency | Social Commerce Growth Inside VK",
-    description: "VK Market seller management for brands in Russia: community shop setup, Russian-language catalogue content, VK Clips and community-driven discovery, targeted advertising and delivery-ready operations.",
+    title: "VK Market Seller Management Agency | Social Commerce Growth",
+    description: "VK Market seller management for brands in Russia: community shop setup, Russian-language catalogue content, VK Clips and community-driven discovery, targeted.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "VK Market Seller Management Agency | Social Commerce Growth Inside VK",
-    description: "VK Market seller management for brands in Russia: community shop setup, Russian-language catalogue content, VK Clips and community-driven discovery, targeted advertising and delivery-ready operations.",
+    title: "VK Market Seller Management Agency | Social Commerce Growth",
+    description: "VK Market seller management for brands in Russia: community shop setup, Russian-language catalogue content, VK Clips and community-driven discovery, targeted.",
   },
   other: {
     "twitter:label1": "Time to read",

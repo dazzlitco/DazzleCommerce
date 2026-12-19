@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wallapop Seller Management Agency | Spain & Italy Resale Growth",
-  description: "Wallapop seller management for Spain and Italy: second-hand and outlet listings, local pickup and shipped sales, Spanish and Italian copy, pricing, safety and account health.",
+  description: "Wallapop seller management for Spain and Italy: second-hand and outlet listings, local pickup and shipped sales, Spanish and Italian copy, pricing, safety.",
   alternates: { canonical: "https://dazzlecommerce.com/wallapop-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/wallapop-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Wallapop Seller Management Agency | Spain & Italy Resale Growth",
-    description: "Wallapop seller management for Spain and Italy: second-hand and outlet listings, local pickup and shipped sales, Spanish and Italian copy, pricing, safety and account health.",
+    description: "Wallapop seller management for Spain and Italy: second-hand and outlet listings, local pickup and shipped sales, Spanish and Italian copy, pricing, safety.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Wallapop Seller Management Agency | Spain & Italy Resale Growth",
-    description: "Wallapop seller management for Spain and Italy: second-hand and outlet listings, local pickup and shipped sales, Spanish and Italian copy, pricing, safety and account health.",
+    description: "Wallapop seller management for Spain and Italy: second-hand and outlet listings, local pickup and shipped sales, Spanish and Italian copy, pricing, safety.",
   },
   other: {
     "twitter:label1": "Time to read",

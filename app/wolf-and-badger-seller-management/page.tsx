@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Wolf & Badger Seller Management Agency | Independent Brands",
-  description: "Wolf & Badger seller management for independent fashion, jewellery, beauty and homeware brands: curated approval, luxury catalogue, sizing, service and seasonal drops.",
+  title: "Wolf & Badger Seller Management | Independent Brands",
+  description: "Wolf & Badger seller management for independent, sustainable brands: application and vetting, ethical criteria, catalogue, stores and seasonal trading.",
   alternates: { canonical: "https://dazzlecommerce.com/wolf-and-badger-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://dazzlecommerce.com/wolf-and-badger-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Wolf & Badger Seller Management Agency | Independent Brands",
-    description: "Wolf & Badger seller management for independent fashion, jewellery, beauty and homeware brands: curated approval, luxury catalogue, sizing, service and seasonal drops.",
+    title: "Wolf & Badger Seller Management | Independent Brands",
+    description: "Wolf & Badger seller management for independent, sustainable brands: application and vetting, ethical criteria, catalogue, stores and seasonal trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wolf & Badger Seller Management Agency | Independent Brands",
-    description: "Wolf & Badger seller management for independent fashion, jewellery, beauty and homeware brands: curated approval, luxury catalogue, sizing, service and seasonal drops.",
+    title: "Wolf & Badger Seller Management | Independent Brands",
+    description: "Wolf & Badger seller management for independent, sustainable brands: application and vetting, ethical criteria, catalogue, stores and seasonal trading.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can any brand sell on Wolf & Badger?",
-    "a": "No. Brands are curated and approved for design identity, quality, presentation and fit with its customers. We prepare the application, lookbook and range properly, but approval and timing are Wolf & Badger's decision and never guaranteed."
+    "q": "How to sell on Wolf & Badger?",
+    "a": "You apply rather than simply register. How to sell on Wolf & Badger starts with a brand application — who designs and makes the product, materials and sourcing, lookbook, price architecture, margins, stock and fulfilment readiness — followed by curation and vetting against its ethical and quality criteria. If accepted, catalogue, imagery and shipping are set up to platform standards before launch. We prepare that case properly; the decision is entirely Wolf & Badger's."
   },
   {
-    "q": "Is it only fashion?",
-    "a": "No — jewellery, accessories, beauty and homeware sit alongside fashion, all with the same independent, design-led filter. The common thread is a label with a point of view, not a category."
+    "q": "What are Wolf & Badger seller fees and costs?",
+    "a": "Expect a commission-based commercial model, with current seller fees and any membership, marketing or store-related costs confirmed in your own agreement — rates and terms can change, so we do not quote a headline figure here. Budget beyond commission for premium packaging, international shipping, duties handling, returns, photography and samples, then model net margin piece by piece before you commit range."
   },
   {
-    "q": "How do Wolf & Badger fees work?",
-    "a": "Expect commission and commercial terms agreed with the platform, plus fulfilment, premium packaging, returns and any marketing investment. We model net margin from your actual terms rather than quoting a generic rate."
+    "q": "What are Wolf & Badger eligibility and requirements?",
+    "a": "Eligibility centres on being an independent brand with a distinct design identity and products that meet Wolf & Badger requirements on quality and responsibility. Its sustainability guarantees cover areas such as happy workers, fair trade, handmade production, natural, organic or recycled materials, regional sourcing and vegan options, with evidence expected behind claims. Reliable stock, dispatch and customer care matter as much as the lookbook."
   },
   {
-    "q": "Do we need international fulfilment?",
-    "a": "Plan for it. The audience reaches beyond the UK, so duties, taxes, delivery times and returns routes need deciding before launch, not after the first overseas order."
+    "q": "Do Wolf & Badger stores in London, New York and Los Angeles matter?",
+    "a": "Yes, even for online-first brands. Boutiques in London, New York and Los Angeles shape the customer, the editorial standard and occasional in-store opportunities, and they explain why presentation and fit information must work for shoppers in several markets. In-store placement is curated separately and never something an agency can promise."
   },
   {
-    "q": "What compliance matters most?",
-    "a": "UK VAT and consumer law, fibre and materials labelling, jewellery hallmarking where applicable, cosmetics safety and labelling, and substantiation for sustainability claims."
+    "q": "Which categories does Wolf & Badger accept?",
+    "a": "Womenswear, menswear, jewellery, accessories, beauty and homeware, provided the label is independent, design-led and defensible on materials and making. Resold, white-label or high-street-lookalike ranges are a poor fit however good the margins look."
   },
   {
-    "q": "How important is photography?",
-    "a": "Decisive. Your pieces sit beside labels with editorial imagery; accurate colour, scale, on-body or in-room context and detail shots do much of the selling."
+    "q": "How should Wolf & Badger pricing sit beside our own store?",
+    "a": "Coherently. Customers compare, and undercutting your Wolf & Badger line on your own site damages trust in both channels. We set a deliberate policy for full price, exclusives, markdown timing and wholesale accounts before the first drop."
   },
   {
-    "q": "Who owns the brand page and catalogue?",
-    "a": "Your business does — brand relationship, product data, imagery and history. We operate with granted access and document everything for handover."
+    "q": "What compliance does a Wolf & Badger brand need?",
+    "a": "Fibre and materials labelling, jewellery hallmarking where applicable, cosmetics safety and labelling, consumer and distance-selling rules, VAT and duties for cross-border orders, and documentation for every ethical claim. Sustainable language without paperwork is a liability here, not marketing."
   },
   {
-    "q": "Can you run it beside our own store and wholesale?",
-    "a": "Yes, with one governed catalogue and a deliberate pricing and exclusivity policy across your store, boutiques and curated platforms."
+    "q": "Who owns our Wolf & Badger brand page and data?",
+    "a": "Your business owns its brand, imagery, product data and relationship; the platform controls its marketplace and customer experience. We work under granted access, document range, pricing and service decisions, and hand everything back cleanly."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-gem",
-    "value": "Curated",
-    "label": "Independent labels only"
+    "value": "Vetted",
+    "label": "Application, not sign-up"
   },
   {
     "icon": "fa-solid fa-pen-ruler",
-    "value": "Design-led",
-    "label": "Story sells the piece"
+    "value": "Ethical",
+    "label": "Sustainability guarantees"
   },
   {
     "icon": "fa-solid fa-earth-europe",
-    "value": "International",
-    "label": "Beyond a UK audience"
+    "value": "3 cities",
+    "label": "London, New York, Los Angeles"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Premium",
-    "label": "Service to match price"
+    "value": "Independent",
+    "label": "Designers, not resellers"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Wolf & Badger approves brands on design identity and quality — we build the case, but acceptance is never guaranteed",
-  "Catalogue written for design-led shoppers: materials, fit, provenance and care, with photography that survives beside strong labels",
-  "International duties, sizing conversions and high-value returns modelled before price is promised"
+  "Application first, honestly assessed: design identity, making, materials evidence and margins reviewed before anyone polishes a lookbook",
+  "Ethical claims documented guarantee by guarantee, so handmade, recycled or fair-trade language survives a curator's questions",
+  "Online range planned with London, New York and Los Angeles customers in mind — sizing, duties, delivery and returns included"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "Weak brand case",
-    "body": "Applying with product shots alone and no identity, lookbook or reason the label belongs there."
+    "title": "A shop, not a brand",
+    "body": "Products with no designer, atelier or point of view, sent to curators who buy identity first."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Materials vagueness",
-    "body": "'Premium fabric' instead of composition, origin and care, in front of shoppers who check."
+    "title": "Guarantees without evidence",
+    "body": "Sustainable and ethical ticks claimed with no supplier, material or workshop paperwork behind them."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Sizing guesswork",
-    "body": "No measurements, fit notes or international conversions on considered, higher-priced pieces."
+    "title": "Sizing in one country only",
+    "body": "UK sizes with no measurements or US conversion, in front of New York and Los Angeles shoppers."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Photography below the room",
-    "body": "Flat supplier imagery beside editorial labels, losing the click before price is read."
+    "title": "Photography below the boutique",
+    "body": "Supplier flats beside editorial labels, losing the click before the story is read."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "International surprises",
-    "body": "Duties, taxes and delivery times discovered at checkout or, worse, on the doorstep."
+    "title": "Duties as a surprise",
+    "body": "Cross-border taxes and delivery times discovered at checkout or on the doorstep."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Price incoherence",
-    "body": "The same piece cheaper on your own site or in a sale elsewhere, undermining the platform."
+    "title": "Undercutting yourself",
+    "body": "The same dress cheaper on your own site, teaching customers not to buy it here."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Drops mistimed",
-    "body": "Collections uploaded after the season's editorial and gifting moments have passed."
+    "title": "Drops after the moment",
+    "body": "Occasion pieces uploaded once wedding season and gifting edits are already chosen."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns treated as failure",
-    "body": "No fit or quality feedback loop, so the same sizing issue returns every season."
+    "title": "Returns read as insult",
+    "body": "Fit feedback ignored, so the same sleeve or ring size comes back all season."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Story left untold",
-    "body": "No designer, atelier or sustainability evidence where provenance is part of the price."
+    "title": "Maker left anonymous",
+    "body": "No founder, workshop or process where provenance is a large part of the price."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Claims unsubstantiated",
-    "body": "Recycled, ethical or handmade language with nothing behind it if challenged."
+    "title": "Materials vagueness",
+    "body": "Premium fabric instead of composition, origin, weight and care for shoppers who check."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "Core lines neglected",
-    "body": "Newness chased while proven bestsellers go out of stock in key sizes."
+    "title": "Core pieces out of stock",
+    "body": "Newness chased while the proven ring, knit or candle gaps in key variants."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Beauty and jewellery detail gaps",
-    "body": "Ingredients, hallmarks, stone and metal detail missing where trust is everything."
+    "title": "Beauty and jewellery gaps",
+    "body": "Ingredients, hallmarks, stones and metals missing exactly where trust is decided."
   }
 ];
 
@@ -165,54 +165,54 @@ const services: ServiceCard[] = [
     "num": "01",
     "icon": "fa-solid fa-gears",
     "title": "Wolf & Badger Account Management",
-    "body": "Readiness, range planning and the trading rhythm once you are accepted and live, built around design-led shoppers seeking independent labels.",
+    "body": "Eligibility assessment, application and vetting preparation, then the trading rhythm once accepted — range, stock, service and curators' deadlines.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
     "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, imagery and delivery information completed for independent fashion, fine and demi-fine jewellery, accessories, beauty and design-led homeware."
+    "body": "Materials, making, sizing, care and guarantee evidence completed for fashion, jewellery, accessories, beauty and homeware."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
     "title": "Wolf & Badger SEO & Discovery",
-    "body": "Research around designer, silhouette, material, occasion and values terms, from 'recycled gold ring' to 'independent wedding guest dress'.",
+    "body": "Discovery around designer, silhouette, material, occasion and values — recycled gold, handmade in London, wedding guest — in site search and edits.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
     "title": "Promotions & Retail Media",
-    "body": "Campaigns and featured visibility where eligible, modelled against net margin rather than headline revenue.",
+    "body": "Edits, campaigns and featured visibility where invited or eligible, judged on margin after commission rather than gross sales.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
     "title": "Peak Season Management",
-    "body": "Spring and autumn collections, wedding and occasion season, gifting peaks and Christmas planned with stock, content and capacity ready."
+    "body": "New-season drops, wedding and occasion, Mother's Day, Christmas gifting and sale periods stocked and photographed ahead of time."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
     "title": "Photography & Creative",
-    "body": "Imagery and content that survives comparison in front of design-led shoppers seeking independent labels.",
+    "body": "Editorial imagery, atelier story and detail shots that hold their own beside established independent labels.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
     "title": "Conversion & Basket Optimization",
-    "body": "Clarity, availability and basket building that complete the purchase.",
+    "body": "Fit clarity, scale, delivery truth and sets that turn admiration into a considered purchase.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
     "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across your own store, selected boutiques, wholesale and other curated platforms.",
+    "body": "Sell-through by piece and season, plus a coherent route across your store, boutiques, wholesale and other curated platforms.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -224,112 +224,112 @@ const catalogCards: OpsCard[] = [
     "icon": "fa-solid fa-magnifying-glass",
     "title": "Research",
     "items": [
-      "Keyword and browse research from designer, silhouette, material, occasion and values terms, from 'recycled gold ring' to 'independent wedding guest dress'",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance mapping: UK VAT and consumer law, fibre and materials labelling, jewellery hallmarking where applicable, cosmetics rules, and duties and taxes on international orders"
+      "Search and edit research by designer, material, silhouette, occasion and sustainability guarantee",
+      "Neighbouring labels reviewed for price, presentation and range gaps",
+      "Compliance mapped: labelling, hallmarking, cosmetics rules, VAT, duties and claim evidence"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
     "title": "Listing Content",
     "items": [
-      "Titles written for design-led shoppers seeking independent labels, with the deciding detail up front",
-      "Full detail on fabric and materials, fit and sizing, provenance, care, and what makes the piece unlike a high-street equivalent",
-      "Delivery, returns and timing explained before purchase",
-      "Copy written for this platform's shoppers, not copied from a supplier feed"
+      "Titles with material and silhouette up front, not poetry alone",
+      "Composition, origin, making, fit, measurements, care and what the guarantee actually means",
+      "Delivery, duties and returns explained before purchase",
+      "Designer voice kept, supplier-feed copy discarded"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
     "title": "Catalogue Structure",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, finish or set",
-      "Category placement matched to Wolf & Badger architecture",
-      "Imagery and content standards for direct comparison",
-      "Seasonal architecture, core lines versus event heroes"
+      "Variants grouped as shoppers filter — size, colour, metal, scent or set",
+      "Category and guarantee tagging matched to Wolf & Badger architecture",
+      "Core pieces, occasion heroes and exclusives given distinct jobs",
+      "UK and US sizing and measurements side by side"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
     "title": "Optimization",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "Seasonal refresh and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Sell-through by piece, size and price band",
+      "Returns reasons turned into fit and content fixes",
+      "Seasonal re-photography and re-presentation",
+      "Stock gaps flagged before edits and peaks"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — readiness file, range and brand presentation for Wolf & Badger",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across UK channels"
+    "Application file, range plan and brand page maintained",
+    "Catalogue, stock and seasonal refreshes on a calendar",
+    "Price coherence checked against your store and stockists"
   ],
   [
-    "Customer service coordination within Wolf & Badger response standards",
-    "Operational monitoring — premium packaging, accurate dispatch promises, international shipping and painless high-value returns",
-    "Returns handling and root-cause tracking by product"
+    "Customer questions answered in the brand's voice and platform timescales",
+    "Premium packaging, dispatch promises and international tracking watched",
+    "High-value returns inspected, logged and fed back into sizing"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Edit and campaign submissions prepared before deadlines",
+    "Reporting on sell-through, returns and margin after seller fees",
+    "Weekly fixes ranked by trading value, not noise"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Research from designer, silhouette, material, occasion and values terms, from 'recycled gold ring' to 'independent wedding guest dress'",
-    "Title optimization with the deciding terms up front",
-    "Attribute completeness, which feeds search and filtering"
+    "Terms from material, making and occasion, not just category",
+    "Titles and attributes completed so filters can find you",
+    "Guarantee tags accurate and evidenced"
   ],
   [
     "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "First image chosen for the grid, not the lookbook cover",
+    "Reviews and service standing protected"
   ],
   [
-    "Price position against comparable independent and luxury labels, duties and delivery included",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Price read against neighbouring independent labels, delivery included",
+    "Occasion and gifting content refreshed early",
+    "Edits and designer features pursued with ready assets"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Offer construction by margin and stock position",
-    "Featured and campaign placements where eligible, tested by category",
-    "Bundles and sets that lift basket value"
+    "Offers built from margin after commission and returns",
+    "Featured visibility only where eligible and worthwhile",
+    "Sets and gifting bundles that protect full price"
   ],
   [
-    "Timing built around spring and autumn collections, wedding and occasion season, gifting peaks and Christmas",
-    "Creative and copy prepared for every event window",
-    "Launch support separated from evergreen trading"
+    "Timing around drops, wedding season and Christmas",
+    "Creative ready before edit deadlines",
+    "Launch support separated from evergreen core pieces"
   ],
   [
-    "Discount depth modelled against fees, VAT, fulfilment and returns",
-    "Budget split across Wolf & Badger and adjacent channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Markdown depth modelled, never panicked",
+    "Spend split sensibly with your own store",
+    "Success measured net, not on headline revenue"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, tracking and delivery performance tracking"
+    "Reviews, questions and service response monitored",
+    "Rejected or flagged listings resolved quickly",
+    "Dispatch and tracking performance by destination"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across UK competitors"
+    "Returns causes by piece and size",
+    "Stock cover on core variants",
+    "Own-store and stockist price checks"
   ],
   [
-    "Compliance maintenance: UK VAT and consumer law, fibre and materials labelling, jewellery hallmarking where applicable, cosmetics rules, and duties and taxes on international orders",
-    "Peak and seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Labelling, hallmarking, cosmetics, VAT, duties and claim evidence kept current",
+    "Curator deadlines and seasonal calendar tracked",
+    "An exception list each week, not a data dump"
   ]
 ];
 
@@ -380,16 +380,16 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Hero imagery that earns the click from design-led shoppers seeking independent labels",
-    "Scale, size and detail graphics that prevent returns",
-    "What's included, set contents and packaging visuals",
-    "Context imagery for independent fashion, fine and demi-fine jewellery, accessories, beauty and design-led homeware"
+    "Hero image that earns the click in a curated grid",
+    "On-body, in-hand or in-room scale to prevent returns",
+    "Stitching, stone, grain and texture in honest detail",
+    "Designer, workshop and process imagery with real people"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Campaign creative for new-season drops and Christmas gifting",
-    "Brand presentation maintained to Wolf & Badger standard",
-    "Short product clips where movement or finish sells the piece"
+    "Colour accuracy across every variant",
+    "Gifting and occasion creative ahead of peak",
+    "Packaging shown as it actually arrives",
+    "Short clips where drape, movement or finish sells the piece"
   ]
 ];
 
@@ -406,33 +406,33 @@ const conversionCards: ConversionCard[] = [
   {
     "title": "Positioning",
     "items": [
-      "Price against comparable independent and luxury labels, duties and delivery included",
-      "Range architecture, core lines beside event heroes",
-      "Promotion depth planned, not panicked"
+      "Price against neighbouring labels, duties and delivery included",
+      "Core, hero and exclusive pieces with clear roles",
+      "Full price defended by story and evidence"
     ]
   },
   {
     "title": "Presentation",
     "items": [
-      "Imagery that survives grid comparison",
-      "Clarity on fabric and materials, fit and sizing, provenance, care, and what makes the piece unlike a high-street equivalent",
-      "Availability kept honest in peak"
+      "Imagery that survives boutique comparison",
+      "Materials, making, fit and care without vagueness",
+      "Availability honest in peak weeks"
     ]
   },
   {
     "title": "Trust",
     "items": [
-      "Brand story, materials honesty and service that matches the price",
-      "Delivery and returns explained before purchase",
-      "Responsive, human customer care"
+      "Guarantees documented, not decorative",
+      "Delivery and returns plain before purchase",
+      "Human answers from people who know the product"
     ]
   },
   {
     "title": "Retention",
     "items": [
-      "The next collection, occasion dressing and jewellery and beauty replenishment",
-      "Seasonal ranges customers return for",
-      "Habit built on reliability, not only discounts"
+      "Next collection and occasion dressing",
+      "Jewellery layering, beauty replenishment, homeware sets",
+      "Loyalty earned by quality, not constant discounting"
     ]
   }
 ];
@@ -449,38 +449,38 @@ const campaignTimeline = [
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "The UK Trading Calendar",
+    "title": "The Curated Calendar",
     "items": [
-      "Spring and autumn collections, wedding and occasion season, gifting peaks and Christmas planned well ahead",
-      "Ranges built around seasonal demand",
-      "Stock and capacity planned against peak demand"
+      "Spring and autumn drops, wedding season, gifting and Christmas planned backwards from edit deadlines",
+      "Range and samples ready when curators ask",
+      "Stock and making capacity booked for peak"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
     "title": "Promotion Mechanics",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Offers modelled after commission, shipping and returns",
+      "Markdown by piece, not blanket cuts",
+      "Own-store prices kept coherent during sale"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
     "title": "Campaign Traffic",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New lines supported inside event traffic"
+      "Assets and copy ready for edits and features",
+      "Core pieces re-presented for the occasion",
+      "New lines introduced inside real demand"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
     "title": "Post-Peak",
     "items": [
-      "Net margin after fees, VAT, fulfilment and returns",
-      "Sell-through quality, not just quantity",
-      "Learnings fed into the next peak plan"
+      "Net margin and full-price sell-through reviewed",
+      "Returns and size learnings recorded",
+      "Next season's range edited on evidence"
     ]
   }
 ];
@@ -490,68 +490,68 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns for Wolf & Badger. You keep the document either way."
+    "title": "Assess",
+    "body": "Eligibility, design identity, materials evidence, margins, stock and fulfilment. If Wolf & Badger is the wrong room, we say so here."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword and competitor research, plus a margin model with fees, VAT, fulfilment and returns in it."
+    "title": "Apply",
+    "body": "Application, lookbook, range and guarantee documentation prepared for curation and vetting — no acceptance promised."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around spring and autumn collections, wedding and occasion season, gifting peaks and Christmas, with named owners and target metrics."
+    "title": "Plan the Season",
+    "body": "Drops, edits, occasion and gifting mapped with stock, photography and making capacity."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and delivery information before pushing promotions."
+    "title": "Build the Catalogue",
+    "body": "Listings, sizing, imagery and delivery truth completed before any promotion is chased."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to peak, scaled into demand."
+    "title": "Trade and Feature",
+    "body": "Campaigns, edits and seasonal moments worked to deadline, core pieces kept in stock."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels."
+    "title": "Learn and Extend",
+    "body": "Sell-through and returns shape the next range; boutiques, wholesale or other curated channels added coherently."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get ready and launch",
-    "fit": "Readiness case, catalogue and compliance file: UK VAT and consumer law, fibre and materials labelling, jewellery hallmarking where applicable, cosmetics rules, and duties and taxes on international orders."
+    "goal": "Apply to Wolf & Badger",
+    "fit": "Eligibility review, application, lookbook, range and ethical-evidence file prepared for vetting."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, imagery, variants and delivery clarity."
+    "goal": "Fix quiet listings",
+    "fit": "Materials, fit, scale, imagery and delivery clarity rebuilt piece by piece."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Wolf & Badger SEO plus category placement and attribute completeness."
+    "goal": "Be found in edits",
+    "fit": "Attributes, guarantee tags, category placement and assets ready before deadlines."
   },
   {
-    "goal": "Increase profitable sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Protect full price",
+    "fit": "Story, evidence and price coherence across your store and stockists."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and offer planning for new-season drops and Christmas gifting."
+    "goal": "Win gifting and occasion",
+    "fit": "Stock, sets, packaging and content planned backwards from peak."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Responsive customer care, dispatch discipline and promises kept."
+    "goal": "Reduce fit returns",
+    "fit": "Measured sizing, UK/US conversions and returns-reason fixes."
   },
   {
-    "goal": "Clear end-of-season stock",
-    "fit": "Markdown cadence, re-presentation and bundles for aged lines, with guardrails."
+    "goal": "Clear end of season",
+    "fit": "Considered markdown and re-presentation with brand guardrails."
   },
   {
-    "goal": "Expand across the UK",
-    "fit": "Multi-channel strategy across Wolf & Badger, your own store, selected boutiques, wholesale and other curated platforms on one catalogue plan."
+    "goal": "Grow beyond one channel",
+    "fit": "Your store, boutiques, wholesale and curated platforms on one range and pricing policy."
   }
 ];
 
@@ -559,42 +559,42 @@ const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
     "title": "Platform-Shopper Focus",
-    "body": "Wolf & Badger customers are design-led shoppers seeking independent labels; we build for them, not generic marketplace traffic."
+    "body": "We build for shoppers choosing independent designers on purpose, not bargain traffic."
   },
   {
     "icon": "fa-solid fa-handshake",
     "title": "Honest About the Bar",
-    "body": "This is a curated roster of independent and luxury brands, so design identity, quality and presentation decide approval. We say so before you spend anything."
+    "body": "Curation is the product. We assess eligibility before selling you a launch plan."
   },
   {
     "icon": "fa-solid fa-list-check",
     "title": "Catalogue Discipline",
-    "body": "Product data and delivery information treated as conversion work, not admin."
+    "body": "Materials, making and sizing treated as the sales copy they are."
   },
   {
     "icon": "fa-solid fa-star",
     "title": "We Protect Ratings",
-    "body": "Dispatch, tracking and returns monitored weekly, because service decides standing."
+    "body": "Dispatch, questions and returns watched weekly; service is standing."
   },
   {
     "icon": "fa-solid fa-calendar-days",
     "title": "Calendar Discipline",
-    "body": "Spring and autumn collections, wedding and occasion season, gifting peaks and Christmas planned well ahead rather than reactively."
+    "body": "Edit deadlines and drops planned backwards, not discovered."
   },
   {
     "icon": "fa-solid fa-chart-line",
     "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "body": "Sell-through, size curves and returns reasons drive the next range."
   },
   {
     "icon": "fa-solid fa-file-invoice",
     "title": "Transparent Reporting",
-    "body": "Net margin after fees, VAT, fulfilment and returns — less flattering, more useful."
+    "body": "Margin after commission, shipping, duties handling and returns."
   },
   {
     "icon": "fa-solid fa-layer-group",
     "title": "Multi-Channel Capability",
-    "body": "Wolf & Badger alongside your own store, selected boutiques, wholesale and other curated platforms, with catalogue and pricing kept in harmony."
+    "body": "Curated marketplace, own store and wholesale kept price-coherent."
   }
 ];
 
@@ -619,10 +619,10 @@ const cases: CaseStudy[] = [
     "img": "/images/jwl-acquisition.webp",
     "alt": "Pearl necklace on a black display bust beside a perfume bottle",
     "gallery": "Materials and trust rebuild",
-    "challenge": "Beautiful pieces with metal, stone and hallmark detail buried, and gifting never merchandised.",
-    "services": "Catalogue, creative and gifting plan.",
-    "strategy": "Full materials data, in-hand scale, care guidance and occasion collections.",
-    "result": "Fewer pre-purchase questions and stronger gifting conversion.",
+    "challenge": "Recycled-metal pieces with hallmarks, stone detail and gifting buried in long copy.",
+    "services": "Catalogue, evidence and gifting plan.",
+    "strategy": "Materials and guarantee data up front, in-hand scale, care and occasion sets.",
+    "result": "Illustrative pattern: fewer questions and stronger gifting interest. Directional only, not a guaranteed result.",
     "metrics": [
       {
         "value": "Higher",
@@ -644,10 +644,10 @@ const cases: CaseStudy[] = [
     "img": "/images/fsh-acquisition.webp",
     "alt": "A creator filming herself with a camera on a tripod at home",
     "gallery": "Fit and story content",
-    "challenge": "Sizing copied from a tech pack, no fit notes, and returns blamed on customers.",
+    "challenge": "UK sizing copied from a tech pack, no US conversion, returns blamed on customers.",
     "services": "Product data, content and returns analysis.",
-    "strategy": "Measured sizing, fit guidance, designer story and collection timing.",
-    "result": "Better size selection and a calmer returns rate.",
+    "strategy": "Measured fit guidance, designer story and drops timed to occasion demand.",
+    "result": "Illustrative pattern: better size choice and calmer returns, depending on range and season.",
     "metrics": [
       {
         "value": "Fewer",
@@ -669,10 +669,10 @@ const cases: CaseStudy[] = [
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare tubes, jars and a jade roller on striped linen",
     "gallery": "Routine and replenishment",
-    "challenge": "Single products with no routine, ingredient story or repeat-purchase path.",
-    "services": "Range architecture, content and promotions.",
-    "strategy": "Routines, sets and replenishment cues, with claims checked before publication.",
-    "result": "Larger baskets and steadier repeat demand.",
+    "challenge": "Single jars with no routine, ingredient story or reason to return.",
+    "services": "Range architecture, claims check and sets.",
+    "strategy": "Routines, replenishment cues and evidence behind natural and vegan claims.",
+    "result": "Illustrative pattern: larger baskets and steadier repeat demand. No precise figure is claimed.",
     "metrics": [
       {
         "value": "Larger",
@@ -732,8 +732,8 @@ export default function WolfAndBadgerSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Wolf &amp; Badger Seller Management</Pill>
-              <h1>Wolf &amp; Badger Seller Management for Independent and Luxury Brands</h1>
-              <p className="lead">Wolf &amp; Badger curates independent designers and smaller luxury brands across fashion, jewellery, accessories, beauty and homeware, for shoppers who deliberately avoid the high street and pay for design, materials and provenance. Brands are approved, presentation standards are high, and your line sits beside labels that take photography and storytelling seriously. We prepare the brand case, then run the catalogue, sizing, service and seasonal drops to the standard that audience expects — without promising approval no agency controls.</p>
+              <h1>Wolf &amp; Badger Seller Management for Independent, Sustainable Brands</h1>
+              <p className="lead">Wolf &amp; Badger is not an open marketplace. Independent designers in fashion, jewellery, accessories, beauty and homeware are curated and vetted on design, quality and ethical criteria, then sold online and through boutiques in London, New York and Los Angeles to customers who choose makers over mass production. We prepare applications honestly, and run accepted brands to that standard.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -784,7 +784,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               The Problem
             </Pill>
             <h2>Wolf &amp; Badger seller challenges we solve</h2>
-            <p className="lead">Wolf &amp; Badger rewards brands that fit its customers and can meet its service standards. Most stalled sellers have a readiness, catalogue or fulfilment problem long before price is the issue.</p>
+            <p className="lead">Most brands stall before price is discussed: a thin identity, unevidenced sustainability claims, one-country sizing or photography that wilts beside editorial labels. These are the failures we fix first.</p>
           </div>
           <div className="wab-prob-grid">
             {problems.map((pr) => (
@@ -810,7 +810,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               What We Do
             </Pill>
             <h2>Our Wolf &amp; Badger services</h2>
-            <p className="lead">Eight services covering the whole Wolf &amp; Badger operation. Readiness, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <p className="lead">Eight services from eligibility and application through catalogue, edits and seasonal trading. Curation gates everything, so readiness comes before promotion.</p>
           </div>
           <div className="wab-services-grid">
             {services.map((sv) => (
@@ -833,7 +833,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Operations
             </Pill>
             <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and delivery reliability are the two things that most often hold a seller back.</p>
+            <p className="lead">Daily care of a small, precious range: stock in core sizes, questions answered by people who know the making, and international parcels tracked.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="wab-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Wolf &amp; Badger.</p>
@@ -848,7 +848,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Catalog
             </Pill>
             <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because Wolf &amp; Badger standards and comparison with established ranges both judge the listing before the shopper does.</p>
+            <p className="lead">Listings here carry the boutique conversation — who made it, from what, how it fits and why it costs this. Thin data is not minimalism; it is doubt.</p>
           </div>
           <div className="wab-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="wab-closing">On many ranges we review, most listings never properly explain fabric and materials, fit and sizing, provenance, care, and what makes the piece unlike a high-street equivalent. Fixing that is usually free conversion and fewer complaints.</p>
+          <p className="wab-closing">A curator and a customer ask the same questions: who made this, from what, under what conditions, and how does it fit? Answering once, properly, serves the application and every sale after it.</p>
         </div>
       </section>
 
@@ -870,7 +870,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Organic
             </Pill>
             <h2>Wolf &amp; Badger search &amp; organic visibility</h2>
-            <p className="lead">Wolf &amp; Badger discovery mixes site search, category browsing, campaigns and seasonal moments. Keywords alone address one of four.</p>
+            <p className="lead">Discovery is search, filters, guarantee tags, designer pages and curators' edits. Keywords address one door of five.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="wab-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -885,7 +885,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Paid
             </Pill>
             <h2>Wolf &amp; Badger advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers on Wolf &amp; Badger centre on campaigns, seasonal events and featured visibility where eligible. Timing them to the UK calendar matters more than spend.</p>
+            <p className="lead">Visibility on Wolf &amp; Badger is largely earned and invited — edits, campaigns and seasonal features. Ready assets and margin discipline beat loud spending.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="wab-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -900,7 +900,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Creative
             </Pill>
             <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when your line sits beside established Wolf &amp; Badger ranges. Eight asset types below, in the order they usually matter.</p>
+            <p className="lead">Your piece sits beside labels that photograph beautifully. Eight asset types, in the order they usually decide the click and prevent the return.</p>
           </div>
           <div className="wab-tiles-grid">
             {creativeTiles.map((t) => (
@@ -929,7 +929,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Conversion
             </Pill>
             <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Wolf &amp; Badger, clarity, price and trust do much of the selling.</p>
+            <p className="lead">Checkout belongs to the platform, so conversion is everything upstream: identity, evidence, fit, scale and a delivery promise that holds across the Atlantic.</p>
           </div>
           <div className="wab-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="wab-closing wab-closing-navy">Trust here is specific: brand story, materials honesty and service that matches the price. Building that into every listing is often worth more than deeper discounts.</p>
+          <p className="wab-closing wab-closing-navy">Sustainability guarantees only sell when they are specific and evidenced. Documented making is worth more here than a deeper discount.</p>
         </div>
       </section>
 
@@ -965,7 +965,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Health
             </Pill>
             <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <p className="lead">Reviews, dispatch, returns and claim documentation monitored weekly, because standing with curators and customers is the asset.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -979,7 +979,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Campaigns
             </Pill>
             <h2>Campaigns, promotions &amp; seasonal peaks</h2>
-            <p className="lead">The calendar concentrates around spring and autumn collections, wedding and occasion season, gifting peaks and Christmas. Planning range, stock and capacity around them decides a large share of the year.</p>
+            <p className="lead">Drops, wedding season, gifting and Christmas concentrate the year, and edit deadlines fall well before shoppers arrive. Planning backwards is the whole trick.</p>
           </div>
           <div className="wab-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="wab-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating new-season drops and Christmas gifting as a normal week is the common mistake.</p>
+          <p className="wab-closing">Edits are chosen early. Samples, photography and stock that arrive after the deadline cannot be featured, however beautiful they are.</p>
         </div>
       </section>
 
@@ -1011,7 +1011,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               How It Works
             </Pill>
             <h2>Our Wolf &amp; Badger growth process</h2>
-            <p className="lead">Six steps. Readiness, category fit and catalogue quality sit at the front, because nothing else can start until products are accepted, compliant and shoppable.</p>
+            <p className="lead">Six steps beginning with an honest eligibility assessment. No catalogue work can rescue a brand that should not have applied yet.</p>
           </div>
           <div className="wab-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="wab-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="wab-closing">Applying harder with a thin brand case is the common waste. Identity, evidence and margins first.</p>
         </div>
       </section>
 
@@ -1034,7 +1034,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Fit
             </Pill>
             <h2>Wolf &amp; Badger services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <p className="lead">Start from this season's constraint. Most independent labels need two of these done properly, not eight done thinly.</p>
           </div>
           <div className="wab-compare-head">
             <h4>Business goal</h4>
@@ -1057,7 +1057,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Why Us
             </Pill>
             <h2>Why choose us for Wolf &amp; Badger</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <p className="lead">Checkable reasons, including the one that matters most: we will tell you if curation is unlikely before you spend on a launch.</p>
           </div>
           <div className="wab-why-grid">
             {whyUs.map((w) => (
@@ -1078,7 +1078,7 @@ export default function WolfAndBadgerSellerManagementPage() {
               Proof
             </Pill>
             <h2>Wolf &amp; Badger results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for independent fashion, fine and demi-fine jewellery, accessories, beauty and design-led homeware in the UK — directional outcomes, not guaranteed results. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative patterns for jewellery, fashion and beauty labels, with directional outcomes only and no invented precise results.</p>
           </div>
           <div className="wab-case-grid">
             {cases.map((c) => (
@@ -1142,8 +1142,8 @@ export default function WolfAndBadgerSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section wab-page final-cta-blue wab-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Wolf &amp; Badger</h2>
-          <p className="lead">Book a Wolf &amp; Badger audit. We will review readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Find out if your brand belongs on Wolf &amp; Badger</h2>
+          <p className="lead">Book a Wolf &amp; Badger audit: eligibility, ethical evidence, range, margins after seller fees, imagery, sizing and fulfilment. You will leave knowing whether to apply, what to fix first, or where else the brand belongs.</p>
           <div className="btn-row wab-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Wolf &amp; Badger audit

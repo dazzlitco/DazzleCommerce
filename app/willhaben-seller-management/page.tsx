@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "willhaben Seller Management Agency | Austria Classifieds & Marketplace",
+  title: "willhaben Seller Management Agency | Austria Classifieds",
   description: "willhaben seller management in Austria: German classifieds ads, local search, dealer listings, enquiry handling, scam prevention, VAT, EPR and safe handover.",
   alternates: { canonical: "https://dazzlecommerce.com/willhaben-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/willhaben-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "willhaben Seller Management Agency | Austria Classifieds & Marketplace",
+    title: "willhaben Seller Management Agency | Austria Classifieds",
     description: "willhaben seller management in Austria: German classifieds ads, local search, dealer listings, enquiry handling, scam prevention, VAT, EPR and safe handover.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "willhaben Seller Management Agency | Austria Classifieds & Marketplace",
+    title: "willhaben Seller Management Agency | Austria Classifieds",
     description: "willhaben seller management in Austria: German classifieds ads, local search, dealer listings, enquiry handling, scam prevention, VAT, EPR and safe handover.",
   },
   other: {

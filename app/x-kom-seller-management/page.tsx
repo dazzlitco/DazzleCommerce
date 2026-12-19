@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "x-kom Seller Management Agency | Poland Tech Retail Growth",
-  description: "x-kom seller management for technology brands in Poland: category-fit strategy, Polish specification-led catalogue content, pricing, promotions, warranty and returns operations.",
+  description: "x-kom seller management for technology brands in Poland: category-fit strategy, Polish specification-led catalogue content, pricing, promotions, warranty.",
   alternates: { canonical: "https://dazzlecommerce.com/x-kom-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/x-kom-seller-management/",
     siteName: "Dazzle Commerce",
     title: "x-kom Seller Management Agency | Poland Tech Retail Growth",
-    description: "x-kom seller management for technology brands in Poland: category-fit strategy, Polish specification-led catalogue content, pricing, promotions, warranty and returns operations.",
+    description: "x-kom seller management for technology brands in Poland: category-fit strategy, Polish specification-led catalogue content, pricing, promotions, warranty.",
   },
   twitter: {
     card: "summary_large_image",
     title: "x-kom Seller Management Agency | Poland Tech Retail Growth",
-    description: "x-kom seller management for technology brands in Poland: category-fit strategy, Polish specification-led catalogue content, pricing, promotions, warranty and returns operations.",
+    description: "x-kom seller management for technology brands in Poland: category-fit strategy, Polish specification-led catalogue content, pricing, promotions, warranty.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wildberries Seller Management Agency | Russia Marketplace Growth",
-  description: "Wildberries seller management for brands entering Russia: eligibility checks, Russian-language product cards, FBO and FBS fulfilment, internal advertising, promotions and buyout-rate optimization.",
+  description: "Wildberries seller management for brands entering Russia: eligibility checks, Russian-language product cards, FBO and FBS fulfilment, internal advertising.",
   alternates: { canonical: "https://dazzlecommerce.com/wildberries-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/wildberries-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Wildberries Seller Management Agency | Russia Marketplace Growth",
-    description: "Wildberries seller management for brands entering Russia: eligibility checks, Russian-language product cards, FBO and FBS fulfilment, internal advertising, promotions and buyout-rate optimization.",
+    description: "Wildberries seller management for brands entering Russia: eligibility checks, Russian-language product cards, FBO and FBS fulfilment, internal advertising.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Wildberries Seller Management Agency | Russia Marketplace Growth",
-    description: "Wildberries seller management for brands entering Russia: eligibility checks, Russian-language product cards, FBO and FBS fulfilment, internal advertising, promotions and buyout-rate optimization.",
+    description: "Wildberries seller management for brands entering Russia: eligibility checks, Russian-language product cards, FBO and FBS fulfilment, internal advertising.",
   },
   other: {
     "twitter:label1": "Time to read",

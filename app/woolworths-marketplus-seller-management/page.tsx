@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Woolworths MarketPlus Seller Management Agency | Australia",
-  description: "Woolworths MarketPlus seller management in Australia: curated application support, catalogue content, GST-ready pricing, seller fulfilment, promotions and compliance.",
+  description: "Woolworths MarketPlus seller management in Australia: curated application support, catalogue content, GST-ready pricing, seller fulfilment, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/woolworths-marketplus-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/woolworths-marketplus-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Woolworths MarketPlus Seller Management Agency | Australia",
-    description: "Woolworths MarketPlus seller management in Australia: curated application support, catalogue content, GST-ready pricing, seller fulfilment, promotions and compliance.",
+    description: "Woolworths MarketPlus seller management in Australia: curated application support, catalogue content, GST-ready pricing, seller fulfilment, promotions.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Woolworths MarketPlus Seller Management Agency | Australia",
-    description: "Woolworths MarketPlus seller management in Australia: curated application support, catalogue content, GST-ready pricing, seller fulfilment, promotions and compliance.",
+    description: "Woolworths MarketPlus seller management in Australia: curated application support, catalogue content, GST-ready pricing, seller fulfilment, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

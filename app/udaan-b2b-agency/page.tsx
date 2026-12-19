@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Udaan B2B Agency | Kirana & Retail Trade Growth in India",
-  description: "Udaan agency services for Indian brands and distributors: B2B catalogue and case-pack pricing, GST-ready onboarding, kirana and retailer demand, credit-aware trading, fulfilment and collections discipline.",
+  description: "Udaan agency services for Indian brands and distributors: B2B catalogue and case-pack pricing, GST-ready onboarding, kirana and retailer demand, credit-aware.",
   alternates: { canonical: "https://dazzlecommerce.com/udaan-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/udaan-b2b-agency/",
     siteName: "Dazzle Commerce",
     title: "Udaan B2B Agency | Kirana & Retail Trade Growth in India",
-    description: "Udaan agency services for Indian brands and distributors: B2B catalogue and case-pack pricing, GST-ready onboarding, kirana and retailer demand, credit-aware trading, fulfilment and collections discipline.",
+    description: "Udaan agency services for Indian brands and distributors: B2B catalogue and case-pack pricing, GST-ready onboarding, kirana and retailer demand, credit-aware.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Udaan B2B Agency | Kirana & Retail Trade Growth in India",
-    description: "Udaan agency services for Indian brands and distributors: B2B catalogue and case-pack pricing, GST-ready onboarding, kirana and retailer demand, credit-aware trading, fulfilment and collections discipline.",
+    description: "Udaan agency services for Indian brands and distributors: B2B catalogue and case-pack pricing, GST-ready onboarding, kirana and retailer demand, credit-aware.",
   },
   other: {
     "twitter:label1": "Time to read",

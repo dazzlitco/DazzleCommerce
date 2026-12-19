@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Whatnot Seller Management Agency | Live Selling Growth",
-  description: "Whatnot seller management for live-selling brands and collectibles sellers: seller approval readiness, show formats, auction and Buy It Now listings, audience growth, fulfilment and live commerce operations.",
+  description: "Whatnot seller management for live-selling brands and collectibles sellers: seller approval readiness, show formats, auction and Buy It Now listings, audience.",
   alternates: { canonical: "https://dazzlecommerce.com/whatnot-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/whatnot-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Whatnot Seller Management Agency | Live Selling Growth",
-    description: "Whatnot seller management for live-selling brands and collectibles sellers: seller approval readiness, show formats, auction and Buy It Now listings, audience growth, fulfilment and live commerce operations.",
+    description: "Whatnot seller management for live-selling brands and collectibles sellers: seller approval readiness, show formats, auction and Buy It Now listings, audience.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Whatnot Seller Management Agency | Live Selling Growth",
-    description: "Whatnot seller management for live-selling brands and collectibles sellers: seller approval readiness, show formats, auction and Buy It Now listings, audience growth, fulfilment and live commerce operations.",
+    description: "Whatnot seller management for live-selling brands and collectibles sellers: seller approval readiness, show formats, auction and Buy It Now listings, audience.",
   },
   other: {
     "twitter:label1": "Time to read",

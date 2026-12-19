@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Uzum Market Seller Management Agency | Uzbekistan Marketplace Growth",
-  description: "Uzum Market seller management for brands in Uzbekistan: Uzbek and Russian listings, local entity readiness, instalment-led conversion, fulfilment and promotions in the Uzum ecosystem.",
+  title: "Uzum Market Seller Management Agency | Uzbekistan Marketplace",
+  description: "Uzum Market seller management for brands in Uzbekistan: Uzbek and Russian listings, local entity readiness, instalment-led conversion, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/uzum-market-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/uzum-market-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Uzum Market Seller Management Agency | Uzbekistan Marketplace Growth",
-    description: "Uzum Market seller management for brands in Uzbekistan: Uzbek and Russian listings, local entity readiness, instalment-led conversion, fulfilment and promotions in the Uzum ecosystem.",
+    title: "Uzum Market Seller Management Agency | Uzbekistan Marketplace",
+    description: "Uzum Market seller management for brands in Uzbekistan: Uzbek and Russian listings, local entity readiness, instalment-led conversion, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Uzum Market Seller Management Agency | Uzbekistan Marketplace Growth",
-    description: "Uzum Market seller management for brands in Uzbekistan: Uzbek and Russian listings, local entity readiness, instalment-led conversion, fulfilment and promotions in the Uzum ecosystem.",
+    title: "Uzum Market Seller Management Agency | Uzbekistan Marketplace",
+    description: "Uzum Market seller management for brands in Uzbekistan: Uzbek and Russian listings, local entity readiness, instalment-led conversion, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

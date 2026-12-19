@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Vestiaire Collective Seller Management | Luxury Resale Growth",
-  description: "Vestiaire Collective seller management for pre-loved luxury: authentication-ready listings, condition grading, resale pricing, offers, consignment support and sell-through.",
+  description: "Vestiaire Collective seller management for pre-loved luxury: authentication-ready listings, condition grading, resale pricing, offers, consignment support.",
   alternates: { canonical: "https://dazzlecommerce.com/vestiaire-collective-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/vestiaire-collective-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Vestiaire Collective Seller Management | Luxury Resale Growth",
-    description: "Vestiaire Collective seller management for pre-loved luxury: authentication-ready listings, condition grading, resale pricing, offers, consignment support and sell-through.",
+    description: "Vestiaire Collective seller management for pre-loved luxury: authentication-ready listings, condition grading, resale pricing, offers, consignment support.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Vestiaire Collective Seller Management | Luxury Resale Growth",
-    description: "Vestiaire Collective seller management for pre-loved luxury: authentication-ready listings, condition grading, resale pricing, offers, consignment support and sell-through.",
+    description: "Vestiaire Collective seller management for pre-loved luxury: authentication-ready listings, condition grading, resale pricing, offers, consignment support.",
   },
   other: {
     "twitter:label1": "Time to read",

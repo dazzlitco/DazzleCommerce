@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "WeChat Mini Programs Management Agency | China Social Commerce",
-  description: "WeChat Mini Programs management for brands in China: Mini Program store build and operations, Official Account and Channels integration, private-domain CRM, payments and fulfilment.",
+  description: "WeChat Mini Programs management for brands in China: Mini Program store build and operations, Official Account and Channels integration, private-domain CRM.",
   alternates: { canonical: "https://dazzlecommerce.com/wechat-mini-programs-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/wechat-mini-programs-management/",
     siteName: "Dazzle Commerce",
     title: "WeChat Mini Programs Management Agency | China Social Commerce",
-    description: "WeChat Mini Programs management for brands in China: Mini Program store build and operations, Official Account and Channels integration, private-domain CRM, payments and fulfilment.",
+    description: "WeChat Mini Programs management for brands in China: Mini Program store build and operations, Official Account and Channels integration, private-domain CRM.",
   },
   twitter: {
     card: "summary_large_image",
     title: "WeChat Mini Programs Management Agency | China Social Commerce",
-    description: "WeChat Mini Programs management for brands in China: Mini Program store build and operations, Official Account and Channels integration, private-domain CRM, payments and fulfilment.",
+    description: "WeChat Mini Programs management for brands in China: Mini Program store build and operations, Official Account and Channels integration, private-domain CRM.",
   },
   other: {
     "twitter:label1": "Time to read",

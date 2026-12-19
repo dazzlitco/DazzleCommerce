@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "UO MRKT Seller Management | Urban Outfitters Invite-Only Marketplace",
-  description: "UO MRKT seller management for vintage and independent sellers: invite-only curation, one-of-one listings, condition and authenticity, Gen Z presentation, shipping and returns.",
+  title: "UO MRKT Seller Management | Urban Outfitters Invite-Only",
+  description: "UO MRKT seller management for vintage and independent sellers: invite-only curation, one-of-one listings, condition and authenticity, Gen Z presentation.",
   alternates: { canonical: "https://dazzlecommerce.com/uo-mrkt-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/uo-mrkt-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "UO MRKT Seller Management | Urban Outfitters Invite-Only Marketplace",
-    description: "UO MRKT seller management for vintage and independent sellers: invite-only curation, one-of-one listings, condition and authenticity, Gen Z presentation, shipping and returns.",
+    title: "UO MRKT Seller Management | Urban Outfitters Invite-Only",
+    description: "UO MRKT seller management for vintage and independent sellers: invite-only curation, one-of-one listings, condition and authenticity, Gen Z presentation.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "UO MRKT Seller Management | Urban Outfitters Invite-Only Marketplace",
-    description: "UO MRKT seller management for vintage and independent sellers: invite-only curation, one-of-one listings, condition and authenticity, Gen Z presentation, shipping and returns.",
+    title: "UO MRKT Seller Management | Urban Outfitters Invite-Only",
+    description: "UO MRKT seller management for vintage and independent sellers: invite-only curation, one-of-one listings, condition and authenticity, Gen Z presentation.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Vipshop Seller Management Agency | China Brand Flash-Sale Growth",
-  description: "Vipshop (VIP.com) seller management for fashion and lifestyle brands in China: invite-led brand onboarding readiness, flash-sale merchandising, Chinese content, authenticity and returns.",
+  description: "Vipshop (VIP.com) seller management for fashion and lifestyle brands in China: invite-led brand onboarding readiness, flash-sale merchandising, Chinese.",
   alternates: { canonical: "https://dazzlecommerce.com/vipshop-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/vipshop-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Vipshop Seller Management Agency | China Brand Flash-Sale Growth",
-    description: "Vipshop (VIP.com) seller management for fashion and lifestyle brands in China: invite-led brand onboarding readiness, flash-sale merchandising, Chinese content, authenticity and returns.",
+    description: "Vipshop (VIP.com) seller management for fashion and lifestyle brands in China: invite-led brand onboarding readiness, flash-sale merchandising, Chinese.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Vipshop Seller Management Agency | China Brand Flash-Sale Growth",
-    description: "Vipshop (VIP.com) seller management for fashion and lifestyle brands in China: invite-led brand onboarding readiness, flash-sale merchandising, Chinese content, authenticity and returns.",
+    description: "Vipshop (VIP.com) seller management for fashion and lifestyle brands in China: invite-led brand onboarding readiness, flash-sale merchandising, Chinese.",
   },
   other: {
     "twitter:label1": "Time to read",

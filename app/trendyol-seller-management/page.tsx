@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Trendyol Seller Management Agency | Türkiye, EU & Gulf",
-  description: "Trendyol seller management for Türkiye and its European and Gulf expansion markets: fashion-led listings, Trendyol Express logistics, campaigns, advertising and growth.",
+  description: "Trendyol seller management for Türkiye and its European and Gulf expansion markets: fashion-led listings, Trendyol Express logistics, campaigns, advertising.",
   alternates: { canonical: "https://dazzlecommerce.com/trendyol-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/trendyol-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Trendyol Seller Management Agency | Türkiye, EU & Gulf",
-    description: "Trendyol seller management for Türkiye and its European and Gulf expansion markets: fashion-led listings, Trendyol Express logistics, campaigns, advertising and growth.",
+    description: "Trendyol seller management for Türkiye and its European and Gulf expansion markets: fashion-led listings, Trendyol Express logistics, campaigns, advertising.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Trendyol Seller Management Agency | Türkiye, EU & Gulf",
-    description: "Trendyol seller management for Türkiye and its European and Gulf expansion markets: fashion-led listings, Trendyol Express logistics, campaigns, advertising and growth.",
+    description: "Trendyol seller management for Türkiye and its European and Gulf expansion markets: fashion-led listings, Trendyol Express logistics, campaigns, advertising.",
   },
   other: {
     "twitter:label1": "Time to read",

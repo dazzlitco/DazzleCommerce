@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Vinted Seller Management Agency | EU & UK Fashion Resale",
-  description: "Vinted seller management for fashion resale across the EU and UK: wardrobe and listing operations, honest condition grading, pricing, paid visibility, bundles, shipping and returns-stock programmes run within Vinted rules.",
+  description: "Vinted seller management for fashion resale across the EU and UK: wardrobe and listing operations, honest condition grading, pricing, paid visibility, bundles.",
   alternates: { canonical: "https://dazzlecommerce.com/vinted-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/vinted-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Vinted Seller Management Agency | EU & UK Fashion Resale",
-    description: "Vinted seller management for fashion resale across the EU and UK: wardrobe and listing operations, honest condition grading, pricing, paid visibility, bundles, shipping and returns-stock programmes run within Vinted rules.",
+    description: "Vinted seller management for fashion resale across the EU and UK: wardrobe and listing operations, honest condition grading, pricing, paid visibility, bundles.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Vinted Seller Management Agency | EU & UK Fashion Resale",
-    description: "Vinted seller management for fashion resale across the EU and UK: wardrobe and listing operations, honest condition grading, pricing, paid visibility, bundles, shipping and returns-stock programmes run within Vinted rules.",
+    description: "Vinted seller management for fashion resale across the EU and UK: wardrobe and listing operations, honest condition grading, pricing, paid visibility, bundles.",
   },
   other: {
     "twitter:label1": "Time to read",

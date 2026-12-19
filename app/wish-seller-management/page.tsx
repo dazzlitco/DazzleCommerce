@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wish Seller Management Agency | Invite-Only Marketplace Growth",
-  description: "Wish seller management with eyes open: invite-only onboarding, feed-led discovery, low-price catalogue economics, shipping performance, and plain guidance on Qoo10 ownership and payout risk.",
+  description: "Wish seller management with eyes open: invite-only onboarding, feed-led discovery, low-price catalogue economics, shipping performance, and plain guidance.",
   alternates: { canonical: "https://dazzlecommerce.com/wish-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/wish-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Wish Seller Management Agency | Invite-Only Marketplace Growth",
-    description: "Wish seller management with eyes open: invite-only onboarding, feed-led discovery, low-price catalogue economics, shipping performance, and plain guidance on Qoo10 ownership and payout risk.",
+    description: "Wish seller management with eyes open: invite-only onboarding, feed-led discovery, low-price catalogue economics, shipping performance, and plain guidance.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Wish Seller Management Agency | Invite-Only Marketplace Growth",
-    description: "Wish seller management with eyes open: invite-only onboarding, feed-led discovery, low-price catalogue economics, shipping performance, and plain guidance on Qoo10 ownership and payout risk.",
+    description: "Wish seller management with eyes open: invite-only onboarding, feed-led discovery, low-price catalogue economics, shipping performance, and plain guidance.",
   },
   other: {
     "twitter:label1": "Time to read",

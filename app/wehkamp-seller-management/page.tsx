@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wehkamp Seller Management Agency | Netherlands Marketplace Growth",
-  description: "Wehkamp seller management for brands selling in the Netherlands: partner onboarding readiness, Dutch catalogue content, search visibility, promotions, delivery and returns operations.",
+  description: "Wehkamp seller management for brands selling in the Netherlands: partner onboarding readiness, Dutch catalogue content, search visibility, promotions, delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/wehkamp-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/wehkamp-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Wehkamp Seller Management Agency | Netherlands Marketplace Growth",
-    description: "Wehkamp seller management for brands selling in the Netherlands: partner onboarding readiness, Dutch catalogue content, search visibility, promotions, delivery and returns operations.",
+    description: "Wehkamp seller management for brands selling in the Netherlands: partner onboarding readiness, Dutch catalogue content, search visibility, promotions, delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Wehkamp Seller Management Agency | Netherlands Marketplace Growth",
-    description: "Wehkamp seller management for brands selling in the Netherlands: partner onboarding readiness, Dutch catalogue content, search visibility, promotions, delivery and returns operations.",
+    description: "Wehkamp seller management for brands selling in the Netherlands: partner onboarding readiness, Dutch catalogue content, search visibility, promotions, delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

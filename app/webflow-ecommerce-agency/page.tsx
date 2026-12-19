@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
 
 export const metadata: Metadata = {
-  title: "Webflow Ecommerce Agency | Design, Management & Growth | Dazzle Commerce",
+  title: "Webflow Ecommerce Agency | Design, Management & Growth",
   description: "Webflow ecommerce agency for store design, CMS builds, management, SEO, PPC, CRO and retention. Design-led Webflow stores run end to end by one team.",
   alternates: { canonical: "https://dazzlecommerce.com/webflow-ecommerce-agency/" },
   openGraph: {
@@ -13,14 +13,14 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/webflow-ecommerce-agency/",
     siteName: "Dazzle Commerce",
-    title: "Webflow Ecommerce Agency | Design, Management & Growth | Dazzle Commerce",
+    title: "Webflow Ecommerce Agency | Design, Management & Growth",
     description: "Webflow ecommerce agency for store design, CMS builds, management, SEO, PPC, CRO and retention. Design-led Webflow stores run end to end by one team.",
     images: [{ url: "https://dazzlecommerce.com/images/ecommerce-web-design-hero.webp", width: 1920, height: 1280, alt: "Designers building an ecommerce website in a bright studio" }],
     modifiedTime: "2026-12-15T12:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Webflow Ecommerce Agency | Design, Management & Growth | Dazzle Commerce",
+    title: "Webflow Ecommerce Agency | Design, Management & Growth",
     description: "Webflow ecommerce agency for store design, CMS builds, management, SEO, PPC, CRO and retention. Design-led Webflow stores run end to end by one team.",
     images: ["https://dazzlecommerce.com/images/ecommerce-web-design-hero.webp"],
   },
