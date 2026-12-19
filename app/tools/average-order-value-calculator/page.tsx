@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Average Order Value Calculator (AOV) | Free, No Email",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Work out your average order value, items per order and average item price, then price what a ten per cent lift would add at your own contribution margin.",
   alternates: { canonical: "/tools/average-order-value-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

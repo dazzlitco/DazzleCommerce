@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Customer Lifetime Value Calculator | Free, No Email",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Work out lifetime contribution, its present value, the LTV to CAC ratio and how long acquisition takes to pay back. Free, no email, formula on the page.",
   alternates: { canonical: "/tools/customer-lifetime-value-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

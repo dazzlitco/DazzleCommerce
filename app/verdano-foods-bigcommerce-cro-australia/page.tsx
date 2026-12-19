@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Verdano Foods Case Study | BigCommerce CRO, Australia",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/verdano-foods-bigcommerce-cro-australia/",
   },
   openGraph: {
+    images: ogDefaultImages,
     locale: "en_US",
     siteName: "Dazzle Commerce",
     title: "Verdano Foods Case Study | BigCommerce CRO, Australia",

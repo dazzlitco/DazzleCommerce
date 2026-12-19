@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sabaa Beauty Case Study | Noon & Arabic SEO, Gulf",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/sabaa-beauty-noon-seo-gcc/",
   },
   openGraph: {
+    images: ogDefaultImages,
     locale: "en_US",
     siteName: "Dazzle Commerce",
     title: "Sabaa Beauty Case Study | Noon & Arabic SEO, Gulf",

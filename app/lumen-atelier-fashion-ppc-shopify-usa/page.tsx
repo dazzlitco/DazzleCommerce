@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Lumen Atelier Case Study | Shopify PPC, Fashion, USA",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/lumen-atelier-fashion-ppc-shopify-usa/",
   },
   openGraph: {
+    images: ogDefaultImages,
     locale: "en_US",
     siteName: "Dazzle Commerce",
     title: "Lumen Atelier Case Study | Shopify PPC, Fashion, USA",

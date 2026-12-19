@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ROAS Calculator: Channel and Blended | Free, No Email",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Work out ROAS per channel, across paid together, and blended against the revenue the business actually took.",
   alternates: { canonical: "/tools/roas-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

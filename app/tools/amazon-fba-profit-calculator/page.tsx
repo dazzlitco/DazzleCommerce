@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Amazon FBA Profit Calculator: Fees & Margin | Free | Dazzle Commerce",
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/tools/amazon-fba-profit-calculator/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tools/amazon-fba-profit-calculator/",

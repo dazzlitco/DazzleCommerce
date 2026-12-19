@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "PPC Budget Calculator: Spend to Hit Target | Free",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Work backwards from a revenue target to the paid media budget it needs, with the daily spend, cost per order and the break-even ROAS your margin has to beat.",
   alternates: { canonical: "/tools/ppc-budget-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

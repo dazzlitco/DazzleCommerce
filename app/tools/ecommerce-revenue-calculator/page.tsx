@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Revenue Calculator & Forecast | Free",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Build revenue from sessions, conversion rate and average order value, then project it forward at your growth rate. Revenue per session and contribution included.",
   alternates: { canonical: "/tools/ecommerce-revenue-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

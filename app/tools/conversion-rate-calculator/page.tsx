@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Conversion Rate Calculator: Full Funnel | Free, No Email",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Conversion rate and the four step rates underneath it — product view, add to cart, checkout start and checkout finish — plus what a 10% lift is worth on your own traffic.",
   alternates: { canonical: "/tools/conversion-rate-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

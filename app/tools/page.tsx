@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Free eCommerce Tools & Calculators | Dazzle",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "Seventeen free eCommerce calculators for FBA and Shopify profit, revenue, margin, ROAS, TACoS, order value, lifetime value and PPC budgets. No email.",
   alternates: { canonical: "https://dazzlecommerce.com/tools/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tools/",

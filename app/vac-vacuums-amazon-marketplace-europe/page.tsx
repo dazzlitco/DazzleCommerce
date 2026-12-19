@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Vac & Vacuums Case Study | Amazon, Europe",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/vac-vacuums-amazon-marketplace-europe/",
   },
   openGraph: {
+    images: ogDefaultImages,
     locale: "en_US",
     siteName: "Dazzle Commerce",
     title: "Vac & Vacuums Case Study | Amazon, Europe",

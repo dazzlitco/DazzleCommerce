@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "LTV Calculator: Cohort & Retention Curve | Free",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Project lifetime value from your repeat purchase rate instead of an assumed lifespan. LTV at any horizon, how much lands early, and the LTV to CAC ratio.",
   alternates: { canonical: "/tools/ltv-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",
