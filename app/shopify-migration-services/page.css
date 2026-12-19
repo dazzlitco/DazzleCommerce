@@ -1,0 +1,156 @@
+/* Page-specific CSS for /shopify-migration-services/ — same design system as the Shopify SEO service page, re-prefixed .shmig-. Shared rules stay in app/globals.css. */
+
+.shmig-page.section { padding: 100px 0; }
+.shmig-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.shmig-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.shmig-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.shmig-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.shmig-page.hero h1 { font-size: 54px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.shmig-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.shmig-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.shmig-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.shmig-hero-imgcol { display: flex; flex-direction: column; gap: 18px; }
+.shmig-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.shmig-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); }
+.shmig-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.shmig-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.shmig-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.shmig-hero-btns { gap: 14px; margin-top: 8px; }
+.shmig-icon-tile { width: 56px; height: 56px; border-radius: 15px; display: inline-flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+.shmig-icon-tile-sm { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.shmig-tile-orange { background: #F97316; color: #FFF1E7; }
+.shmig-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.shmig-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; display: flex; flex-direction: column; text-align: left; }
+.shmig-card p { margin-bottom: 0; }
+.shmig-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.shmig-iconbox-card { padding: 32px; }
+.shmig-iconbox-card .shmig-icon-tile { margin-bottom: 22px; }
+.shmig-iconbox-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.shmig-iconbox-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+.shmig-serv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 32px; }
+.shmig-serv-card { padding: 26px 24px; gap: 11px; }
+.shmig-serv-head { display: flex; align-items: center; gap: 13px; }
+.shmig-serv-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.shmig-serv-card p { font-size: 15px; line-height: 1.6; color: #5D6675; }
+.shmig-serv-close { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.shmig-process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.shmig-step-card { padding: 32px 26px; gap: 9px; }
+.shmig-step-card .shmig-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.shmig-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.shmig-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; }
+.shmig-funnel-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.shmig-funnel-card { padding: 26px 24px; gap: 11px; }
+.shmig-funnel-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin: 0; }
+.shmig-funnel-card h3 { font-size: 20px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.shmig-funnel-card p { font-size: 15px; line-height: 1.6; color: #6B7280; }
+.shmig-funnel-card .check-list { margin: 0; }
+.shmig-funnel-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.shmig-scope-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.shmig-scope-card { padding: 26px 24px; gap: 14px; }
+.shmig-scope-head { display: flex; align-items: center; gap: 13px; }
+.shmig-scope-head h3 { font-size: 20px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.shmig-scope-card .check-list { margin: 0; }
+.shmig-scope-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.shmig-plat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.shmig-plat-card { padding: 28px 22px; gap: 12px; align-items: center; }
+.shmig-plat-logo { display: flex; }
+.shmig-plat-card h3 { font-size: 17px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin-bottom: 0; text-align: center; }
+.shmig-plat-card p { font-size: 14.5px; line-height: 1.6; color: #6B7280; text-align: center; }
+.shmig-plat-close { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.shmig-why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.shmig-proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.shmig-case-card { padding: 26px 26px 32px; gap: 8px; }
+.shmig-case-img { width: 100%; border-radius: 14px; }
+.shmig-case-label { display: block; font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 700; line-height: 1.4; letter-spacing: 1.2px; color: #6B7280; margin: 0; }
+.shmig-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.28; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.shmig-case-card h3 a { color: #091325; }
+.shmig-case-sector { font-size: 14px; line-height: 1.5; color: #6B7280; }
+.shmig-case-problem, .shmig-case-strategy { font-size: 15.5px; line-height: 1.66; color: #5D6675; }
+.shmig-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.shmig-case-metric { display: flex; flex-direction: column; gap: 2px; }
+.shmig-case-metric strong { font-size: 23px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; }
+.shmig-case-metric span { font-size: 13px; font-weight: 500; line-height: 1.4; color: #6B7280; }
+.shmig-case-card .btn-row { margin-top: 0; }
+.btn-row.shmig-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
+.shmig-proof-disclaimer { max-width: 740px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.shmig-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.shmig-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.shmig-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.shmig-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.shmig-page .faq-q:hover { color: var(--blue); }
+.shmig-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.shmig-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.shmig-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.shmig-page .faq-a p { max-width: 70ch; }
+.shmig-faq-guide { margin: 30px 0 0; text-align: center; font-size: 16px; line-height: 1.7; color: #5D6675; }
+.shmig-page.section.shmig-cta { padding-top: 90px; }
+.shmig-page.final-cta-blue h2 { color: #fff; }
+.shmig-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.shmig-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .shmig-page.section { padding: 72px 0; }
+  .shmig-page.hero { padding: 72px 0; }
+  .shmig-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .shmig-page.hero h1 { font-size: 40px; }
+  .shmig-hero-stat strong { font-size: 21px; }
+  .shmig-page.section h2 { font-size: 36px; }
+  .shmig-grid, .shmig-serv-grid, .shmig-funnel-grid, .shmig-scope-grid, .shmig-plat-grid, .shmig-process-grid, .shmig-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .shmig-proof-grid { grid-template-columns: 1fr; }
+  .shmig-iconbox-card, .shmig-serv-card, .shmig-step-card, .shmig-funnel-card, .shmig-scope-card, .shmig-plat-card, .shmig-case-card { padding: 26px 24px; }
+  .shmig-serv-head h3 { font-size: 17px; }
+  .shmig-funnel-num { font-size: 13px; }
+  .shmig-funnel-card h3 { font-size: 19px; }
+  .shmig-scope-head h3 { font-size: 19px; }
+  .shmig-case-card h3 { font-size: 20px; }
+  .shmig-case-metric strong { font-size: 21px; }
+  .shmig-page.final-cta-blue .container { padding: 44px 24px; }
+  .shmig-page .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .shmig-page.section { padding: 56px 0; }
+  .shmig-page.hero { padding: 56px 0; }
+  .shmig-page.hero h1 { font-size: 33px; }
+  .shmig-page.hero .lead { font-size: 18px; }
+  .shmig-hero-stats { margin-top: -30px; }
+  .shmig-hero-stat strong { font-size: 20px; }
+  .shmig-hero-stat strong + span { font-size: 15px; }
+  .shmig-page.section h2 { font-size: 30px; }
+  .shmig-page.section .lead { font-size: 16px; }
+  .shmig-grid, .shmig-serv-grid, .shmig-funnel-grid, .shmig-scope-grid, .shmig-plat-grid, .shmig-process-grid, .shmig-why-grid, .shmig-proof-grid { grid-template-columns: 1fr; }
+  .shmig-serv-head h3 { font-size: 16px; }
+  .shmig-serv-close { font-size: 15px; }
+  .shmig-step-card h3 { font-size: 18px; }
+  .shmig-step-card p { font-size: 15px; }
+  .shmig-funnel-num { font-size: 12px; }
+  .shmig-funnel-card h3 { font-size: 18px; }
+  .shmig-scope-head h3 { font-size: 18px; }
+  .shmig-plat-card h3 { font-size: 16px; }
+  .shmig-plat-card p { font-size: 15px; }
+  .shmig-plat-close { font-size: 15px; }
+  .shmig-case-card h3 { font-size: 19px; }
+  .shmig-case-sector { font-size: 15px; }
+  .shmig-case-problem, .shmig-case-strategy { font-size: 15px; }
+  .shmig-case-label { font-size: 11px; }
+  .shmig-case-metric strong { font-size: 20px; }
+  .shmig-case-metric span { font-size: 12px; }
+  .shmig-proof-disclaimer { font-size: 15px; }
+  .shmig-faq-guide { font-size: 15px; }
+  .shmig-page .faq-list { width: 100%; }
+}
+
+/* Additions for this page: intro split, service-card images. */
+.shmig-intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 52px; align-items: center; }
+.shmig-page.section h2.shmig-intro-h2 { text-align: left; margin-bottom: 18px; }
+.shmig-intro-p { font-size: 16.5px; line-height: 1.72; color: #5D6675; margin-bottom: 16px; }
+.shmig-serv-grid { grid-template-columns: repeat(3, 1fr); }
+.shmig-serv-img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; }
+.shmig-case-img { height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.shmig-iconbox-card .check-list { margin: 14px 0 0; }
+.shmig-iconbox-card .check-list li { font-size: 15.5px; line-height: 1.6; color: #5D6675; }
+@media (max-width: 1024px) {
+  .shmig-intro-grid { grid-template-columns: 1fr; gap: 32px; }
+  .shmig-serv-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .shmig-serv-grid { grid-template-columns: 1fr; }
+}

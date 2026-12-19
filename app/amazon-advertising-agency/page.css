@@ -1,0 +1,156 @@
+/* Page-specific CSS for /amazon-advertising-agency/ — adapted from the eCommerce SEO service page, re-prefixed .amadv-. Shared rules stay in app/globals.css. */
+
+.amadv-page.section { padding: 100px 0; }
+.amadv-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.amadv-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.amadv-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.amadv-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.amadv-page.hero h1 { font-size: 54px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.amadv-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.amadv-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.amadv-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.amadv-hero-imgcol { display: flex; flex-direction: column; gap: 18px; }
+.amadv-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.amadv-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); }
+.amadv-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.amadv-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.amadv-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.amadv-hero-btns { gap: 14px; margin-top: 8px; }
+.amadv-icon-tile { width: 56px; height: 56px; border-radius: 15px; display: inline-flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+.amadv-icon-tile-sm { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.amadv-tile-orange { background: #F97316; color: #FFF1E7; }
+.amadv-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.amadv-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; display: flex; flex-direction: column; text-align: left; }
+.amadv-card p { margin-bottom: 0; }
+.amadv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.amadv-iconbox-card { padding: 32px; }
+.amadv-iconbox-card .amadv-icon-tile { margin-bottom: 22px; }
+.amadv-iconbox-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.amadv-iconbox-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+.amadv-serv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 32px; }
+.amadv-serv-card { padding: 26px 24px; gap: 11px; }
+.amadv-serv-head { display: flex; align-items: center; gap: 13px; }
+.amadv-serv-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.amadv-serv-card p { font-size: 15px; line-height: 1.6; color: #5D6675; }
+.amadv-serv-close { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.amadv-process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.amadv-step-card { padding: 32px 26px; gap: 9px; }
+.amadv-step-card .amadv-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.amadv-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.amadv-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; }
+.amadv-funnel-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.amadv-funnel-card { padding: 26px 24px; gap: 11px; }
+.amadv-funnel-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin: 0; }
+.amadv-funnel-card h3 { font-size: 20px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.amadv-funnel-card p { font-size: 15px; line-height: 1.6; color: #6B7280; }
+.amadv-funnel-card .check-list { margin: 0; }
+.amadv-funnel-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.amadv-scope-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.amadv-scope-card { padding: 26px 24px; gap: 14px; }
+.amadv-scope-head { display: flex; align-items: center; gap: 13px; }
+.amadv-scope-head h3 { font-size: 20px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.amadv-scope-card .check-list { margin: 0; }
+.amadv-scope-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.amadv-plat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.amadv-plat-card { padding: 28px 22px; gap: 12px; align-items: center; }
+.amadv-plat-logo { display: flex; }
+.amadv-plat-card h3 { font-size: 17px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin-bottom: 0; text-align: center; }
+.amadv-plat-card p { font-size: 14.5px; line-height: 1.6; color: #6B7280; text-align: center; }
+.amadv-plat-close { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.amadv-why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.amadv-proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.amadv-case-card { padding: 26px 26px 32px; gap: 8px; }
+.amadv-case-img { width: 100%; border-radius: 14px; }
+.amadv-case-label { display: block; font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 700; line-height: 1.4; letter-spacing: 1.2px; color: #6B7280; margin: 0; }
+.amadv-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.28; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.amadv-case-card h3 a { color: #091325; }
+.amadv-case-sector { font-size: 14px; line-height: 1.5; color: #6B7280; }
+.amadv-case-problem, .amadv-case-strategy { font-size: 15.5px; line-height: 1.66; color: #5D6675; }
+.amadv-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.amadv-case-metric { display: flex; flex-direction: column; gap: 2px; }
+.amadv-case-metric strong { font-size: 23px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; }
+.amadv-case-metric span { font-size: 13px; font-weight: 500; line-height: 1.4; color: #6B7280; }
+.amadv-case-card .btn-row { margin-top: 0; }
+.btn-row.amadv-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
+.amadv-proof-disclaimer { max-width: 740px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.amadv-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.amadv-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.amadv-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.amadv-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.amadv-page .faq-q:hover { color: var(--blue); }
+.amadv-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.amadv-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.amadv-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.amadv-page .faq-a p { max-width: 70ch; }
+.amadv-faq-guide { margin: 30px 0 0; text-align: center; font-size: 16px; line-height: 1.7; color: #5D6675; }
+.amadv-page.section.amadv-cta { padding-top: 90px; }
+.amadv-page.final-cta-blue h2 { color: #fff; }
+.amadv-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.amadv-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .amadv-page.section { padding: 72px 0; }
+  .amadv-page.hero { padding: 72px 0; }
+  .amadv-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .amadv-page.hero h1 { font-size: 40px; }
+  .amadv-hero-stat strong { font-size: 21px; }
+  .amadv-page.section h2 { font-size: 36px; }
+  .amadv-grid, .amadv-serv-grid, .amadv-funnel-grid, .amadv-scope-grid, .amadv-plat-grid, .amadv-process-grid, .amadv-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .amadv-proof-grid { grid-template-columns: 1fr; }
+  .amadv-iconbox-card, .amadv-serv-card, .amadv-step-card, .amadv-funnel-card, .amadv-scope-card, .amadv-plat-card, .amadv-case-card { padding: 26px 24px; }
+  .amadv-serv-head h3 { font-size: 17px; }
+  .amadv-funnel-num { font-size: 13px; }
+  .amadv-funnel-card h3 { font-size: 19px; }
+  .amadv-scope-head h3 { font-size: 19px; }
+  .amadv-case-card h3 { font-size: 20px; }
+  .amadv-case-metric strong { font-size: 21px; }
+  .amadv-page.final-cta-blue .container { padding: 44px 24px; }
+  .amadv-page .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .amadv-page.section { padding: 56px 0; }
+  .amadv-page.hero { padding: 56px 0; }
+  .amadv-page.hero h1 { font-size: 33px; }
+  .amadv-page.hero .lead { font-size: 18px; }
+  .amadv-hero-stats { margin-top: -30px; }
+  .amadv-hero-stat strong { font-size: 20px; }
+  .amadv-hero-stat strong + span { font-size: 15px; }
+  .amadv-page.section h2 { font-size: 30px; }
+  .amadv-page.section .lead { font-size: 16px; }
+  .amadv-grid, .amadv-serv-grid, .amadv-funnel-grid, .amadv-scope-grid, .amadv-plat-grid, .amadv-process-grid, .amadv-why-grid, .amadv-proof-grid { grid-template-columns: 1fr; }
+  .amadv-serv-head h3 { font-size: 16px; }
+  .amadv-serv-close { font-size: 15px; }
+  .amadv-step-card h3 { font-size: 18px; }
+  .amadv-step-card p { font-size: 15px; }
+  .amadv-funnel-num { font-size: 12px; }
+  .amadv-funnel-card h3 { font-size: 18px; }
+  .amadv-scope-head h3 { font-size: 18px; }
+  .amadv-plat-card h3 { font-size: 16px; }
+  .amadv-plat-card p { font-size: 15px; }
+  .amadv-plat-close { font-size: 15px; }
+  .amadv-case-card h3 { font-size: 19px; }
+  .amadv-case-sector { font-size: 15px; }
+  .amadv-case-problem, .amadv-case-strategy { font-size: 15px; }
+  .amadv-case-label { font-size: 11px; }
+  .amadv-case-metric strong { font-size: 20px; }
+  .amadv-case-metric span { font-size: 12px; }
+  .amadv-proof-disclaimer { font-size: 15px; }
+  .amadv-faq-guide { font-size: 15px; }
+  .amadv-page .faq-list { width: 100%; }
+}
+
+/* Additions for this page: intro split, service-card images. */
+.amadv-intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 52px; align-items: center; }
+.amadv-page.section h2.amadv-intro-h2 { text-align: left; margin-bottom: 18px; }
+.amadv-intro-p { font-size: 16.5px; line-height: 1.72; color: #5D6675; margin-bottom: 16px; }
+.amadv-serv-grid { grid-template-columns: repeat(3, 1fr); }
+.amadv-serv-img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; }
+.amadv-case-img { height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.amadv-iconbox-card .check-list { margin: 14px 0 0; }
+.amadv-iconbox-card .check-list li { font-size: 15.5px; line-height: 1.6; color: #5D6675; }
+@media (max-width: 1024px) {
+  .amadv-intro-grid { grid-template-columns: 1fr; gap: 32px; }
+  .amadv-serv-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .amadv-serv-grid { grid-template-columns: 1fr; }
+}
