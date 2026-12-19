@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Veepee Seller Management Agency | Flash Sales France & Europe",
   description: "Veepee seller management for brands: curated flash-sale campaigns, reference pricing law, stock commitment, French copy, fulfilment and returns across Europe.",
   alternates: { canonical: "https://dazzlecommerce.com/veepee-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/veepee-seller-management/",

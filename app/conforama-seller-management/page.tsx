@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Conforama Marketplace Seller Management Agency | Furniture & Home France",
   description: "Conforama seller management in France: curated furniture and home ranges, dimensions and fabric data, bulky two-person delivery, French content, VAT, EPR and GPSR.",
   alternates: { canonical: "https://dazzlecommerce.com/conforama-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/conforama-seller-management/",

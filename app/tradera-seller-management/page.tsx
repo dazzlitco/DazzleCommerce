@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tradera Seller Management | Swedish Auction Marketplace Agency",
   description: "Tradera seller management for Sweden: auctions and fixed-price listings, Swedish copy, collectibles and used goods, condition grading, fees, VAT, DAC7, shipping and scam prevention.",
   alternates: { canonical: "https://dazzlecommerce.com/tradera-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tradera-seller-management/",

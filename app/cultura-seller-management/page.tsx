@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Cultura Seller Management Agency | Books, Creative & Culture France",
   description: "Cultura marketplace seller management in France: books under prix unique, ISBN data, beaux-arts and loisirs créatifs, French catalogue, VAT, EPR, GPSR and rentrée trading.",
   alternates: { canonical: "https://dazzlecommerce.com/cultura-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/cultura-seller-management/",

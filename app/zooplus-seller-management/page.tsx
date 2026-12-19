@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "zooplus Seller Management Agency | Online Pet Retail Across Europe",
   description: "zooplus seller management for pet brands across Europe: retailer-first curated routes, multilingual catalogues, pet food regulation, heavy delivery, repeat orders, VAT and EPR.",
   alternates: { canonical: "https://dazzlecommerce.com/zooplus-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/zooplus-seller-management/",

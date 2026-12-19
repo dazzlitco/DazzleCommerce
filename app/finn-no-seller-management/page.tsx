@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "FINN.no Seller Management | Norwegian Classifieds Agency",
   description: "FINN.no seller management for Norway: Torget classifieds, cars and used goods, Norwegian copy, business eligibility, NOK pricing, customs and VAT outside the EU, safe payment and logistics.",
   alternates: { canonical: "https://dazzlecommerce.com/finn-no-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/finn-no-seller-management/",

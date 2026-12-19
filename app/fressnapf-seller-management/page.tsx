@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fressnapf Seller Management Agency | Pet Retail Germany & Europe",
   description: "Fressnapf seller management for pet brands in Germany and Europe: retailer-first and curated partner routes, pet food regulation, heavy delivery, subscriptions, VAT and EPR.",
   alternates: { canonical: "https://dazzlecommerce.com/fressnapf-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/fressnapf-seller-management/",

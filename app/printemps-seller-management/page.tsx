@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Printemps Seller Management Agency | French Luxury Department Store",
   description: "Printemps brand and seller management for approved luxury and premium labels: concession readiness, French catalogue, authenticity, VAT, EPR, GPSR and clienteling.",
   alternates: { canonical: "https://dazzlecommerce.com/printemps-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/printemps-seller-management/",

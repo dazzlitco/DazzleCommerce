@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Belk Seller Management | Curated US Department Store Marketplace",
   description: "Belk seller management for apparel, shoes, beauty and home brands: curated marketplace fit, US sizing, drop-ship service, promotions, returns and margin.",
   alternates: { canonical: "https://dazzlecommerce.com/belk-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/belk-seller-management/",

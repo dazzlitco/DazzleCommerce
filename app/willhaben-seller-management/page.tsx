@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "willhaben Seller Management Agency | Austria Classifieds & Marketplace",
   description: "willhaben seller management in Austria: German classifieds ads, local search, dealer listings, enquiry handling, scam prevention, VAT, EPR and safe handover.",
   alternates: { canonical: "https://dazzlecommerce.com/willhaben-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/willhaben-seller-management/",

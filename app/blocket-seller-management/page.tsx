@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Blocket Seller Management | Swedish Classifieds Agency",
   description: "Blocket seller management for Sweden: local classifieds for furniture, cars, electronics and used goods, Swedish ads, business eligibility, safe payment, VAT, DAC7 and collection logistics.",
   alternates: { canonical: "https://dazzlecommerce.com/blocket-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blocket-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Maisons du Monde Seller Management Agency | Furniture & Home Europe",
   description: "Maisons du Monde marketplace seller management for furniture and home brands: French catalogue, bulky delivery, returns, EPR, VAT, GPSR and European seasonal trading.",
   alternates: { canonical: "https://dazzlecommerce.com/maisons-du-monde-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/maisons-du-monde-seller-management/",

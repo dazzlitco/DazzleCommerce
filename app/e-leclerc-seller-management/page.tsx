@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "E.Leclerc Marketplace Seller Management Agency | Non-Food France",
   description: "E.Leclerc marketplace seller management in France: curated non-food ranges, honest grocery limits, French content, price discipline, VAT, EPR/REP and GPSR.",
   alternates: { canonical: "https://dazzlecommerce.com/e-leclerc-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/e-leclerc-seller-management/",

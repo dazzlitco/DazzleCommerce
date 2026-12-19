@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Shpock Seller Management Agency | Austria, Germany & UK Flea Market App",
   description: "Shpock seller management: secondhand and clearance listings, local app visibility, offer handling, scam prevention, ratings and safe pickup in Austria, Germany and the UK.",
   alternates: { canonical: "https://dazzlecommerce.com/shpock-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/shpock-seller-management/",
