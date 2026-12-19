@@ -1,0 +1,204 @@
+/* Page-specific CSS for /resources/templates/email-calendar-template/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+
+
+/* Resources Templates Email Calendar (.tplem-*): mirrors the Marketing
+   Plan block where structure matches; per-section values proven in
+   post-2090 CSS + AMP control (plain URL 504). Hero stacked #F7F9FC
+   40/70 (89b167a), H1 45 left, 4-cell meta, XLSX + anchor buttons,
+   hero image max-860 16/9 + caption. Backgrounds: hero/why/howto
+   #F7F9FC (89b167a/27ffa6c/1ffcba2), where/structure/contents/
+   mistakes/download/faqs/related white (no live bg rule; explicit
+   #fff). All sections 100/100. Why image 43% left 4/3 + caption,
+   text 52%, green ticks (#0D9668 rule 5736ef5). Where 4 numbered
+   cards 4 cols gap 20 (ecef0a0). Flows div table navy head (#091325
+   8085ac7), cols 34/20/20/20, 9 body rows alternate white/#F7F9FC
+   ending white. Tab cards 3 cols gap 22 (53d544e), blue checks.
+   Step cards 3 cols gap 26 (26bf784). Mistake cards 3 cols gap 22
+   (a2a686e). Download #EFF4FD panel border-left 4px (af1615b),
+   radius 4/20/20/4. Related 3 cards gap 24 (61f51d6). CTA GRADIENT
+   (element 7941e7c contains CTA H2, 125deg #0B5BF4->#0A44C4,
+   radius 28, pad 72/56) -- .final-cta-blue inner-container pattern.
+   Inline CSS: hero 16/9 (4/3 <=767), why 4/3 (16/10 <=767), related
+   16/10, FAQ answers 15.5px/1.72 !important, n-accordion 70%/880px. */
+.tplem-section { padding-top: 100px; padding-bottom: 100px; }
+.tplem-section.tplem-cta { padding-top: 90px; padding-bottom: 100px; }
+.tplem-white { background: #fff; }
+.tplem-pale { background: #F7F9FC; }
+.tplem-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.tplem-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.tplem-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.2; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.tplem-eyebrow i { font-size: 16px; }
+.tplem-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.tplem-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.tplem-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.tplem-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tplem-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.tplem-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.tplem-checks li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.tplem-checks li i { font-size: 19px; line-height: 1.6; color: #0B5BF4; }
+.tplem-checks-green li i { color: #0D9668; }
+.tplem-caption { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.tplem-footer-line { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.tplem-footer-line a { color: #0B5BF4; }
+.tplem-icon-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.tplem-icon-tile { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; }
+/* Hero: #F7F9FC 40/70 stacked, H1 45px left steps 35/28 */
+.tplem-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.tplem-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.tplem-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; line-height: 1.6; color: #6B7280; margin: 0; }
+.tplem-breadcrumb a { color: #6B7280; text-decoration: none; }
+.tplem-breadcrumb a:hover { color: #0B5BF4; }
+.tplem-hero-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.tplem-hero-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.tplem-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
+.tplem-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.tplem-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; max-width: 800px; text-align: left; }
+.tplem-meta-bar { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.tplem-meta-cell { display: flex; flex-direction: column; gap: 3px; width: 22%; }
+.tplem-meta-bar p.tplem-meta-label, .tplem-download-meta p.tplem-meta-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.tplem-meta-bar p.tplem-meta-value, .tplem-download-meta p.tplem-meta-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; text-align: left; }
+.tplem-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.tplem-hero-media { display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 34px; }
+.tplem-hero-media img { width: 100%; max-width: 860px; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 16 / 9; object-fit: cover; }
+/* Why: #F7F9FC, image 43% left, text 52% right, green ticks */
+.tplem-why-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.tplem-why-media { width: 43%; display: flex; flex-direction: column; gap: 10px; }
+.tplem-why-media img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 4 / 3; object-fit: cover; }
+.tplem-why-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.tplem-body { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.8; color: #5D6675; margin: 0; text-align: left; }
+.tplem-closing-left { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.75; color: #6B7280; margin: 0; text-align: left; }
+/* Where this sits: white, 4 numbered cards 4 cols gap 20 (ecef0a0) */
+.tplem-where-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.tplem-where-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; }
+.tplem-where-card p.tplem-step-num { display: inline-flex; align-items: center; justify-content: center; width: 46px; min-height: 46px; font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 800; line-height: 1; color: #fff; background: #0B5BF4; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); margin: 0 0 8px; text-align: center; }
+.tplem-where-card p.tplem-where-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.tplem-where-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.tplem-where-card h3 a { color: #091325; text-decoration: none; }
+.tplem-where-card h3 a:hover { color: #0B5BF4; }
+.tplem-where-card p.tplem-where-body { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.62; color: #5D6675; margin: 0; text-align: left; }
+.tplem-where-link { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.5; color: #0B5BF4; text-decoration: none; margin-top: auto; }
+.tplem-where-link:hover { color: #0A4ED4; text-decoration: none; }
+/* Structure: pale, div table navy head, rows alternate white/#F7F9FC */
+.tplem-table { display: flex; flex-direction: column; }
+.tplem-table-row { display: flex; flex-direction: row; flex-wrap: nowrap; gap: 10px; background: #fff; border: 0 solid #E6EBF3; border-width: 0 1px 1px 1px; padding: 15px 20px; }
+.tplem-table-row:last-child { border-radius: 0 0 14px 14px; }
+.tplem-table-row.tplem-table-head { background: #091325; border: none; border-radius: 14px 14px 0 0; padding: 14px 20px; }
+.tplem-table-cell { width: 20%; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.55; color: #5D6675; text-align: center; }
+.tplem-table-cell.tplem-cell-first { width: 34%; font-weight: 700; color: #1B2437; text-align: left; }
+.tplem-table-head .tplem-table-cell { font-size: 13.5px; font-weight: 700; letter-spacing: .3px; color: #fff; }
+.tplem-table-head .tplem-table-cell.tplem-cell-first { color: #fff; }
+.tplem-table-note { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 11px 0 0; }
+/* Four tabs: white, 3 cols gap 22, cards padding 26/24/28, blue checks */
+.tplem-tabs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tplem-tab-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tplem-tab-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tplem-tab-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+/* How to use it: white, 4 cols gap 26 (33f1b03), habit cards padding 30/26 gap 14, blue checks */
+.tplem-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.tplem-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; }
+.tplem-step-card p.tplem-step-num { display: inline-flex; align-items: center; justify-content: center; width: 46px; min-height: 46px; font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 800; line-height: 1; color: #fff; background: #0B5BF4; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); margin: 0 0 8px; text-align: center; }
+.tplem-step-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.62; color: #5D6675; margin: 0; text-align: left; }
+.tplem-step-card p a { color: #0B5BF4; }
+.tplem-step-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+/* Common mistakes: white, 3 cols gap 22, cards padding 26/24/28 */
+.tplem-mistakes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tplem-mistake-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tplem-mistake-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tplem-mistake-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+/* Download: pale section, #EFF4FD panel border-left 4px, radius 4/20/20/4 */
+.tplem-download-panel { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 20px 20px 4px; padding: 34px 36px 36px 34px; display: flex; flex-direction: column; gap: 18px; }
+.tplem-download-panel p.tplem-download-eyebrow { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.tplem-page h2.tplem-download-h2 { font-size: 26px; line-height: 1.3; letter-spacing: -.6px; text-align: left; }
+.tplem-download-body { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.75; color: #1B2437; margin: 0; text-align: left; }
+.tplem-download-meta { display: flex; flex-wrap: wrap; gap: 16px 18px; }
+.tplem-download-note { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; margin: 0; text-align: left; }
+/* FAQ: white; 70% / max-width 880px centred (LiteSpeed n-accordion rule),
+   88% at <=1024, 100% at <=640. Answers 15.5/1.72 (inline !important). */
+.tplem-page.tplem-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.tplem-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.tplem-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.tplem-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.tplem-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.tplem-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.tplem-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.tplem-page .faq-a a { color: #0B5BF4; }
+/* Related: white, 3 cols gap 24, cards padding 18/18/24 */
+.tplem-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tplem-related-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.tplem-related-card img { width: 100%; height: auto; display: block; border-radius: 14px; aspect-ratio: 16 / 10; object-fit: cover; }
+.tplem-related-card p.tplem-related-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.tplem-related-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tplem-related-card h3 a { color: #091325; text-decoration: none; }
+.tplem-related-card h3 a:hover { color: #0B5BF4; }
+.tplem-related-card p.tplem-related-body { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.tplem-related-btn { display: flex; justify-content: center; margin-top: 30px; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.tplem-cta .tplem-cta-head { gap: 18px; padding-bottom: 0; }
+.tplem-cta h2 { color: #fff; }
+.tplem-cta .tplem-cta-lead { color: #CFE0FE; max-width: 640px; font-size: 17px; }
+.tplem-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.tplem-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tplem-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.tplem-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tplem-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .tplem-section { padding-top: 72px; padding-bottom: 72px; }
+  .tplem-section.tplem-cta { padding-top: 72px; padding-bottom: 72px; }
+  .tplem-hero { padding-top: 72px; padding-bottom: 72px; }
+  .tplem-page h2 { font-size: 36px; }
+  .tplem-hero h1 { font-size: 35px; }
+  .tplem-lead { font-size: 16px; }
+  .tplem-why-media, .tplem-why-text { width: 100%; }
+  .tplem-tabs-grid, .tplem-steps-grid, .tplem-mistakes-grid, .tplem-related-grid, .tplem-where-grid { grid-template-columns: repeat(2, 1fr); }
+  .tplem-tab-card h3, .tplem-mistake-card h3 { font-size: 18px; }
+  .tplem-table-head .tplem-table-cell { font-size: 12.5px; }
+  .tplem-table-cell { font-size: 13.5px; }
+  .tplem-page h2.tplem-download-h2 { font-size: 24px; }
+  .tplem-page.final-cta-blue .container { padding: 44px 24px; }
+  .tplem-page.tplem-faq .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .tplem-section { padding-top: 56px; padding-bottom: 56px; }
+  .tplem-section.tplem-cta { padding-top: 56px; padding-bottom: 56px; }
+  .tplem-hero { padding-top: 56px; padding-bottom: 56px; }
+  .tplem-page h2 { font-size: 30px; }
+  .tplem-hero h1 { font-size: 28px; }
+  .tplem-hero-intro { font-size: 18px; }
+  .tplem-body { font-size: 15.5px; }
+  .tplem-closing-left { font-size: 15px; }
+  .tplem-breadcrumb { font-size: 15px; }
+  .tplem-caption { font-size: 15px; }
+  .tplem-eyebrow { font-size: 13px; }
+  .tplem-hero-pill { font-size: 15px; }
+  .tplem-meta-bar { padding: 16px; }
+  .tplem-meta-cell { width: 100%; }
+  .tplem-meta-bar p.tplem-meta-label, .tplem-meta-bar p.tplem-meta-value, .tplem-download-meta p.tplem-meta-label, .tplem-download-meta p.tplem-meta-value { font-size: 15px; }
+  .tplem-table-row { padding: 12px 10px; gap: 6px; }
+  .tplem-table-row.tplem-table-head { padding: 11px 10px; }
+  .tplem-table-head .tplem-table-cell { font-size: 11px; }
+  .tplem-table-cell { font-size: 12px; line-height: 1.45; }
+  .tplem-table-note { font-size: 15px; }
+  .tplem-tab-card, .tplem-mistake-card, .tplem-step-card, .tplem-related-card { padding: 26px 24px; }
+  .tplem-tab-card h3, .tplem-mistake-card h3 { font-size: 17px; }
+  .tplem-tab-card p, .tplem-mistake-card p { font-size: 15px; }
+  .tplem-related-card h3 { font-size: 17px; }
+  .tplem-related-card p.tplem-related-label { font-size: 11.5px; }
+  .tplem-related-card p.tplem-related-body { font-size: 15px; }
+  .tplem-download-panel { padding: 26px 20px 28px; }
+  .tplem-page h2.tplem-download-h2 { font-size: 21px; }
+  .tplem-download-body { font-size: 15.5px; }
+  .tplem-download-panel p.tplem-download-eyebrow { font-size: 15px; }
+  .tplem-download-note { font-size: 15px; }
+  .tplem-footer-line { font-size: 15px; }
+  .tplem-hero-media img { aspect-ratio: 4 / 3; max-width: 100%; }
+  .tplem-why-media img { aspect-ratio: 16 / 10; }
+  .tplem-tabs-grid, .tplem-steps-grid, .tplem-mistakes-grid, .tplem-related-grid, .tplem-where-grid { grid-template-columns: 1fr; }
+  .tplem-cta-lead { font-size: 16px; }
+}
+@media (max-width: 640px) {
+  .tplem-page.tplem-faq .faq-list { width: 100%; }
+  .tplem-page .faq-q { padding: 19px 20px; font-size: 16px; }
+  .tplem-page .faq-a { padding-left: 20px; padding-right: 20px; }
+}

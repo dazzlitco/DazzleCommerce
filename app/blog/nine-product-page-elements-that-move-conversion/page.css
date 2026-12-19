@@ -1,0 +1,138 @@
+/* Page-specific CSS for /blog/nine-product-page-elements-that-move-conversion/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Blog post: Nine Product Page Elements (.artnine-*) */
+.artnine-page .container { max-width: 1240px; padding: 0 20px; }
+.artnine-hero { background: #F7F9FC; padding: 40px 0 66px; }
+.artnine-hero-inner { display: flex; flex-direction: column; gap: 14px; }
+.artnine-breadcrumb { margin: 0; font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artnine-breadcrumb a { color: #6B7280; text-decoration: none; }
+.artnine-pill-wrap { padding-top: 14px; }
+.artnine-pill { display: inline-block; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.artnine-hero h1 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.14; letter-spacing: -1.4px; color: #091325; text-align: left; }
+.artnine-standfirst { margin: 0; max-width: 780px; font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; }
+.artnine-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 34px; margin-top: 6px; }
+.artnine-meta-author { display: flex; align-items: center; gap: 12px; }
+.artnine-brand-mark { width: 46px; height: 46px; border-radius: 999px; object-fit: cover; object-position: left center; }
+.artnine-meta-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; color: #5D6675; }
+.artnine-hero-media { padding-top: 30px; }
+.artnine-hero-media img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artnine-caption { margin: 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; color: #6B7280; }
+.artnine-body { background: #FFF; padding: 58px 0 46px; }
+.artnine-body-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px; }
+.artnine-toc-col { width: 26%; }
+.artnine-article { width: 66%; display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+@media (min-width: 1025px) { .artnine-toc-col { position: sticky; top: 110px; } }
+.artnine-toc { background: #FFF; border: 1px solid #E6EBF3; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.artnine-toc-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artnine-toc-list { margin: 0; padding-left: 20px; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.5; color: #1B2437; }
+.artnine-toc-list li { margin: 0 0 11px 0; }
+.artnine-toc-list li:last-child { margin-bottom: 0; }
+.artnine-toc-list a { color: #1B2437; text-decoration: none; }
+.artnine-body-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.artnine-callout { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 16px 16px 4px; padding: 24px 28px 24px 26px; display: flex; flex-direction: column; gap: 9px; }
+.artnine-callout-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artnine-callout-text { margin: 0; font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.78; color: #1B2437; }
+.artnine-block { padding-top: 18px; display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 110px; }
+.artnine-block h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 30px; font-weight: 800; line-height: 1.28; letter-spacing: -.6px; color: #091325; text-align: left; }
+.artnine-stats-wrap { padding: 12px 0 8px; display: flex; flex-direction: column; gap: 11px; }
+.artnine-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.artnine-stat { background: #FFF; border: 1px solid #E6EBF3; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 5px; }
+.artnine-stat h4 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 26px; font-weight: 800; line-height: 1.2; color: #0A4ED4; }
+.artnine-stat-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.45; color: #1B2437; }
+.artnine-stat-note { margin: 0; font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.5; color: #6B7280; }
+.artnine-table-wrap { padding: 10px 0 6px; display: flex; flex-direction: column; gap: 11px; }
+.artnine-tr { display: flex; gap: 10px; padding: 15px 20px; background: #FFF; border: 0 solid #E6EBF3; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.55; color: #5D6675; }
+.artnine-tr-pale { background: #F7F9FC; }
+.artnine-tr-last { border-radius: 0 0 14px 14px; }
+.artnine-tr-head { background: #091325; border: 0; border-radius: 14px 14px 0 0; padding: 14px 20px; font-size: 13.5px; font-weight: 700; letter-spacing: .4px; color: #FFF; }
+.artnine-td-first { width: 34%; text-align: left; }
+.artnine-td-mid { width: 30%; text-align: center; }
+.artnine-td-strong { font-weight: 700; color: #1B2437; }
+.artnine-numbered { display: flex; flex-direction: column; gap: 13px; padding: 2px 0 4px; }
+.artnine-numbered-row { display: flex; align-items: flex-start; gap: 14px; }
+.artnine-badge { flex: 0 0 30px; width: 30px; background: #EFF4FD; border-radius: 9px; padding: 3px 0; text-align: center; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 800; line-height: 1.5; color: #0A4ED4; }
+.artnine-bullets { margin: 0; padding-left: 22px; font-family: "DM Sans", sans-serif; font-size: 17.5px; font-weight: 400; line-height: 1.85; color: #5D6675; }
+.artnine-bullets li { margin-bottom: 10px; }
+.artnine-bullets li:last-child { margin-bottom: 0; }
+.artnine-figure { padding: 12px 0 8px; display: flex; flex-direction: column; gap: 11px; }
+.artnine-figure img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artnine-expert { background: #091325; border-radius: 18px; padding: 28px 30px 26px; display: flex; flex-direction: column; gap: 12px; }
+.artnine-expert-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #93B4FF; }
+.artnine-expert-quote { margin: 0; font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.7; color: #FFF; }
+.artnine-expert-attr { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; color: #AEBBD2; }
+.artnine-strip { background: #F7F9FC; border: 1px solid #E6EBF3; border-radius: 16px; padding: 22px 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 22px; }
+.artnine-strip-text { margin: 0; width: 62%; font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.65; color: #1B2437; }
+.artnine-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #091325; text-decoration: none; }
+.artnine-deeper { background: #FFF; padding: 84px 0; }
+.artnine-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; text-align: center; }
+.artnine-eyebrow { display: inline-flex; align-items: center; gap: 9px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; margin: 0 0 6px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; }
+.artnine-head h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.artnine-head-lead { margin: 0; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.65; color: #5D6675; text-align: center; }
+.artnine-service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.artnine-service-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.artnine-service-top { display: flex; align-items: center; gap: 13px; }
+.artnine-service-icon { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #0B5BF4; border-radius: 13px; color: #EFF4FD; font-size: 20px; }
+.artnine-service-card h3 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.3; color: #091325; }
+.artnine-service-card h3 a { color: #091325; text-decoration: none; }
+.artnine-service-copy { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; }
+.artnine-service-more { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1.5; }
+.artnine-service-more a { color: #0A4ED4; text-decoration: none; }
+.artnine-author { background: #F7F9FC; padding: 70px 0; }
+.artnine-author-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px 36px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 22px 30px; }
+.artnine-author-mark { width: 96px; flex: 0 0 96px; }
+.artnine-brand-mark-lg { width: 96px; height: 96px; border-radius: 999px; object-fit: cover; object-position: left center; }
+.artnine-author-text { flex: 1; min-width: 260px; display: flex; flex-direction: column; gap: 10px; }
+.artnine-author-label { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 1.1px; line-height: 1.5; color: #0A4ED4; }
+.artnine-author-text h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 24px; font-weight: 800; line-height: 1.25; color: #091325; }
+.artnine-author-role { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.5; color: #1B2437; }
+.artnine-author-bio { margin: 0; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.8; color: #5D6675; }
+.artnine-author-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.artnine-author-pill { display: inline-block; background: #FFF; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; text-decoration: none; }
+.artnine-related { background: #FFF; padding: 100px 0; }
+.artnine-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.artnine-related-card { background: #FFF; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.artnine-related-card img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.artnine-related-card h4 { margin: 0; font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 1px; line-height: 1.5; text-transform: uppercase; color: #0B5BF4; }
+.artnine-related-card h3 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; color: #091325; }
+.artnine-related-card h3 a { color: #091325; text-decoration: none; }
+.artnine-related-copy { margin: 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; }
+.artnine-related-btn { margin-top: 30px; text-align: center; }
+.artnine-cta { background: #FFF; padding: 90px 0 100px; }
+.artnine-cta-panel { background: linear-gradient(125deg, #0B5BF4 0%, #0A44C4 100%); border-radius: 28px; padding: 72px 56px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.artnine-cta-panel h2 { margin: 0; font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #FFF; text-align: center; }
+.artnine-cta-lead { margin: 0; max-width: 640px; font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.65; color: #CFE0FE; text-align: center; }
+.artnine-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 16px; }
+.artnine-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #0B5BF4; text-decoration: none; }
+.artnine-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1.2; color: #FFF; text-decoration: none; }
+@media (max-width: 1024px) {
+  .artnine-hero { padding: 72px 0; }
+  .artnine-body { padding: 72px 0; }
+  .artnine-deeper, .artnine-author, .artnine-related, .artnine-cta { padding: 72px 0; }
+  .artnine-hero h1 { font-size: 35px; }
+  .artnine-block h2 { font-size: 27px; }
+  .artnine-body-text, .artnine-bullets { font-size: 17px; }
+  .artnine-head h2 { font-size: 36px; }
+  .artnine-author-text h2 { font-size: 22px; }
+  .artnine-toc-col, .artnine-article { width: 100%; }
+  .artnine-stats, .artnine-service-grid, .artnine-related-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .artnine-page .container { padding: 0 18px; }
+  .artnine-hero, .artnine-body, .artnine-deeper, .artnine-author, .artnine-related, .artnine-cta { padding: 56px 0; }
+  .artnine-hero h1 { font-size: 29px; }
+  .artnine-standfirst { font-size: 18px; }
+  .artnine-block h2 { font-size: 24px; }
+  .artnine-body-text, .artnine-bullets { font-size: 16.5px; }
+  .artnine-head h2, .artnine-cta-panel h2 { font-size: 30px; }
+  .artnine-stats, .artnine-service-grid, .artnine-related-grid { grid-template-columns: 1fr; }
+  .artnine-callout { padding: 20px; }
+  .artnine-tr { padding: 12px; }
+  .artnine-expert { padding: 22px 20px; }
+  .artnine-expert-quote { font-size: 17px; }
+  .artnine-strip { padding: 20px; }
+  .artnine-strip-text { width: 100%; }
+  .artnine-service-card { padding: 26px; }
+  .artnine-author-card { padding: 26px 22px; }
+  .artnine-cta-panel { padding: 44px 24px; }
+}
