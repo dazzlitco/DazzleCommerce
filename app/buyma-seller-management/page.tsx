@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "BUYMA Seller Management Agency | Personal Shopper Fashion Growth",
-  description: "BUYMA seller management for personal shoppers and fashion sellers: authentic sourcing, Japanese listings, size and duty clarity, cross-border shipping, pricing and trust.",
+  description: "BUYMA seller management for personal shoppers and fashion sellers: authentic sourcing, Japanese listings, size and duty clarity, cross-border shipping, pricing.",
   alternates: { canonical: "https://dazzlecommerce.com/buyma-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/buyma-seller-management/",
     siteName: "Dazzle Commerce",
     title: "BUYMA Seller Management Agency | Personal Shopper Fashion Growth",
-    description: "BUYMA seller management for personal shoppers and fashion sellers: authentic sourcing, Japanese listings, size and duty clarity, cross-border shipping, pricing and trust.",
+    description: "BUYMA seller management for personal shoppers and fashion sellers: authentic sourcing, Japanese listings, size and duty clarity, cross-border shipping, pricing.",
   },
   twitter: {
     card: "summary_large_image",
     title: "BUYMA Seller Management Agency | Personal Shopper Fashion Growth",
-    description: "BUYMA seller management for personal shoppers and fashion sellers: authentic sourcing, Japanese listings, size and duty clarity, cross-border shipping, pricing and trust.",
+    description: "BUYMA seller management for personal shoppers and fashion sellers: authentic sourcing, Japanese listings, size and duty clarity, cross-border shipping, pricing.",
   },
   other: {
     "twitter:label1": "Time to read",

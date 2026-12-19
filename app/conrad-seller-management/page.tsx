@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Conrad Seller Management Agency | Germany Electronics & B2B Growth",
-  description: "Conrad seller management for electronics and technical brands in Germany: curated marketplace onboarding, German catalogue and datasheet content, B2B pricing, compliance and fulfilment.",
+  title: "Conrad Seller Management Agency | Germany Electronics & B2B",
+  description: "Conrad seller management for electronics and technical brands in Germany: curated marketplace onboarding, German catalogue and datasheet content, B2B pricing.",
   alternates: { canonical: "https://dazzlecommerce.com/conrad-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/conrad-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Conrad Seller Management Agency | Germany Electronics & B2B Growth",
-    description: "Conrad seller management for electronics and technical brands in Germany: curated marketplace onboarding, German catalogue and datasheet content, B2B pricing, compliance and fulfilment.",
+    title: "Conrad Seller Management Agency | Germany Electronics & B2B",
+    description: "Conrad seller management for electronics and technical brands in Germany: curated marketplace onboarding, German catalogue and datasheet content, B2B pricing.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Conrad Seller Management Agency | Germany Electronics & B2B Growth",
-    description: "Conrad seller management for electronics and technical brands in Germany: curated marketplace onboarding, German catalogue and datasheet content, B2B pricing, compliance and fulfilment.",
+    title: "Conrad Seller Management Agency | Germany Electronics & B2B",
+    description: "Conrad seller management for electronics and technical brands in Germany: curated marketplace onboarding, German catalogue and datasheet content, B2B pricing.",
   },
   other: {
     "twitter:label1": "Time to read",

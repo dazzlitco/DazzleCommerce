@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Creative Market Seller Management Agency | Fonts, Graphics & Templates",
+  title: "Creative Market Seller Management Agency | Fonts, Graphics",
   description: "Creative Market seller management for independent creators: shop approval readiness, product presentation, licensing clarity, search discovery and launch planning.",
   alternates: { canonical: "https://dazzlecommerce.com/creative-market-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/creative-market-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Creative Market Seller Management Agency | Fonts, Graphics & Templates",
+    title: "Creative Market Seller Management Agency | Fonts, Graphics",
     description: "Creative Market seller management for independent creators: shop approval readiness, product presentation, licensing clarity, search discovery and launch planning.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Creative Market Seller Management Agency | Fonts, Graphics & Templates",
+    title: "Creative Market Seller Management Agency | Fonts, Graphics",
     description: "Creative Market seller management for independent creators: shop approval readiness, product presentation, licensing clarity, search discovery and launch planning.",
   },
   other: {

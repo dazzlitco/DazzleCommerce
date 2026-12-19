@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Catawiki Seller Management Agency | Curated Auction Growth",
-  description: "Catawiki seller management for special-object sellers: expert-review readiness, provenance and condition dossiers, auction presentation, reserves and cross-border shipping in Europe.",
+  description: "Catawiki seller management for special-object sellers: expert-review readiness, provenance and condition dossiers, auction presentation, reserves.",
   alternates: { canonical: "https://dazzlecommerce.com/catawiki-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/catawiki-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Catawiki Seller Management Agency | Curated Auction Growth",
-    description: "Catawiki seller management for special-object sellers: expert-review readiness, provenance and condition dossiers, auction presentation, reserves and cross-border shipping in Europe.",
+    description: "Catawiki seller management for special-object sellers: expert-review readiness, provenance and condition dossiers, auction presentation, reserves.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Catawiki Seller Management Agency | Curated Auction Growth",
-    description: "Catawiki seller management for special-object sellers: expert-review readiness, provenance and condition dossiers, auction presentation, reserves and cross-border shipping in Europe.",
+    description: "Catawiki seller management for special-object sellers: expert-review readiness, provenance and condition dossiers, auction presentation, reserves.",
   },
   other: {
     "twitter:label1": "Time to read",

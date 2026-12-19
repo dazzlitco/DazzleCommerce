@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Coupang Seller Management Agency | South Korea",
-  description: "Coupang seller management for South Korea: Wing account operations, Rocket Growth fulfilment, Korean listings and content, Coupang advertising, promotions and cross-border seller support.",
+  description: "Coupang seller management for South Korea: Wing account operations, Rocket Growth fulfilment, Korean listings and content, Coupang advertising, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/coupang-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/coupang-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Coupang Seller Management Agency | South Korea",
-    description: "Coupang seller management for South Korea: Wing account operations, Rocket Growth fulfilment, Korean listings and content, Coupang advertising, promotions and cross-border seller support.",
+    description: "Coupang seller management for South Korea: Wing account operations, Rocket Growth fulfilment, Korean listings and content, Coupang advertising, promotions.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Coupang Seller Management Agency | South Korea",
-    description: "Coupang seller management for South Korea: Wing account operations, Rocket Growth fulfilment, Korean listings and content, Coupang advertising, promotions and cross-border seller support.",
+    description: "Coupang seller management for South Korea: Wing account operations, Rocket Growth fulfilment, Korean listings and content, Coupang advertising, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

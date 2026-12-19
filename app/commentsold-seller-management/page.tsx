@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "CommentSold Seller Management | Live & Social Commerce for Boutiques",
-  description: "CommentSold management for boutiques: Facebook and Instagram live selling, comment-to-cart, branded app and webstore, inventory and fulfilment discipline — selling software, not built-in traffic.",
+  title: "CommentSold Seller Management | Live & Social Commerce",
+  description: "CommentSold management for boutiques: Facebook and Instagram live selling, comment-to-cart, branded app and webstore, inventory and fulfilment discipline.",
   alternates: { canonical: "https://dazzlecommerce.com/commentsold-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/commentsold-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "CommentSold Seller Management | Live & Social Commerce for Boutiques",
-    description: "CommentSold management for boutiques: Facebook and Instagram live selling, comment-to-cart, branded app and webstore, inventory and fulfilment discipline — selling software, not built-in traffic.",
+    title: "CommentSold Seller Management | Live & Social Commerce",
+    description: "CommentSold management for boutiques: Facebook and Instagram live selling, comment-to-cart, branded app and webstore, inventory and fulfilment discipline.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "CommentSold Seller Management | Live & Social Commerce for Boutiques",
-    description: "CommentSold management for boutiques: Facebook and Instagram live selling, comment-to-cart, branded app and webstore, inventory and fulfilment discipline — selling software, not built-in traffic.",
+    title: "CommentSold Seller Management | Live & Social Commerce",
+    description: "CommentSold management for boutiques: Facebook and Instagram live selling, comment-to-cart, branded app and webstore, inventory and fulfilment discipline.",
   },
   other: {
     "twitter:label1": "Time to read",

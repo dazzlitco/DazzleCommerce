@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Carrefour Marketplace Management Agency | Europe & Gulf Seller Growth",
-  description: "Carrefour Marketplace management for brands selling in France, Europe and the Gulf: onboarding readiness, localised catalogue content, search visibility, promotions and fulfilment.",
+  title: "Carrefour Marketplace Management Agency | Europe & Gulf",
+  description: "Carrefour Marketplace management for brands selling in France, Europe and the Gulf: onboarding readiness, localised catalogue content, search visibility.",
   alternates: { canonical: "https://dazzlecommerce.com/carrefour-marketplace-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/carrefour-marketplace-management/",
     siteName: "Dazzle Commerce",
-    title: "Carrefour Marketplace Management Agency | Europe & Gulf Seller Growth",
-    description: "Carrefour Marketplace management for brands selling in France, Europe and the Gulf: onboarding readiness, localised catalogue content, search visibility, promotions and fulfilment.",
+    title: "Carrefour Marketplace Management Agency | Europe & Gulf",
+    description: "Carrefour Marketplace management for brands selling in France, Europe and the Gulf: onboarding readiness, localised catalogue content, search visibility.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Carrefour Marketplace Management Agency | Europe & Gulf Seller Growth",
-    description: "Carrefour Marketplace management for brands selling in France, Europe and the Gulf: onboarding readiness, localised catalogue content, search visibility, promotions and fulfilment.",
+    title: "Carrefour Marketplace Management Agency | Europe & Gulf",
+    description: "Carrefour Marketplace management for brands selling in France, Europe and the Gulf: onboarding readiness, localised catalogue content, search visibility.",
   },
   other: {
     "twitter:label1": "Time to read",

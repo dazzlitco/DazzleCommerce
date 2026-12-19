@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Chairish Seller Management Agency | Vintage Furniture Growth",
-  description: "Chairish seller management for vintage and designer furniture dealers: curated listing standards, condition and dimension detail, pricing, shipping and designer demand.",
+  description: "Chairish seller management for vintage and designer furniture dealers: curated listing standards, condition and dimension detail, pricing, shipping.",
   alternates: { canonical: "https://dazzlecommerce.com/chairish-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/chairish-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Chairish Seller Management Agency | Vintage Furniture Growth",
-    description: "Chairish seller management for vintage and designer furniture dealers: curated listing standards, condition and dimension detail, pricing, shipping and designer demand.",
+    description: "Chairish seller management for vintage and designer furniture dealers: curated listing standards, condition and dimension detail, pricing, shipping.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Chairish Seller Management Agency | Vintage Furniture Growth",
-    description: "Chairish seller management for vintage and designer furniture dealers: curated listing standards, condition and dimension detail, pricing, shipping and designer demand.",
+    description: "Chairish seller management for vintage and designer furniture dealers: curated listing standards, condition and dimension detail, pricing, shipping.",
   },
   other: {
     "twitter:label1": "Time to read",

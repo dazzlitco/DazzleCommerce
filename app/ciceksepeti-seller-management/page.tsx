@@ -7,10 +7,10 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ÇiçekSepeti Seller Management Agency | Türkiye Flowers & Gifts",
-  description: "ÇiçekSepeti seller management in Türkiye: Turkish occasion listings, florist and gift catalogue, same-day local delivery discipline, peak planning and margin control.",
+  description: "ÇiçekSepeti seller management in Türkiye: Turkish occasion listings, florist and gift catalogue, same-day local delivery discipline, peak planning and margin.",
   alternates: { canonical: "https://dazzlecommerce.com/ciceksepeti-seller-management/" },
-  openGraph: { images: ogDefaultImages, type: "article", locale: "en_US", url: "https://dazzlecommerce.com/ciceksepeti-seller-management/", siteName: "Dazzle Commerce", title: "ÇiçekSepeti Seller Management Agency | Türkiye Flowers & Gifts", description: "ÇiçekSepeti seller management in Türkiye: Turkish occasion listings, florist and gift catalogue, same-day local delivery discipline, peak planning and margin control." },
-  twitter: { card: "summary_large_image", title: "ÇiçekSepeti Seller Management Agency | Türkiye Flowers & Gifts", description: "ÇiçekSepeti seller management in Türkiye: Turkish occasion listings, florist and gift catalogue, same-day local delivery discipline, peak planning and margin control." },
+  openGraph: { images: ogDefaultImages, type: "article", locale: "en_US", url: "https://dazzlecommerce.com/ciceksepeti-seller-management/", siteName: "Dazzle Commerce", title: "ÇiçekSepeti Seller Management Agency | Türkiye Flowers & Gifts", description: "ÇiçekSepeti seller management in Türkiye: Turkish occasion listings, florist and gift catalogue, same-day local delivery discipline, peak planning and margin." },
+  twitter: { card: "summary_large_image", title: "ÇiçekSepeti Seller Management Agency | Türkiye Flowers & Gifts", description: "ÇiçekSepeti seller management in Türkiye: Turkish occasion listings, florist and gift catalogue, same-day local delivery discipline, peak planning and margin." },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 

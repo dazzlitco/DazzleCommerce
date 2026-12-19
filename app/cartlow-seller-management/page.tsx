@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Cartlow Seller Management | Gulf Refurbished Electronics",
-  description: "Cartlow seller management for refurbished and pre-owned electronics in the UAE and Gulf: honest grading, warranty, battery and IMEI checks, data wiping, VAT, customs and counterfeit risk.",
+  description: "Cartlow seller management for refurbished and pre-owned electronics in the UAE and Gulf: honest grading, warranty, battery and IMEI checks, data wiping, VAT.",
   alternates: { canonical: "https://dazzlecommerce.com/cartlow-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/cartlow-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Cartlow Seller Management | Gulf Refurbished Electronics",
-    description: "Cartlow seller management for refurbished and pre-owned electronics in the UAE and Gulf: honest grading, warranty, battery and IMEI checks, data wiping, VAT, customs and counterfeit risk.",
+    description: "Cartlow seller management for refurbished and pre-owned electronics in the UAE and Gulf: honest grading, warranty, battery and IMEI checks, data wiping, VAT.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Cartlow Seller Management | Gulf Refurbished Electronics",
-    description: "Cartlow seller management for refurbished and pre-owned electronics in the UAE and Gulf: honest grading, warranty, battery and IMEI checks, data wiping, VAT, customs and counterfeit risk.",
+    description: "Cartlow seller management for refurbished and pre-owned electronics in the UAE and Gulf: honest grading, warranty, battery and IMEI checks, data wiping, VAT.",
   },
   other: {
     "twitter:label1": "Time to read",

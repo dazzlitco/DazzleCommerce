@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Coppel Seller Management Agency | Mexico Retail Marketplace Growth",
+  title: "Coppel Seller Management Agency | Mexico Retail Marketplace",
   description: "Coppel seller management in Mexico: sell on Coppel with abonos-aware pricing, Spanish listings, marketplace onboarding and Buen Fin operations.",
   alternates: { canonical: "https://dazzlecommerce.com/coppel-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/coppel-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Coppel Seller Management Agency | Mexico Retail Marketplace Growth",
+    title: "Coppel Seller Management Agency | Mexico Retail Marketplace",
     description: "Coppel seller management in Mexico: sell on Coppel with abonos-aware pricing, Spanish listings, marketplace onboarding and Buen Fin operations.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Coppel Seller Management Agency | Mexico Retail Marketplace Growth",
+    title: "Coppel Seller Management Agency | Mexico Retail Marketplace",
     description: "Coppel seller management in Mexico: sell on Coppel with abonos-aware pricing, Spanish listings, marketplace onboarding and Buen Fin operations.",
   },
   other: {

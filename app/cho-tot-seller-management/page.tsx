@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Cho Tot Seller Management Agency | Vietnam Classifieds That Convert",
+  title: "Cho Tot Seller Management Agency | Vietnam Classifieds",
   description: "Sell on Cho Tot (Chợ Tốt) in Vietnam: Vietnamese listings, Xe Tốt and Nhà Tốt categories, đẩy tin boosts, pricing in dong and scam-safe selling.",
   alternates: { canonical: "https://dazzlecommerce.com/cho-tot-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/cho-tot-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Cho Tot Seller Management Agency | Vietnam Classifieds That Convert",
+    title: "Cho Tot Seller Management Agency | Vietnam Classifieds",
     description: "Sell on Cho Tot (Chợ Tốt) in Vietnam: Vietnamese listings, Xe Tốt and Nhà Tốt categories, đẩy tin boosts, pricing in dong and scam-safe selling.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cho Tot Seller Management Agency | Vietnam Classifieds That Convert",
+    title: "Cho Tot Seller Management Agency | Vietnam Classifieds",
     description: "Sell on Cho Tot (Chợ Tốt) in Vietnam: Vietnamese listings, Xe Tốt and Nhà Tốt categories, đẩy tin boosts, pricing in dong and scam-safe selling.",
   },
   other: {

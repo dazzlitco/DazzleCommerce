@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Claroshop Seller Management | Mexico Marketplace Agency",
-  description: "Claroshop seller management for Mexico: América Móvil marketplace, Spanish listings, RFC and facturación, local fulfilment, instalments and an honest role beside Mercado Libre and Amazon Mexico.",
+  description: "Claroshop seller management for Mexico: América Móvil marketplace, Spanish listings, RFC and facturación, local fulfilment, instalments and an honest role.",
   alternates: { canonical: "https://dazzlecommerce.com/claroshop-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/claroshop-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Claroshop Seller Management | Mexico Marketplace Agency",
-    description: "Claroshop seller management for Mexico: América Móvil marketplace, Spanish listings, RFC and facturación, local fulfilment, instalments and an honest role beside Mercado Libre and Amazon Mexico.",
+    description: "Claroshop seller management for Mexico: América Móvil marketplace, Spanish listings, RFC and facturación, local fulfilment, instalments and an honest role.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Claroshop Seller Management | Mexico Marketplace Agency",
-    description: "Claroshop seller management for Mexico: América Móvil marketplace, Spanish listings, RFC and facturación, local fulfilment, instalments and an honest role beside Mercado Libre and Amazon Mexico.",
+    description: "Claroshop seller management for Mexico: América Móvil marketplace, Spanish listings, RFC and facturación, local fulfilment, instalments and an honest role.",
   },
   other: {
     "twitter:label1": "Time to read",

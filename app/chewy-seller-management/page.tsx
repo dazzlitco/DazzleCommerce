@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Chewy Seller Management Agency | Pet Brand Growth",
-  description: "Chewy seller management for pet brands: curated vendor onboarding support, catalog and content, Autoship and repeat-purchase strategy, Chewy advertising, promotions and retail operations.",
+  description: "Chewy seller management for pet brands: curated vendor onboarding support, catalog and content, Autoship and repeat-purchase strategy, Chewy advertising.",
   alternates: { canonical: "https://dazzlecommerce.com/chewy-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/chewy-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Chewy Seller Management Agency | Pet Brand Growth",
-    description: "Chewy seller management for pet brands: curated vendor onboarding support, catalog and content, Autoship and repeat-purchase strategy, Chewy advertising, promotions and retail operations.",
+    description: "Chewy seller management for pet brands: curated vendor onboarding support, catalog and content, Autoship and repeat-purchase strategy, Chewy advertising.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Chewy Seller Management Agency | Pet Brand Growth",
-    description: "Chewy seller management for pet brands: curated vendor onboarding support, catalog and content, Autoship and repeat-purchase strategy, Chewy advertising, promotions and retail operations.",
+    description: "Chewy seller management for pet brands: curated vendor onboarding support, catalog and content, Autoship and repeat-purchase strategy, Chewy advertising.",
   },
   other: {
     "twitter:label1": "Time to read",

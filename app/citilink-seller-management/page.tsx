@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Citilink Seller Management Agency | Russia Electronics Marketplace Growth",
+  title: "Citilink Seller Management Agency | Russia Electronics",
   description: "Citilink seller management in Russia: electronics discounter readiness, Russian specifications, EAC and marking compliance, lawful local trade only.",
   alternates: { canonical: "https://dazzlecommerce.com/citilink-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/citilink-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Citilink Seller Management Agency | Russia Electronics Marketplace Growth",
+    title: "Citilink Seller Management Agency | Russia Electronics",
     description: "Citilink seller management in Russia: electronics discounter readiness, Russian specifications, EAC and marking compliance, lawful local trade only.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Citilink Seller Management Agency | Russia Electronics Marketplace Growth",
+    title: "Citilink Seller Management Agency | Russia Electronics",
     description: "Citilink seller management in Russia: electronics discounter readiness, Russian specifications, EAC and marking compliance, lawful local trade only.",
   },
   other: {

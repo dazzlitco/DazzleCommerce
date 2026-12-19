@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Complex Shop Seller Management | Streetwear & Drops",
-  description: "Complex Shop seller management for curated streetwear, sneakers and collectibles: brand approval readiness, editorial drops, allocation, fulfilment and resale risk. NTWRK's successor, honestly assessed.",
+  description: "Complex Shop seller management for curated streetwear, sneakers and collectibles: brand approval readiness, editorial drops, allocation, fulfilment and resale.",
   alternates: { canonical: "https://dazzlecommerce.com/complex-shop-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/complex-shop-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Complex Shop Seller Management | Streetwear & Drops",
-    description: "Complex Shop seller management for curated streetwear, sneakers and collectibles: brand approval readiness, editorial drops, allocation, fulfilment and resale risk. NTWRK's successor, honestly assessed.",
+    description: "Complex Shop seller management for curated streetwear, sneakers and collectibles: brand approval readiness, editorial drops, allocation, fulfilment and resale.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Complex Shop Seller Management | Streetwear & Drops",
-    description: "Complex Shop seller management for curated streetwear, sneakers and collectibles: brand approval readiness, editorial drops, allocation, fulfilment and resale risk. NTWRK's successor, honestly assessed.",
+    description: "Complex Shop seller management for curated streetwear, sneakers and collectibles: brand approval readiness, editorial drops, allocation, fulfilment and resale.",
   },
   other: {
     "twitter:label1": "Time to read",

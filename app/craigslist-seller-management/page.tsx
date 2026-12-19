@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Craigslist Seller Management Agency | Local Classifieds Growth",
-  description: "Craigslist seller management for local classifieds: city-by-city listings, vehicles, goods and services, honest pricing, scam prevention and safe local pickup routines.",
+  description: "Craigslist seller management for local classifieds: city-by-city listings, vehicles, goods and services, honest pricing, scam prevention and safe local pickup.",
   alternates: { canonical: "https://dazzlecommerce.com/craigslist-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/craigslist-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Craigslist Seller Management Agency | Local Classifieds Growth",
-    description: "Craigslist seller management for local classifieds: city-by-city listings, vehicles, goods and services, honest pricing, scam prevention and safe local pickup routines.",
+    description: "Craigslist seller management for local classifieds: city-by-city listings, vehicles, goods and services, honest pricing, scam prevention and safe local pickup.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Craigslist Seller Management Agency | Local Classifieds Growth",
-    description: "Craigslist seller management for local classifieds: city-by-city listings, vehicles, goods and services, honest pricing, scam prevention and safe local pickup routines.",
+    description: "Craigslist seller management for local classifieds: city-by-city listings, vehicles, goods and services, honest pricing, scam prevention and safe local pickup.",
   },
   other: {
     "twitter:label1": "Time to read",

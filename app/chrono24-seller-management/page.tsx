@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Chrono24 Seller Management Agency | Luxury Watch Dealer Growth",
-  description: "Chrono24 seller management for watch dealers: vetted dealer setup, reference-accurate listings, authentication and trust, Trusted Checkout escrow, pricing and global shipping.",
+  description: "Chrono24 seller management for watch dealers: vetted dealer setup, reference-accurate listings, authentication and trust, Trusted Checkout escrow, pricing.",
   alternates: { canonical: "https://dazzlecommerce.com/chrono24-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/chrono24-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Chrono24 Seller Management Agency | Luxury Watch Dealer Growth",
-    description: "Chrono24 seller management for watch dealers: vetted dealer setup, reference-accurate listings, authentication and trust, Trusted Checkout escrow, pricing and global shipping.",
+    description: "Chrono24 seller management for watch dealers: vetted dealer setup, reference-accurate listings, authentication and trust, Trusted Checkout escrow, pricing.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Chrono24 Seller Management Agency | Luxury Watch Dealer Growth",
-    description: "Chrono24 seller management for watch dealers: vetted dealer setup, reference-accurate listings, authentication and trust, Trusted Checkout escrow, pricing and global shipping.",
+    description: "Chrono24 seller management for watch dealers: vetted dealer setup, reference-accurate listings, authentication and trust, Trusted Checkout escrow, pricing.",
   },
   other: {
     "twitter:label1": "Time to read",

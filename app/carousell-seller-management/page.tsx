@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Carousell Seller Management Agency | Resale & Marketplace Growth",
-  description: "Carousell seller management for resale and retail sellers in Southeast Asia: listing content and photography, search visibility, Bump and Spotlight promotion strategy, chat response systems and seller-rating operations.",
+  description: "Carousell seller management for resale and retail sellers in Southeast Asia: listing content and photography, search visibility, Bump and Spotlight promotion.",
   alternates: { canonical: "https://dazzlecommerce.com/carousell-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/carousell-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Carousell Seller Management Agency | Resale & Marketplace Growth",
-    description: "Carousell seller management for resale and retail sellers in Southeast Asia: listing content and photography, search visibility, Bump and Spotlight promotion strategy, chat response systems and seller-rating operations.",
+    description: "Carousell seller management for resale and retail sellers in Southeast Asia: listing content and photography, search visibility, Bump and Spotlight promotion.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Carousell Seller Management Agency | Resale & Marketplace Growth",
-    description: "Carousell seller management for resale and retail sellers in Southeast Asia: listing content and photography, search visibility, Bump and Spotlight promotion strategy, chat response systems and seller-rating operations.",
+    description: "Carousell seller management for resale and retail sellers in Southeast Asia: listing content and photography, search visibility, Bump and Spotlight promotion.",
   },
   other: {
     "twitter:label1": "Time to read",

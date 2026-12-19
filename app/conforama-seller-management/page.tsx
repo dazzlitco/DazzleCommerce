@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Conforama Marketplace Seller Management Agency | Furniture & Home France",
+  title: "Conforama Seller Management Agency | Furniture & Home France",
   description: "Conforama seller management in France: curated furniture and home ranges, dimensions and fabric data, bulky two-person delivery, French content, VAT, EPR and GPSR.",
   alternates: { canonical: "https://dazzlecommerce.com/conforama-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/conforama-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Conforama Marketplace Seller Management Agency | Furniture & Home France",
+    title: "Conforama Seller Management Agency | Furniture & Home France",
     description: "Conforama seller management in France: curated furniture and home ranges, dimensions and fabric data, bulky two-person delivery, French content, VAT, EPR and GPSR.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Conforama Marketplace Seller Management Agency | Furniture & Home France",
+    title: "Conforama Seller Management Agency | Furniture & Home France",
     description: "Conforama seller management in France: curated furniture and home ranges, dimensions and fabric data, bulky two-person delivery, French content, VAT, EPR and GPSR.",
   },
   other: {
