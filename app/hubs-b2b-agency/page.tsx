@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Hubs Agency | Protolabs Network Manufacturing Partner Services",
   description: "Hubs (Protolabs Network) agency services: manufacturing partner readiness, capability, quality, quoting and delivery — vetted network, acceptance and orders never promised.",
   alternates: { canonical: "https://dazzlecommerce.com/hubs-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/hubs-b2b-agency/", siteName: "Dazzle Commerce",
     title: "Hubs Agency | Protolabs Network Manufacturing Partner Services", description: "Hubs (Protolabs Network) agency services: manufacturing partner readiness, capability, quality, quoting and delivery — vetted network, acceptance and orders never promised.",
   },

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sary Agency | Saudi B2B Wholesale, FMCG Supply & Operations",
   description: "Sary agency services for Saudi B2B wholesale: supplier setup, FMCG catalogue, case pricing, delivery coverage and retailer operations — local entity and eligibility first.",
   alternates: { canonical: "https://dazzlecommerce.com/sary-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/sary-b2b-agency/", siteName: "Dazzle Commerce",
     title: "Sary Agency | Saudi B2B Wholesale, FMCG Supply & Operations", description: "Sary agency services for Saudi B2B wholesale: supplier setup, FMCG catalogue, case pricing, delivery coverage and retailer operations — local entity and eligibility first.",
   },

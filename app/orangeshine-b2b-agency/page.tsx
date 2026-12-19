@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OrangeShine Agency | LA Wholesale Fashion Marketplace Services",
   description: "OrangeShine agency services: Los Angeles wholesale fashion catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel vendors.",
   alternates: { canonical: "https://dazzlecommerce.com/orangeshine-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/orangeshine-b2b-agency/", siteName: "Dazzle Commerce",
     title: "OrangeShine Agency | LA Wholesale Fashion Marketplace Services", description: "OrangeShine agency services: Los Angeles wholesale fashion catalogue, pack pricing, MOQs, buyer verification, credit terms and reorder operations for apparel vendors.",
   },

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kufar Seller Management | Belarus Classifieds",
   description: "Kufar seller management for Belarus classifieds: Russian and Belarusian listings, local C2C realities, sanctions and payment restrictions, scam prevention, no escrow assumed, and lawful planning.",
   alternates: { canonical: "https://dazzlecommerce.com/kufar-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kufar-seller-management/",

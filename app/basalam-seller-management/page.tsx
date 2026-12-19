@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Basalam Seller Management | Iran Local Products Marketplace",
   description: "Basalam seller management for local Iranian producers only: Persian listings for regional food and handmade goods, local logistics — with sanctions and payment restrictions stated first.",
   alternates: { canonical: "https://dazzlecommerce.com/basalam-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/basalam-seller-management/",

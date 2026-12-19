@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "PigiaMe Seller Management | Kenya Classifieds",
   description: "PigiaMe seller management in Kenya: English and Swahili classifieds, M-Pesa payment discipline, meetup safety, scam prevention and the local C2C ceiling versus Jumia and Jiji.",
   alternates: { canonical: "https://dazzlecommerce.com/pigiame-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/pigiame-seller-management/",

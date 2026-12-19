@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sheypoor Seller Management | Iran Classifieds, Honest Limits",
   description: "Sheypoor seller management for local Iranian entities only: Persian classifieds, smaller reach than Divar, scam prevention — with sanctions, payment and banking restrictions stated first.",
   alternates: { canonical: "https://dazzlecommerce.com/sheypoor-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/sheypoor-seller-management/",

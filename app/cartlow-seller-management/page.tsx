@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Cartlow Seller Management | Gulf Refurbished Electronics",
   description: "Cartlow seller management for refurbished and pre-owned electronics in the UAE and Gulf: honest grading, warranty, battery and IMEI checks, data wiping, VAT, customs and counterfeit risk.",
   alternates: { canonical: "https://dazzlecommerce.com/cartlow-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/cartlow-seller-management/",

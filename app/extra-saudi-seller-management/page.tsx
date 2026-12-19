@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eXtra Seller Management | Saudi Electronics Retail",
   description: "eXtra seller and supplier management in Saudi Arabia: retailer-first curated route verified per category, Arabic listings, SAR pricing, VAT, SASO and SABER compliance, warranty and installation.",
   alternates: { canonical: "https://dazzlecommerce.com/extra-saudi-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/extra-saudi-seller-management/",

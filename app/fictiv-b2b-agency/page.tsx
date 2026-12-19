@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fictiv Agency | Manufacturing Partner Readiness & RFQ Operations",
   description: "Fictiv agency services for vetted manufacturing partners: capability profile, capacity, quality systems, quoting discipline and job delivery — acceptance and orders never promised.",
   alternates: { canonical: "https://dazzlecommerce.com/fictiv-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/fictiv-b2b-agency/", siteName: "Dazzle Commerce",
     title: "Fictiv Agency | Manufacturing Partner Readiness & RFQ Operations", description: "Fictiv agency services for vetted manufacturing partners: capability profile, capacity, quality systems, quoting discipline and job delivery — acceptance and orders never promised.",
   },

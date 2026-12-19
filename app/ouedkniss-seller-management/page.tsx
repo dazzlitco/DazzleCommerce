@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ouedkniss Seller Management | Algeria Classifieds",
   description: "Ouedkniss seller management in Algeria: French and Arabic classifieds, cash-on-delivery culture, wilaya delivery, import and payment restrictions, scams and scale limits.",
   alternates: { canonical: "https://dazzlecommerce.com/ouedkniss-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ouedkniss-seller-management/",

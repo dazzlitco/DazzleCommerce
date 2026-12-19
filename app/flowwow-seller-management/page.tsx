@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Flowwow Seller Management | Flowers & Gifts Marketplace",
   description: "Flowwow seller management for florists and gift shops: local same-day delivery radius, freshness, perishable stock, peak dates, country and payment eligibility, and honest shop economics.",
   alternates: { canonical: "https://dazzlecommerce.com/flowwow-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/flowwow-seller-management/",

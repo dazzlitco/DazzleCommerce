@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Avito.ma Seller Management | Morocco Classifieds",
   description: "Avito.ma seller management in Morocco — distinct from Russia's Avito: French, Arabic and Darija listings, local C2C, cash on delivery, meetup safety, scams and business rules.",
   alternates: { canonical: "https://dazzlecommerce.com/avito-ma-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/avito-ma-seller-management/",

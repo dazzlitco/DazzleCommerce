@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tap.az Seller Management | Azerbaijan Classifieds",
   description: "Tap.az seller management for Azerbaijan: Azerbaijani and Russian listings, Baku-first classifieds, manat pricing, honest condition, local delivery, scam prevention and realistic scale.",
   alternates: { canonical: "https://dazzlecommerce.com/tap-az-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tap-az-seller-management/",

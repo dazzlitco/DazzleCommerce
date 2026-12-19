@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "List.am Seller Management | Armenia Classifieds",
   description: "List.am seller management for Armenia: Armenian and Russian listings, Yerevan-first classifieds, honest condition, dram pricing, safe handover, scam prevention, and small-market economics.",
   alternates: { canonical: "https://dazzlecommerce.com/list-am-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/list-am-seller-management/",

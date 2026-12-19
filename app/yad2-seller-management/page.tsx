@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Yad2 Seller Management | Israel Classifieds & Secondhand",
   description: "Yad2 seller management for Israeli classifieds: Hebrew listings for vehicles, property and secondhand goods, local C2C realities, business rules, scam prevention and honest small-market limits.",
   alternates: { canonical: "https://dazzlecommerce.com/yad2-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/yad2-seller-management/",

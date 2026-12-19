@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Extra.ge Seller Management | Georgia Marketplace",
   description: "Extra.ge seller management for Georgia: Georgian listings, curated seller onboarding to verify, lari pricing and tax, Tbilisi delivery, returns, and small-market marketplace economics.",
   alternates: { canonical: "https://dazzlecommerce.com/extra-ge-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/extra-ge-seller-management/",
