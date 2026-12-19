@@ -1,0 +1,176 @@
+/* Page-specific CSS for /resources/glossary/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Resources glossary index (.gls-*): mirrors the Resources checklists index
+   .chkx-* block where structure matches; per-section values proven in the
+   LiteSpeed CSS served with the control HTML. All section eyebrows are
+   centred pill chips (hero pill left, not a link); all H2s 44px centre
+   except letter H2s 30px blue left. CTA panel is a GRADIENT (element
+   7b2867b contains the CTA H2) — standard .final-cta-blue inner-container
+   pattern. Inline CSS: hero/standard images aspect 4/3 (16/10 <=767),
+   full-definition card images 16/10, FAQ answers 15.5px/1.72 !important. */
+.gls-page.section { padding-top: 100px; padding-bottom: 100px; }
+.gls-page.section.gls-services { padding-top: 84px; padding-bottom: 84px; }
+.gls-page.section.gls-cta { padding-top: 90px; padding-bottom: 100px; }
+.gls-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.gls-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.gls-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.gls-eyebrow i { font-size: 16px; }
+.gls-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.gls-closing { font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.gls-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.gls-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.gls-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.gls-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.gls-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.gls-checks li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.gls-checks li i { font-size: 19px; line-height: 1.6; }
+.gls-checks-green li i { color: #0D9668; }
+.gls-checks-blue li i { color: #0B5BF4; }
+.gls-caption { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Hero: #F7F9FC 40/76, H1 45px left steps 35/28, text 50% image 44% */
+.gls-hero { background: #F7F9FC; padding: 40px 0 76px; }
+.gls-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; line-height: 1.6; color: #6B7280; margin: 0 0 22px; }
+.gls-breadcrumb a { color: #6B7280; text-decoration: none; }
+.gls-breadcrumb a:hover { color: #0B5BF4; }
+.gls-hero-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; }
+.gls-hero-text { width: 50%; display: flex; flex-direction: column; gap: 16px; }
+.gls-hero-text .gls-eyebrow { align-self: flex-start; }
+.gls-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.13; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.gls-hero-intro { font-family: "DM Sans", sans-serif; font-size: 18.5px; font-weight: 400; line-height: 1.75; color: #5D6675; margin: 0; text-align: left; }
+.gls-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 8px; }
+.gls-hero-img-col { width: 44%; display: flex; flex-direction: column; gap: 10px; }
+.gls-hero-img-col img { width: 100%; height: auto; display: block; border-radius: 20px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 4 / 3; object-fit: cover; }
+/* The standard: white, image 43% text 52%, green ticks */
+.gls-standard { background: #fff; }
+.gls-standard-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.gls-standard-img-col { width: 43%; display: flex; flex-direction: column; gap: 10px; }
+.gls-standard-img-col img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 4 / 3; object-fit: cover; }
+.gls-standard-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.gls-standard-body { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.8; color: #5D6675; margin: 0; text-align: left; }
+.gls-standard-closing { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.75; color: #6B7280; margin: 0; text-align: left; }
+.gls-standard-closing a { color: #0B5BF4; }
+/* Full definitions: #F7F9FC, 7 cards 3 cols gap 24, padding 18/18/26 */
+.gls-full { background: #F7F9FC; }
+.gls-full-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.gls-full-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 26px; display: flex; flex-direction: column; gap: 10px; }
+.gls-full-card img { width: 100%; height: auto; display: block; border-radius: 12px; aspect-ratio: 16 / 10; object-fit: cover; }
+.gls-full-card p.gls-badge { display: inline-flex; align-self: flex-start; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.3; letter-spacing: .3px; color: #0A4ED4; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 6px 13px; margin: 6px 0 0; text-align: left; }
+.gls-full-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.gls-full-card h3 a { color: #091325; text-decoration: none; }
+.gls-full-card h3 a:hover { color: #0B5BF4; }
+.gls-full-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.gls-full-card p.gls-card-link, .gls-step-card p.gls-card-link, .gls-service-card p.gls-card-link { font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; }
+.gls-full-card p.gls-note { font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #6B7280; }
+.gls-card-link a { color: #0A4ED4; text-decoration: none; }
+.gls-card-link a:hover { color: #0B5BF4; }
+/* A to Z: white, letter tiles 32px, letter sections padding 26/26 */
+.gls-atoz { background: #fff; }
+.gls-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.gls-tile { display: inline-flex; align-items: center; justify-content: center; width: 32px; border: 1px solid #DCE8FE; border-radius: 10px; padding: 7px 0; font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 800; line-height: 1.3; color: #0A4ED4; text-decoration: none; }
+.gls-tile:hover { color: #0B5BF4; }
+.gls-tile.gls-tile-off { border-color: #E6EBF3; color: #B6BECD; }
+.gls-letter { padding: 26px 0; display: flex; flex-direction: column; gap: 16px; }
+.gls-letter-head { display: flex; flex-direction: row; align-items: center; gap: 8px 14px; border-bottom: 1px solid #E6EBF3; }
+.gls-letter-head h2 { font-size: 30px; line-height: 1.2; letter-spacing: -.8px; color: #0B5BF4; text-align: left; }
+.gls-letter-head p { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 700; line-height: 1.4; color: #6B7280; margin: 0; }
+.gls-term-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.gls-term-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 7px; }
+.gls-term-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 800; line-height: 1.4; letter-spacing: -.25px; color: #091325; margin: 0; text-align: left; }
+.gls-term-card h3 a { color: #091325; text-decoration: none; }
+.gls-term-card h3 a:hover { color: #0B5BF4; }
+.gls-term-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.gls-term-card p.gls-card-link { font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; }
+/* Going deeper: #F7F9FC, 4 cols gap 20, step cards padding 24/22/26 */
+.gls-deeper { background: #F7F9FC; }
+.gls-step-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.gls-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 11px; }
+.gls-step-top { display: flex; flex-direction: row; align-items: center; gap: 12px; }
+.gls-step-card p.gls-step-num { display: inline-flex; align-items: center; justify-content: center; width: 34px; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.5; color: #0A4ED4; background: #EFF4FD; border-radius: 999px; padding: 5px 0; margin: 0; text-align: center; }
+.gls-step-card p.gls-step-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.gls-step-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.35px; color: #091325; margin: 0; text-align: left; }
+.gls-step-card h3 a { color: #091325; text-decoration: none; }
+.gls-step-card h3 a:hover { color: #0B5BF4; }
+.gls-step-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+/* Related services: #F7F9FC 84/84, 3 cols gap 24, cards padding 32 */
+.gls-services { background: #F7F9FC; }
+.gls-service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.gls-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.gls-icon-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.gls-icon-tile { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; }
+.gls-service-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.gls-service-card h3 a { color: #091325; text-decoration: none; }
+.gls-service-card h3 a:hover { color: #0B5BF4; }
+.gls-service-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+/* FAQ: white; 70% / max-width 880px centred (LiteSpeed n-accordion rule),
+   88% at <=1024, 100% at <=640. Answers 15.5/1.72 (inline !important). */
+.gls-faq { background: #fff; }
+.gls-page.gls-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.gls-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.gls-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.gls-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.gls-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.gls-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.gls-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.gls-page .faq-a a { color: #0B5BF4; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.gls-cta .gls-head { gap: 18px; padding-bottom: 0; }
+.gls-cta h2 { color: #fff; }
+.gls-cta .gls-lead { color: #CFE0FE; max-width: 640px; font-size: 17px; }
+.gls-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.gls-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.gls-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.gls-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.gls-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .gls-page.section { padding-top: 72px; padding-bottom: 72px; }
+  .gls-page.section.gls-services { padding-top: 72px; padding-bottom: 72px; }
+  .gls-page.section.gls-cta { padding-top: 72px; padding-bottom: 72px; }
+  .gls-hero { padding-top: 72px; padding-bottom: 72px; }
+  .gls-page h2 { font-size: 36px; }
+  .gls-letter-head h2 { font-size: 27px; }
+  .gls-hero h1 { font-size: 35px; }
+  .gls-lead { font-size: 16px; }
+  .gls-hero-text, .gls-hero-img-col, .gls-standard-img-col, .gls-standard-text { width: 100%; }
+  .gls-full-grid, .gls-step-grid, .gls-service-grid, .gls-term-grid { grid-template-columns: repeat(2, 1fr); }
+  .gls-full-card h3 { font-size: 18.5px; }
+  .gls-service-card h3 { font-size: 18px; }
+  .gls-step-card h3 { font-size: 17.5px; }
+  .gls-term-card h3 { font-size: 16.5px; }
+  .gls-tile { width: 38px; }
+  .gls-page.final-cta-blue .container { padding: 44px 24px; }
+  .gls-page.gls-faq .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .gls-page.section { padding-top: 56px; padding-bottom: 56px; }
+  .gls-page.section.gls-services { padding-top: 56px; padding-bottom: 56px; }
+  .gls-page.section.gls-cta { padding-top: 56px; padding-bottom: 56px; }
+  .gls-hero { padding-top: 56px; padding-bottom: 56px; }
+  .gls-page h2 { font-size: 30px; }
+  .gls-letter-head h2 { font-size: 24px; }
+  .gls-hero h1 { font-size: 28px; }
+  .gls-hero-intro { font-size: 17.5px; }
+  .gls-standard-body { font-size: 15.5px; }
+  .gls-standard-closing { font-size: 15px; }
+  .gls-breadcrumb { font-size: 15px; }
+  .gls-caption { font-size: 15px; }
+  .gls-eyebrow { font-size: 13px; }
+  .gls-closing { font-size: 15px; }
+  .gls-full-card, .gls-step-card, .gls-service-card { padding: 26px 24px; }
+  .gls-term-card { padding: 16px 15px 18px; }
+  .gls-full-card h3 { font-size: 18px; }
+  .gls-service-card h3, .gls-step-card h3 { font-size: 17px; }
+  .gls-term-card h3 { font-size: 16px; }
+  .gls-full-card p, .gls-step-card p, .gls-service-card p, .gls-term-card p { font-size: 15px; }
+  .gls-full-card p.gls-badge { font-size: 15px; }
+  .gls-full-card p.gls-card-link, .gls-step-card p.gls-card-link, .gls-service-card p.gls-card-link, .gls-full-card p.gls-note, .gls-term-card p.gls-card-link { font-size: 15px; }
+  .gls-letter-head p { font-size: 15px; }
+  .gls-tile { width: 36px; font-size: 15px; }
+  .gls-hero-img-col img, .gls-standard-img-col img { aspect-ratio: 16 / 10; }
+  .gls-full-grid, .gls-step-grid, .gls-service-grid, .gls-term-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .gls-page.gls-faq .faq-list { width: 100%; }
+  .gls-page .faq-q { padding: 19px 20px; font-size: 16px; }
+  .gls-page .faq-a { padding-left: 20px; padding-right: 20px; }
+}

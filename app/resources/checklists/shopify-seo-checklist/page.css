@@ -1,0 +1,224 @@
+/* Page-specific CSS for /resources/checklists/shopify-seo-checklist/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Shopify SEO Checklist (.chkshop-*): checklist-detail page;
+   mirrors the Product Page .chkpdp-* block 1:1 where structure matches
+   (every value re-proven in this page's LiteSpeed CSS elementor-2050 +
+   inline custom CSS). Section eyebrows are centred pill chips with icons
+   and H2s 44px centre; checklist block H2s 28px left inside a sticky-index
+   (26%, top 110px desktop) + content (66%) row, 5 hairline dividers
+   between the six blocks, image in section 05 only, no block callouts.
+   Backgrounds: hero/before/list/path #F7F9FC, mistakes/sequence/FAQ/
+   related white (explicit #FFF). Before row image LEFT 43% (no caption) /
+   text RIGHT 52%, ticks green #0D9668, closing 15.5px/1.7 with inline
+   link. Sequencing table 4 cols, even body rows shaded #F7F9FC. CTA
+   panel is a GRADIENT (element a14c509 contains the CTA H2, 125deg
+   #0B5BF4 to #0A44C4, radius 28px) — standard .final-cta-blue
+   inner-container pattern. FAQ list 70%/880px; answers 15.5px/1.72
+   (inline !important rule). Hero/block images max-width 860px centred,
+   aspect 16/9 cover (4/3 at <=767); before image aspect 4/3 (16/10 at
+   <=767); related images aspect 16/10 — all from inline custom CSS. */
+.chkshop-page.section { padding-top: 100px; padding-bottom: 100px; }
+.chkshop-page.section.chkshop-list-sec { padding-top: 50px; padding-bottom: 40px; }
+.chkshop-page.section.chkshop-cta-sec { padding-top: 90px; padding-bottom: 100px; }
+.chkshop-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.chkshop-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.chkshop-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.3; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.chkshop-eyebrow i { font-size: 16px; }
+.chkshop-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.chkshop-closing { font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.chkshop-closing a { color: #0B5BF4; }
+.chkshop-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.chkshop-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.chkshop-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.chkshop-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.chkshop-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.chkshop-checks li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.chkshop-checks li i { font-size: 19px; line-height: 1.6; color: #0D9668; }
+.chkshop-caption { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* Hero: #F7F9FC 40/70, breadcrumb, two link pills, H1 45px left steps 35/28,
+   meta strip card, buttons, full-width image + caption */
+.chkshop-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.chkshop-hero-col { display: flex; flex-direction: column; gap: 14px; }
+.chkshop-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; line-height: 1.6; color: #6B7280; margin: 0; }
+.chkshop-breadcrumb a { color: #6B7280; text-decoration: none; }
+.chkshop-breadcrumb a:hover { color: #0B5BF4; }
+.chkshop-hero-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.chkshop-hero-pills a { display: inline-flex; align-items: center; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; text-decoration: none; }
+.chkshop-hero-pills a:hover { color: #0B5BF4; text-decoration: none; }
+.chkshop-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.chkshop-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; max-width: 800px; }
+.chkshop-meta { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.chkshop-meta-cell { width: 22%; display: flex; flex-direction: column; gap: 3px; }
+.chkshop-meta-cell p.chkshop-meta-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.chkshop-meta-cell p.chkshop-meta-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; text-align: left; }
+.chkshop-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.chkshop-hero-img { display: flex; flex-direction: column; gap: 10px; padding-top: 34px; }
+.chkshop-hero-img img { width: 100%; max-width: 860px; height: auto; aspect-ratio: 16/9; object-fit: cover; display: block; margin: 0 auto; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+/* Before you start: #F7F9FC, text LEFT 52% / image RIGHT 43% + caption */
+.chkshop-before { background: #F7F9FC; }
+.chkshop-before-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.chkshop-before-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.chkshop-before-body { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.78; color: #5D6675; margin: 0; text-align: left; }
+.chkshop-before-closing { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #6B7280; margin: 0; text-align: left; }
+.chkshop-before-closing a { color: #0B5BF4; }
+.chkshop-before-img { width: 43%; display: flex; flex-direction: column; }
+.chkshop-before-img img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+/* The checklist: white 50/40, sticky index 26% + content 66%, gap 56 */
+.chkshop-list-sec { background: #F7F9FC; }
+.chkshop-list-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px; }
+.chkshop-index-col { width: 26%; }
+.chkshop-index-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+.chkshop-index-card p.chkshop-index-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.chkshop-index-card ul { list-style: none; margin: 0; padding: 0; font-family: "DM Sans", sans-serif; font-size: 14px; line-height: 1.45; color: #1B2437; }
+.chkshop-index-card li { margin: 0 0 11px; }
+.chkshop-index-card li:last-child { margin-bottom: 0; }
+.chkshop-index-card a { color: #1B2437; text-decoration: none; }
+.chkshop-index-card a:hover { color: #0B5BF4; text-decoration: none; }
+.chkshop-index-card a strong { color: #0A4ED4; }
+.chkshop-content-col { width: 66%; display: flex; flex-direction: column; }
+.chkshop-block { display: flex; flex-direction: column; gap: 16px; padding: 30px 0; scroll-margin-top: 110px; }
+.chkshop-divider { border-top: 1px solid #E6EBF3; }
+.chkshop-block-eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.chkshop-block-eyebrow p.chkshop-block-sec { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.chkshop-block-eyebrow p.chkshop-block-count { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 700; line-height: 1.4; color: #6B7280; margin: 0; text-align: left; }
+.chkshop-page .chkshop-block h2 { font-size: 28px; line-height: 1.28; letter-spacing: -.6px; text-align: left; }
+.chkshop-block-intro { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #1B2437; margin: 0; text-align: left; }
+.chkshop-block-img { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.chkshop-block-img img { width: 100%; max-width: 860px; height: auto; aspect-ratio: 16/9; object-fit: cover; display: block; margin: 0 auto; border-radius: 16px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); }
+.chkshop-check-list { display: flex; flex-direction: column; gap: 10px; padding-top: 4px; }
+.chkshop-check-card { display: flex; flex-direction: row; align-items: flex-start; gap: 14px; background: #fff; border: 1px solid #E6EBF3; border-radius: 12px; padding: 15px 18px; }
+.chkshop-check-card > i { font-size: 17px; line-height: 1.45; color: #0B5BF4; width: 22px; text-align: center; padding-top: 2px; flex-shrink: 0; }
+.chkshop-check-text { display: flex; flex-direction: column; gap: 5px; }
+.chkshop-check-text h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 16.5px; font-weight: 800; line-height: 1.45; letter-spacing: -.2px; color: #091325; margin: 0; text-align: left; }
+.chkshop-check-text p a { color: #0B5BF4; }
+.chkshop-check-text p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #6B7280; margin: 0; text-align: left; }
+/* Common mistakes: white, 3 cols gap 22, icon cards padding 26/24/28 */
+.chkshop-wrong { background: #fff; }
+.chkshop-wrong-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.chkshop-icon-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.chkshop-icon-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.chkshop-icon-tile { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; }
+.chkshop-icon-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.chkshop-icon-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+/* Ranking: #F7F9FC, 3-col div-row table header navy, even body rows shaded */
+.chkshop-sequence { background: #fff; }
+.chkshop-table-wrap { display: flex; flex-direction: column; gap: 11px; padding: 12px 0 8px; }
+.chkshop-table { display: flex; flex-direction: column; }
+.chkshop-row { display: flex; flex-direction: row; gap: 10px; border-style: solid; border-width: 0 1px 1px; border-color: #E6EBF3; padding: 15px 20px; background: #fff; }
+.chkshop-row:nth-child(3), .chkshop-row:nth-child(5) { background: #F7F9FC; }
+.chkshop-row.chkshop-row-head { background: #091325; border: none; border-radius: 14px 14px 0 0; padding: 14px 20px; }
+.chkshop-row:last-child { border-radius: 0 0 14px 14px; }
+.chkshop-cell-a { width: 34%; }
+.chkshop-cell-b, .chkshop-cell-c, .chkshop-cell-d { width: 20%; }
+.chkshop-row-head p { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 700; line-height: 1.4; letter-spacing: .3px; color: #fff; margin: 0; text-align: left; }
+.chkshop-row-head .chkshop-cell-b p, .chkshop-row-head .chkshop-cell-c p, .chkshop-row-head .chkshop-cell-d p { text-align: center; }
+.chkshop-cell-a p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.55; color: #1B2437; margin: 0; text-align: left; }
+.chkshop-row-head .chkshop-cell-a p { font-size: 13.5px; letter-spacing: .3px; color: #fff; }
+.chkshop-cell-b p, .chkshop-cell-c p, .chkshop-cell-d p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.55; color: #5D6675; margin: 0; text-align: center; }
+.chkshop-footnote { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+/* What to do with what you found: white, 4 cols gap 20, step cards padding 24/22/26 */
+.chkshop-path { background: #F7F9FC; }
+.chkshop-step-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.chkshop-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 24px 22px 26px; display: flex; flex-direction: column; gap: 11px; }
+.chkshop-step-top { display: flex; flex-direction: row; align-items: center; gap: 12px; }
+.chkshop-step-card p.chkshop-step-num { display: inline-flex; align-items: center; justify-content: center; width: 34px; font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.5; color: #0A4ED4; background: #EFF4FD; border-radius: 999px; padding: 5px 0; margin: 0; text-align: center; }
+.chkshop-step-card p.chkshop-step-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.chkshop-step-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.35px; color: #091325; margin: 0; text-align: left; }
+.chkshop-step-card h3 a { color: #091325; text-decoration: none; }
+.chkshop-step-card h3 a:hover { color: #0B5BF4; }
+.chkshop-step-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; color: #5D6675; margin: 0; text-align: left; }
+.chkshop-step-card p.chkshop-card-link { font-size: 14.5px; font-weight: 700; line-height: 1.5; color: #0A4ED4; }
+.chkshop-card-link a { color: #0A4ED4; text-decoration: none; }
+.chkshop-card-link a:hover { color: #0B5BF4; }
+/* FAQ: white; 70% / max-width 880px centred (inline n-accordion rule),
+   88% at <=1024, 100% at <=640. Answers 15.5/1.72 (inline !important). */
+.chkshop-faq { background: #fff; }
+.chkshop-page.chkshop-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.chkshop-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.chkshop-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.chkshop-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.chkshop-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.chkshop-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.chkshop-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.chkshop-page .faq-a a { color: #0B5BF4; }
+/* Related resources: white, 3 cols gap 24, cards padding 18/18/24 */
+.chkshop-related { background: #fff; }
+.chkshop-rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.chkshop-rel-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.chkshop-rel-card img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; display: block; border-radius: 12px; }
+.chkshop-rel-card h4 { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.chkshop-rel-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.chkshop-rel-card h3 a { color: #091325; text-decoration: none; }
+.chkshop-rel-card h3 a:hover { color: #0B5BF4; }
+.chkshop-rel-card p { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.chkshop-all-guides { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; margin-top: 30px; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.chkshop-cta-sec .chkshop-head { gap: 18px; padding-bottom: 0; }
+.chkshop-cta-sec h2 { color: #fff; }
+.chkshop-cta-sec .chkshop-lead { color: #CFE0FE; max-width: 640px; font-size: 17px; }
+.chkshop-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.chkshop-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.chkshop-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.chkshop-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.chkshop-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (min-width: 1025px) {
+  .chkshop-index-col { position: sticky; top: 110px; }
+}
+@media (max-width: 1024px) {
+  .chkshop-page.section { padding-top: 72px; padding-bottom: 72px; }
+  .chkshop-page.section.chkshop-list-sec { padding-top: 72px; padding-bottom: 72px; }
+  .chkshop-page.section.chkshop-cta-sec { padding-top: 72px; padding-bottom: 72px; }
+  .chkshop-hero { padding-top: 72px; padding-bottom: 72px; }
+  .chkshop-page h2 { font-size: 36px; }
+  .chkshop-hero h1 { font-size: 35px; }
+  .chkshop-lead { font-size: 16px; }
+  .chkshop-meta-cell { width: 100%; }
+  .chkshop-before-text, .chkshop-before-img, .chkshop-index-col, .chkshop-content-col { width: 100%; }
+  .chkshop-page .chkshop-block h2 { font-size: 25px; }
+  .chkshop-wrong-grid, .chkshop-step-grid, .chkshop-rel-grid { grid-template-columns: repeat(2, 1fr); }
+  .chkshop-icon-card h3 { font-size: 18px; }
+  .chkshop-step-card h3 { font-size: 17.5px; }
+  .chkshop-page.final-cta-blue .container { padding: 44px 24px; }
+  .chkshop-page.chkshop-faq .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .chkshop-page.section { padding-top: 56px; padding-bottom: 56px; }
+  .chkshop-page.section.chkshop-list-sec { padding-top: 56px; padding-bottom: 56px; }
+  .chkshop-page.section.chkshop-cta-sec { padding-top: 56px; padding-bottom: 56px; }
+  .chkshop-hero { padding-top: 56px; padding-bottom: 56px; }
+  .chkshop-page h2 { font-size: 30px; }
+  .chkshop-hero h1 { font-size: 28px; }
+  .chkshop-hero-intro { font-size: 18px; }
+  .chkshop-hero-img img, .chkshop-block-img img { max-width: 100%; aspect-ratio: 4/3; }
+  .chkshop-before-img img { aspect-ratio: 16/10; }
+  .chkshop-breadcrumb { font-size: 15px; }
+  .chkshop-caption { font-size: 15px; }
+  .chkshop-eyebrow { font-size: 13px; }
+  .chkshop-meta { padding: 16px; }
+  .chkshop-before-body { font-size: 15.5px; }
+.chkshop-before-closing { font-size: 15px; }
+    .chkshop-page .chkshop-block h2 { font-size: 22px; }
+  .chkshop-block-intro { font-size: 16px; }
+  .chkshop-check-card { gap: 10px; padding: 13px; }
+  .chkshop-check-card > i { font-size: 15px; width: 20px; }
+  .chkshop-check-text h3 { font-size: 15.5px; }
+  .chkshop-check-text p a { color: #0B5BF4; }
+.chkshop-check-text p { font-size: 15px; }
+      .chkshop-icon-card, .chkshop-step-card, .chkshop-rel-card { padding: 26px 24px; }
+  .chkshop-icon-card h3, .chkshop-step-card h3, .chkshop-rel-card h3 { font-size: 17px; }
+  .chkshop-icon-card p, .chkshop-step-card p, .chkshop-rel-card p { font-size: 15px; }
+  .chkshop-step-card p.chkshop-card-link { font-size: 15px; }
+  .chkshop-row { gap: 6px; padding: 12px 10px; }
+  .chkshop-row.chkshop-row-head { padding: 11px 10px; }
+  .chkshop-row-head p, .chkshop-row-head .chkshop-cell-a p { font-size: 11px; }
+  .chkshop-cell-a p { font-size: 12px; line-height: 1.45; }
+  .chkshop-cell-b p, .chkshop-cell-c p, .chkshop-cell-d p { font-size: 12px; }
+  .chkshop-wrong-grid, .chkshop-step-grid, .chkshop-rel-grid { grid-template-columns: 1fr; }
+  .chkshop-page .faq-a { font-size: 15px; }
+}
+@media (max-width: 640px) {
+  .chkshop-page.chkshop-faq .faq-list { width: 100%; }
+  .chkshop-page .faq-q { padding: 19px 20px; font-size: 16px; }
+  .chkshop-page .faq-a { padding-left: 20px; padding-right: 20px; }
+}

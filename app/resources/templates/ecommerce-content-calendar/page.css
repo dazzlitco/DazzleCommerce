@@ -1,0 +1,195 @@
+/* Page-specific CSS for /resources/templates/ecommerce-content-calendar/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+
+
+/* Resources Templates eCommerce Content Calendar (.tplcal-*): mirrors the
+   eCommerce Audit block where structure matches; per-section values proven
+   in post-2063.css served with the control HTML. Hero single-column stacked
+   #F7F9FC 40/70 (aae294b), breadcrumb, 2 pill links, H1 45px left, intro
+   max-800, 4-cell meta bar, download + anchor buttons (12px radius), hero
+   image max-width 860 centred + caption. Backgrounds: hero/why/howto
+   #F7F9FC (classic rules aae294b/2ea77c4/c4c1e18), contents/structure/
+   mistakes/download/faqs/related white (no live bg rule; explicit #fff).
+   All sections 100/100. Why image 43% left, text 52% right, green ticks
+   (#0D9668 rule 8f42397), no caption. Div table navy head (#091325
+   6ab520c), rows alternate white/#F7F9FC, cols 34/30/30 (width rules
+   proved). Tab/mistake cards 3 cols gap 22, solid blue tiles, blue checks
+   in tab cards (#0B5BF4 rule abd58a2). Steps 3 cols gap 26, blue number
+   tile 46px. Download panel #EFF4FD, border-left 4px #0B5BF4, radius
+   4/20/20/4. Related 3 image cards gap 24, plain label, pad 18/18/24.
+   CTA panel is a GRADIENT (element e8c9a09 contains the CTA H2,
+   linear-gradient(125deg,#0B5BF4,#0A44C4), radius 28, pad 72/56) --
+   .final-cta-blue inner-container pattern. Inline CSS: hero image
+   max-width 860 aspect 16/9 (4/3 <=767), why image 4/3 (16/10 <=767),
+   related images 16/10, FAQ answers 15.5px/1.72 !important, n-accordion
+   70%/880px. */
+.tplcal-section { padding-top: 100px; padding-bottom: 100px; }
+.tplcal-section.tplcal-cta { padding-top: 90px; padding-bottom: 100px; }
+.tplcal-white { background: #fff; }
+.tplcal-pale { background: #F7F9FC; }
+.tplcal-page h2 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; margin: 0; }
+.tplcal-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.tplcal-eyebrow { display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.2; color: #0B5BF4; margin: 0 0 6px; background: #EFF4FD; border: 1px solid #DCE8FE; border-radius: 999px; padding: 7px 18px 7px 15px; width: fit-content; align-self: center; }
+.tplcal-eyebrow i { font-size: 16px; }
+.tplcal-lead { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 400; line-height: 1.7; color: #5D6675; text-align: center; margin: 0; }
+.tplcal-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B5BF4; color: #fff; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); }
+.tplcal-btn:hover { background: #0A4ED4; color: #fff; text-decoration: none; }
+.tplcal-btn-outline { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #091325; border: 2px solid #D9E1EE; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tplcal-btn-outline:hover { background: #fff; color: #0B5BF4; border-color: #0B5BF4; text-decoration: none; }
+.tplcal-checks { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.tplcal-checks li { display: flex; align-items: flex-start; gap: 8px; font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.6; color: #5D6675; }
+.tplcal-checks li i { font-size: 19px; line-height: 1.6; color: #0B5BF4; }
+.tplcal-checks-green li i { color: #0D9668; }
+.tplcal-caption { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 0; }
+.tplcal-footer-line { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.7; color: #6B7280; text-align: center; margin: 24px 0 0; }
+.tplcal-footer-line-lg { font-size: 15.5px; }
+.tplcal-icon-head { display: flex; flex-direction: row; align-items: center; gap: 13px; }
+.tplcal-icon-tile { display: inline-flex; align-items: center; justify-content: center; background: #0B5BF4; color: #EFF4FD; border-radius: 13px; padding: 13px; font-size: 20px; line-height: 1; }
+/* Hero: #F7F9FC 40/70 stacked, H1 45px left steps 35/28 */
+.tplcal-hero { background: #F7F9FC; padding: 40px 0 70px; }
+.tplcal-hero .container { display: flex; flex-direction: column; gap: 14px; }
+.tplcal-breadcrumb { font-family: "DM Sans", sans-serif; font-size: 13.5px; line-height: 1.6; color: #6B7280; margin: 0; }
+.tplcal-breadcrumb a { color: #6B7280; text-decoration: none; }
+.tplcal-breadcrumb a:hover { color: #0B5BF4; }
+.tplcal-hero-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px; }
+.tplcal-hero-pill { display: inline-flex; align-items: center; background: #EFF4FD; border: 1px solid #E6EBF3; border-radius: 999px; padding: 6px 13px; font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 700; line-height: 1.3; letter-spacing: .4px; color: #0A4ED4; text-decoration: none; }
+.tplcal-hero-pill:hover { color: #0B5BF4; text-decoration: none; }
+.tplcal-hero h1 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 45px; font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: #091325; text-align: left; margin: 0; }
+.tplcal-hero-intro { font-family: "DM Sans", sans-serif; font-size: 19px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; max-width: 800px; text-align: left; }
+.tplcal-meta-bar { display: flex; flex-wrap: wrap; gap: 16px 18px; background: #fff; border: 1px solid #E6EBF3; border-radius: 16px; padding: 18px 22px; margin-top: 8px; }
+.tplcal-meta-cell { display: flex; flex-direction: column; gap: 3px; width: 22%; }
+.tplcal-meta-bar p.tplcal-meta-label, .tplcal-download-meta p.tplcal-meta-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #6B7280; margin: 0; text-align: left; }
+.tplcal-meta-bar p.tplcal-meta-value, .tplcal-download-meta p.tplcal-meta-value { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; text-align: left; }
+.tplcal-hero-btns { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 14px; }
+.tplcal-hero-media { display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 34px; }
+.tplcal-hero-media img { width: 100%; max-width: 860px; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 16 / 9; object-fit: cover; }
+/* Why: #F7F9FC, image 43% left, text 52% right, green ticks */
+.tplcal-why-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; margin-top: 8px; }
+.tplcal-why-media { width: 43%; display: flex; flex-direction: column; gap: 10px; }
+.tplcal-why-media img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 16px 40px -14px rgb(9 19 37 / .2); aspect-ratio: 4 / 3; object-fit: cover; }
+.tplcal-why-text { width: 52%; display: flex; flex-direction: column; gap: 18px; }
+.tplcal-body { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.8; color: #5D6675; margin: 0; text-align: left; }
+.tplcal-closing-left { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.75; color: #6B7280; margin: 0; text-align: left; }
+/* Dimensions: white, div table navy head, rows alternate white/#F7F9FC */
+.tplcal-table { display: flex; flex-direction: column; }
+.tplcal-table-row { display: flex; flex-direction: row; flex-wrap: nowrap; gap: 10px; background: #fff; border: 0 solid #E6EBF3; border-width: 0 1px 1px 1px; padding: 15px 20px; }
+.tplcal-table-row:last-child { border-radius: 0 0 14px 14px; }
+.tplcal-table-row.tplcal-table-head { background: #091325; border: none; border-radius: 14px 14px 0 0; padding: 14px 20px; }
+.tplcal-table-cell { width: 30%; font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.55; color: #5D6675; text-align: center; }
+.tplcal-table-cell.tplcal-cell-first { width: 34%; font-weight: 700; color: #1B2437; text-align: left; }
+.tplcal-table-head .tplcal-table-cell { font-size: 13.5px; font-weight: 700; letter-spacing: .3px; color: #fff; }
+.tplcal-table-head .tplcal-table-cell.tplcal-cell-first { color: #fff; }
+.tplcal-table-note { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 400; line-height: 1.5; color: #6B7280; text-align: center; margin: 11px 0 0; }
+/* Four tabs: white, 3 cols gap 22, cards padding 26/24/28, blue checks */
+.tplcal-tabs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tplcal-tab-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tplcal-tab-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tplcal-tab-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+/* How to use it: #F7F9FC, 3 cols gap 26, step cards padding 32/26 */
+.tplcal-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.tplcal-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; }
+.tplcal-step-card p.tplcal-step-num { display: inline-flex; align-items: center; justify-content: center; width: 46px; min-height: 46px; font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 800; line-height: 1; color: #fff; background: #0B5BF4; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); margin: 0 0 8px; text-align: center; }
+.tplcal-step-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin: 0; text-align: left; }
+.tplcal-step-card p { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.62; color: #5D6675; margin: 0; text-align: left; }
+/* Getting it wrong: white, 3 cols gap 22, cards padding 26/24/28 */
+.tplcal-mistakes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.tplcal-mistake-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 12px; }
+.tplcal-mistake-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 19px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tplcal-mistake-card p { font-family: "DM Sans", sans-serif; font-size: 15.5px; font-weight: 400; line-height: 1.7; color: #5D6675; margin: 0; text-align: left; }
+/* Download: white section, #EFF4FD panel border-left 4px, radius 4/20/20/4 */
+.tplcal-download-panel { background: #EFF4FD; border-left: 4px solid #0B5BF4; border-radius: 4px 20px 20px 4px; padding: 34px 36px 36px 34px; display: flex; flex-direction: column; gap: 18px; }
+.tplcal-download-panel p.tplcal-download-eyebrow { font-family: "DM Sans", sans-serif; font-size: 12.5px; font-weight: 800; line-height: 1.4; letter-spacing: 1.1px; color: #0A4ED4; margin: 0; text-align: left; }
+.tplcal-page h2.tplcal-download-h2 { font-size: 26px; line-height: 1.3; letter-spacing: -.6px; text-align: left; }
+.tplcal-download-body { font-family: "DM Sans", sans-serif; font-size: 16.5px; font-weight: 400; line-height: 1.75; color: #1B2437; margin: 0; text-align: left; }
+.tplcal-download-meta { display: flex; flex-wrap: wrap; gap: 16px 18px; }
+.tplcal-download-note { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.65; color: #6B7280; margin: 0; text-align: left; }
+/* FAQ: white; 70% / max-width 880px centred (LiteSpeed n-accordion rule),
+   88% at <=1024, 100% at <=640. Answers 15.5/1.72 (inline !important). */
+.tplcal-page.tplcal-faq .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.tplcal-page .faq-item { border: 1px solid #E6EBF3; border-radius: 16px; margin-bottom: 0; }
+.tplcal-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.tplcal-page .faq-q { font-family: "Plus Jakarta Sans", sans-serif; font-size: 17px; font-weight: 700; line-height: 1.45; padding: 22px 26px; }
+.tplcal-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.tplcal-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.tplcal-page .faq-a { padding: 0 26px 24px; font-family: "DM Sans", sans-serif; font-size: 15.5px; line-height: 1.72; color: #5D6675; max-width: 70ch; }
+.tplcal-page .faq-a a { color: #0B5BF4; }
+/* Related: white, 3 cols gap 24, cards padding 18/18/24 */
+.tplcal-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tplcal-related-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 10px; }
+.tplcal-related-card img { width: 100%; height: auto; display: block; border-radius: 14px; aspect-ratio: 16 / 10; object-fit: cover; }
+.tplcal-related-card p.tplcal-related-label { font-family: "DM Sans", sans-serif; font-size: 12px; font-weight: 800; line-height: 1.3; letter-spacing: 1px; color: #0B5BF4; margin: 0; text-align: left; }
+.tplcal-related-card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: -.4px; color: #091325; margin: 0; text-align: left; }
+.tplcal-related-card h3 a { color: #091325; text-decoration: none; }
+.tplcal-related-card h3 a:hover { color: #0B5BF4; }
+.tplcal-related-card p.tplcal-related-body { font-family: "DM Sans", sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.6; color: #5D6675; margin: 0; text-align: left; }
+.tplcal-related-btn { display: flex; justify-content: center; margin-top: 30px; }
+/* Final CTA: inner-container pattern (gradient rule is a descendant selector) */
+.tplcal-cta .tplcal-cta-head { gap: 18px; padding-bottom: 0; }
+.tplcal-cta h2 { color: #fff; }
+.tplcal-cta .tplcal-cta-lead { color: #CFE0FE; max-width: 640px; font-size: 17px; }
+.tplcal-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-top: 16px; }
+.tplcal-cta-btn-white { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #0B5BF4; border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tplcal-cta-btn-white:hover { background: #F2F6FF; color: #0A4ED4; text-decoration: none; }
+.tplcal-cta-btn-ghost { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #fff; border: 2px solid rgb(255 255 255 / .42); border-radius: 12px; padding: 17px 28px; font-family: "DM Sans", sans-serif; font-size: 16px; font-weight: 700; line-height: 1; text-decoration: none; }
+.tplcal-cta-btn-ghost:hover { background: rgb(255 255 255 / .14); color: #fff; text-decoration: none; }
+@media (max-width: 1024px) {
+  .tplcal-section { padding-top: 72px; padding-bottom: 72px; }
+  .tplcal-section.tplcal-cta { padding-top: 72px; padding-bottom: 72px; }
+  .tplcal-hero { padding-top: 72px; padding-bottom: 72px; }
+  .tplcal-page h2 { font-size: 36px; }
+  .tplcal-hero h1 { font-size: 35px; }
+  .tplcal-lead { font-size: 16px; }
+  .tplcal-why-media, .tplcal-why-text { width: 100%; }
+  .tplcal-tabs-grid, .tplcal-steps-grid, .tplcal-mistakes-grid, .tplcal-related-grid { grid-template-columns: repeat(2, 1fr); }
+  .tplcal-tab-card h3, .tplcal-mistake-card h3 { font-size: 18px; }
+  .tplcal-table-head .tplcal-table-cell { font-size: 12.5px; }
+  .tplcal-table-cell { font-size: 13.5px; }
+  .tplcal-page h2.tplcal-download-h2 { font-size: 24px; }
+  .tplcal-page.final-cta-blue .container { padding: 44px 24px; }
+  .tplcal-page.tplcal-faq .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .tplcal-section { padding-top: 56px; padding-bottom: 56px; }
+  .tplcal-section.tplcal-cta { padding-top: 56px; padding-bottom: 56px; }
+  .tplcal-hero { padding-top: 56px; padding-bottom: 56px; }
+  .tplcal-page h2 { font-size: 30px; }
+  .tplcal-hero h1 { font-size: 28px; }
+  .tplcal-hero-intro { font-size: 18px; }
+  .tplcal-body { font-size: 15.5px; }
+  .tplcal-closing-left { font-size: 15px; }
+  .tplcal-breadcrumb { font-size: 15px; }
+  .tplcal-caption { font-size: 15px; }
+  .tplcal-eyebrow { font-size: 13px; }
+  .tplcal-hero-pill { font-size: 15px; }
+  .tplcal-meta-bar { padding: 16px; }
+  .tplcal-meta-cell { width: 100%; }
+  .tplcal-meta-bar p.tplcal-meta-label, .tplcal-meta-bar p.tplcal-meta-value, .tplcal-download-meta p.tplcal-meta-label, .tplcal-download-meta p.tplcal-meta-value { font-size: 15px; }
+  .tplcal-table-row { padding: 12px 10px; gap: 6px; }
+  .tplcal-table-row.tplcal-table-head { padding: 11px 10px; }
+  .tplcal-table-head .tplcal-table-cell { font-size: 11px; }
+  .tplcal-table-cell { font-size: 12px; line-height: 1.45; }
+  .tplcal-table-note { font-size: 15px; }
+  .tplcal-tab-card, .tplcal-mistake-card, .tplcal-step-card, .tplcal-related-card { padding: 26px 24px; }
+  .tplcal-tab-card h3, .tplcal-mistake-card h3 { font-size: 17px; }
+  .tplcal-step-card h3 h3 { font-size: 18px; }
+  .tplcal-tab-card p, .tplcal-mistake-card p, .tplcal-step-card p { font-size: 15px; }
+  .tplcal-related-card h3 { font-size: 17px; }
+  .tplcal-related-card p.tplcal-related-label { font-size: 11.5px; }
+  .tplcal-related-card p.tplcal-related-body { font-size: 15px; }
+  .tplcal-download-panel { padding: 26px 20px 28px; }
+  .tplcal-page h2.tplcal-download-h2 { font-size: 21px; }
+  .tplcal-download-body { font-size: 15.5px; }
+  .tplcal-download-panel p.tplcal-download-eyebrow { font-size: 15px; }
+  .tplcal-download-note { font-size: 15px; }
+  .tplcal-footer-line, .tplcal-footer-line-lg { font-size: 15px; }
+  .tplcal-hero-media img { aspect-ratio: 4 / 3; max-width: 100%; }
+  .tplcal-why-media img { aspect-ratio: 16 / 10; }
+  .tplcal-tabs-grid, .tplcal-steps-grid, .tplcal-mistakes-grid, .tplcal-related-grid { grid-template-columns: 1fr; }
+  .tplcal-cta-lead { font-size: 16px; }
+}
+@media (max-width: 640px) {
+  .tplcal-page.tplcal-faq .faq-list { width: 100%; }
+  .tplcal-page .faq-q { padding: 19px 20px; font-size: 16px; }
+  .tplcal-page .faq-a { padding-left: 20px; padding-right: 20px; }
+}
