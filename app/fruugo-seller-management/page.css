@@ -1,0 +1,162 @@
+/* Page-specific CSS for /fruugo-seller-management/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Platform page: fru- (fruugo) */
+.fru-page.section { padding: 100px 0; }
+.fru-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.fru-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.fru-page.section-soft { background: #F7F9FC; }
+.fru-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.fru-head .eyebrow { margin-bottom: 0; }
+.fru-head h2 { margin-bottom: 0; }
+.fru-head .lead { margin-bottom: 0; }
+.fru-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.fru-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.fru-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.fru-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.fru-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.fru-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fru-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.fru-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.fru-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.fru-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.fru-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.fru-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.fru-hero-btns { gap: 14px; margin-top: 8px; }
+.fru-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.fru-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.fru-tile-orange { background: #F97316; color: #FFF1E7; }
+.fru-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.fru-card-head { display: flex; align-items: center; gap: 13px; }
+.fru-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.fru-card-head h3 a { color: #091325; }
+.fru-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.fru-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.fru-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.fru-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.fru-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.fru-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.fru-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.fru-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.fru-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fru-list-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; }
+.fru-list-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fru-list-grid .check-list { margin: 0; }
+.fru-list-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fru-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.fru-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.fru-ops-card .fru-card-head h3 { font-size: 19px; }
+.fru-ops-card .check-list { margin: 0; }
+.fru-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fru-tiles-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.fru-tile-card { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.fru-tile-card img { width: 100%; height: auto; border-radius: 12px; }
+.fru-tile-card h4 { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.fru-bullets-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; margin-top: 26px; }
+.fru-bullets-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.fru-bullets-grid .check-list { margin: 0; }
+.fru-bullets-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fru-page.section.fru-navy { background: #091325; padding: 84px 0 88px; }
+.fru-page.section.fru-navy h2 { color: #fff; }
+.fru-page.section.fru-navy .lead { color: #A9B5C8; }
+.fru-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.fru-journey-item { display: flex; align-items: center; gap: 12px; }
+.fru-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.fru-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.fru-timeline { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.fru-timeline-item { display: flex; align-items: center; gap: 12px; }
+.fru-timeline-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.fru-timeline-arrow { font-size: 15px; color: #0B5BF4; }
+.fru-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.fru-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.fru-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.fru-conv-card .check-list { margin: 0; }
+.fru-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.fru-check-navy li::before { background: #5D9BFF; }
+.fru-closing-navy { color: #A9B5C8; }
+.fru-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fru-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.fru-step-card .fru-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.fru-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.fru-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.fru-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.fru-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.fru-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.fru-compare-row-alt { background: #F7F9FC; }
+.fru-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.fru-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.fru-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.fru-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.fru-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.fru-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fru-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fru-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.fru-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.fru-case-card h3 a { color: #091325; }
+.fru-case-card .fru-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.fru-case-img { width: 100%; height: auto; border-radius: 12px; }
+.fru-case-gallery { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; text-align: center; margin: 0; }
+.fru-case-card .fru-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.fru-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fru-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.fru-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.fru-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.fru-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.fru-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.fru-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.fru-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.fru-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.fru-page .faq-q:hover { color: var(--blue); }
+.fru-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.fru-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.fru-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.fru-page .faq-a p { max-width: 70ch; }
+.fru-page.section.fru-cta { padding-top: 90px; }
+.fru-page.final-cta-blue h2 { color: #fff; }
+.fru-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.fru-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .fru-page.section { padding: 72px 0; }
+  .fru-page.hero { padding: 72px 0; }
+  .fru-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .fru-page.hero h1 { font-size: 40px; }
+  .fru-hero-stat strong { font-size: 21px; }
+  .fru-page.section h2 { font-size: 36px; }
+  .fru-prob-grid, .fru-services-grid, .fru-ops-grid, .fru-conv-grid, .fru-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .fru-steps-grid, .fru-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .fru-tiles-grid { grid-template-columns: repeat(2, 1fr); }
+  .fru-compare-head, .fru-compare-row { grid-template-columns: 1fr; }
+  .fru-page .faq-list { width: 88%; }
+  .fru-page.section.fru-navy { padding: 72px 0; }
+  .fru-page.section.fru-cta { padding: 72px 0; }
+  .fru-page.final-cta-blue .container { padding: 44px 24px; }
+  .fru-prob-card, .fru-service-card, .fru-list-card, .fru-ops-card, .fru-bullets-card, .fru-conv-card, .fru-step-card, .fru-why-card, .fru-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .fru-page.section { padding: 56px 0; }
+  .fru-page.hero { padding: 56px 0; }
+  .fru-page.hero h1 { font-size: 32px; }
+  .fru-page.hero .lead { font-size: 18px; }
+  .fru-hero-stats { margin-top: -30px; }
+  .fru-hero-stat strong { font-size: 20px; }
+  .fru-hero-stat strong + span { font-size: 15px; }
+  .fru-page.section h2 { font-size: 30px; }
+  .fru-page.section .lead { font-size: 16px; }
+  .fru-prob-grid, .fru-services-grid, .fru-ops-grid, .fru-tiles-grid, .fru-steps-grid, .fru-case-grid, .fru-why-grid { grid-template-columns: 1fr; }
+  .fru-conv-grid { grid-template-columns: 1fr; }
+  .fru-list-grid { grid-template-columns: 1fr; }
+  .fru-bullets-grid { grid-template-columns: 1fr; }
+  .fru-compare-head h4 { font-size: 13px; }
+  .fru-compare-row h4 { font-size: 15px; }
+  .fru-compare-row p { font-size: 15px; }
+  .fru-closing { font-size: 15px; }
+  .fru-journey { flex-direction: column; }
+  .fru-journey-item { flex-direction: column; gap: 12px; }
+  .fru-journey-arrow { transform: rotate(90deg); }
+  .fru-timeline { flex-direction: column; }
+  .fru-timeline-item { flex-direction: column; gap: 12px; }
+  .fru-timeline-arrow { transform: rotate(90deg); }
+  .fru-page .faq-list { width: 100%; }
+  .fru-page.section.fru-navy { padding: 56px 0; }
+  .fru-page.section.fru-cta { padding: 56px 0; }
+}
