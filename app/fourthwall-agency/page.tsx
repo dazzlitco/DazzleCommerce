@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fourthwall Agency | Fourthwall Creator Merch & Shop Growth",
   description: "Fourthwall agency for YouTubers and creators: merch design, print-on-demand and digital shops, drops, memberships and email — with honest revenue-share and IP advice.",
   alternates: { canonical: "https://dazzlecommerce.com/fourthwall-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/fourthwall-agency/", siteName: "Dazzle Commerce",
     title: "Fourthwall Agency | Fourthwall Creator Merch & Shop Growth", description: "Fourthwall agency for YouTubers and creators: merch design, print-on-demand and digital shops, drops, memberships and email — with honest revenue-share and IP advice.",
   },

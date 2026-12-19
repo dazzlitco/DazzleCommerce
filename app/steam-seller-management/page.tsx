@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Steam Seller Management | PC Games & Steam Direct",
   description: "Steam seller management for PC game studios: Steam Direct onboarding, store pages, wishlists, festivals, regional pricing, refunds, reviews and launch planning under current Valve terms.",
   alternates: { canonical: "https://dazzlecommerce.com/steam-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/steam-seller-management/",

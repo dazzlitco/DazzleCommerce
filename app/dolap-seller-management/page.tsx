@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Dolap Seller Management | Turkey Secondhand Fashion",
   description: "Dolap seller management for secondhand fashion in Turkey: honest condition, Turkish listings, C2C realities, fees, scam and returns handling, and the real limits of business scale.",
   alternates: { canonical: "https://dazzlecommerce.com/dolap-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/dolap-seller-management/",

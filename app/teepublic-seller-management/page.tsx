@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "TeePublic Seller Management | Print-on-Demand Designs",
   description: "TeePublic seller management for print-on-demand designs: IP and licensing risk, fan art boundaries, search and tags, thin per-sale earnings and seasonal design calendars. No guaranteed sales.",
   alternates: { canonical: "https://dazzlecommerce.com/teepublic-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/teepublic-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Letgo Turkey Seller Management | Classifieds & Secondhand",
   description: "Letgo Turkey seller management for local classifieds and secondhand goods: Turkish listings, condition honesty, safe meetups and cargo, scam prevention, C2C limits and commercial rules to verify.",
   alternates: { canonical: "https://dazzlecommerce.com/letgo-turkey-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/letgo-turkey-seller-management/",

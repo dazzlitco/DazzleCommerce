@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Payhip Agency | Payhip Digital Product & Course Management",
   description: "Payhip agency for creators selling ebooks, courses, memberships and downloads: store setup, product pages, affiliates, email and ads — with honest traffic and fee advice.",
   alternates: { canonical: "https://dazzlecommerce.com/payhip-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/payhip-agency/", siteName: "Dazzle Commerce",
     title: "Payhip Agency | Payhip Digital Product & Course Management", description: "Payhip agency for creators selling ebooks, courses, memberships and downloads: store setup, product pages, affiliates, email and ads — with honest traffic and fee advice.",
   },

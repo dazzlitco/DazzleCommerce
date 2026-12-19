@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ko-fi Agency | Ko-fi Tips, Memberships & Shop Management",
   description: "Ko-fi agency for artists and creators: tips, memberships, commissions and shop setup, audience and email growth — with honest fees, processor and ceiling advice.",
   alternates: { canonical: "https://dazzlecommerce.com/ko-fi-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/ko-fi-agency/", siteName: "Dazzle Commerce",
     title: "Ko-fi Agency | Ko-fi Tips, Memberships & Shop Management", description: "Ko-fi agency for artists and creators: tips, memberships, commissions and shop setup, audience and email growth — with honest fees, processor and ceiling advice.",
   },

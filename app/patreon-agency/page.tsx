@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Patreon Agency | Patreon Membership Management & Growth",
   description: "Patreon agency for podcasters, YouTubers and creators: tiers, member content, churn, launches and email — with honest fees, policy, tax and scope advice.",
   alternates: { canonical: "https://dazzlecommerce.com/patreon-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/patreon-agency/", siteName: "Dazzle Commerce",
     title: "Patreon Agency | Patreon Membership Management & Growth", description: "Patreon agency for podcasters, YouTubers and creators: tiers, member content, churn, launches and email — with honest fees, policy, tax and scope advice.",
   },

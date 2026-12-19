@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sellfy Agency | Sellfy Creator Store Management & Growth",
   description: "Sellfy agency for creators selling digital and physical products: store setup, print-on-demand and downloads, email, ads and CRO — with honest Shopify ceiling advice.",
   alternates: { canonical: "https://dazzlecommerce.com/sellfy-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/sellfy-agency/", siteName: "Dazzle Commerce",
     title: "Sellfy Agency | Sellfy Creator Store Management & Growth", description: "Sellfy agency for creators selling digital and physical products: store setup, print-on-demand and downloads, email, ads and CRO — with honest Shopify ceiling advice.",
   },

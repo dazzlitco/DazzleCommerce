@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "CGTrader Seller Management | 3D Model Marketplace",
   description: "CGTrader seller management for 3D artists: royalty levels in general, editorial quality, IP and trademark risk, search, pricing and custom job leads.",
   alternates: { canonical: "https://dazzlecommerce.com/cgtrader-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/cgtrader-seller-management/",

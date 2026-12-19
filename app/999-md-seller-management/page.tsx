@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "999.md Seller Management | Moldova Classifieds",
   description: "999.md seller management for Moldova: Romanian and Russian listings, Chișinău-first classifieds, honest condition, local payment and delivery, scam prevention, and small-market economics counted plainly.",
   alternates: { canonical: "https://dazzlecommerce.com/999-md-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/999-md-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Roblox Seller Management | Experiences & UGC",
   description: "Roblox seller management for experiences and UGC: Robux economics, DevEx eligibility, safety and moderation, IP, discovery, updates and honest earnings planning.",
   alternates: { canonical: "https://dazzlecommerce.com/roblox-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/roblox-seller-management/",

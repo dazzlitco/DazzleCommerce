@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Divar Seller Management | Iran Classifieds, Honest Limits",
   description: "Divar seller management for local Iranian entities only: Persian classifieds listings, scam prevention and local operations — with sanctions, payment and banking restrictions stated plainly first.",
   alternates: { canonical: "https://dazzlecommerce.com/divar-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/divar-seller-management/",
