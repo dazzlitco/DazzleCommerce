@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Shopee Seller Management Agency | SG, MY, ID, TH, VN",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Shopee seller management for Southeast Asia: shop operations, listings, Shopee Ads, campaigns and vouchers, Shopee Live and growth across six markets.",
   alternates: { canonical: "https://dazzlecommerce.com/shopee-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/shopee-seller-management/",

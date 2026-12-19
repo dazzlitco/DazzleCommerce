@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Amazon Agency | Account & Marketplace Management | Dazzle",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Amazon agency for account management, catalog, listing optimization, Amazon SEO, advertising, A+ content and marketplace growth. One team, one number.",
   alternates: { canonical: "https://dazzlecommerce.com/amazon-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/amazon-agency/",

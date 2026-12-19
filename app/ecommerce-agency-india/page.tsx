@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Marketing Agency India | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Indian eCommerce agency running store management, marketplace growth, SEO, PPC, CRO and retention, with RTO and prepaid conversion treated as revenue work.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-agency-india/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-agency-india/",

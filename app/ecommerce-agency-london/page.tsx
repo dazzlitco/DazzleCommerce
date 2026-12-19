@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce SEO London | eCommerce Agency | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "eCommerce SEO agency in London running search, Shopify development, marketplaces, PPC, CRO and retention for established UK brands. Book a growth call.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-agency-london/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-agency-london/",

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Made-in-China Agency | Supplier & Lead Management",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Made-in-China.com agency: supplier showroom management, export catalog optimization, search visibility, advertising, RFQ handling and buyer acquisition.",
   alternates: { canonical: "https://dazzlecommerce.com/made-in-china-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/made-in-china-b2b-agency/",

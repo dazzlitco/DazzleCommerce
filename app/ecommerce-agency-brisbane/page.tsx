@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Web Design Brisbane | eCommerce Agency | Dazzle",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "eCommerce web design and SEO for Brisbane and Queensland brands. Shopify builds, zone-based freight that protects margin, marketplace growth.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-agency-brisbane/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-agency-brisbane/",

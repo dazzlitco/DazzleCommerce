@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Jumia Seller Management Agency | Africa Marketplace",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Jumia seller management across Africa: Seller Center operations, catalog and listings, Jumia advertising, campaigns, fulfilment and regional marketplace growth.",
   alternates: { canonical: "https://dazzlecommerce.com/jumia-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/jumia-seller-management/",

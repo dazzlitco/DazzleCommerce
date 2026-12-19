@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "DHgate Agency | Seller & Wholesale Store Management",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "DHgate agency: seller account management, wholesale catalog and tier pricing, search visibility, sponsored ads, inquiry handling and cross-border growth.",
   alternates: { canonical: "https://dazzlecommerce.com/dhgate-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/dhgate-b2b-agency/",

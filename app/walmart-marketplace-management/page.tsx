@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Walmart Marketplace Management Agency | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Walmart Marketplace management: seller account operations, catalog and listing quality, Walmart Connect advertising, content and marketplace growth.",
   alternates: { canonical: "https://dazzlecommerce.com/walmart-marketplace-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/walmart-marketplace-management/",

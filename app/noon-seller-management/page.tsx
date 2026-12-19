@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "noon Seller Management Agency | KSA, UAE & Egypt",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "noon seller management for Saudi Arabia, the UAE and Egypt: Seller Lab operations, catalog and listings, Sponsored Products, campaign planning, bilingual Arabic and English content and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/noon-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/noon-seller-management/",

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "1688 Agency | Supplier Store & Wholesale Management",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "1688.com agency: supplier storefront management, wholesale catalog and tiered pricing, search visibility, Wangxiaobao advertising and inquiry handling.",
   alternates: { canonical: "https://dazzlecommerce.com/1688-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/1688-b2b-agency/",

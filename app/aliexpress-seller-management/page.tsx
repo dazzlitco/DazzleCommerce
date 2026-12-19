@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "AliExpress Seller Management Agency | Cross-Border",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "AliExpress seller management for cross-border growth: store operations, international catalog, listing optimization, ads, promotions and global strategy.",
   alternates: { canonical: "https://dazzlecommerce.com/aliexpress-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/aliexpress-seller-management/",

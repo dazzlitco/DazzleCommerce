@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "TikTok Shop Agency | Creator, Affiliate & Shop Growth",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "TikTok Shop agency for shop management, catalog, creator and affiliate programmes, LIVE commerce, shoppable video and Shop Ads. One team, one growth plan.",
   alternates: { canonical: "https://dazzlecommerce.com/tiktok-shop-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tiktok-shop-agency/",

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wix Agency | Store Management & Growth | Dazzle",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Wix agency for store management, marketing, SEO, PPC, CRO, retention and Velo development. One team running your Wix or Wix Studio store end to end.",
   alternates: { canonical: "https://dazzlecommerce.com/wix-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/wix-agency/",

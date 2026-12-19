@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eBay Store Management Agency | Listings & Growth | Dazzle",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "eBay store management: listing optimization, item specifics, Promoted Listings, pricing strategy, seller performance and marketplace growth, run as one channel.",
   alternates: { canonical: "https://dazzlecommerce.com/ebay-store-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ebay-store-management/",
