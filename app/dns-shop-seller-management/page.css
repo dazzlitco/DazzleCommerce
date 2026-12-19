@@ -1,0 +1,162 @@
+/* Page-specific CSS for /dns-shop-seller-management/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Platform page: dns- (DNS Shop) */
+.dns-page.section { padding: 100px 0; }
+.dns-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.dns-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.dns-page.section-soft { background: #F7F9FC; }
+.dns-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.dns-head .eyebrow { margin-bottom: 0; }
+.dns-head h2 { margin-bottom: 0; }
+.dns-head .lead { margin-bottom: 0; }
+.dns-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.dns-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.dns-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.dns-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.dns-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.dns-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.dns-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.dns-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.dns-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.dns-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.dns-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.dns-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.dns-hero-btns { gap: 14px; margin-top: 8px; }
+.dns-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.dns-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.dns-tile-orange { background: #F97316; color: #FFF1E7; }
+.dns-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.dns-card-head { display: flex; align-items: center; gap: 13px; }
+.dns-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.dns-card-head h3 a { color: #091325; }
+.dns-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.dns-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.dns-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.dns-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.dns-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.dns-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.dns-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.dns-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.dns-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.dns-list-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; }
+.dns-list-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.dns-list-grid .check-list { margin: 0; }
+.dns-list-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.dns-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.dns-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.dns-ops-card .dns-card-head h3 { font-size: 19px; }
+.dns-ops-card .check-list { margin: 0; }
+.dns-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.dns-tiles-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.dns-tile-card { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.dns-tile-card img { width: 100%; height: auto; border-radius: 12px; }
+.dns-tile-card h4 { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.dns-bullets-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; margin-top: 26px; }
+.dns-bullets-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.dns-bullets-grid .check-list { margin: 0; }
+.dns-bullets-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.dns-page.section.dns-navy { background: #091325; padding: 84px 0 88px; }
+.dns-page.section.dns-navy h2 { color: #fff; }
+.dns-page.section.dns-navy .lead { color: #A9B5C8; }
+.dns-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.dns-journey-item { display: flex; align-items: center; gap: 12px; }
+.dns-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.dns-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.dns-timeline { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.dns-timeline-item { display: flex; align-items: center; gap: 12px; }
+.dns-timeline-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.dns-timeline-arrow { font-size: 15px; color: #0B5BF4; }
+.dns-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.dns-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.dns-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.dns-conv-card .check-list { margin: 0; }
+.dns-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.dns-check-navy li::before { background: #5D9BFF; }
+.dns-closing-navy { color: #A9B5C8; }
+.dns-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.dns-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.dns-step-card .dns-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.dns-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.dns-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.dns-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.dns-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.dns-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.dns-compare-row-alt { background: #F7F9FC; }
+.dns-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.dns-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.dns-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.dns-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.dns-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.dns-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.dns-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.dns-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.dns-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.dns-case-card h3 a { color: #091325; }
+.dns-case-card .dns-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.dns-case-img { width: 100%; height: auto; border-radius: 12px; }
+.dns-case-gallery { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; text-align: center; margin: 0; }
+.dns-case-card .dns-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.dns-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.dns-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.dns-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.dns-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.dns-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.dns-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.dns-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.dns-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.dns-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.dns-page .faq-q:hover { color: var(--blue); }
+.dns-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.dns-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.dns-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.dns-page .faq-a p { max-width: 70ch; }
+.dns-page.section.dns-cta { padding-top: 90px; }
+.dns-page.final-cta-blue h2 { color: #fff; }
+.dns-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.dns-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .dns-page.section { padding: 72px 0; }
+  .dns-page.hero { padding: 72px 0; }
+  .dns-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .dns-page.hero h1 { font-size: 40px; }
+  .dns-hero-stat strong { font-size: 21px; }
+  .dns-page.section h2 { font-size: 36px; }
+  .dns-prob-grid, .dns-services-grid, .dns-ops-grid, .dns-conv-grid, .dns-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .dns-steps-grid, .dns-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .dns-tiles-grid { grid-template-columns: repeat(2, 1fr); }
+  .dns-compare-head, .dns-compare-row { grid-template-columns: 1fr; }
+  .dns-page .faq-list { width: 88%; }
+  .dns-page.section.dns-navy { padding: 72px 0; }
+  .dns-page.section.dns-cta { padding: 72px 0; }
+  .dns-page.final-cta-blue .container { padding: 44px 24px; }
+  .dns-prob-card, .dns-service-card, .dns-list-card, .dns-ops-card, .dns-bullets-card, .dns-conv-card, .dns-step-card, .dns-why-card, .dns-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .dns-page.section { padding: 56px 0; }
+  .dns-page.hero { padding: 56px 0; }
+  .dns-page.hero h1 { font-size: 32px; }
+  .dns-page.hero .lead { font-size: 18px; }
+  .dns-hero-stats { margin-top: -30px; }
+  .dns-hero-stat strong { font-size: 20px; }
+  .dns-hero-stat strong + span { font-size: 15px; }
+  .dns-page.section h2 { font-size: 30px; }
+  .dns-page.section .lead { font-size: 16px; }
+  .dns-prob-grid, .dns-services-grid, .dns-ops-grid, .dns-tiles-grid, .dns-steps-grid, .dns-case-grid, .dns-why-grid { grid-template-columns: 1fr; }
+  .dns-conv-grid { grid-template-columns: 1fr; }
+  .dns-list-grid { grid-template-columns: 1fr; }
+  .dns-bullets-grid { grid-template-columns: 1fr; }
+  .dns-compare-head h4 { font-size: 13px; }
+  .dns-compare-row h4 { font-size: 15px; }
+  .dns-compare-row p { font-size: 15px; }
+  .dns-closing { font-size: 15px; }
+  .dns-journey { flex-direction: column; }
+  .dns-journey-item { flex-direction: column; gap: 12px; }
+  .dns-journey-arrow { transform: rotate(90deg); }
+  .dns-timeline { flex-direction: column; }
+  .dns-timeline-item { flex-direction: column; gap: 12px; }
+  .dns-timeline-arrow { transform: rotate(90deg); }
+  .dns-page .faq-list { width: 100%; }
+  .dns-page.section.dns-navy { padding: 56px 0; }
+  .dns-page.section.dns-cta { padding: 56px 0; }
+}
