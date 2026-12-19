@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Creema Seller Management Agency | Japan Handmade Creator Growth",
-  description: "Creema seller management for creators in Japan: Japanese handmade listings, editorial feature readiness, custom orders, domestic shipping, pricing and follower growth.",
+  description: "Creema seller management for creators in Japan: Japanese handmade listings, editorial feature readiness, custom orders, domestic shipping, pricing and follower.",
   alternates: { canonical: "https://dazzlecommerce.com/creema-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/creema-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Creema Seller Management Agency | Japan Handmade Creator Growth",
-    description: "Creema seller management for creators in Japan: Japanese handmade listings, editorial feature readiness, custom orders, domestic shipping, pricing and follower growth.",
+    description: "Creema seller management for creators in Japan: Japanese handmade listings, editorial feature readiness, custom orders, domestic shipping, pricing and follower.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Creema Seller Management Agency | Japan Handmade Creator Growth",
-    description: "Creema seller management for creators in Japan: Japanese handmade listings, editorial feature readiness, custom orders, domestic shipping, pricing and follower growth.",
+    description: "Creema seller management for creators in Japan: Japanese handmade listings, editorial feature readiness, custom orders, domestic shipping, pricing and follower.",
   },
   other: {
     "twitter:label1": "Time to read",

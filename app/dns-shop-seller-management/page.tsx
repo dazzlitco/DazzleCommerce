@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "DNS Shop Seller Management Agency | Russia Electronics Retail Growth",
+  title: "DNS Shop Seller Management Agency | Russia Electronics Retail",
   description: "DNS Shop supplier management in Russia: store-network electronics, PC configurator, DEXP competition, EAC compliance and lawful local trade only.",
   alternates: { canonical: "https://dazzlecommerce.com/dns-shop-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/dns-shop-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "DNS Shop Seller Management Agency | Russia Electronics Retail Growth",
+    title: "DNS Shop Seller Management Agency | Russia Electronics Retail",
     description: "DNS Shop supplier management in Russia: store-network electronics, PC configurator, DEXP competition, EAC compliance and lawful local trade only.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "DNS Shop Seller Management Agency | Russia Electronics Retail Growth",
+    title: "DNS Shop Seller Management Agency | Russia Electronics Retail",
     description: "DNS Shop supplier management in Russia: store-network electronics, PC configurator, DEXP competition, EAC compliance and lawful local trade only.",
   },
   other: {

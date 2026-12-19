@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eMAG Seller Management Agency | Romania, Hungary & Bulgaria",
-  description: "eMAG seller management across Romania, Hungary and Bulgaria: marketplace account operations, listings in Romanian, Hungarian and Bulgarian, Fulfilment by eMAG, easybox delivery, eMAG advertising, Black Friday planning and growth.",
+  description: "eMAG seller management across Romania, Hungary and Bulgaria: marketplace account operations, listings in Romanian, Hungarian and Bulgarian, Fulfilment by eMAG.",
   alternates: { canonical: "https://dazzlecommerce.com/emag-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/emag-seller-management/",
     siteName: "Dazzle Commerce",
     title: "eMAG Seller Management Agency | Romania, Hungary & Bulgaria",
-    description: "eMAG seller management across Romania, Hungary and Bulgaria: marketplace account operations, listings in Romanian, Hungarian and Bulgarian, Fulfilment by eMAG, easybox delivery, eMAG advertising, Black Friday planning and growth.",
+    description: "eMAG seller management across Romania, Hungary and Bulgaria: marketplace account operations, listings in Romanian, Hungarian and Bulgarian, Fulfilment by eMAG.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "eMAG Seller Management Agency | Romania, Hungary & Bulgaria",
-    description: "eMAG seller management across Romania, Hungary and Bulgaria: marketplace account operations, listings in Romanian, Hungarian and Bulgarian, Fulfilment by eMAG, easybox delivery, eMAG advertising, Black Friday planning and growth.",
+    description: "eMAG seller management across Romania, Hungary and Bulgaria: marketplace account operations, listings in Romanian, Hungarian and Bulgarian, Fulfilment by eMAG.",
   },
   other: {
     "twitter:label1": "Time to read",

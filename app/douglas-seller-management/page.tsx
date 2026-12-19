@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Douglas Marketplace Seller Management Agency | EU Beauty Growth",
-  description: "Douglas marketplace seller management for beauty brands: curated partner application, premium catalogue content, EU cosmetics compliance, VAT, EPR, promotions and gifting peaks.",
+  description: "Douglas marketplace seller management for beauty brands: curated partner application, premium catalogue content, EU cosmetics compliance, VAT, EPR, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/douglas-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/douglas-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Douglas Marketplace Seller Management Agency | EU Beauty Growth",
-    description: "Douglas marketplace seller management for beauty brands: curated partner application, premium catalogue content, EU cosmetics compliance, VAT, EPR, promotions and gifting peaks.",
+    description: "Douglas marketplace seller management for beauty brands: curated partner application, premium catalogue content, EU cosmetics compliance, VAT, EPR, promotions.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Douglas Marketplace Seller Management Agency | EU Beauty Growth",
-    description: "Douglas marketplace seller management for beauty brands: curated partner application, premium catalogue content, EU cosmetics compliance, VAT, EPR, promotions and gifting peaks.",
+    description: "Douglas marketplace seller management for beauty brands: curated partner application, premium catalogue content, EU cosmetics compliance, VAT, EPR, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

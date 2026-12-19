@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Digitec Galaxus Seller Management Agency | Swiss Marketplace",
   description:
-    "Digitec Galaxus seller management for Switzerland: curated merchant onboarding support, multilingual product data, pricing in CHF, fulfilment, service quality and growth.",
+    "Digitec Galaxus seller management for Switzerland: curated merchant onboarding support, multilingual product data, pricing in CHF, fulfilment, service quality.",
   alternates: { canonical: "https://dazzlecommerce.com/digitec-galaxus-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Digitec Galaxus Seller Management Agency | Swiss Marketplace",
     description:
-      "Digitec Galaxus seller management for Switzerland: curated merchant onboarding support, multilingual product data, pricing in CHF, fulfilment, service quality and growth.",
+      "Digitec Galaxus seller management for Switzerland: curated merchant onboarding support, multilingual product data, pricing in CHF, fulfilment, service quality.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Digitec Galaxus Seller Management Agency | Swiss Marketplace",
     description:
-      "Digitec Galaxus seller management for Switzerland: curated merchant onboarding support, multilingual product data, pricing in CHF, fulfilment, service quality and growth.",
+      "Digitec Galaxus seller management for Switzerland: curated merchant onboarding support, multilingual product data, pricing in CHF, fulfilment, service quality.",
   },
   other: {
     "twitter:label1": "Time to read",

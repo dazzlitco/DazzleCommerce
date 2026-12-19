@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Digikala Seller Management Agency | Iran Marketplace Growth",
-  description: "Digikala seller management for brands selling in Iran: Persian catalogue content, seller onboarding readiness, promotions, fulfilment and honest guidance on local entity, import and payment constraints.",
+  description: "Digikala seller management for brands selling in Iran: Persian catalogue content, seller onboarding readiness, promotions, fulfilment and honest guidance.",
   alternates: { canonical: "https://dazzlecommerce.com/digikala-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/digikala-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Digikala Seller Management Agency | Iran Marketplace Growth",
-    description: "Digikala seller management for brands selling in Iran: Persian catalogue content, seller onboarding readiness, promotions, fulfilment and honest guidance on local entity, import and payment constraints.",
+    description: "Digikala seller management for brands selling in Iran: Persian catalogue content, seller onboarding readiness, promotions, fulfilment and honest guidance.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Digikala Seller Management Agency | Iran Marketplace Growth",
-    description: "Digikala seller management for brands selling in Iran: Persian catalogue content, seller onboarding readiness, promotions, fulfilment and honest guidance on local entity, import and payment constraints.",
+    description: "Digikala seller management for brands selling in Iran: Persian catalogue content, seller onboarding readiness, promotions, fulfilment and honest guidance.",
   },
   other: {
     "twitter:label1": "Time to read",

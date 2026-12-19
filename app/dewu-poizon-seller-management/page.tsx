@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Dewu & POIZON Seller Management Agency | Authenticated Sneakers, Streetwear & Luxury",
-  description: "Dewu and POIZON seller management: authentication-ready sneakers, streetwear and luxury, bid pricing, brand authorization, Chinese operations and honest local-entity and cross-border limits.",
+  title: "Dewu & POIZON Seller Management Agency | Sneakers & Luxury",
+  description: "Dewu and POIZON seller management: authentication-ready sneakers, streetwear and luxury, bid pricing, brand authorization, Chinese operations and honest.",
   alternates: { canonical: "https://dazzlecommerce.com/dewu-poizon-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/dewu-poizon-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Dewu & POIZON Seller Management Agency | Authenticated Sneakers, Streetwear & Luxury",
-    description: "Dewu and POIZON seller management: authentication-ready sneakers, streetwear and luxury, bid pricing, brand authorization, Chinese operations and honest local-entity and cross-border limits.",
+    title: "Dewu & POIZON Seller Management Agency | Sneakers & Luxury",
+    description: "Dewu and POIZON seller management: authentication-ready sneakers, streetwear and luxury, bid pricing, brand authorization, Chinese operations and honest.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dewu & POIZON Seller Management Agency | Authenticated Sneakers, Streetwear & Luxury",
-    description: "Dewu and POIZON seller management: authentication-ready sneakers, streetwear and luxury, bid pricing, brand authorization, Chinese operations and honest local-entity and cross-border limits.",
+    title: "Dewu & POIZON Seller Management Agency | Sneakers & Luxury",
+    description: "Dewu and POIZON seller management: authentication-ready sneakers, streetwear and luxury, bid pricing, brand authorization, Chinese operations and honest.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Darty Seller Management Agency | France Appliance & Electronics Growth",
+  title: "Darty Seller Management Agency | France Appliance & Electronics",
   description: "Darty seller management in France: sell on Darty — Fnac Darty marketplace, Darty Max after-sales expectations, kitchens and appliance service.",
   alternates: { canonical: "https://dazzlecommerce.com/darty-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/darty-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Darty Seller Management Agency | France Appliance & Electronics Growth",
+    title: "Darty Seller Management Agency | France Appliance & Electronics",
     description: "Darty seller management in France: sell on Darty — Fnac Darty marketplace, Darty Max after-sales expectations, kitchens and appliance service.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Darty Seller Management Agency | France Appliance & Electronics Growth",
+    title: "Darty Seller Management Agency | France Appliance & Electronics",
     description: "Darty seller management in France: sell on Darty — Fnac Darty marketplace, Darty Max after-sales expectations, kitchens and appliance service.",
   },
   other: {

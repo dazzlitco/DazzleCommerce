@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Divar Seller Management | Iran Classifieds, Honest Limits",
-  description: "Divar seller management for local Iranian entities only: Persian classifieds listings, scam prevention and local operations — with sanctions, payment and banking restrictions stated plainly first.",
+  description: "Divar seller management for local Iranian entities only: Persian classifieds listings, scam prevention and local operations — with sanctions, payment.",
   alternates: { canonical: "https://dazzlecommerce.com/divar-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/divar-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Divar Seller Management | Iran Classifieds, Honest Limits",
-    description: "Divar seller management for local Iranian entities only: Persian classifieds listings, scam prevention and local operations — with sanctions, payment and banking restrictions stated plainly first.",
+    description: "Divar seller management for local Iranian entities only: Persian classifieds listings, scam prevention and local operations — with sanctions, payment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Divar Seller Management | Iran Classifieds, Honest Limits",
-    description: "Divar seller management for local Iranian entities only: Persian classifieds listings, scam prevention and local operations — with sanctions, payment and banking restrictions stated plainly first.",
+    description: "Divar seller management for local Iranian entities only: Persian classifieds listings, scam prevention and local operations — with sanctions, payment.",
   },
   other: {
     "twitter:label1": "Time to read",

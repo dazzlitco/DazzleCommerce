@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "DoorDash Seller Management Agency | Local Delivery Growth",
-  description: "DoorDash seller management for restaurants and local retailers: merchant onboarding, menu and catalogue build, DashPass-ready offers, sponsored listings, ratings and Dasher fulfilment operations.",
+  description: "DoorDash seller management for restaurants and local retailers: merchant onboarding, menu and catalogue build, DashPass-ready offers, sponsored listings.",
   alternates: { canonical: "https://dazzlecommerce.com/doordash-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/doordash-seller-management/",
     siteName: "Dazzle Commerce",
     title: "DoorDash Seller Management Agency | Local Delivery Growth",
-    description: "DoorDash seller management for restaurants and local retailers: merchant onboarding, menu and catalogue build, DashPass-ready offers, sponsored listings, ratings and Dasher fulfilment operations.",
+    description: "DoorDash seller management for restaurants and local retailers: merchant onboarding, menu and catalogue build, DashPass-ready offers, sponsored listings.",
   },
   twitter: {
     card: "summary_large_image",
     title: "DoorDash Seller Management Agency | Local Delivery Growth",
-    description: "DoorDash seller management for restaurants and local retailers: merchant onboarding, menu and catalogue build, DashPass-ready offers, sponsored listings, ratings and Dasher fulfilment operations.",
+    description: "DoorDash seller management for restaurants and local retailers: merchant onboarding, menu and catalogue build, DashPass-ready offers, sponsored listings.",
   },
   other: {
     "twitter:label1": "Time to read",

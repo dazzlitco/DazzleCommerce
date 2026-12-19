@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Discogs Seller Management Agency | Vinyl & Music Marketplace Growth",
+  title: "Discogs Seller Management Agency | Vinyl & Music Marketplace",
   description: "Discogs seller management for record stores: release matching, Goldmine grading, inventory pricing, shipping policies and collector-grade fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/discogs-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/discogs-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Discogs Seller Management Agency | Vinyl & Music Marketplace Growth",
+    title: "Discogs Seller Management Agency | Vinyl & Music Marketplace",
     description: "Discogs seller management for record stores: release matching, Goldmine grading, inventory pricing, shipping policies and collector-grade fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Discogs Seller Management Agency | Vinyl & Music Marketplace Growth",
+    title: "Discogs Seller Management Agency | Vinyl & Music Marketplace",
     description: "Discogs seller management for record stores: release matching, Goldmine grading, inventory pricing, shipping policies and collector-grade fulfilment.",
   },
   other: {

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Dafiti Seller Management Agency | LatAm Fashion Marketplace Growth",
-  description: "Dafiti seller management for fashion brands in Latin America: curated onboarding readiness, size and fit content, seasonal collections, returns management and campaign growth.",
+  title: "Dafiti Seller Management Agency | LatAm Fashion Marketplace",
+  description: "Dafiti seller management for fashion brands in Latin America: curated onboarding readiness, size and fit content, seasonal collections, returns management.",
   alternates: { canonical: "https://dazzlecommerce.com/dafiti-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/dafiti-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Dafiti Seller Management Agency | LatAm Fashion Marketplace Growth",
-    description: "Dafiti seller management for fashion brands in Latin America: curated onboarding readiness, size and fit content, seasonal collections, returns management and campaign growth.",
+    title: "Dafiti Seller Management Agency | LatAm Fashion Marketplace",
+    description: "Dafiti seller management for fashion brands in Latin America: curated onboarding readiness, size and fit content, seasonal collections, returns management.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dafiti Seller Management Agency | LatAm Fashion Marketplace Growth",
-    description: "Dafiti seller management for fashion brands in Latin America: curated onboarding readiness, size and fit content, seasonal collections, returns management and campaign growth.",
+    title: "Dafiti Seller Management Agency | LatAm Fashion Marketplace",
+    description: "Dafiti seller management for fashion brands in Latin America: curated onboarding readiness, size and fit content, seasonal collections, returns management.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,16 +6,16 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "DirectIndustry Agency | Industrial Product Listings & Quote Requests",
-  description: "DirectIndustry agency services: industrial product catalogues, technical data, datasheets and quote-request management for manufacturers — lead generation, not guaranteed orders.",
+  title: "DirectIndustry Agency | Industrial Listings & Quotes",
+  description: "DirectIndustry agency services: industrial product catalogues, technical data, datasheets and quote-request management for manufacturers — lead generation, not.",
   alternates: { canonical: "https://dazzlecommerce.com/directindustry-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/directindustry-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "DirectIndustry Agency | Industrial Product Listings & Quote Requests", description: "DirectIndustry agency services: industrial product catalogues, technical data, datasheets and quote-request management for manufacturers — lead generation, not guaranteed orders.",
+    title: "DirectIndustry Agency | Industrial Listings & Quotes", description: "DirectIndustry agency services: industrial product catalogues, technical data, datasheets and quote-request management for manufacturers — lead generation, not.",
   },
   twitter: {
-    card: "summary_large_image", title: "DirectIndustry Agency | Industrial Product Listings & Quote Requests", description: "DirectIndustry agency services: industrial product catalogues, technical data, datasheets and quote-request management for manufacturers — lead generation, not guaranteed orders.",
+    card: "summary_large_image", title: "DirectIndustry Agency | Industrial Listings & Quotes", description: "DirectIndustry agency services: industrial product catalogues, technical data, datasheets and quote-request management for manufacturers — lead generation, not.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

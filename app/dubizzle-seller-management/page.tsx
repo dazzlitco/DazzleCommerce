@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Dubizzle Seller Management Agency | UAE & Gulf Classifieds Growth",
-  description: "Dubizzle seller management for the UAE and Gulf: motors, property and general classifieds listings, English and Arabic copy, pricing, featured ads, safety and account health.",
+  description: "Dubizzle seller management for the UAE and Gulf: motors, property and general classifieds listings, English and Arabic copy, pricing, featured ads, safety.",
   alternates: { canonical: "https://dazzlecommerce.com/dubizzle-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/dubizzle-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Dubizzle Seller Management Agency | UAE & Gulf Classifieds Growth",
-    description: "Dubizzle seller management for the UAE and Gulf: motors, property and general classifieds listings, English and Arabic copy, pricing, featured ads, safety and account health.",
+    description: "Dubizzle seller management for the UAE and Gulf: motors, property and general classifieds listings, English and Arabic copy, pricing, featured ads, safety.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Dubizzle Seller Management Agency | UAE & Gulf Classifieds Growth",
-    description: "Dubizzle seller management for the UAE and Gulf: motors, property and general classifieds listings, English and Arabic copy, pricing, featured ads, safety and account health.",
+    description: "Dubizzle seller management for the UAE and Gulf: motors, property and general classifieds listings, English and Arabic copy, pricing, featured ads, safety.",
   },
   other: {
     "twitter:label1": "Time to read",

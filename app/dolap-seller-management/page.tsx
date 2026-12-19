@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Dolap Seller Management | Turkey Secondhand Fashion",
-  description: "Dolap seller management for secondhand fashion in Turkey: honest condition, Turkish listings, C2C realities, fees, scam and returns handling, and the real limits of business scale.",
+  description: "Dolap seller management for secondhand fashion in Turkey: honest condition, Turkish listings, C2C realities, fees, scam and returns handling, and the real.",
   alternates: { canonical: "https://dazzlecommerce.com/dolap-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/dolap-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Dolap Seller Management | Turkey Secondhand Fashion",
-    description: "Dolap seller management for secondhand fashion in Turkey: honest condition, Turkish listings, C2C realities, fees, scam and returns handling, and the real limits of business scale.",
+    description: "Dolap seller management for secondhand fashion in Turkey: honest condition, Turkish listings, C2C realities, fees, scam and returns handling, and the real.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Dolap Seller Management | Turkey Secondhand Fashion",
-    description: "Dolap seller management for secondhand fashion in Turkey: honest condition, Turkish listings, C2C realities, fees, scam and returns handling, and the real limits of business scale.",
+    description: "Dolap seller management for secondhand fashion in Turkey: honest condition, Turkish listings, C2C realities, fees, scam and returns handling, and the real.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Debenhams Seller Management Agency | UK Marketplace Growth",
-  description: "Debenhams seller management for UK fashion, beauty and home brands: curated marketplace onboarding readiness, catalogue content, retail media, fulfilment and returns.",
+  description: "Debenhams seller management for UK fashion, beauty and home brands: curated marketplace onboarding readiness, catalogue content, retail media, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/debenhams-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/debenhams-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Debenhams Seller Management Agency | UK Marketplace Growth",
-    description: "Debenhams seller management for UK fashion, beauty and home brands: curated marketplace onboarding readiness, catalogue content, retail media, fulfilment and returns.",
+    description: "Debenhams seller management for UK fashion, beauty and home brands: curated marketplace onboarding readiness, catalogue content, retail media, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Debenhams Seller Management Agency | UK Marketplace Growth",
-    description: "Debenhams seller management for UK fashion, beauty and home brands: curated marketplace onboarding readiness, catalogue content, retail media, fulfilment and returns.",
+    description: "Debenhams seller management for UK fashion, beauty and home brands: curated marketplace onboarding readiness, catalogue content, retail media, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

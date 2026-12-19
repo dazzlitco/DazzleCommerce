@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Elektra Seller Management Agency | Mexico Electronics & Home Growth",
+  title: "Elektra Seller Management Agency | Mexico Electronics & Home",
   description: "Elektra seller management: sell on Elektra in Mexico — Banco Azteca credit buyers, appliances and electronics listings, delivery and installation.",
   alternates: { canonical: "https://dazzlecommerce.com/elektra-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/elektra-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Elektra Seller Management Agency | Mexico Electronics & Home Growth",
+    title: "Elektra Seller Management Agency | Mexico Electronics & Home",
     description: "Elektra seller management: sell on Elektra in Mexico — Banco Azteca credit buyers, appliances and electronics listings, delivery and installation.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Elektra Seller Management Agency | Mexico Electronics & Home Growth",
+    title: "Elektra Seller Management Agency | Mexico Electronics & Home",
     description: "Elektra seller management: sell on Elektra in Mexico — Banco Azteca credit buyers, appliances and electronics listings, delivery and installation.",
   },
   other: {

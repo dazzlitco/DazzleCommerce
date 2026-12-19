@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Decathlon Marketplace Management Agency | Sports Seller Growth",
-  description: "Decathlon Marketplace management for sports brands: curated seller onboarding, category-fit range planning, technical product content, listing SEO, seasonal campaigns and marketplace operations.",
+  description: "Decathlon Marketplace management for sports brands: curated seller onboarding, category-fit range planning, technical product content, listing SEO, seasonal.",
   alternates: { canonical: "https://dazzlecommerce.com/decathlon-marketplace-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/decathlon-marketplace-management/",
     siteName: "Dazzle Commerce",
     title: "Decathlon Marketplace Management Agency | Sports Seller Growth",
-    description: "Decathlon Marketplace management for sports brands: curated seller onboarding, category-fit range planning, technical product content, listing SEO, seasonal campaigns and marketplace operations.",
+    description: "Decathlon Marketplace management for sports brands: curated seller onboarding, category-fit range planning, technical product content, listing SEO, seasonal.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Decathlon Marketplace Management Agency | Sports Seller Growth",
-    description: "Decathlon Marketplace management for sports brands: curated seller onboarding, category-fit range planning, technical product content, listing SEO, seasonal campaigns and marketplace operations.",
+    description: "Decathlon Marketplace management for sports brands: curated seller onboarding, category-fit range planning, technical product content, listing SEO, seasonal.",
   },
   other: {
     "twitter:label1": "Time to read",

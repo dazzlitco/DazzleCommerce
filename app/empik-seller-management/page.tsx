@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Empik Seller Management Agency | Poland Marketplace Growth",
-  description: "Empik seller management for brands selling in Poland: Polish catalogue content, marketplace onboarding, EU VAT and EPR compliance, promotions, delivery and returns operations.",
+  description: "Empik seller management for brands selling in Poland: Polish catalogue content, marketplace onboarding, EU VAT and EPR compliance, promotions, delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/empik-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/empik-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Empik Seller Management Agency | Poland Marketplace Growth",
-    description: "Empik seller management for brands selling in Poland: Polish catalogue content, marketplace onboarding, EU VAT and EPR compliance, promotions, delivery and returns operations.",
+    description: "Empik seller management for brands selling in Poland: Polish catalogue content, marketplace onboarding, EU VAT and EPR compliance, promotions, delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Empik Seller Management Agency | Poland Marketplace Growth",
-    description: "Empik seller management for brands selling in Poland: Polish catalogue content, marketplace onboarding, EU VAT and EPR compliance, promotions, delivery and returns operations.",
+    description: "Empik seller management for brands selling in Poland: Polish catalogue content, marketplace onboarding, EU VAT and EPR compliance, promotions, delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

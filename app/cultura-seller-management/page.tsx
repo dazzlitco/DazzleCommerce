@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Cultura Seller Management Agency | Books, Creative & Culture France",
-  description: "Cultura marketplace seller management in France: books under prix unique, ISBN data, beaux-arts and loisirs créatifs, French catalogue, VAT, EPR, GPSR and rentrée trading.",
+  title: "Cultura Seller Management Agency | Books, Creative & Culture",
+  description: "Cultura marketplace seller management in France: books under prix unique, ISBN data, beaux-arts and loisirs créatifs, French catalogue, VAT, EPR, GPSR.",
   alternates: { canonical: "https://dazzlecommerce.com/cultura-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/cultura-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Cultura Seller Management Agency | Books, Creative & Culture France",
-    description: "Cultura marketplace seller management in France: books under prix unique, ISBN data, beaux-arts and loisirs créatifs, French catalogue, VAT, EPR, GPSR and rentrée trading.",
+    title: "Cultura Seller Management Agency | Books, Creative & Culture",
+    description: "Cultura marketplace seller management in France: books under prix unique, ISBN data, beaux-arts and loisirs créatifs, French catalogue, VAT, EPR, GPSR.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cultura Seller Management Agency | Books, Creative & Culture France",
-    description: "Cultura marketplace seller management in France: books under prix unique, ISBN data, beaux-arts and loisirs créatifs, French catalogue, VAT, EPR, GPSR and rentrée trading.",
+    title: "Cultura Seller Management Agency | Books, Creative & Culture",
+    description: "Cultura marketplace seller management in France: books under prix unique, ISBN data, beaux-arts and loisirs créatifs, French catalogue, VAT, EPR, GPSR.",
   },
   other: {
     "twitter:label1": "Time to read",
