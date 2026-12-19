@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fab Seller Management | Epic Digital Asset Marketplace",
   description: "Fab seller management for Unreal and real-time 3D creators: seller onboarding and review, licensing tiers, AI-content disclosure, IP, discovery and support.",
   alternates: { canonical: "https://dazzlecommerce.com/fab-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/fab-seller-management/",

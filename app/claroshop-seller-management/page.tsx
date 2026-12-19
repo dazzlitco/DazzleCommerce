@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Claroshop Seller Management | Mexico Marketplace Agency",
   description: "Claroshop seller management for Mexico: América Móvil marketplace, Spanish listings, RFC and facturación, local fulfilment, instalments and an honest role beside Mercado Libre and Amazon Mexico.",
   alternates: { canonical: "https://dazzlecommerce.com/claroshop-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/claroshop-seller-management/",

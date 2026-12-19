@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Palmstreet Seller Management | Live Plant & Collectibles Selling",
   description: "Palmstreet seller management: seller approval, live shows for plants, crystals and collectibles, exact-plant listings, weather-safe shipping of live plants, community trust and repeat buyers.",
   alternates: { canonical: "https://dazzlecommerce.com/palmstreet-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/palmstreet-seller-management/",

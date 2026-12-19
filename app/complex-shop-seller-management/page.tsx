@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Complex Shop Seller Management | Streetwear & Drops",
   description: "Complex Shop seller management for curated streetwear, sneakers and collectibles: brand approval readiness, editorial drops, allocation, fulfilment and resale risk. NTWRK's successor, honestly assessed.",
   alternates: { canonical: "https://dazzlecommerce.com/complex-shop-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/complex-shop-seller-management/",

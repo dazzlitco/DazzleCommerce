@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "KaBuM! Seller Management | Brazil Tech & Gaming Marketplace",
   description: "KaBuM! seller management for Brazil: curated tech and gaming marketplace, CNPJ, nota fiscal and ICMS, Portuguese product content, PC hardware specs, Black Friday peaks and local fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/kabum-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kabum-seller-management/",

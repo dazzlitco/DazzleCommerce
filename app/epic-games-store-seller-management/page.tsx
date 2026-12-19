@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Epic Games Store Seller Management | Self-Publishing",
   description: "Epic Games Store seller management: self-publishing onboarding and review, store pages, ratings, pricing, sales events and honest discovery planning beside Steam.",
   alternates: { canonical: "https://dazzlecommerce.com/epic-games-store-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/epic-games-store-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "VarageSale Seller Management | Local Community Buy & Sell",
   description: "VarageSale seller management for Canada and US local communities: neighbourhood buy and sell, local pickup, trust and safety, community rules and honest C2C limits.",
   alternates: { canonical: "https://dazzlecommerce.com/varagesale-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/varagesale-seller-management/",

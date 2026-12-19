@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Enjoei Seller Management | Brazil Secondhand Fashion Agency",
   description: "Enjoei seller management for Brazil: Portuguese secondhand fashion listings, CPF/CNPJ and pro-seller limits, condition grading, local logistics, returns and honest resale pricing.",
   alternates: { canonical: "https://dazzlecommerce.com/enjoei-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/enjoei-seller-management/",

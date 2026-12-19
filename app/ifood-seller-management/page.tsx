@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "iFood Partner Management | Brazil Delivery Agency",
   description: "iFood partner management in Brazil for restaurants, grocery and retail: menu and catalogue in Portuguese, CNPJ and food-safety readiness, delivery radius, peak operations and ratings.",
   alternates: { canonical: "https://dazzlecommerce.com/ifood-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ifood-seller-management/",

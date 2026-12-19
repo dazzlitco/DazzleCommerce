@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Best Buy Canada Marketplace Seller Management Agency",
   description: "Best Buy Canada Marketplace seller management: curated approved sellers, CAD pricing, GST/HST and PST, English and French labelling, electronics compliance and Canadian logistics.",
   alternates: { canonical: "https://dazzlecommerce.com/best-buy-canada-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/best-buy-canada-seller-management/",

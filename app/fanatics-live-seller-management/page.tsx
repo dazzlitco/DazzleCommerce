@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fanatics Live Seller Management | Live Collectibles & Cards",
   description: "Fanatics Live seller management for live collectibles and cards: approved sellers and breakers, live show operations, breaks and auctions, fulfilment and trust. Approval never promised.",
   alternates: { canonical: "https://dazzlecommerce.com/fanatics-live-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/fanatics-live-seller-management/",

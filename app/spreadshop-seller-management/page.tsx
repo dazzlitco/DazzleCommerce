@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Spreadshop Seller Management | Print-on-Demand Merch",
   description: "Spreadshop seller management for Spreadshirt print-on-demand merch shops and marketplace designs: IP-safe artwork, thin margins, design discovery, your own traffic and returns under current terms.",
   alternates: { canonical: "https://dazzlecommerce.com/spreadshop-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/spreadshop-seller-management/",
