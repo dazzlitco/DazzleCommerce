@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "John Lewis Seller Management Agency | UK Department Store Growth",
-  description: "John Lewis seller management for UK brands: curated supplier and marketplace readiness, catalogue content, search visibility, promotions and service standards that protect margin.",
+  description: "John Lewis supplier and seller management: curated range readiness, catalogue content, my John Lewis shoppers and service standards. No listing promises.",
   alternates: { canonical: "https://dazzlecommerce.com/john-lewis-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/john-lewis-seller-management/",
     siteName: "Dazzle Commerce",
     title: "John Lewis Seller Management Agency | UK Department Store Growth",
-    description: "John Lewis seller management for UK brands: curated supplier and marketplace readiness, catalogue content, search visibility, promotions and service standards that protect margin.",
+    description: "John Lewis supplier and seller management: curated range readiness, catalogue content, my John Lewis shoppers and service standards. No listing promises.",
   },
   twitter: {
     card: "summary_large_image",
     title: "John Lewis Seller Management Agency | UK Department Store Growth",
-    description: "John Lewis seller management for UK brands: curated supplier and marketplace readiness, catalogue content, search visibility, promotions and service standards that protect margin.",
+    description: "John Lewis supplier and seller management: curated range readiness, catalogue content, my John Lewis shoppers and service standards. No listing promises.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on John Lewis?",
-    "a": "No — and anyone who tells you otherwise is selling you something. John Lewis is the employee-owned department store at the heart of the John Lewis Partnership, and routes for third-party brands — supplier ranges and its curated marketplace — are selective rather than open to anyone with a barcode. Acceptance, category access and range fit sit with John Lewis; we build the case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How do I sell on John Lewis?",
+    "a": "There is no open self-service seller centre in the Amazon sense. Brands reach John Lewis through its buying teams as suppliers, and through curated third-party or marketplace arrangements where the Partnership chooses to extend a category. The route starts with a range proposition: what you add that the assortment lacks, at what margin, with what service and supply evidence."
   },
   {
-    "q": "How do John Lewis fees and terms work?",
-    "a": "Terms are agreed brand by brand: supplier arrangements and marketplace commission differ, and fulfilment, returns and promotional funding sit on top. There is no published one-size rate card to quote honestly, so we model net margin on the actual terms offered before a range is committed."
+    "q": "Can you guarantee a John Lewis listing?",
+    "a": "No, and you should walk away from anyone who does. Buying decisions sit with John Lewis Partners balancing range, margin, quality and customer demand. We improve the proposition and the evidence; the decision remains theirs."
   },
   {
-    "q": "What categories perform best on John Lewis?",
-    "a": "Ranges that match why shoppers already come to John Lewis — home, electricals, fashion, beauty and nursery — with a clear specification, price and availability story. If your range does not fit that architecture, we will say so before you spend on onboarding, not after."
+    "q": "What are John Lewis seller fees and terms?",
+    "a": "There is no public tariff card. Wholesale margin, payment terms, marketing contributions, returns and service obligations — or commission and fees on any third-party route — are negotiated by category. We model the whole deal, including guarantees and price-match exposure, before you sign anything."
   },
   {
-    "q": "Why are our products listed but not selling?",
-    "a": "Usually presentation and comparison, not demand. Thin specifications, weak imagery, unclear sizing or compatibility, or price and availability that lose against established brands. John Lewis shoppers compare quickly, and listings that withhold the deciding detail get skipped."
+    "q": "Who is eligible to supply John Lewis?",
+    "a": "Established brands with a differentiated range, UK-compliant products, reliable supply, packaging and service capability, and margins that survive a department-store model. Electricals must reckon with guarantee expectations; nursery and beauty with safety and claims scrutiny."
   },
   {
-    "q": "Who handles fulfilment, returns and customer care?",
-    "a": "It depends on the model agreed with John Lewis, but standards are retail-grade either way: delivery, Click & Collect and installation or disposal options where the category calls for them. We coordinate dispatch, delivery performance, returns and customer-care monitoring so the promise on the listing is the experience delivered."
+    "q": "What does Never Knowingly Undersold mean for suppliers?",
+    "a": "John Lewis has long built trust on price matching, in its current form matching qualifying competitors. For a supplier that means your wider pricing — direct site, Amazon, discounters — can become John Lewis's problem and then yours. Channel price architecture needs deciding before launch, not after a price-match bill."
   },
   {
-    "q": "What compliance do we need ready before applying?",
-    "a": "Expect UK product safety, electrical and toy standards where relevant, textile and care labelling, energy information, and sustainability claims that can be substantiated to be evidenced during onboarding, alongside accurate product data. We map the requirements for your range first, because discovering gaps mid-process is how launches slip a season."
+    "q": "Do we need to be in stores, or is online enough?",
+    "a": "Ranges may be online-only, in selected stores or full estate, at the buyer's discretion. Online-only still carries John Lewis service, delivery and returns expectations, and Click & Collect through Waitrose is part of how customers shop."
   },
   {
-    "q": "Who owns the John Lewis account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history belong to your business. We operate with the access you grant, document what we do, and hand everything back cleanly if the relationship ends."
+    "q": "Who owns the customer and the data?",
+    "a": "John Lewis owns its customer relationship and my John Lewis membership. You get the reporting your agreement provides. We plan within that reality rather than promising data nobody will hand over."
   },
   {
-    "q": "Can you run John Lewis alongside our other channels?",
-    "a": "Yes. One catalogue and stock pool can serve John Lewis, other marketplaces and your own store, with pricing and promotions planned so channels do not undercut each other. Start with eBay or our platforms page for the wider picture."
+    "q": "What if John Lewis says no?",
+    "a": "Then we use the readiness work elsewhere — Marks & Spencer, Next, Boots, Currys or your own store, depending on category — and revisit John Lewis when the range or evidence has genuinely changed."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Supplier & marketplace routes"
+    "value": "Partnership",
+    "label": "Owned by its Partners"
   },
   {
     "icon": "fa-solid fa-handshake",
-    "value": "Trusted",
-    "label": "Service-led shoppers"
+    "value": "Curated",
+    "label": "Buyers choose the range"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Higher",
-    "label": "Considered-purchase conversion"
+    "value": "my John Lewis",
+    "label": "Loyal, considered shoppers"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Steadier",
-    "label": "Ratings & returns"
+    "value": "Service",
+    "label": "Guarantees customers use"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: routes onto John Lewis are curated — we build the range case and catalogue, and John Lewis decides who is accepted",
-  "Catalogue written for UK shoppers who expect department-store service: considered purchases, guarantee and returns reassurance, and advice-led comparison, with delivery and collection promises kept honest",
-  "Pricing modelled after fees, fulfilment and returns, so a busy peak is also a profitable one"
+  "A range argument built against the live assortment — what you add, not how much you want the listing",
+  "Margins modelled with guarantees, returns, marketing contributions and price-match exposure included",
+  "Content and service standards set for the John Lewis customer, who reads the specification"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No route-to-market case",
-    "body": "Approaching John Lewis with a generic deck and no range-fit argument, then hearing nothing back."
+    "title": "Pitching a catalogue, not a range",
+    "body": "Two hundred SKUs sent to a buyer who needs twelve that fill a gap their current brands leave."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Compliance file incomplete",
-    "body": "Safety, labelling or product-data gaps stalling onboarding and listing approval."
+    "title": "Duplicating the shelf",
+    "body": "Another mid-priced kettle, candle or knit with no reason for a Partner to delist someone else."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles shoppers cannot find",
-    "body": "Brand jargon instead of the product, size and specification terms people actually search."
+    "title": "Margins that ignore the model",
+    "body": "Wholesale prices set before guarantees, returns, contributions and price matching entered the spreadsheet."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below the retail bar",
-    "body": "Thin image sets beside rich retail content, quietly losing every side-by-side comparison."
+    "title": "Amazon pricing undermining the pitch",
+    "body": "The same product cheaper elsewhere, in a store whose promise is never knowingly to be undersold."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during events because full-price listings never earned visibility or trust."
+    "title": "Thin product information",
+    "body": "Missing dimensions, materials, care, compatibility or safety detail on pages customers actually read."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Dispatch and delivery times that do not match what the listing promised shoppers."
+    "title": "Guarantee surprise",
+    "body": "Electricals brands discovering late what John Lewis customers expect when something fails in year two."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak moments missed",
-    "body": "Black Friday arriving with no stock, content or promotion plan in place."
+    "title": "Supply that cannot keep Christmas",
+    "body": "Availability promised on hope, in the quarter that decides whether a range survives review."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating the margin",
-    "body": "Considered-purchase returns, especially furniture, electricals and fashion sizing never priced in, turning a busy season into a loss."
+    "title": "Photography below the fascia",
+    "body": "Marketplace packshots beside considered, room-set and detail imagery."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Questions answered late by shoppers used to retail service, denting ratings that gate future sales."
+    "title": "Reviews left unattended",
+    "body": "Recurring complaints about sizing, assembly or reliability with no product or content response."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines out of stock at peak while slow variants tie up cash and warehouse space."
+    "title": "Returns reasons unread",
+    "body": "Home and fashion returns treated as cost, not as the specification and sizing evidence they are."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "Slow lines never marked down or re-presented, so the range ages in public."
+    "title": "No plan for lists and gifting",
+    "body": "Wedding, baby and Christmas gifting ignored by brands perfectly suited to them."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Nothing attached to the basket",
-    "body": "Guarantees, installation, accessories and care products never merchandised with the main product, leaving basket value behind."
+    "title": "Agencies promising the listing",
+    "body": "Fees paid for introductions and certainty nobody outside the Partnership can sell."
   }
 ];
 
@@ -162,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "John Lewis Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live on John Lewis.",
+    "title": "John Lewis Readiness and Range Strategy",
+    "body": "Assortment gap analysis, margin modelling and a buyer proposition with evidence.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, specifications, attributes and imagery completed to the standard the category leader sets."
+    "title": "Catalogue and Product Content",
+    "body": "Specifications, attributes, guarantees and copy to John Lewis standards."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "John Lewis SEO & Discovery",
-    "body": "Keyword research for how shoppers search home, electricals, fashion, beauty and nursery — product, brand and specification terms.",
+    "title": "Search and Browse Visibility",
+    "body": "Titles, filters and category placement so considered shoppers find the range.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Event participation and sponsored visibility where eligible, modelled against net margin first.",
+    "title": "Events and Promotions",
+    "body": "Seasonal events, gifting and retail media where eligible, margin first.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Black Friday, Christmas, the January sale, spring home refresh and back-to-school planned with stock, content and pricing ready ahead of demand."
+    "title": "Service and Returns Management",
+    "body": "Guarantee, delivery and returns performance watched as a buyer watches it."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and content that holds its own beside established brands.",
+    "title": "Photography and Creative",
+    "body": "Room sets, detail, scale and demonstration for considered purchases.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, guarantees, installation, accessories and care products and honest availability that complete baskets.",
+    "title": "Conversion Work",
+    "body": "Product-page evidence, reviews and comparison detail that earns the basket.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route into adjacent channels beyond John Lewis.",
+    "title": "Range Review and Expansion",
+    "body": "Trading evidence assembled for review, adjacent categories argued properly.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Assortment Research",
     "items": [
-      "Keyword research from real John Lewis shopper search behaviour",
-      "Competitor range, price and presentation analysis in your category",
-      "Category, safety and attribute requirements mapped before listing"
+      "Live John Lewis range mapped by price, brand and gap",
+      "Competitor department stores and specialists compared",
+      "The twelve SKUs that argue best, chosen deliberately"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Information",
     "items": [
-      "Titles with brand, product and the deciding specification up front",
-      "Full specifications, compatibility, sizing and what-is-included detail",
-      "Guarantee, care and safety information stated plainly",
-      "Copy written for shoppers comparing across retailers, not just within one"
+      "Dimensions, materials, care and compatibility complete",
+      "Guarantees, safety and compliance stated accurately",
+      "Attributes filled for every filter the category offers",
+      "Copy written for a customer who reads"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity, finish",
-      "Category placement matched to how John Lewis organises the range",
-      "Imagery and content standards benchmarked against category leaders",
-      "Seasonal architecture: core lines separated from promotional heroes"
+      "Good, better, best without cannibalising the buyer’s shelf",
+      "Online, selected-store and full-estate scenarios",
+      "Exclusives and bundles where they genuinely help",
+      "Channel pricing aligned before launch"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Trading Improvement",
     "items": [
-      "Sell-through tracked by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes every week",
-      "Slow-line markdown and re-presentation cycle",
-      "Continuous updates on a documented, prioritised cycle"
+      "Search, browse and conversion by SKU",
+      "Reviews and returns reasons turned into fixes",
+      "Availability protected on the lines that matter",
+      "Evidence kept ready for range review"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range case and brand presentation for John Lewis",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across comparable retailers"
+    "Range and catalogue maintenance to Partnership standards",
+    "Availability and delivery-promise monitoring",
+    "Price and competitor checks, price-match exposure included"
   ],
   [
-    "Customer-service coordination within retail response standards",
-    "Operational monitoring — dispatch, delivery performance and ratings",
-    "Returns handling with root-cause tracking by product"
+    "Guarantee, service and returns exception handling",
+    "Store and online consistency where ranged in both",
+    "Customer questions and reviews answered properly"
   ],
   [
-    "Promotion and event participation maintained to deadline",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly, prioritised by revenue impact"
+    "Event and promotion setup with margin sign-off",
+    "Reporting a buyer would recognise",
+    "Weekly fixes ordered by trading impact"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from shopper search behaviour, not brand vocabulary",
-    "Title optimization with product and specification terms first",
-    "Attribute completeness, because filters are a search surface too"
+    "Titles in the language John Lewis shoppers search",
+    "Every filter attribute completed, not most of them",
+    "Category and subcategory placement argued, not assumed"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality treated as a click-through factor in grids",
-    "Ratings and review volume managed as standing visibility inputs"
+    "Specifications that answer comparison questions",
+    "Reviews encouraged honestly and read weekly",
+    "Seasonal content for gifting, wedding and nursery"
   ],
   [
-    "Price position checked against comparable UK retail ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across marketplaces and direct retailers"
+    "Availability protected, because out of stock ranks nowhere",
+    "Competitor ranges watched on johnlewis.com",
+    "my John Lewis behaviour considered in merchandising"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested category by category",
-    "Bundle pricing that attaches guarantees, installation, accessories and care products"
+    "Retail media and sponsored placement where eligible",
+    "Event participation judged on margin, not revenue alone",
+    "Gifting and list occasions planned months ahead"
   ],
   [
-    "Campaign timing built around Black Friday, Christmas, the January sale, spring home refresh and back-to-school",
-    "Retail-grade creative and copy for every event window",
-    "Launch support separated from evergreen trading activity"
+    "Price-match implications checked before any promotion",
+    "Creative refreshed to fascia standard first",
+    "Hero lines separated from the long tail"
   ],
   [
-    "Discount depth modelled against the returns rate",
-    "Budget split across channels so events do not cannibalise each other",
-    "Promotion judged on net margin, not headline revenue"
+    "Incrementality questioned, not assumed",
+    "Spend balanced across John Lewis and your own channels",
+    "Quick stops when margin does not follow"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch time and delivery-performance tracking"
+    "Ratings and review themes monitored",
+    "Guarantee claims and reliability signals tracked",
+    "Delivery and Click & Collect performance watched"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across retail competitors"
+    "Returns reasons coded and acted on",
+    "Availability and lead-time drift flagged",
+    "Content and compliance accuracy checks"
   ],
   [
-    "Safety, labelling and product-data maintenance",
-    "Event and peak-calendar awareness, with deadlines owned",
-    "Operational reporting as an exception list, not a data dump"
+    "Price-match exposure across your channels",
+    "Seasonal readiness against the John Lewis calendar",
+    "A weekly exception list with owners"
   ]
 ];
 
@@ -337,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/uk-ind-home.webp",
     "alt": "Bright living room with a grey sofa, shelving and garden views",
-    "title": "Home & furniture presentation"
+    "title": "Electricals in use"
   },
   {
     "img": "/images/case-kitchenary.webp",
     "alt": "Red enamel pots on a gas hob in a bright kitchen",
-    "title": "Kitchen & dining edit"
+    "title": "Home, room-set properly"
   },
   {
     "img": "/images/uk-ind-fashion.webp",
     "alt": "Clothing rails of colourful dresses and shirts in a fashion studio",
-    "title": "Fashion range imagery"
+    "title": "Fashion with fit detail"
   },
   {
     "img": "/images/uk-ind-beauty.webp",
     "alt": "Blue and white pump bottles arranged on white shelves",
-    "title": "Beauty counter presentation"
+    "title": "Beauty and fragrance"
   },
   {
     "img": "/images/elc-specification.webp",
     "alt": "A laptop, mouse and phone laid out on a desk for comparison",
-    "title": "Electricals specification detail"
+    "title": "Nursery and safety"
   },
   {
     "img": "/images/fur-merchandising.webp",
     "alt": "A styled living room with a white sofa and armchairs",
-    "title": "Room-set merchandising"
+    "title": "Gifting and lists"
   },
   {
     "img": "/images/uk-journey-deliver.webp",
     "alt": "A courier handing a parcel to a customer beside a delivery van",
-    "title": "Delivery & collection promise"
+    "title": "Detail and materials"
   },
   {
     "img": "/images/lon-channel-store.webp",
     "alt": "A seller packing online orders among stacked boxes",
-    "title": "UK fulfilment operations"
+    "title": "Scale and dimensions"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Specification, scale and sizing graphics that prevent returns",
-    "What-is-included and compatibility visuals",
-    "Lifestyle context that shows the product in use"
+    "Room sets and context for considered purchases",
+    "Controls, materials and construction in close-up",
+    "Scale references customers can trust",
+    "Safety and care information shown, not buried"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Peak-season campaign and event creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "Consistent, calm imagery that suits the fascia",
+    "Demonstration clips for appliances and nursery",
+    "Packaging and gifting presentation where relevant",
+    "No lifestyle gloss hiding the specification"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Product page",
-  "Availability check",
-  "Repeat purchase"
+  "Research",
+  "Compare",
+  "Read reviews",
+  "Buy with confidence"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Price With Integrity",
     "items": [
-      "Price against comparable UK retail ranges",
-      "Range architecture — core lines beside promotional heroes",
-      "Promotion depth planned in advance, not panicked into"
+      "Channel pricing that survives price matching",
+      "Event mechanics planned with margin",
+      "Guarantee value explained, not assumed"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Evidence on the Page",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, sizing and compatibility clarity",
-      "Stock availability kept honest through peak"
+      "Specifications, dimensions and materials complete",
+      "Reviews and questions answered",
+      "Delivery, installation and returns clear"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Trust Borrowed Carefully",
     "items": [
-      "Ratings protected by responsive customer care",
-      "Delivery and collection promises actually kept",
-      "Returns process explained before purchase, not after"
+      "Service promises your operation can keep",
+      "Availability honest at Christmas",
+      "Quality claims you can document"
     ]
   },
   {
-    "title": "Retention",
+    "title": "The Second Purchase",
     "items": [
-      "Seasonal range drops shoppers return for",
-      "Guarantees, installation, accessories and care products replenishment and attachment",
-      "Quality and service that earn the second purchase"
+      "my John Lewis occasions and lists respected",
+      "Accessories and care products attached sensibly",
+      "A range that earns its review"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak event",
-  "Post-peak"
+  "Range agreed",
+  "Content ready",
+  "Stock committed",
+  "Event peak",
+  "Returns reviewed",
+  "Range review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "UK Retail Calendar",
+    "title": "The John Lewis Year",
     "items": [
-      "Black Friday, Christmas, the January sale, spring home refresh and back-to-school planned well ahead",
-      "Ranges built around seasonal demand, not last year's leftovers",
-      "Stock and fulfilment planned against peak demand"
+      "Christmas gifting, January home, wedding and baby season, back to school, electricals events",
+      "Stock and content committed to buyer timelines, not yours",
+      "Stores, online and Click & Collect considered together"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Promotional Mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Events and price matching modelled before sign-off",
+      "Bundles, exclusives and gift sets with a margin case",
+      "Competitor pricing checked across the market"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility in Season",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Retail media where eligible and worthwhile",
+      "Gifting and list merchandising prepared early",
+      "Availability defended on hero lines"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Event",
     "items": [
-      "Net margin after fees, fulfilment and returns",
-      "Sell-through quality, not just event revenue",
-      "Learnings fed into the next peak plan"
+      "Margin, returns and guarantee signals, not revenue alone",
+      "What the buyer will ask at review, answered",
+      "Lessons into next season's range"
     ]
   }
 ];
@@ -488,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for John Lewis. You keep the document either way."
+    "title": "Assess Fit Honestly",
+    "body": "Range against the live assortment, margins, service and supply. Sometimes the answer is not yet."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword and competitor-range research, plus a margin model with fees, fulfilment and returns inside it."
+    "title": "Build the Proposition",
+    "body": "The gap, the SKUs, the evidence and the commercial model a buyer can interrogate."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around Black Friday, Christmas, the January sale, spring home refresh and back-to-school, with named owners and target metrics."
+    "title": "Prepare the Operation",
+    "body": "Content, packaging, guarantees, delivery and returns to standard."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before spending on promotion."
+    "title": "Launch Carefully",
+    "body": "Catalogue, search and availability right from the first day of trading."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Events and visibility timed to peak demand, scaled into it rather than against it."
+    "title": "Trade and Learn",
+    "body": "Reviews, returns and conversion turned into weekly fixes."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling into more categories or adjacent channels."
+    "title": "Earn the Review",
+    "body": "Evidence assembled, adjacent range argued, Christmas planned early."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file for John Lewis."
+    "goal": "Approach a John Lewis buyer",
+    "fit": "Gap analysis and a proposition with margins and evidence."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, imagery, titles and variant structure."
+    "goal": "Launch an agreed range",
+    "fit": "Content, operations and search ready for day one."
   },
   {
-    "goal": "Improve on-site discovery",
-    "fit": "John Lewis SEO plus category placement and attribute completeness."
+    "goal": "Fix thin product pages",
+    "fit": "Specifications, attributes, guarantees and imagery."
   },
   {
-    "goal": "Grow full-price sales",
-    "fit": "Catalogue optimization and presentation first, promotions second — in that order."
+    "goal": "Protect margin in events",
+    "fit": "Promotion and price-match modelling before sign-off."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for Black Friday and the moments after it."
+    "goal": "Reduce returns",
+    "fit": "Sizing, dimensions and expectation-setting content."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Customer care, dispatch discipline and delivery promises kept."
+    "goal": "Win gifting and lists",
+    "fit": "Wedding, baby and Christmas merchandising."
   },
   {
-    "goal": "Clear slow lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Survive range review",
+    "fit": "Trading evidence and a credible next range."
   },
   {
-    "goal": "Expand beyond John Lewis",
-    "fit": "Multi-channel strategy across John Lewis, eBay and your own store on one catalogue plan."
+    "goal": "Choose another route first",
+    "fit": "M&S, Next, Currys or direct, sequenced honestly."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "UK Retail Focus",
-    "body": "John Lewis shoppers are UK shoppers who expect department-store service: considered purchases, guarantee and returns reassurance, and advice-led comparison; we build listings that win that comparison."
+    "title": "No Listing Promises",
+    "body": "Buyers decide. We improve the proposition and say so, which is why brands can trust the rest of the advice."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with John Lewis. We prepare you properly and say so before you spend anything."
+    "title": "Range Logic First",
+    "body": "Twelve SKUs that fill a gap beat a catalogue dump every time."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin to be rushed at upload."
+    "title": "Margin in Full",
+    "body": "Guarantees, returns, contributions and price matching in the model before terms are discussed."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Content Customers Read",
+    "body": "Specifications and dimensions treated as sales copy, because here they are."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Black Friday, Christmas, the January sale, spring home refresh and back-to-school planned ahead rather than reacted to."
+    "title": "Service Taken Seriously",
+    "body": "Delivery, guarantees and returns run at the standard the fascia promises."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive the decisions."
+    "title": "Evidence for Review",
+    "body": "Trading, reviews and availability kept review-ready all year."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, fulfilment and returns — less flattering, more useful."
+    "title": "Channel Pricing Discipline",
+    "body": "Your Amazon and direct prices considered part of the John Lewis deal."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "John Lewis alongside eBay and your own store, catalogue and pricing kept in harmony."
+    "title": "Alternatives if Needed",
+    "body": "If another retailer fits sooner, we will sequence it rather than force this one."
   }
 ];
 
@@ -612,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Wexford & Grey",
-    "sub": "John Lewis — furniture & home",
+    "name": "Illustrative: a home brand approaching a buyer",
+    "sub": "John Lewis — curated home range",
     "img": "/images/fur-acquisition.webp",
     "alt": "A furnished living room with artwork on the wall",
-    "gallery": "Wexford room-set rebuild",
-    "challenge": "Well-made furniture photographed like a warehouse catalogue, with dimensions buried and fabric detail missing, so shoppers admired it and bought elsewhere.",
-    "services": "Catalogue, imagery and seasonal planning.",
-    "strategy": "Rebuild listings around room sets, dimensions and fabric close-ups, then time new collections to spring and autumn home moments.",
-    "result": "Conversion and average order value rose together, with fewer size-related returns.",
+    "gallery": "Home range",
+    "challenge": "A strong direct brand with two hundred SKUs, no gap argument and margins untested against department-store terms.",
+    "services": "Readiness, range selection and commercial modelling.",
+    "strategy": "Map the live assortment, choose the lines that add something, model returns and contributions, prepare content to standard.",
+    "result": "The honest aim: a proposition a buyer can evaluate, whatever the answer. Illustrative, not a client claim.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Chosen",
+        "label": "SKUs, not a catalogue"
       },
       {
-        "value": "Larger",
-        "label": "Order value"
+        "value": "Modelled",
+        "label": "Margin in full"
       },
       {
-        "value": "Fewer",
-        "label": "Size returns"
+        "value": "Ready",
+        "label": "Content and service"
       }
     ]
   },
   {
-    "name": "Alderbrook Electricals",
-    "sub": "John Lewis — small appliances",
+    "name": "Illustrative: an electricals range online",
+    "sub": "John Lewis — appliances and guarantees",
     "img": "/images/uk-case-kitchenary.webp",
     "alt": "Red cookware on a hob in a bright kitchen with wooden shelves",
-    "gallery": "Alderbrook specification rebuild",
-    "challenge": "Strong reviews but thin specifications; shoppers could not tell capacity, noise or warranty apart from rival models.",
-    "services": "Listing content, search and promotions.",
-    "strategy": "Full specification tables, comparison-led titles and guarantee messaging stated up front, with peak stock planned a quarter ahead.",
-    "result": "Full-price sales steadied outside deal events and peak availability held.",
+    "gallery": "Electricals listings",
+    "challenge": "Good products, thin specifications, guarantee expectations discovered through reviews.",
+    "services": "Product information, service routines and search work.",
+    "strategy": "Complete specifications and compatibility, explain guarantees, watch claims and returns reasons weekly.",
+    "result": "Considered shoppers given the evidence they came for. Illustrative scenario only.",
     "metrics": [
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Complete",
+        "label": "Specifications"
       },
       {
-        "value": "Higher",
-        "label": "Peak availability"
+        "value": "Clear",
+        "label": "Guarantee story"
       },
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "Watched",
+        "label": "Claims and reviews"
       }
     ]
   },
   {
-    "name": "Marenne Beauty",
-    "sub": "John Lewis — skincare",
+    "name": "Illustrative: a gifting brand at Christmas",
+    "sub": "John Lewis — seasonal gifting",
     "img": "/images/bty-conversion.webp",
     "alt": "Three skincare products arranged on a white table",
-    "gallery": "Marenne routine-led content",
-    "challenge": "A premium skincare range presented as isolated bottles, with no routine guidance and claims copy that risked overpromising.",
-    "services": "Content, compliance review and campaigns.",
-    "strategy": "Routine-based bundles, ingredient and usage detail, and claims rewritten to what the evidence supports.",
-    "result": "Basket size grew through routines rather than discounting.",
+    "gallery": "Gifting range",
+    "challenge": "A giftable range that planned Christmas in October and stocked for an average week.",
+    "services": "Seasonal planning, content and availability.",
+    "strategy": "Lists and gifting merchandising prepared with buyer timelines, hero lines defended, margin checked before events.",
+    "result": "Christmas treated as the range review it really is. Illustrative, no invented figures.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Early",
+        "label": "Season committed"
       },
       {
-        "value": "Higher",
-        "label": "Repeat rate"
+        "value": "Defended",
+        "label": "Hero availability"
       },
       {
-        "value": "Steadier",
-        "label": "Ratings"
+        "value": "Checked",
+        "label": "Event margin"
       }
     ]
   }
@@ -730,8 +732,8 @@ export default function JohnLewisSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">John Lewis Seller Management</Pill>
-              <h1>John Lewis Seller Management for UK Retail Brands</h1>
-              <p className="lead">John Lewis is the employee-owned department store at the heart of the John Lewis Partnership, and routes for third-party brands — supplier ranges and its curated marketplace — are selective rather than open to anyone with a barcode. That selectivity is the opportunity: shoppers arrive trusting the range, and presentation, availability and service decide who earns the sale. We prepare brands for that bar and run the John Lewis catalogue like a retail concession — home, electricals, fashion, beauty and nursery, peak season included.</p>
+              <h1>John Lewis Readiness for Brands That Can Earn the Shelf</h1>
+              <p className="lead">John Lewis is not an open marketplace you join with a form and a feed. It is a Partnership — owned by the Partners who work in it — selling a curated range across electricals, home, fashion, beauty and nursery, in department stores and on johnlewis.com, with my John Lewis members, Click &amp; Collect through Waitrose, and service promises customers genuinely hold it to. Supplier and third-party routes exist where the buying teams want them. Nobody honest can promise you a listing; we can make your brand the kind of proposition a buyer can say yes to, and then run it properly if they do. Customers also arrive with lists — wedding, baby, Christmas — and with parents, partners and measurements in hand. Few British retailers are shopped quite so deliberately.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +783,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>John Lewis seller challenges we solve</h2>
-            <p className="lead">John Lewis rewards brands that fit its range architecture and can serve UK shoppers who expect department-store service: considered purchases, guarantee and returns reassurance, and advice-led comparison at retail speed. Most stalled sellers have an onboarding, content or fulfilment problem long before price is the issue.</p>
+            <h2>Why John Lewis says no, or says nothing</h2>
+            <p className="lead">Most approaches fail before price is discussed: the range duplicates what the buyer already has, the margins cannot carry the service model, or the brand cannot evidence quality and supply.</p>
           </div>
           <div className="jle-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +809,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our John Lewis services</h2>
-            <p className="lead">Eight services covering the whole John Lewis operation. Acceptance, range fit and service capability gate everything else, so that is where the work starts.</p>
+            <h2>What we do before and after a John Lewis listing</h2>
+            <p className="lead">Eight pieces of work spanning the pitch, the catalogue and the trading — because on John Lewis those are one continuous examination.</p>
           </div>
           <div className="jle-services-grid">
             {services.map((sv) => (
@@ -819,7 +821,7 @@ export default function JohnLewisSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="jle-closing">Selling elsewhere too? See <Link href="/ebay-store-management/">eBay</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="jle-closing">Weighing other routes as well? Compare <Link href="/ebay-store-management/">eBay</Link> or browse <Link href="/platforms/">all platforms we support</Link> before approaching a buyer.</p>
         </div>
       </section>
 
@@ -830,11 +832,11 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>John Lewis account &amp; store management</h2>
-            <p className="lead">The daily operational work behind John Lewis trading. Availability at peak and service speed are the two things that most often hold a seller back.</p>
+            <h2>Supplier operations at Partnership standard</h2>
+            <p className="lead">Availability, delivery promises, guarantees and returns handled at the standard the fascia implies, every week, not just at launch.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="jle-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to John Lewis.</p>
+          <p className="jle-closing">Our <Link href="/ecommerce-management/">eCommerce management</Link> discipline, held to Partnership standards for content, availability and service.</p>
         </div>
       </section>
 
@@ -845,8 +847,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>John Lewis listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded on John Lewis, because curated acceptance and specification-led comparison both judge the listing before the shopper does.</p>
+            <h2>Product pages worthy of the John Lewis customer</h2>
+            <p className="lead">The John Lewis customer reads. Specifications, guarantees, reviews and honest dimensions do more work here than lifestyle copy. Installation, recycling, care and compatibility belong on the page where relevant, because the cost of a considered purchase is never only the ticket price.</p>
           </div>
           <div className="jle-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +858,7 @@ export default function JohnLewisSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="jle-closing">On the last few brands we took on, most listings were missing the detail shoppers compare on. Adding it is usually free conversion and fewer returns.</p>
+          <p className="jle-closing">Dimensions, materials, guarantees and compatibility are the details John Lewis customers compare on. A page missing them asks for trust it has not earned.</p>
         </div>
       </section>
 
@@ -867,11 +869,11 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>John Lewis search &amp; organic visibility</h2>
-            <p className="lead">John Lewis discovery mixes site search, category browsing, events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Search and browse on johnlewis.com</h2>
+            <p className="lead">Search, category browse, filters and my John Lewis personalisation decide who is seen. Attribute completeness is quiet, decisive work.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="jle-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="jle-closing">johnlewis.com search and Google reward different things. Website methodology is on our <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +884,11 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>John Lewis advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around John Lewis centre on events, seasonal campaigns and sponsored visibility where eligible. Timing them to Black Friday, Christmas, the January sale, spring home refresh and back-to-school matters more than spend.</p>
+            <h2>Promotions, events and retail media where eligible</h2>
+            <p className="lead">Seasonal events, price-match mechanics and retail media where eligible — planned with margin in view, because Never Knowingly Undersold has consequences.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="jle-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="jle-closing">Events and retail media sit inside a wider paid plan, described on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -897,8 +899,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in John Lewis comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography and content for a considered purchase</h2>
+            <p className="lead">Considered purchases need scale, detail and context: the sofa in a room, the appliance's controls, the nursery product's safety story.</p>
           </div>
           <div className="jle-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +917,7 @@ export default function JohnLewisSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="jle-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="jle-closing">Room sets, detail and demonstration standards are on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -926,8 +928,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on John Lewis, specification clarity, price and availability do much of the selling.</p>
+            <h2>Conversion when trust is the product</h2>
+            <p className="lead">You do not own the checkout or the customer relationship. You own whether the product page deserves the trust around it. Reviews are read closely here, so a recurring complaint answered with a product or content fix is worth more than a campaign.</p>
           </div>
           <div className="jle-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +953,7 @@ export default function JohnLewisSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="jle-closing jle-closing-navy">A brand that only trades during events quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="jle-closing jle-closing-navy">A range that only sells on event pricing teaches customers to wait and gives the buyer a hard review meeting. Full-price evidence matters.</p>
         </div>
       </section>
 
@@ -962,8 +964,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. On John Lewis, ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Service, guarantees and returns</h2>
+            <p className="lead">Ratings, guarantee claims, delivery performance and returns reasons, watched as the buyer will watch them at range review.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +978,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The John Lewis year concentrates around Black Friday, Christmas, the January sale, spring home refresh and back-to-school. Planning range and stock around those moments decides a large share of the year.</p>
+            <h2>Christmas, wedding season and the John Lewis year</h2>
+            <p className="lead">Christmas and gifting, January home, wedding and baby lists, back to school: the John Lewis year has a shape, and stock must match it. Electricals launches, home refresh and nursery seasons each have their own buyer timelines, and missing one usually means waiting for the next.</p>
           </div>
           <div className="jle-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +999,7 @@ export default function JohnLewisSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="jle-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating them as normal weeks is the common mistake.</p>
+          <p className="jle-closing">Christmas is won when stock and content are committed to buyer timelines, not when the decorations go up.</p>
         </div>
       </section>
 
@@ -1008,8 +1010,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our John Lewis growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else on John Lewis can start until the brand is approved and products are shoppable.</p>
+            <h2>How we work a John Lewis account</h2>
+            <p className="lead">Readiness first, range argument second, trading third. We will tell you if the honest answer is not yet.</p>
           </div>
           <div className="jle-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1022,7 @@ export default function JohnLewisSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="jle-closing">Promoting a thin catalogue harder is the most common wasted effort on John Lewis. The foundations come first.</p>
+          <p className="jle-closing">Promotion cannot rescue a thin specification. Complete the product page, then argue for visibility.</p>
         </div>
       </section>
 
@@ -1031,8 +1033,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>John Lewis services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>John Lewis help by the decision in front of you</h2>
+            <p className="lead">Approaching a buyer, launching a range or defending one at review are different jobs. Start with yours.</p>
           </div>
           <div className="jle-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1056,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for John Lewis</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why brands use us for John Lewis</h2>
+            <p className="lead">No invented relationships, no guaranteed listings — range logic, evidence and operations a Partnership buyer can respect.</p>
           </div>
           <div className="jle-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1077,8 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>John Lewis results &amp; case studies</h2>
-            <p className="lead">Three UK brands with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>John Lewis scenarios, illustrative only</h2>
+            <p className="lead">Illustrative scenarios, labelled as such. John Lewis outcomes depend on buyers and customers, and we will not fabricate either.</p>
           </div>
           <div className="jle-case-grid">
             {cases.map((c) => (
@@ -1130,7 +1132,7 @@ export default function JohnLewisSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>John Lewis FAQs</h2>
+            <h2>Selling through John Lewis: questions</h2>
             <p className="lead">Eight questions that come up in most John Lewis conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -1140,8 +1142,8 @@ export default function JohnLewisSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section jle-page final-cta-blue jle-cta">
         <div className="container">
-          <h2>Find out what your brand could do on John Lewis</h2>
-          <p className="lead">Book a John Lewis audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Ask for a John Lewis readiness review</h2>
+          <p className="lead">Send us the range, margins and evidence. We will assess fit against the current John Lewis assortment, service capability and content, and tell you plainly whether to approach, prepare or walk away. If the range is not ready, you will leave with the specific gaps — margin, evidence, service or content — rather than a vague encouragement.</p>
           <div className="btn-row jle-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a John Lewis audit

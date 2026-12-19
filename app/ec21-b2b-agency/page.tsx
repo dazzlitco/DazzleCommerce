@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "EC21 B2B Agency | Global B2B Marketplace Lead Generation",
-  description: "EC21 agency services for exporters and manufacturers: EC21 storefront and product listings, buying-lead generation, inquiry management and global B2B trade marketing from Korea's marketplace.",
+  description: "EC21 B2B agency: sell on EC21 from Korea's trade marketplace — supplier profile, product listings, buying leads and inquiry qualification.",
   alternates: { canonical: "https://dazzlecommerce.com/ec21-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ec21-b2b-agency/",
     siteName: "Dazzle Commerce",
     title: "EC21 B2B Agency | Global B2B Marketplace Lead Generation",
-    description: "EC21 agency services for exporters and manufacturers: EC21 storefront and product listings, buying-lead generation, inquiry management and global B2B trade marketing from Korea's marketplace.",
+    description: "EC21 B2B agency: sell on EC21 from Korea's trade marketplace — supplier profile, product listings, buying leads and inquiry qualification.",
   },
   twitter: {
     card: "summary_large_image",
     title: "EC21 B2B Agency | Global B2B Marketplace Lead Generation",
-    description: "EC21 agency services for exporters and manufacturers: EC21 storefront and product listings, buying-lead generation, inquiry management and global B2B trade marketing from Korea's marketplace.",
+    description: "EC21 B2B agency: sell on EC21 from Korea's trade marketplace — supplier profile, product listings, buying leads and inquiry qualification.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -28,90 +30,311 @@ export const metadata: Metadata = {
 };
 
 const faqs: Faq[] = [
-  { "q": "What is EC21 and who buys there?", "a": "EC21 is a Korea-founded global B2B marketplace where importers, distributors and sourcing agents search for products and suppliers and post buying leads. It suits manufacturers and exporters who can quote, sample and ship internationally." },
-  { "q": "How do EC21 memberships and fees work?", "a": "Free listings exist, with paid membership tiers and promotional products that increase visibility and inquiry access — pricing varies by tier and term. We model cost per qualified inquiry on the actual package before recommending an upgrade." },
-  { "q": "Will EC21 guarantee orders?", "a": "No marketplace can. EC21 delivers exposure and inquiries; orders depend on your pricing, MOQ, certifications, samples and response speed. We improve every one of those conversion factors and report inquiries honestly, qualified or not." },
-  { "q": "Why are we listed but getting no inquiries?", "a": "Usually thin listings: missing specifications, no MOQ or trade terms, weak photos, or keywords buyers do not search. B2B buyers shortlist in minutes, and incomplete listings are skipped." },
-  { "q": "How fast must inquiries be answered?", "a": "Same business day, ideally within hours. Buyers typically contact several suppliers at once, and the first credible quote often wins the conversation. We run the inbox to that standard." },
-  { "q": "What company verification do we need?", "a": "Expect business registration and company detail verification, with certifications and export credentials strengthening your profile. We prepare the documentation file before applying." },
-  { "q": "Who owns the EC21 account and leads?", "a": "You do, always. The account, listings, inquiry history and buyer contacts sit with your business. We operate with the access you grant, and documentation stays with you." },
-  { "q": "Can EC21 run alongside Alibaba and Made-in-China?", "a": "Yes. One product catalogue and inquiry system can serve several B2B marketplaces, with listings tailored to each buyer audience so channels reinforce rather than duplicate each other." }
+  {
+    "q": "How to sell on EC21 as an exporter?",
+    "a": "Create and verify a supplier profile, build a complete product catalogue with specifications, MOQ and trade terms, then work buying leads and inquiries systematically. EC21 is a B2B directory and lead platform, not a checkout, so response discipline closes the sale."
+  },
+  {
+    "q": "What are EC21 seller fees and membership costs?",
+    "a": "Free presence and paid membership or promotional options have existed in various tiers and terms, and pricing changes. We never quote a stale rate card; we model the current package against qualified inquiries before recommending it."
+  },
+  {
+    "q": "Who is eligible to sell on EC21?",
+    "a": "Manufacturers, exporters and trading companies that can document their business, quote internationally, sample and ship. Certificates and export history strengthen verification and buyer trust."
+  },
+  {
+    "q": "What is EC21 and who buys there?",
+    "a": "A Korea-founded global B2B marketplace where importers, distributors and sourcing agents search suppliers and post buying leads across electronics, machinery, beauty, chemicals, textiles and more."
+  },
+  {
+    "q": "Will EC21 guarantee orders?",
+    "a": "No directory can. It delivers exposure and inquiries; orders depend on price, MOQ, standards, samples and how fast and precisely you reply. We report lead quality honestly."
+  },
+  {
+    "q": "Why are our EC21 listings getting no inquiries?",
+    "a": "Usually internal product codes, missing MOQ or standards, weak images, or categories where EC21 buyers are thin. We diagnose which before selling you visibility."
+  },
+  {
+    "q": "How fast should EC21 inquiries be answered?",
+    "a": "The same business day. Buyers contact several suppliers at once, and the first credible, complete quotation tends to lead the shortlist."
+  },
+  {
+    "q": "Can EC21 run alongside Alibaba and trade fairs?",
+    "a": "Yes, and usually should. One catalogue and inquiry pipeline can serve all three, with budget moved toward whichever produces qualified buyers in your category."
+  },
+  {
+    "q": "Does EC21 work for Korean products only?",
+    "a": "No. Its roots and buyer awareness are Korean, and K-beauty, electronics and machinery are natural fits, but suppliers and importers from many countries use the directory. Category and market fit, not nationality, should decide the budget."
+  }
 ];
 
 const heroStats = [
-  { "icon": "fa-solid fa-globe", "value": "Global", "label": "Buyer reach" },
-  { "icon": "fa-solid fa-envelope-open-text", "value": "Qualified", "label": "Buying leads" },
-  { "icon": "fa-solid fa-chart-line", "value": "Faster", "label": "Inquiry response" },
-  { "icon": "fa-solid fa-handshake", "value": "Trusted", "label": "Supplier profile" }
+  {
+    "icon": "fa-solid fa-globe",
+    "value": "Korea-rooted",
+    "label": "Global trade directory"
+  },
+  {
+    "icon": "fa-solid fa-envelope-open-text",
+    "value": "Buying leads",
+    "label": "Importer RFQs"
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "value": "Same-day",
+    "label": "Inquiry response"
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "value": "Verified",
+    "label": "Supplier evidence"
+  }
 ];
 
 const heroChecks = [
-  "Honest model first: EC21 generates inquiries, not orders — we build the listings and response system that turn leads into quotes",
-  "Product listings written for how global buyers search: specifications, MOQ, certifications and trade terms up front",
-  "Membership and promotion spend modelled against qualified inquiries, not vanity traffic"
+  "Honest model: EC21 produces inquiries and buying leads, not orders — we build the system that turns them into quotations",
+  "Listings with specifications, standards, MOQ, lead time and packaging importers can forward internally",
+  "Membership spend judged on qualified conversations by market, with unqualified leads reported plainly"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { "icon": "fa-solid fa-door-closed", "title": "Profile never completed", "body": "A bare company page with no verification, certifications or export history." },
-  { "icon": "fa-solid fa-file-circle-exclamation", "title": "Specifications missing", "body": "Listings without dimensions, materials, standards or packaging detail." },
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Keywords buyers don't search", "body": "Internal product codes instead of the terms importers type." },
-  { "icon": "fa-solid fa-camera", "title": "Photos below trade bar", "body": "Dark factory snapshots beside competitors' clean product imagery." },
-  { "icon": "fa-solid fa-envelope", "title": "Inquiries answered late", "body": "Buying leads replied to days later, after competitors have quoted." },
-  { "icon": "fa-solid fa-tags", "title": "No MOQ or trade terms", "body": "Buyers unable to judge fit, so they never inquire at all." },
-  { "icon": "fa-solid fa-certificate", "title": "Certifications unproven", "body": "CE, ISO or test claims with no documents uploaded to back them." },
-  { "icon": "fa-solid fa-globe", "title": "Wrong markets targeted", "body": "Listings aimed everywhere, converting nowhere in particular." },
-  { "icon": "fa-solid fa-comments", "title": "Weak quote follow-up", "body": "One price sent, then silence while the buyer decides elsewhere." },
-  { "icon": "fa-solid fa-box-open", "title": "Catalogue out of date", "body": "Discontinued lines listed, new products never added." },
-  { "icon": "fa-solid fa-chart-pie", "title": "No lead-quality view", "body": "Inquiries counted, never qualified, so spend cannot be judged." },
-  { "icon": "fa-solid fa-layer-group", "title": "Marketplaces in silos", "body": "EC21, Alibaba and trade shows run separately with no shared pipeline." }
+  {
+    "icon": "fa-solid fa-door-closed",
+    "title": "Profile abandoned after signup",
+    "body": "A company page from years ago, models discontinued, certificates expired."
+  },
+  {
+    "icon": "fa-solid fa-file-circle-exclamation",
+    "title": "Internal codes as product names",
+    "body": "Titles no importer in any country would ever search."
+  },
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "MOQ and lead time hidden",
+    "body": "Buyers unable to judge fit, so serious ones never inquire."
+  },
+  {
+    "icon": "fa-solid fa-camera",
+    "title": "Certificates claimed, never shown",
+    "body": "ISO, CE or test claims with no documents behind them."
+  },
+  {
+    "icon": "fa-solid fa-envelope",
+    "title": "Inquiries answered next week",
+    "body": "Buying leads replied to after three rivals have quoted."
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Every market targeted at once",
+    "body": "Standards, voltage and labelling for nowhere in particular."
+  },
+  {
+    "icon": "fa-solid fa-certificate",
+    "title": "Free listings, paid expectations",
+    "body": "No visibility plan, then surprise at silence."
+  },
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Membership bought before catalogue",
+    "body": "Promotion amplifying thin listings to more people."
+  },
+  {
+    "icon": "fa-solid fa-comments",
+    "title": "Samples handled casually",
+    "body": "No tracking, no follow-up, no conversion from interest."
+  },
+  {
+    "icon": "fa-solid fa-box-open",
+    "title": "Quotations nobody can compare",
+    "body": "Prices without Incoterms, packaging or validity."
+  },
+  {
+    "icon": "fa-solid fa-chart-pie",
+    "title": "Lead quality never measured",
+    "body": "Inquiries counted proudly, qualification unknown."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Trade fairs disconnected",
+    "body": "EC21, exhibitions and email running as separate pipelines."
+  }
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { "num": "01", "icon": "fa-solid fa-gears", "title": "EC21 Account Management", "body": "Profile, membership and the weekly inquiry and listing rhythm.", "href": "/ecommerce-management/" },
-  { "num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Product Listing & Catalog Management", "body": "Specifications, MOQ, certifications and imagery completed to trade standard." },
-  { "num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "EC21 SEO & Buyer Discovery", "body": "Keyword research for how global buyers search products and suppliers.", "href": "/ecommerce-seo/" },
-  { "num": "04", "icon": "fa-solid fa-envelope-open-text", "title": "Buying-Lead Generation", "body": "Lead targeting, inquiry qualification and quote follow-up systems." },
-  { "num": "05", "icon": "fa-solid fa-rectangle-ad", "title": "EC21 Promotion & Visibility", "body": "Membership tiers and promotional placements modelled against qualified leads.", "href": "/ecommerce-ppc/" },
-  { "num": "06", "icon": "fa-solid fa-camera", "title": "Photography & Creative", "body": "Product, factory and certification imagery that builds buyer trust.", "href": "/ecommerce-creative-content/" },
-  { "num": "07", "icon": "fa-solid fa-arrow-up-right-dots", "title": "Inquiry Conversion Optimization", "body": "Response templates, quote structure and sample follow-up.", "href": "/conversion-rate-optimization/" },
-  { "num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & Export Expansion", "body": "Lead quality by market and category, plus routes across B2B channels.", "href": "/ecommerce-marketing/" }
+  {
+    "num": "01",
+    "icon": "fa-solid fa-gears",
+    "title": "EC21 Profile & Verification",
+    "body": "Company evidence, certificates and export history presented credibly.",
+    "href": "/ecommerce-management/"
+  },
+  {
+    "num": "02",
+    "icon": "fa-solid fa-boxes-stacked",
+    "title": "Trade Catalogue Management",
+    "body": "Specifications, standards, MOQ and packaging per product."
+  },
+  {
+    "num": "03",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "title": "EC21 Search & Category Visibility",
+    "body": "Importer terms and categories matched to real demand.",
+    "href": "/ecommerce-seo/"
+  },
+  {
+    "num": "04",
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Buying-Lead Qualification",
+    "body": "RFQs triaged by market, volume and seriousness."
+  },
+  {
+    "num": "05",
+    "icon": "fa-solid fa-rectangle-ad",
+    "title": "Membership & Featured Strategy",
+    "body": "Paid visibility only where qualified leads justify it.",
+    "href": "/ecommerce-ppc/"
+  },
+  {
+    "num": "06",
+    "icon": "fa-solid fa-camera",
+    "title": "Factory Photography & PDFs",
+    "body": "Lines, QC, certificates and downloadable catalogues.",
+    "href": "/ecommerce-creative-content/"
+  },
+  {
+    "num": "07",
+    "icon": "fa-solid fa-arrow-up-right-dots",
+    "title": "Inquiry-to-Sample System",
+    "body": "Same-day replies, clean quotations, tracked samples.",
+    "href": "/conversion-rate-optimization/"
+  },
+  {
+    "num": "08",
+    "icon": "fa-solid fa-chart-column",
+    "title": "Export Analytics & Channel Advice",
+    "body": "Lead quality by market, plus where EC21 fits next.",
+    "href": "/ecommerce-marketing/"
+  }
 ];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
 const catalogCards: OpsCard[] = [
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Keyword research from global buyer search behaviour", "Competitor supplier and price-position analysis", "Certification and documentation requirements by market"] },
-  { "icon": "fa-solid fa-align-left", "title": "Listing Content", "items": ["Titles with product, material and application clear", "Full specifications, MOQ, lead time and trade terms", "Certifications and test reports uploaded and referenced", "Copy written for importers comparing suppliers"] },
-  { "icon": "fa-solid fa-sitemap", "title": "Catalogue Structure", "items": ["Product groups matched to how buyers browse categories", "Variants by size, grade and specification", "Company profile with factory, capacity and export history", "Seasonal and new-line architecture kept current"] },
-  { "icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Inquiry tracking by listing, keyword and market", "Unqualified-lead analysis feeding listing fixes", "Slow listings re-written or retired on a cycle", "Continuous updates on a documented cadence"] }
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Buyer Research",
+    "items": [
+      "Importer search terms by category and region",
+      "Rival suppliers, MOQs and price positions",
+      "Standards and documents each target market requires"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-align-left",
+    "title": "Listings Importers Forward",
+    "items": [
+      "Product, material and application in the title",
+      "Full specifications, MOQ, lead time and packaging",
+      "Certificates and test reports attached",
+      "Incoterms and payment terms stated plainly"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-sitemap",
+    "title": "Catalogue Structure",
+    "items": [
+      "Categories as sourcing managers browse them",
+      "Variants by grade, size and standard",
+      "Factory capacity and export history in the profile",
+      "New lines separated from the proven core"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "title": "Directory Maintenance",
+    "items": [
+      "Inquiries tracked by listing and market",
+      "Unqualified leads traced to vague data",
+      "Stale models retired, successors linked",
+      "Refreshes timed to fairs and sourcing seasons"
+    ]
+  }
 ];
 
 const operationsLists: string[][] = [
-  ["Account management — profile, verification and membership", "Catalogue maintenance and new-line additions included", "Competitor and market monitoring across B2B platforms"],
-  ["Inquiry inbox coverage within one business day", "Quote, sample and follow-up coordination", "Buyer communication in professional trade English"],
-  ["Promotion and featured-listing maintenance", "Reporting on inquiries, qualification rate and quote pipeline", "Weekly optimization queued by lead impact"]
+  [
+    "Profile, verification and certificates kept current",
+    "Catalogue maintenance and new-model additions",
+    "Buying leads reviewed and triaged daily"
+  ],
+  [
+    "Inquiry inbox answered the same business day",
+    "Quotations, samples and follow-up coordinated",
+    "Trade English that sourcing managers trust"
+  ],
+  [
+    "Membership and featured lines reviewed by lead quality",
+    "Reporting on qualified inquiries and quote pipeline",
+    "Weekly fixes ranked by orders at stake"
+  ]
 ];
 
 const organicLists: string[][] = [
-  ["Keyword research from buyer search behaviour", "Title optimization with product and application terms up front", "Attribute and specification completeness feeding search filters"],
-  ["Category placement done properly", "Imagery quality as a click-through factor in results", "Verified profile and certifications as trust inputs"],
-  ["MOQ and price position against comparable suppliers", "Listings refreshed ahead of trade seasons", "Competitor tracking across B2B marketplaces"]
+  [
+    "Importer terms, not factory shorthand",
+    "Category placement inside EC21 trade taxonomy",
+    "Attributes and standards complete for filtering"
+  ],
+  [
+    "Clean first images in directory results",
+    "Verified profile and documents as trust signals",
+    "MOQ and lead time visible before inquiry"
+  ],
+  [
+    "Fair and sourcing-season terms refreshed",
+    "K-beauty, electronics and machinery demand watched by category",
+    "Dead models tidied so buyers land on live lines"
+  ]
 ];
 
 const paidLists: string[][] = [
-  ["Membership tier selection modelled on cost per qualified inquiry", "Featured and promotional listings tested by category", "Buying-lead targeting by market and product fit"],
-  ["Campaign timing around trade fairs and sourcing seasons", "Trade-grade creative and copy for every placement", "Launch support separated from evergreen listings"],
-  ["Spend split across EC21, Alibaba and Made-in-China", "Promotion measured on qualified inquiries, not clicks", "Budget reallocated by lead quality each quarter"]
+  [
+    "Membership tiers modelled on cost per qualified inquiry",
+    "Featured products tested in proven categories only",
+    "Buying-lead access matched to target markets"
+  ],
+  [
+    "Campaigns timed to trade fairs and sourcing cycles",
+    "New-line launches separated from evergreen listings",
+    "Multilingual demand considered where EC21 supports it"
+  ],
+  [
+    "Budget weighed against Alibaba, Made-in-China and fairs",
+    "Unqualified lead cost included in the maths",
+    "Quarterly reallocation by market quality"
+  ]
 ];
 
 const healthLists: string[][] = [
-  ["Profile verification and certification status monitoring", "Listing status — rejected or incomplete products", "Inquiry response-time tracking"],
-  ["Quote and sample follow-up monitoring", "Lead qualification rate by market and category", "Competitor pricing and MOQ monitoring"],
-  ["Documentation and compliance maintenance", "Trade-fair and sourcing-season calendar awareness", "Operational reporting with an exception list, not a data dump"]
+  [
+    "Verification and certificate expiry watched",
+    "Listing rejections and incompleteness cleared",
+    "Response time tracked inquiry by inquiry"
+  ],
+  [
+    "Sample and quotation follow-up ageing",
+    "Qualification rate by country and category",
+    "Rival MOQ and price movement logged"
+  ],
+  [
+    "Export documents and standards kept current",
+    "Fair and sourcing calendar awareness",
+    "Exceptions with owners, not inquiry counts"
+  ]
 ];
 
 type CreativeTile = { img: string; alt: string; title: string };
@@ -128,61 +351,223 @@ const creativeTiles: CreativeTile[] = [
 ];
 
 const creativeLists: string[][] = [
-  ["Clean product photography on plain backgrounds", "Specification and dimension graphics buyers can forward internally", "Factory, line and QC imagery that proves capacity", "Certification documents presented clearly"],
-  ["Company profile visuals matched to export markets", "Trade-fair and campaign creative", "Short factory and product videos for listings", "Catalogue PDFs buyers can download and share"]
+  [
+    "Products on clean backgrounds, true to specification",
+    "Dimension and tolerance graphics engineers can use",
+    "Production lines, QC benches and testing",
+    "Certificates presented legibly, not as thumbnails"
+  ],
+  [
+    "Export packaging and container loading",
+    "Factory video for machinery and lines",
+    "Catalogue PDFs buyers can circulate",
+    "Team and facility imagery that proves a real company"
+  ]
 ];
 
-const journeyLabels = ["Buyer search", "Product listing", "Inquiry", "Quote & sample"];
+const journeyLabels = [
+  "Buyer searches",
+  "Shortlists suppliers",
+  "Sends inquiry",
+  "Sample and quote"
+];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
-  { "title": "Positioning", "items": ["MOQ and price against comparable suppliers", "Target markets chosen, not everywhere at once", "Membership tier matched to category competition"] },
-  { "title": "Presentation", "items": ["Imagery that survives supplier comparison", "Specification and certification clarity", "Lead times and trade terms stated up front"] },
-  { "title": "Trust", "items": ["Verified company profile and documents", "Same-day inquiry responses", "Samples and references handled professionally"] },
-  { "title": "Retention", "items": ["Follow-up rhythm until the buyer decides", "Reorder and range-extension offers", "Reliability that earns the second order"] }
+  {
+    "title": "Being Shortlisted",
+    "items": [
+      "Specifications and standards complete",
+      "MOQ that fits the buyer",
+      "Verified, current profile"
+    ]
+  },
+  {
+    "title": "Being Believed",
+    "items": [
+      "Certificates and factory evidence",
+      "Export history and capacity",
+      "Reviews and references where available"
+    ]
+  },
+  {
+    "title": "Being Easy",
+    "items": [
+      "Same-day, precise replies",
+      "Quotations with Incoterms and validity",
+      "Samples tracked to the door"
+    ]
+  },
+  {
+    "title": "Being Reordered",
+    "items": [
+      "Lead times kept, quality stable",
+      "Range extensions offered sensibly",
+      "Fair meetings that deepen the account"
+    ]
+  }
 ];
 
-const campaignTimeline = ["Plan", "Profile & verification", "Catalogue ready", "Lead launch", "Trade season", "Post-season"];
+const campaignTimeline = [
+  "Verification",
+  "Catalogue",
+  "Lead system",
+  "Launch",
+  "Fair season",
+  "Quality review"
+];
 
 const campaignCards: OpsCard[] = [
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar", "items": ["Sourcing seasons and trade fairs planned ahead", "Ranges refreshed before buyer peaks", "Capacity and sample planning against inquiry spikes"] },
-  { "icon": "fa-solid fa-tags", "title": "Promotion Mechanics", "items": ["Featured listings with modelled cost per lead", "Membership upgrades tied to proven categories", "Competitor monitoring during sourcing peaks"] },
-  { "icon": "fa-solid fa-bullhorn", "title": "Campaign Traffic", "items": ["Visibility scaled for trade-fair windows", "Listing refresh ahead of buyer seasons", "New-line support inside peak traffic"] },
-  { "icon": "fa-solid fa-chart-line", "title": "Post-Season", "items": ["Cost per qualified inquiry by category", "Quote-to-order rate from campaign leads", "Learnings fed into the next season plan"] }
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Trade Seasons",
+    "items": [
+      "Korean and global fairs in your category",
+      "Beauty and consumer sourcing cycles",
+      "Industrial budget and project timing"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Visibility Mechanics",
+    "items": [
+      "Featured lines in proven categories",
+      "Membership upgrades tied to lead evidence",
+      "Rival monitoring during buyer peaks"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-bullhorn",
+    "title": "Peak Handling",
+    "items": [
+      "Inquiry staffing for fair weeks",
+      "Samples and quotations ready to move",
+      "Capacity checked before promises are made"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "After the Season",
+    "items": [
+      "Cost per qualified inquiry by market",
+      "Quote and sample conversion reviewed",
+      "Catalogue lessons for the next cycle"
+    ]
+  }
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { "num": "01", "title": "Audit", "body": "Profile completeness, catalogue quality, keywords, certifications and inquiry handling. You keep the document either way." },
-  { "num": "02", "title": "Research", "body": "Buyer keyword and competitor research, plus a lead-economics model with membership costs in it." },
-  { "num": "03", "title": "Build the Strategy", "body": "A twelve-month plan around sourcing seasons, with named owners and target metrics." },
-  { "num": "04", "title": "Optimize & Implement", "body": "Fix profile, listings and response system before buying promotion." },
-  { "num": "05", "title": "Promote & Grow", "body": "Membership and featured visibility timed to buyer demand." },
-  { "num": "06", "title": "Monitor & Scale", "body": "Inquiries, qualification and quotes weekly, then scaling — more categories, or adjacent B2B channels." }
+  {
+    "num": "01",
+    "title": "Category Verdict",
+    "body": "Whether EC21 buyers match your products and markets."
+  },
+  {
+    "num": "02",
+    "title": "Verification File",
+    "body": "Company, certificates and export evidence assembled."
+  },
+  {
+    "num": "03",
+    "title": "Catalogue Build",
+    "body": "Specifications, MOQs and trade terms line by line."
+  },
+  {
+    "num": "04",
+    "title": "Lead System",
+    "body": "Triage, reply templates, quotation and sample tracking."
+  },
+  {
+    "num": "05",
+    "title": "Seasonal Visibility",
+    "body": "Membership and featured lines where proven."
+  },
+  {
+    "num": "06",
+    "title": "Widen Carefully",
+    "body": "Markets added where standards and capacity allow."
+  }
 ];
 
 const fitRows = [
-  { "goal": "Start generating export leads", "fit": "Profile, verification and catalogue built to trade standard." },
-  { "goal": "Fix listings that get no inquiries", "fit": "Specifications, keywords, MOQ and imagery completed." },
-  { "goal": "Improve buyer discovery", "fit": "EC21 SEO plus category placement and profile trust signals." },
-  { "goal": "Qualify leads faster", "fit": "Inquiry triage, response templates and quote follow-up." },
-  { "goal": "Win sourcing seasons", "fit": "Listings and promotion ready before trade peaks." },
-  { "goal": "Prove credibility", "fit": "Certifications, factory imagery and verified documentation." },
-  { "goal": "Judge membership ROI", "fit": "Cost per qualified inquiry by category and market." },
-  { "goal": "Expand across B2B channels", "fit": "EC21 alongside Alibaba and Made-in-China on one catalogue plan." }
+  {
+    "goal": "Start export lead generation",
+    "fit": "Verified profile and trade catalogue."
+  },
+  {
+    "goal": "Fix silent listings",
+    "fit": "Importer terms, specifications and MOQ clarity."
+  },
+  {
+    "goal": "Qualify buying leads faster",
+    "fit": "Triage, templates and same-day replies."
+  },
+  {
+    "goal": "Decide on membership",
+    "fit": "Cost per qualified inquiry, honestly modelled."
+  },
+  {
+    "goal": "Prepare a trade-fair season",
+    "fit": "Refreshed catalogue and inquiry staffing."
+  },
+  {
+    "goal": "Prove the factory",
+    "fit": "Certificates, QC imagery and video."
+  },
+  {
+    "goal": "Convert samples to orders",
+    "fit": "Tracked follow-up and clean quotations."
+  },
+  {
+    "goal": "Balance B2B channels",
+    "fit": "EC21 beside Alibaba and fairs, one pipeline."
+  }
 ];
 
 const whyUs = [
-  { "icon": "fa-solid fa-globe", "title": "Global B2B Focus", "body": "EC21 buyers shortlist on specification, MOQ and credibility; we build listings that win that comparison." },
-  { "icon": "fa-solid fa-handshake", "title": "Honest About Leads", "body": "EC21 delivers inquiries, not orders; we say so and optimize everything after the inquiry." },
-  { "icon": "fa-solid fa-list-check", "title": "Specification Discipline", "body": "Product data treated as conversion work, not admin." },
-  { "icon": "fa-solid fa-envelope-open-text", "title": "Fast Inquiry Handling", "body": "Same-business-day responses, because the first credible quote usually wins." },
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar Discipline", "body": "Sourcing seasons planned well ahead rather than reactively." },
-  { "icon": "fa-solid fa-chart-line", "title": "Lead-Quality Data", "body": "Qualification rate and quote pipeline drive decisions, not raw inquiry counts." },
-  { "icon": "fa-solid fa-file-invoice", "title": "Transparent Reporting", "body": "Cost per qualified inquiry — less flattering, more useful." },
-  { "icon": "fa-solid fa-layer-group", "title": "Multi-Channel Capability", "body": "EC21 alongside Alibaba and Made-in-China, with one catalogue and pipeline." }
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Directory Realism",
+    "body": "Leads, not orders, promised and measured."
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "Korea-Rooted Context",
+    "body": "EC21’s buyer base understood category by category."
+  },
+  {
+    "icon": "fa-solid fa-list-check",
+    "title": "Specification Discipline",
+    "body": "Data importers can shortlist and forward."
+  },
+  {
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Same-Day Replies",
+    "body": "The first credible quotation usually leads."
+  },
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Qualification Honesty",
+    "body": "Unqualified inquiries reported, not hidden."
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "Membership Scepticism",
+    "body": "Paid visibility earned by evidence."
+  },
+  {
+    "icon": "fa-solid fa-file-invoice",
+    "title": "Factory Evidence",
+    "body": "QC, certificates and packaging photographed properly."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Channel Advice Without Bias",
+    "body": "Fairs or Alibaba recommended when they fit better."
+  }
 ];
 
 type CaseStudy = {
@@ -200,9 +585,81 @@ type CaseStudy = {
 };
 
 const cases: CaseStudy[] = [
-  { "name": "Kaisen Industrial", "sub": "EC21 — industrial components", "img": "/images/mic-case-kaisen.webp", "alt": "Industrial components arranged on a workbench", "gallery": "Kaisen specification rebuild", "challenge": "Capable factory, invisible listings: internal product codes as titles and no MOQ or certifications shown.", "services": "Catalogue, keywords and profile verification.", "strategy": "Rewrite listings around buyer search terms with full specifications and uploaded test reports.", "result": "Qualified inquiries from three new markets within two sourcing seasons.", "metrics": [{ "value": "More", "label": "Qualified inquiries" }, { "value": "Faster", "label": "Response time" }, { "value": "Higher", "label": "Quote rate" }] },
-  { "name": "Nordray Lighting", "sub": "EC21 — LED lighting", "img": "/images/mic-case-nordray.webp", "alt": "LED lighting products in a bright showroom", "gallery": "Nordray buyer-market targeting", "challenge": "Inquiries from markets the company could not certify for, wasting weeks of quoting.", "services": "Lead targeting, compliance and follow-up.", "strategy": "Target listings and leads to certifiable markets, with documentation ready before quoting.", "result": "Wasted quotes down, sample requests from serious distributors up.", "metrics": [{ "value": "Fewer", "label": "Unqualified leads" }, { "value": "More", "label": "Sample requests" }, { "value": "Higher", "label": "Quote-to-order" }] },
-  { "name": "Weiland Packaging", "sub": "EC21 — packaging machinery", "img": "/images/mic-case-weiland.webp", "alt": "Packaging machinery on a production line", "gallery": "Weiland factory video listings", "challenge": "High-value machinery sold on text alone, beside competitors with factory video and QC imagery.", "services": "Creative, listings and promotion.", "strategy": "Add factory video, capacity proof and dimension graphics, then feature proven lines in sourcing season.", "result": "Larger buyers inquiring, with shorter first-quote cycles.", "metrics": [{ "value": "Larger", "label": "Buyer size" }, { "value": "Shorter", "label": "Quote cycle" }, { "value": "More", "label": "Trade-fair meetings" }] }
+  {
+    "name": "Illustrative: industrial components maker",
+    "sub": "EC21 — machinery scenario",
+    "img": "/images/mic-case-kaisen.webp",
+    "alt": "Industrial components arranged on a workbench",
+    "gallery": "Specification and standards rebuild",
+    "challenge": "Capable factory listed under internal codes, no tolerances, MOQ or test reports.",
+    "services": "Catalogue, verification and lead triage.",
+    "strategy": "Importer terms, full data, certificates attached and same-day replies.",
+    "result": "The intended direction: shortlisted by engineers instead of skipped by them.",
+    "metrics": [
+      {
+        "value": "Clearer",
+        "label": "Specifications"
+      },
+      {
+        "value": "Faster",
+        "label": "Replies"
+      },
+      {
+        "value": "Better",
+        "label": "Qualification"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: K-beauty adjacent brand",
+    "sub": "EC21 — beauty scenario",
+    "img": "/images/mic-case-nordray.webp",
+    "alt": "LED lighting products in a bright showroom",
+    "gallery": "Market and compliance targeting",
+    "challenge": "Inquiries from countries the formulas could not be registered in, weeks lost quoting.",
+    "services": "Market selection, documents and listings.",
+    "strategy": "Target markets chosen by regulation, ingredient and MOQ clarity up front.",
+    "result": "The intended direction: fewer wasted quotations, serious distributors only.",
+    "metrics": [
+      {
+        "value": "Fewer",
+        "label": "Dead-end leads"
+      },
+      {
+        "value": "Clearer",
+        "label": "Compliance"
+      },
+      {
+        "value": "Stronger",
+        "label": "Distributors"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: packaging machinery exporter",
+    "sub": "EC21 — equipment scenario",
+    "img": "/images/mic-case-weiland.webp",
+    "alt": "Packaging machinery on a production line",
+    "gallery": "Factory evidence and samples",
+    "challenge": "High-value machines sold on text, no video, capacity or installation story.",
+    "services": "Creative, catalogue and inquiry system.",
+    "strategy": "Line video, QC evidence, dimension graphics and tracked quotations.",
+    "result": "The intended direction: larger buyers engaging with confidence.",
+    "metrics": [
+      {
+        "value": "Stronger",
+        "label": "Evidence"
+      },
+      {
+        "value": "Shorter",
+        "label": "Quote cycles"
+      },
+      {
+        "value": "Better",
+        "label": "Fair meetings"
+      }
+    ]
+  }
 ];
 
 function CheckList({ items }: { items: string[] }) {
@@ -248,7 +705,7 @@ export default function Ec21B2bAgencyPage() {
             <div>
               <Pill icon="fa-solid fa-store">EC21 B2B Agency</Pill>
               <h1>EC21 Agency for Global B2B Exporters</h1>
-              <p className="lead">EC21 is one of the original global B2B marketplaces — founded in Korea, connecting manufacturers and exporters with buyers searching for products, suppliers and trade leads across Asia, the Middle East, Europe and the Americas. On EC21, visibility is earned through complete product listings, a credible company profile and fast, professional inquiry handling. We build and run that presence for exporters, so buying leads become quoted, qualified conversations.</p>
+              <p className="lead">EC21 is one of the old names of online trade: a Korea-founded B2B marketplace, running since the early internet export era, where importers, distributors and sourcing agents search supplier catalogues and post buying leads across electronics, machinery, beauty, chemicals, textiles and more. It is a directory and lead engine, not a checkout. Brands that sell on EC21 successfully treat it as a permanent trade-fair stand staffed by somebody who answers inquiries the same day. We build and staff that stand.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -298,8 +755,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>EC21 seller challenges we solve</h2>
-            <p className="lead">EC21 rewards exporters who look credible and answer fast. Most stalled suppliers have a listing, documentation or response problem long before price is the issue.</p>
+            <h2>Why exporters go quiet on EC21</h2>
+            <p className="lead">EC21 buyers shortlist quickly and sceptically. A thin profile, missing MOQ or a three-day silence after an inquiry ends the conversation before price is discussed.</p>
           </div>
           <div className="ec2-prob-grid">
             {problems.map((pr) => (
@@ -324,8 +781,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our EC21 services</h2>
-            <p className="lead">Eight services covering the whole B2B lead operation. Profile credibility, listing completeness and inquiry handling gate everything else, so that is where the work starts.</p>
+            <h2>EC21 services for manufacturers, not listing farms</h2>
+            <p className="lead">Profile, catalogue, buying-lead work and inquiry handling — with membership spend judged by qualified conversations, never by listing counts.</p>
           </div>
           <div className="ec2-services-grid">
             {services.map((sv) => (
@@ -336,7 +793,7 @@ export default function Ec21B2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ec2-closing">Selling B2B elsewhere too? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="ec2-closing">EC21 usually sits beside larger directories — see <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 
@@ -347,11 +804,11 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Inquiry response speed and catalogue freshness are the two things that most often hold a supplier back.</p>
+            <h2>Running an EC21 supplier account weekly</h2>
+            <p className="lead">Directories reward maintenance: current models, answered inquiries, refreshed leads and documentation that still matches the factory.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="ec2-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to EC21.</p>
+          <p className="ec2-closing">The operating backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to trade leads.</p>
         </div>
       </section>
 
@@ -362,8 +819,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because buyers shortlist suppliers from listings before any conversation starts.</p>
+            <h2>Product listings importers can shortlist from</h2>
+            <p className="lead">Specifications, standards, MOQ, lead time, packaging and trade terms, in the trade English importers search and forward to colleagues.</p>
           </div>
           <div className="ec2-ops-grid">
             {catalogCards.map((c) => (
@@ -373,7 +830,7 @@ export default function Ec21B2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ec2-closing">On the last few exporters we took on, listings had no MOQ or lead time. Adding both is usually free inquiry quality.</p>
+          <p className="ec2-closing">An importer who cannot see MOQ, lead time or standards does not inquire to ask. They shortlist your rival.</p>
         </div>
       </section>
 
@@ -384,11 +841,11 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>EC21 search &amp; organic visibility</h2>
-            <p className="lead">EC21 discovery mixes product search, category browsing, buying leads and supplier profiles. Keywords alone address one of four.</p>
+            <h2>Discovery in EC21 search and trade categories</h2>
+            <p className="lead">EC21 search, category browsing and buying-lead matching all feed on complete product data. Keywords without specifications attract the wrong inquiries.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="ec2-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="ec2-closing">Directory search and Google reward different content; our web method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -399,11 +856,11 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>EC21 advertising &amp; paid growth</h2>
-            <p className="lead">Paid levers on EC21 centre on membership tiers and featured visibility. Timing them to sourcing seasons matters more than spend.</p>
+            <h2>Memberships, featured lines and buying leads</h2>
+            <p className="lead">Free presence, paid memberships and promotional placements exist in various forms. We buy visibility only for categories already producing qualified leads.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="ec2-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="ec2-closing">Membership and featured spend belong in a measured plan — see <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -414,8 +871,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in B2B comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Factory and product evidence, photographed</h2>
+            <p className="lead">Production lines, QC, certificates and export packaging — evidence a sourcing manager can defend internally, not stock photography.</p>
           </div>
           <div className="ec2-tiles-grid">
             {creativeTiles.map((t) => (
@@ -432,7 +889,7 @@ export default function Ec21B2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="ec2-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="ec2-closing">Factory photography and catalogue PDFs come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -443,8 +900,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control the buyer, so optimization means everything upstream — and on EC21, specification clarity, credibility and response speed do much of the selling.</p>
+            <h2>From EC21 inquiry to sample and shipment</h2>
+            <p className="lead">The listing earns the inquiry; response speed, a clean quotation and sample discipline earn the order. We optimise the whole chain.</p>
           </div>
           <div className="ec2-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -468,7 +925,7 @@ export default function Ec21B2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ec2-closing ec2-closing-navy">A supplier that only chases inquiry volume drowns in unqualified leads. Building qualification into listings is often worth more.</p>
+          <p className="ec2-closing ec2-closing-navy">A hundred unqualified inquiries cost more than ten real ones. Qualification belongs in the listing itself.</p>
         </div>
       </section>
 
@@ -479,8 +936,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Verification status, response times and lead quality affect buyer trust and pipeline directly.</p>
+            <h2>Profile trust and inquiry health</h2>
+            <p className="lead">Verification status, response times, lead quality and stale listings are monitored because directory trust decays quietly.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -493,8 +950,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The trade calendar concentrates around sourcing seasons and major trade fairs. Planning listings and promotion around them decides a large share of the year.</p>
+            <h2>Sourcing seasons on a Korean trade platform</h2>
+            <p className="lead">Korean and global trade fairs, seasonal sourcing for beauty and consumer goods, and industrial buying cycles shape when buyers appear.</p>
           </div>
           <div className="ec2-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -514,7 +971,7 @@ export default function Ec21B2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ec2-closing">Sourcing peaks are won on catalogue and documentation preparation, not last-minute upgrades. Treating trade season as a normal month is the common mistake.</p>
+          <p className="ec2-closing">Trade-fair season inquiries go to suppliers whose catalogues were refreshed before the fair, not after.</p>
         </div>
       </section>
 
@@ -525,8 +982,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our EC21 growth process</h2>
-            <p className="lead">Six steps. Profile credibility and catalogue completeness sit at the front, because nothing else can start until buyers can find and trust you.</p>
+            <h2>Launching on EC21 in six stages</h2>
+            <p className="lead">Verification and catalogue first, leads second, paid visibility last. Six stages in that order.</p>
           </div>
           <div className="ec2-steps-grid">
             {steps.map((st) => (
@@ -537,7 +994,7 @@ export default function Ec21B2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ec2-closing">Buying promotion for incomplete listings is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="ec2-closing">Verification, specifications and response discipline first; paid visibility once leads prove themselves.</p>
         </div>
       </section>
 
@@ -548,8 +1005,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>EC21 services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>EC21 help by export objective</h2>
+            <p className="lead">First export leads, better qualification, or a membership decision — the objective shapes the work.</p>
           </div>
           <div className="ec2-compare-head">
             <h4>Business goal</h4>
@@ -571,8 +1028,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for EC21</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>A Korea-rooted directory, managed with eyes open</h2>
+            <p className="lead">We will tell you when EC21’s buyer base does not match your category, and when Alibaba or a trade fair deserves the budget instead.</p>
           </div>
           <div className="ec2-why-grid">
             {whyUs.map((w) => (
@@ -592,8 +1049,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>EC21 results &amp; case studies</h2>
-            <p className="lead">Three exporters with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>EC21 scenarios, clearly illustrative</h2>
+            <p className="lead">Illustrative scenarios only: typical EC21 situations and the work they need. No invented clients, orders or precise lead statistics.</p>
           </div>
           <div className="ec2-case-grid">
             {cases.map((c) => (
@@ -647,8 +1104,8 @@ export default function Ec21B2bAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>EC21 FAQs</h2>
-            <p className="lead">Eight questions that come up in most EC21 conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>EC21 questions exporters actually ask</h2>
+            <p className="lead">Memberships, eligibility and lead quality raise the questions below. General matters are on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -657,8 +1114,8 @@ export default function Ec21B2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section ec2-page final-cta-blue ec2-cta">
         <div className="container">
-          <h2>Find out what your company could do on EC21</h2>
-          <p className="lead">Book an EC21 audit. We will review profile credibility, catalogue quality, keywords, certifications and inquiry handling, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Put your factory in front of EC21 buyers</h2>
+          <p className="lead">To sell on EC21, send your catalogue, MOQs, certificates and target markets. We will judge category fit and inquiry readiness before anyone buys a membership.</p>
           <div className="btn-row ec2-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your EC21 audit

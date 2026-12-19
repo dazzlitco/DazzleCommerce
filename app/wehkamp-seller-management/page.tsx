@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wehkamp Seller Management Agency | Netherlands Marketplace Growth",
   description: "Wehkamp seller management for brands selling in the Netherlands: partner onboarding readiness, Dutch catalogue content, search visibility, promotions, delivery and returns operations.",
   alternates: { canonical: "https://dazzlecommerce.com/wehkamp-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/wehkamp-seller-management/",

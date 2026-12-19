@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Shift4Shop Agency | Store Management, SEO & Growth",
   description: "Shift4Shop agency for hosted stores: management, SEO, PPC, CRO and theme work, with honest advice on plans, payments, apps and when to migrate.",
   alternates: { canonical: "https://dazzlecommerce.com/shift4shop-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/shift4shop-agency/",

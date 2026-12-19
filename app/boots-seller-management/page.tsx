@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Boots Seller Management Agency | UK Health & Beauty Marketplace Growth",
-  description: "Boots seller management for health and beauty brands: curated marketplace onboarding readiness, compliant claims and catalogue content, Advantage Card shoppers, promotions and returns.",
+  description: "Boots marketplace and supplier management: health and beauty onboarding readiness, compliant claims, Advantage Card shoppers and promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/boots-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/boots-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Boots Seller Management Agency | UK Health & Beauty Marketplace Growth",
-    description: "Boots seller management for health and beauty brands: curated marketplace onboarding readiness, compliant claims and catalogue content, Advantage Card shoppers, promotions and returns.",
+    description: "Boots marketplace and supplier management: health and beauty onboarding readiness, compliant claims, Advantage Card shoppers and promotions.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Boots Seller Management Agency | UK Health & Beauty Marketplace Growth",
-    description: "Boots seller management for health and beauty brands: curated marketplace onboarding readiness, compliant claims and catalogue content, Advantage Card shoppers, promotions and returns.",
+    description: "Boots marketplace and supplier management: health and beauty onboarding readiness, compliant claims, Advantage Card shoppers and promotions.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Boots?",
-    "a": "No — and anyone who tells you otherwise is selling you something. Boots is the UK’s best-known health and beauty retailer, and its marketplace extends the range through curated third-party sellers rather than open registration. Acceptance, category access and range fit sit with Boots; we build the case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How do I sell on Boots?",
+    "a": "Two main routes: being ranged by Boots' buying teams as a supplier, or joining its curated marketplace or dropship programme in categories Boots has chosen to extend, typically fulfilling orders yourself. Both are selective and begin with category fit, compliance evidence, margin and service capability — there is no open self-service sign-up for anyone with a feed."
   },
   {
-    "q": "How do Boots fees and terms work?",
-    "a": "Marketplace commission and terms vary by category and agreement, and promotional funding, fulfilment and returns sit alongside them. We will not quote a generic rate: we model net margin per product on the terms actually offered, including the cost of the promotions beauty trading expects."
+    "q": "What are Boots seller fees?",
+    "a": "No public one-size tariff. Supplier terms involve wholesale margin, promotional funding and marketing contributions; marketplace arrangements generally involve commission and possibly other fees, set by category and agreement. We model promotions, points-era expectations, returns and fulfilment before you commit."
   },
   {
-    "q": "What categories perform best on Boots?",
-    "a": "Ranges that match why shoppers already come to Boots — skincare, beauty, vitamins, baby and electrical beauty — with a clear specification, price and availability story. If your range does not fit that architecture, we will say so before you spend on onboarding, not after."
+    "q": "Who is eligible to sell on Boots?",
+    "a": "UK-compliant health, beauty, baby, fragrance and electrical-beauty brands with safety documentation, substantiated claims, reliable stock and service. Medicines, pharmacy-only and many regulated lines are restricted and may simply not be available to marketplace sellers; we check the route before building plans on it."
   },
   {
-    "q": "Why are our products listed but not selling?",
-    "a": "Usually presentation and comparison, not demand. Thin specifications, weak imagery, unclear sizing or compatibility, or price and availability that lose against established brands. Boots shoppers compare quickly, and listings that withhold the deciding detail get skipped."
+    "q": "Can you guarantee a Boots listing?",
+    "a": "No. Buyers and the marketplace team decide what protects the Boots customer and the range. We make the proposition compliant, commercial and evidenced; the decision is theirs."
   },
   {
-    "q": "Who handles fulfilment, returns and customer care?",
-    "a": "It depends on the model agreed with Boots, but standards are retail-grade either way: home delivery and store collection, with the service expectations of a pharmacy-led retailer. We coordinate dispatch, delivery performance, returns and customer-care monitoring so the promise on the listing is the experience delivered."
+    "q": "What claims can we make on boots.com?",
+    "a": "Only what UK cosmetics, food-supplement and advertising rules allow and your evidence supports. Ingredient percentages, before-and-after imagery, SPF, vitamin benefits and baby products all attract proper scrutiny. We write content that sells inside the rules rather than being delisted outside them."
   },
   {
-    "q": "What compliance do we need ready before applying?",
-    "a": "Expect UK cosmetics regulation, ingredient and allergen labelling, claims substantiation, and strict boundaries around anything medicinal to be evidenced during onboarding, alongside accurate product data. We map the requirements for your range first, because discovering gaps mid-process is how launches slip a season."
+    "q": "How does the Advantage Card affect sellers?",
+    "a": "Members shop points, Price Advantage and personalised offers, and they replenish where the card rewards them. Your promotional funding and price architecture need to assume that behaviour rather than be surprised by it."
   },
   {
-    "q": "Who owns the Boots account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history belong to your business. We operate with the access you grant, document what we do, and hand everything back cleanly if the relationship ends."
+    "q": "Who fulfils marketplace orders?",
+    "a": "In dropship and marketplace models the seller commonly picks, packs and dispatches to Boots' service standards, with returns obligations in the agreement. Ranged supplier stock follows Boots' own supply chain. We confirm the model in your terms and staff to it."
   },
   {
-    "q": "Can you run Boots alongside our other channels?",
-    "a": "Yes. One catalogue and stock pool can serve Boots, other marketplaces and your own store, with pricing and promotions planned so channels do not undercut each other. Start with Superdrug or our platforms page for the wider picture."
+    "q": "Boots or Superdrug, Lookfantastic and Amazon?",
+    "a": "Different customers and economics. Boots brings pharmacy trust and Advantage Card replenishment; specialists bring beauty depth; Amazon brings volume and price pressure. Sequence them deliberately so pricing does not unravel."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-prescription-bottle-medical",
-    "value": "Curated",
-    "label": "Marketplace onboarding"
+    "value": "Advantage Card",
+    "label": "Points customers plan around"
   },
   {
     "icon": "fa-solid fa-heart-pulse",
-    "value": "Trusted",
-    "label": "Health-led shoppers"
+    "value": "Pharmacy trust",
+    "label": "Claims properly scrutinised"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Higher",
-    "label": "Routine basket size"
+    "value": "Curated",
+    "label": "Supplier or marketplace"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Steadier",
-    "label": "Ratings & reviews"
+    "value": "Replenishment",
+    "label": "The second purchase matters"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: routes onto Boots are curated — we build the range case and catalogue, and Boots decides who is accepted",
-  "Catalogue written for UK shoppers who trust Boots for health advice, compare ingredients and reviews closely, and collect Advantage Card points as they buy, with delivery and collection promises kept honest",
-  "Pricing modelled after fees, fulfilment and returns, so a busy peak is also a profitable one"
+  "Claims, ingredients and warnings checked against UK rules before a buyer or regulator does it for you",
+  "Promotional economics modelled with 3 for 2, Price Advantage and returns included",
+  "Fulfilment and service set to Boots standards, especially where you dispatch the parcel"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No route-to-market case",
-    "body": "Approaching Boots with a generic deck and no range-fit argument, then hearing nothing back."
+    "title": "Claims the evidence cannot carry",
+    "body": "Clinically proven, dermatologist approved and miracle percentages with no dossier behind them."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Compliance file incomplete",
-    "body": "Safety, labelling or product-data gaps stalling onboarding and listing approval."
+    "title": "Assuming an open marketplace",
+    "body": "A feed and a logo sent to a curated programme that chooses categories and brands deliberately."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles shoppers cannot find",
-    "body": "Brand jargon instead of the product, size and specification terms people actually search."
+    "title": "Medicines treated as ordinary retail",
+    "body": "Regulated and pharmacy lines planned as if they were shampoo."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below the retail bar",
-    "body": "Thin image sets beside rich retail content, quietly losing every side-by-side comparison."
+    "title": "Margins before promotions",
+    "body": "Wholesale or commission agreed before 3 for 2, points events and returns entered the model."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during events because full-price listings never earned visibility or trust."
+    "title": "Ingredient lists missing or wrong",
+    "body": "INCI, allergens, directions and warnings incomplete on pages customers and compliance both read."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Dispatch and delivery times that do not match what the listing promised shoppers."
+    "title": "Shades that mislead",
+    "body": "Foundation and colour imagery that guarantees returns and one-star reviews."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak moments missed",
-    "body": "January wellness arriving with no stock, content or promotion plan in place."
+    "title": "Dispatch below the fascia",
+    "body": "Marketplace orders shipped late in plain packaging to customers who think they bought from Boots."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating the margin",
-    "body": "Shade, skin-reaction and suitability returns when guidance is missing never priced in, turning a busy season into a loss."
+    "title": "No replenishment thinking",
+    "body": "Launch spikes chased while repeat purchase, the category's real money, goes unplanned."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Questions answered late by shoppers used to retail service, denting ratings that gate future sales."
+    "title": "Seasonality discovered late",
+    "body": "Sun care in July, hay fever after the pollen, Christmas gift sets without stock."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines out of stock at peak while slow variants tie up cash and warehouse space."
+    "title": "Reviews and reactions ignored",
+    "body": "Irritation, scent, size and efficacy complaints unanswered and unlearned from."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "Slow lines never marked down or re-presented, so the range ages in public."
+    "title": "Amazon pricing undermining Boots",
+    "body": "The same serum cheaper elsewhere while Boots funds the trust and the points."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Nothing attached to the basket",
-    "body": "Routines, refills, gift sets and complementary care products never merchandised with the main product, leaving basket value behind."
+    "title": "Own-brand blindness",
+    "body": "Pitching against No7 and Boots own label without a reason the range needs you."
   }
 ];
 
@@ -162,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Boots Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live on Boots.",
+    "title": "Boots Readiness and Route Strategy",
+    "body": "Supplier versus marketplace fit, category gaps and commercial modelling.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, specifications, attributes and imagery completed to the standard the category leader sets."
+    "title": "Compliance and Claims Content",
+    "body": "Ingredients, warnings, directions and claims written inside UK rules."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Boots SEO & Discovery",
-    "body": "Keyword research for how shoppers search skincare, beauty, vitamins, baby and electrical beauty — product, brand and specification terms.",
+    "title": "Catalogue and Search Visibility",
+    "body": "Concern and ingredient search, attributes and category placement.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Event participation and sponsored visibility where eligible, modelled against net margin first.",
+    "title": "Promotions and Retail Media",
+    "body": "3 for 2, Price Advantage, points events and media where eligible.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "January wellness, Mother’s Day, summer suncare, Black Friday beauty events and Christmas gifting planned with stock, content and pricing ready ahead of demand."
+    "title": "Fulfilment and Service Management",
+    "body": "Dispatch, returns and questions to Boots standards."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and content that holds its own beside established brands.",
+    "title": "Beauty Creative",
+    "body": "Texture, shade, routine and demonstration content that stays honest.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, routines, refills, gift sets and complementary care products and honest availability that complete baskets.",
+    "title": "Conversion and Replenishment",
+    "body": "Product-page evidence and repeat-purchase mechanics.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route into adjacent channels beyond Boots.",
+    "title": "Range Review and Expansion",
+    "body": "Trading evidence and adjacent categories argued properly.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Category Research",
     "items": [
-      "Keyword research from real Boots shopper search behaviour",
-      "Competitor range, price and presentation analysis in your category",
-      "Category, safety and attribute requirements mapped before listing"
+      "Live Boots range, own brand included, mapped by price and gap",
+      "Superdrug, Lookfantastic and Amazon compared",
+      "The lines that add something, chosen deliberately"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Compliant Product Pages",
     "items": [
-      "Titles with brand, product and the deciding specification up front",
-      "Full specifications, compatibility, sizing and what-is-included detail",
-      "Guarantee, care and safety information stated plainly",
-      "Copy written for shoppers comparing across retailers, not just within one"
+      "INCI, allergens, directions and warnings complete",
+      "Claims matched to evidence on file",
+      "Shade, size and scent described accurately",
+      "Attributes for concern, skin type and ingredient filters"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range and Price Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity, finish",
-      "Category placement matched to how Boots organises the range",
-      "Imagery and content standards benchmarked against category leaders",
-      "Seasonal architecture: core lines separated from promotional heroes"
+      "Hero, replenishment and gift lines distinguished",
+      "Promotional funding planned by mechanic",
+      "Channel pricing aligned before launch",
+      "Exclusives and sets where they earn their place"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Trading Improvement",
     "items": [
-      "Sell-through tracked by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes every week",
-      "Slow-line markdown and re-presentation cycle",
-      "Continuous updates on a documented, prioritised cycle"
+      "Search, offers and conversion by SKU",
+      "Reviews and returns reasons turned into fixes",
+      "Availability defended in season",
+      "Evidence kept ready for review"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range case and brand presentation for Boots",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across comparable retailers"
+    "Catalogue and claims maintenance as rules and formulas change",
+    "Availability and dispatch-promise monitoring",
+    "Price and promotion checks across channels"
   ],
   [
-    "Customer-service coordination within retail response standards",
-    "Operational monitoring — dispatch, delivery performance and ratings",
-    "Returns handling with root-cause tracking by product"
+    "Customer questions, reactions and returns handled properly",
+    "Marketplace fulfilment exceptions cleared daily",
+    "Store and online consistency where ranged in both"
   ],
   [
-    "Promotion and event participation maintained to deadline",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly, prioritised by revenue impact"
+    "Event setup with margin sign-off",
+    "Reporting Boots teams would recognise",
+    "Weekly fixes by trading and risk impact"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from shopper search behaviour, not brand vocabulary",
-    "Title optimization with product and specification terms first",
-    "Attribute completeness, because filters are a search surface too"
+    "Titles with brand, product, concern and size",
+    "Ingredient and skin-type attributes completed",
+    "Category placement argued, not assumed"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality treated as a click-through factor in grids",
-    "Ratings and review volume managed as standing visibility inputs"
+    "Offers and seasonal pages planned early",
+    "Reviews encouraged honestly and read weekly",
+    "Advantage Card habits considered in merchandising"
   ],
   [
-    "Price position checked against comparable UK retail ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across marketplaces and direct retailers"
+    "Availability protected in hay fever and sun season",
+    "Competitor and own-brand ranges watched",
+    "Content updated when formulas change"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested category by category",
-    "Bundle pricing that attaches routines, refills, gift sets and complementary care products"
+    "3 for 2 and bundle mechanics modelled before sign-off",
+    "Price Advantage and points events judged on margin",
+    "Retail media where eligible and incremental"
   ],
   [
-    "Campaign timing built around January wellness, Mother’s Day, summer suncare, Black Friday beauty events and Christmas gifting",
-    "Retail-grade creative and copy for every event window",
-    "Launch support separated from evergreen trading activity"
+    "Christmas gifting and gift sets planned months ahead",
+    "Creative and claims approved before spend",
+    "Hero and replenishment lines budgeted apart"
   ],
   [
-    "Discount depth modelled against the returns rate",
-    "Budget split across channels so events do not cannibalise each other",
-    "Promotion judged on net margin, not headline revenue"
+    "New-to-brand versus repeat questioned honestly",
+    "Spend balanced across Boots and your own store",
+    "Quick stops when margin does not follow"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch time and delivery-performance tracking"
+    "Ratings, reactions and review themes monitored",
+    "Dispatch and returns performance tracked",
+    "Claims and ingredient accuracy audited"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across retail competitors"
+    "Availability and lead-time drift flagged",
+    "Expiry, batch and packaging issues watched",
+    "Price architecture across channels checked"
   ],
   [
-    "Safety, labelling and product-data maintenance",
-    "Event and peak-calendar awareness, with deadlines owned",
-    "Operational reporting as an exception list, not a data dump"
+    "Seasonal readiness against the Boots calendar",
+    "Compliance changes briefed before deadlines",
+    "A weekly exception list with owners"
   ]
 ];
 
@@ -337,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/uk-ind-beauty.webp",
     "alt": "Blue and white pump bottles arranged on white shelves",
-    "title": "Skincare shelf presentation"
+    "title": "Skincare texture and routine"
   },
   {
     "img": "/images/bty-conversion.webp",
     "alt": "Three skincare products arranged on a white table",
-    "title": "Routine-led product sets"
+    "title": "Shade accuracy"
   },
   {
     "img": "/images/case-studies-sabaa-beauty.webp",
     "alt": "Skincare oil bottles and a cream jar among dried leaves",
-    "title": "Natural beauty imagery"
+    "title": "Vitamins and wellbeing"
   },
   {
     "img": "/images/usa-ind-health.webp",
     "alt": "Amber and white supplement bottles on a wooden table",
-    "title": "Vitamins & supplements"
+    "title": "Baby and mother"
   },
   {
     "img": "/images/bty-acquisition.webp",
     "alt": "Beauty shopper holding an open compact",
-    "title": "Colour cosmetics in use"
+    "title": "Electrical beauty in use"
   },
   {
     "img": "/images/can-ind-health.webp",
     "alt": "A row of supplement and vitamin bottles on a shelf",
-    "title": "Wellness range edit"
+    "title": "Fragrance and gifting"
   },
   {
     "img": "/images/uk-journey-deliver.webp",
     "alt": "A courier handing a parcel to a customer beside a delivery van",
-    "title": "Collection & delivery"
+    "title": "Ingredients and evidence"
   },
   {
     "img": "/images/bty-socialproof.webp",
     "alt": "Customer showing her skin after a skincare routine",
-    "title": "Results & review content"
+    "title": "Size and what is included"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Specification, scale and sizing graphics that prevent returns",
-    "What-is-included and compatibility visuals",
-    "Lifestyle context that shows the product in use"
+    "Texture, application and routine order shown",
+    "Shades on real skin tones, labelled honestly",
+    "Ingredients and warnings legible, not buried",
+    "Size and usage duration made clear"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Peak-season campaign and event creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "Demonstration clips for devices and tools",
+    "Gift packaging where the season needs it",
+    "Before-and-after only where rules and evidence allow",
+    "No retouching that creates a claim"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Product page",
-  "Availability check",
-  "Repeat purchase"
+  "Concern",
+  "Compare",
+  "Check ingredients",
+  "Replenish with points"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Price and Points",
     "items": [
-      "Price against comparable UK retail ranges",
-      "Range architecture — core lines beside promotional heroes",
-      "Promotion depth planned in advance, not panicked into"
+      "Promotions explained without arithmetic",
+      "Advantage Card value considered",
+      "Channel pricing that protects Boots"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Evidence on the Page",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, sizing and compatibility clarity",
-      "Stock availability kept honest through peak"
+      "Ingredients, directions and warnings complete",
+      "Reviews and questions answered",
+      "Shade, size and scent without surprises"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Trust and Safety",
     "items": [
-      "Ratings protected by responsive customer care",
-      "Delivery and collection promises actually kept",
-      "Returns process explained before purchase, not after"
+      "Claims your dossier supports",
+      "Dispatch and returns to fascia standard",
+      "Expiry and authenticity beyond doubt"
     ]
   },
   {
-    "title": "Retention",
+    "title": "The Repeat Order",
     "items": [
-      "Seasonal range drops shoppers return for",
-      "Routines, refills, gift sets and complementary care products replenishment and attachment",
-      "Quality and service that earn the second purchase"
+      "Replenishment timing by product life",
+      "Routine attachment that makes sense",
+      "Sets and refills where customers want them"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak event",
-  "Post-peak"
+  "Season planned",
+  "Claims approved",
+  "Stock committed",
+  "Peak weeks",
+  "Returns reviewed",
+  "Range review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "UK Retail Calendar",
+    "title": "The Boots Year",
     "items": [
-      "January wellness, Mother’s Day, summer suncare, Black Friday beauty events and Christmas gifting planned well ahead",
-      "Ranges built around seasonal demand, not last year's leftovers",
-      "Stock and fulfilment planned against peak demand"
+      "Hay fever, sun care, back to school, cough and cold, Christmas gifting and January wellbeing",
+      "Stock and content committed to seasonal timelines",
+      "Pharmacy, beauty hall and online considered together"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Promotional Mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "3 for 2, Price Advantage and points events modelled in full",
+      "Gift sets and exclusives with a margin case",
+      "Competitor pricing checked before sign-off"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility in Season",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Offers pages and retail media where worthwhile",
+      "Concern-led content ready before demand",
+      "Availability defended on hero lines"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Afterwards",
     "items": [
-      "Net margin after fees, fulfilment and returns",
-      "Sell-through quality, not just event revenue",
-      "Learnings fed into the next peak plan"
+      "Margin, returns, reactions and repeat rate",
+      "What Boots will ask at review, answered",
+      "Lessons into next season's range"
     ]
   }
 ];
@@ -488,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for Boots. You keep the document either way."
+    "title": "Check the Route",
+    "body": "Supplier, marketplace or not available — category fit, regulation and margins first."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword and competitor-range research, plus a margin model with fees, fulfilment and returns inside it."
+    "title": "Build the Evidence",
+    "body": "Claims dossier, safety documents, range gap and commercial model."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around January wellness, Mother’s Day, summer suncare, Black Friday beauty events and Christmas gifting, with named owners and target metrics."
+    "title": "Prepare Content and Service",
+    "body": "Compliant pages, packaging, dispatch and returns to standard."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before spending on promotion."
+    "title": "Launch in Season",
+    "body": "Catalogue, search and availability right when demand arrives."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Events and visibility timed to peak demand, scaled into it rather than against it."
+    "title": "Trade and Replenish",
+    "body": "Reviews, repeat rate and promotions turned into weekly fixes."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling into more categories or adjacent channels."
+    "title": "Earn Expansion",
+    "body": "Evidence for review, adjacent categories and Christmas planned early."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file for Boots."
+    "goal": "Get onto Boots",
+    "fit": "Route strategy, compliance evidence and a commercial proposition."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, imagery, titles and variant structure."
+    "goal": "Launch a marketplace range",
+    "fit": "Content, fulfilment and search ready for day one."
   },
   {
-    "goal": "Improve on-site discovery",
-    "fit": "Boots SEO plus category placement and attribute completeness."
+    "goal": "Fix claims and ingredients",
+    "fit": "Pages rewritten inside UK rules, evidence on file."
   },
   {
-    "goal": "Grow full-price sales",
-    "fit": "Catalogue optimization and presentation first, promotions second — in that order."
+    "goal": "Survive 3 for 2",
+    "fit": "Promotional mechanics modelled before funding them."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for January wellness and the moments after it."
+    "goal": "Reduce shade returns",
+    "fit": "Accurate colour, size and expectation content."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Customer care, dispatch discipline and delivery promises kept."
+    "goal": "Win a season",
+    "fit": "Hay fever, sun, flu or Christmas planned properly."
   },
   {
-    "goal": "Clear slow lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Build replenishment",
+    "fit": "Repeat mechanics by product life and routine."
   },
   {
-    "goal": "Expand beyond Boots",
-    "fit": "Multi-channel strategy across Boots, Superdrug and your own store on one catalogue plan."
+    "goal": "Sequence other retailers",
+    "fit": "Superdrug, Lookfantastic or direct, priced coherently."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "UK Retail Focus",
-    "body": "Boots shoppers are UK shoppers who trust Boots for health advice, compare ingredients and reviews closely, and collect Advantage Card points as they buy; we build listings that win that comparison."
+    "title": "Compliance Literate",
+    "body": "Claims, INCI and warnings are part of the creative brief, not a legal afterthought."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Boots. We prepare you properly and say so before you spend anything."
+    "title": "No Listing Promises",
+    "body": "Boots chooses its brands. We improve the proposition and tell you the odds plainly."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin to be rushed at upload."
+    "title": "Margin After Promotions",
+    "body": "3 for 2, points and returns in the model before terms are agreed."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Pharmacy-Grade Care",
+    "body": "Reactions, expiry and authenticity treated with the seriousness a pharmacy expects."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "January wellness, Mother’s Day, summer suncare, Black Friday beauty events and Christmas gifting planned ahead rather than reacted to."
+    "title": "Replenishment Thinking",
+    "body": "The second and sixth purchase planned from the first listing."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive the decisions."
+    "title": "Fulfilment Discipline",
+    "body": "If you dispatch, the parcel still has to feel like Boots."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, fulfilment and returns — less flattering, more useful."
+    "title": "Own Brand Respected",
+    "body": "No7 and own label are in the gap analysis, not wished away."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Boots alongside Superdrug and your own store, catalogue and pricing kept in harmony."
+    "title": "Evidence for Review",
+    "body": "Trading and safety evidence kept review-ready all year."
   }
 ];
 
@@ -612,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Verdane Skin",
-    "sub": "Boots — skincare",
+    "name": "Illustrative: a skincare brand seeking Boots",
+    "sub": "Boots — curated beauty range",
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare products and a jade roller laid out as a daily routine",
-    "gallery": "Verdane routine rebuild",
-    "challenge": "Clinically strong products with claims copy that outran the evidence and no routine guidance, so shoppers bought one item and never returned.",
-    "services": "Content, claims review and retention.",
-    "strategy": "Ingredient-led listings, morning/evening routines and claims rewritten to substantiated wording.",
-    "result": "Repeat purchase and basket size rose without deeper discounting.",
+    "gallery": "Skincare range",
+    "challenge": "Strong social following, claims running ahead of evidence and margins untested against 3 for 2.",
+    "services": "Readiness, claims work and commercial modelling.",
+    "strategy": "Dossier first, compliant pages, hero lines chosen against own brand and competitors, promotions modelled.",
+    "result": "A proposition Boots can scrutinise without flinching. Illustrative, not a client claim.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Repeat rate"
+        "value": "Evidenced",
+        "label": "Every claim"
       },
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Modelled",
+        "label": "Promotional margin"
       },
       {
-        "value": "Steadier",
-        "label": "Ratings"
+        "value": "Chosen",
+        "label": "Hero lines only"
       }
     ]
   },
   {
-    "name": "Littlefern Baby",
-    "sub": "Boots — baby & child",
+    "name": "Illustrative: vitamins on the marketplace",
+    "sub": "Boots — wellbeing and replenishment",
     "img": "/images/case-nutriblend.webp",
     "alt": "Customer paying by card at a shop counter with shelves behind",
-    "gallery": "Littlefern trust-led listings",
-    "challenge": "New parents could not find age suitability, ingredients or safety information quickly, and chose established names instead.",
-    "services": "Catalogue, compliance file and search.",
-    "strategy": "Age and suitability stated first, full ingredient transparency and review prompts after delivery.",
-    "result": "Conversion on core lines improved and suitability questions fell.",
+    "gallery": "Wellbeing listings",
+    "challenge": "Good products, late dispatch, supplement claims copied from another market.",
+    "services": "Compliance content, fulfilment and repeat mechanics.",
+    "strategy": "UK-allowed benefit language, dispatch to standard, replenishment timing by pack size.",
+    "result": "Trust and repeat purchase treated as the business model. Illustrative only.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Allowed",
+        "label": "Benefit language"
       },
       {
-        "value": "Fewer",
-        "label": "Questions"
+        "value": "On time",
+        "label": "Seller dispatch"
       },
       {
-        "value": "More",
-        "label": "Reviews"
+        "value": "Planned",
+        "label": "Repeat orders"
       }
     ]
   },
   {
-    "name": "Aurelia Hair Co.",
-    "sub": "Boots — hair & electrical beauty",
+    "name": "Illustrative: electrical beauty at Christmas",
+    "sub": "Boots — devices and gifting",
     "img": "/images/ebay-case-grooming.webp",
     "alt": "Amber dropper bottle and black tin on a dark surface",
-    "gallery": "Aurelia gifting campaign",
-    "challenge": "Sales concentrated in Christmas gift sets, with the core range invisible the rest of the year.",
-    "services": "Campaigns, merchandising and promotions.",
-    "strategy": "Gift-set architecture for peak, then routine and refill merchandising to carry January to October.",
-    "result": "A steadier year-round sales mix and larger gift baskets.",
+    "gallery": "Device range",
+    "challenge": "A giftable device that planned Christmas in November and explained itself in jargon.",
+    "services": "Seasonal planning, demonstration content and availability.",
+    "strategy": "Gift sets and content committed early, safety and warranty clear, hero stock defended.",
+    "result": "Christmas handled as the range review it is. Illustrative, no invented figures.",
     "metrics": [
       {
-        "value": "Steadier",
-        "label": "Sales mix"
+        "value": "Early",
+        "label": "Season committed"
       },
       {
-        "value": "Larger",
-        "label": "Gift baskets"
+        "value": "Shown",
+        "label": "Device in use"
       },
       {
-        "value": "Higher",
-        "label": "Full-price sales"
+        "value": "Clear",
+        "label": "Warranty and safety"
       }
     ]
   }
@@ -730,8 +732,8 @@ export default function BootsSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Boots Seller Management</Pill>
-              <h1>Boots Seller Management for UK Retail Brands</h1>
-              <p className="lead">Boots is the UK’s best-known health and beauty retailer, and its marketplace extends the range through curated third-party sellers rather than open registration. That selectivity is the opportunity: shoppers arrive trusting the range, and presentation, availability and service decide who earns the sale. We prepare brands for that bar and run the Boots catalogue like a retail concession — skincare, beauty, vitamins, baby and electrical beauty, peak season included.</p>
+              <h1>Boots Seller Management for Health and Beauty Brands</h1>
+              <p className="lead">Boots is Britain's health and beauty habit: pharmacies and beauty halls on the high street, boots.com in the basket, and an Advantage Card that turns shampoo, vitamins and No7 into points customers actually plan around. Brands arrive as ranged suppliers or, in selected categories, through Boots' curated marketplace and dropship arrangements, where the seller typically fulfils the order. Neither route is an open door, and medicines and pharmacy lines are a regulated world of their own. We prepare brands for the scrutiny — claims, safety, margin and service — and then trade the range. That trust is the asset and the examination: a customer who collects a prescription at the counter expects the serum, the vitamins and the baby product to have been chosen with the same care.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +783,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Boots seller challenges we solve</h2>
-            <p className="lead">Boots rewards brands that fit its range architecture and can serve UK shoppers who trust Boots for health advice, compare ingredients and reviews closely, and collect Advantage Card points as they buy at retail speed. Most stalled sellers have an onboarding, content or fulfilment problem long before price is the issue.</p>
+            <h2>What stops brands getting onto Boots</h2>
+            <p className="lead">Boots buyers and marketplace teams are protecting a pharmacy's trust. Unsubstantiated claims and shaky fulfilment end conversations quickly. Social proof helps, but it does not substitute for a claims dossier, stable supply, expiry control or a margin that survives the offers page.</p>
           </div>
           <div className="boo-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +809,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Boots services</h2>
-            <p className="lead">Eight services covering the whole Boots operation. Acceptance, range fit and service capability gate everything else, so that is where the work starts.</p>
+            <h2>Our Boots service, marketplace and supplier</h2>
+            <p className="lead">Eight services across readiness, compliance, content and trading, because in health and beauty those cannot be separated.</p>
           </div>
           <div className="boo-services-grid">
             {services.map((sv) => (
@@ -819,7 +821,7 @@ export default function BootsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="boo-closing">Selling elsewhere too? See <Link href="/platforms/">Superdrug</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="boo-closing">Considering the wider beauty shelf? See <Link href="/platforms/">Superdrug</Link> in context, or <Link href="/platforms/">all platforms we support</Link>, before fixing your price architecture.</p>
         </div>
       </section>
 
@@ -830,11 +832,11 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Boots account &amp; store management</h2>
-            <p className="lead">The daily operational work behind Boots trading. Availability at peak and service speed are the two things that most often hold a seller back.</p>
+            <h2>Day-to-day trading on boots.com</h2>
+            <p className="lead">Availability, dispatch promises, questions and returns run to the standard a Boots customer assumes, whoever fulfils the parcel.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="boo-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Boots.</p>
+          <p className="boo-closing">The operating model behind our <Link href="/ecommerce-management/">eCommerce management</Link> service, with claims, dispatch and reactions handled to Boots standards.</p>
         </div>
       </section>
 
@@ -845,8 +847,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Boots listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded on Boots, because curated acceptance and specification-led comparison both judge the listing before the shopper does.</p>
+            <h2>Listings that pass claims and customers</h2>
+            <p className="lead">Ingredients, directions, warnings and shade accuracy: the product page is both sales copy and a compliance document. Formula changes, new warnings and repackaging have to reach the page the week they happen, because an out-of-date ingredient list is a complaint waiting for a customer.</p>
           </div>
           <div className="boo-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +858,7 @@ export default function BootsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="boo-closing">On the last few brands we took on, most listings were missing the detail shoppers compare on. Adding it is usually free conversion and fewer returns.</p>
+          <p className="boo-closing">INCI lists, directions, warnings and accurate shades are not admin. On boots.com they are compliance, conversion and returns control in one.</p>
         </div>
       </section>
 
@@ -867,11 +869,11 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Boots search &amp; organic visibility</h2>
-            <p className="lead">Boots discovery mixes site search, category browsing, events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Search, categories and Advantage Card habits</h2>
+            <p className="lead">Search by concern and ingredient, category browse, offers pages and Advantage Card personalisation decide visibility.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="boo-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="boo-closing">Concern-led search inside Boots differs from Google. Our website method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +884,11 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Boots advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Boots centre on events, seasonal campaigns and sponsored visibility where eligible. Timing them to January wellness, Mother’s Day, summer suncare, Black Friday beauty events and Christmas gifting matters more than spend.</p>
+            <h2>3 for 2, Price Advantage and retail media</h2>
+            <p className="lead">3 for 2, Price Advantage, points events and retail media where eligible — mechanics that can build a brand or quietly eat it. Points, Price Advantage and 3 for 2 also change basket behaviour: customers stockpile, mix categories and time purchases, all of which belongs in the forecast.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="boo-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="boo-closing">3 for 2 and retail media belong in a full paid plan; see our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -897,8 +899,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in Boots comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Beauty content that stays compliant</h2>
+            <p className="lead">Texture, shade, routine and results, shown honestly and within what cosmetics and health claims rules allow.</p>
           </div>
           <div className="boo-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +917,7 @@ export default function BootsSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="boo-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="boo-closing">Texture, shade and routine content standards sit on the <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -926,8 +928,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Boots, specification clarity, price and availability do much of the selling.</p>
+            <h2>Conversion in a replenishment category</h2>
+            <p className="lead">Replenishment is the prize: the second tube, the monthly vitamins, the shade bought again without a discount. The first order may come from an offer; the business is in the customer who returns at full price because the product, shade and routine were right.</p>
           </div>
           <div className="boo-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +953,7 @@ export default function BootsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="boo-closing boo-closing-navy">A brand that only trades during events quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="boo-closing boo-closing-navy">Discount-led beauty trains customers to stockpile and wait. Replenishment at a fair price is the healthier Advantage Card habit.</p>
         </div>
       </section>
 
@@ -962,8 +964,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. On Boots, ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Ratings, safety and account health</h2>
+            <p className="lead">Ratings, adverse comments, dispatch performance and content accuracy watched as Boots will watch them.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +978,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Boots year concentrates around January wellness, Mother’s Day, summer suncare, Black Friday beauty events and Christmas gifting. Planning range and stock around those moments decides a large share of the year.</p>
+            <h2>Hay fever to Christmas: the Boots year</h2>
+            <p className="lead">Hay fever, sun care, back to school, flu season, Christmas gifting: Boots demand is seasonal and predictable if you plan. Pollen counts, heatwaves, school illness and Christmas gifting are not surprises. Stock, claims approval and content simply have to be committed before them.</p>
           </div>
           <div className="boo-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +999,7 @@ export default function BootsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="boo-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating them as normal weeks is the common mistake.</p>
+          <p className="boo-closing">Hay fever, sun and flu seasons arrive on schedule. Claims approval and stock should not be the surprise.</p>
         </div>
       </section>
 
@@ -1008,8 +1010,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Boots growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else on Boots can start until the brand is approved and products are shoppable.</p>
+            <h2>How we work a Boots account</h2>
+            <p className="lead">Readiness and claims first, range argument second, trading third — and a straight answer if the route does not exist for your category. Where a category is closed or regulated beyond your route, we will tell you before content is written or stock is promised to anyone.</p>
           </div>
           <div className="boo-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1022,7 @@ export default function BootsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="boo-closing">Promoting a thin catalogue harder is the most common wasted effort on Boots. The foundations come first.</p>
+          <p className="boo-closing">Media spend behind unapproved claims or wrong shades buys returns faster. Compliance and content come first.</p>
         </div>
       </section>
 
@@ -1031,8 +1033,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Boots services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Boots help by category and goal</h2>
+            <p className="lead">Skincare, vitamins, baby, electrical beauty and fragrance each face different rules. Start with yours.</p>
           </div>
           <div className="boo-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1056,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Boots</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why health and beauty brands use us</h2>
+            <p className="lead">Compliance-literate, margin-aware and honest about curated access. That combination is the service.</p>
           </div>
           <div className="boo-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1077,8 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Boots results &amp; case studies</h2>
-            <p className="lead">Three UK brands with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Boots scenarios, illustrative only</h2>
+            <p className="lead">Illustrative scenarios, clearly labelled, with no invented sales or guaranteed listings.</p>
           </div>
           <div className="boo-case-grid">
             {cases.map((c) => (
@@ -1130,7 +1132,7 @@ export default function BootsSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Boots FAQs</h2>
+            <h2>Selling on Boots: your questions</h2>
             <p className="lead">Eight questions that come up in most Boots conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -1140,8 +1142,8 @@ export default function BootsSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section boo-page final-cta-blue boo-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Boots</h2>
-          <p className="lead">Book a Boots audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Get a Boots readiness review</h2>
+          <p className="lead">Send us the range, claims evidence and margins. We will assess supplier versus marketplace fit, compliance gaps and promotional economics, and tell you the first two things to fix. Bring the claims evidence as it stands, not as you hope it will look. Gaps found in a review are cheap; gaps found by Boots are not.</p>
           <div className="btn-row boo-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Boots audit

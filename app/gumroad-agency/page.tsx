@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Gumroad Agency | Digital Products, Courses & Memberships",
   description: "Gumroad agency for creators: digital products, courses, memberships, email workflows and Discover, with honest advice on fees and when to move.",
   alternates: { canonical: "https://dazzlecommerce.com/gumroad-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/gumroad-agency/",

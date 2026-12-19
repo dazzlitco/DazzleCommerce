@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "TradeIndia B2B Agency | Lead Generation & Seller Growth",
   description: "TradeIndia B2B agency for manufacturers and exporters: membership and catalogue strategy, product listings, enquiry quality, lead response and buyer visibility.",
   alternates: { canonical: "https://dazzlecommerce.com/tradeindia-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tradeindia-b2b-agency/",

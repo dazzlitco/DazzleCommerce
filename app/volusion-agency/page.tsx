@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Volusion Agency | Store Management, SEO & Growth",
   description: "Volusion agency for long-running hosted stores: management, SEO, PPC, CRO and design, with honest advice on plan limits, apps and migrating.",
   alternates: { canonical: "https://dazzlecommerce.com/volusion-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/volusion-agency/",

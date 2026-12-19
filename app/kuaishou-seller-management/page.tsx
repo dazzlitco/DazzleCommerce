@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kuaishou Seller Management Agency | China Live Commerce Growth",
   description: "Kuaishou seller management for brands entering China live and social commerce: Kuaishou Shop setup, short-video and livestream selling, creator partnerships, Mandarin content and fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/kuaishou-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kuaishou-seller-management/",

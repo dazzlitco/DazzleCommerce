@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Saleor Agency | GraphQL Commerce Management, SEO & Growth",
-  description: "Saleor agency for GraphQL-native headless stores: management, SEO, PPC, CRO, development and retention, with honest advice on Saleor Cloud, self-hosting and total cost.",
+  description: "Saleor agency for GraphQL-native commerce: Python and Django development, Saleor Cloud, channels, migration, SEO and store management.",
   alternates: { canonical: "https://dazzlecommerce.com/saleor-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/saleor-agency/",
     siteName: "Dazzle Commerce",
     title: "Saleor Agency | GraphQL Commerce Management, SEO & Growth",
-    description: "Saleor agency for GraphQL-native headless stores: management, SEO, PPC, CRO, development and retention, with honest advice on Saleor Cloud, self-hosting and total cost.",
+    description: "Saleor agency for GraphQL-native commerce: Python and Django development, Saleor Cloud, channels, migration, SEO and store management.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Saleor Agency | GraphQL Commerce Management, SEO & Growth",
-    description: "Saleor agency for GraphQL-native headless stores: management, SEO, PPC, CRO, development and retention, with honest advice on Saleor Cloud, self-hosting and total cost.",
+    description: "Saleor agency for GraphQL-native commerce: Python and Django development, Saleor Cloud, channels, migration, SEO and store management.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does Saleor cost?",
-    "a": "Saleor Core is open source, so self-hosting carries no licence fee — but infrastructure, the headless storefront, integrations and ongoing development are the real cost, and Saleor Cloud trades some of that operational burden for a subscription. There is no honest headline number without scoping your channels, catalog and team. We model total cost against revenue and say plainly if a hosted platform fits better."
+    "q": "How much does a Saleor build cost?",
+    "a": "Saleor itself is open source; Saleor Cloud is a subscription, and self-hosting swaps that fee for infrastructure and operations you staff. The larger cost is usually engineering — storefront, apps, integrations and upgrades — plus the trading work after launch. We scope in writing before quoting, because a single-channel store and a multi-brand programme share almost no numbers."
   },
   {
-    "q": "Is Saleor right for a team without developers?",
-    "a": "Saleor is an API, not a shop window. The storefront, checkout experience and much of the merchandising layer are yours to build and maintain, which suits teams with frontend capacity and punishes those without it. We assess that honestly before recommending it."
+    "q": "Saleor Cloud or self-hosted Saleor?",
+    "a": "Cloud gives you managed hosting, upgrades and environments, which suits teams who would rather spend engineering time on the storefront. Self-hosting suits strict data, infrastructure or customisation requirements, and asks you to run Django, Postgres, Redis and workers properly. We operate both and will argue the case either way."
   },
   {
-    "q": "Saleor or Shopify Plus or Medusa?",
-    "a": "Usually it turns on API control versus convenience. Saleor gives you a GraphQL-native backend, strong channel and multi-market modelling and no transaction-fee model, in exchange for owning the frontend and, if self-hosted, the infrastructure. Shopify trades control for speed; Medusa is the closest open-source alternative, Node-based and modular. We recommend on catalog, markets and engineering capacity — not billable hours."
+    "q": "Can you migrate us to Saleor?",
+    "a": "Yes. The careful part is the model: product types and attributes, variants, channels with their own pricing and availability, warehouses, customers and order history, then URLs and redirects. Imports are rehearsed against a staging environment before anyone touches production."
   },
   {
-    "q": "How long does a Saleor implementation take?",
-    "a": "Weeks to months depending on scope — discovery, storefront build, catalog and pricing configuration, payment and ERP integrations, data migration, testing and training. Timelines compress when scope is disciplined and expand when every legacy process must be replicated. We phase the build so trading starts on a solid core rather than waiting for everything at once."
+    "q": "Can you migrate us away from Saleor?",
+    "a": "Yes, and occasionally that is the right advice. If the team that justified a GraphQL platform has moved on, a hosted store may serve you better. We export cleanly through the API and protect rankings on the way out."
   },
   {
-    "q": "Can you take over a Saleor store another agency built?",
-    "a": "Yes. Onboarding starts with a documented audit: codebase and version position, GraphQL API and channels configuration, integrations, storefront performance and tracking reconciliation. You keep that document whether or not we continue, and it tells us both what we actually inherited."
+    "q": "Do we need Python developers in-house?",
+    "a": "Not necessarily, if you stay close to the core and extend through apps and webhooks — much of that work can be TypeScript. Fork the Django core, though, and you have hired yourself a Python maintenance obligation. We design to avoid that."
   },
   {
-    "q": "Do we need a custom headless storefront on Saleor?",
-    "a": "Saleor is headless by design, so some frontend is always yours — the question is how custom. A starter storefront, properly finished, serves many stores well; a fully bespoke build earns its cost when brand experience, multiple frontends or an app genuinely require it. We assess against your roadmap rather than selling the biggest build."
+    "q": "Is Saleor good for multi-country or multi-brand selling?",
+    "a": "Channels are one of its strongest ideas: separate currency, pricing, availability, language and fulfilment per market or brand over one catalogue and one Dashboard. The work is governing that catalogue so channels stay a feature rather than a copying exercise."
   },
   {
-    "q": "Can you migrate us to or from Saleor?",
-    "a": "Both directions. Migrations are scoped as projects: URL mapping and redirects per language, catalog and pricing data checks, customer and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves."
+    "q": "What storefront should we use with Saleor?",
+    "a": "Saleor ships no theme. Its Next.js storefront is a sensible starting point; bespoke frontends make sense for content-heavy, app-like or multi-frontend ambitions. We will tell you which you are actually in."
   },
   {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the store, data, domain, ad accounts and email platform, subject to any Saleor cloud contract. We work under our own logins, in your repositories where possible. If we part ways, our access is removed and everything stays with you, documented."
+    "q": "Who owns the store and the data?",
+    "a": "You do — code, database or Cloud project, domain, ad and email accounts. We work under our own logins and document apps, webhooks and configuration so handover is a folder, not a negotiation."
   }
 ];
 
@@ -66,29 +68,29 @@ const heroStats = [
   {
     "icon": "fa-solid fa-diagram-project",
     "value": "GraphQL",
-    "label": "API-native core"
+    "label": "One API for everything"
   },
   {
     "icon": "fa-solid fa-globe",
-    "value": "Channels",
-    "label": "Multi-market built in"
+    "value": "Python",
+    "label": "Django core, open source"
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "value": "+29%",
-    "label": "Organic revenue"
+    "value": "Channels",
+    "label": "Markets and brands, one catalogue"
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "value": "2.2s",
-    "label": "Mobile LCP"
+    "value": "Cloud",
+    "label": "Managed, or host it yourself"
   }
 ];
 
 const heroChecks = [
-  "Hosting and total cost scoped honestly — open-source core, cloud options and development weighed against trading needs",
-  "Graphql api, channels and warehouses configured as one operation, not a pile of disconnected code",
-  "Reporting by channel, language and margin, so expansion decisions rest on numbers rather than enthusiasm"
+  "Product types, attributes and channels modelled once, properly, instead of copied per market until nobody trusts the catalogue",
+  "Extensions built as apps and webhooks, so Saleor upgrades remain an event rather than a project",
+  "Storefront, SEO, feeds and retention handled by the team that can also read the schema"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Build cost, unclear return",
-    "body": "A headless programme signed before anyone checked whether the flexibility it buys is the flexibility you need."
+    "title": "A forked Django core",
+    "body": "One urgent change made inside Saleor itself, and every upgrade since has been a merge conflict with a deadline."
   },
   {
     "icon": "fa-solid fa-puzzle-piece",
-    "title": "Integration sprawl",
-    "body": "Apps, plugins and custom code overlapping until nobody knows which system owns pricing, stock or orders."
+    "title": "Product types by accretion",
+    "body": "Attributes added per campaign until filtering, feeds and the Dashboard all tell different stories."
   },
   {
     "icon": "fa-solid fa-arrow-up-from-bracket",
-    "title": "Upgrades deferred forever",
-    "body": "Version upgrades postponed because customisations were never documented and the storefront is coupled to old APIs."
+    "title": "Channels copied, not designed",
+    "body": "Five markets, five near-identical catalogues, and a price change that takes an afternoon and still misses one."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "One market, translated later",
-    "body": "A store built for one country, then machine-translated for others with local payment, tax and delivery ignored."
+    "title": "Webhooks failing politely",
+    "body": "Order events dropping into an unmonitored queue while the ERP and the store quietly diverge."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "B2B rules in spreadsheets",
-    "body": "Customer pricing, approvals and quotes maintained outside the platform that was chosen to handle them."
+    "title": "GraphQL queries that fetch the world",
+    "body": "Storefront pages requesting fields nobody renders, then blaming the backend for being slow."
   },
   {
     "icon": "fa-solid fa-pen-ruler",
-    "title": "Storefront content gone stale",
-    "body": "Landing pages built at launch and never touched, while campaigns point at generic category pages."
+    "title": "Checkout as an afterthought",
+    "body": "Address, shipping and payment steps assembled from examples, with local payment methods missing where they matter."
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "title": "Slow headless storefront",
-    "body": "Heavy frontend bundles and unoptimised media turning an API-first backend into a slow shop window."
+    "title": "Tax and payments left vague",
+    "body": "No clear owner for the tax app, payment app or the rules per channel, until finance asks a hard question."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "SEO lost in migration",
-    "body": "URL structure, canonicals and language versions mishandled moving onto or off the platform."
+    "title": "Warehouses that lie",
+    "body": "Stock allocated across warehouses and channels in ways the storefront cannot honestly promise."
   },
   {
     "icon": "fa-solid fa-cart-arrow-down",
-    "title": "Checkout friction",
-    "body": "Payment methods, shipping rules and account flows that ignore how each market actually buys."
+    "title": "Metadata as a junk drawer",
+    "body": "Business logic hidden in public and private metadata, undocumented and load-bearing."
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "title": "One-and-done customers",
-    "body": "Strong acquisition, weak repeat — no lifecycle automation by segment, channel or language."
+    "title": "No SEO because there is no plugin",
+    "body": "Sitemaps, canonicals, hreflang and schema assumed rather than built into the frontend."
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Stock that disagrees",
-    "body": "ERP, warehouse and storefront inventory drifting apart, so overselling and cancellations follow."
+    "title": "Dashboard access without governance",
+    "body": "Everyone an admin, no staff permissions worth the name, and no audit trail when prices change."
   },
   {
     "icon": "fa-solid fa-users-slash",
-    "title": "Split vendors",
-    "body": "A development agency, a marketing freelancer and an internal team each owning a slice, nobody owning the outcome."
+    "title": "Launch team gone, knowledge with them",
+    "body": "The agency that built the apps has left, and the webhooks are now folklore."
   }
 ];
 
@@ -162,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Saleor Management",
+    "title": "Saleor Store Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day store, catalog, merchandising and channel management on a documented weekly rhythm."
+    "body": "Products, channels, warehouses, vouchers and orders tended weekly, with changes you can audit."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
     "title": "Saleor Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition across search, paid, social, email and content, planned per channel and language."
+    "body": "Campaigns per channel and language, planned with the frontend capacity to actually land them."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
     "title": "Saleor SEO",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization in every language and market you sell in."
+    "body": "Rendering, structured data, hreflang and category content engineered into the storefront."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Saleor PPC & Paid Advertising",
+    "title": "Saleor PPC and Feeds",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds that are actually maintained."
+    "body": "Channel-aware product feeds for Google and Meta, priced and stocked from the API, not a spreadsheet."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
     "title": "Saleor CRO",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, search, cart and checkout optimization, tested rather than assumed."
+    "body": "Search, product page and checkout experiments shipped in your frontend on a short cycle."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "Saleor Email & Retention",
+    "title": "Saleor Retention",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing by segment and language, so the second order is cheaper than the first."
+    "body": "Customer and order webhooks feeding email and SMS by segment, channel and language."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
     "title": "Saleor Development",
     "href": "/ecommerce-development/",
-    "body": "Storefront and backend development, GraphQL API and integrations, upgrades and performance work."
+    "body": "Apps, webhooks, payment and tax integrations, upgrades, and un-forking cores that should never have been forked."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "Saleor Creative & Content",
+    "title": "Saleor Content and Creative",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and landing-page content, localised properly rather than translated at the last minute."
+    "body": "Product storytelling and landing pages with CMS tooling your merchandisers can drive."
   }
 ];
 
@@ -222,47 +224,47 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Catalogue Governance",
     "img": "/images/ecommerce-web-design-category-template.webp",
     "alt": "Laptop showing a candle and home fragrance category page grid",
     "items": [
-      "Product, variant and pricing updates across channels and markets",
-      "Categories, attributes and taxonomy kept to a defined structure",
-      "Merchandising — collections, cross-sells and accessories",
-      "Media management and image-quality checks"
+      "Product types and attributes with an owner and a naming convention",
+      "Variants, media and digital content kept complete per channel",
+      "Categories, collections and cross-sells merchandised deliberately",
+      "Attribute values checked before they reach filters and feeds"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Channels and Pricing",
     "img": "/images/fsh-merchandising.webp",
     "alt": "Flat lay of apparel and accessories styled for a product shoot",
     "items": [
-      "Channels, price lists and promotion configuration per market",
-      "B2B pricing, customer groups and approval flows",
-      "Content pages, navigation and landing pages in each language"
+      "Currency, pricing and availability set per channel, on purpose",
+      "Vouchers, promotions and gift cards tested before they go live",
+      "Tax configuration and shipping zones reviewed when markets change"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Orders & Fulfilment",
+    "title": "Orders and Warehouses",
     "img": "/images/b2b-capabilities.webp",
     "alt": "Cardboard boxes and packaging supplies stacked in a warehouse",
     "items": [
-      "Order states, payments and fulfilment status monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Returns, cancellations and exceptions reviewed daily"
+      "Order, payment and fulfilment states watched, webhooks included",
+      "Warehouse allocation and delivery promises kept honest",
+      "Returns, refunds and failed payments handled as a daily exception list"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Reporting per Channel",
     "img": "/images/ret-report.webp",
     "alt": "Laptop showing a cohort retention dashboard with repeat purchase data",
     "items": [
-      "Sales by channel, language, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Revenue and margin by channel, category and product",
+      "Conversion and repeat rate, reconciled to Saleor orders",
+      "A short list of next moves, ranked by impact and effort"
     ]
   }
 ];
@@ -273,95 +275,95 @@ const lanes: Lane[] = [
   {
     "labels": [
       "SEO",
-      "Google Ads",
-      "Meta Ads",
-      "Content"
+      "Channels",
+      "Feeds",
+      "Guides"
     ],
-    "title": "Traffic",
+    "title": "Be Found in Each Market",
     "img": "/images/ecommerce-audit-seo.webp",
     "alt": "Laptop showing search results for a gardening guide on a wooden desk",
-    "body": "Qualified sessions in each market and language you sell in, with landing and category content written for that audience rather than translated as an afterthought."
+    "body": "Localised category and guide pages per channel, with hreflang and schema built in — the dividend a headless frontend is supposed to pay."
   },
   {
     "labels": [
+      "Search",
       "CRO",
-      "UX",
-      "Product pages"
+      "Checkout"
     ],
-    "title": "Conversion",
+    "title": "Make the API Feel Effortless",
     "img": "/images/ecommerce-development-luxury-comforts-desktop.webp",
     "alt": "Desktop monitor showing a furniture storefront homepage on a styled desk",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, search and a checkout that shows local payment and delivery options early."
+    "body": "Lean GraphQL queries, fast filtering and a checkout rendered around how each market pays and takes delivery."
   },
   {
     "labels": [
+      "Webhooks",
       "Email",
-      "SMS",
-      "Retention"
+      "SMS"
     ],
-    "title": "Repeat Revenue",
+    "title": "Turn Events into Orders",
     "img": "/images/ret-email.webp",
     "alt": "Close-up of a smartphone showing an email inbox, where lifecycle marketing actually lands",
-    "body": "Second and third orders won by segment and language without paying for the click again — which is what makes the platform maths work."
+    "body": "Order and customer events flowing into lifecycle marketing, so the second purchase does not need a second click bought."
   }
 ];
 
 const buildItemsA = [
-  "Saleor implementation — hosting or cloud choice, phased launch planning",
-  "Headless storefront build and customisation with performance budgets",
-  "Multi-language, multi-currency and tax configuration per market",
-  "Migrations from Shopify, WooCommerce, Magento and custom platforms",
-  "Custom features assessed honestly against apps and existing modules"
+  "Saleor implementations on Saleor Cloud or your own infrastructure",
+  "Storefronts in Next.js, from Saleor's starter to fully bespoke",
+  "Channel architecture for countries, brands and B2B",
+  "Apps for payments, tax, search, reviews and fulfilment",
+  "Webhook pipelines with retries, signing and alerting"
 ];
 
 const buildItemsB = [
-  "B2B configuration — apps and webhooks, approvals and quote flows",
-  "API and system integrations — ERP, PIM, WMS, POS, CRM and payments",
-  "Custom GraphQL API where the platform genuinely cannot do the job",
-  "Performance optimization against Core Web Vitals and real device data",
-  "Upgrade management, staging workflow, monitoring and incident response"
+  "ERP, PIM, WMS and CRM integrations through the GraphQL API",
+  "Un-forking and upgrade programmes for inherited codebases",
+  "Query and caching performance work, frontend and backend",
+  "Staff permissions, environments and release discipline",
+  "Monitoring for the API, workers, webhooks and storefront"
 ];
 
 const journeyLabels = [
-  "Homepage",
+  "Search",
   "Category",
   "Product",
-  "Cart",
   "Checkout",
-  "Purchase"
+  "Payment",
+  "Repeat"
 ];
 
 const conversionCards = [
   {
     "title": "Discovery",
     "items": [
-      "Navigation and category structure per language",
-      "Search and filtering that stays fast at catalog scale",
-      "Category layout, content and sort logic"
+      "Navigation and categories per channel",
+      "Filters driven by governed attributes",
+      "Search that understands model numbers and misspellings"
     ]
   },
   {
-    "title": "Product",
+    "title": "Product Detail",
     "items": [
-      "Product-page structure and content order",
-      "Variant, stock and delivery messaging",
-      "Trust elements — reviews, guarantees, returns promise"
+      "Variant availability by warehouse, stated plainly",
+      "Channel pricing and promotions without arithmetic for the customer",
+      "Delivery, returns and reviews beside the buy button"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Basket and Address",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across B2C and B2B price rules",
-      "Accessories and cross-sells that do not interrupt the flow"
+      "Checkout object kept tidy as items and vouchers change",
+      "Address forms that match the country they are in",
+      "Shipping options priced before the final step"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Payment and Proof",
     "items": [
-      "Checkout fields, local payments and delivery clarity per market",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per channel, monitoring and documentation"
+      "Local payment apps, wallets and invoicing where expected",
+      "Experiments with a hypothesis, a sample and a stop rule",
+      "Releases monitored against conversion, not just errors"
     ]
   }
 ];
@@ -371,47 +373,47 @@ type StackCard = { icon: string; title: string; items: string[] };
 const stackCards: StackCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Payments and Tax",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "Stripe, Adyen and local payment apps",
+      "Tax calculation apps per market",
+      "Fraud and invoicing"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
-    "title": "Analytics",
+    "title": "Discovery",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "Algolia or similar search",
+      "Reviews and questions",
+      "Recommendations"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Operations",
+    "title": "Marketing",
     "items": [
-      "Inventory and order management",
-      "Carriers, rates and labels",
-      "Fulfilment and 3PL connections"
+      "Email and SMS from webhooks",
+      "Feeds for Google and Meta",
+      "Loyalty and referrals"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Operations",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "ERP, PIM and warehouse systems",
+      "Carriers and returns",
+      "Accounting reconciliation"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Measurement",
     "items": [
-      "CRM",
-      "ERP and PIM",
-      "Accounting and reconciliation"
+      "Server-side events and consent",
+      "Dashboards per channel",
+      "Error, webhook and uptime alerts"
     ]
   }
 ];
@@ -421,123 +423,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalog, SEO, paid media, CRO and retention, plus codebase, version position and integrations on Saleor. You keep the document either way."
+    "title": "Query First",
+    "body": "Schema, channels, product types, apps, webhooks and analytics examined before opinions are offered. You keep the audit."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per channel and language, so sequencing is argued on evidence."
+    "title": "Find the Drag",
+    "body": "Upgrade debt, catalogue sprawl, slow queries or thin traffic — sized in orders, not adjectives."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "Plan in Channels",
+    "body": "A roadmap per market and brand, ninety days detailed, engineering and trading on one board."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with development and upgrades going through staging before they touch the live store."
+    "title": "Release Small",
+    "body": "Apps, storefront and campaign changes in small, reviewed releases with a way back."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by channel and language, plus what we learned and what changes."
+    "title": "Report per Channel",
+    "body": "What moved, what did not, and what we are changing — reconciled to Saleor, not ad platforms alone."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add languages, channels or B2B segments once the operation can carry them."
+    "title": "Add Markets Calmly",
+    "body": "New channels once catalogue governance can carry them without copy-and-paste."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
     "goal": "Launch on Saleor",
-    "fit": "Implementation — hosting or cloud choice, storefront, catalog and integration setup, launch checklist and post-launch monitoring."
+    "fit": "Cloud or self-hosted, channel design, storefront and apps, phased to a tradable core."
   },
   {
-    "goal": "Sell in a new country",
-    "fit": "Market expansion — language, currency, tax, payment and carrier configuration with localised SEO from day one."
+    "goal": "Move to Saleor Cloud",
+    "fit": "Environment, data and app migration with the operational burden handed over properly."
+  },
+  {
+    "goal": "Un-fork the core",
+    "fit": "Customisations moved into apps, webhooks and metadata so upgrades become routine."
+  },
+  {
+    "goal": "Open new countries",
+    "fit": "Channels with local currency, tax, payments, language and SEO from the start."
+  },
+  {
+    "goal": "Run several brands",
+    "fit": "One catalogue and Dashboard, separate channels and storefronts where brands need them."
+  },
+  {
+    "goal": "Speed up the storefront",
+    "fit": "Query diets, caching, media and rendering measured on real devices."
   },
   {
     "goal": "Grow organic sales",
-    "fit": "Saleor SEO — technical foundation, language versions, category and product optimization in every market."
+    "fit": "Technical SEO plus category and guide content per channel."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
-  },
-  {
-    "goal": "Improve conversion rate",
-    "fit": "Saleor CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
-  },
-  {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by customer group and language."
-  },
-  {
-    "goal": "Fix upgrades and integrations",
-    "fit": "Technical clean-up — integration consolidation, upgrade catch-up and performance work on staging first."
-  },
-  {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane, channel and language on one plan, one forecast and one owner."
+    "goal": "Outsource the whole operation",
+    "fit": "Development, merchandising and marketing with one owner and one forecast."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "We Respect the Core",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "Catalogue People",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "Honest About Fit",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Channels Are a Strategy",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Webhooks With Alarms",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "Marketers Who Read Schemas",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "Upgrades Kept Boring",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Documentation, Not Folklore",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On Saleor these three are inseparable. Here they sit in one team, so the integration fix and the campaign change happen in the same week.",
-  "If Saleor is the wrong fit for your team or markets, we will say so and recommend the simpler platform instead of selling the bigger programme.",
-  "We report contribution after ad spend and COGS, by channel and language — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, Saleor and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging, version control, code review and rollback. No upgrades applied live on a Friday afternoon.",
-  "You own the store and the data. Reporting shows what we did, what it cost and what moved — including failures."
+  "Extensions live in apps and webhooks, where Saleor wants them. Your future upgrades stay upgrades.",
+  "Product types and attributes get governed like the commercial asset they are, because filters, feeds and SEO all inherit them.",
+  "If Shopify or Medusa fits your team better, the audit will say so. We would rather lose a build than staff a mismatch.",
+  "Markets and brands designed as channels with pricing and fulfilment logic, not cloned stores with flags on them.",
+  "Event pipelines are monitored, retried and alerted. Silent divergence between store and ERP is a choice, and we decline it.",
+  "The people planning campaigns know what a channel can and cannot do, so briefs arrive buildable.",
+  "Staging environments, rehearsed migrations and small releases. Drama is for competitors.",
+  "Apps, webhooks, metadata and configuration written down as we go, in your repositories and your accounts."
 ];
 
 type CaseStudy = {
@@ -555,77 +557,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Berghaus Living",
-    "sub": "Saleor — furniture, DE and NL",
+    "name": "Illustrative: a multi-brand retailer",
+    "sub": "Saleor — channels over one catalogue",
     "img": "/images/aus-ind-home.webp",
     "alt": "Bright living room with a grey sofa and floor-to-ceiling windows",
-    "challenge": "A German store expanding into the Netherlands with translated content, wrong tax treatment and checkout completion far behind the home market.",
-    "services": "Channel build, localised SEO and development.",
-    "strategy": "Treat the Netherlands as its own Saleor channel — language, currency, tax, payments and category content built for Dutch shoppers.",
-    "execution": "Channel configuration, hreflang, payment and carrier setup, feed reconciliation.",
-    "result": "Dutch organic revenue grew steadily over two quarters, with checkout completion close to the German channel.",
+    "challenge": "Three brands, three stores, one warehouse, and a product update process held together by spreadsheets.",
+    "services": "Channel architecture, catalogue governance and storefront work.",
+    "strategy": "One governed catalogue, a channel per brand with its own pricing and availability, frontends that share components but not identity.",
+    "execution": "Product-type clean-up, channel build, warehouse rules and Dashboard permissions.",
+    "result": "What this is meant to buy: one place to change a product, three shops that still feel like themselves. Illustrative, not a client result.",
     "metrics": [
       {
-        "value": "+29%",
-        "label": "Organic revenue"
+        "value": "One",
+        "label": "Catalogue to govern"
       },
       {
-        "value": "2",
-        "label": "Channels localised"
+        "value": "Per brand",
+        "label": "Price and availability"
       },
       {
-        "value": "2.2s",
-        "label": "Mobile LCP"
+        "value": "Shared",
+        "label": "Warehouse and team"
       }
     ]
   },
   {
-    "name": "Kranz Industrial",
-    "sub": "Saleor — B2B supplies",
+    "name": "Illustrative: an inherited fork",
+    "sub": "Saleor — un-forking and upgrades",
     "img": "/images/b2b-hero.webp",
     "alt": "A forklift moving pallets through a distribution warehouse",
-    "challenge": "Wholesale price lists maintained in spreadsheets and re-keyed into the store, so B2B customers saw prices nobody had agreed.",
-    "services": "B2B configuration, integrations and management.",
-    "strategy": "Channel-level price lists, customer-specific pricing via apps and webhooks, and ERP synchronisation so prices stop drifting.",
-    "execution": "Price-list rebuild, webhook integrations, ERP sync and dashboard training.",
-    "result": "Manual price work fell sharply and B2B repeat ordering moved online.",
+    "challenge": "A Django core modified under deadline pressure, upgrades skipped for two years, webhooks nobody could explain.",
+    "services": "Code audit, apps, webhook rebuild and an upgrade programme.",
+    "strategy": "Move each customisation to an app, a webhook or documented metadata, then climb versions on staging.",
+    "execution": "Inventory first, then small extractions with tests, monitoring and a rehearsed cutover.",
+    "result": "The prize is unglamorous: upgrades that take days and a team that stops fearing releases. Illustrative scenario only.",
     "metrics": [
       {
-        "value": "-38%",
-        "label": "Manual pricing"
+        "value": "Outside",
+        "label": "Custom logic, in apps"
       },
       {
-        "value": "+23%",
-        "label": "B2B repeat rate"
+        "value": "Current",
+        "label": "Version position"
       },
       {
-        "value": "ERP",
-        "label": "Prices synced"
+        "value": "Watched",
+        "label": "Webhooks and workers"
       }
     ]
   },
   {
-    "name": "Atelier Weiss",
-    "sub": "Saleor — fashion, storefront rebuild",
+    "name": "Illustrative: a B2C brand going abroad",
+    "sub": "Saleor Cloud — new channels, local payments",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Fashion studio with a clothing rack and styled garments",
-    "challenge": "A slow, ageing storefront on a sound Saleor backend, hurting rankings, conversion and every campaign pointed at it.",
-    "services": "Storefront development, CRO and retention.",
-    "strategy": "Rebuild the frontend against the existing GraphQL API with a performance budget, then fix the product-page experience the speed work exposed.",
-    "execution": "Next.js storefront, image pipeline, search rebuild and lifecycle flows.",
-    "result": "Mobile load time nearly halved and repeat rate rose within two quarters.",
+    "challenge": "A strong home market and international orders handled by apology: wrong currency, vague tax, slow delivery promises.",
+    "services": "Saleor Cloud channels, tax and payment apps, localised SEO.",
+    "strategy": "Add channels market by market, each with its currency, tax setup, payment methods and content, rather than translating the home store.",
+    "execution": "Channel configuration, hreflang and feeds, carrier rules and launch monitoring.",
+    "result": "Expansion as configuration and content, not a new platform each time. Illustrative, with no invented numbers.",
     "metrics": [
       {
-        "value": "-45%",
-        "label": "Mobile load time"
+        "value": "Per market",
+        "label": "Currency and tax"
       },
       {
-        "value": "+21%",
-        "label": "Repeat rate"
+        "value": "Local",
+        "label": "Payments and delivery"
       },
       {
-        "value": "2.0s",
-        "label": "Mobile LCP"
+        "value": "Managed",
+        "label": "Hosting and upgrades"
       }
     ]
   }
@@ -661,8 +663,8 @@ export default function SaleorAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Saleor Agency</Pill>
-              <h1>A Saleor Agency for Stores That Want GraphQL-Native Commerce Without the Overhead</h1>
-              <p className="lead">Management, marketing, development and creative for Saleor — an open-source, GraphQL-native headless commerce platform with a composable commerce API with channels, multi-currency and multi-language built in, plus a dashboard and app ecosystem. We run the trading as well as the technology, and we are honest about what headless freedom costs to operate.</p>
+              <h1>Saleor, Without Pretending GraphQL Runs the Shop for You</h1>
+              <p className="lead">Saleor is the open-source, GraphQL-native commerce platform built on Python and Django: one API for storefront, Dashboard and integrations, channels for each market or brand, and a headless frontend that is entirely yours. Run it on Saleor Cloud or host it yourself. Either way, somebody still has to model product types, mind the channels and make the storefront sell. That is the job we take.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -712,8 +714,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Saleor challenges we solve</h2>
-            <p className="lead">Saleor gives you real flexibility — GraphQL API, channels, warehouses, price lists — which also means configuration choices have operational consequences. Most of what goes wrong is integration sprawl and decisions nobody consciously made.</p>
+            <h2>The Saleor problems behind the elegant API</h2>
+            <p className="lead">Saleor rarely fails loudly. It drifts — attributes nobody governs, channels copied instead of designed, webhooks failing into a log no one opens.</p>
           </div>
           <div className="slr-prob-grid">
             {problems.map((p) => (
@@ -738,8 +740,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Saleor services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on Saleor specifically.</p>
+            <h2>Saleor work we take on, end to end</h2>
+            <p className="lead">Eight disciplines, one backlog. On Saleor the boundary between a merchandising request and a GraphQL query is thin, so we keep both in the same room.</p>
           </div>
           <div className="slr-services-grid">
             {services.map((s) => (
@@ -750,11 +752,7 @@ export default function SaleorAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="slr-closing">
-            Not sure where the money is leaking? A{" "}
-            <Link href="/contact/">Saleor audit</Link> covers all eight plus the integration inventory and upgrade position.
-            Package detail is on the <Link href="/pricing/">pricing page</Link>.
-          </p>
+          <p className="slr-closing">If you cannot tell whether channels, catalogue or storefront is the drag, a <Link href="/contact/">Saleor audit</Link> will. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 
@@ -765,8 +763,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>Saleor store management</h2>
-            <p className="lead">Everything that has to happen every week, in every channel and language, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <h2>Channels, catalogues and the Saleor Dashboard</h2>
+            <p className="lead">The Dashboard is good; the discipline around it is usually the missing piece. This is the weekly care of products, channels, warehouses and orders.</p>
           </div>
           <div className="slr-ops-grid">
             {opsCards.map((c) => (
@@ -783,10 +781,7 @@ export default function SaleorAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="slr-closing">
-            Same operating model as our{" "}
-            <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to the way Saleor GraphQL API, channels and B2B operations actually behave.
-          </p>
+          <p className="slr-closing">Our <Link href="/ecommerce-management/">eCommerce management</Link> discipline, applied to Saleor channels, warehouses, vouchers and the Dashboard.</p>
         </div>
       </section>
 
@@ -797,8 +792,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>Saleor marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On Saleor the first lane has a head start many brands waste: a storefront you fully control, where properly localised category content can be built exactly as search demand requires.</p>
+            <h2>Demand generation for a Saleor storefront</h2>
+            <p className="lead">Because the frontend is yours, search and campaign pages can be built around demand rather than a theme. We make sure that freedom gets used.</p>
           </div>
           <div className="slr-lanes-grid">
             {lanes.map((lane) => (
@@ -829,12 +824,7 @@ export default function SaleorAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="slr-closing">
-            Detail on each lane lives on{" "}
-            <Link href="/ecommerce-marketing/">eCommerce marketing</Link>,{" "}
-            <Link href="/conversion-rate-optimization/">CRO</Link> and{" "}
-            <Link href="/email-retention-marketing/">email &amp; retention</Link>.
-          </p>
+          <p className="slr-closing">Read the underlying methods under <Link href="/ecommerce-marketing/">eCommerce marketing</Link>, <Link href="/conversion-rate-optimization/">CRO</Link> and <Link href="/email-retention-marketing/">email &amp; retention</Link>.</p>
         </div>
       </section>
 
@@ -845,8 +835,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>Saleor development &amp; technology</h2>
-            <p className="lead">Saleor is open source at its core, so the work is storefront, GraphQL API, APIs and upgrades rather than fighting a closed platform — planned around the operation the business has to run commercially.</p>
+            <h2>Extending Saleor with apps and webhooks</h2>
+            <p className="lead">Saleor asks you to extend it from outside — apps, webhooks, metadata and the API — rather than forking the core. Done well, upgrades stay boring. Done badly, you own a private fork.</p>
           </div>
           <Image
             className="slr-build-img"
@@ -855,16 +845,12 @@ export default function SaleorAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="slr-build-intro">Ten areas we work in on Saleor. The integration inventory and upgrade position are where most engagements start, because they are usually where cost and risk quietly accumulate.</p>
+          <p className="slr-build-intro">Ten areas, with one rule throughout: extend Saleor through apps, webhooks and the API, and leave the Django core alone so upgrades stay routine.</p>
           <div className="slr-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
           </div>
-          <p className="slr-closing">
-            The full engineering process, stack and QA approach sits on our{" "}
-            <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link>{" "}
-            page.
-          </p>
+          <p className="slr-closing">How we engineer, review and test is covered on the <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link> page.</p>
         </div>
       </section>
 
@@ -875,8 +861,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>Saleor CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and on a multi-language store it leaks in several markets at once. We measure which step and which language leaks most before changing anything.</p>
+            <h2>From product query to paid checkout</h2>
+            <p className="lead">Checkout in Saleor is an API object your frontend renders. Every step, address form and payment app is therefore testable, and every shortcut is visible to customers.</p>
           </div>
           <div className="slr-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -903,10 +889,7 @@ export default function SaleorAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="slr-closing slr-closing-navy">
-            Saleor checkout and promotion logic are configurable enough to help or to hurt. We change them against evidence, using the method on the{" "}
-            <Link href="/conversion-rate-optimization/">CRO page</Link>.
-          </p>
+          <p className="slr-closing slr-closing-navy">A GraphQL checkout rewards measurement: every step can be instrumented and tested, using the approach on our <Link href="/conversion-rate-optimization/">CRO page</Link>.</p>
         </div>
       </section>
 
@@ -917,8 +900,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>Saleor apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every integration is code to maintain and a contract to renew.</p>
+            <h2>Payments, tax, search and the rest of the stack</h2>
+            <p className="lead">Stripe or Adyen for payments, a tax app, search, email, ERP: Saleor's app model makes the stack explicit. We keep it short and monitored.</p>
           </div>
           <div className="slr-stack-grid">
             {stackCards.map((c) => (
@@ -928,7 +911,7 @@ export default function SaleorAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="slr-closing">Every engagement starts with an integration audit. Across recent Saleor stores we have taken on, consolidation typically removes duplicate services and fragile custom code with no loss of function.</p>
+          <p className="slr-closing">An app and webhook inventory comes first. What is monitored, what is retrying and what nobody owns should be known before new integrations are added.</p>
         </div>
       </section>
 
@@ -939,8 +922,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Saleor growth process</h2>
-            <p className="lead">Six steps. On Saleor the audit has to cover codebase, upgrades and integrations as well as marketing, because a pricing rule or a slow storefront can cap a whole channel's conversion rate.</p>
+            <h2>How a Saleor engagement unfolds</h2>
+            <p className="lead">We start by querying the thing — schema, channels, catalogue quality and analytics — before recommending a programme of work.</p>
           </div>
           <div className="slr-steps-grid">
             {steps.map((s) => (
@@ -951,7 +934,7 @@ export default function SaleorAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="slr-closing">The audit covers store, SEO, paid media, CRO, retention and technology together. On Saleor the constraint is as often configuration as it is traffic.</p>
+          <p className="slr-closing">Schema, channels, product types, traffic and conversion in one audit — on Saleor, catalogue governance and marketing performance are the same conversation.</p>
         </div>
       </section>
 
@@ -962,8 +945,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>Saleor services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most stores need two of these, not all eight.</p>
+            <h2>Matching Saleor work to the quarter you are in</h2>
+            <p className="lead">Some quarters need an upgrade, some need traffic, some need a channel for a new country. Start where the money is actually stuck.</p>
           </div>
           <div className="slr-compare-head">
             <h4>Your goal</h4>
@@ -988,8 +971,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your Saleor agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Reasons merchants stay with us on Saleor</h2>
+            <p className="lead">Python engineers who read conversion reports, and marketers who know what a product type is. That overlap is the whole pitch.</p>
           </div>
           <div className="slr-why-grid">
             {whyUs.map((w, i) => (
@@ -1009,8 +992,8 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Saleor results &amp; case studies</h2>
-            <p className="lead">Three Saleor engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Saleor in practice: three illustrative builds</h2>
+            <p className="lead">Illustrative scenarios, clearly labelled — the decisions a Saleor project forces and how we would work through them, without fabricated percentages.</p>
           </div>
           <div className="slr-case-grid">
             {cases.map((c) => (
@@ -1074,7 +1057,7 @@ export default function SaleorAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Saleor FAQs</h2>
+            <h2>Saleor Cloud, migration and cost questions</h2>
             <p className="lead">
               Eight questions that come up in most Saleor conversations. More on{" "}
               <Link href="/faqs/">our full FAQ page</Link>.
@@ -1087,8 +1070,8 @@ export default function SaleorAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section slr-page final-cta-blue slr-cta">
         <div className="container">
-          <h2>Find out what your Saleor store is costing you</h2>
-          <p className="lead">Book a Saleor audit. We will review the store, codebase, upgrade position, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Before you commit to Saleor, talk to us</h2>
+          <p className="lead">Bring us the GraphQL endpoint, the storefront and the awkward questions. We will tell you whether Saleor, Saleor Cloud or something simpler fits, and what the first two fixes should be.</p>
           <div className="btn-row slr-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Saleor audit

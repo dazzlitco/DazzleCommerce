@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Medusa Agency | Headless Commerce Management, SEO & Growth",
-  description: "Medusa agency for open-source headless stores: management, SEO, PPC, CRO, development and retention, with honest advice on self-hosting, Medusa Cloud and total cost.",
+  description: "Medusa agency for Node.js and TypeScript headless commerce: Medusa 2.0 modules, storefront development, migration, SEO and trading management.",
   alternates: { canonical: "https://dazzlecommerce.com/medusa-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/medusa-agency/",
     siteName: "Dazzle Commerce",
     title: "Medusa Agency | Headless Commerce Management, SEO & Growth",
-    description: "Medusa agency for open-source headless stores: management, SEO, PPC, CRO, development and retention, with honest advice on self-hosting, Medusa Cloud and total cost.",
+    description: "Medusa agency for Node.js and TypeScript headless commerce: Medusa 2.0 modules, storefront development, migration, SEO and trading management.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Medusa Agency | Headless Commerce Management, SEO & Growth",
-    description: "Medusa agency for open-source headless stores: management, SEO, PPC, CRO, development and retention, with honest advice on self-hosting, Medusa Cloud and total cost.",
+    description: "Medusa agency for Node.js and TypeScript headless commerce: Medusa 2.0 modules, storefront development, migration, SEO and trading management.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does Medusa cost?",
-    "a": "The Medusa core is open source under the MIT licence, so there is no platform licence fee to start — but that is not the same as free. Hosting or Medusa Cloud, the headless storefront build, integrations, payment fees and ongoing development are the real bill, and they need a developer-capable team. We scope total cost of ownership against revenue before recommending it."
+    "q": "What does Medusa development cost?",
+    "a": "The core is MIT-licensed, so there is no licence line to budget. The money goes on engineering: module and workflow work, the storefront, integrations, hosting or Medusa Cloud, and the upgrades that keep you current. A focused build on the Next.js starter is a different budget from a multi-region B2B programme, so we price against a written scope rather than a platform tariff."
   },
   {
-    "q": "Is Medusa right for a team without developers?",
-    "a": "Medusa rewards teams with genuine development capacity. Without it, upgrades, integrations and storefront changes queue behind whoever can code, and a hosted platform would have served you better. We will say that plainly in the audit."
+    "q": "Should we upgrade to Medusa 2.0?",
+    "a": "If you are still on v1, plan it rather than postponing it indefinitely. Medusa 2.0 rebuilt the core around standalone modules, links and workflows, so old plugins and services need rework, not a version bump. We inventory every customisation first, then decide what the new modules now give you for free and what genuinely has to be rewritten."
   },
   {
-    "q": "Medusa or Shopify Plus or Saleor?",
-    "a": "Usually it turns on control versus convenience. Medusa gives you an open-source, modular backend and complete storefront freedom with no transaction-fee model, in exchange for owning hosting, upgrades and frontend development. Shopify trades that control for speed and simplicity; Saleor is the closest open-source alternative, GraphQL-native and Python-based. We recommend on your catalog, markets and engineering capacity — not on which generates more billable build."
+    "q": "Medusa Cloud or self-hosting?",
+    "a": "Medusa Cloud removes much of the infrastructure burden; self-hosting keeps everything in your own cloud account and asks you to run Postgres, Redis, workers, deploys and monitoring properly. We choose on your team, data requirements and appetite for operations, not on ideology — and we can run either."
   },
   {
-    "q": "How long does a Medusa implementation take?",
-    "a": "Weeks to months depending on scope — discovery, storefront build, catalog and pricing configuration, payment and ERP integrations, data migration, testing and training. Timelines compress when scope is disciplined and expand when every legacy process must be replicated. We phase the build so trading starts on a solid core rather than waiting for everything at once."
+    "q": "Can you migrate us to Medusa from Shopify, WooCommerce or Magento?",
+    "a": "Yes, and the data model is the work: products and variants into the Product module, price lists and currencies into Pricing, stock into Inventory and stock locations, plus customers, order history and redirects. We rehearse the import on staging and agree a rankings-protection plan before cutover."
   },
   {
-    "q": "Can you take over a Medusa store another agency built?",
-    "a": "Yes. Onboarding starts with a documented audit: codebase and version position, modules and workflows configuration, integrations, storefront performance and tracking reconciliation. You keep that document whether or not we continue, and it tells us both what we actually inherited."
+    "q": "Can you migrate us off Medusa?",
+    "a": "Also yes. If engineering capacity has shrunk and a hosted platform now fits better, we will say so and move you cleanly — catalogue, customers, URLs and integrations — rather than defending a codebase that no longer suits the business."
   },
   {
-    "q": "Do we need a custom headless storefront on Medusa?",
-    "a": "Medusa is headless by design, so some frontend is always yours — the question is how custom. A starter storefront, properly finished, serves many stores well; a fully bespoke build earns its cost when brand experience, multiple frontends or an app genuinely require it. We assess against your roadmap rather than selling the biggest build."
+    "q": "Is Medusa suitable for B2B or a marketplace?",
+    "a": "It is one of the more credible open-source answers, because customer groups, price lists, sales channels and custom modules let you model contract pricing, approvals or vendors instead of bending a retail checkout. Suitable is not the same as out of the box, though; those flows are designed and built, and we scope them honestly."
   },
   {
-    "q": "Can you migrate us to or from Medusa?",
-    "a": "Both directions. Migrations are scoped as projects: URL mapping and redirects per language, catalog and pricing data checks, customer and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves."
+    "q": "Do we need a custom storefront, or is the starter enough?",
+    "a": "Medusa ships no theme, so a frontend is always yours. The Next.js starter, properly finished, carries many stores; a bespoke storefront earns its cost when brand experience, content commerce, an app or several frontends over one backend demand it."
   },
   {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the store, data, domain, ad accounts and email platform, subject to any Medusa cloud contract. We work under our own logins, in your repositories where possible. If we part ways, our access is removed and everything stays with you, documented."
+    "q": "Who owns the code, data and accounts?",
+    "a": "You do. Work happens in your repositories where possible, under our own logins, with the database, domain, ad accounts and email platform in your name. If we part ways you keep a documented codebase, not a hostage."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-code",
-    "value": "Node/TS",
-    "label": "Developer-first core"
+    "value": "Node + TS",
+    "label": "One language, front to back"
   },
   {
     "icon": "fa-solid fa-plug",
-    "value": "API",
-    "label": "Headless storefront"
+    "value": "2.0",
+    "label": "Standalone commerce modules"
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "value": "+24%",
-    "label": "Conversion rate"
+    "value": "MIT",
+    "label": "Open-source core, no licence"
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "value": "2.1s",
-    "label": "Mobile LCP"
+    "value": "API-first",
+    "label": "Store and Admin APIs"
   }
 ];
 
 const heroChecks = [
-  "Hosting and total cost scoped honestly — open-source core, cloud options and development weighed against trading needs",
-  "Modules, workflows and admin dashboard configured as one operation, not a pile of disconnected code",
-  "Reporting by channel, language and margin, so expansion decisions rest on numbers rather than enthusiasm"
+  "Modules, links and workflows modelled around your operation — not custom code where Medusa 2.0 already has an answer",
+  "Upgrades, staging and monitoring treated as trading infrastructure, because an unpatched backend is a revenue risk",
+  "SEO, feeds, CRO and retention run by the same team that can actually change the checkout"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Build cost, unclear return",
-    "body": "A headless programme signed before anyone checked whether the flexibility it buys is the flexibility you need."
+    "title": "A v1 codebase nobody dares upgrade",
+    "body": "Plugins and services written for the old architecture, so every Medusa release widens the gap you will eventually pay to close."
   },
   {
     "icon": "fa-solid fa-puzzle-piece",
-    "title": "Integration sprawl",
-    "body": "Apps, plugins and custom code overlapping until nobody knows which system owns pricing, stock or orders."
+    "title": "Workflows no one can trace",
+    "body": "Order, payment and fulfilment steps scattered across subscribers and custom code until a failed capture takes a day to diagnose."
   },
   {
     "icon": "fa-solid fa-arrow-up-from-bracket",
-    "title": "Upgrades deferred forever",
-    "body": "Version upgrades postponed because customisations were never documented and the storefront is coupled to old APIs."
+    "title": "Modules bent out of shape",
+    "body": "Pricing or Inventory hacked for one promotion, instead of a link, a price list or a small custom module with clean boundaries."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "One market, translated later",
-    "body": "A store built for one country, then machine-translated for others with local payment, tax and delivery ignored."
+    "title": "The starter storefront, shipped as-is",
+    "body": "Demo components, demo checkout and demo metadata still in production a year after launch."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "B2B rules in spreadsheets",
-    "body": "Customer pricing, approvals and quotes maintained outside the platform that was chosen to handle them."
+    "title": "Postgres and Redis left to fend for themselves",
+    "body": "No connection tuning, no worker monitoring, event queues backing up quietly behind a healthy-looking homepage."
   },
   {
     "icon": "fa-solid fa-pen-ruler",
-    "title": "Storefront content gone stale",
-    "body": "Landing pages built at launch and never touched, while campaigns point at generic category pages."
+    "title": "Sales channels in name only",
+    "body": "One catalogue and one price list pushed at every market, with tax, currency and delivery sorted out by apology email."
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "title": "Slow headless storefront",
-    "body": "Heavy frontend bundles and unoptimised media turning an API-first backend into a slow shop window."
+    "title": "Stock locations that disagree",
+    "body": "Inventory module, warehouse and storefront each telling a different story, so overselling becomes a customer-service job."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "SEO lost in migration",
-    "body": "URL structure, canonicals and language versions mishandled moving onto or off the platform."
+    "title": "Admin extensions your team avoids",
+    "body": "Merchandisers exporting to spreadsheets because the Admin was never extended for how they actually work."
   },
   {
     "icon": "fa-solid fa-cart-arrow-down",
-    "title": "Checkout friction",
-    "body": "Payment methods, shipping rules and account flows that ignore how each market actually buys."
+    "title": "Headless, but slow",
+    "body": "An API-first backend behind an overweight frontend bundle, unoptimised images and server calls that should have been cached."
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "title": "One-and-done customers",
-    "body": "Strong acquisition, weak repeat — no lifecycle automation by segment, channel or language."
+    "title": "SEO treated as a plugin you forgot",
+    "body": "No sitemap discipline, canonicals or structured data, because on Medusa nobody installs those for you."
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Stock that disagrees",
-    "body": "ERP, warehouse and storefront inventory drifting apart, so overselling and cancellations follow."
+    "title": "Integrations without owners",
+    "body": "ERP, PIM and payment providers connected at launch and unmonitored since, failing silently at the worst moment."
   },
   {
     "icon": "fa-solid fa-users-slash",
-    "title": "Split vendors",
-    "body": "A development agency, a marketing freelancer and an internal team each owning a slice, nobody owning the outcome."
+    "title": "Two vendors, one argument",
+    "body": "Developers blaming marketing, marketing blaming the roadmap, and the store's number owned by neither."
   }
 ];
 
@@ -162,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Medusa Management",
+    "title": "Medusa Store Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day store, catalog, merchandising and channel management on a documented weekly rhythm."
+    "body": "Catalogue, price lists, promotions, sales channels and stock locations run on a weekly rhythm your team can see."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
     "title": "Medusa Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition across search, paid, social, email and content, planned per channel and language."
+    "body": "Search, paid, social and content planned per market, with landing pages the frontend team can actually ship."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
     "title": "Medusa SEO",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization in every language and market you sell in."
+    "body": "Rendering, sitemaps, canonicals, schema and category content — built into the storefront, since there is no SEO app to install."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Medusa PPC & Paid Advertising",
+    "title": "Medusa PPC and Product Feeds",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds that are actually maintained."
+    "body": "Feeds generated from the Product and Pricing modules, kept honest on stock and price, then Search, Shopping and Meta on top."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
     "title": "Medusa CRO",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, search, cart and checkout optimization, tested rather than assumed."
+    "body": "Product page, cart and checkout experiments, implemented in your frontend rather than queued behind another agency."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "Medusa Email & Retention",
+    "title": "Medusa Email and Retention",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing by segment and language, so the second order is cheaper than the first."
+    "body": "Order and customer events wired into lifecycle flows by segment and language, so repeat revenue is not an afterthought."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
     "title": "Medusa Development",
     "href": "/ecommerce-development/",
-    "body": "Storefront and backend development, modules and integrations, upgrades and performance work."
+    "body": "Custom modules, workflows, Admin extensions, payment and fulfilment providers, upgrades and performance work."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "Medusa Creative & Content",
+    "title": "Medusa Creative and Content",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and landing-page content, localised properly rather than translated at the last minute."
+    "body": "Product and campaign content localised properly, with a CMS setup merchandisers can use without a developer ticket."
   }
 ];
 
@@ -222,47 +224,47 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Catalogue and Pricing",
     "img": "/images/fsh-merchandising.webp",
     "alt": "Flat lay of apparel and accessories styled for a product shoot",
     "items": [
-      "Product, variant and pricing updates across channels and markets",
-      "Categories, attributes and taxonomy kept to a defined structure",
-      "Merchandising — collections, cross-sells and accessories",
-      "Media management and image-quality checks"
+      "Products, variants and options kept to a taxonomy someone designed on purpose",
+      "Price lists for sales, customer groups and contract terms, with end dates",
+      "Collections, categories and cross-sells merchandised, not merely imported",
+      "Media and attribute completeness checked before campaigns point at a page"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Admin and Configuration",
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare products and a jade roller laid out as a daily routine",
     "items": [
-      "Workflows, store API and promotion configuration per market",
-      "B2B pricing, customer groups and approval flows",
-      "Content pages, navigation and landing pages in each language"
+      "Sales channels, regions, tax and currencies configured per market",
+      "Promotions and campaigns set up in the Promotion module, tested before they go live",
+      "Admin extensions and widgets where your team's workflow needs them"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Orders & Fulfilment",
+    "title": "Orders and Fulfilment",
     "img": "/images/ecommerce-web-design-category-template.webp",
     "alt": "Laptop showing a candle and home fragrance category page grid",
     "items": [
-      "Order states, payments and fulfilment status monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Returns, cancellations and exceptions reviewed daily"
+      "Order, payment and fulfilment states watched, including the workflows behind them",
+      "Stock locations, shipping options and delivery promises kept accurate",
+      "Returns, exchanges and failed captures reviewed as exceptions, daily"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Reporting That Reconciles",
     "img": "/images/ret-unbox.webp",
     "alt": "Hands holding a branded delivery box, the unboxing moment that sets up a second order",
     "items": [
-      "Sales by channel, language, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Revenue by channel, region and category, tied back to Medusa orders",
+      "Conversion, average order value and repeat rate, with the caveats stated",
+      "Next actions ranked by likely impact against engineering effort"
     ]
   }
 ];
@@ -273,95 +275,95 @@ const lanes: Lane[] = [
   {
     "labels": [
       "SEO",
-      "Google Ads",
-      "Meta Ads",
+      "Feeds",
+      "Paid search",
       "Content"
     ],
-    "title": "Traffic",
+    "title": "Earn the Visit",
     "img": "/images/ecommerce-creative-content-buying-guides.webp",
     "alt": "Desktop monitor showing mobile content layouts in a bright office",
-    "body": "Qualified sessions in each market and language you sell in, with landing and category content written for that audience rather than translated as an afterthought."
+    "body": "A frontend you control can publish the category and guide pages search demand actually asks for, in each language, rendered fast enough to rank."
   },
   {
     "labels": [
       "CRO",
-      "UX",
-      "Product pages"
+      "Checkout",
+      "Search"
     ],
-    "title": "Conversion",
+    "title": "Convert the Visit",
     "img": "/images/ecommerce-development-luxury-comforts-desktop.webp",
     "alt": "Desktop monitor showing a furniture storefront homepage on a styled desk",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, search and a checkout that shows local payment and delivery options early."
+    "body": "Site search, filtering, product pages and a cart you own outright — so friction can be removed in code, not worked around with apps."
   },
   {
     "labels": [
       "Email",
-      "SMS",
-      "Retention"
+      "Events",
+      "Loyalty"
     ],
-    "title": "Repeat Revenue",
+    "title": "Bring Them Back",
     "img": "/images/ecommerce-audit-seo.webp",
     "alt": "Laptop showing search results for a gardening guide on a wooden desk",
-    "body": "Second and third orders won by segment and language without paying for the click again — which is what makes the platform maths work."
+    "body": "Customer and order events flowing into lifecycle marketing, which is where an open-source build starts paying its engineering bill."
   }
 ];
 
 const buildItemsA = [
-  "Medusa implementation — hosting or cloud choice, phased launch planning",
-  "Headless storefront build and customisation with performance budgets",
-  "Multi-language, multi-currency and tax configuration per market",
-  "Migrations from Shopify, WooCommerce, Magento and custom platforms",
-  "Custom features assessed honestly against apps and existing modules"
+  "Medusa 2.0 implementations, on Medusa Cloud or your own infrastructure",
+  "v1 to 2.0 upgrades, with every plugin and service inventoried first",
+  "Next.js storefronts, from a finished starter to a bespoke frontend",
+  "Custom modules and module links with boundaries the next developer will thank you for",
+  "Workflows for orders, approvals, quotes and fulfilment that can be traced when they fail"
 ];
 
 const buildItemsB = [
-  "B2B configuration — regions, approvals and quote flows",
-  "API and system integrations — ERP, PIM, WMS, POS, CRM and payments",
-  "Custom modules where the platform genuinely cannot do the job",
-  "Performance optimization against Core Web Vitals and real device data",
-  "Upgrade management, staging workflow, monitoring and incident response"
+  "Payment, tax and fulfilment providers, including the local ones your markets expect",
+  "ERP, PIM, WMS, POS and CRM integrations with retries, logging and alerts",
+  "Admin extensions, widgets and custom routes for your merchandisers",
+  "Postgres, Redis, workers and caching tuned against real traffic",
+  "Staging, code review, migrations and rollback as standard practice"
 ];
 
 const journeyLabels = [
-  "Homepage",
-  "Category",
+  "Land",
+  "Browse",
   "Product",
   "Cart",
   "Checkout",
-  "Purchase"
+  "Return"
 ];
 
 const conversionCards = [
   {
-    "title": "Discovery",
+    "title": "Finding Products",
     "items": [
-      "Navigation and category structure per language",
-      "Search and filtering that stays fast at catalog scale",
-      "Category layout, content and sort logic"
+      "Navigation and categories per sales channel",
+      "Search and filters that stay quick at catalogue scale",
+      "Category content written for buyers, not only crawlers"
     ]
   },
   {
-    "title": "Product",
+    "title": "The Product Page",
     "items": [
-      "Product-page structure and content order",
-      "Variant, stock and delivery messaging",
-      "Trust elements — reviews, guarantees, returns promise"
+      "Variant, stock-location and delivery messaging that is true",
+      "Price-list and promotion display without surprises",
+      "Reviews, guarantees and returns where doubt actually happens"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Cart in Your Code",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across B2C and B2B price rules",
-      "Accessories and cross-sells that do not interrupt the flow"
+      "Cart behaviour under B2C and contract pricing alike",
+      "Accessories and bundles that do not hijack the flow",
+      "Mobile tap targets and a sticky add-to-cart that earns its place"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Checkout and Testing",
     "items": [
-      "Checkout fields, local payments and delivery clarity per market",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per channel, monitoring and documentation"
+      "Local payment providers and shipping options shown early",
+      "Experiments with a hypothesis and a stop rule",
+      "Releases through staging, monitored after they land"
     ]
   }
 ];
@@ -371,47 +373,47 @@ type StackCard = { icon: string; title: string; items: string[] };
 const stackCards: StackCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Discovery",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "Search engines such as Algolia or Meilisearch",
+      "Recommendations and merchandising",
+      "Reviews and user content"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
-    "title": "Analytics",
+    "title": "Marketing",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "Email and SMS fed by Medusa events",
+      "Loyalty, referrals and affiliates",
+      "Product feeds for Google and Meta"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Operations",
+    "title": "Measurement",
     "items": [
-      "Inventory and order management",
-      "Carriers, rates and labels",
-      "Fulfilment and 3PL connections"
+      "Server-side tracking from the backend",
+      "Dashboards reconciled to orders",
+      "Error and uptime monitoring"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Operations",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "ERP, PIM and warehouse systems",
+      "Carriers, labels and returns portals",
+      "Accounting and reconciliation"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Service",
     "items": [
-      "CRM",
-      "ERP and PIM",
-      "Accounting and reconciliation"
+      "Helpdesk with order context",
+      "CMS for content commerce",
+      "Customer data and consent"
     ]
   }
 ];
@@ -421,123 +423,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalog, SEO, paid media, CRO and retention, plus codebase, version position and integrations on Medusa. You keep the document either way."
+    "title": "Read the Repository",
+    "body": "Version, modules, custom code, integrations and hosting, alongside catalogue, traffic and conversion. The document is yours either way."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per channel and language, so sequencing is argued on evidence."
+    "title": "Name the Constraint",
+    "body": "Upgrade debt, a slow frontend, thin search presence or a checkout leak — sized, so we argue about evidence rather than taste."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "Sequence the Roadmap",
+    "body": "Ninety days in detail, a year in outline, with engineering and trading work on one board and named owners."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with development and upgrades going through staging before they touch the live store."
+    "title": "Ship Weekly",
+    "body": "Storefront, module and campaign changes through staging and review, in small releases you can roll back."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by channel and language, plus what we learned and what changes."
+    "title": "Measure Honestly",
+    "body": "Revenue, conversion and repeat rate by channel and region, plus what we tried that did not work."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add languages, channels or B2B segments once the operation can carry them."
+    "title": "Extend Carefully",
+    "body": "New regions, channels or B2B flows once the core is stable enough to carry them without heroics."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on Medusa",
-    "fit": "Implementation — hosting or cloud choice, storefront, catalog and integration setup, launch checklist and post-launch monitoring."
+    "goal": "Launch on Medusa 2.0",
+    "fit": "Architecture, modules, storefront and integrations, phased so trading starts on a solid core."
   },
   {
-    "goal": "Sell in a new country",
-    "fit": "Market expansion — language, currency, tax, payment and carrier configuration with localised SEO from day one."
+    "goal": "Escape a v1 codebase",
+    "fit": "Upgrade inventory, plugin-by-plugin decisions and a migration plan with a rehearsal."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "Medusa SEO — technical foundation, language versions, category and product optimization in every market."
+    "goal": "Open a new market",
+    "fit": "Region, currency, tax, payment and fulfilment configuration with localised SEO from day one."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Sell B2B properly",
+    "fit": "Customer groups, contract price lists, quote and approval workflows, ERP sync."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "Medusa CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Fix a slow storefront",
+    "fit": "Frontend bundle, caching, media and API calls measured on real devices, then budgeted."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by customer group and language."
+    "goal": "Grow organic revenue",
+    "fit": "Technical SEO in the frontend plus category and guide content per language."
   },
   {
-    "goal": "Fix upgrades and integrations",
-    "fit": "Technical clean-up — integration consolidation, upgrade catch-up and performance work on staging first."
+    "goal": "Stop integration fires",
+    "fit": "Logging, retries and alerts on ERP, payment and fulfilment connections."
   },
   {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane, channel and language on one plan, one forecast and one owner."
+    "goal": "Hand over the whole store",
+    "fit": "Development, trading and marketing under one team, one forecast and one owner."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "TypeScript Is Our Home Turf",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "Commerce Before Code",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "We Will Talk You Out of Medusa",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Margin, Not ROAS Theatre",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Upgrades Without Drama",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "One Board, One Owner",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "Documented as We Go",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Your Repository, Your Data",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On Medusa these three are inseparable. Here they sit in one team, so the integration fix and the campaign change happen in the same week.",
-  "If Medusa is the wrong fit for your team or markets, we will say so and recommend the simpler platform instead of selling the bigger programme.",
-  "We report contribution after ad spend and COGS, by channel and language — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, Medusa and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging, version control, code review and rollback. No upgrades applied live on a Friday afternoon.",
-  "You own the store and the data. Reporting shows what we did, what it cost and what moved — including failures."
+  "Node and TypeScript across backend and storefront means one team can follow an order from button click to database row.",
+  "Every client sells products. Module boundaries get drawn around pricing, stock and fulfilment as businesses live them, not as diagrams prefer.",
+  "If a hosted platform would serve your team better, we will say so in the audit and lose the build rather than sell you a codebase you cannot staff.",
+  "Contribution after ad spend and cost of goods, by channel and region. Less flattering than platform dashboards, considerably more useful.",
+  "Staging, migrations rehearsed, releases small. Nobody applies a Medusa upgrade to production on a Friday afternoon.",
+  "Engineering, merchandising and marketing specialists coordinated by one lead who owns the number and the roadmap.",
+  "Workflows, links and configuration decisions written down, so the next developer — ours or yours — is not doing archaeology.",
+  "Code in your repositories, data in your database, accounts in your name. Leaving us should be an inconvenience, not an extraction."
 ];
 
 type CaseStudy = {
@@ -555,77 +557,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Northline Supply",
-    "sub": "Medusa — B2B parts & supplies",
+    "name": "Illustrative: a B2B parts distributor",
+    "sub": "Medusa 2.0 — contract pricing and quotes",
     "img": "/images/ecommerce-development-northline-desktop.webp",
     "alt": "Desktop monitor showing a B2B bulk product listing with contract pricing in a warehouse",
-    "challenge": "Contract pricing and bulk ordering forced into a hosted platform that fought every B2B requirement, with quotes handled by email.",
-    "services": "Medusa build, B2B modules and management.",
-    "strategy": "Rebuild on Medusa with customer-group pricing, quote workflows and an ERP integration, keeping the storefront fast and plain.",
-    "execution": "Custom pricing module, workflow automation, ERP sync and admin training.",
-    "result": "Quote turnaround fell and repeat B2B ordering moved online within a quarter.",
+    "challenge": "Contract prices lived in spreadsheets, quotes travelled by email, and the web store was a retail checkout wearing a trade badge.",
+    "services": "Custom pricing work, quote workflows, ERP integration and Admin extensions.",
+    "strategy": "Model customer groups and price lists properly, turn quoting into a traceable workflow, and keep the storefront plain and fast.",
+    "execution": "Price lists and links first, then approvals, ERP sync with retries, and training for the sales desk.",
+    "result": "The kind of outcome this work aims at: quotes handled inside the system and repeat trade ordering moving online. Illustrative, not a client claim.",
     "metrics": [
       {
-        "value": "+28%",
-        "label": "B2B repeat rate"
+        "value": "Inside",
+        "label": "Quotes and approvals"
       },
       {
-        "value": "-35%",
-        "label": "Manual quotes"
+        "value": "Live",
+        "label": "ERP stock and prices"
       },
       {
-        "value": "1.9s",
-        "label": "Mobile LCP"
+        "value": "Plain",
+        "label": "Fast trade storefront"
       }
     ]
   },
   {
-    "name": "Marenne Skin",
-    "sub": "Medusa — beauty, headless storefront",
+    "name": "Illustrative: a content-led beauty brand",
+    "sub": "Medusa — Next.js storefront and retention",
     "img": "/images/bty-conversion.webp",
     "alt": "Three skincare products arranged on a white table",
-    "challenge": "A content-led beauty brand whose hosted theme could not carry the routine-led shopping experience the marketing team kept designing.",
-    "services": "Headless storefront, CRO and retention.",
-    "strategy": "Next.js storefront on Medusa with routine bundles, ingredient content and lifecycle flows by skin concern.",
-    "execution": "Storefront rebuild, bundle logic, search and email automation.",
-    "result": "Conversion and repeat rate rose together after launch, with content finally shippable without a developer ticket.",
+    "challenge": "A hosted theme could not carry the routine-led shopping the marketing team kept designing, and every landing page needed a developer.",
+    "services": "Headless storefront, CMS, CRO and lifecycle email.",
+    "strategy": "One Medusa backend, a Next.js frontend with routine bundles and ingredient content, and events feeding email by skin concern.",
+    "execution": "Storefront rebuild, bundle logic in a custom module, search, and content tooling merchandisers can drive.",
+    "result": "What success looks like here: content shippable without tickets and a checkout the team can finally test. Illustrative scenario only.",
     "metrics": [
       {
-        "value": "+24%",
-        "label": "Conversion rate"
+        "value": "No tickets",
+        "label": "To publish a page"
       },
       {
-        "value": "+19%",
-        "label": "Repeat rate"
+        "value": "Testable",
+        "label": "Cart and checkout"
       },
       {
-        "value": "2.1s",
-        "label": "Mobile LCP"
+        "value": "Event-fed",
+        "label": "Lifecycle email"
       }
     ]
   },
   {
-    "name": "Atelier Row",
-    "sub": "Medusa — fashion, multi-market",
+    "name": "Illustrative: a fashion label, three markets",
+    "sub": "Medusa — regions on one backend",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Fashion studio with a clothing rack and styled garments",
-    "challenge": "Three markets, three currencies and tax rules maintained by hand across disconnected storefronts.",
-    "services": "Multi-region configuration, SEO and development.",
-    "strategy": "One Medusa backend with regions, currencies and tax providers configured properly, and localised storefronts on top.",
-    "execution": "Region and tax configuration, hreflang, feed reconciliation and upgrade catch-up.",
-    "result": "Two markets added without new backends, and organic revenue grew in the newest market within six months.",
+    "challenge": "Three disconnected stores, tax and currency maintained by hand, and stock promised twice.",
+    "services": "Multi-region configuration, SEO and an upgrade catch-up.",
+    "strategy": "Consolidate onto one backend with sales channels, regions, tax providers and stock locations, then localise the frontends.",
+    "execution": "Data migration rehearsed on staging, hreflang and redirects, feed reconciliation, monitoring.",
+    "result": "The point of the exercise: a new market becomes configuration rather than a new store. Illustrative, with no invented results.",
     "metrics": [
       {
-        "value": "3",
-        "label": "Markets, one backend"
+        "value": "One",
+        "label": "Backend to maintain"
       },
       {
-        "value": "+27%",
-        "label": "Organic revenue"
+        "value": "Per market",
+        "label": "Tax, currency, delivery"
       },
       {
-        "value": "-40%",
-        "label": "Manual tax work"
+        "value": "Rehearsed",
+        "label": "Migration and redirects"
       }
     ]
   }
@@ -661,8 +663,8 @@ export default function MedusaAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Medusa Agency</Pill>
-              <h1>A Medusa Agency for Stores That Want Headless Freedom Without the Overhead</h1>
-              <p className="lead">Management, marketing, development and creative for Medusa — an open-source headless commerce platform built on Node.js and TypeScript with modular commerce modules, workflows and an admin dashboard, with the storefront entirely yours to build. We run the trading as well as the technology, and we are honest about what headless freedom costs to operate.</p>
+              <h1>Medusa Development and Trading, Run by One Team</h1>
+              <p className="lead">Medusa is open-source commerce infrastructure written in Node.js and TypeScript. Since Medusa 2.0 the backend is a set of standalone modules — Product, Pricing, Inventory, Order, Cart, Promotion, Fulfillment and more — joined by links and orchestrated with workflows, with Postgres underneath and an Admin your team can extend. That architecture is genuinely liberating, and it is also a codebase somebody has to own. We own it with you, and we run the trading on top of it.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -712,8 +714,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Medusa challenges we solve</h2>
-            <p className="lead">Medusa gives you real flexibility — modules, workflows, admin dashboard, store API — which also means configuration choices have operational consequences. Most of what goes wrong is integration sprawl and decisions nobody consciously made.</p>
+            <h2>Where Medusa 2.0 projects actually get stuck</h2>
+            <p className="lead">Almost nothing that hurts a Medusa store is a missing feature. It is a v1 plugin carried into 2.0 by force, a workflow nobody can trace, or a storefront that was never given a performance budget.</p>
           </div>
           <div className="med-prob-grid">
             {problems.map((p) => (
@@ -738,8 +740,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Medusa services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on Medusa specifically.</p>
+            <h2>What we build and run on Medusa</h2>
+            <p className="lead">Development is only one of these eight, deliberately. A beautifully modelled Pricing module still needs feeds, search traffic and a reason for customers to return.</p>
           </div>
           <div className="med-services-grid">
             {services.map((s) => (
@@ -750,11 +752,7 @@ export default function MedusaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="med-closing">
-            Not sure where the money is leaking? A{" "}
-            <Link href="/contact/">Medusa audit</Link> covers all eight plus the integration inventory and upgrade position.
-            Package detail is on the <Link href="/pricing/">pricing page</Link>.
-          </p>
+          <p className="med-closing">Unsure whether the constraint is code or commerce? A <Link href="/contact/">Medusa audit</Link> reads the repository alongside the trading, and package detail is on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 
@@ -765,8 +763,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>Medusa store management</h2>
-            <p className="lead">Everything that has to happen every week, in every channel and language, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <h2>Running the Medusa Admin day to day</h2>
+            <p className="lead">Sales channels, stock locations, price lists and promotions are merchandising decisions expressed as configuration. This is the weekly work of keeping them coherent.</p>
           </div>
           <div className="med-ops-grid">
             {opsCards.map((c) => (
@@ -783,10 +781,7 @@ export default function MedusaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="med-closing">
-            Same operating model as our{" "}
-            <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to the way Medusa modules, workflows and B2B operations actually behave.
-          </p>
+          <p className="med-closing">This is our <Link href="/ecommerce-management/">eCommerce management</Link> model expressed in Medusa terms: sales channels, stock locations, price lists and workflows.</p>
         </div>
       </section>
 
@@ -797,8 +792,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>Medusa marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On Medusa the first lane has a head start many brands waste: a storefront you fully control, where properly localised category content can be built exactly as search demand requires.</p>
+            <h2>Growing a Medusa storefront after launch</h2>
+            <p className="lead">A headless frontend removes the theme ceiling, so category pages can be shaped around how people actually search. Most Medusa stores never cash that cheque; this is how we do.</p>
           </div>
           <div className="med-lanes-grid">
             {lanes.map((lane) => (
@@ -829,12 +824,7 @@ export default function MedusaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="med-closing">
-            Detail on each lane lives on{" "}
-            <Link href="/ecommerce-marketing/">eCommerce marketing</Link>,{" "}
-            <Link href="/conversion-rate-optimization/">CRO</Link> and{" "}
-            <Link href="/email-retention-marketing/">email &amp; retention</Link>.
-          </p>
+          <p className="med-closing">The methods behind each lane are set out under <Link href="/ecommerce-marketing/">eCommerce marketing</Link>, <Link href="/conversion-rate-optimization/">CRO</Link> and <Link href="/email-retention-marketing/">email &amp; retention</Link>.</p>
         </div>
       </section>
 
@@ -845,8 +835,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>Medusa development &amp; technology</h2>
-            <p className="lead">Medusa is open source at its core, so the work is storefront, modules, APIs and upgrades rather than fighting a closed platform — planned around the operation the business has to run commercially.</p>
+            <h2>Medusa modules, workflows and integrations</h2>
+            <p className="lead">Custom modules, module links, subscribers and workflows — plus the unglamorous parts: Redis for events and caching, scheduled jobs, migrations and a staging environment that resembles production.</p>
           </div>
           <Image
             className="med-build-img"
@@ -855,16 +845,12 @@ export default function MedusaAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="med-build-intro">Ten areas we work in on Medusa. The integration inventory and upgrade position are where most engagements start, because they are usually where cost and risk quietly accumulate.</p>
+          <p className="med-build-intro">Ten areas, one principle: use a Medusa module where one exists, write custom code only where the business genuinely differs, and document the boundary.</p>
           <div className="med-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
           </div>
-          <p className="med-closing">
-            The full engineering process, stack and QA approach sits on our{" "}
-            <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link>{" "}
-            page.
-          </p>
+          <p className="med-closing">Engineering process, review and QA are described on our <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link> page.</p>
         </div>
       </section>
 
@@ -875,8 +861,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>Medusa CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and on a multi-language store it leaks in several markets at once. We measure which step and which language leaks most before changing anything.</p>
+            <h2>Checkout and conversion on a Medusa frontend</h2>
+            <p className="lead">Cart and checkout are your code on Medusa, which means every field, payment provider and shipping option is a decision. We test those decisions instead of inheriting them from a starter template.</p>
           </div>
           <div className="med-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -903,10 +889,7 @@ export default function MedusaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="med-closing med-closing-navy">
-            Medusa checkout and promotion logic are configurable enough to help or to hurt. We change them against evidence, using the method on the{" "}
-            <Link href="/conversion-rate-optimization/">CRO page</Link>.
-          </p>
+          <p className="med-closing med-closing-navy">Because cart and checkout are your code, changes can be tested properly rather than worked around. The method is on the <Link href="/conversion-rate-optimization/">CRO page</Link>.</p>
         </div>
       </section>
 
@@ -917,8 +900,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>Medusa apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every integration is code to maintain and a contract to renew.</p>
+            <h2>The services around your Medusa backend</h2>
+            <p className="lead">Search, email, reviews and your ERP connect through modules, providers and APIs. Fewer, well-chosen connections beat a wall of half-maintained ones.</p>
           </div>
           <div className="med-stack-grid">
             {stackCards.map((c) => (
@@ -928,7 +911,7 @@ export default function MedusaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="med-closing">Every engagement starts with an integration audit. Across recent Medusa stores we have taken on, consolidation typically removes duplicate services and fragile custom code with no loss of function.</p>
+          <p className="med-closing">We start with an inventory of modules, providers and custom code, so consolidation decisions rest on what is actually running — not on a launch diagram.</p>
         </div>
       </section>
 
@@ -939,8 +922,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Medusa growth process</h2>
-            <p className="lead">Six steps. On Medusa the audit has to cover codebase, upgrades and integrations as well as marketing, because a pricing rule or a slow storefront can cap a whole channel's conversion rate.</p>
+            <h2>From Medusa audit to a shipping roadmap</h2>
+            <p className="lead">No discovery theatre. We read the repository, the Admin and the analytics first, then sequence work by what is costing you orders.</p>
           </div>
           <div className="med-steps-grid">
             {steps.map((s) => (
@@ -951,7 +934,7 @@ export default function MedusaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="med-closing">The audit covers store, SEO, paid media, CRO, retention and technology together. On Medusa the constraint is as often configuration as it is traffic.</p>
+          <p className="med-closing">Codebase, catalogue, traffic and conversion are audited together, because on Medusa a workflow or a price list can cap a channel as surely as thin traffic.</p>
         </div>
       </section>
 
@@ -962,8 +945,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>Medusa services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most stores need two of these, not all eight.</p>
+            <h2>Pick the Medusa work by the bottleneck</h2>
+            <p className="lead">Tell us the constraint — an upgrade you are afraid of, a market you cannot open, a checkout that leaks — and we will scope the smallest engagement that removes it.</p>
           </div>
           <div className="med-compare-head">
             <h4>Your goal</h4>
@@ -988,8 +971,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your Medusa agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why merchants hand us their Medusa codebase</h2>
+            <p className="lead">TypeScript commerce, merchandised by people who also read the P&amp;L. Each claim below is one you can test in a first call.</p>
           </div>
           <div className="med-why-grid">
             {whyUs.map((w, i) => (
@@ -1009,8 +992,8 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Medusa results &amp; case studies</h2>
-            <p className="lead">Three Medusa engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Medusa scenarios: what the work looks like</h2>
+            <p className="lead">Illustrative scenarios, labelled as such. They show the shape of a Medusa engagement — the diagnosis, the modules touched, the trade-offs — not promised numbers.</p>
           </div>
           <div className="med-case-grid">
             {cases.map((c) => (
@@ -1074,7 +1057,7 @@ export default function MedusaAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Medusa FAQs</h2>
+            <h2>Medusa development, migration and cost FAQs</h2>
             <p className="lead">
               Eight questions that come up in most Medusa conversations. More on{" "}
               <Link href="/faqs/">our full FAQ page</Link>.
@@ -1087,8 +1070,8 @@ export default function MedusaAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section med-page final-cta-blue med-cta">
         <div className="container">
-          <h2>Find out what your Medusa store is costing you</h2>
-          <p className="lead">Book a Medusa audit. We will review the store, codebase, upgrade position, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Get a straight read on your Medusa build</h2>
+          <p className="lead">Send us the repository and the storefront URL. We will come back with the version position, the risky customisations, the trading gaps and the two fixes we would make first, whether you hire us or not.</p>
           <div className="btn-row med-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Medusa audit

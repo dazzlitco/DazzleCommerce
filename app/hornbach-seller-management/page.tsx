@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Hornbach Seller Management Agency | EU DIY & Garden Marketplace Growth",
   description: "Hornbach seller management for DIY and garden brands: curated marketplace readiness in Germany and Europe, project-led catalogue content, bulky fulfilment, seasonal peaks and margin control.",
   alternates: { canonical: "https://dazzlecommerce.com/hornbach-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/hornbach-seller-management/",

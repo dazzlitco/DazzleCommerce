@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Blibli Seller Management Agency | Indonesia Marketplace Growth",
   description: "Blibli seller management for brands entering Indonesia: official store setup, local entity and logistics readiness, catalogue localisation, campaign and flash-sale operations, ratings and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/blibli-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blibli-seller-management/",

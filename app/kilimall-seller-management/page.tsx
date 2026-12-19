@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kilimall Seller Management Agency | Kenya & Africa Marketplace Growth",
   description: "Kilimall seller management for brands selling in Kenya and East Africa: seller onboarding, catalogue content, campaign promotions, M-Pesa-era pricing, fulfilment and returns operations.",
   alternates: { canonical: "https://dazzlecommerce.com/kilimall-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kilimall-seller-management/",

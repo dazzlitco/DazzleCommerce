@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "iHerb Seller Management Agency | Wellness Retail Growth",
   description: "iHerb seller management for supplement, beauty and wellness brands: curated retail onboarding readiness, catalogue and content compliance, global shipping, reviews and repeat-purchase growth.",
   alternates: { canonical: "https://dazzlecommerce.com/iherb-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/iherb-seller-management/",

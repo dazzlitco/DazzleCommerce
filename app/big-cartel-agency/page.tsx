@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Big Cartel Agency | Shops for Artists & Makers",
   description: "Big Cartel agency for artists and makers: shop setup, SEO, drops, email and social selling, with honest advice on product limits and when to outgrow it.",
   alternates: { canonical: "https://dazzlecommerce.com/big-cartel-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/big-cartel-agency/",
