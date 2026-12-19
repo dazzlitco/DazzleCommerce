@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "ROAS ignores returns, carriage and platform fees. Here is how to rebuild the report around contribution margin without losing the channel view.";
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
       "https://dazzlecommerce.com/blog/why-roas-reports-hide-margin-problems/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/why-roas-reports-hide-margin-problems/",

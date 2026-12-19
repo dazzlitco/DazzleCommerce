@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "Most audits return forty findings and no answer. The case for diagnosing in a fixed order, and why a finding at point nine means nothing if point one is broken.";
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
       "https://dazzlecommerce.com/blog/why-ecommerce-audits-find-the-wrong-problem/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/why-ecommerce-audits-find-the-wrong-problem/",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "What actually has to be true before launching on a second marketplace, from catalogue readiness to fulfilment and pricing policy.";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/blog/marketplace-expansion-checklist/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/marketplace-expansion-checklist/",

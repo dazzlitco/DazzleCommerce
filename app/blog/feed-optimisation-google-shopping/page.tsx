@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "Product feed quality decides more Google Shopping performance than bidding does. Here is what to fix, in what order, and how to measure it.";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/blog/feed-optimisation-google-shopping/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/feed-optimisation-google-shopping/",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "An honest read on when an in-house team is the right answer, when an agency is, and the three situations where neither will fix the problem.";
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
       "https://dazzlecommerce.com/blog/when-to-outsource-ecommerce-management/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/when-to-outsource-ecommerce-management/",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "How AI assistants pick which products to cite, and the structured data, content and review signals that make a catalogue quotable.";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/blog/get-products-cited-by-ai-assistants/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/get-products-cited-by-ai-assistants/",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "Nine product page elements that reliably move conversion, four that rarely do, and how to tell which group a change belongs in before you build it.";
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
       "https://dazzlecommerce.com/blog/nine-product-page-elements-that-move-conversion/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/nine-product-page-elements-that-move-conversion/",

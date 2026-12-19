@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Flipkart Seller Management Agency | India",
   description: "Flipkart seller management for India: Seller Hub operations, Flipkart Assured fulfilment, listings and content, Flipkart advertising, festive sale events and value-category growth.",
   alternates: { canonical: "https://dazzlecommerce.com/flipkart-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/flipkart-seller-management/",

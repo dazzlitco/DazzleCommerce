@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Trendyol Seller Management Agency | Türkiye, EU & Gulf",
   description: "Trendyol seller management for Türkiye and its European and Gulf expansion markets: fashion-led listings, Trendyol Express logistics, campaigns, advertising and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/trendyol-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/trendyol-seller-management/",

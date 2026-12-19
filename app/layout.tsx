@@ -5,6 +5,8 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import RegisterModal from "../components/RegisterModal";
 import OfficialLinks from "../components/OfficialLinks";
+import StructuredData from "../components/StructuredData";
+import { ogDefaultImages } from "../components/ogImage";
 
 export const viewport: Viewport = {
   themeColor: "#091325",
@@ -17,6 +19,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://dazzlecommerce.com"),
   alternates: { canonical: "https://dazzlecommerce.com/" },
   openGraph: {
+    // Homepage / fallback only: a page defining its own openGraph
+    // replaces this block entirely, so pages reference ogDefaultImages
+    // themselves (see components/ogImage.ts).
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     url: "https://dazzlecommerce.com/",
@@ -53,6 +59,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: `(function(){var h=location.hostname;if(h!=="dazzlecommerce.com"&&h!=="www.dazzlecommerce.com")return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=GT-KTPLL7DG";document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag("js",new Date());gtag("config","GT-KTPLL7DG");})();`,
           }}
         />
+        {/* JSON-LD: Organization sitewide, plus Service + BreadcrumbList
+            on the 484 platform pages (FAQPage comes from FaqAccordion). */}
+        <StructuredData />
         <a href="#content" className="skip-link screen-reader-text">
           Skip to content
         </a>

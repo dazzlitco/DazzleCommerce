@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CategoryArchive, { type CategoryPost } from "../CategoryArchive";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Operations | Dazzle Commerce",
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://dazzlecommerce.com/category/operations/" },
   robots: { index: false, follow: true },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/category/operations/",
