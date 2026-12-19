@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "GeM Agency India | Government e-Marketplace Seller Services",
   description: "GeM agency services in India: Government e-Marketplace seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order operations — no tender guarantees.",
   alternates: { canonical: "https://dazzlecommerce.com/gem-india-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/gem-india-b2b-agency/", siteName: "Dazzle Commerce",
     title: "GeM Agency India | Government e-Marketplace Seller Services", description: "GeM agency services in India: Government e-Marketplace seller registration, catalog and brand approval, bid and reverse-auction support, compliance and order operations — no tender guarantees.",
   },

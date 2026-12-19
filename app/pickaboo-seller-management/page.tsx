@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Pickaboo Seller Management Agency | Bangladesh eCommerce Growth",
   description: "Pickaboo seller management in Bangladesh: curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign trading, delivery and returns discipline.",
   alternates: { canonical: "https://dazzlecommerce.com/pickaboo-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/pickaboo-seller-management/",

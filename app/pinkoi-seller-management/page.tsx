@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Pinkoi Seller Management Agency | Taiwan & Asia Design Marketplace",
   description: "Pinkoi seller management for design and handmade brands: curated shop application, multilingual listings for Taiwan and Asia, gifting campaigns and cross-border operations.",
   alternates: { canonical: "https://dazzlecommerce.com/pinkoi-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/pinkoi-seller-management/",

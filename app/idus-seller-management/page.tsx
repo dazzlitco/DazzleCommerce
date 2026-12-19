@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "idus Seller Management Agency | Korea Handmade Marketplace Growth",
   description: "idus seller management for Korean handmade and craft brands: maker shop setup, Korean listings, made-to-order operations, gifting campaigns and honest local-market advice.",
   alternates: { canonical: "https://dazzlecommerce.com/idus-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/idus-seller-management/",

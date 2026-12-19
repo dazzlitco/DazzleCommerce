@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ruten Seller Management Agency | Taiwan Marketplace & Auctions",
   description: "Ruten seller management for Taiwan: local entity and Traditional Chinese listings, auctions and fixed-price trading, convenience-store pickup, campaigns and honest market advice.",
   alternates: { canonical: "https://dazzlecommerce.com/ruten-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ruten-seller-management/",

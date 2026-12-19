@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "MakeShop Agency | makeshop byGMO Store Management Japan",
   description: "MakeShop agency for makeshop byGMO in Japan: store build and management, Japanese SEO, Rakuten and Amazon operations, CRO and retention, with honest plan advice.",
   alternates: { canonical: "https://dazzlecommerce.com/makeshop-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/makeshop-agency/", siteName: "Dazzle Commerce",
     title: "MakeShop Agency | makeshop byGMO Store Management Japan", description: "MakeShop agency for makeshop byGMO in Japan: store build and management, Japanese SEO, Rakuten and Amazon operations, CRO and retention, with honest plan advice.",
   },

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Dukaan Agency | Dukaan Store Management & Growth India",
   description: "Dukaan agency for Indian SMBs and D2C brands: store setup and management, UPI and COD optimization, WhatsApp retention, SEO and ads, with honest Shopify comparisons.",
   alternates: { canonical: "https://dazzlecommerce.com/dukaan-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/dukaan-agency/", siteName: "Dazzle Commerce",
     title: "Dukaan Agency | Dukaan Store Management & Growth India", description: "Dukaan agency for Indian SMBs and D2C brands: store setup and management, UPI and COD optimization, WhatsApp retention, SEO and ads, with honest Shopify comparisons.",
   },

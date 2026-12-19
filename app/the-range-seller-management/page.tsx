@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "The Range Marketplace Seller Management Agency | UK Home & Garden",
   description: "The Range marketplace seller management in the UK: curated home and garden ranges, dimensions and imagery, bulky delivery, safety compliance and seasonal promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/the-range-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/the-range-seller-management/",

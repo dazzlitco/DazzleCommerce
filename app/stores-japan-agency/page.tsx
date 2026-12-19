@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "STORES.jp Agency | STORES Net Shop Management in Japan",
   description: "STORES.jp agency services for Japan: STORES net shop setup and management, Japanese SEO, ads, CRO and retention, with honest plan, payment and customization advice.",
   alternates: { canonical: "https://dazzlecommerce.com/stores-japan-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/stores-japan-agency/", siteName: "Dazzle Commerce",
     title: "STORES.jp Agency | STORES Net Shop Management in Japan", description: "STORES.jp agency services for Japan: STORES net shop setup and management, Japanese SEO, ads, CRO and retention, with honest plan, payment and customization advice.",
   },

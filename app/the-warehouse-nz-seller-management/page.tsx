@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "The Warehouse NZ Marketplace Seller Management Agency | New Zealand",
   description: "The Warehouse NZ seller management for curated marketplace brands: NZ range fit, catalogue data, GST and consumer-law readiness, nationwide delivery and seasonal promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/the-warehouse-nz-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/the-warehouse-nz-seller-management/",

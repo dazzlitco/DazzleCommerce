@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Udaan B2B Agency | Kirana & Retail Trade Growth in India",
   description: "Udaan agency services for Indian brands and distributors: B2B catalogue and case-pack pricing, GST-ready onboarding, kirana and retailer demand, credit-aware trading, fulfilment and collections discipline.",
   alternates: { canonical: "https://dazzlecommerce.com/udaan-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/udaan-b2b-agency/",

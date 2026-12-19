@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Hamrobazar Seller Management Agency | Nepal Classifieds Growth",
   description: "Hamrobazar seller management in Nepal: classified ad strategy, listing content and photos, featured promotions, buyer inquiry handling and trust building for shops, dealers and service businesses.",
   alternates: { canonical: "https://dazzlecommerce.com/hamrobazar-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/hamrobazar-seller-management/",

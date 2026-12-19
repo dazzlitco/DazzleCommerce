@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bunjang Seller Management Agency | Korean Secondhand & Resale Growth",
   description: "Bunjang (Bunjangteo) seller management in Korea: professional secondhand and resale shops, Korean listings, condition grading, safe payment, pricing and local-entity guidance.",
   alternates: { canonical: "https://dazzlecommerce.com/bunjang-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/bunjang-seller-management/",

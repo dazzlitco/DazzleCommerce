@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Moglix B2B Agency | Industrial MRO Procurement Growth in India",
   description: "Moglix agency services for Indian industrial suppliers: MRO catalogue and specification listings, GST-ready onboarding, OEM authorisation, bulk and enterprise procurement, SLAs and collections discipline.",
   alternates: { canonical: "https://dazzlecommerce.com/moglix-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/moglix-b2b-agency/",
