@@ -196,6 +196,84 @@ const locations = [
     linkText: "See our Los Angeles page",
   },
   {
+    name: "Amazon in the UK",
+    body: "A dedicated Amazon.co.uk practice for UK brands: listings, Sponsored Ads, FBA and account health, run remotely around UK working hours.",
+    cities: "London · Manchester · Birmingham · Amazon.co.uk · FBA",
+    bullets: [
+      "Amazon.co.uk listings and Brand Registry",
+      "Sponsored Products, Brands and Display",
+      "FBA inventory, fees and account health",
+      "UK delivery and returns expectations",
+    ],
+    href: "/amazon-agency-uk/",
+    linkText: "See our Amazon Agency UK page",
+  },
+  {
+    name: "New York",
+    body: "Expensive traffic and unforgiving comparison shopping. Search, paid media and marketplace growth planned around Eastern hours.",
+    cities: "New York · Brooklyn · New Jersey · Boston",
+    bullets: [
+      "eCommerce SEO and Google Shopping",
+      "Shopify and Shopify Plus growth",
+      "Amazon and Walmart marketplace management",
+      "CRO and retention against high acquisition costs",
+    ],
+    href: "/ecommerce-agency-new-york/",
+    linkText: "See our New York page",
+  },
+  {
+    name: "Chicago",
+    body: "Midwest fulfilment economics with national reach: B2B and DTC growth where delivery speed is an advantage, not a cost.",
+    cities: "Chicago · Milwaukee · Indianapolis · Minneapolis",
+    bullets: [
+      "eCommerce SEO and paid media",
+      "Shopify, B2B and wholesale storefronts",
+      "Amazon and marketplace management",
+      "Retention built on repeat purchase",
+    ],
+    href: "/ecommerce-agency-chicago/",
+    linkText: "See our Chicago page",
+  },
+  {
+    name: "Texas",
+    body: "Austin, Dallas and Houston are three different markets sharing one tax and fulfilment map. Growth planned city by city, on Central hours.",
+    cities: "Austin · Dallas · Houston · San Antonio",
+    bullets: [
+      "eCommerce SEO and paid media",
+      "Shopify design, development and CRO",
+      "Amazon and Walmart marketplace growth",
+      "Email and retention programmes",
+    ],
+    href: "/ecommerce-agency-texas/",
+    linkText: "See our Texas page",
+  },
+  {
+    name: "Shopify in Dubai",
+    body: "Arabic and English Shopify stores for Dubai brands, with cash on delivery and buy-now-pay-later handled as conversion work, not afterthoughts.",
+    cities: "Dubai · Abu Dhabi · Sharjah · Shopify · Shopify Plus",
+    bullets: [
+      "Arabic and English store design",
+      "Shopify SEO for collections and products",
+      "COD, BNPL and prepaid checkout",
+      "CRO and retention on Gulf hours",
+    ],
+    href: "/shopify-agency-dubai/",
+    linkText: "See our Shopify Agency Dubai page",
+  },
+  {
+    name: "Amazon in Dubai",
+    body: "Amazon.ae and Amazon.sa run bilingually: listings, Sponsored Ads, FBA and account health for brands selling across the Gulf.",
+    cities: "Dubai · Abu Dhabi · Riyadh · Amazon.ae · Amazon.sa",
+    bullets: [
+      "Arabic and English listing content",
+      "Sponsored Ads structured around margin",
+      "FBA inventory and account health",
+      "Ramadan and White Friday trading plans",
+    ],
+    href: "/amazon-agency-dubai/",
+    linkText: "See our Amazon Agency Dubai page",
+  },
+  {
     name: "Middle East & North Africa",
     body: "A region, not a market. Country-by-country planning, Arabic localisation and the payment behaviour that decides what actually gets banked.",
     cities: "Cairo · Casablanca · Amman · Riyadh · Dubai",
@@ -366,7 +444,7 @@ export default function LocationsPage() {
             <Pill icon="fa-solid fa-location-dot" center>
               Where We Serve
             </Pill>
-            <h2 className="loc-h2">Ten markets we know properly</h2>
+            <h2 className="loc-h2">The markets and cities we know properly</h2>
             <p className="lead loc-intro-wide">
               We would rather cover five regions deeply than claim thirty on a map. Each has
               staffed hours, local marketplace experience and clients we can introduce you to.

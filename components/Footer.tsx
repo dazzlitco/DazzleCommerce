@@ -43,19 +43,25 @@ const footerLocationsLinks = [
   { label: "United Kingdom", href: "/ecommerce-agency-uk/" },
   { label: "London", href: "/ecommerce-agency-london/" },
   { label: "Shopify Agency London", href: "/shopify-agency-london/" },
+  { label: "Amazon Agency UK", href: "/amazon-agency-uk/" },
   { label: "Los Angeles", href: "/ecommerce-agency-los-angeles/" },
+  { label: "New York", href: "/ecommerce-agency-new-york/" },
+  { label: "Chicago", href: "/ecommerce-agency-chicago/" },
+  { label: "Texas", href: "/ecommerce-agency-texas/" },
   { label: "Canada", href: "/ecommerce-agency-canada/" },
   { label: "Australia", href: "/ecommerce-agency-australia/" },
   { label: "India", href: "/ecommerce-agency-india/" },
   { label: "Europe", href: "/international-ecommerce-expansion/" },
   { label: "Dubai & UAE", href: "/ecommerce-agency-dubai/" },
+  { label: "Shopify Agency Dubai", href: "/shopify-agency-dubai/" },
+  { label: "Amazon Agency Dubai", href: "/amazon-agency-dubai/" },
   { label: "Middle East & North Africa", href: "/international-ecommerce-expansion/" },
   { label: "Asia Pacific", href: "/international-ecommerce-expansion/" },
   { label: "Southeast Asia", href: "/international-ecommerce-expansion/" },
   { label: "Latin America", href: "/international-ecommerce-expansion/" },
 ];
 
-/* Specialist sub-service pages (SEMrush Phase 2). The 13 core services in
+/* Specialist sub-service pages (SEMrush Phases 2 and 4). The 13 core services in
    servicesLinks drive the megamenu; these sit under them in the footer and
    on the /services/ hub rather than bloating the dropdown. */
 const footerSpecialistLinks = [
@@ -67,6 +73,23 @@ const footerSpecialistLinks = [
   { label: "Amazon Listing Optimization", href: "/amazon-listing-optimization/" },
   { label: "Amazon Virtual Assistant", href: "/amazon-virtual-assistant/" },
   { label: "Google Shopping Agency", href: "/google-shopping-agency/" },
+  { label: "Amazon Advertising Agency", href: "/amazon-advertising-agency/" },
+  { label: "Amazon Account Management", href: "/amazon-account-management/" },
+  { label: "Amazon Brand Registry", href: "/amazon-brand-registry/" },
+  { label: "Amazon FBA Consulting", href: "/amazon-fba-consulting/" },
+  { label: "Amazon DSP Agency", href: "/amazon-dsp-agency/" },
+  { label: "Amazon Product Photography", href: "/amazon-product-photography/" },
+  { label: "Shopify Web Design Agency", href: "/shopify-web-design-agency/" },
+  { label: "Shopify Migration Services", href: "/shopify-migration-services/" },
+  { label: "Magento to Shopify Migration", href: "/magento-to-shopify-migration/" },
+  { label: "WooCommerce to Shopify Migration", href: "/woocommerce-to-shopify-migration/" },
+  { label: "Shopify Marketing Agency", href: "/shopify-marketing-agency/" },
+  { label: "Klaviyo Agency", href: "/klaviyo-agency/" },
+  { label: "eCommerce Virtual Assistant", href: "/ecommerce-virtual-assistant/" },
+  { label: "Marketplace SEO", href: "/marketplace-seo/" },
+  { label: "Etsy SEO Services", href: "/etsy-seo-services/" },
+  { label: "Walmart Marketplace SEO", href: "/walmart-marketplace-seo/" },
+  { label: "eBay Listing Services", href: "/ebay-listing-services/" },
 ];
 
 const legalLinks = [

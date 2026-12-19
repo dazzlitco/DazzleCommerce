@@ -289,6 +289,7 @@ const specialist = [
   {
     title: "Shopify SEO Agency",
     href: "/shopify-seo-agency/",
+    group: "shopify",
     body: "Collection and product SEO, technical fixes, schema and content for stores that want organic revenue, not just rankings.",
     icon: "fa-solid fa-magnifying-glass-chart",
     tint: { background: "#dcfce7", color: "#16a34a" },
@@ -296,6 +297,7 @@ const specialist = [
   {
     title: "Shopify Development Services",
     href: "/shopify-development-services/",
+    group: "shopify",
     body: "Themes, store builds, migrations, speed and integrations, from developers who also have to run growth on what they ship.",
     icon: "fa-solid fa-code",
     tint: { background: "#dbeafe", color: "#0B5BF4" },
@@ -303,6 +305,7 @@ const specialist = [
   {
     title: "Shopify Plus Agency",
     href: "/shopify-plus-agency/",
+    group: "shopify",
     body: "Plus development, checkout, B2B, international stores and migrations, with an honest view on fit and scope before you commit.",
     icon: "fa-solid fa-store",
     tint: { background: "#ede9fe", color: "#7c3aed" },
@@ -310,6 +313,7 @@ const specialist = [
   {
     title: "Amazon SEO Services",
     href: "/amazon-seo-services/",
+    group: "amazon",
     body: "Keyword research, listing copywriting, backend terms, A+ Content and storefronts, run by the team that manages the whole account.",
     icon: "fa-solid fa-magnifying-glass",
     tint: { background: "#ffedd5", color: "#ea580c" },
@@ -317,6 +321,7 @@ const specialist = [
   {
     title: "Amazon PPC Agency",
     href: "/amazon-ppc-agency/",
+    group: "amazon",
     body: "Sponsored Products, Brands and Display structured, pruned and reported against margin rather than ACoS in isolation.",
     icon: "fa-solid fa-rectangle-ad",
     tint: { background: "#ffedd5", color: "#ea580c" },
@@ -324,6 +329,7 @@ const specialist = [
   {
     title: "Amazon Listing Optimization",
     href: "/amazon-listing-optimization/",
+    group: "amazon",
     body: "Titles, images, bullets, A+ Content and backend keywords built to earn the click first, then convert it.",
     icon: "fa-solid fa-list-check",
     tint: { background: "#dbeafe", color: "#0B5BF4" },
@@ -331,6 +337,7 @@ const specialist = [
   {
     title: "Amazon Virtual Assistant",
     href: "/amazon-virtual-assistant/",
+    group: "amazon",
     body: "Seller Central operations, listings, cases, inventory support and reporting, run by a managed team rather than a lone freelancer.",
     icon: "fa-solid fa-headset",
     tint: { background: "#dcfce7", color: "#16a34a" },
@@ -338,10 +345,153 @@ const specialist = [
   {
     title: "Google Shopping Agency",
     href: "/google-shopping-agency/",
+    group: "marketplace",
     body: "Feed quality, Merchant Center, Performance Max and Shopping campaigns, managed around margin rather than clicks.",
     icon: "fa-solid fa-cart-shopping",
     tint: { background: "#ede9fe", color: "#7c3aed" },
   },
+  {
+    title: "Amazon Advertising Agency",
+    href: "/amazon-advertising-agency/",
+    group: "amazon",
+    body: "Sponsored Ads, Stores, video and DSP planned as one funnel, judged on total sales and margin.",
+    icon: "fa-solid fa-bullhorn",
+    tint: { background: "#ffedd5", color: "#ea580c" },
+  },
+  {
+    title: "Amazon Account Management",
+    href: "/amazon-account-management/",
+    group: "amazon",
+    body: "Catalog, inventory, account health, advertising and reporting — one team accountable for Seller Central.",
+    icon: "fa-solid fa-briefcase",
+    tint: { background: "#dcfce7", color: "#16a34a" },
+  },
+  {
+    title: "Amazon Brand Registry",
+    href: "/amazon-brand-registry/",
+    group: "amazon",
+    body: "Trademark prerequisites, enrolment steps, rejections and protecting your listings once you are in.",
+    icon: "fa-solid fa-trademark",
+    tint: { background: "#dbeafe", color: "#0B5BF4" },
+  },
+  {
+    title: "Amazon FBA Consulting",
+    href: "/amazon-fba-consulting/",
+    group: "amazon",
+    body: "Fees, inventory, shipments and margin — practical FBA advice before storage and returns eat the profit.",
+    icon: "fa-solid fa-boxes-stacked",
+    tint: { background: "#ede9fe", color: "#7c3aed" },
+  },
+  {
+    title: "Amazon DSP Agency",
+    href: "/amazon-dsp-agency/",
+    group: "amazon",
+    body: "Programmatic display and video on and off Amazon, candid about eligibility and minimums.",
+    icon: "fa-solid fa-tv",
+    tint: { background: "#ffedd5", color: "#ea580c" },
+  },
+  {
+    title: "Amazon Product Photography",
+    href: "/amazon-product-photography/",
+    group: "amazon",
+    body: "Compliant main images, infographics, lifestyle and scale shots built for the detail page.",
+    icon: "fa-solid fa-camera",
+    tint: { background: "#dcfce7", color: "#16a34a" },
+  },
+  {
+    title: "Shopify Web Design Agency",
+    href: "/shopify-web-design-agency/",
+    group: "shopify",
+    body: "UX, theme design, product and collection templates for stores that need to look credible and sell.",
+    icon: "fa-solid fa-pen-ruler",
+    tint: { background: "#dbeafe", color: "#0B5BF4" },
+  },
+  {
+    title: "Shopify Migration Services",
+    href: "/shopify-migration-services/",
+    group: "shopify",
+    body: "Replatforming that protects your data, SEO and customers — Magento, WooCommerce, BigCommerce and more.",
+    icon: "fa-solid fa-arrow-right-arrow-left",
+    tint: { background: "#ede9fe", color: "#7c3aed" },
+  },
+  {
+    title: "Magento to Shopify Migration",
+    href: "/magento-to-shopify-migration/",
+    group: "shopify",
+    body: "Catalog, customers, redirects and B2B handled for Adobe Commerce stores, with honest trade-offs.",
+    icon: "fa-solid fa-right-left",
+    tint: { background: "#ffedd5", color: "#ea580c" },
+  },
+  {
+    title: "WooCommerce to Shopify Migration",
+    href: "/woocommerce-to-shopify-migration/",
+    group: "shopify",
+    body: "End the plugin and hosting headaches while protecting products, blog traffic and customers.",
+    icon: "fa-solid fa-arrows-rotate",
+    tint: { background: "#dcfce7", color: "#16a34a" },
+  },
+  {
+    title: "Shopify Marketing Agency",
+    href: "/shopify-marketing-agency/",
+    group: "shopify",
+    body: "Paid, SEO, email and CRO as one plan, judged on profitable revenue rather than channel screenshots.",
+    icon: "fa-solid fa-chart-line",
+    tint: { background: "#dbeafe", color: "#0B5BF4" },
+  },
+  {
+    title: "Klaviyo Agency",
+    href: "/klaviyo-agency/",
+    group: "marketplace",
+    body: "Flows, campaigns, segmentation and SMS run for profitable retention, not discount blasts.",
+    icon: "fa-solid fa-envelope-open-text",
+    tint: { background: "#ede9fe", color: "#7c3aed" },
+  },
+  {
+    title: "eCommerce Virtual Assistant",
+    href: "/ecommerce-virtual-assistant/",
+    group: "marketplace",
+    body: "A managed virtual assistant for listings, orders, customer messages and catalog upkeep.",
+    icon: "fa-solid fa-user-gear",
+    tint: { background: "#ffedd5", color: "#ea580c" },
+  },
+  {
+    title: "Marketplace SEO",
+    href: "/marketplace-seo/",
+    group: "marketplace",
+    body: "Keyword research, listing optimisation and conversion work tuned to each marketplace search engine.",
+    icon: "fa-solid fa-magnifying-glass-chart",
+    tint: { background: "#dcfce7", color: "#16a34a" },
+  },
+  {
+    title: "Etsy SEO Services",
+    href: "/etsy-seo-services/",
+    group: "marketplace",
+    body: "Keyword research, titles, tags, attributes and photos optimised for Etsy search, reported monthly.",
+    icon: "fa-solid fa-shop",
+    tint: { background: "#dbeafe", color: "#0B5BF4" },
+  },
+  {
+    title: "Walmart Marketplace SEO",
+    href: "/walmart-marketplace-seo/",
+    group: "marketplace",
+    body: "Listing quality, attributes, keywords and delivery signals optimised for Walmart search.",
+    icon: "fa-solid fa-cart-shopping",
+    tint: { background: "#ede9fe", color: "#7c3aed" },
+  },
+  {
+    title: "eBay Listing Services",
+    href: "/ebay-listing-services/",
+    group: "marketplace",
+    body: "Titles, item specifics, photos and seller standards improved so listings surface in eBay search.",
+    icon: "fa-solid fa-tags",
+    tint: { background: "#ffedd5", color: "#ea580c" },
+  },
+];
+
+const specialistGroups = [
+  { id: "amazon", title: "Amazon" },
+  { id: "shopify", title: "Shopify" },
+  { id: "marketplace", title: "Marketplaces, feeds & retention" },
 ];
 
 const whyChoose = [
@@ -595,7 +745,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* 8b. Specialist services (SEMrush Phase 2) — sub-services under the
+      {/* 8b. Specialist services (SEMrush Phases 2 and 4) — sub-services under the
           core disciplines above, each with its own page. */}
       <section className="section section-soft" id="specialist">
         <div className="container">
@@ -606,8 +756,11 @@ export default function ServicesPage() {
             specialist pages for brands who already know where it hurts —
             Shopify search, Amazon advertising, the product feed.
           </p>
-          <div className="card-grid card-grid-4">
-            {specialist.map((s) => (
+          {specialistGroups.map((g) => (
+            <div key={g.id}>
+              <h3 className="center" style={{ marginTop: 48 }}>{g.title}</h3>
+              <div className="card-grid card-grid-4">
+                {specialist.filter((s) => s.group === g.id).map((s) => (
               <article className="card" key={s.href}>
                 <span className="card-icon" style={s.tint}>
                   <i className={s.icon} aria-hidden="true" />
@@ -615,10 +768,12 @@ export default function ServicesPage() {
                 <h3>
                   <Link href={s.href}>{s.title}</Link>
                 </h3>
-                <p>{s.body}</p>
-              </article>
-            ))}
-          </div>
+                    <p>{s.body}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

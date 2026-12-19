@@ -65,6 +65,7 @@ a.loc-card-icon:hover { text-decoration: none; color: #0B5BF4; }
   .loc-stats-grid { grid-template-columns: repeat(2, 1fr); }
   .loc-loc-grid { grid-template-columns: 1fr; }
   .loc-intro-wide { padding: 0 50px; }
+  .loc-h2-narrow { padding: 0 120px; }
   .loc-split { flex-direction: column; gap: 34px; align-items: flex-start; }
   .loc-split-text, .loc-split-img { width: 100%; }
   .locations-page .faq-list { width: 88%; }
@@ -77,6 +78,7 @@ a.loc-card-icon:hover { text-decoration: none; color: #0B5BF4; }
   .loc-stat { padding: 26px 24px; }
   .loc-grid-2 { grid-template-columns: 1fr; }
   .loc-intro-wide { padding: 0; }
+  .loc-h2-narrow { padding: 0; }
   .locations-page .faq-list { width: 100%; }
   .locations-page .faq-q { padding: 19px 20px; gap: 14px; font-size: 16px; }
   .locations-page .faq-a { padding-left: 20px; padding-right: 20px; }

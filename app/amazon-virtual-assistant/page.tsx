@@ -309,6 +309,10 @@ const relatedLinks = [
   {
     "href": "/marketplace-management-marketing/",
     "label": "Marketplace management"
+  },
+  {
+    "href": "/ecommerce-virtual-assistant/",
+    "label": "eCommerce virtual assistant"
   }
 ];
 const faqs: Faq[] = [

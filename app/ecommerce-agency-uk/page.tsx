@@ -67,7 +67,9 @@ const faqs: Faq[] = [
         in the UK, and for some catalogues eBay still outperforms. See the{" "}
         <Link href="/amazon-agency/">Amazon</Link> and{" "}
         <Link href="/ebay-store-management/">eBay</Link> pages for how each
-        engagement is scoped.
+        engagement is scoped, or our{" "}
+        <Link href="/amazon-agency-uk/">Amazon Agency UK</Link> page for
+        Amazon.co.uk specifically.
       </>
     ),
   },
