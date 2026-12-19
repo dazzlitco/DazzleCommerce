@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "A free marketplace listing template with live character checks against Amazon, eBay, Walmart and Etsy limits. One row per listing per marketplace.";
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
       "https://dazzlecommerce.com/resources/templates/marketplace-listing-template/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/templates/marketplace-listing-template/",

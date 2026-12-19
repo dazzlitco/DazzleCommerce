@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "A free Google Shopping campaign template: six structure options, a build sheet, a naming convention and the five negative lists to create first. Working XLSX.";
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
       "https://dazzlecommerce.com/resources/templates/google-shopping-campaign-template/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/templates/google-shopping-campaign-template/",

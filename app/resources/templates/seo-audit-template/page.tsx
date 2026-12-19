@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "A free SEO audit report template in eight sections: executive summary, five findings, what is working, and a ninety-day sequence with owners.";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/resources/templates/seo-audit-template/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/templates/seo-audit-template/",

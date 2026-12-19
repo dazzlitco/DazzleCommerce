@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import NewsletterForm from "./NewsletterForm";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "Ten eCommerce insight articles from the team doing the work: audits, Amazon ACoS, category SEO, product pages, feeds, cart flows and margin reporting.";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/blog/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/",

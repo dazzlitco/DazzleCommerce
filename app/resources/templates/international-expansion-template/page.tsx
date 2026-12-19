@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "A free market selection scorecard: six weighted criteria and eleven cost inputs that produce contribution margin and break-even ROAS for each candidate market.";
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
       "https://dazzlecommerce.com/resources/templates/international-expansion-template/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/templates/international-expansion-template/",

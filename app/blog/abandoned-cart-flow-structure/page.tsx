@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "The abandoned cart sequence structure that recovers meaningful revenue, including timing, message order and the mistakes that flatten results.";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/blog/abandoned-cart-flow-structure/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/abandoned-cart-flow-structure/",

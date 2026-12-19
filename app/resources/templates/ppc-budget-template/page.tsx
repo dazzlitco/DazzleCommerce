@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "A free PPC budget template with campaign-level pacing: expected spend to date, projected month end and variance, from two inputs you update weekly.";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/resources/templates/ppc-budget-template/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/templates/ppc-budget-template/",

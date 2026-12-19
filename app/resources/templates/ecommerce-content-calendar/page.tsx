@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "A free eCommerce content calendar template: 52 dated weeks, trading dates worked out, content pillars and status tracking. Working XLSX, no email required.";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/resources/templates/ecommerce-content-calendar/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/templates/ecommerce-content-calendar/",

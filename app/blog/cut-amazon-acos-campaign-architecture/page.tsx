@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "Campaign architecture that lowers Amazon ACoS without cutting the volume that pays for it, with the segmentation and bidding rules behind it.";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/blog/cut-amazon-acos-campaign-architecture/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blog/cut-amazon-acos-campaign-architecture/",

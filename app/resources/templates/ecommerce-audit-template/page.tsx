@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "A free eCommerce audit template: a findings workbook that scores severity, confidence and effort, ranks automatically, and records what you did not audit.";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/resources/templates/ecommerce-audit-template/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/templates/ecommerce-audit-template/",
