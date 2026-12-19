@@ -79,7 +79,7 @@ const library: LibCard[] = [
     width: 1536,
     height: 1024,
     alt: "Writer making notes while drafting an eCommerce insight article",
-    status: "Published · 10 articles",
+    status: "Published · 11 articles",
     title: "Insights",
     href: "/blog/",
     body: "Articles that argue a position on operations, marketplaces, search, paid media, conversion, retention and AI discovery.",

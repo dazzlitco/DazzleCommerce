@@ -752,6 +752,7 @@ const groups: SitemapGroup[] = [
       { title: "Why eCommerce Audits Find the Wrong Problem", href: "/blog/why-ecommerce-audits-find-the-wrong-problem/", desc: "Timing, message order and how to measure recovery honestly" },
       { title: "Marketplace Launch Checklist", href: "/blog/marketplace-expansion-checklist/", desc: "Guide — five readiness gates before a second marketplace" },
       { title: "The Product Page Standard", href: "/blog/nine-product-page-elements-that-move-conversion/", desc: "Guide — nine elements that move conversion, four that do not" },
+      { title: "Is Amazon FBA Worth It?", href: "/blog/is-amazon-fba-worth-it/", desc: "FBA fees, a worked example and an honest verdict by product type" },
       { title: "Cutting Amazon ACoS", href: "/blog/cut-amazon-acos-campaign-architecture/", desc: "Campaign architecture that lowers cost without losing volume" },
       { title: "Category Pages in eCommerce SEO", href: "/blog/category-pages-are-undervalued-in-ecommerce-seo/", desc: "The page layer that carries most commercial search demand" },
       { title: "Getting Products Cited by AI Assistants", href: "/blog/get-products-cited-by-ai-assistants/", desc: "Structured data, content and review signals that make a catalogue quotable" },

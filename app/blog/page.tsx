@@ -7,7 +7,7 @@ import NewsletterForm from "./NewsletterForm";
 import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
-  "Ten eCommerce insight articles from the team doing the work: audits, Amazon ACoS, category SEO, product pages, feeds, cart flows and margin reporting.";
+  "Eleven eCommerce insight articles from the team doing the work: Amazon FBA fees, audits, ACoS, category SEO, product pages, feeds, cart flows and margin.";
 
 export const metadata: Metadata = {
   title: "eCommerce Insights: SEO, PPC, CRO & Marketplaces",
@@ -63,6 +63,16 @@ type Post = {
 };
 
 const POSTS: Post[] = [
+  {
+    category: "Marketplaces",
+    title: "Is Amazon FBA Worth It? The Fees, the Maths and an Honest Verdict",
+    excerpt:
+      "The full FBA fee structure, a worked $39.99 example, the products Prime fulfilment suits and the ones it punishes, and an 8-point check to run before your first shipment.",
+    date: "December 19, 2026",
+    href: "/blog/is-amazon-fba-worth-it/",
+    img: "/images/blog-fba-warehouse.webp",
+    alt: "A large fulfilment warehouse aisle with palletised cartons on tall racking",
+  },
   {
     category: "Operations",
     title: "Why Most eCommerce Audits Find the Wrong Problem",
@@ -176,7 +186,7 @@ const CATEGORIES = [
     href: "/category/cro/",
   },
   { name: "eCommerce SEO", count: "1 article", href: "/category/ecommerce-seo/" },
-  { name: "Marketplaces", count: "2 articles", href: "/category/marketplaces/" },
+  { name: "Marketplaces", count: "3 articles", href: "/category/marketplaces/" },
   { name: "Operations", count: "3 articles", href: "/category/operations/" },
   {
     name: "PPC & Paid Media",
@@ -187,10 +197,10 @@ const CATEGORIES = [
 ];
 
 const POPULAR = [
-  { post: POSTS[1], date: "5 Aug 2026" },
-  { post: POSTS[2], date: "28 Jul 2026" },
-  { post: POSTS[3], date: "21 Jul 2026" },
-  { post: POSTS[4], date: "14 Jul 2026" },
+  { post: POSTS[2], date: "5 Aug 2026" },
+  { post: POSTS[3], date: "28 Jul 2026" },
+  { post: POSTS[4], date: "21 Jul 2026" },
+  { post: POSTS[5], date: "14 Jul 2026" },
 ];
 
 const ELSEWHERE = [
@@ -267,7 +277,7 @@ export default function BlogIndexPage() {
             <ul className="blogx-hero-checks">
               <li>
                 <i className="fa-solid fa-check" aria-hidden="true" />
-                <span>10 in-depth articles</span>
+                <span>11 in-depth articles</span>
               </li>
               <li>
                 <i className="fa-solid fa-check" aria-hidden="true" />

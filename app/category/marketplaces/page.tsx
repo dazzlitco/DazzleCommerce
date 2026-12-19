@@ -16,10 +16,19 @@ export const metadata: Metadata = {
     title: "Marketplaces | Dazzle Commerce",
   },
   twitter: { card: "summary_large_image", title: "Marketplaces | Dazzle Commerce" },
-  other: { "twitter:label1": "Posts", "twitter:data1": "2" },
+  other: { "twitter:label1": "Posts", "twitter:data1": "3" },
 };
 
 const POSTS: CategoryPost[] = [
+  {
+    title: "Is Amazon FBA Worth It? The Fees, the Maths and an Honest Verdict",
+    excerpt: "The full FBA fee structure, a worked $39.99 example, the products Prime fulfilment suits and the ones it punishes, and an 8-point check to run before your first shipment.",
+    href: "https://dazzlecommerce.com/blog/is-amazon-fba-worth-it/",
+    img: "/images/blog-fba-warehouse.webp",
+    alt: "A large fulfilment warehouse aisle with palletised cartons on tall racking",
+    width: 800,
+    height: 500,
+  },
   {
     title: "How to Cut Amazon ACoS Without Losing Volume: A Campaign Architecture Guide",
     excerpt: "A five-tier Amazon campaign architecture that lets you cut wasted ad spend without cutting the volume that pays for it, with the segmentation, bidding and sequencing rules behind it.",
