@@ -3,12 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Dangdang Seller Management Agency | China Books & Media Growth",
   description: "Dangdang seller management in China: Chinese book and media listings, local entity or partner readiness, publisher catalogue discipline, campaigns and compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/dangdang-seller-management/" },
-  openGraph: { type: "article", locale: "en_US", url: "https://dazzlecommerce.com/dangdang-seller-management/", siteName: "Dazzle Commerce", title: "Dangdang Seller Management Agency | China Books & Media Growth", description: "Dangdang seller management in China: Chinese book and media listings, local entity or partner readiness, publisher catalogue discipline, campaigns and compliance." },
+  openGraph: { images: ogDefaultImages, type: "article", locale: "en_US", url: "https://dazzlecommerce.com/dangdang-seller-management/", siteName: "Dazzle Commerce", title: "Dangdang Seller Management Agency | China Books & Media Growth", description: "Dangdang seller management in China: Chinese book and media listings, local entity or partner readiness, publisher catalogue discipline, campaigns and compliance." },
   twitter: { card: "summary_large_image", title: "Dangdang Seller Management Agency | China Books & Media Growth", description: "Dangdang seller management in China: Chinese book and media listings, local entity or partner readiness, publisher catalogue discipline, campaigns and compliance." },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

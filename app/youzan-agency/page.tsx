@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Youzan Agency | WeChat Store & China Social Commerce",
   description: "Youzan (有赞) agency for China: WeChat mini-program stores, social commerce, Chinese content, CRM and operations, with honest entity, ICP and eligibility advice.",
   alternates: { canonical: "https://dazzlecommerce.com/youzan-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/youzan-agency/",

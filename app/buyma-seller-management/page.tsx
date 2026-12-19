@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "BUYMA Seller Management Agency | Personal Shopper Fashion Growth",
   description: "BUYMA seller management for personal shoppers and fashion sellers: authentic sourcing, Japanese listings, size and duty clarity, cross-border shipping, pricing and trust.",
   alternates: { canonical: "https://dazzlecommerce.com/buyma-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/buyma-seller-management/",

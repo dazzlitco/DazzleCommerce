@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "MadeiraMadeira Seller Management Agency | Brazil Home & Furniture",
   description: "MadeiraMadeira marketplace seller management in Brazil: Portuguese furniture catalogue, CNPJ and nota fiscal readiness, bulky logistics, assembly clarity and campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/madeiramadeira-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/madeiramadeira-seller-management/",

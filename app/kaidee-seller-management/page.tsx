@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kaidee Seller Management Agency | Thailand Classifieds That Convert",
-  description: "Kaidee seller management in Thailand: Thai-language listings, local pricing, condition photography, featured ads, scam prevention and enquiry handling for vehicles, electronics and local shops.",
+  description: "Sell on Kaidee in Thailand: Thai-language classifieds for cars, motorbikes, property and machinery, baht pricing, LINE enquiries and safe handovers.",
   alternates: { canonical: "https://dazzlecommerce.com/kaidee-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kaidee-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Kaidee Seller Management Agency | Thailand Classifieds That Convert",
-    description: "Kaidee seller management in Thailand: Thai-language listings, local pricing, condition photography, featured ads, scam prevention and enquiry handling for vehicles, electronics and local shops.",
+    description: "Sell on Kaidee in Thailand: Thai-language classifieds for cars, motorbikes, property and machinery, baht pricing, LINE enquiries and safe handovers.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Kaidee Seller Management Agency | Thailand Classifieds That Convert",
-    description: "Kaidee seller management in Thailand: Thai-language listings, local pricing, condition photography, featured ads, scam prevention and enquiry handling for vehicles, electronics and local shops.",
+    description: "Sell on Kaidee in Thailand: Thai-language classifieds for cars, motorbikes, property and machinery, baht pricing, LINE enquiries and safe handovers.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Is Kaidee a marketplace with checkout?",
-    "a": "Not in the way Shopee or Lazada are. Kaidee is primarily classifieds: in many categories there is no platform checkout, escrow or managed delivery, and buyer and seller arrange inspection, payment and handover themselves. Features vary by category and change over time, so we confirm what applies to yours rather than assuming protection that is not there."
+    "q": "How do I sell on Kaidee?",
+    "a": "Register with a Thai mobile number, choose the category — vehicles, property, phones, machinery, amulets, jobs and more — and post a ประกาศ with real photos, condition in Thai, your province and district, and a price in baht. Buyers message in the app, move to LINE or phone, then inspect and pay you directly in most categories."
+  },
+  {
+    "q": "What are Kaidee seller fees?",
+    "a": "Basic posting has generally been free or inexpensive within limits, with paid ดันประกาศ pushes, featured positions and business packages varying by category. There is no single commission rate, so we measure any spend against genuine calls and completed handovers."
+  },
+  {
+    "q": "Who is eligible to sell on Kaidee?",
+    "a": "Individuals and Thai businesses alike — car tents (เต็นท์รถ), phone shops, machinery yards, agents and landlords. Verification, a real location and stock you actually hold matter more than company size. Overseas sellers without Thai presence, stock or a Thai-speaking contact will struggle, and we will say so."
+  },
+  {
+    "q": "Does Kaidee handle payment and delivery?",
+    "a": "Not as a general rule. It is classifieds: inspection, PromptPay, transfer or cash, and transport are arranged between buyer and seller, though features vary by category over time. We confirm what applies to yours and build safe routines for the rest."
   },
   {
     "q": "What sells well on Kaidee?",
-    "a": "Local, inspectable things: cars and motorbikes, phones and electronics, property, furniture and appliances, services, and Thailand's deep market for amulets and collectibles. Small shipped new goods usually belong on a transactional marketplace as well."
+    "a": "Used cars and pickups, motorbikes, phones, property and land, agricultural and industrial machinery, amulets and collectibles, furniture, jobs and local services. If it needs inspecting or collecting, Kaidee fits; small shipped goods usually also belong on Shopee or Lazada Thailand."
   },
   {
-    "q": "Do listings need to be in Thai?",
-    "a": "Yes, if you want to be found. Buyers search in Thai, with model numbers, province names and local shorthand. English-only ads are largely invisible outside a narrow Bangkok audience, so titles and condition detail are written for Thai search first."
+    "q": "Must listings be in Thai?",
+    "a": "Effectively, yes. Buyers search in Thai script mixed with English model names — โตโยต้า รีโว่, ไอโฟน, รถไถ — and filter by province. English-only ads are decoration. We write Thai titles with the model terms buyers actually use."
   },
   {
-    "q": "What does Kaidee cost?",
-    "a": "Basic posting has generally been free or low-cost within limits, with paid featured placement, boosts and seller packages on top, varying by category. There is no single commission tariff to plan around, so we model cost per real enquiry on the packages actually offered to your account."
+    "q": "How do we avoid Kaidee scams?",
+    "a": "Meet in public or at your premises, check the เล่มทะเบียน and ID against each other, confirm PromptPay in your own banking app rather than from a slip image, and refuse overpayment, rushed deposits and couriers sent by strangers. For vehicles, agree the transfer process at the ขนส่ง in advance."
   },
   {
-    "q": "How do we avoid scams?",
-    "a": "Meet in a safe, public place, inspect before money moves, be wary of deposits from strangers and fake transfer slips, and verify PromptPay or bank payment in your own app — never from a screenshot. For vehicles, check the registration book and identity carefully, and never hand over documents against a promise."
-  },
-  {
-    "q": "Can a business sell on Kaidee, or only individuals?",
-    "a": "Both. Vehicle dealers, phone shops, furniture sellers and service businesses trade there alongside individuals. The discipline is the same: fresh stock, honest ads, sold items closed promptly and fast Thai-language replies."
-  },
-  {
-    "q": "Who owns the Kaidee account and listings?",
-    "a": "You do, always. The account, listings and enquiry history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
-  },
-  {
-    "q": "Can you run Kaidee alongside Shopee and Lazada?",
-    "a": "Yes, and often that is the right answer: Kaidee for local, used and high-value stock, transactional marketplaces for shipped new goods. See our platforms page for the wider Thailand picture."
+    "q": "Can Kaidee run beside Shopee and Facebook?",
+    "a": "Yes, and in Thailand it usually should: Kaidee for inspectable and local stock, Facebook groups and Marketplace for community reach, Shopee or Lazada for shipped goods."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-location-dot",
-    "value": "Local",
-    "label": "Province-level buying"
+    "value": "ขายดี",
+    "label": "Thai classifieds, Thai script"
   },
   {
     "icon": "fa-solid fa-language",
-    "value": "Thai",
-    "label": "Search as buyers type it"
+    "value": "77 provinces",
+    "label": "Distance decides the click"
   },
   {
     "icon": "fa-solid fa-handshake",
-    "value": "In person",
-    "label": "Inspect, then pay"
+    "value": "LINE",
+    "label": "Where deals get discussed"
   },
   {
     "icon": "fa-solid fa-shield-halved",
-    "value": "No escrow",
-    "label": "In many categories"
+    "value": "In person",
+    "label": "Inspect, then PromptPay"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: in many Kaidee categories there is no platform checkout, escrow or delivery — you agree the deal, meet and get paid yourselves, so trust routines matter",
-  "Listings written in Thai with model numbers, province and condition up front, the way buyers in Bangkok and Chiang Mai actually search",
-  "Pricing checked against live baht listings, with featured-ad spend reserved for stock that already earns enquiries"
+  "ประกาศ in Thai with model, year, province and baht price up front — the way buyers filter before they read",
+  "เล่มทะเบียน, service history and faults shown early, so enquiries arrive qualified",
+  "Paid pushes only on listings already drawing calls, judged per province"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-cart-shopping",
-    "title": "Treating it like a checkout store",
-    "body": "Expecting Kaidee to take payment, hold escrow and ship orders, when in many categories it simply introduces a local buyer and seller."
+    "title": "Treating Kaidee like Shopee",
+    "body": "Waiting for orders, escrow and couriers from a platform whose job is to introduce a buyer in your province."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Listings in the wrong language",
-    "body": "English-only titles copied from a global catalogue, while buyers in Thailand search in Thai and local shorthand."
+    "title": "English titles in a Thai search box",
+    "body": "Catalogue copy while buyers type รถมือสอง, ไอโฟน and the name of their amphoe."
   },
   {
     "icon": "fa-solid fa-location-dot",
-    "title": "Vague location",
-    "body": "No clear district or pickup area, so buyers in Bangkok, Chiang Mai, Khon Kaen and Hat Yai cannot judge whether the item is actually reachable."
+    "title": "Bangkok listed, stock in Buriram",
+    "body": "Location gamed for views, then every enquiry dies when the real distance emerges."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "One blurry photo",
-    "body": "A single dark image for a used item whose condition is the entire buying decision."
+    "title": "A pickup with no papers in the ad",
+    "body": "เล่มทะเบียน, ownership, finance status and transfer readiness unmentioned — the deal's whole foundation missing."
   },
   {
     "icon": "fa-solid fa-eye-slash",
-    "title": "Condition left unstated",
-    "body": "Scratches, battery health, mileage, repairs or missing accessories discovered only at the meeting."
+    "title": "Mileage and history left vague",
+    "body": "ไมล์, accidents, LPG conversion, engine work: asked in the first LINE message, absent from the listing."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing with no local anchor",
-    "body": "A price converted from another market instead of checked against live baht listings for the same model and condition."
+    "title": "Baht prices from another province",
+    "body": "Bangkok asking prices pasted onto Isan stock, or the reverse, with no check of live local ads."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow replies",
-    "body": "Classifieds buyers message several sellers at once; the first clear, helpful answer usually wins the visit."
+    "title": "Slow LINE replies",
+    "body": "Buyers message several tents at once. Silence until tomorrow is a decision to lose."
   },
   {
     "icon": "fa-solid fa-shield-halved",
-    "title": "No scam routine",
-    "body": "Deposits sent to strangers, fake payment screenshots accepted, or meetings arranged with no safety plan."
+    "title": "Slip images accepted as payment",
+    "body": "Fake transfer slips, overpayment tricks and deposits from people who never come to look."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Missing proof",
-    "body": "No serial number, ownership papers, warranty card or service history where the category expects them."
+    "title": "Amulets and machinery photographed casually",
+    "body": "Categories where edge detail, serial plates and working condition are the entire value, shot like furniture."
   },
   {
     "icon": "fa-solid fa-copy",
-    "title": "Duplicate and stale ads",
-    "body": "Sold items still live, the same item posted repeatedly, and an account that looks careless or suspicious."
+    "title": "Sold vehicles still advertised",
+    "body": "Bait stock and stale ads teaching buyers your tent wastes their drive."
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Boosting weak listings",
-    "body": "Paying for featured placement before the photos, title and price could convert the extra views."
+    "title": "Pushing weak ประกาศ",
+    "body": "ดันประกาศ spend amplifying one dark photo and an unanswered papers question."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No enquiry tracking",
-    "body": "Views counted, but nobody knows which ads produced real calls, meetings and completed sales."
+    "title": "Views reported as success",
+    "body": "No count of calls, visits or transfers, so the budget repeats last month's mistakes."
   }
 ];
 
@@ -162,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Kaidee Seller Account Management",
-    "body": "Account setup, category planning, posting rhythm and enquiry handling for sellers and local businesses in Thailand.",
+    "title": "Kaidee Account Management",
+    "body": "Profile, categories, posting rhythm and message standards for tents, shops and agents.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Classified Listing Management",
-    "body": "Thai titles, complete condition detail, honest photos and location information for every ad."
+    "title": "Thai Listing Writing",
+    "body": "ประกาศ in natural Thai with condition, documents, province and baht price plain."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Kaidee Search & Discovery",
-    "body": "Keyword research for how buyers in Thailand actually search — model numbers, local terms and place names.",
+    "title": "Kaidee Search and Filters",
+    "body": "Thai keywords, model terms, correct attributes and honest freshness.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Featured Ads & Paid Visibility",
-    "body": "Boosts and featured placements used selectively, only where margin and stock justify the spend.",
+    "title": "ดันประกาศ and Featured Ads",
+    "body": "Paid position tested by category and province, stopped when calls do not follow.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-shield-halved",
-    "title": "Trust & Scam Prevention",
-    "body": "Verification, safe-meeting, deposit and payment routines written into the way your team sells."
+    "title": "Trust and Transfer Routines",
+    "body": "ID, เล่มทะเบียน, PromptPay and ขนส่ง transfer checks written into your process."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Condition photography that shows the real item, including its faults, instead of catalogue images.",
+    "title": "Condition Photography",
+    "body": "Vehicles, machinery, amulets and property shot to the standard each category expects.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Enquiry-to-Sale Optimization",
-    "body": "Faster replies, clearer pricing and meeting arrangements that turn messages into completed local sales.",
+    "title": "Chat-to-Handover Work",
+    "body": "LINE reply scripts, pricing room agreed in advance, visits actually booked.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Enquiries, meetings and sales by category and city, plus a route to transactional channels when Kaidee is not enough.",
+    "title": "Beyond Classifieds",
+    "body": "Shopee, Lazada Thailand or Facebook added where the stock suits them.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Province-Level Research",
     "items": [
-      "Live Kaidee listings checked for price, condition and how fast similar items move",
-      "Search terms in Thai, including model numbers and local shorthand",
-      "Category and subcategory placement mapped before anything is posted"
+      "Live Kaidee ads in your provinces checked for price, condition and time listed",
+      "Thai search terms, model nicknames and abbreviations mapped",
+      "Category and attribute placement decided before posting"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "The ประกาศ",
     "items": [
-      "Titles with brand, model, key specification and location up front",
-      "Condition described plainly — faults, repairs, age and what is included",
-      "Price in baht, with negotiability and delivery or pickup terms stated",
-      "Contact hours and meeting area made clear, not left to guesswork"
+      "Brand, model, year and province in the title",
+      "Condition, mileage, documents and finance status in Thai",
+      "Baht price, ต่อรองได้ or not, delivery or collection stated",
+      "Viewing place and hours that feel safe and real"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Account Structure",
+    "title": "Account Order",
     "items": [
-      "Categories organised the way local buyers browse them",
-      "One honest ad per item, sold listings closed promptly",
-      "Shop or business profile completed where the account type allows it",
-      "Recurring stock separated from one-off used items"
+      "One ad per vehicle or item, sold stock removed same day",
+      "Tent, shop or agent profile completed and consistent",
+      "Recurring stock separated from one-offs",
+      "Photos and prices coherent across the account"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Sharpening Live Ads",
     "items": [
-      "Views, enquiries and meetings tracked per listing",
-      "Titles and first photos reworked on ads that get views but no calls",
-      "Price steps planned for stock that sits, rather than panic cuts",
-      "Stale ads refreshed or retired on a documented cycle"
+      "Views, chats, calls and visits per listing",
+      "First photo and title reworked where calls lag views",
+      "Price steps by stock age and season",
+      "Stale ads refreshed or retired on a cycle"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — profile, categories and posting calendar for Thailand",
-    "Listing maintenance and sold-item clean-up included",
-    "Price monitoring against live local listings in baht"
+    "Posting calendar by category and province",
+    "Sold and duplicate ประกาศ cleaned out",
+    "Baht pricing checked against live local ads"
   ],
   [
-    "Enquiry handling standards, with response times the team can actually keep",
-    "Meeting, inspection and handover coordination",
-    "Scam checks on deposits, payment proof and unusual requests"
+    "In-app and LINE response standards the team can keep",
+    "Visit, inspection and transfer coordination",
+    "Scam checks on slips, deposits and couriers"
   ],
   [
-    "Featured-ad and boost maintenance",
-    "Reporting on enquiries, meetings and completed sales",
-    "Ongoing optimization queued weekly by revenue impact"
+    "Paid-push budgets maintained per category",
+    "Reporting in calls, visits and handovers",
+    "Weekly fixes ordered by revenue at stake"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research in Thai, not translated global terms",
-    "Brand, model and specification in the title, where search looks first",
-    "Correct category and attributes, which feed filters"
+    "Thai keyword research, script and model English together",
+    "Year, trim and key specification in the title",
+    "Attributes completed so filters surface you"
   ],
   [
-    "Location accuracy, because distance decides most classifieds clicks",
-    "First photo treated as the click-through factor it is",
-    "Freshness managed honestly, without duplicate ads"
+    "Province and district accuracy above all",
+    "First photo chosen for the results page, not the album",
+    "Freshness without duplicate ads"
   ],
   [
-    "Price position against comparable baht listings",
-    "Seasonal listings refreshed ahead of local demand",
-    "Competitor tracking across local classifieds and social selling"
+    "Price position against comparable provincial stock",
+    "Seasonal listings ready before Songkran and harvest",
+    "Local competitors watched tent by tent"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Featured and boosted placement tested by category, not bought by habit",
-    "Spend reserved for listings with margin, stock and good photos",
-    "City-level targeting where the platform offers it"
+    "ดันประกาศ tested on ads already earning calls",
+    "Featured spend reserved for margin and clean papers",
+    "Bangkok and upcountry budgets kept apart"
   ],
   [
-    "Campaign timing built around Songkran, year-end bonuses, back to school, and the amulet and collectible calendar",
-    "Creative and copy refreshed before any paid push",
-    "High-value items separated from everyday stock"
+    "Timing around Songkran, school terms and harvest cash",
+    "Photos and Thai copy refreshed before any push",
+    "Vehicles and land budgeted apart from everyday items"
   ],
   [
-    "Cost per real enquiry tracked, not cost per view",
-    "Budget split across classifieds, social and transactional channels",
-    "Paid visibility stopped quickly when enquiries do not follow"
+    "Cost per genuine call, never per view",
+    "Spend balanced across Kaidee, Facebook and Shopee",
+    "Quick stops when enquiries do not follow"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Account standing, warnings and rejected-listing monitoring",
-    "Duplicate, stale and sold listings cleaned up",
-    "Response-time and enquiry-handling tracking"
+    "Warnings and rejected ประกาศ monitored",
+    "Stale, duplicate and sold ads removed",
+    "Response times on app and LINE tracked"
   ],
   [
-    "Scam attempts logged, with patterns shared back to the team",
-    "Price and stock-age monitoring by category",
-    "Photo and condition-detail quality checks"
+    "Scam attempts logged, patterns briefed to staff",
+    "Stock age and baht price drift by category",
+    "Document and photo completeness checks"
   ],
   [
-    "Category rules and prohibited-item awareness",
-    "Local seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Prohibited-item and category rules respected",
+    "Thai seasonal calendar in the plan",
+    "A weekly exception list with owners"
   ]
 ];
 
@@ -337,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/aut-acquisition.webp",
     "alt": "A young mechanic working on a car engine in a workshop",
-    "title": "Vehicle condition detail"
+    "title": "Phones with battery health"
   },
   {
     "img": "/images/elc-hero.webp",
     "alt": "Headphones, speakers and small audio devices on light wooden shelves",
-    "title": "Electronics listings"
+    "title": "Pickups and เต็นท์รถ stock"
   },
   {
     "img": "/images/fur-acquisition.webp",
     "alt": "A styled living room with a beige sofa, armchairs and framed artwork",
-    "title": "Furniture & home goods"
+    "title": "Homes and shophouse rooms"
   },
   {
     "img": "/images/daraz-tile-main.webp",
     "alt": "Five pairs of eyeglasses arranged on a lit circular display",
-    "title": "Small goods, clearly shot"
+    "title": "Amulets and collectibles"
   },
   {
     "img": "/images/ebay-case-kitchenary.webp",
     "alt": "Stainless steel cooking pots with glass lids on a dark counter",
-    "title": "Appliances & kitchenware"
+    "title": "Machinery at work"
   },
   {
     "img": "/images/ind-journey-deliver.webp",
     "alt": "A courier handing parcels to a customer at her front door",
-    "title": "Local handover clarity"
+    "title": "LINE-first enquiries"
   },
   {
     "img": "/images/fsh-returns.webp",
     "alt": "Folded neutral clothing stacked inside an open cardboard box",
-    "title": "Used clothing bundles"
+    "title": "Accessories and documents"
   },
   {
     "img": "/images/aut-conversion.webp",
     "alt": "A close-up of a drilled car brake disc and calliper",
-    "title": "Parts & mechanical detail"
+    "title": "Collection and transport"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "The actual item photographed, never a manufacturer catalogue shot",
-    "Faults and wear shown close up, which builds trust",
-    "Serial plates, odometers, screens and labels where relevant",
-    "Scale and dimension references for furniture and appliances"
+    "The actual vehicle or item, never a brochure image",
+    "Odometer, plates, เล่มทะเบียน and service book",
+    "Dents, rust, tyres and interior wear close up",
+    "Serial plates and working shots for machinery"
   ],
   [
-    "Daylight, plain backgrounds and a consistent first image",
-    "Short walk-around clips for vehicles and high-value items",
-    "Documents and accessories laid out in one honest frame",
-    "No filters that make condition look better than it is"
+    "Daylight and a consistent first frame per category",
+    "Walk-around clips for cars, land and tractors",
+    "Documents and included extras in one honest shot",
+    "No filters making paint or condition younger"
   ]
 ];
 
 const journeyLabels = [
-  "Local search",
-  "Message or call",
-  "Inspect in person",
-  "Pay and collect"
+  "Search your province",
+  "Chat on LINE",
+  "Drive to inspect",
+  "PromptPay and transfer"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Baht Price, Anchored",
     "items": [
-      "Price checked against live baht listings for the same condition",
-      "Negotiability decided before the ad goes live",
-      "Delivery or pickup terms stated, with real costs"
+      "Checked against live ads in the same region",
+      "Negotiating room decided before posting",
+      "Transfer, delivery and finance costs explained"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Proof Up Front",
     "items": [
-      "Real photos, faults included",
-      "Specification and condition complete enough to pre-qualify buyers",
-      "Location precise enough to plan a visit"
+      "Papers, mileage and history in the ad",
+      "Faults photographed rather than discovered",
+      "Exact district, so the drive can be planned"
     ]
   },
   {
-    "title": "Trust",
+    "title": "The LINE Conversation",
     "items": [
-      "Proof of ownership and history where the category expects it",
-      "Safe, public meeting arrangements",
-      "No pressure for deposits before inspection"
+      "Fast Thai replies with documents ready to send",
+      "No deposits demanded before inspection",
+      "Viewing times that suit working buyers"
     ]
   },
   {
-    "title": "Repeat Business",
+    "title": "A Name in the Province",
     "items": [
-      "A recognisable local seller profile",
-      "Fresh stock posted on a predictable rhythm",
-      "Buyers who had a straight deal coming back first"
+      "A tent or shop profile buyers recognise",
+      "Fresh stock on a predictable rhythm",
+      "Straight deals that bring the family back"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Listings ready",
-  "Season launch",
-  "Peak demand",
+  "Stock up",
+  "Photograph",
+  "List ahead",
+  "Season peak",
   "Clearance",
-  "Review"
+  "Count the calls"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Thailand Demand Calendar",
+    "title": "Thailand's Selling Year",
     "items": [
-      "Songkran, year-end bonuses, back to school, and the amulet and collectible calendar planned ahead, not discovered late",
-      "Stock and listing effort matched to when local buyers actually spend",
-      "City-level demand differences respected rather than averaged away"
+      "Songkran travel and vehicles, school terms, planting and harvest machinery, year-end bonuses",
+      "Effort matched to provincial cash flow, not Bangkok's calendar alone",
+      "Isan, North, South and capital treated as distinct markets"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing Mechanics",
+    "title": "Seasonal Pricing",
     "items": [
-      "Price steps by stock age, not blanket cuts",
-      "Bundle offers on accessories and related items",
-      "Live competitor listings checked before every change"
+      "Steps by stock age rather than blanket discounts",
+      "Bundles: insurance, transfer, accessories, delivery",
+      "Live local ads checked before each move"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility in Season",
     "items": [
-      "Featured placement scaled only in proven categories",
-      "Photos and titles refreshed ahead of peak",
-      "New stock introduced inside existing demand"
+      "Pushes scaled only where calls already happen",
+      "Thai copy and photos refreshed before the rush",
+      "Evening and weekend reply cover staffed"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Afterwards",
     "items": [
-      "Enquiries, meetings and completed sales, not just views",
-      "Which categories earned their paid spend",
-      "Learnings fed into the next local season"
+      "Calls, visits and transfers counted",
+      "Categories that earned their spend kept",
+      "Lessons fed into next season's stock"
     ]
   }
 ];
@@ -488,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Account, categories, listing quality, Thai copy, pricing, photos and enquiry handling. You keep the document either way."
+    "title": "Look at the Account",
+    "body": "Live ประกาศ, Thai copy, papers, photos, baht pricing and reply times against provincial rivals."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Local keyword and price research on live Kaidee listings, plus a margin view that includes boosts, delivery and your time."
+    "title": "Price the Province",
+    "body": "What the same pickup, phone or tractor asks and achieves where you actually sell."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around demand in Thailand, with named owners and target metrics."
+    "title": "Map the Seasons",
+    "body": "Stock and effort planned around Songkran, terms and harvest, with named owners."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix listings, photos, location and reply routines before paying for visibility."
+    "title": "Repair the Listings",
+    "body": "Photos, documents, Thai titles and LINE routines before paid position."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Featured placement and seasonal pushes timed to real local demand."
+    "title": "Push the Proven",
+    "body": "ดันประกาศ on ads already drawing calls, timed to demand."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Enquiries, meetings, scams and stock age monitored weekly, then scaling into more cities or transactional channels."
+    "title": "Monitor, Then Widen",
+    "body": "Scams, stock age and calls weekly; new provinces or channels when ready."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Sell used or local stock faster",
-    "fit": "Listing management — real photos, honest condition and local pricing."
+    "goal": "Turn tent stock faster",
+    "fit": "เล่มทะเบียน, mileage and walk-arounds in every vehicle ad."
   },
   {
-    "goal": "Get more real enquiries",
-    "fit": "Kaidee search work in Thai plus correct category and location."
+    "goal": "Sell machinery upcountry",
+    "fit": "Working-condition proof and provincial pricing."
   },
   {
-    "goal": "Stop wasting boost spend",
-    "fit": "Paid visibility only on listings already converting organically."
+    "goal": "Stop wasting paid pushes",
+    "fit": "ดันประกาศ only behind proven listings."
   },
   {
-    "goal": "Reduce scam exposure",
-    "fit": "Deposit, payment-proof and safe-meeting routines for the whole team."
+    "goal": "Reduce slip and deposit scams",
+    "fit": "PromptPay and meeting routines for all staff."
   },
   {
-    "goal": "Sell vehicles or high-value items",
-    "fit": "Documentation, inspection-ready listings and qualified enquiries."
+    "goal": "Move property or land",
+    "fit": "โฉนด status, real boundaries and clear terms."
   },
   {
-    "goal": "Run a local shop on classifieds",
-    "fit": "Posting rhythm, stock hygiene and enquiry standards."
+    "goal": "Run a phone shop on Kaidee",
+    "fit": "Battery health, repair history, live baht prices."
   },
   {
-    "goal": "Clear aged stock",
-    "fit": "Price steps, re-photography and bundle offers."
+    "goal": "Clear stock before Songkran",
+    "fit": "Early price steps and fresh photography."
   },
   {
-    "goal": "Add a real checkout channel",
-    "fit": "Multi-channel strategy when classifieds reach their limit."
+    "goal": "Add Shopee or Facebook",
+    "fit": "Shipped and social stock given their own channels."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-location-dot",
-    "title": "Local, Not Global",
-    "body": "Kaidee buyers think in districts and travel time; we build listings for Bangkok, Chiang Mai, Khon Kaen and Hat Yai, not for an abstract national market."
+    "title": "Provinces, Not Averages",
+    "body": "Khon Kaen is not Chiang Mai with different weather. Pricing, stock and timing are set where you sell."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Model",
-    "body": "In many categories there is no checkout, escrow or platform delivery. We say so before you spend anything."
+    "title": "Thai as Buyers Type It",
+    "body": "Thai script, model nicknames and abbreviations, written by people who know how the search box is used."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Language That Gets Found",
-    "body": "Titles and descriptions written for Thai search behaviour, including the shorthand buyers really type."
+    "title": "Papers in the Ad",
+    "body": "เล่มทะเบียน, โฉนด, service history: the first questions, answered before the chat starts."
   },
   {
     "icon": "fa-solid fa-shield-halved",
-    "title": "Scam Prevention Built In",
-    "body": "Verification and meeting routines treated as core operations, not a footnote."
+    "title": "Honest About Classifieds",
+    "body": "No general checkout or escrow. We build the inspection and payment routines that replace them."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Condition Photography",
-    "body": "The real item, faults included — the fastest way to qualified enquiries."
+    "title": "LINE Speed",
+    "body": "Enquiries answered in Thai while the buyer is still comparing tents."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Enquiries, Not Vanity Views",
-    "body": "Calls, meetings and completed sales drive decisions."
+    "title": "Calls, Not Views",
+    "body": "Chats, calls, visits and transfers drive the budget. Views are background noise."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Boost spend measured against completed local sales."
+    "title": "Baht You Can Audit",
+    "body": "Paid pushes measured against handovers, category by category."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Classifieds alongside transactional marketplaces and your own store, each doing the job it is good at."
+    "title": "Channels in Their Place",
+    "body": "Kaidee for inspectable stock, Shopee and Facebook where they genuinely help."
   }
 ];
 
@@ -612,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Bangkok Device Co.",
-    "sub": "Kaidee — phones & electronics",
+    "name": "Illustrative: a used-car tent",
+    "sub": "Kaidee — pickups and family cars",
     "img": "/images/elc-acquisition.webp",
     "alt": "A customer in a blue jacket browsing glass counters in an electronics store",
-    "gallery": "Bangkok Device Co. listings",
-    "challenge": "Every ad boosted, battery health and repair history unstated, and buyers haggling because nothing was proven.",
-    "services": "Condition content, pricing and paid-visibility discipline.",
-    "strategy": "Battery, repairs and included accessories in every Thai ad, baht pricing checked live, boosts only on proven models.",
-    "result": "Enquiries up on lower paid spend, with less haggling at the meeting.",
+    "gallery": "Vehicle listings",
+    "challenge": "Strong stock, ads with no เล่มทะเบียน, vague mileage and a location buyers could not trust.",
+    "services": "Listing rebuild, documents and LINE standards.",
+    "strategy": "Walk-around photos, papers and finance status stated, district and hours clear, replies within the hour.",
+    "result": "The realistic prize: qualified drives to the tent instead of repeated questions. Illustrative, not a client claim.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Real enquiries"
+        "value": "Shown",
+        "label": "Papers and mileage"
       },
       {
-        "value": "Lower",
-        "label": "Boost spend"
+        "value": "Exact",
+        "label": "Province and district"
       },
       {
-        "value": "Less",
-        "label": "Haggling"
+        "value": "Booked",
+        "label": "Visits, not just chats"
       }
     ]
   },
   {
-    "name": "Chiang Mai Living",
-    "sub": "Kaidee — furniture",
+    "name": "Illustrative: a machinery yard",
+    "sub": "Kaidee — tractors and equipment",
     "img": "/images/fur-merchandising.webp",
     "alt": "A bright living room with sculptural white sofas and armchairs",
-    "gallery": "Chiang Mai furniture listings",
-    "challenge": "Furniture photographed in the dark with no dimensions, so buyers asked the same questions and rarely visited.",
-    "services": "Photography, dimensions and local delivery terms.",
-    "strategy": "Daylight photos, measurements, fault close-ups and clear pickup or delivery costs by area.",
-    "result": "Steadier sales and far fewer repeat questions per listing.",
+    "gallery": "Machinery listings",
+    "challenge": "Tractors photographed parked and dusty, hours unstated, listed after planting had already started.",
+    "services": "Working-condition content and seasonal timing.",
+    "strategy": "Engine-running clips, serial plates, hours and service notes, stock listed before the season.",
+    "result": "Machinery sold on proof and timing rather than hope. Illustrative scenario only.",
     "metrics": [
       {
-        "value": "Steadier",
-        "label": "Local sales"
+        "value": "Running",
+        "label": "Engines on camera"
       },
       {
-        "value": "Fewer",
-        "label": "Repeat questions"
+        "value": "Early",
+        "label": "Before planting"
       },
       {
-        "value": "Faster",
-        "label": "Meetings booked"
+        "value": "Local",
+        "label": "Provincial pricing"
       }
     ]
   },
   {
-    "name": "Isan Auto Trade",
-    "sub": "Kaidee — used vehicles & parts",
+    "name": "Illustrative: a Bangkok phone shop",
+    "sub": "Kaidee — phones and gadgets",
     "img": "/images/aut-fitment.webp",
     "alt": "A blue performance car engine with chrome air filter and braided hoses",
-    "gallery": "Isan Auto Trade vehicle listings",
-    "challenge": "Good stock, thin ads: no service history, vague location and catalogue-style photos buyers did not trust.",
-    "services": "Listing rebuild, documentation and enquiry standards.",
-    "strategy": "Real walk-around photos, book and history stated, province and viewing hours clear, replies answered the same hour.",
-    "result": "More qualified viewings and fewer wasted trips on the same stock.",
+    "gallery": "Device listings",
+    "challenge": "Paid pushes on everything, battery health hidden, haggling because nothing was evidenced.",
+    "services": "Condition detail and paid-spend discipline.",
+    "strategy": "Battery, repairs and accessories in each ประกาศ, pushes only on models earning calls.",
+    "result": "Spend concentrated where calls already happen. Illustrative, no invented figures.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified viewings"
+        "value": "Stated",
+        "label": "Battery and repairs"
       },
       {
-        "value": "Fewer",
-        "label": "Wasted trips"
+        "value": "Proven",
+        "label": "Ads get budget"
       },
       {
-        "value": "Faster",
-        "label": "Stock turn"
+        "value": "Calmer",
+        "label": "Negotiation in store"
       }
     ]
   }
@@ -730,8 +732,8 @@ export default function KaideeSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-location-dot">Kaidee Seller Management</Pill>
-              <h1>Kaidee Seller Management for Local Sellers in Thailand</h1>
-              <p className="lead">Kaidee is one of Thailand's long-running classifieds platforms, where people buy and sell cars, motorbikes, phones, property, home goods and collectibles close to home. It is not a checkout store in many categories: the platform introduces buyer and seller, and inspection, payment and handover usually happen between you. We run it on those terms — Thai-language listings, honest condition, province-level location and replies fast enough to win the visit.</p>
+              <h1>Kaidee Seller Management, Province by Province</h1>
+              <p className="lead">Kaidee (ขายดี) is where Thailand buys the things it wants to inspect first: a used pickup in Khon Kaen, a Honda Wave for the ride to work, a tractor before planting, a พระเครื่อง amulet, a shophouse in Hat Yai. Its vehicle and property sections sit beside a general classifieds market that still runs on Thai script, LINE chats and meeting in person. There is no universal checkout to hide behind, so we build listings and routines that earn trust in the open. Upcountry, Kaidee is often where a family finds its pickup, a farmer finds a tractor and a shop finds its next premises, which makes provincial trust worth more than Bangkok polish.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +783,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Kaidee seller challenges we solve</h2>
-            <p className="lead">Kaidee rewards sellers who are local, specific and quick to reply. Most stalled accounts have a trust, language or listing problem long before demand is the issue.</p>
+            <h2>What holds Thai sellers back on Kaidee</h2>
+            <p className="lead">On Kaidee your competitor is not a brand. It is the same pickup, two provinces closer, with the เล่มทะเบียน photographed.</p>
           </div>
           <div className="kai-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +809,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Kaidee services</h2>
-            <p className="lead">Eight services covering the whole classifieds operation in Thailand. Listing quality, local language and enquiry handling gate everything else, so that is where the work starts.</p>
+            <h2>Our Kaidee service, in plain terms</h2>
+            <p className="lead">Eight services shaped around Thai classifieds rather than imported marketplace habits — language, papers and province first, paid pushes last.</p>
           </div>
           <div className="kai-services-grid">
             {services.map((sv) => (
@@ -819,7 +821,7 @@ export default function KaideeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="kai-closing">Selling on transactional marketplaces too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="kai-closing">Shipped goods may suit Shopee or Lazada Thailand better; <Link href="/platforms/">all platforms we support</Link> shows where Kaidee fits.</p>
         </div>
       </section>
 
@@ -830,11 +832,11 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Classifieds account &amp; listing management</h2>
-            <p className="lead">The daily operational work. Fresh, honest listings and fast replies are the two things that most often decide whether a local seller wins the enquiry.</p>
+            <h2>ประกาศ kept fresh, messages answered</h2>
+            <p className="lead">Fresh ประกาศ, sold stock removed, and LINE and in-app messages answered in Thai while the buyer is still comparing.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="kai-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to classifieds in Thailand.</p>
+          <p className="kai-closing">Our <Link href="/ecommerce-management/">eCommerce management</Link> model, run in Thai: ประกาศ, LINE chats, inspections and transfers.</p>
         </div>
       </section>
 
@@ -845,8 +847,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Listing content &amp; category optimization</h2>
-            <p className="lead">A classified ad has to do the work a checkout page would normally do: prove the item is real, describe its condition and make the meeting easy to arrange.</p>
+            <h2>Listings that survive a Thai buyer’s questions</h2>
+            <p className="lead">A listing here must answer what a Thai buyer will ask anyway: ปีอะไร, ไมล์เท่าไหร่, เอกสารครบไหม, อยู่ที่ไหน. Land needs โฉนด and access explained, machinery needs hours and working proof, and amulets need detail a collector can judge without travelling first.</p>
           </div>
           <div className="kai-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +858,7 @@ export default function KaideeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="kai-closing">On the last few local sellers we took on, most ads never stated the exact area or what was included in the price. Fixing that is usually free enquiries and fewer wasted calls.</p>
+          <p className="kai-closing">Province, เล่มทะเบียน and what the baht price includes belong in the ad itself. Buyers should not need a phone call to learn the basics.</p>
         </div>
       </section>
 
@@ -867,11 +869,11 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Kaidee search &amp; organic visibility</h2>
-            <p className="lead">Discovery here mixes Thai search, category browsing, location filters and freshness. Keywords alone address one of four.</p>
+            <h2>Search on Kaidee: Thai script, filters, distance</h2>
+            <p className="lead">Thai has no spaces between words and buyers mix script, English model names and abbreviations. Titles have to be built for that reality and for the filters.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="kai-closing">Classifieds search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="kai-closing">Kaidee filters and Google are different systems. Website search is covered on our <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +884,11 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Kaidee featured ads &amp; paid visibility</h2>
-            <p className="lead">Paid levers are mainly featured placement and boosts. They amplify a good listing; they cannot rescue a vague one with one dark photo.</p>
+            <h2>Paid ดันประกาศ without the waste</h2>
+            <p className="lead">ดันประกาศ and featured placements buy position, not credibility. We spend on ads whose photos and papers already do their job.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="kai-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="kai-closing">For paid media beyond ดันประกาศ, see the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -897,8 +899,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Condition photography &amp; listing creative</h2>
-            <p className="lead">In classifieds the photos are the inspection before the inspection. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photographing cars, amulets and machinery</h2>
+            <p className="lead">From a pickup's chassis plate to an amulet's edge detail, condition photography is category craft, not decoration.</p>
           </div>
           <div className="kai-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +917,7 @@ export default function KaideeSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="kai-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="kai-closing">The full photography and content process is on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -926,8 +928,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Enquiry &amp; local sale optimization</h2>
-            <p className="lead">There is often no platform checkout to optimize, so the work is everything around it — price, proof, replies and a meeting the buyer feels safe attending.</p>
+            <h2>LINE chat to a completed handover</h2>
+            <p className="lead">The funnel is a chat, a phone call, a drive to see it, PromptPay or cash, and โอนลอย or a proper transfer at the ขนส่ง. Finance, transfer fees and transport are part of the real price, so explaining them early keeps negotiations honest and visits serious.</p>
           </div>
           <div className="kai-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +953,7 @@ export default function KaideeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="kai-closing kai-closing-navy">A seller who only cuts price quietly trains buyers to haggle harder. Better proof and faster replies are often worth more than a discount.</p>
+          <p className="kai-closing kai-closing-navy">A tent that only discounts trains the province to wait. Clean papers and a straight answer on LINE hold price better.</p>
         </div>
       </section>
 
@@ -962,8 +964,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Classifieds operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Account standing, stale listings and scam attempts affect buyer trust directly.</p>
+            <h2>Account health on Kaidee</h2>
+            <p className="lead">Warnings, rejected ads, duplicate listings and scam patterns, reviewed weekly so the account keeps its standing.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +978,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, seasons &amp; local peaks</h2>
-            <p className="lead">Demand in Thailand concentrates around Songkran, year-end bonuses, back to school, and the amulet and collectible calendar. Planning stock, listings and reply capacity around those moments decides a large share of the year.</p>
+            <h2>Songkran, harvest and the Thai demand year</h2>
+            <p className="lead">Songkran travel, school terms, planting and harvest, year-end bonuses: Thai demand moves with the seasons and the provinces. Rainy season, planting, harvest income and school terms move categories in different directions, and the plan should know which is which.</p>
           </div>
           <div className="kai-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +999,7 @@ export default function KaideeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="kai-closing">Peak moments are won on listing and stock preparation, not last-minute boosts. Treating a local festival season as a normal week is the common mistake.</p>
+          <p className="kai-closing">Songkran and harvest are fixed dates. Stock, photos and reply cover should be ready before the money moves.</p>
         </div>
       </section>
 
@@ -1008,8 +1010,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Kaidee growth process</h2>
-            <p className="lead">Six steps. Listing quality, local language and trust routines sit at the front, because paid visibility only works once buyers believe the ad.</p>
+            <h2>Working with us on Kaidee</h2>
+            <p className="lead">We begin with your live ประกาศ and the sellers beating you in the same province, then fix in order of money.</p>
           </div>
           <div className="kai-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1022,7 @@ export default function KaideeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="kai-closing">Boosting a thin listing harder is the most common wasted spend on this platform. The foundations come first.</p>
+          <p className="kai-closing">Position bought for a listing with one dark photo is money spent advertising the problem. Foundations first.</p>
         </div>
       </section>
 
@@ -1031,8 +1033,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Kaidee services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most sellers need two of these, not eight.</p>
+            <h2>Kaidee help by category and goal</h2>
+            <p className="lead">A Bangkok phone shop, an Isan machinery yard and a Chiang Mai landlord are three different jobs. Pick yours.</p>
           </div>
           <div className="kai-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1056,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Kaidee</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why Thai sellers keep us on</h2>
+            <p className="lead">Thai copy, baht pricing, provincial sense and reporting in calls and handovers — that is the offer.</p>
           </div>
           <div className="kai-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1077,8 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Kaidee results &amp; case studies</h2>
-            <p className="lead">Three local sellers in Thailand with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Kaidee examples, labelled illustrative</h2>
+            <p className="lead">Illustrative scenarios based on how these categories trade, clearly labelled and free of invented statistics.</p>
           </div>
           <div className="kai-case-grid">
             {cases.map((c) => (
@@ -1130,7 +1132,7 @@ export default function KaideeSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Kaidee FAQs</h2>
+            <h2>Questions about selling on Kaidee</h2>
             <p className="lead">Eight questions that come up in most Kaidee conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -1140,8 +1142,8 @@ export default function KaideeSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section kai-page final-cta-blue kai-cta">
         <div className="container">
-          <h2>Find out what your stock could do on Kaidee</h2>
-          <p className="lead">Book a Kaidee audit. We will review account standing, categories, listing quality, Thai copy, pricing, photos and enquiry handling, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Get your Kaidee listings looked at</h2>
+          <p className="lead">Share your Kaidee account and stock. We will review Thai copy, papers, photos and baht pricing against your province and name the first two fixes. Tell us the provinces you can genuinely serve. A smaller honest footprint will outsell a national listing nobody can collect from.</p>
           <div className="btn-row kai-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Kaidee audit

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "SHOPLAZZA Agency | Cross-Border DTC Store Growth",
   description: "SHOPLAZZA agency for cross-border DTC: store management, SEO, PPC, CRO and retention, with honest app-ecosystem, payments and Shopify-comparison advice.",
   alternates: { canonical: "https://dazzlecommerce.com/shoplazza-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/shoplazza-agency/",

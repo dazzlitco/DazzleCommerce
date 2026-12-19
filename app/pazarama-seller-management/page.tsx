@@ -3,12 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Pazarama Seller Management Agency | Türkiye Marketplace Growth",
   description: "Pazarama seller management in Türkiye: Turkish listings, İş Bankası ecosystem shoppers, category fit, instalment-led pricing, cargo discipline and campaign planning.",
   alternates: { canonical: "https://dazzlecommerce.com/pazarama-seller-management/" },
-  openGraph: { type: "article", locale: "en_US", url: "https://dazzlecommerce.com/pazarama-seller-management/", siteName: "Dazzle Commerce", title: "Pazarama Seller Management Agency | Türkiye Marketplace Growth", description: "Pazarama seller management in Türkiye: Turkish listings, İş Bankası ecosystem shoppers, category fit, instalment-led pricing, cargo discipline and campaign planning." },
+  openGraph: { images: ogDefaultImages, type: "article", locale: "en_US", url: "https://dazzlecommerce.com/pazarama-seller-management/", siteName: "Dazzle Commerce", title: "Pazarama Seller Management Agency | Türkiye Marketplace Growth", description: "Pazarama seller management in Türkiye: Turkish listings, İş Bankası ecosystem shoppers, category fit, instalment-led pricing, cargo discipline and campaign planning." },
   twitter: { card: "summary_large_image", title: "Pazarama Seller Management Agency | Türkiye Marketplace Growth", description: "Pazarama seller management in Türkiye: Turkish listings, İş Bankası ecosystem shoppers, category fit, instalment-led pricing, cargo discipline and campaign planning." },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

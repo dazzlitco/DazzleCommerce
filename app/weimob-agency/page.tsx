@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Weimob Agency | China Smart Retail & WeChat Commerce",
   description: "Weimob (微盟) agency for China smart retail: WeChat mini-programs, SCRM, store and offline integration, Chinese operations and honest enterprise platform advice.",
   alternates: { canonical: "https://dazzlecommerce.com/weimob-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/weimob-agency/",

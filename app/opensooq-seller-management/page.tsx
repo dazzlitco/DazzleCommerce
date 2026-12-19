@@ -3,12 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OpenSooq Seller Management Agency | MENA Classifieds Growth",
   description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand capture.",
   alternates: { canonical: "https://dazzlecommerce.com/opensooq-seller-management/" },
-  openGraph: { type: "article", locale: "en_US", url: "https://dazzlecommerce.com/opensooq-seller-management/", siteName: "Dazzle Commerce", title: "OpenSooq Seller Management Agency | MENA Classifieds Growth", description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand capture." },
+  openGraph: { images: ogDefaultImages, type: "article", locale: "en_US", url: "https://dazzlecommerce.com/opensooq-seller-management/", siteName: "Dazzle Commerce", title: "OpenSooq Seller Management Agency | MENA Classifieds Growth", description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand capture." },
   twitter: { card: "summary_large_image", title: "OpenSooq Seller Management Agency | MENA Classifieds Growth", description: "OpenSooq seller management across Jordan and the Gulf: Arabic classified listings, featured ads, enquiry handling, safety and scam prevention, and local demand capture." },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

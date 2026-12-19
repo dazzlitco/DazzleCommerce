@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Cho Tot Seller Management Agency | Vietnam Classifieds That Convert",
-  description: "Cho Tot seller management in Vietnam: Vietnamese listings, local pricing, condition photography, featured ads, scam prevention and enquiry handling for vehicles, electronics and local shops.",
+  description: "Sell on Cho Tot (Chợ Tốt) in Vietnam: Vietnamese listings, Xe Tốt and Nhà Tốt categories, đẩy tin boosts, pricing in dong and scam-safe selling.",
   alternates: { canonical: "https://dazzlecommerce.com/cho-tot-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/cho-tot-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Cho Tot Seller Management Agency | Vietnam Classifieds That Convert",
-    description: "Cho Tot seller management in Vietnam: Vietnamese listings, local pricing, condition photography, featured ads, scam prevention and enquiry handling for vehicles, electronics and local shops.",
+    description: "Sell on Cho Tot (Chợ Tốt) in Vietnam: Vietnamese listings, Xe Tốt and Nhà Tốt categories, đẩy tin boosts, pricing in dong and scam-safe selling.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Cho Tot Seller Management Agency | Vietnam Classifieds That Convert",
-    description: "Cho Tot seller management in Vietnam: Vietnamese listings, local pricing, condition photography, featured ads, scam prevention and enquiry handling for vehicles, electronics and local shops.",
+    description: "Sell on Cho Tot (Chợ Tốt) in Vietnam: Vietnamese listings, Xe Tốt and Nhà Tốt categories, đẩy tin boosts, pricing in dong and scam-safe selling.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Is Cho Tot a marketplace with checkout?",
-    "a": "Not in the way Shopee or Lazada are. Cho Tot is primarily classifieds: in many categories there is no platform checkout, escrow or managed delivery, and buyer and seller arrange inspection, payment and handover themselves. Some categories and services have added trust or transaction features over time, so we confirm what applies to your category rather than assuming protection that is not there."
+    "q": "How do I sell on Cho Tot?",
+    "a": "Create an account with a Vietnamese phone number, choose the right category — Xe Tốt for vehicles, Nhà Tốt for property, the main Chợ Tốt categories for phones, furniture and the rest — then post a tin đăng with real photos, an honest condition description, your quận or huyện and a price in dong. Buyers chat or call, you arrange the visit, and payment and handover happen between you in most categories."
   },
   {
-    "q": "What sells well on Cho Tot?",
-    "a": "Local, inspectable things: motorbikes and cars, phones and electronics, furniture and appliances, property, jobs and services. If a buyer wants to see it, test it or collect it nearby, classifieds fit. Small shipped goods usually belong on a transactional marketplace as well."
+    "q": "What are Cho Tot seller fees?",
+    "a": "Posting has generally been free or low-cost within category limits, and the money is made on visibility: đẩy tin to push an ad back up, tin ưu tiên and business packages, priced by category and city. There is no single commission to plan around, so we judge spend by cost per real call, not per view."
   },
   {
-    "q": "Do listings need to be in Vietnamese?",
-    "a": "Yes, if you want to be found. Buyers search in Vietnamese, often without diacritics and with model numbers and district names. English-only ads copied from a global catalogue are largely invisible, so titles and condition detail are written for local search first."
+    "q": "Who can sell on Cho Tot — individuals or businesses?",
+    "a": "Both. Individuals clear out a xe máy or a sofa; dealers, phone shops, landlords and agents run it as a channel, with business options in several categories. What matters is a verified account, accurate location and stock that actually exists."
   },
   {
-    "q": "What does Cho Tot cost?",
-    "a": "Basic posting has generally been free or low-cost within limits, with paid featured placement, boosts and business packages on top, varying by category. There is no single commission tariff to plan around, so we model cost per real enquiry on the packages actually offered to your account."
+    "q": "Is there checkout, escrow or delivery on Chợ Tốt?",
+    "a": "In most categories, no — it is classifieds, not Shopee. Some services and categories have added trust or transaction features over time, so we confirm what applies to yours rather than assuming protection that is not there. Assume you inspect, pay and hand over yourselves."
   },
   {
-    "q": "How do we avoid scams?",
-    "a": "Meet in a safe, public place, inspect before money moves, be wary of deposits from strangers and fake bank-transfer screenshots, and verify payment in your own banking app — never from an image the buyer sends. For vehicles, check papers and identity carefully. We write these routines into your team's selling process."
+    "q": "What sells best on Cho Tot?",
+    "a": "Things people want to see before paying: motorbikes and cars, phones and laptops, furniture and appliances, nhà đất and rentals, jobs and local services. Small shipped goods usually belong on Shopee, Lazada or TikTok Shop as well."
   },
   {
-    "q": "Can a business sell on Cho Tot, or only individuals?",
-    "a": "Both. Local shops, vehicle dealers, phone stores and service businesses trade there alongside individuals, with business-oriented options in several categories. The discipline is the same: fresh stock, honest ads, sold items closed and fast replies."
+    "q": "Do my listings need to be in Vietnamese?",
+    "a": "Yes. Buyers type Vietnamese, often without diacritics, plus model names and district names — vision 2022 go vap, not a translated catalogue title. We write titles that match both habits."
   },
   {
-    "q": "Who owns the Cho Tot account and listings?",
-    "a": "You do, always. The account, listings and enquiry history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "How do we avoid scams on Cho Tot?",
+    "a": "Meet somewhere public or at your shop, inspect before money moves, never trust a transfer screenshot — check your own banking app — and be wary of deposits, overpayment and anyone rushing you off the platform. For vehicles, verify giấy tờ and identity before sang tên."
   },
   {
-    "q": "Can you run Cho Tot alongside Shopee and Lazada?",
-    "a": "Yes, and often that is the right answer: Cho Tot for local, used and high-value stock, transactional marketplaces for shipped new goods. See our platforms page for the wider Vietnam picture."
+    "q": "Can you run Cho Tot alongside Shopee and TikTok Shop?",
+    "a": "That is usually the right shape: Chợ Tốt for local, used and high-value stock, transactional platforms for shipped new goods, each judged on its own numbers."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-location-dot",
-    "value": "Local",
-    "label": "District-level buying"
+    "value": "Xe Tốt",
+    "label": "Motorbikes and cars"
   },
   {
     "icon": "fa-solid fa-language",
-    "value": "Vietnamese",
-    "label": "Search as buyers type it"
+    "value": "Nhà Tốt",
+    "label": "Property and rentals"
   },
   {
     "icon": "fa-solid fa-handshake",
-    "value": "In person",
-    "label": "Inspect, then pay"
+    "value": "Quận-level",
+    "label": "Buyers shop nearby"
   },
   {
     "icon": "fa-solid fa-shield-halved",
-    "value": "No escrow",
-    "label": "In many categories"
+    "value": "No checkout",
+    "label": "In most categories"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: in many Cho Tot categories there is no platform checkout, escrow or delivery — you agree the deal, meet and get paid yourselves, so trust routines matter",
-  "Listings written in Vietnamese with model numbers, district and condition up front, the way buyers in Ho Chi Minh City and Hanoi actually search",
-  "Pricing checked against live dong listings, with featured-ad spend reserved for stock that already earns enquiries"
+  "Tin đăng written in Vietnamese buyers really type — model, year, quận and price in dong up front, with and without dấu",
+  "Papers, condition and faults shown rather than discovered, because trust is the whole transaction here",
+  "Đẩy tin reserved for ads already earning calls, never used to rescue a vague listing"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-cart-shopping",
-    "title": "Treating it like a checkout store",
-    "body": "Expecting Cho Tot to take payment, hold escrow and ship orders, when in many categories it simply introduces a local buyer and seller."
+    "title": "Expecting a checkout that is not there",
+    "body": "Waiting for Chợ Tốt to take payment and ship, when in most categories it introduces two people in the same city."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Listings in the wrong language",
-    "body": "English-only titles copied from a global catalogue, while buyers in Vietnam search in Vietnamese and local shorthand."
+    "title": "Titles no Vietnamese buyer types",
+    "body": "English catalogue copy while the search box is full of xe may cu, dien thoai and district names."
   },
   {
     "icon": "fa-solid fa-location-dot",
-    "title": "Vague location",
-    "body": "No clear district or pickup area, so buyers in Ho Chi Minh City, Hanoi and Da Nang cannot judge whether the item is actually reachable."
+    "title": "Location set to a whole city",
+    "body": "Ho Chi Minh City is not a location. Buyers filter by quận and travel time, and vague ads lose the visit."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "One blurry photo",
-    "body": "A single dark image for a used item whose condition is the entire buying decision."
+    "title": "One dark photo of a motorbike",
+    "body": "A Vision or Wave judged on a single blurry image, with no odometer, no plates, no close-ups."
   },
   {
     "icon": "fa-solid fa-eye-slash",
-    "title": "Condition left unstated",
-    "body": "Scratches, battery health, mileage, repairs or missing accessories discovered only at the meeting."
+    "title": "Giấy tờ left unmentioned",
+    "body": "Cavet, chính chủ or not, sang tên possible or not — the first questions every xe buyer asks, unanswered in the ad."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing with no local anchor",
-    "body": "A price converted from another market instead of checked against live dong listings for the same model and condition."
+    "title": "Prices converted, not checked",
+    "body": "A dong price derived from another market instead of the same model listed this week in the same city."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow replies",
-    "body": "Classifieds buyers message several sellers at once; the first clear, helpful answer usually wins the visit."
+    "title": "Replies after the buyer has moved on",
+    "body": "Classifieds buyers message five sellers. The one who answers clearly, first, gets the visit."
   },
   {
     "icon": "fa-solid fa-shield-halved",
-    "title": "No scam routine",
-    "body": "Deposits sent to strangers, fake payment screenshots accepted, or meetings arranged with no safety plan."
+    "title": "Deposits and fake screenshots",
+    "body": "Transfer images accepted as payment, deposits sent to strangers, meetings arranged with no safety routine."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Missing proof",
-    "body": "No serial number, ownership papers, warranty card or service history where the category expects them."
+    "title": "Battery health and repairs hidden",
+    "body": "Phones listed as máy đẹp with no battery percentage, repair history or IMEI conversation ready."
   },
   {
     "icon": "fa-solid fa-copy",
-    "title": "Duplicate and stale ads",
-    "body": "Sold items still live, the same item posted repeatedly, and an account that looks careless or suspicious."
+    "title": "Sold stock still live",
+    "body": "Ads for xe sold last month teaching buyers that your account wastes their time."
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Boosting weak listings",
-    "body": "Paying for featured placement before the photos, title and price could convert the extra views."
+    "title": "Boosting before fixing",
+    "body": "Đẩy tin spend on listings whose photo, price or papers could not convert the extra views."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No enquiry tracking",
-    "body": "Views counted, but nobody knows which ads produced real calls, meetings and completed sales."
+    "title": "Counting views, not visits",
+    "body": "No record of which tin produced calls, viewings and money, so budget follows habit."
   }
 ];
 
@@ -162,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Cho Tot Seller Account Management",
-    "body": "Account setup, category planning, posting rhythm and enquiry handling for sellers and local businesses in Vietnam.",
+    "title": "Cho Tot Account Management",
+    "body": "Profile, categories, posting rhythm and message standards for dealers, shops and landlords.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Classified Listing Management",
-    "body": "Vietnamese titles, complete condition detail, honest photos and location information for every ad."
+    "title": "Tin Đăng Writing",
+    "body": "Vietnamese titles and descriptions with condition, papers, price and quận stated plainly."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Cho Tot Search & Discovery",
-    "body": "Keyword research for how buyers in Vietnam actually search — model numbers, local terms and place names.",
+    "title": "Cho Tot Search Visibility",
+    "body": "Keywords with and without dấu, correct categories and attributes, freshness managed honestly.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Featured Ads & Paid Visibility",
-    "body": "Boosts and featured placements used selectively, only where margin and stock justify the spend.",
+    "title": "Đẩy Tin and Tin Ưu Tiên",
+    "body": "Paid visibility tested by category and city, judged on calls rather than impressions.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-shield-halved",
-    "title": "Trust & Scam Prevention",
-    "body": "Verification, safe-meeting, deposit and payment routines written into the way your team sells."
+    "title": "Trust and Scam Prevention",
+    "body": "Deposit, payment-proof and meeting routines your whole team follows, including sang tên checks."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Condition photography that shows the real item, including its faults, instead of catalogue images.",
+    "title": "Condition Photography",
+    "body": "The real xe, phone or room, faults included, shot in daylight on a phone you already own.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Enquiry-to-Sale Optimization",
-    "body": "Faster replies, clearer pricing and meeting arrangements that turn messages into completed local sales.",
+    "title": "Enquiry-to-Sale Work",
+    "body": "Reply scripts, pricing room decided in advance, and visits booked rather than chats that drift.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Enquiries, meetings and sales by category and city, plus a route to transactional channels when Cho Tot is not enough.",
+    "title": "Channel Expansion",
+    "body": "Shopee, Lazada or TikTok Shop added when shipped goods outgrow classifieds.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Reading the Local Market",
     "items": [
-      "Live Cho Tot listings checked for price, condition and how fast similar items move",
-      "Search terms in Vietnamese, including model numbers and local shorthand",
-      "Category and subcategory placement mapped before anything is posted"
+      "Live Chợ Tốt listings in your city checked for price, condition and time on market",
+      "Search terms in Vietnamese, both spellings, with model and district patterns",
+      "Xe Tốt, Nhà Tốt or main categories chosen before anything is posted"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "The Tin Itself",
     "items": [
-      "Titles with brand, model, key specification and location up front",
-      "Condition described plainly — faults, repairs, age and what is included",
-      "Price in dong, with negotiability and delivery or pickup terms stated",
-      "Contact hours and meeting area made clear, not left to guesswork"
+      "Brand, model, year and quận in the title, where eyes and search land first",
+      "Condition, repairs, giấy tờ and what is included, in plain Vietnamese",
+      "Price in dong, thương lượng or not, delivery or pickup stated",
+      "Viewing hours and a meeting point that feels safe"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Account Structure",
+    "title": "Account Housekeeping",
     "items": [
-      "Categories organised the way local buyers browse them",
-      "One honest ad per item, sold listings closed promptly",
-      "Shop or business profile completed where the account type allows it",
-      "Recurring stock separated from one-off used items"
+      "One honest ad per item, sold tin closed the same day",
+      "Shop or dealer profile completed where the account allows it",
+      "Recurring stock separated from one-off used items",
+      "Photos and prices consistent across the whole account"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Improving What Is Live",
     "items": [
-      "Views, enquiries and meetings tracked per listing",
-      "Titles and first photos reworked on ads that get views but no calls",
-      "Price steps planned for stock that sits, rather than panic cuts",
-      "Stale ads refreshed or retired on a documented cycle"
+      "Views, chats, calls and visits tracked per listing",
+      "First photo and title reworked on ads that get seen but not called",
+      "Price steps planned by stock age, not panic cuts before Tết",
+      "Stale tin refreshed or retired on a documented cycle"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — profile, categories and posting calendar for Vietnam",
-    "Listing maintenance and sold-item clean-up included",
-    "Price monitoring against live local listings in dong"
+    "Posting calendar by category and city, not everything on Monday",
+    "Sold-item clean-up and duplicate control included",
+    "Dong pricing checked against live neighbours weekly"
   ],
   [
-    "Enquiry handling standards, with response times the team can actually keep",
-    "Meeting, inspection and handover coordination",
-    "Scam checks on deposits, payment proof and unusual requests"
+    "Chat and call standards with response times the team can keep",
+    "Visit, inspection and handover coordination, sang tên included",
+    "Scam checks on deposits, screenshots and unusual requests"
   ],
   [
-    "Featured-ad and boost maintenance",
-    "Reporting on enquiries, meetings and completed sales",
-    "Ongoing optimization queued weekly by revenue impact"
+    "Đẩy tin budgets maintained per category",
+    "Reporting in calls, visits and completed sales",
+    "Weekly fixes queued by money, not by noise"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research in Vietnamese, not translated global terms",
-    "Brand, model and specification in the title, where search looks first",
-    "Correct category and attributes, which feed filters"
+    "Vietnamese keyword research, có dấu and không dấu",
+    "Model, year and specification in the title",
+    "Correct category and attributes so filters find you"
   ],
   [
-    "Location accuracy, because distance decides most classifieds clicks",
+    "Quận and phường accuracy, because distance decides clicks",
     "First photo treated as the click-through factor it is",
-    "Freshness managed honestly, without duplicate ads"
+    "Freshness without duplicate ads or rule-bending"
   ],
   [
-    "Price position against comparable dong listings",
-    "Seasonal listings refreshed ahead of local demand",
-    "Competitor tracking across local classifieds and social selling"
+    "Price position against comparable local tin",
+    "Seasonal stock listed ahead of Tết and school season",
+    "Competitors watched in your districts, not nationally"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Featured and boosted placement tested by category, not bought by habit",
-    "Spend reserved for listings with margin, stock and good photos",
-    "City-level targeting where the platform offers it"
+    "Đẩy tin tested on proven ads before it becomes a habit",
+    "Tin ưu tiên reserved for margin, stock and good papers",
+    "City and category spend separated, never averaged"
   ],
   [
-    "Campaign timing built around Tet, the Lunar New Year clear-out, back to school, and year-end vehicle and phone upgrades",
-    "Creative and copy refreshed before any paid push",
-    "High-value items separated from everyday stock"
+    "Timing built around Tết, student season and year-end bonuses",
+    "Photos and titles refreshed before any paid push",
+    "High-value xe and nhà đất budgeted apart from everyday stock"
   ],
   [
-    "Cost per real enquiry tracked, not cost per view",
-    "Budget split across classifieds, social and transactional channels",
-    "Paid visibility stopped quickly when enquiries do not follow"
+    "Cost per real call tracked, not cost per view",
+    "Budget split honestly across Chợ Tốt, social and Shopee",
+    "Spend stopped quickly when calls do not follow"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Account standing, warnings and rejected-listing monitoring",
-    "Duplicate, stale and sold listings cleaned up",
-    "Response-time and enquiry-handling tracking"
+    "Account warnings and rejected tin monitored",
+    "Duplicate, stale and sold listings cleaned out",
+    "Response times and unanswered chats tracked"
   ],
   [
-    "Scam attempts logged, with patterns shared back to the team",
-    "Price and stock-age monitoring by category",
-    "Photo and condition-detail quality checks"
+    "Scam attempts logged and patterns shared with the team",
+    "Stock age and price drift by category",
+    "Photo and giấy tờ completeness checks"
   ],
   [
-    "Category rules and prohibited-item awareness",
-    "Local seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Category rules and prohibited items respected",
+    "Vietnamese seasonal calendar kept in view",
+    "An exception list each week, not a data dump"
   ]
 ];
 
@@ -337,27 +339,27 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/elc-specification.webp",
     "alt": "A smartphone, mouse, stylus and earbuds laid out on a desk",
-    "title": "Phones & electronics"
+    "title": "Phones, battery health shown"
   },
   {
     "img": "/images/aut-hero.webp",
     "alt": "A mechanic inspecting a car engine with the bonnet open in a workshop",
-    "title": "Vehicle inspection detail"
+    "title": "Xe máy walk-arounds"
   },
   {
     "img": "/images/fur-merchandising.webp",
     "alt": "A bright living room with sculptural white sofas and armchairs",
-    "title": "Furniture & home goods"
+    "title": "Furniture with dimensions"
   },
   {
     "img": "/images/ebay-hero.webp",
     "alt": "Rails of assorted clothing in a resale store",
-    "title": "Used fashion listings"
+    "title": "Used fashion, honestly lit"
   },
   {
     "img": "/images/ind-channel-store.webp",
     "alt": "A seller packing parcels at a desk with a laptop and boxes",
-    "title": "Local shop operations"
+    "title": "The shop behind the account"
   },
   {
     "img": "/images/dub-commerce-mobile.webp",
@@ -367,79 +369,79 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/elc-lifecycle.webp",
     "alt": "Cables, chargers, a mouse and adapters organised in a carry case",
-    "title": "Accessories laid out honestly"
+    "title": "Accessories laid out"
   },
   {
     "img": "/images/fur-delivery.webp",
     "alt": "A worker loading boxed furniture into a white truck on a street",
-    "title": "Pickup & local delivery"
+    "title": "Pickup and local delivery"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "The actual item photographed, never a manufacturer catalogue shot",
-    "Faults and wear shown close up, which builds trust",
-    "Serial plates, odometers, screens and labels where relevant",
-    "Scale and dimension references for furniture and appliances"
+    "The actual item, never a manufacturer catalogue shot",
+    "Odometer, plates, cavet and service history for xe",
+    "Scratches, wear and repairs in close-up",
+    "Dimensions and scale for furniture and appliances"
   ],
   [
-    "Daylight, plain backgrounds and a consistent first image",
-    "Short walk-around clips for vehicles and high-value items",
-    "Documents and accessories laid out in one honest frame",
-    "No filters that make condition look better than it is"
+    "Daylight, plain background, consistent first image",
+    "Short walk-around clips for vehicles and nhà đất",
+    "Documents and included accessories in one frame",
+    "No filters that make condition look younger than it is"
   ]
 ];
 
 const journeyLabels = [
-  "Local search",
-  "Message or call",
+  "Search nearby",
+  "Chat or call",
   "Inspect in person",
-  "Pay and collect"
+  "Pay, sang tên, ride home"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Price With an Anchor",
     "items": [
-      "Price checked against live dong listings for the same condition",
-      "Negotiability decided before the ad goes live",
-      "Delivery or pickup terms stated, with real costs"
+      "Checked against live dong listings for the same condition",
+      "Negotiating room decided before the ad goes live",
+      "Delivery, pickup and sang tên costs stated"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Proof in the Ad",
     "items": [
       "Real photos, faults included",
-      "Specification and condition complete enough to pre-qualify buyers",
-      "Location precise enough to plan a visit"
+      "Papers and history where the category expects them",
+      "Location precise enough to plan the trip"
     ]
   },
   {
-    "title": "Trust",
+    "title": "The Conversation",
     "items": [
-      "Proof of ownership and history where the category expects it",
-      "Safe, public meeting arrangements",
-      "No pressure for deposits before inspection"
+      "Fast, clear Vietnamese replies with the key facts ready",
+      "No pressure for deposits before inspection",
+      "Visits booked at times buyers can actually come"
     ]
   },
   {
-    "title": "Repeat Business",
+    "title": "Being the Local Name",
     "items": [
-      "A recognisable local seller profile",
-      "Fresh stock posted on a predictable rhythm",
-      "Buyers who had a straight deal coming back first"
+      "A recognisable dealer or shop profile",
+      "Fresh stock on a predictable rhythm",
+      "Buyers who had a straight deal calling you first"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Listings ready",
-  "Season launch",
-  "Peak demand",
+  "Plan stock",
+  "Photograph",
+  "List early",
+  "Peak weeks",
   "Clearance",
   "Review"
 ];
@@ -447,38 +449,38 @@ const campaignTimeline = [
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Vietnam Demand Calendar",
+    "title": "The Vietnamese Calendar",
     "items": [
-      "Tet, the Lunar New Year clear-out, back to school, and year-end vehicle and phone upgrades planned ahead, not discovered late",
-      "Stock and listing effort matched to when local buyers actually spend",
-      "City-level demand differences respected rather than averaged away"
+      "Tết clear-outs and upgrades, students furnishing rooms, year-end bonuses into xe and phones",
+      "Listing effort matched to when each city actually spends",
+      "Hanoi, Ho Chi Minh City and Da Nang treated as different markets"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing Mechanics",
+    "title": "Pricing Through a Season",
     "items": [
-      "Price steps by stock age, not blanket cuts",
-      "Bundle offers on accessories and related items",
-      "Live competitor listings checked before every change"
+      "Steps by stock age rather than blanket giảm giá",
+      "Bundles on accessories, helmets and warranties",
+      "Live competitor tin checked before every change"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility at Peak",
     "items": [
-      "Featured placement scaled only in proven categories",
-      "Photos and titles refreshed ahead of peak",
-      "New stock introduced inside existing demand"
+      "Đẩy tin scaled only where calls already happen",
+      "Photos and titles refreshed before the rush",
+      "Reply capacity staffed for evenings and weekends"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Rush",
     "items": [
-      "Enquiries, meetings and completed sales, not just views",
+      "Calls, visits and sales counted, not views",
       "Which categories earned their paid spend",
-      "Learnings fed into the next local season"
+      "Lessons written into next season's stock plan"
     ]
   }
 ];
@@ -488,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Account, categories, listing quality, Vietnamese copy, pricing, photos and enquiry handling. You keep the document either way."
+    "title": "Audit the Account",
+    "body": "Live tin, photos, papers, dong pricing and reply times, against competitors in your districts. Yours to keep."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Local keyword and price research on live Cho Tot listings, plus a margin view that includes boosts, delivery and your time."
+    "title": "Price the Neighbourhood",
+    "body": "What the same xe, phone or room actually asks and gets, city by city."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around demand in Vietnam, with named owners and target metrics."
+    "title": "Plan the Year",
+    "body": "Stock and listing effort mapped to Tết, school season and year-end, with owners named."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix listings, photos, location and reply routines before paying for visibility."
+    "title": "Fix the Listings",
+    "body": "Photos, Vietnamese copy, location and reply routines before a dong of paid visibility."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Featured placement and seasonal pushes timed to real local demand."
+    "title": "Push What Works",
+    "body": "Đẩy tin and tin ưu tiên on proven ads, timed to real demand."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Enquiries, meetings, scams and stock age monitored weekly, then scaling into more cities or transactional channels."
+    "title": "Watch and Widen",
+    "body": "Calls, scams and stock age weekly, then more districts or a checkout channel when ready."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Sell used or local stock faster",
-    "fit": "Listing management — real photos, honest condition and local pricing."
+    "goal": "Move used xe máy faster",
+    "fit": "Papers, odometer and walk-around photos in every Xe Tốt ad."
   },
   {
-    "goal": "Get more real enquiries",
-    "fit": "Cho Tot search work in Vietnamese plus correct category and location."
+    "goal": "Get calls, not views",
+    "fit": "Vietnamese titles, correct quận and a first photo that earns the tap."
   },
   {
-    "goal": "Stop wasting boost spend",
-    "fit": "Paid visibility only on listings already converting organically."
+    "goal": "Stop wasting đẩy tin",
+    "fit": "Paid pushes only on listings already converting."
   },
   {
-    "goal": "Reduce scam exposure",
-    "fit": "Deposit, payment-proof and safe-meeting routines for the whole team."
+    "goal": "Cut scam exposure",
+    "fit": "Deposit, screenshot and meeting routines for the whole team."
   },
   {
-    "goal": "Sell vehicles or high-value items",
-    "fit": "Documentation, inspection-ready listings and qualified enquiries."
+    "goal": "Fill rentals or sell nhà đất",
+    "fit": "Nhà Tốt listings with real rooms, legal status and clear terms."
   },
   {
-    "goal": "Run a local shop on classifieds",
-    "fit": "Posting rhythm, stock hygiene and enquiry standards."
+    "goal": "Run a phone shop on classifieds",
+    "fit": "Battery health, repair history and live dong pricing."
   },
   {
-    "goal": "Clear aged stock",
-    "fit": "Price steps, re-photography and bundle offers."
+    "goal": "Clear aged stock before Tết",
+    "fit": "Price steps, new photos and bundles, planned early."
   },
   {
-    "goal": "Add a real checkout channel",
-    "fit": "Multi-channel strategy when classifieds reach their limit."
+    "goal": "Add Shopee or TikTok Shop",
+    "fit": "Shipped goods given a checkout, local stock kept local."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-location-dot",
-    "title": "Local, Not Global",
-    "body": "Cho Tot buyers think in districts and travel time; we build listings for Ho Chi Minh City, Hanoi and Da Nang, not for an abstract national market."
+    "title": "Districts, Not Demographics",
+    "body": "Buyers think in quận and travel time, so listings are built for Gò Vấp or Cầu Giấy, not an abstract Vietnam."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Model",
-    "body": "In many categories there is no checkout, escrow or platform delivery. We say so before you spend anything."
+    "title": "Straight About the Model",
+    "body": "No checkout or escrow in most categories. We say it before you spend, and build the routines that replace it."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Language That Gets Found",
-    "body": "Titles and descriptions written for Vietnamese search behaviour, including the shorthand buyers really type."
+    "title": "Vietnamese as Typed",
+    "body": "Có dấu, không dấu, model shorthand and district names — the search behaviour that actually exists."
   },
   {
     "icon": "fa-solid fa-shield-halved",
-    "title": "Scam Prevention Built In",
-    "body": "Verification and meeting routines treated as core operations, not a footnote."
+    "title": "Papers Before Promises",
+    "body": "Cavet, chính chủ, sang tên, sổ đỏ where relevant: the questions buyers ask first, answered in the ad."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Condition Photography",
-    "body": "The real item, faults included — the fastest way to qualified enquiries."
+    "title": "Faults in the Photos",
+    "body": "The scratch in the photo saves the wasted visit. Honest condition is a conversion tactic here."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Enquiries, Not Vanity Views",
-    "body": "Calls, meetings and completed sales drive decisions."
+    "title": "Calls Over Views",
+    "body": "Chats, calls, visits and completed sales drive decisions. Views are weather, not revenue."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Boost spend measured against completed local sales."
+    "title": "Spend You Can Audit",
+    "body": "Đẩy tin measured against money taken, category by category, in dong."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Classifieds alongside transactional marketplaces and your own store, each doing the job it is good at."
+    "title": "Classifieds Plus Checkout",
+    "body": "Chợ Tốt for local and used, Shopee or TikTok Shop for shipped and new, each doing its own job."
   }
 ];
 
@@ -612,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Sài Gòn Motors",
-    "sub": "Cho Tot — used vehicles",
+    "name": "Illustrative: a xe máy dealer",
+    "sub": "Cho Tot — Xe Tốt, used motorbikes",
     "img": "/images/aut-catalog.webp",
     "alt": "A silver vintage car parked in a warehouse lined with shelving",
-    "gallery": "Sài Gòn Motors vehicle listings",
-    "challenge": "Good stock, thin ads: no service history, vague districts and catalogue-style photos that buyers did not trust.",
-    "services": "Listing rebuild, documentation and enquiry standards.",
-    "strategy": "Real walk-around photos, papers and history stated, district and viewing hours clear, replies answered the same hour.",
-    "result": "More qualified viewings and fewer wasted trips on the same stock.",
+    "gallery": "Vehicle listings",
+    "challenge": "Good stock, thin ads: no odometer shots, giấy tờ unmentioned, location set to the whole city.",
+    "services": "Listing rebuild, documentation and reply standards.",
+    "strategy": "Walk-around photos, cavet and chính chủ status stated, quận and viewing hours clear, chats answered within the hour.",
+    "result": "The aim: qualified viewings instead of the same five questions, and fewer wasted trips. Illustrative scenario, not a client claim.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified viewings"
+        "value": "Clear",
+        "label": "Papers and sang tên"
       },
       {
-        "value": "Fewer",
-        "label": "Wasted trips"
+        "value": "Local",
+        "label": "Quận-level listings"
       },
       {
-        "value": "Faster",
-        "label": "Stock turn"
+        "value": "Fast",
+        "label": "Replies that book visits"
       }
     ]
   },
   {
-    "name": "Hà Nội Mobile",
-    "sub": "Cho Tot — phones & electronics",
+    "name": "Illustrative: a used-phone shop",
+    "sub": "Cho Tot — phones and electronics",
     "img": "/images/elc-acquisition-2.webp",
     "alt": "Wireless headphones, a smartphone and a smartwatch beside a closed laptop",
-    "gallery": "Hà Nội Mobile device listings",
-    "challenge": "Boost spend on every ad, battery health and repair history unstated, and buyers haggling because nothing was proven.",
-    "services": "Condition content, pricing and paid-visibility discipline.",
-    "strategy": "Battery, repairs and included accessories in every ad, dong pricing checked live, boosts only on proven models.",
-    "result": "Enquiries up on lower paid spend, with less haggling at the meeting.",
+    "gallery": "Device listings",
+    "challenge": "Đẩy tin on every ad, battery health hidden, and haggling because nothing was proven.",
+    "services": "Condition content, live dong pricing and paid-visibility discipline.",
+    "strategy": "Battery, repairs and included accessories in each tin, boosts only on models already earning calls.",
+    "result": "What good looks like: paid spend concentrated where it returns calls. Illustrative, with no invented numbers.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Real enquiries"
+        "value": "Stated",
+        "label": "Battery and repairs"
       },
       {
-        "value": "Lower",
-        "label": "Boost spend"
+        "value": "Proven",
+        "label": "Ads get the budget"
       },
       {
-        "value": "Less",
-        "label": "Haggling"
+        "value": "Calmer",
+        "label": "Negotiation at the shop"
       }
     ]
   },
   {
-    "name": "Đà Nẵng Home Goods",
-    "sub": "Cho Tot — furniture",
+    "name": "Illustrative: a furniture seller",
+    "sub": "Cho Tot — home goods and rentals season",
     "img": "/images/fur-hero.webp",
     "alt": "A calm living room with a light sofa, shelving and garden windows",
-    "gallery": "Đà Nẵng furniture listings",
-    "challenge": "Furniture photographed in the dark with no dimensions, so buyers asked the same questions and rarely visited.",
-    "services": "Photography, dimensions and local delivery terms.",
-    "strategy": "Daylight photos, measurements, fault close-ups and clear pickup or delivery costs by district.",
-    "result": "Steadier sales and far fewer repeat questions per listing.",
+    "gallery": "Furniture listings",
+    "challenge": "Dark photos, no dimensions, and students asking the same questions every August.",
+    "services": "Photography, measurements and delivery terms by district.",
+    "strategy": "Daylight photos, sizes, fault close-ups and clear pickup or delivery costs, listed before student season.",
+    "result": "Steadier local sales and fewer repeat questions is the honest goal. Illustrative only.",
     "metrics": [
       {
-        "value": "Steadier",
-        "label": "Local sales"
+        "value": "Measured",
+        "label": "Every piece"
       },
       {
-        "value": "Fewer",
-        "label": "Repeat questions"
+        "value": "Timed",
+        "label": "Before student season"
       },
       {
-        "value": "Faster",
-        "label": "Meetings booked"
+        "value": "Clear",
+        "label": "Delivery by quận"
       }
     ]
   }
@@ -730,8 +732,8 @@ export default function ChoTotSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-location-dot">Cho Tot Seller Management</Pill>
-              <h1>Cho Tot Seller Management for Local Sellers in Vietnam</h1>
-              <p className="lead">Cho Tot (Chợ Tốt) is one of Vietnam's best-known classifieds platforms, where people buy and sell motorbikes, cars, phones, furniture, property and services close to home. It is not a checkout store in many categories: the platform introduces buyer and seller, and inspection, payment and handover usually happen between you. We run it on those terms — Vietnamese listings, honest condition, district-level location and replies fast enough to win the visit.</p>
+              <h1>Sell on Cho Tot Like a Local, Not Like a Catalogue</h1>
+              <p className="lead">Chợ Tốt — Cho Tot to anyone typing without diacritics — is Vietnam's neighbourhood noticeboard at national scale, part of the Carousell group's classifieds family, with Xe Tốt for vehicles, Nhà Tốt for property and Việc Làm Tốt for jobs beside the main marketplace. People come for a Honda Vision in their quận, a used iPhone they can test, a phòng trọ near work. In most categories there is no checkout standing between you and the buyer, which is exactly why the listing, the reply and the meeting have to be right.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +783,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Cho Tot seller challenges we solve</h2>
-            <p className="lead">Cho Tot rewards sellers who are local, specific and quick to reply. Most stalled accounts have a trust, language or listing problem long before demand is the issue.</p>
+            <h2>Why Chợ Tốt listings go quiet</h2>
+            <p className="lead">A Chợ Tốt ad competes with the same motorbike listed four streets away. Proximity, papers and a fast reply beat polish every time.</p>
           </div>
           <div className="cht-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +809,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Cho Tot services</h2>
-            <p className="lead">Eight services covering the whole classifieds operation in Vietnam. Listing quality, local language and enquiry handling gate everything else, so that is where the work starts.</p>
+            <h2>Cho Tot work we handle for Vietnamese sellers</h2>
+            <p className="lead">Eight pieces of work, in the order they pay: honest tin đăng first, visibility second, paid đẩy tin only once an ad has proved it can convert a view into a call.</p>
           </div>
           <div className="cht-services-grid">
             {services.map((sv) => (
@@ -819,7 +821,7 @@ export default function ChoTotSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cht-closing">Selling on transactional marketplaces too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="cht-closing">New, shipped goods may also belong on Shopee or TikTok Shop. See <Link href="/platforms/">all platforms we support</Link> and keep each channel doing its own job.</p>
         </div>
       </section>
 
@@ -830,11 +832,11 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Classifieds account &amp; listing management</h2>
-            <p className="lead">The daily operational work. Fresh, honest listings and fast replies are the two things that most often decide whether a local seller wins the enquiry.</p>
+            <h2>Your Chợ Tốt account, run daily</h2>
+            <p className="lead">Fresh stock, sold items closed, messages answered while the buyer is still looking at your ad rather than your neighbour's.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="cht-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to classifieds in Vietnam.</p>
+          <p className="cht-closing">The operating discipline behind our <Link href="/ecommerce-management/">eCommerce management</Link> service, translated into tin đăng, chats and visits in Vietnam.</p>
         </div>
       </section>
 
@@ -845,8 +847,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Listing content &amp; category optimization</h2>
-            <p className="lead">A classified ad has to do the work a checkout page would normally do: prove the item is real, describe its condition and make the meeting easy to arrange.</p>
+            <h2>Writing tin đăng buyers actually call about</h2>
+            <p className="lead">A classified listing has to do the whole job — prove the xe is real, show the giấy tờ, state the price in dong and make the visit easy to arrange.</p>
           </div>
           <div className="cht-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +858,7 @@ export default function ChoTotSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cht-closing">On the last few local sellers we took on, most ads never stated the exact area or what was included in the price. Fixing that is usually free enquiries and fewer wasted calls.</p>
+          <p className="cht-closing">An ad that states the quận, the papers and what the dong price includes answers the first questions before the chat opens. That is the cheapest improvement on Chợ Tốt.</p>
         </div>
       </section>
 
@@ -867,11 +869,11 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Cho Tot search &amp; organic visibility</h2>
-            <p className="lead">Discovery here mixes Vietnamese search, category browsing, location filters and freshness. Keywords alone address one of four.</p>
+            <h2>Being found in Cho Tot search, with and without dấu</h2>
+            <p className="lead">Buyers search in Vietnamese, half of them without dấu: xe may cu, dien thoai, nha dat quan 7. We write for both spellings and for the filters beside the search box.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="cht-closing">Classifieds search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="cht-closing">Ranking inside Chợ Tốt is not Google SEO. For your own website, see our <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +884,11 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Cho Tot featured ads &amp; paid visibility</h2>
-            <p className="lead">Paid levers are mainly featured placement and boosts. They amplify a good listing; they cannot rescue a vague one with one dark photo.</p>
+            <h2>Đẩy tin and tin ưu tiên, spent with restraint</h2>
+            <p className="lead">Đẩy tin pushes an ad back up the list; tin ưu tiên buys prominence. Both amplify whatever is already there, including a bad photo.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="cht-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="cht-closing">Dẩy tin is only one paid lever; the wider method is on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -897,8 +899,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Condition photography &amp; listing creative</h2>
-            <p className="lead">In classifieds the photos are the inspection before the inspection. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photos for motorbikes, phones and nhà đất</h2>
+            <p className="lead">The camera roll is the inspection before the inspection: odometer, cavet, battery health, the scratch you would rather hide.</p>
           </div>
           <div className="cht-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +917,7 @@ export default function ChoTotSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="cht-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="cht-closing">Photography standards and process sit on the <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -926,8 +928,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Enquiry &amp; local sale optimization</h2>
-            <p className="lead">There is often no platform checkout to optimize, so the work is everything around it — price, proof, replies and a meeting the buyer feels safe attending.</p>
+            <h2>From first Zalo message to sang tên</h2>
+            <p className="lead">No platform checkout in most categories means the funnel is a conversation — chat, a call, a visit, cash or transfer, and sang tên if papers are involved.</p>
           </div>
           <div className="cht-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +953,7 @@ export default function ChoTotSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cht-closing cht-closing-navy">A seller who only cuts price quietly trains buyers to haggle harder. Better proof and faster replies are often worth more than a discount.</p>
+          <p className="cht-closing cht-closing-navy">Cutting price first teaches buyers to haggle. Papers, honest faults and a fast reply often protect more margin than a discount gives away.</p>
         </div>
       </section>
 
@@ -962,8 +964,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Classifieds operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Account standing, stale listings and scam attempts affect buyer trust directly.</p>
+            <h2>Keeping a Cho Tot account in good standing</h2>
+            <p className="lead">Warnings, rejected tin, stale ads and scam attempts, watched weekly so a good account stays a trusted one.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +978,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, seasons &amp; local peaks</h2>
-            <p className="lead">Demand in Vietnam concentrates around Tet, the Lunar New Year clear-out, back to school, and year-end vehicle and phone upgrades. Planning stock, listings and reply capacity around those moments decides a large share of the year.</p>
+            <h2>Tết, school season and the Vietnamese selling year</h2>
+            <p className="lead">Vietnam sells to a calendar: the Tết clear-out and upgrade rush, students arriving in the cities, year-end bonuses turning into xe and phones.</p>
           </div>
           <div className="cht-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +999,7 @@ export default function ChoTotSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cht-closing">Peak moments are won on listing and stock preparation, not last-minute boosts. Treating a local festival season as a normal week is the common mistake.</p>
+          <p className="cht-closing">Tết and student season reward stock listed early and replies staffed late. A last-minute boost cannot photograph a motorbike.</p>
         </div>
       </section>
 
@@ -1008,8 +1010,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Cho Tot growth process</h2>
-            <p className="lead">Six steps. Listing quality, local language and trust routines sit at the front, because paid visibility only works once buyers believe the ad.</p>
+            <h2>How we take on a Cho Tot seller</h2>
+            <p className="lead">We start with your live listings and your competitors in the same quận, not with a generic classifieds playbook.</p>
           </div>
           <div className="cht-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1022,7 @@ export default function ChoTotSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cht-closing">Boosting a thin listing harder is the most common wasted spend on this platform. The foundations come first.</p>
+          <p className="cht-closing">Paying to push a vague tin đăng only shows more people a vague tin đăng. Fix the ad, then buy position.</p>
         </div>
       </section>
 
@@ -1031,8 +1033,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Cho Tot services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most sellers need two of these, not eight.</p>
+            <h2>Cho Tot help matched to what you sell</h2>
+            <p className="lead">A xe máy dealer in Gò Vấp and a phone shop in Cầu Giấy need different things. Start from your category.</p>
           </div>
           <div className="cht-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1056,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Cho Tot</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why sellers in Vietnam use us for Chợ Tốt</h2>
+            <p className="lead">Local language, local prices, local caution — and reporting in calls and completed sales rather than views.</p>
           </div>
           <div className="cht-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1077,8 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Cho Tot results &amp; case studies</h2>
-            <p className="lead">Three local sellers in Vietnam with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Cho Tot scenarios, honestly labelled</h2>
+            <p className="lead">Illustrative scenarios drawn from how these categories behave, labelled as such. No invented percentages, no borrowed client names.</p>
           </div>
           <div className="cht-case-grid">
             {cases.map((c) => (
@@ -1130,7 +1132,7 @@ export default function ChoTotSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Cho Tot FAQs</h2>
+            <h2>Cho Tot seller FAQs</h2>
             <p className="lead">Eight questions that come up in most Cho Tot conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -1140,8 +1142,8 @@ export default function ChoTotSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section cht-page final-cta-blue cht-cta">
         <div className="container">
-          <h2>Find out what your stock could do on Cho Tot</h2>
-          <p className="lead">Book a Cho Tot audit. We will review account standing, categories, listing quality, Vietnamese copy, pricing, photos and enquiry handling, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>See what your stock could do on Chợ Tốt</h2>
+          <p className="lead">Send us your Chợ Tốt account and your stock list. We will check listing quality, dong pricing against live neighbours, papers and photos, and tell you the two fixes worth making first.</p>
           <div className="btn-row cht-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Cho Tot audit

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "BASE Agency Japan | Japanese Storefront Growth",
   description: "BASE (thebase.in) agency for Japan: Japanese store setup, local payments and shipping, SEO, social and retention, with honest SME platform-limit advice.",
   alternates: { canonical: "https://dazzlecommerce.com/base-japan-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/base-japan-agency/",
