@@ -1,0 +1,161 @@
+/* Page-specific CSS for /podia-agency/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+
+/* Platform page: pod- Podia (vtex template) */
+.pod-page.section { padding: 100px 0; }
+.pod-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.pod-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.pod-page.section-soft { background: #F7F9FC; }
+.pod-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.pod-head .eyebrow { margin-bottom: 0; }
+.pod-head h2 { margin-bottom: 0; }
+.pod-head .lead { margin-bottom: 0; }
+.pod-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.pod-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.pod-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.pod-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.pod-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.pod-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.pod-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.pod-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.pod-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.pod-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.pod-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.pod-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.pod-hero-btns { gap: 14px; margin-top: 8px; }
+.pod-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.pod-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.pod-tile-orange { background: #F97316; color: #FFF1E7; }
+.pod-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.pod-card-head { display: flex; align-items: center; gap: 13px; }
+.pod-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.pod-card-head h3 a { color: #091325; }
+.pod-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.pod-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.pod-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.pod-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.pod-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.pod-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.pod-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.pod-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.pod-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.pod-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.pod-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.pod-ops-card .pod-card-head h3 { font-size: 19px; }
+.pod-ops-card .check-list { margin: 0; }
+.pod-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.pod-lanes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.pod-lane-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 28px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.pod-lane-labels { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.pod-lane-label-item { display: flex; align-items: center; gap: 12px; }
+.pod-lane-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.pod-lane-arrow { font-size: 15px; color: #0B5BF4; }
+.pod-lane-down { font-size: 16px; color: #0B5BF4; }
+.pod-lane-card h3 { font-size: 26px; font-weight: 800; line-height: 1.2; letter-spacing: -.7px; color: #0D9668; margin-bottom: 0; }
+.pod-lane-card p:last-child { font-size: 16px; line-height: 1.6; color: #5D6675; margin-bottom: 0; margin-top: 8px; }
+.pod-build-intro { text-align: center; font-size: 17px; line-height: 1.7; color: #5D6675; margin: 0 0 32px; }
+.pod-build-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.pod-build-grid .check-list { margin: 0; }
+.pod-build-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.pod-page.section.pod-navy { background: #091325; padding: 84px 0 88px; }
+.pod-page.section.pod-navy h2 { color: #fff; }
+.pod-page.section.pod-navy .lead { color: #A9B5C8; }
+.pod-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.pod-journey-item { display: flex; align-items: center; gap: 12px; }
+.pod-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.pod-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.pod-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.pod-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.pod-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.pod-conv-card .check-list { margin: 0; }
+.pod-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.pod-check-navy li::before { background: #5D9BFF; }
+.pod-closing-navy { color: #A9B5C8; }
+.pod-stack-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 26px; }
+.pod-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.pod-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.pod-step-card .pod-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.pod-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.pod-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.pod-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.pod-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.pod-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.pod-compare-row-alt { background: #F7F9FC; }
+.pod-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.pod-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.pod-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.pod-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.pod-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.pod-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.pod-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.pod-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.pod-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.pod-case-card .pod-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.pod-case-card .pod-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.pod-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.pod-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.pod-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.pod-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.pod-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.pod-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.pod-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.pod-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.pod-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.pod-page .faq-q:hover { color: var(--blue); }
+.pod-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.pod-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.pod-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.pod-page .faq-a p { max-width: 70ch; }
+.pod-page.section.pod-cta { padding-top: 90px; }
+.pod-page.final-cta-blue h2 { color: #fff; }
+.pod-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.pod-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .pod-page.section { padding: 72px 0; }
+  .pod-page.hero { padding: 72px 0; }
+  .pod-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .pod-page.hero h1 { font-size: 40px; }
+  .pod-hero-stat strong { font-size: 21px; }
+  .pod-page.section h2 { font-size: 36px; }
+  .pod-prob-grid, .pod-services-grid, .pod-ops-grid, .pod-lanes-grid, .pod-conv-grid, .pod-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .pod-stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .pod-steps-grid, .pod-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .pod-compare-head, .pod-compare-row { grid-template-columns: 1fr; }
+  .pod-page .faq-list { width: 88%; }
+  .pod-page.section.pod-navy { padding: 72px 0; }
+  .pod-page.section.pod-cta { padding: 72px 0; }
+  .pod-page.final-cta-blue .container { padding: 44px 24px; }
+  .pod-prob-card, .pod-service-card, .pod-ops-card, .pod-lane-card, .pod-conv-card, .pod-step-card, .pod-why-card, .pod-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .pod-page.section { padding: 56px 0; }
+  .pod-page.hero { padding: 56px 0; }
+  .pod-page.hero h1 { font-size: 32px; }
+  .pod-page.hero .lead { font-size: 18px; }
+  .pod-hero-stats { margin-top: -30px; }
+  .pod-hero-stat strong { font-size: 20px; }
+  .pod-hero-stat strong + span { font-size: 15px; }
+  .pod-page.section h2 { font-size: 30px; }
+  .pod-page.section .lead { font-size: 16px; }
+  .pod-prob-grid, .pod-services-grid, .pod-ops-grid, .pod-lanes-grid, .pod-stack-grid, .pod-steps-grid, .pod-case-grid, .pod-why-grid { grid-template-columns: 1fr; }
+  .pod-conv-grid { grid-template-columns: 1fr; }
+  .pod-build-grid { grid-template-columns: 1fr; }
+  .pod-compare-head h4 { font-size: 13px; }
+  .pod-compare-row h4 { font-size: 15px; }
+  .pod-compare-row p { font-size: 15px; }
+  .pod-closing { font-size: 15px; }
+  .pod-journey { flex-direction: column; }
+  .pod-journey-item { flex-direction: column; gap: 12px; }
+  .pod-journey-arrow { transform: rotate(90deg); }
+  .pod-page .faq-list { width: 100%; }
+  .pod-page.section.pod-navy { padding: 56px 0; }
+  .pod-page.section.pod-cta { padding: 56px 0; }
+}
+.pod-card-img { width: 100%; height: 150px; object-fit: cover; border-radius: 14px; display: block; }
+.pod-lane-img { width: 100%; height: 160px; object-fit: cover; border-radius: 14px; display: block; margin-bottom: 10px; }
+.pod-build-img { width: 100%; height: 320px; object-fit: cover; border-radius: 22px; display: block; margin: 0 0 32px; }
+.pod-case-img { width: 100%; height: 180px; object-fit: cover; border-radius: 14px; display: block; }
+@media (max-width: 767px) {
+  .pod-build-img { height: 200px; }
+}

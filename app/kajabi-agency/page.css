@@ -1,0 +1,161 @@
+/* Page-specific CSS for /kajabi-agency/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+
+/* Platform page: kaj- Kajabi (vtex template) */
+.kaj-page.section { padding: 100px 0; }
+.kaj-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.kaj-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.kaj-page.section-soft { background: #F7F9FC; }
+.kaj-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.kaj-head .eyebrow { margin-bottom: 0; }
+.kaj-head h2 { margin-bottom: 0; }
+.kaj-head .lead { margin-bottom: 0; }
+.kaj-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.kaj-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.kaj-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.kaj-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.kaj-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.kaj-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.kaj-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.kaj-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.kaj-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.kaj-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.kaj-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.kaj-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.kaj-hero-btns { gap: 14px; margin-top: 8px; }
+.kaj-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.kaj-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.kaj-tile-orange { background: #F97316; color: #FFF1E7; }
+.kaj-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.kaj-card-head { display: flex; align-items: center; gap: 13px; }
+.kaj-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.kaj-card-head h3 a { color: #091325; }
+.kaj-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.kaj-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.kaj-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.kaj-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.kaj-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.kaj-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.kaj-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.kaj-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.kaj-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.kaj-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.kaj-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.kaj-ops-card .kaj-card-head h3 { font-size: 19px; }
+.kaj-ops-card .check-list { margin: 0; }
+.kaj-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.kaj-lanes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.kaj-lane-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 28px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.kaj-lane-labels { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.kaj-lane-label-item { display: flex; align-items: center; gap: 12px; }
+.kaj-lane-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.kaj-lane-arrow { font-size: 15px; color: #0B5BF4; }
+.kaj-lane-down { font-size: 16px; color: #0B5BF4; }
+.kaj-lane-card h3 { font-size: 26px; font-weight: 800; line-height: 1.2; letter-spacing: -.7px; color: #0D9668; margin-bottom: 0; }
+.kaj-lane-card p:last-child { font-size: 16px; line-height: 1.6; color: #5D6675; margin-bottom: 0; margin-top: 8px; }
+.kaj-build-intro { text-align: center; font-size: 17px; line-height: 1.7; color: #5D6675; margin: 0 0 32px; }
+.kaj-build-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.kaj-build-grid .check-list { margin: 0; }
+.kaj-build-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.kaj-page.section.kaj-navy { background: #091325; padding: 84px 0 88px; }
+.kaj-page.section.kaj-navy h2 { color: #fff; }
+.kaj-page.section.kaj-navy .lead { color: #A9B5C8; }
+.kaj-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.kaj-journey-item { display: flex; align-items: center; gap: 12px; }
+.kaj-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.kaj-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.kaj-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.kaj-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.kaj-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.kaj-conv-card .check-list { margin: 0; }
+.kaj-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.kaj-check-navy li::before { background: #5D9BFF; }
+.kaj-closing-navy { color: #A9B5C8; }
+.kaj-stack-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 26px; }
+.kaj-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.kaj-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.kaj-step-card .kaj-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.kaj-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.kaj-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.kaj-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.kaj-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.kaj-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.kaj-compare-row-alt { background: #F7F9FC; }
+.kaj-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.kaj-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.kaj-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.kaj-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.kaj-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.kaj-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.kaj-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.kaj-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.kaj-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.kaj-case-card .kaj-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.kaj-case-card .kaj-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.kaj-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.kaj-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.kaj-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.kaj-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.kaj-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.kaj-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.kaj-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.kaj-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.kaj-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.kaj-page .faq-q:hover { color: var(--blue); }
+.kaj-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.kaj-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.kaj-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.kaj-page .faq-a p { max-width: 70ch; }
+.kaj-page.section.kaj-cta { padding-top: 90px; }
+.kaj-page.final-cta-blue h2 { color: #fff; }
+.kaj-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.kaj-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .kaj-page.section { padding: 72px 0; }
+  .kaj-page.hero { padding: 72px 0; }
+  .kaj-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .kaj-page.hero h1 { font-size: 40px; }
+  .kaj-hero-stat strong { font-size: 21px; }
+  .kaj-page.section h2 { font-size: 36px; }
+  .kaj-prob-grid, .kaj-services-grid, .kaj-ops-grid, .kaj-lanes-grid, .kaj-conv-grid, .kaj-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .kaj-stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .kaj-steps-grid, .kaj-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .kaj-compare-head, .kaj-compare-row { grid-template-columns: 1fr; }
+  .kaj-page .faq-list { width: 88%; }
+  .kaj-page.section.kaj-navy { padding: 72px 0; }
+  .kaj-page.section.kaj-cta { padding: 72px 0; }
+  .kaj-page.final-cta-blue .container { padding: 44px 24px; }
+  .kaj-prob-card, .kaj-service-card, .kaj-ops-card, .kaj-lane-card, .kaj-conv-card, .kaj-step-card, .kaj-why-card, .kaj-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .kaj-page.section { padding: 56px 0; }
+  .kaj-page.hero { padding: 56px 0; }
+  .kaj-page.hero h1 { font-size: 32px; }
+  .kaj-page.hero .lead { font-size: 18px; }
+  .kaj-hero-stats { margin-top: -30px; }
+  .kaj-hero-stat strong { font-size: 20px; }
+  .kaj-hero-stat strong + span { font-size: 15px; }
+  .kaj-page.section h2 { font-size: 30px; }
+  .kaj-page.section .lead { font-size: 16px; }
+  .kaj-prob-grid, .kaj-services-grid, .kaj-ops-grid, .kaj-lanes-grid, .kaj-stack-grid, .kaj-steps-grid, .kaj-case-grid, .kaj-why-grid { grid-template-columns: 1fr; }
+  .kaj-conv-grid { grid-template-columns: 1fr; }
+  .kaj-build-grid { grid-template-columns: 1fr; }
+  .kaj-compare-head h4 { font-size: 13px; }
+  .kaj-compare-row h4 { font-size: 15px; }
+  .kaj-compare-row p { font-size: 15px; }
+  .kaj-closing { font-size: 15px; }
+  .kaj-journey { flex-direction: column; }
+  .kaj-journey-item { flex-direction: column; gap: 12px; }
+  .kaj-journey-arrow { transform: rotate(90deg); }
+  .kaj-page .faq-list { width: 100%; }
+  .kaj-page.section.kaj-navy { padding: 56px 0; }
+  .kaj-page.section.kaj-cta { padding: 56px 0; }
+}
+.kaj-card-img { width: 100%; height: 150px; object-fit: cover; border-radius: 14px; display: block; }
+.kaj-lane-img { width: 100%; height: 160px; object-fit: cover; border-radius: 14px; display: block; margin-bottom: 10px; }
+.kaj-build-img { width: 100%; height: 320px; object-fit: cover; border-radius: 22px; display: block; margin: 0 0 32px; }
+.kaj-case-img { width: 100%; height: 180px; object-fit: cover; border-radius: 14px; display: block; }
+@media (max-width: 767px) {
+  .kaj-build-img { height: 200px; }
+}

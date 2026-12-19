@@ -1,0 +1,161 @@
+/* Page-specific CSS for /jimdo-agency/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+
+/* Platform page: jim- Jimdo (vtex template) */
+.jim-page.section { padding: 100px 0; }
+.jim-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.jim-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.jim-page.section-soft { background: #F7F9FC; }
+.jim-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.jim-head .eyebrow { margin-bottom: 0; }
+.jim-head h2 { margin-bottom: 0; }
+.jim-head .lead { margin-bottom: 0; }
+.jim-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.jim-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.jim-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.jim-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.jim-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.jim-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.jim-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.jim-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.jim-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.jim-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.jim-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.jim-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.jim-hero-btns { gap: 14px; margin-top: 8px; }
+.jim-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.jim-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.jim-tile-orange { background: #F97316; color: #FFF1E7; }
+.jim-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.jim-card-head { display: flex; align-items: center; gap: 13px; }
+.jim-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.jim-card-head h3 a { color: #091325; }
+.jim-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.jim-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.jim-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.jim-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.jim-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.jim-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.jim-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.jim-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.jim-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.jim-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.jim-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.jim-ops-card .jim-card-head h3 { font-size: 19px; }
+.jim-ops-card .check-list { margin: 0; }
+.jim-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.jim-lanes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.jim-lane-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 28px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.jim-lane-labels { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.jim-lane-label-item { display: flex; align-items: center; gap: 12px; }
+.jim-lane-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.jim-lane-arrow { font-size: 15px; color: #0B5BF4; }
+.jim-lane-down { font-size: 16px; color: #0B5BF4; }
+.jim-lane-card h3 { font-size: 26px; font-weight: 800; line-height: 1.2; letter-spacing: -.7px; color: #0D9668; margin-bottom: 0; }
+.jim-lane-card p:last-child { font-size: 16px; line-height: 1.6; color: #5D6675; margin-bottom: 0; margin-top: 8px; }
+.jim-build-intro { text-align: center; font-size: 17px; line-height: 1.7; color: #5D6675; margin: 0 0 32px; }
+.jim-build-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.jim-build-grid .check-list { margin: 0; }
+.jim-build-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.jim-page.section.jim-navy { background: #091325; padding: 84px 0 88px; }
+.jim-page.section.jim-navy h2 { color: #fff; }
+.jim-page.section.jim-navy .lead { color: #A9B5C8; }
+.jim-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.jim-journey-item { display: flex; align-items: center; gap: 12px; }
+.jim-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.jim-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.jim-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.jim-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.jim-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.jim-conv-card .check-list { margin: 0; }
+.jim-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.jim-check-navy li::before { background: #5D9BFF; }
+.jim-closing-navy { color: #A9B5C8; }
+.jim-stack-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 26px; }
+.jim-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.jim-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.jim-step-card .jim-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.jim-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.jim-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.jim-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.jim-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.jim-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.jim-compare-row-alt { background: #F7F9FC; }
+.jim-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.jim-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.jim-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.jim-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.jim-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.jim-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.jim-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.jim-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.jim-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.jim-case-card .jim-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.jim-case-card .jim-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.jim-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.jim-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.jim-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.jim-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.jim-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.jim-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.jim-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.jim-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.jim-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.jim-page .faq-q:hover { color: var(--blue); }
+.jim-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.jim-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.jim-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.jim-page .faq-a p { max-width: 70ch; }
+.jim-page.section.jim-cta { padding-top: 90px; }
+.jim-page.final-cta-blue h2 { color: #fff; }
+.jim-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.jim-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .jim-page.section { padding: 72px 0; }
+  .jim-page.hero { padding: 72px 0; }
+  .jim-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .jim-page.hero h1 { font-size: 40px; }
+  .jim-hero-stat strong { font-size: 21px; }
+  .jim-page.section h2 { font-size: 36px; }
+  .jim-prob-grid, .jim-services-grid, .jim-ops-grid, .jim-lanes-grid, .jim-conv-grid, .jim-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .jim-stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .jim-steps-grid, .jim-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .jim-compare-head, .jim-compare-row { grid-template-columns: 1fr; }
+  .jim-page .faq-list { width: 88%; }
+  .jim-page.section.jim-navy { padding: 72px 0; }
+  .jim-page.section.jim-cta { padding: 72px 0; }
+  .jim-page.final-cta-blue .container { padding: 44px 24px; }
+  .jim-prob-card, .jim-service-card, .jim-ops-card, .jim-lane-card, .jim-conv-card, .jim-step-card, .jim-why-card, .jim-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .jim-page.section { padding: 56px 0; }
+  .jim-page.hero { padding: 56px 0; }
+  .jim-page.hero h1 { font-size: 32px; }
+  .jim-page.hero .lead { font-size: 18px; }
+  .jim-hero-stats { margin-top: -30px; }
+  .jim-hero-stat strong { font-size: 20px; }
+  .jim-hero-stat strong + span { font-size: 15px; }
+  .jim-page.section h2 { font-size: 30px; }
+  .jim-page.section .lead { font-size: 16px; }
+  .jim-prob-grid, .jim-services-grid, .jim-ops-grid, .jim-lanes-grid, .jim-stack-grid, .jim-steps-grid, .jim-case-grid, .jim-why-grid { grid-template-columns: 1fr; }
+  .jim-conv-grid { grid-template-columns: 1fr; }
+  .jim-build-grid { grid-template-columns: 1fr; }
+  .jim-compare-head h4 { font-size: 13px; }
+  .jim-compare-row h4 { font-size: 15px; }
+  .jim-compare-row p { font-size: 15px; }
+  .jim-closing { font-size: 15px; }
+  .jim-journey { flex-direction: column; }
+  .jim-journey-item { flex-direction: column; gap: 12px; }
+  .jim-journey-arrow { transform: rotate(90deg); }
+  .jim-page .faq-list { width: 100%; }
+  .jim-page.section.jim-navy { padding: 56px 0; }
+  .jim-page.section.jim-cta { padding: 56px 0; }
+}
+.jim-card-img { width: 100%; height: 150px; object-fit: cover; border-radius: 14px; display: block; }
+.jim-lane-img { width: 100%; height: 160px; object-fit: cover; border-radius: 14px; display: block; margin-bottom: 10px; }
+.jim-build-img { width: 100%; height: 320px; object-fit: cover; border-radius: 22px; display: block; margin: 0 0 32px; }
+.jim-case-img { width: 100%; height: 180px; object-fit: cover; border-radius: 14px; display: block; }
+@media (max-width: 767px) {
+  .jim-build-img { height: 200px; }
+}
