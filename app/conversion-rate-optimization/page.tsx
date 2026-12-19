@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce CRO Agency | Conversion Optimization",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Research-led eCommerce CRO across product pages, category pages, cart and checkout, with prioritised A/B testing and full implementation.",
   alternates: { canonical: "https://dazzlecommerce.com/conversion-rate-optimization/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/conversion-rate-optimization/",

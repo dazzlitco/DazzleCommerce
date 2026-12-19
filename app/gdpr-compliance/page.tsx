@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "GDPR Compliance | Dazzle Commerce",
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
     "How Dazzle Commerce meets EU and UK GDPR obligations: controller and processor roles, data processing agreements, sub-processors and breach response.",
   alternates: { canonical: "https://dazzlecommerce.com/gdpr-compliance/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/gdpr-compliance/",

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Adobe Commerce & Magento Agency | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Adobe Commerce and Magento agency for store management, marketing, SEO, PPC, CRO, retention, B2B configuration, upgrades and performance engineering.",
   alternates: { canonical: "https://dazzlecommerce.com/adobe-commerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/adobe-commerce-agency/",

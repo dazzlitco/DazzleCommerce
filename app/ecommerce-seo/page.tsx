@@ -4,6 +4,7 @@ import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
 import PlatformLogo, { type PlatformLogoKey } from "@/components/PlatformLogo";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce SEO Services & Agency | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "eCommerce SEO services for Shopify, WooCommerce and marketplaces: technical SEO, category and product optimisation, content and schema.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-seo/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-seo/",

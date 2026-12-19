@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "International eCommerce Expansion | Dazzle Commerce",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Cross-border eCommerce expansion run as one programme: market selection, localisation, marketplaces, acquisition, customer experience and operations.",
   alternates: { canonical: "https://dazzlecommerce.com/international-ecommerce-expansion/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/international-ecommerce-expansion/",

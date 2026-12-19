@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Marketplace Management & Marketing Agency | Dazzle",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Marketplace management and marketing across Amazon, Walmart, eBay, Etsy, TikTok Shop and more: account operations, listings, SEO, advertising and expansion.",
   alternates: { canonical: "https://dazzlecommerce.com/marketplace-management-marketing/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/marketplace-management-marketing/",

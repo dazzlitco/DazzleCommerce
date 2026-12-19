@@ -4,6 +4,7 @@ import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
 import PortfolioTabs, { type Project } from "./PortfolioTabs";
+import { ogDefaultImages } from "@/components/ogImage";
 
 /*
  * eCommerce Creative Content — /ecommerce-creative-content/
@@ -38,6 +39,7 @@ export const metadata: Metadata = {
     "eCommerce creative and content: product photography, ad creative, marketplace listings, copywriting and video, tested on CTR, conversion rate and ROAS.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-creative-content/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-creative-content/",

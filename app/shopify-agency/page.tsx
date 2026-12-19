@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Shopify Agency | Store Management & Growth | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Shopify agency for management, marketing, SEO, PPC, CRO, retention and development. One team running your Shopify or Shopify Plus store end to end.",
   alternates: { canonical: "https://dazzlecommerce.com/shopify-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/shopify-agency/",

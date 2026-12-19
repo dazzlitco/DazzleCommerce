@@ -4,6 +4,7 @@ import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
 import PlatformLogo, { type PlatformLogoKey } from "@/components/PlatformLogo";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Product Photography Services | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Product photography for online retailers, shot to each channel specs, tested against conversion rate and priced per SKU. See scope, process and pricing.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-product-photography/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-product-photography/",

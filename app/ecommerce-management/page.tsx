@@ -4,6 +4,7 @@ import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
 import PlatformLogo, { type PlatformLogoKey } from "@/components/PlatformLogo";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Store Management Services | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Full-service eCommerce store management: catalog, merchandising, marketing, CRO, operations and reporting across Shopify, Amazon, Walmart, eBay and WooCommerce.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-management/",

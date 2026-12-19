@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce PPC Agency & Paid Advertising | Dazzle Commerce",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "eCommerce PPC management across Google Ads, Shopping, Performance Max, Meta and Amazon, structured around SKU margin and reported on blended CAC.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-ppc/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-ppc/",

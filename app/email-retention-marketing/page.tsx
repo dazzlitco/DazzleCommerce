@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Pill } from "../../components/Pill";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Email & Retention Agency | Dazzle Commerce",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "eCommerce email marketing and retention: lifecycle flows, segmentation, SMS, cart recovery and loyalty built on Klaviyo, Omnisend and Shopify data.",
   alternates: { canonical: "https://dazzlecommerce.com/email-retention-marketing/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/email-retention-marketing/",

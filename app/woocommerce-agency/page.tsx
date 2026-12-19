@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "WooCommerce Agency | Management & Growth | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "WooCommerce agency for store management, marketing, SEO, PPC, CRO, retention, hosting and performance. One team running your WooCommerce store end to end.",
   alternates: { canonical: "https://dazzlecommerce.com/woocommerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/woocommerce-agency/",

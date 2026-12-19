@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Development Agency & Technology | Dazzle Commerce",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "eCommerce website development on Shopify, WooCommerce and BigCommerce: custom builds, replatforming, integrations, performance and ongoing technical support.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-development/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-development/",

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Marketing Agency Services | Dazzle Commerce",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Full-funnel eCommerce marketing: SEO, paid advertising, Google Shopping, paid social, email and retention, and CRO run as one plan measured on blended CAC.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-marketing/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-marketing/",

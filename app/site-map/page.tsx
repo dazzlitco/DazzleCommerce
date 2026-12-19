@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Site Map | Dazzle Commerce",
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     "Every page, section and article on the Dazzle Commerce website: services, industries, case studies, blog posts, locations and legal policies.",
   alternates: { canonical: "https://dazzlecommerce.com/site-map/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/site-map/",

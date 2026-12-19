@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Fragment } from "react";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Cookies Policy | Dazzle Commerce",
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
     "Which cookies Dazzle Commerce uses, why we use them, how long they last and how to change your cookie preferences at any time.",
   alternates: { canonical: "https://dazzlecommerce.com/cookies-policy/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/cookies-policy/",
