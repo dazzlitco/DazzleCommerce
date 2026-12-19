@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Lamoda Seller Management Agency | Fashion Marketplace Growth in Russia & the CIS",
   description: "Lamoda seller management for fashion and beauty brands: curated onboarding readiness, Russian-language catalogue content, sizing and fit clarity, seasonal campaigns and returns control across Russia and the CIS.",
   alternates: { canonical: "https://dazzlecommerce.com/lamoda-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/lamoda-seller-management/",

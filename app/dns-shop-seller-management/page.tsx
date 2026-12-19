@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "DNS Shop Seller Management Agency | Russia Electronics Retail Growth",
-  description: "DNS Shop seller management for electronics, PC component and appliance brands in Russia: curated supplier onboarding, Russian-language catalogue, EAC compliance, specification search and promotions.",
+  description: "DNS Shop supplier management in Russia: store-network electronics, PC configurator, DEXP competition, EAC compliance and lawful local trade only.",
   alternates: { canonical: "https://dazzlecommerce.com/dns-shop-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/dns-shop-seller-management/",
     siteName: "Dazzle Commerce",
     title: "DNS Shop Seller Management Agency | Russia Electronics Retail Growth",
-    description: "DNS Shop seller management for electronics, PC component and appliance brands in Russia: curated supplier onboarding, Russian-language catalogue, EAC compliance, specification search and promotions.",
+    description: "DNS Shop supplier management in Russia: store-network electronics, PC configurator, DEXP competition, EAC compliance and lawful local trade only.",
   },
   twitter: {
     card: "summary_large_image",
     title: "DNS Shop Seller Management Agency | Russia Electronics Retail Growth",
-    description: "DNS Shop seller management for electronics, PC component and appliance brands in Russia: curated supplier onboarding, Russian-language catalogue, EAC compliance, specification search and promotions.",
+    description: "DNS Shop supplier management in Russia: store-network electronics, PC configurator, DEXP competition, EAC compliance and lawful local trade only.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on DNS Shop?",
-    "a": "No. DNS is a curated Russian electronics retailer, and supplier or marketplace acceptance, category access and commercial terms sit with DNS. Expect to need a Russian legal entity or an established local partner, Russian-language documentation and product compliance evidence. We prepare the case so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How do I sell on DNS Shop?",
+    "a": "Primarily as a curated supplier to DNS's buying teams, for online and, where the range earns it, the store estate. DNS is not an open cross-border marketplace. A credible approach needs a Russian entity or established local distributor, compliant stock, Russian catalogue data, warranty service and a reason the range beats or complements own brands such as DEXP."
   },
   {
-    "q": "Is it lawful for our company to sell into Russia?",
-    "a": "That depends on your jurisdiction, your products and current sanctions and export-control rules — advanced computing and dual-use components face particular restrictions, and the rules change. Payment, insurance and shipping routes have also narrowed. We flag the questions early and work only through lawful routes with your legal advisers; if the answer is no, we say so before you spend on onboarding."
+    "q": "What are DNS supplier fees and terms?",
+    "a": "There is no public tariff. Wholesale margin, logistics to a national estate, promotional and instalment funding, returns, warranty and payment terms are negotiated by category in roubles. We model the estate economics, not just the online price, before you commit."
   },
   {
-    "q": "What compliance do electronics need for Russia?",
-    "a": "Expect EAC conformity assessment for most electronics and appliances, Russian-language labelling and manuals, and category-specific rules for radio modules, energy labelling and similar. Brand authorisation matters: grey or parallel-import stock without a clear legal basis creates takedown and warranty problems. We map the file for your range before applying."
+    "q": "Can foreign brands supply DNS under sanctions?",
+    "a": "Only where every relevant law allows it: sanctions, export controls on electronics and components, banking restrictions and Russian import, labelling and marking rules. Many products cannot lawfully be supplied, and we will not design evasion, disguised parallel import or payment workarounds. Get legal advice first; uncertainty means we decline."
   },
   {
-    "q": "How do DNS fees and terms work?",
-    "a": "Terms depend on the route — supplier wholesale arrangements and marketplace models differ, and commission, logistics, returns and promotional contributions vary by category and agreement. We model net margin per product on the actual terms offered, in roubles and after returns, rather than quoting generic rates."
+    "q": "Who is eligible in practice?",
+    "a": "Russian manufacturers and lawful local distributors with EAC certification, Честный знак marking where required, Russian manuals and labelling, service coverage, rouble banking and stock depth for a national retailer. Online-only thinking rarely survives a DNS range meeting."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually specification and compatibility: incomplete attributes that exclude you from filters and PC-builder tools, thin Russian-language content, or price and warranty terms losing to established brands. DNS shoppers compare tables and benchmarks, not slogans."
+    "q": "How do we compete with DEXP and DNS own brands?",
+    "a": "Not by being a slightly dearer copy. Own label sets the value floor, so your range needs performance, reliability, warranty, design or a niche DEXP does not serve — evidenced in specifications and failure rates, not adjectives."
   },
   {
-    "q": "Who handles fulfilment, pickup and returns?",
-    "a": "That depends on the model agreed with DNS, from supplier deliveries into its store and warehouse network to seller-fulfilled marketplace orders. Regional pickup availability, delivery across Russian distances and warranty returns all need a real local operation. We coordinate the standards and monitor performance."
+    "q": "Why does the PC configurator matter?",
+    "a": "Builders assemble systems inside DNS, and components with complete, accurate compatibility data get chosen; incomplete ones are invisible or returned. Sockets, chipsets, clearances, power and memory support are sales content."
   },
   {
-    "q": "Who owns the DNS account and catalogue?",
-    "a": "You do, always — or your Russian entity or partner where the structure requires it, with ownership documented clearly. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Who handles warranty and service?",
+    "a": "Obligations are split by agreement between supplier, DNS and service centres, under Russian consumer law. In smaller cities the local shop is the brand, so service routes and spare parts need planning before launch."
   },
   {
-    "q": "Can you run DNS Shop alongside Citilink and other channels?",
-    "a": "Yes, where the routes are lawful and the entity structure supports it. One Russian-language catalogue and stock pool can serve several channels, with pricing planned so they do not undercut each other. See our Citilink and platforms pages for the wider picture."
+    "q": "DNS or Citilink, M.Video and Ozon?",
+    "a": "DNS offers estate reach and builder credibility; Citilink is the price-led discounter; M.Video-Eldorado leans appliances and service; Ozon brings marketplace scale. Lawful local brands should sequence them by category and service capacity."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Supplier onboarding"
+    "value": "ДНС",
+    "label": "Stores across Russia"
   },
   {
     "icon": "fa-solid fa-microchip",
-    "value": "Technical",
-    "label": "PC & gaming shoppers"
+    "value": "DEXP",
+    "label": "Own brand sets the floor"
   },
   {
     "icon": "fa-solid fa-certificate",
-    "value": "EAC",
-    "label": "Compliance ready"
+    "value": "Configurator",
+    "label": "Builders choose components"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Steadier",
-    "label": "Ratings & service"
+    "value": "Lawful only",
+    "label": "EAC, marking, roubles"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: DNS onboarding is curated — we build the supplier or seller case, and DNS decides who is accepted and on what terms",
-  "Russian-language catalogue built for technical comparison: complete component specifications, compatibility data and EAC documentation",
-  "Sanctions, export-control, payment and shipping reality checked before any stock moves — no route that depends on evading restrictions"
+  "Sanctions, export controls and payments checked before any commercial conversation, with no grey routes offered",
+  "Range argued against DEXP and the live shelf, city by city and category by category",
+  "Compatibility and specification data complete enough for filters, comparison and the configurator"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching DNS with a generic deck and no category-fit case, then hearing nothing back."
+    "title": "Unlawful supply dressed as entry",
+    "body": "Controlled components, sanctioned brands or payment tricks. We stop the conversation there."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "EAC and labelling gaps",
-    "body": "Missing conformity documents, Russian manuals or labels stalling supplier setup and listings."
+    "title": "A dearer copy of DEXP",
+    "body": "No performance, reliability or warranty reason for a buyer to give you the shelf."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Compatibility data missing",
-    "body": "Sockets, chipsets and form factors left blank, so builders cannot confirm the part fits."
+    "title": "Online thinking for an estate retailer",
+    "body": "No plan for store stock, smaller cities, service or working capital."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Titles buyers cannot search",
-    "body": "English jargon instead of the Russian product, model and specification terms shoppers type."
+    "title": "EAC, marking or manuals missing",
+    "body": "Documents absent when compliance asks, season already moving."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Sanctions and payment risk",
-    "body": "Committing components before checking export controls, banking routes and revenue repatriation."
+    "title": "Configurator data incomplete",
+    "body": "Sockets, clearances, power or memory support blank, so builders never choose the part."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Regional availability gaps",
-    "body": "Hero models stocked in one region and absent where demand actually is."
+    "title": "Specifications from another market",
+    "body": "Wrong plugs, layouts, revisions, voltage or warranty terms for Russia."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "New Year and back-to-school peaks arriving with no stock, content or promotion plan."
+    "title": "Availability concentrated in Moscow",
+    "body": "A national listing customers in the regions cannot collect."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Component and appliance returns unplanned in pricing, turning peak into a loss."
+    "title": "Warranty without service coverage",
+    "body": "Failure in a small city becoming a review, a return and a range problem."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow technical support",
-    "body": "Compatibility questions answered late, denting ratings with expert shoppers."
+    "title": "Instalment and promotion costs ignored",
+    "body": "Headline price agreed before funding mechanics entered the model."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Price wars without margin",
-    "body": "Matching every competitor cut until the model sells at a loss."
+    "title": "Appliances without dimensions",
+    "body": "Fridges and washers returned because doorways and niches were never addressed."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "Slow configurations never marked down or re-presented, cash stuck in ageing stock."
+    "title": "Gaming launches missed",
+    "body": "Releases and school season discovered after competitors stocked."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Accessories unattached",
-    "body": "Coolers, cables, cases and extended warranties never merchandised with the main product."
+    "title": "Russian reviews unread",
+    "body": "Failure patterns and firmware issues repeating under your own listings."
   }
 ];
 
@@ -162,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "DNS Shop Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "DNS Readiness and Legality Review",
+    "body": "Entity, sanctions, compliance and estate fit before commercial work.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Russian-language titles, full specifications, attributes and imagery to retail standard."
+    "title": "Range Strategy Against Own Brand",
+    "body": "Gaps DEXP leaves, priced and evidenced properly."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "DNS Shop SEO & Discovery",
-    "body": "Keyword research for how Russian shoppers search products, models and specifications.",
+    "title": "Russian Catalogue and Compatibility",
+    "body": "Specifications for filters, comparison and the configurator.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Sale events and sponsored visibility where eligible, modelled against net margin.",
+    "title": "Promotions and Instalments",
+    "body": "National events modelled in roubles, margin first.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "New Year, back-to-school and seasonal appliance peaks planned with stock ready."
+    "title": "Warranty and Service Management",
+    "body": "Service centres, spares and consumer-law obligations."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Specification graphics and imagery that hold up beside established electronics brands.",
+    "title": "Electronics Creative",
+    "body": "Ports, clearances, dimensions and in-the-box content.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, accessory attachment and availability that complete baskets.",
+    "title": "Availability and Conversion",
+    "body": "City stock truth and collection promises kept.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by model and season, plus a lawful route across Russian retail channels.",
+    "title": "Range Review and Expansion",
+    "body": "Estate evidence and adjacent categories argued well.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Shelf Research",
     "items": [
-      "Keyword research from Russian shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "EAC, labelling and attribute requirement mapping"
+      "Live DNS range and DEXP mapped by specification and price",
+      "Citilink, M.Video and Ozon compared where lawful",
+      "Lines an estate can move, chosen deliberately"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Data",
     "items": [
-      "Russian-language titles with brand, model and key specification clear",
-      "Complete specification tables, compatibility and what's-in-the-box detail",
-      "Warranty, service-centre and care information stated plainly",
-      "Copy written for shoppers comparing across Russian electronics retail"
+      "Every filter and configurator attribute completed",
+      "Russian revisions, plugs, layouts and manuals",
+      "Compatibility, clearances and dimensions plain",
+      "Warranty and service terms accurate"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range and Estate Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — memory, screen size, capacity, colour",
-      "Category placement matched to DNS Shop's range architecture",
-      "Imagery and content standards for specification-led comparison",
-      "Seasonal range architecture, core versus promotional models"
+      "Online, key-city and national scenarios",
+      "Hero, builder and long-tail lines distinguished",
+      "Promotional and instalment funding planned",
+      "Accessories and bundles with a margin case"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Trading Improvement",
     "items": [
-      "Sell-through tracking by model, configuration and price band",
-      "Returns and warranty-reason analysis feeding listing fixes",
-      "Slow line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Filter and configurator visibility by SKU",
+      "Reviews, claims and returns turned into fixes",
+      "Regional availability defended",
+      "Evidence ready for range review"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across Russian electronics retail"
+    "Catalogue, EAC and marking documents kept current",
+    "Store and online availability monitoring",
+    "Rouble price and own-brand checks"
   ],
   [
-    "Russian-language customer service coordination",
-    "Operational monitoring — dispatch, delivery performance and ratings",
-    "Returns and warranty handling with root-cause tracking by product"
+    "Warranty, service and returns exceptions handled",
+    "Spares and service-centre coordination",
+    "Russian questions and reviews answered properly"
   ],
   [
-    "Promotion and sale-event maintenance",
-    "Performance reporting on sell-through, returns and net margin in roubles",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "National event setup with margin sign-off",
+    "Reporting DNS buyers would recognise",
+    "Weekly fixes by revenue and risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Russian shopper search behaviour",
-    "Title optimization with product, model and specification terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Russian titles with exact model codes",
+    "Specification and compatibility attributes complete",
+    "Configurator data tested like a builder"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Category and comparison placement argued",
+    "Reviews read for failure patterns",
+    "Seasonal content for school, gaming and renovation"
   ],
   [
-    "Price position against comparable Russian retail ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Russian marketplaces and retailers"
+    "Regional stock protected, not just Moscow",
+    "DEXP and competitor moves watched",
+    "Content updated with revisions and firmware"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Sale-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and extended warranties"
+    "National promotions modelled across the estate",
+    "Instalment funding costed by line",
+    "Gifting and school peaks planned early"
   ],
   [
-    "Campaign timing built around New Year, back-to-school and seasonal peaks",
-    "Russian-language creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Bundles for builders and families with margin cases",
+    "Sponsored visibility where eligible and incremental",
+    "Hero lines separated from long tail"
   ],
   [
-    "Discount depth modelled against returns and warranty rate",
-    "Channel-level budget split across DNS Shop and other lawful channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Incrementality questioned against filter traffic",
+    "Spend balanced across lawful Russian channels",
+    "Quick stops when service or margin suffers"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and Russian-language service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch time and regional delivery performance tracking"
+    "EAC, Честный знак and document expiry monitored",
+    "Warranty claims and failure rates by region",
+    "Service-centre turnaround and spares watched"
   ],
   [
-    "Returns and warranty tracking with cause analysis by product",
-    "Stock and sell-through monitoring by model and season",
-    "Pricing monitoring across Russian retail competitors"
+    "Ratings and Russian review themes",
+    "Availability from Kaliningrad to Vladivostok",
+    "Returns reasons coded and acted on"
   ],
   [
-    "EAC, labelling and product-data maintenance",
-    "Sale-event and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Price architecture against DEXP and rivals",
+    "Regulatory change briefed before deadlines",
+    "A weekly exception list with owners"
   ]
 ];
 
@@ -337,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/can-ind-electronics.webp",
     "alt": "An audio store display of headphones and speakers under an Audio Lab sign",
-    "title": "Audio retail presentation"
+    "title": "Boards, cases and cooling"
   },
   {
     "img": "/images/dub-ind-electronics.webp",
     "alt": "Colourful headphones arranged on a slatted wooden wall display",
-    "title": "Gaming & audio edit"
+    "title": "Finished PCs and laptops"
   },
   {
     "img": "/images/ind-ind-electronics.webp",
     "alt": "A retail display of headphones, speakers and audio accessories with price cards",
-    "title": "Specification shelf comparison"
+    "title": "Appliances that fit"
   },
   {
     "img": "/images/elc-hero.webp",
     "alt": "Headphones and speakers arranged on light wooden shelving",
-    "title": "Electronics category edit"
+    "title": "Gaming and monitors"
   },
   {
     "img": "/images/uk-ind-home.webp",
     "alt": "Bright living room with a grey sofa, shelving and garden views",
-    "title": "Home & appliances"
+    "title": "Ports and clearances"
   },
   {
     "img": "/images/fur-delivery.webp",
     "alt": "Workers loading boxed furniture into a delivery truck on a city street",
-    "title": "Regional delivery & pickup"
+    "title": "Smart home and tools"
   },
   {
     "img": "/images/international-ecommerce-expansion-area-warehouse.webp",
     "alt": "A warehouse worker checking boxed stock on tall shelving",
-    "title": "Warehouse & availability"
+    "title": "In the box and manuals"
   },
   {
     "img": "/images/aliexpress-tile-store.webp",
     "alt": "A seller reviewing an online store dashboard on a desktop monitor",
-    "title": "Seller operations"
+    "title": "Service and warranty"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Specification and scale graphics that prevent returns",
-    "What's-in-the-box and compatibility visuals",
-    "Russian-language feature callouts on key models"
+    "Ports, slots, radiators and clearances close up",
+    "Dimensions and doorway measurements diagrammed",
+    "Compatibility shown for builders",
+    "Russian keyboard, plug and documents visible"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Peak-season campaign and sale-event creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "In-the-box contents laid out honestly",
+    "Build, install and setup clips",
+    "Specification and energy labels legible",
+    "Actual revisions, not launch renders"
   ]
 ];
 
 const journeyLabels = [
-  "Search & filters",
-  "Compatibility check",
-  "Pickup or delivery",
-  "Warranty & repeat"
+  "Compare specs",
+  "Configure or choose",
+  "Check local stock",
+  "Collect and get service"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Value Against DEXP",
     "items": [
-      "Price against comparable Russian retail ranges",
-      "Range architecture, core models beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Performance and reliability evidenced",
+      "Instalments and promotions explained",
+      "Channel pricing that protects DNS"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Data Builders Trust",
     "items": [
-      "Imagery that survives grid comparison",
-      "Complete specification and compatibility clarity",
-      "Stock availability kept honest by region"
+      "Compatibility complete and revision-accurate",
+      "Dimensions, power and clearances clear",
+      "Reviews answered in Russian"
     ]
   },
   {
-    "title": "Trust",
+    "title": "A Shop Nearby",
     "items": [
-      "Ratings and responsive Russian-language care",
-      "Delivery and installation promises kept",
-      "Warranty and returns process explained before purchase"
+      "Regional availability honest",
+      "Collection promises kept in peak",
+      "Substitutes ready when lines end"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Service After Sale",
     "items": [
-      "Seasonal model drops shoppers return for",
-      "Accessory and consumable replenishment",
-      "Service quality that earns the second purchase"
+      "Local warranty route explained",
+      "Spares and turnaround planned",
+      "Failure patterns fixed at source"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Entity & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak event",
-  "Post-peak"
+  "Compliance checked",
+  "Range agreed",
+  "Estate stocked",
+  "Peak weeks",
+  "Service reviewed",
+  "Range review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Russian Retail Calendar",
+    "title": "Russia's Retail Year",
     "items": [
-      "New Year, back-to-school and seasonal peaks planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and fulfilment planning against peak demand"
+      "New Year, February and March gifting, renovation, back to school, gaming and autumn sales",
+      "Estate stock committed by region, not headline volume",
+      "Components, appliances and finished PCs planned separately"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Promotional Mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by model, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Discounts, bundles and instalments modelled in roubles",
+      "Hero lines with regional cover",
+      "Own-brand and competitor prices checked first"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility in Season",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-model support inside event traffic"
+      "Filters and configurator perfected before peak",
+      "Event placement where eligible",
+      "Local availability defended"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Afterwards",
     "items": [
-      "Net margin after fees, logistics and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Margin, warranty and returns together",
+      "What the buyer will ask, answered",
+      "Lessons into next season's shelf"
     ]
   }
 ];
@@ -488,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, EAC file, fulfilment and returns — plus a plain check on whether the route is lawful for you. You keep the document either way."
+    "title": "Legality First",
+    "body": "Entity, sanctions, controls, payments and rules. Not lawful, not a project."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Russian keyword research, competitor range analysis, plus a margin model with fees, logistics and returns in it."
+    "title": "Find the Shelf Gap",
+    "body": "DEXP and competitors mapped, range and estate scenarios priced."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the Russian retail calendar, with named owners and target metrics."
+    "title": "Compliance and Content",
+    "body": "EAC, marking, Russian data, compatibility and service routes."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before pushing promotions."
+    "title": "Launch With Regional Stock",
+    "body": "Online and shops coherent from day one."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Sale events and visibility timed to peak, scaled into demand."
+    "title": "Trade and Service",
+    "body": "Reviews, claims and availability fixed weekly."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and warranty cases monitored weekly, then scaling — more categories, or adjacent lawful channels."
+    "title": "Earn More Estate",
+    "body": "Evidence for review, categories added when service can carry them."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — category-fit case, catalogue and EAC compliance file."
+    "goal": "Supply DNS lawfully",
+    "fit": "Entity, compliance and estate readiness in order."
   },
   {
-    "goal": "Check the route is lawful",
-    "fit": "Sanctions, export-control, payment and shipping questions mapped before stock moves."
+    "goal": "Beat the own-brand comparison",
+    "fit": "Evidence on performance, reliability and warranty."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, attributes, imagery and Russian-language titles."
+    "goal": "Get chosen in the configurator",
+    "fit": "Compatibility data completed and tested."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "DNS Shop SEO plus category placement and attribute completeness."
+    "goal": "Fix regional availability",
+    "fit": "Stock where shops and customers are."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Cut appliance returns",
+    "fit": "Dimensions, installation and expectation content."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for New Year and seasonal peaks."
+    "goal": "Win school or New Year",
+    "fit": "Estate stock and promotions planned early."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Russian-language care, dispatch discipline and delivery promises kept."
+    "goal": "Repair service reputation",
+    "fit": "Spares, centres and failure-pattern fixes."
   },
   {
-    "goal": "Expand across Russian retail",
-    "fit": "Multi-channel strategy across DNS Shop, Citilink and your own store on one catalogue plan, where lawful."
+    "goal": "Sequence Russian retail",
+    "fit": "Citilink, M.Video or Ozon where lawful."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Electronics Retail Focus",
-    "body": "DNS Shop shoppers compare specification tables, and we build listings that win that comparison."
+    "title": "Estate Thinking",
+    "body": "Shelf, working capital and service across a country, not a product feed."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with DNS Shop; we prepare you properly and say so before you spend anything."
+    "title": "Legality Before Revenue",
+    "body": "Export controls are an answer, not a puzzle to route around."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin — attributes decide filter visibility."
+    "title": "DEXP in the Analysis",
+    "body": "Your real competitor is on the next shelf and we price against it."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and warranty cases monitored weekly, because trust gates repeat buying."
+    "title": "Builder-Grade Data",
+    "body": "Configurator and filter data completed by people who build PCs."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "New Year and seasonal peaks planned well ahead rather than reactively."
+    "title": "Regional Truth",
+    "body": "Moscow availability is not national availability."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Service Planned",
+    "body": "Warranty and spares arranged before the first failure."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, logistics and returns — less flattering, more useful."
+    "title": "No Grey Routes",
+    "body": "No disguised imports, paper entities or payment workarounds."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "DNS Shop alongside Citilink and your own store, with catalogue and pricing kept in harmony."
+    "title": "Evidence for Buyers",
+    "body": "Trading, claims and stock kept review-ready."
   }
 ];
 
@@ -612,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Kvant PC Components",
-    "sub": "DNS Shop — PC components",
+    "name": "Illustrative: a components supplier",
+    "sub": "DNS — boards, cases and cooling",
     "img": "/images/jumia-case-voltway.webp",
     "alt": "A seller working on a laptop showing an orange sales dashboard",
-    "gallery": "Kvant compatibility rebuild",
-    "challenge": "Strong parts, incomplete data: socket and chipset fields blank, so builders filtered the range out.",
-    "services": "Catalogue, compatibility data and peak planning.",
-    "strategy": "Rebuild listings in Russian with complete attributes, then plan back-to-school stock a quarter out.",
-    "result": "Conversion and peak sell-through up, with compatibility returns down.",
+    "gallery": "Component range",
+    "challenge": "Solid parts absent from configurator choices, clearances and power data incomplete, builders returning mismatches.",
+    "services": "Compatibility catalogue and builder content.",
+    "strategy": "Sockets, chipsets, dimensions and power completed in Russian, revisions separated, regional stock matched to demand.",
+    "result": "Parts chosen because the data lets builders trust them. Illustrative, not a client claim.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Chosen",
+        "label": "In the configurator"
       },
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "Exact",
+        "label": "Clearances and power"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price sales"
+        "value": "Regional",
+        "label": "Stock truth"
       }
     ]
   },
   {
-    "name": "DomTekhnika Living",
-    "sub": "DNS Shop — home appliances",
+    "name": "Illustrative: appliances against own brand",
+    "sub": "DNS — home appliances",
     "img": "/images/bri-case-kitchenary.webp",
     "alt": "A bright kitchen with white cabinetry, a range cooker and red cookware",
-    "gallery": "DomTekhnika seasonal range edit",
-    "challenge": "Slow configurations tying up cash and seasonal appliance moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
+    "gallery": "Appliance range",
+    "challenge": "A lawful local brand priced above DEXP with no reliability or service argument.",
+    "services": "Range strategy, warranty and content.",
+    "strategy": "Gap analysis by specification, failure and service evidence, dimensions and installation pages, spares planned.",
+    "result": "A reason for the shelf beyond being different. Illustrative only.",
     "metrics": [
       {
-        "value": "Lower",
-        "label": "Stock age"
+        "value": "Evidenced",
+        "label": "Reliability case"
       },
       {
-        "value": "Higher",
-        "label": "Margin/season"
+        "value": "Planned",
+        "label": "Service and spares"
       },
       {
-        "value": "More",
-        "label": "Repeat buyers"
+        "value": "Measured",
+        "label": "Every appliance"
       }
     ]
   },
   {
-    "name": "PlayZone Peripherals",
-    "sub": "DNS Shop — gaming accessories",
+    "name": "Illustrative: a review that stopped a plan",
+    "sub": "DNS — legality and readiness",
     "img": "/images/noon-tile-main.webp",
     "alt": "A white game controller with colourful buttons on a plain background",
-    "gallery": "PlayZone deal-event creative",
-    "challenge": "Sales only on sale events, with accessories unattached and hero models out of stock in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Accessory attachment, peak availability planning, and promotion timing matched to the retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
+    "gallery": "Readiness review",
+    "challenge": "Controlled electronics, no local entity and a request to find a route around restrictions.",
+    "services": "Legality review and a refusal.",
+    "strategy": "Controls and payment risks named, no evasion designed, lawful conditions explained.",
+    "result": "Protecting a brand from its own market-entry plan is real work. Illustrative scenario only.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Checked",
+        "label": "Controls and sanctions"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Refused",
+        "label": "Workarounds"
       },
       {
-        "value": "Higher",
-        "label": "Peak availability"
+        "value": "Clear",
+        "label": "Conditions for lawful trade"
       }
     ]
   }
@@ -730,8 +732,8 @@ export default function DnsShopSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">DNS Shop Seller Management</Pill>
-              <h1>DNS Shop Seller Management for Electronics Brands in Russia</h1>
-              <p className="lead">DNS Shop is one of Russia's largest electronics retailers, with a shopper base that skews technical: PC builders comparing component specifications, gamers checking refresh rates, and households pricing appliances model by model. Selling through DNS — as a supplier or through its marketplace arrangements where available — is curated, Russian-language and compliance-heavy. We prepare brands for that bar, including an honest check on whether selling into Russia is lawful and practical for your business at all.</p>
+              <h1>DNS Shop, Where the Store Network Is the Strategy</h1>
+              <p className="lead">ДНС — DNS — started in Vladivostok and grew into one of Russia's largest electronics retailers, with shops in cities large and small, a powerful online store, a PC configurator builders genuinely use, service infrastructure and own brands such as DEXP setting the price floor in category after category. This is supplier retail, not an open marketplace: buyers choose ranges for an estate, and your product competes with DNS's own label on the next shelf. Since 2022 sanctions, export controls, payments and Russian rules also decide who may trade at all. We work only with lawful local business, and we say so at the start. In many smaller cities DNS is simply where electronics are bought, which gives a listed brand reach that online-only retailers cannot match — and service obligations that follow the product home.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -773,8 +775,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-triangle-exclamation" center>The Problem</Pill>
-            <h2>DNS Shop seller challenges we solve</h2>
-            <p className="lead">DNS rewards brands that fit its electronics range architecture and can answer technical shoppers at retail speed. Most stalled sellers have an onboarding, compliance or specification problem long before price is the issue.</p>
+            <h2>Why DNS is a harder shelf than it looks</h2>
+            <p className="lead">A DNS buyer is allocating shelf, service capacity and working capital across a country. A feed of products is not an argument. Working capital, regional logistics, spare parts and own-brand comparison are all in the buyer's head, whether or not they appear in your presentation.</p>
           </div>
           <div className="dns-prob-grid">
             {problems.map((pr) => (
@@ -797,8 +799,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-layer-group" center>What We Do</Pill>
-            <h2>Our DNS Shop services</h2>
-            <p className="lead">Eight services covering the whole Russian electronics operation. On DNS Shop, acceptance, compliance and specification quality gate everything else, so that is where the work starts.</p>
+            <h2>Our DNS supplier service</h2>
+            <p className="lead">Eight services for store-network electronics: legality and compliance, range logic against DEXP, content, availability and service.</p>
           </div>
           <div className="dns-services-grid">
             {services.map((sv) => (
@@ -809,7 +811,7 @@ export default function DnsShopSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dns-closing">Selling through Russian retail elsewhere too? See <Link href="/citilink-seller-management/">Citilink</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="dns-closing">Lawful local suppliers may also weigh <Link href="/citilink-seller-management/">Citilink</Link> or browse <Link href="/platforms/">all platforms we support</Link> by category and service capacity.</p>
         </div>
       </section>
 
@@ -818,11 +820,11 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-globe" center>Operations</Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Regional availability in peak and Russian-language service speed are the two things that most often hold a seller back.</p>
+            <h2>Keeping a DNS range alive in stores and online</h2>
+            <p className="lead">Stock, prices, content and warranty information kept coherent between dns-shop.ru and shops from Kaliningrad to Vladivostok.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="dns-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to DNS Shop.</p>
+          <p className="dns-closing">The discipline behind our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to a DNS estate, configurator and service network.</p>
         </div>
       </section>
 
@@ -831,8 +833,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-box-open" center>Catalog</Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and technical comparison both judge the listing before the shopper does.</p>
+            <h2>Pages for builders, families and service desks</h2>
+            <p className="lead">Builders read sockets and timings; families read dimensions and noise levels. DNS pages have to serve both without lying to either. Finished PCs and laptops need upgrade paths and warranty clarity, appliances need installation reality, and accessories need compatibility that prevents the second trip to the shop.</p>
           </div>
           <div className="dns-ops-grid">
             {catalogCards.map((c) => (
@@ -842,7 +844,7 @@ export default function DnsShopSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dns-closing">On the last few component brands we took on, most listings were missing compatibility fields. Completing them is usually free filter visibility and fewer returns.</p>
+          <p className="dns-closing">Compatibility fields decide whether builders can choose a component at all. Incomplete data is not a content gap; it is absence from the shelf.</p>
         </div>
       </section>
 
@@ -851,11 +853,11 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-magnifying-glass" center>Organic</Pill>
-            <h2>DNS Shop search &amp; organic visibility</h2>
-            <p className="lead">DNS discovery mixes site search, specification filters, category browsing and sale events. Keywords alone address one of four.</p>
+            <h2>Search, filters and the PC configurator</h2>
+            <p className="lead">Filters, comparison, reviews and the configurator decide component sales long before a banner does.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="dns-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="dns-closing">DNS filters, comparison and Google reward different data. Website method is on our <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -864,11 +866,11 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-bullseye" center>Paid</Pill>
-            <h2>DNS Shop advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around DNS centre on sale events, seasonal campaigns and sponsored visibility where eligible. Timing them to the Russian retail calendar matters more than spend.</p>
+            <h2>Promotions across a national estate</h2>
+            <p className="lead">National promotions, instalment mechanics and seasonal events, modelled across an estate rather than a web page. Instalment offers and national events can move an estate quickly, which is exactly why funding, stock cover and service capacity are modelled together.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="dns-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="dns-closing">National promotions and instalments sit inside wider paid planning on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -877,8 +879,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-camera" center>Creative</Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in technical comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Content for components, appliances and gaming</h2>
+            <p className="lead">Boards, cases, appliances and gaming gear shown with ports, clearances, compatibility and what service looks like.</p>
           </div>
           <div className="dns-tiles-grid">
             {creativeTiles.map((t) => (
@@ -895,7 +897,7 @@ export default function DnsShopSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="dns-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="dns-closing">Clearances, dimensions and build content standards are on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -904,8 +906,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">Conversion</Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on DNS Shop, specification completeness, compatibility, price and availability do much of the selling.</p>
+            <h2>Conversion with a shop down the road</h2>
+            <p className="lead">Collection today in a local shop is DNS's conversion weapon. Availability truth is therefore marketing. A customer who can collect today and return to a person tomorrow judges availability and warranty as part of the product, not as after-sales detail.</p>
           </div>
           <div className="dns-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -929,7 +931,7 @@ export default function DnsShopSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dns-closing dns-closing-navy">A brand that only trades on sale events quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="dns-closing dns-closing-navy">Being dearer than DEXP without evidence is not a position. Reliability, warranty and performance have to be shown, line by line.</p>
         </div>
       </section>
 
@@ -938,8 +940,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-shield-halved" center>Health</Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and warranty outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Service centres, warranty and range health</h2>
+            <p className="lead">Warranty claims, service-centre feedback, marking and ratings watched as a range buyer will watch them.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -950,8 +952,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-compass" center>Campaigns</Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Russian retail calendar concentrates around New Year, back-to-school, gaming launches and seasonal sale events. Planning range and stock around them decides a large share of the year.</p>
+            <h2>Seasons in Russian electronics retail</h2>
+            <p className="lead">New Year, gifting holidays, renovation, school and gaming releases move different DNS categories at different times. Regional demand differs with income, climate, housing and distance from alternatives, so a national plan still needs city-level stock decisions.</p>
           </div>
           <div className="dns-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -971,7 +973,7 @@ export default function DnsShopSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dns-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating New Year as a normal week is the common mistake.</p>
+          <p className="dns-closing">School, gaming and New Year peaks need regional stock, not a national headline and empty shops.</p>
         </div>
       </section>
 
@@ -980,8 +982,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-diagram-project" center>How It Works</Pill>
-            <h2>Our DNS Shop growth process</h2>
-            <p className="lead">Six steps. Legality, acceptance, compliance and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>Working with us, compliance first</h2>
+            <p className="lead">Legality, compliance, range gap, then trading. No step skipped because a season is near. Qualified legal advice comes before our commercial work where controls are in question, and we will not proceed on an optimistic interpretation.</p>
           </div>
           <div className="dns-steps-grid">
             {steps.map((st) => (
@@ -992,7 +994,7 @@ export default function DnsShopSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="dns-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="dns-closing">Promotion behind incomplete configurator data reaches buyers who still cannot choose you. Data first.</p>
         </div>
       </section>
 
@@ -1001,8 +1003,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-map-location-dot" center>Fit</Pill>
-            <h2>DNS Shop services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>DNS help by category and goal</h2>
+            <p className="lead">Components, finished PCs, appliances, gadgets and accessories face different own-brand pressure. Start with yours.</p>
           </div>
           <div className="dns-compare-head">
             <h4>Business goal</h4>
@@ -1022,8 +1024,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-award" center>Why Us</Pill>
-            <h2>Why choose us for DNS Shop</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why lawful local brands use us for DNS</h2>
+            <p className="lead">Store-network thinking, Russian specifications and bluntness about sanctions. That is the service.</p>
           </div>
           <div className="dns-why-grid">
             {whyUs.map((w) => (
@@ -1041,8 +1043,8 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-chart-line" center>Proof</Pill>
-            <h2>DNS Shop results &amp; case studies</h2>
-            <p className="lead">Three electronics brands with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>DNS scenarios, illustrative only</h2>
+            <p className="lead">Illustrative scenarios for lawful local suppliers, labelled as such and free of invented volumes.</p>
           </div>
           <div className="dns-case-grid">
             {cases.map((c) => (
@@ -1092,7 +1094,7 @@ export default function DnsShopSellerManagementPage() {
         <div className="container">
           <div className="dns-head">
             <Pill icon="fa-solid fa-circle-question" center>FAQs</Pill>
-            <h2>DNS Shop FAQs</h2>
+            <h2>Supplying DNS Shop: questions</h2>
             <p className="lead">Eight questions that come up in most DNS Shop conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -1102,8 +1104,8 @@ export default function DnsShopSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section dns-page final-cta-blue dns-cta">
         <div className="container">
-          <h2>Find out what your brand could do on DNS Shop</h2>
-          <p className="lead">Book a DNS Shop audit. We will review onboarding readiness, range fit, catalogue quality, pricing, EAC compliance, fulfilment and returns — and whether the route is lawful and practical for your business — and tell you which two things to fix first, whether or not you hire us.</p>
+          <h2>Request a DNS readiness review</h2>
+          <p className="lead">Start with your entity, categories and supply route. If trade is lawful, we will assess the DEXP gap, compliance, content and estate economics and name the first two fixes. Bring failure rates and service arrangements with the range. Against DEXP, reliability evidence is often the most persuasive page in the deck.</p>
           <div className="btn-row dns-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a DNS Shop audit

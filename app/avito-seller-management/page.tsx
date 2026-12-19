@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Avito Seller Management Agency | Classifieds & Marketplace Growth in Russia",
   description: "Avito seller management for businesses in Russia: Russian-language listings, category and city targeting, Avito Delivery readiness, promotion economics, ratings and safe-deal conversion.",
   alternates: { canonical: "https://dazzlecommerce.com/avito-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/avito-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ounass Seller Management Agency | Gulf Luxury E-Commerce Growth",
   description: "Ounass seller management for luxury and premium brands in the Gulf: curated onboarding readiness, English and Arabic product content, presentation, service and seasonal campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/ounass-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ounass-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Xiaohongshu Seller Management Agency | China Social Commerce & RED Growth",
   description: "Xiaohongshu (RED) seller management for brands in China: content seeding, KOL and KOC collaboration, store operations, search visibility and social commerce conversion.",
   alternates: { canonical: "https://dazzlecommerce.com/xiaohongshu-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/xiaohongshu-seller-management/",

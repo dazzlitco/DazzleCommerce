@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Facebook Marketplace Seller Management | Local & Shipped Listings",
   description: "Facebook Marketplace seller management for local pickup and shipped Commerce listings: listing quality, Messenger response, pricing, safety checks and a clear line from Facebook Shops.",
   alternates: { canonical: "https://dazzlecommerce.com/facebook-marketplace-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/facebook-marketplace-seller-management/",

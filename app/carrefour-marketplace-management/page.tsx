@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Carrefour Marketplace Management Agency | Europe & Gulf Seller Growth",
   description: "Carrefour Marketplace management for brands selling in France, Europe and the Gulf: onboarding readiness, localised catalogue content, search visibility, promotions and fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/carrefour-marketplace-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/carrefour-marketplace-management/",

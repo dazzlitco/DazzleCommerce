@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Satu.kz Seller Management Agency | Kazakhstan Marketplace Growth",
   description: "Satu.kz seller management for brands in Kazakhstan: Kazakh and Russian listings, B2B and B2C catalogue, local entity and tax readiness, logistics across a vast country, and a clear-eyed view of Kaspi competition.",
   alternates: { canonical: "https://dazzlecommerce.com/satu-kz-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/satu-kz-seller-management/",
