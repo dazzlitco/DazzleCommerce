@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wish Seller Management Agency | Invite-Only Marketplace Growth",
   description: "Wish seller management with eyes open: invite-only onboarding, feed-led discovery, low-price catalogue economics, shipping performance, and plain guidance on Qoo10 ownership and payout risk.",
   alternates: { canonical: "https://dazzlecommerce.com/wish-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/wish-seller-management/",

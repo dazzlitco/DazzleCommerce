@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Qoo10 Japan Seller Management Agency | K-Beauty, Fashion & Cross-Border Growth",
   description: "Qoo10 Japan seller management: Japanese listings, Mega Wari campaigns, coupons, K-beauty and fashion merchandising, cross-border shipping, compliance and honest payout-entity checks.",
   alternates: { canonical: "https://dazzlecommerce.com/qoo10-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/qoo10-seller-management/",

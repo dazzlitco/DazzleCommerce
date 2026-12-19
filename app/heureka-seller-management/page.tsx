@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Heureka Seller Management Agency | Czech & Slovak Marketplace Growth",
   description: "Heureka seller management for Czechia, Slovakia and CEE: XML feed quality, price-comparison and marketplace trading, Verified by Customers ratings, local language, VAT, delivery and CPC economics.",
   alternates: { canonical: "https://dazzlecommerce.com/heureka-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/heureka-seller-management/",

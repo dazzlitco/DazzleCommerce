@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Douglas Marketplace Seller Management Agency | EU Beauty Growth",
   description: "Douglas marketplace seller management for beauty brands: curated partner application, premium catalogue content, EU cosmetics compliance, VAT, EPR, promotions and gifting peaks.",
   alternates: { canonical: "https://dazzlecommerce.com/douglas-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/douglas-seller-management/",

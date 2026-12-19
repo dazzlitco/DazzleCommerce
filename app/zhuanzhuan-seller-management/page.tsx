@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Zhuanzhuan Seller Management Agency | 转转 Secondhand Marketplace China",
   description: "Zhuanzhuan (转转) seller management in China: local-entity readiness, Chinese listings, inspection and grading discipline, pricing, courier operations and compliance for secondhand sellers.",
   alternates: { canonical: "https://dazzlecommerce.com/zhuanzhuan-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/zhuanzhuan-seller-management/",

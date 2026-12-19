@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "JioMart Seller Management Agency | India Grocery & General Retail",
   description: "JioMart seller management in India: Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered sellers.",
   alternates: { canonical: "https://dazzlecommerce.com/jiomart-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/jiomart-seller-management/", siteName: "Dazzle Commerce",
     title: "JioMart Seller Management Agency | India Grocery & General Retail", description: "JioMart seller management in India: Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered sellers.",
   },

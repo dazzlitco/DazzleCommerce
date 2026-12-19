@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Michaels Marketplace and MakerPlace Seller Management | Crafts Growth",
   description: "Michaels Marketplace and MakerPlace seller management for craft and maker brands: application support, project-led catalog content, seasonal crafting peaks, US fulfilment, promotions and compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/michaels-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/michaels-seller-management/",

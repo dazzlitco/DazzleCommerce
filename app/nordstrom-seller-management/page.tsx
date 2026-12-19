@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Nordstrom Marketplace Seller Management Agency | Curated US Fashion Growth",
   description: "Nordstrom Marketplace seller management for fashion, shoe and beauty brands: curated application support, catalog and fit content, Nordy Club audience trading, US fulfilment, promotions and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/nordstrom-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/nordstrom-seller-management/",

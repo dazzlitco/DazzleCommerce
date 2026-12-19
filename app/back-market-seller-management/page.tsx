@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Back Market Seller Management Agency | Refurbished Tech Growth",
   description: "Back Market seller management for professional refurbishers: quality grading, battery and cosmetic standards, catalogue accuracy, returns and warranty operations, pricing and multi-country growth.",
   alternates: { canonical: "https://dazzlecommerce.com/back-market-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/back-market-seller-management/",

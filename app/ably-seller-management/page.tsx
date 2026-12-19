@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ably Seller Management Agency | Korean Women's Fashion App Growth",
   description: "Ably seller management for Korean fashion: AI-recommendation discovery, Korean styling content, free-shipping economics, sizing and returns, local registration and seasonal drops.",
   alternates: { canonical: "https://dazzlecommerce.com/ably-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ably-seller-management/",

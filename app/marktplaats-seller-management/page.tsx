@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Marktplaats Seller Management Agency | Dutch Classifieds Growth",
   description: "Marktplaats seller management in the Netherlands: Dutch-language classified ads, business seller setup, local search, Gelijk Oversteken safe payment, messaging and pickup operations.",
   alternates: { canonical: "https://dazzlecommerce.com/marktplaats-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/marktplaats-seller-management/",

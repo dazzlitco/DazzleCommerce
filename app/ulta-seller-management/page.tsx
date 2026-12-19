@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ulta UB Marketplace Seller Management Agency | US Beauty Brand Growth",
   description: "Ulta UB Marketplace seller management for beauty brands: curated application support, shade and ingredient catalog content, Ultamate Rewards audience, US fulfilment, promotions and compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/ulta-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ulta-seller-management/",

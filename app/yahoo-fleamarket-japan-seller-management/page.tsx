@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Yahoo! Fleamarket Japan Seller Management | Yahoo!フリマ Resale Agency",
   description: "Yahoo! Fleamarket Japan (Yahoo!フリマ, formerly PayPay Fleamarket) seller management: local readiness, Japanese listings, PayPay shoppers, coupons, anonymous delivery and C2C limits.",
   alternates: { canonical: "https://dazzlecommerce.com/yahoo-fleamarket-japan-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/yahoo-fleamarket-japan-seller-management/",
