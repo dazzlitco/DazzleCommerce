@@ -1,0 +1,161 @@
+/* Page-specific CSS for /faire-wholesale-management/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+/* Phase 5 platform page: fai- (Faire wholesale, mercado-libre template) */
+.fai-page.section { padding: 100px 0; }
+.fai-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.fai-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.fai-page.section-soft { background: #F7F9FC; }
+.fai-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.fai-head .eyebrow { margin-bottom: 0; }
+.fai-head h2 { margin-bottom: 0; }
+.fai-head .lead { margin-bottom: 0; }
+.fai-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.fai-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.fai-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.fai-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.fai-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.fai-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fai-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.fai-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.fai-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.fai-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.fai-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.fai-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.fai-hero-btns { gap: 14px; margin-top: 8px; }
+.fai-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.fai-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.fai-tile-orange { background: #F97316; color: #FFF1E7; }
+.fai-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.fai-card-head { display: flex; align-items: center; gap: 13px; }
+.fai-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.fai-card-head h3 a { color: #091325; }
+.fai-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.fai-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.fai-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.fai-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.fai-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.fai-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.fai-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.fai-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.fai-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fai-list-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; }
+.fai-list-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fai-list-grid .check-list { margin: 0; }
+.fai-list-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fai-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.fai-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.fai-ops-card .fai-card-head h3 { font-size: 19px; }
+.fai-ops-card .check-list { margin: 0; }
+.fai-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fai-tiles-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.fai-tile-card { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.fai-tile-card img { width: 100%; height: auto; border-radius: 12px; }
+.fai-tile-card h4 { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.fai-bullets-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; margin-top: 26px; }
+.fai-bullets-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.fai-bullets-grid .check-list { margin: 0; }
+.fai-bullets-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fai-page.section.fai-navy { background: #091325; padding: 84px 0 88px; }
+.fai-page.section.fai-navy h2 { color: #fff; }
+.fai-page.section.fai-navy .lead { color: #A9B5C8; }
+.fai-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.fai-journey-item { display: flex; align-items: center; gap: 12px; }
+.fai-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.fai-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.fai-timeline { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.fai-timeline-item { display: flex; align-items: center; gap: 12px; }
+.fai-timeline-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.fai-timeline-arrow { font-size: 15px; color: #0B5BF4; }
+.fai-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.fai-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.fai-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.fai-conv-card .check-list { margin: 0; }
+.fai-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.fai-check-navy li::before { background: #5D9BFF; }
+.fai-closing-navy { color: #A9B5C8; }
+.fai-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fai-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.fai-step-card .fai-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.fai-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.fai-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.fai-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.fai-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.fai-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.fai-compare-row-alt { background: #F7F9FC; }
+.fai-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.fai-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.fai-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.fai-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.fai-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.fai-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fai-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fai-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.fai-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.fai-case-card h3 a { color: #091325; }
+.fai-case-card .fai-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.fai-case-img { width: 100%; height: auto; border-radius: 12px; }
+.fai-case-gallery { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; text-align: center; margin: 0; }
+.fai-case-card .fai-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.fai-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fai-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.fai-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.fai-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.fai-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.fai-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.fai-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.fai-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.fai-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.fai-page .faq-q:hover { color: var(--blue); }
+.fai-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.fai-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.fai-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.fai-page .faq-a p { max-width: 70ch; }
+.fai-page.section.fai-cta { padding-top: 90px; }
+.fai-page.final-cta-blue h2 { color: #fff; }
+.fai-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.fai-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .fai-page.section { padding: 72px 0; }
+  .fai-page.hero { padding: 72px 0; }
+  .fai-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .fai-page.hero h1 { font-size: 40px; }
+  .fai-hero-stat strong { font-size: 21px; }
+  .fai-page.section h2 { font-size: 36px; }
+  .fai-prob-grid, .fai-services-grid, .fai-ops-grid, .fai-conv-grid, .fai-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .fai-steps-grid, .fai-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .fai-tiles-grid { grid-template-columns: repeat(2, 1fr); }
+  .fai-compare-head, .fai-compare-row { grid-template-columns: 1fr; }
+  .fai-page .faq-list { width: 88%; }
+  .fai-page.section.fai-navy { padding: 72px 0; }
+  .fai-page.section.fai-cta { padding: 72px 0; }
+  .fai-page.final-cta-blue .container { padding: 44px 24px; }
+  .fai-prob-card, .fai-service-card, .fai-list-card, .fai-ops-card, .fai-bullets-card, .fai-conv-card, .fai-step-card, .fai-why-card, .fai-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .fai-page.section { padding: 56px 0; }
+  .fai-page.hero { padding: 56px 0; }
+  .fai-page.hero h1 { font-size: 32px; }
+  .fai-page.hero .lead { font-size: 18px; }
+  .fai-hero-stats { margin-top: -30px; }
+  .fai-hero-stat strong { font-size: 20px; }
+  .fai-hero-stat strong + span { font-size: 15px; }
+  .fai-page.section h2 { font-size: 30px; }
+  .fai-page.section .lead { font-size: 16px; }
+  .fai-prob-grid, .fai-services-grid, .fai-ops-grid, .fai-tiles-grid, .fai-steps-grid, .fai-case-grid, .fai-why-grid { grid-template-columns: 1fr; }
+  .fai-conv-grid { grid-template-columns: 1fr; }
+  .fai-list-grid { grid-template-columns: 1fr; }
+  .fai-bullets-grid { grid-template-columns: 1fr; }
+  .fai-compare-head h4 { font-size: 13px; }
+  .fai-compare-row h4 { font-size: 15px; }
+  .fai-compare-row p { font-size: 15px; }
+  .fai-closing { font-size: 15px; }
+  .fai-journey { flex-direction: column; }
+  .fai-journey-item { flex-direction: column; gap: 12px; }
+  .fai-journey-arrow { transform: rotate(90deg); }
+  .fai-timeline { flex-direction: column; }
+  .fai-timeline-item { flex-direction: column; gap: 12px; }
+  .fai-timeline-arrow { transform: rotate(90deg); }
+  .fai-page .faq-list { width: 100%; }
+  .fai-page.section.fai-navy { padding: 56px 0; }
+  .fai-page.section.fai-cta { padding: 56px 0; }
+}
