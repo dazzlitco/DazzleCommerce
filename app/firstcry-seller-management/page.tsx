@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "FirstCry Seller Management Agency | Baby, Kids & Maternity India",
-  description: "FirstCry seller management for baby, kids and maternity brands in India: curated onboarding readiness, age-stage catalogues, safety compliance, search, promotions and repeat-purchase growth.",
+  description: "FirstCry seller management for baby, kids and maternity brands in India: curated onboarding readiness, age-stage catalogues, safety compliance, search.",
   alternates: { canonical: "https://dazzlecommerce.com/firstcry-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/firstcry-seller-management/",
     siteName: "Dazzle Commerce",
     title: "FirstCry Seller Management Agency | Baby, Kids & Maternity India",
-    description: "FirstCry seller management for baby, kids and maternity brands in India: curated onboarding readiness, age-stage catalogues, safety compliance, search, promotions and repeat-purchase growth.",
+    description: "FirstCry seller management for baby, kids and maternity brands in India: curated onboarding readiness, age-stage catalogues, safety compliance, search.",
   },
   twitter: {
     card: "summary_large_image",
     title: "FirstCry Seller Management Agency | Baby, Kids & Maternity India",
-    description: "FirstCry seller management for baby, kids and maternity brands in India: curated onboarding readiness, age-stage catalogues, safety compliance, search, promotions and repeat-purchase growth.",
+    description: "FirstCry seller management for baby, kids and maternity brands in India: curated onboarding readiness, age-stage catalogues, safety compliance, search.",
   },
   other: {
     "twitter:label1": "Time to read",

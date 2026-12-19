@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fanatics Live Seller Management | Live Collectibles & Cards",
-  description: "Fanatics Live seller management for live collectibles and cards: approved sellers and breakers, live show operations, breaks and auctions, fulfilment and trust. Approval never promised.",
+  description: "Fanatics Live seller management for live collectibles and cards: approved sellers and breakers, live show operations, breaks and auctions, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/fanatics-live-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/fanatics-live-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Fanatics Live Seller Management | Live Collectibles & Cards",
-    description: "Fanatics Live seller management for live collectibles and cards: approved sellers and breakers, live show operations, breaks and auctions, fulfilment and trust. Approval never promised.",
+    description: "Fanatics Live seller management for live collectibles and cards: approved sellers and breakers, live show operations, breaks and auctions, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Fanatics Live Seller Management | Live Collectibles & Cards",
-    description: "Fanatics Live seller management for live collectibles and cards: approved sellers and breakers, live show operations, breaks and auctions, fulfilment and trust. Approval never promised.",
+    description: "Fanatics Live seller management for live collectibles and cards: approved sellers and breakers, live show operations, breaks and auctions, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

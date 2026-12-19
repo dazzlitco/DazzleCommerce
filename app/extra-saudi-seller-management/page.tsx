@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eXtra Seller Management | Saudi Electronics Retail",
-  description: "eXtra seller and supplier management in Saudi Arabia: retailer-first curated route verified per category, Arabic listings, SAR pricing, VAT, SASO and SABER compliance, warranty and installation.",
+  description: "eXtra seller and supplier management in Saudi Arabia: retailer-first curated route verified per category, Arabic listings, SAR pricing, VAT, SASO and SABER.",
   alternates: { canonical: "https://dazzlecommerce.com/extra-saudi-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/extra-saudi-seller-management/",
     siteName: "Dazzle Commerce",
     title: "eXtra Seller Management | Saudi Electronics Retail",
-    description: "eXtra seller and supplier management in Saudi Arabia: retailer-first curated route verified per category, Arabic listings, SAR pricing, VAT, SASO and SABER compliance, warranty and installation.",
+    description: "eXtra seller and supplier management in Saudi Arabia: retailer-first curated route verified per category, Arabic listings, SAR pricing, VAT, SASO and SABER.",
   },
   twitter: {
     card: "summary_large_image",
     title: "eXtra Seller Management | Saudi Electronics Retail",
-    description: "eXtra seller and supplier management in Saudi Arabia: retailer-first curated route verified per category, Arabic listings, SAR pricing, VAT, SASO and SABER compliance, warranty and installation.",
+    description: "eXtra seller and supplier management in Saudi Arabia: retailer-first curated route verified per category, Arabic listings, SAR pricing, VAT, SASO and SABER.",
   },
   other: {
     "twitter:label1": "Time to read",

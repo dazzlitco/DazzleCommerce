@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Epicentr Seller Management | Ukraine DIY & Home",
-  description: "Epicentr seller management for Ukraine's DIY and home marketplace: Ukrainian listings in hryvnia, bulky-goods logistics and honest wartime safety, power and delivery limits.",
+  description: "Epicentr seller management for Ukraine's DIY and home marketplace: Ukrainian listings in hryvnia, bulky-goods logistics and honest wartime safety, power.",
   alternates: { canonical: "https://dazzlecommerce.com/epicentr-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/epicentr-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Epicentr Seller Management | Ukraine DIY & Home",
-    description: "Epicentr seller management for Ukraine's DIY and home marketplace: Ukrainian listings in hryvnia, bulky-goods logistics and honest wartime safety, power and delivery limits.",
+    description: "Epicentr seller management for Ukraine's DIY and home marketplace: Ukrainian listings in hryvnia, bulky-goods logistics and honest wartime safety, power.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Epicentr Seller Management | Ukraine DIY & Home",
-    description: "Epicentr seller management for Ukraine's DIY and home marketplace: Ukrainian listings in hryvnia, bulky-goods logistics and honest wartime safety, power and delivery limits.",
+    description: "Epicentr seller management for Ukraine's DIY and home marketplace: Ukrainian listings in hryvnia, bulky-goods logistics and honest wartime safety, power.",
   },
   other: {
     "twitter:label1": "Time to read",

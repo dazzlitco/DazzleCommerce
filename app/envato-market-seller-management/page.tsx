@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Envato Market Seller Management Agency | ThemeForest & CodeCanyon Authors",
-  description: "Envato Market author management for ThemeForest, CodeCanyon and more: item approval readiness, exclusivity and author-tier economics, presentation, support and updates.",
+  title: "Envato Market Seller Management Agency | ThemeForest & CodeCanyon",
+  description: "Envato Market author management for ThemeForest, CodeCanyon and more: item approval readiness, exclusivity and author-tier economics, presentation, support.",
   alternates: { canonical: "https://dazzlecommerce.com/envato-market-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/envato-market-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Envato Market Seller Management Agency | ThemeForest & CodeCanyon Authors",
-    description: "Envato Market author management for ThemeForest, CodeCanyon and more: item approval readiness, exclusivity and author-tier economics, presentation, support and updates.",
+    title: "Envato Market Seller Management Agency | ThemeForest & CodeCanyon",
+    description: "Envato Market author management for ThemeForest, CodeCanyon and more: item approval readiness, exclusivity and author-tier economics, presentation, support.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Envato Market Seller Management Agency | ThemeForest & CodeCanyon Authors",
-    description: "Envato Market author management for ThemeForest, CodeCanyon and more: item approval readiness, exclusivity and author-tier economics, presentation, support and updates.",
+    title: "Envato Market Seller Management Agency | ThemeForest & CodeCanyon",
+    description: "Envato Market author management for ThemeForest, CodeCanyon and more: item approval readiness, exclusivity and author-tier economics, presentation, support.",
   },
   other: {
     "twitter:label1": "Time to read",

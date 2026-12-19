@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Facebook Shops Management Agency | Meta Commerce",
   description:
-    "Facebook Shops management: Commerce Manager catalogs, shop collections, checkout route planning, Messenger selling, Marketplace eligibility and Advantage+ catalog ads across Meta.",
+    "Facebook Shops management: Commerce Manager catalogs, shop collections, checkout route planning, Messenger selling, Marketplace eligibility and Advantage+.",
   alternates: { canonical: "https://dazzlecommerce.com/facebook-shops-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Facebook Shops Management Agency | Meta Commerce",
     description:
-      "Facebook Shops management: Commerce Manager catalogs, shop collections, checkout route planning, Messenger selling, Marketplace eligibility and Advantage+ catalog ads across Meta.",
+      "Facebook Shops management: Commerce Manager catalogs, shop collections, checkout route planning, Messenger selling, Marketplace eligibility and Advantage+.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Facebook Shops Management Agency | Meta Commerce",
     description:
-      "Facebook Shops management: Commerce Manager catalogs, shop collections, checkout route planning, Messenger selling, Marketplace eligibility and Advantage+ catalog ads across Meta.",
+      "Facebook Shops management: Commerce Manager catalogs, shop collections, checkout route planning, Messenger selling, Marketplace eligibility and Advantage+.",
   },
   other: {
     "twitter:label1": "Time to read",

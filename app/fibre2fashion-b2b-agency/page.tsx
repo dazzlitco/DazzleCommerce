@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fibre2Fashion Agency | Textile & Apparel B2B Listings and Leads",
-  description: "Fibre2Fashion agency services: textile and apparel supplier profiles, fabric and garment listings, sampling and trade-lead management — a B2B portal, not guaranteed orders.",
+  description: "Fibre2Fashion agency services: textile and apparel supplier profiles, fabric and garment listings, sampling and trade-lead management — a B2B portal, not.",
   alternates: { canonical: "https://dazzlecommerce.com/fibre2fashion-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/fibre2fashion-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "Fibre2Fashion Agency | Textile & Apparel B2B Listings and Leads", description: "Fibre2Fashion agency services: textile and apparel supplier profiles, fabric and garment listings, sampling and trade-lead management — a B2B portal, not guaranteed orders.",
+    title: "Fibre2Fashion Agency | Textile & Apparel B2B Listings and Leads", description: "Fibre2Fashion agency services: textile and apparel supplier profiles, fabric and garment listings, sampling and trade-lead management — a B2B portal, not.",
   },
   twitter: {
-    card: "summary_large_image", title: "Fibre2Fashion Agency | Textile & Apparel B2B Listings and Leads", description: "Fibre2Fashion agency services: textile and apparel supplier profiles, fabric and garment listings, sampling and trade-lead management — a B2B portal, not guaranteed orders.",
+    card: "summary_large_image", title: "Fibre2Fashion Agency | Textile & Apparel B2B Listings and Leads", description: "Fibre2Fashion agency services: textile and apparel supplier profiles, fabric and garment listings, sampling and trade-lead management — a B2B portal, not.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

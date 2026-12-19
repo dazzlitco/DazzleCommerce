@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Extra.ge Seller Management | Georgia Marketplace",
-  description: "Extra.ge seller management for Georgia: Georgian listings, curated seller onboarding to verify, lari pricing and tax, Tbilisi delivery, returns, and small-market marketplace economics.",
+  description: "Extra.ge seller management for Georgia: Georgian listings, curated seller onboarding to verify, lari pricing and tax, Tbilisi delivery, returns.",
   alternates: { canonical: "https://dazzlecommerce.com/extra-ge-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/extra-ge-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Extra.ge Seller Management | Georgia Marketplace",
-    description: "Extra.ge seller management for Georgia: Georgian listings, curated seller onboarding to verify, lari pricing and tax, Tbilisi delivery, returns, and small-market marketplace economics.",
+    description: "Extra.ge seller management for Georgia: Georgian listings, curated seller onboarding to verify, lari pricing and tax, Tbilisi delivery, returns.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Extra.ge Seller Management | Georgia Marketplace",
-    description: "Extra.ge seller management for Georgia: Georgian listings, curated seller onboarding to verify, lari pricing and tax, Tbilisi delivery, returns, and small-market marketplace economics.",
+    description: "Extra.ge seller management for Georgia: Georgian listings, curated seller onboarding to verify, lari pricing and tax, Tbilisi delivery, returns.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Éxito Seller Management | Colombia Marketplace Agency",
-  description: "Éxito seller management in Colombia: curated retail marketplace across grocery and general merchandise, Spanish listings, NIT and local entity checks, COP pricing and Colombian logistics.",
+  description: "Éxito seller management in Colombia: curated retail marketplace across grocery and general merchandise, Spanish listings, NIT and local entity checks, COP.",
   alternates: { canonical: "https://dazzlecommerce.com/exito-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/exito-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Éxito Seller Management | Colombia Marketplace Agency",
-    description: "Éxito seller management in Colombia: curated retail marketplace across grocery and general merchandise, Spanish listings, NIT and local entity checks, COP pricing and Colombian logistics.",
+    description: "Éxito seller management in Colombia: curated retail marketplace across grocery and general merchandise, Spanish listings, NIT and local entity checks, COP.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Éxito Seller Management | Colombia Marketplace Agency",
-    description: "Éxito seller management in Colombia: curated retail marketplace across grocery and general merchandise, Spanish listings, NIT and local entity checks, COP pricing and Colombian logistics.",
+    description: "Éxito seller management in Colombia: curated retail marketplace across grocery and general merchandise, Spanish listings, NIT and local entity checks, COP.",
   },
   other: {
     "twitter:label1": "Time to read",

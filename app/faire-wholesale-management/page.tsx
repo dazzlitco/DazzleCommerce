@@ -8,7 +8,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Faire Wholesale Management Agency | Brand Growth",
   description:
-    "Faire wholesale management for brands: brand application and storefront, wholesale catalog and pricing, retailer outreach, net terms and commission modelling, orders, fulfilment and reorders.",
+    "Faire wholesale management for brands: brand application and storefront, wholesale catalog and pricing, retailer outreach, net terms and commission modelling.",
   alternates: { canonical: "https://dazzlecommerce.com/faire-wholesale-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Faire Wholesale Management Agency | Brand Growth",
     description:
-      "Faire wholesale management for brands: brand application and storefront, wholesale catalog and pricing, retailer outreach, net terms and commission modelling, orders, fulfilment and reorders.",
+      "Faire wholesale management for brands: brand application and storefront, wholesale catalog and pricing, retailer outreach, net terms and commission modelling.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Faire Wholesale Management Agency | Brand Growth",
     description:
-      "Faire wholesale management for brands: brand application and storefront, wholesale catalog and pricing, retailer outreach, net terms and commission modelling, orders, fulfilment and reorders.",
+      "Faire wholesale management for brands: brand application and storefront, wholesale catalog and pricing, retailer outreach, net terms and commission modelling.",
   },
   other: {
     "twitter:label1": "Time to read",

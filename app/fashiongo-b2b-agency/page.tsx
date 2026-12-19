@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "FashionGo Agency | US Wholesale Fashion Marketplace Services",
-  description: "FashionGo agency services: wholesale fashion catalog, pack and MOQ strategy, imagery, buyer outreach and order operations for verified US retailers — no guaranteed orders.",
+  description: "FashionGo agency services: wholesale fashion catalog, pack and MOQ strategy, imagery, buyer outreach and order operations for verified US retailers — no.",
   alternates: { canonical: "https://dazzlecommerce.com/fashiongo-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/fashiongo-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "FashionGo Agency | US Wholesale Fashion Marketplace Services", description: "FashionGo agency services: wholesale fashion catalog, pack and MOQ strategy, imagery, buyer outreach and order operations for verified US retailers — no guaranteed orders.",
+    title: "FashionGo Agency | US Wholesale Fashion Marketplace Services", description: "FashionGo agency services: wholesale fashion catalog, pack and MOQ strategy, imagery, buyer outreach and order operations for verified US retailers — no.",
   },
   twitter: {
-    card: "summary_large_image", title: "FashionGo Agency | US Wholesale Fashion Marketplace Services", description: "FashionGo agency services: wholesale fashion catalog, pack and MOQ strategy, imagery, buyer outreach and order operations for verified US retailers — no guaranteed orders.",
+    card: "summary_large_image", title: "FashionGo Agency | US Wholesale Fashion Marketplace Services", description: "FashionGo agency services: wholesale fashion catalog, pack and MOQ strategy, imagery, buyer outreach and order operations for verified US retailers — no.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

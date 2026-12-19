@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Europages B2B Agency | European Lead Generation",
-  description: "Europages B2B agency for manufacturers, wholesalers and industrial suppliers: multilingual company profile and product catalog, RFQ and enquiry strategy, subscription visibility planning and lead-quality reporting.",
+  description: "Europages B2B agency for manufacturers, wholesalers and industrial suppliers: multilingual company profile and product catalog, RFQ and enquiry strategy.",
   alternates: { canonical: "https://dazzlecommerce.com/europages-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/europages-b2b-agency/",
     siteName: "Dazzle Commerce",
     title: "Europages B2B Agency | European Lead Generation",
-    description: "Europages B2B agency for manufacturers, wholesalers and industrial suppliers: multilingual company profile and product catalog, RFQ and enquiry strategy, subscription visibility planning and lead-quality reporting.",
+    description: "Europages B2B agency for manufacturers, wholesalers and industrial suppliers: multilingual company profile and product catalog, RFQ and enquiry strategy.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Europages B2B Agency | European Lead Generation",
-    description: "Europages B2B agency for manufacturers, wholesalers and industrial suppliers: multilingual company profile and product catalog, RFQ and enquiry strategy, subscription visibility planning and lead-quality reporting.",
+    description: "Europages B2B agency for manufacturers, wholesalers and industrial suppliers: multilingual company profile and product catalog, RFQ and enquiry strategy.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Flowwow Seller Management | Flowers & Gifts Marketplace",
-  description: "Flowwow seller management for florists and gift shops: local same-day delivery radius, freshness, perishable stock, peak dates, country and payment eligibility, and honest shop economics.",
+  description: "Flowwow seller management for florists and gift shops: local same-day delivery radius, freshness, perishable stock, peak dates, country and payment.",
   alternates: { canonical: "https://dazzlecommerce.com/flowwow-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/flowwow-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Flowwow Seller Management | Flowers & Gifts Marketplace",
-    description: "Flowwow seller management for florists and gift shops: local same-day delivery radius, freshness, perishable stock, peak dates, country and payment eligibility, and honest shop economics.",
+    description: "Flowwow seller management for florists and gift shops: local same-day delivery radius, freshness, perishable stock, peak dates, country and payment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Flowwow Seller Management | Flowers & Gifts Marketplace",
-    description: "Flowwow seller management for florists and gift shops: local same-day delivery radius, freshness, perishable stock, peak dates, country and payment eligibility, and honest shop economics.",
+    description: "Flowwow seller management for florists and gift shops: local same-day delivery radius, freshness, perishable stock, peak dates, country and payment.",
   },
   other: {
     "twitter:label1": "Time to read",

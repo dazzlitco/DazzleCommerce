@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Flipkart Seller Management Agency | India",
-  description: "Flipkart seller management for India: Seller Hub operations, Flipkart Assured fulfilment, listings and content, Flipkart advertising, festive sale events and value-category growth.",
+  description: "Flipkart seller management for India: Seller Hub operations, Flipkart Assured fulfilment, listings and content, Flipkart advertising, festive sale events.",
   alternates: { canonical: "https://dazzlecommerce.com/flipkart-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/flipkart-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Flipkart Seller Management Agency | India",
-    description: "Flipkart seller management for India: Seller Hub operations, Flipkart Assured fulfilment, listings and content, Flipkart advertising, festive sale events and value-category growth.",
+    description: "Flipkart seller management for India: Seller Hub operations, Flipkart Assured fulfilment, listings and content, Flipkart advertising, festive sale events.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Flipkart Seller Management Agency | India",
-    description: "Flipkart seller management for India: Seller Hub operations, Flipkart Assured fulfilment, listings and content, Flipkart advertising, festive sale events and value-category growth.",
+    description: "Flipkart seller management for India: Seller Hub operations, Flipkart Assured fulfilment, listings and content, Flipkart advertising, festive sale events.",
   },
   other: {
     "twitter:label1": "Time to read",

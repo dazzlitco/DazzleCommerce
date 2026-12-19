@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Farfetch Seller Management Agency | Luxury Marketplace Growth",
-  description: "Farfetch seller management for luxury brands and boutiques: curated partner readiness, catalogue and imagery standards, cross-border pricing, fulfilment and seasonal trading.",
+  description: "Farfetch seller management for luxury brands and boutiques: curated partner readiness, catalogue and imagery standards, cross-border pricing, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/farfetch-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/farfetch-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Farfetch Seller Management Agency | Luxury Marketplace Growth",
-    description: "Farfetch seller management for luxury brands and boutiques: curated partner readiness, catalogue and imagery standards, cross-border pricing, fulfilment and seasonal trading.",
+    description: "Farfetch seller management for luxury brands and boutiques: curated partner readiness, catalogue and imagery standards, cross-border pricing, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Farfetch Seller Management Agency | Luxury Marketplace Growth",
-    description: "Farfetch seller management for luxury brands and boutiques: curated partner readiness, catalogue and imagery standards, cross-border pricing, fulfilment and seasonal trading.",
+    description: "Farfetch seller management for luxury brands and boutiques: curated partner readiness, catalogue and imagery standards, cross-border pricing, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

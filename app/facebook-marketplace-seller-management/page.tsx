@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Facebook Marketplace Seller Management | Local & Shipped Listings",
-  description: "Facebook Marketplace seller management for local pickup and shipped Commerce listings: listing quality, Messenger response, pricing, safety checks and a clear line from Facebook Shops.",
+  description: "Facebook Marketplace seller management for local pickup and shipped Commerce listings: listing quality, Messenger response, pricing, safety checks and a clear.",
   alternates: { canonical: "https://dazzlecommerce.com/facebook-marketplace-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/facebook-marketplace-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Facebook Marketplace Seller Management | Local & Shipped Listings",
-    description: "Facebook Marketplace seller management for local pickup and shipped Commerce listings: listing quality, Messenger response, pricing, safety checks and a clear line from Facebook Shops.",
+    description: "Facebook Marketplace seller management for local pickup and shipped Commerce listings: listing quality, Messenger response, pricing, safety checks and a clear.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Facebook Marketplace Seller Management | Local & Shipped Listings",
-    description: "Facebook Marketplace seller management for local pickup and shipped Commerce listings: listing quality, Messenger response, pricing, safety checks and a clear line from Facebook Shops.",
+    description: "Facebook Marketplace seller management for local pickup and shipped Commerce listings: listing quality, Messenger response, pricing, safety checks and a clear.",
   },
   other: {
     "twitter:label1": "Time to read",

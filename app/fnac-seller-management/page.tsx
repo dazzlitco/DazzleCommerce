@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fnac Seller Management Agency | France Marketplace Growth",
-  description: "Fnac seller management for brands selling on the Fnac marketplace in France: French-language listings, catalogue and attribute quality, price and delivery discipline, promotions where eligible, and marketplace operations.",
+  description: "Fnac seller management for brands selling on the Fnac marketplace in France: French-language listings, catalogue and attribute quality, price and delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/fnac-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/fnac-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Fnac Seller Management Agency | France Marketplace Growth",
-    description: "Fnac seller management for brands selling on the Fnac marketplace in France: French-language listings, catalogue and attribute quality, price and delivery discipline, promotions where eligible, and marketplace operations.",
+    description: "Fnac seller management for brands selling on the Fnac marketplace in France: French-language listings, catalogue and attribute quality, price and delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Fnac Seller Management Agency | France Marketplace Growth",
-    description: "Fnac seller management for brands selling on the Fnac marketplace in France: French-language listings, catalogue and attribute quality, price and delivery discipline, promotions where eligible, and marketplace operations.",
+    description: "Fnac seller management for brands selling on the Fnac marketplace in France: French-language listings, catalogue and attribute quality, price and delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

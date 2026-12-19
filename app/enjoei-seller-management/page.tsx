@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Enjoei Seller Management | Brazil Secondhand Fashion Agency",
-  description: "Enjoei seller management for Brazil: Portuguese secondhand fashion listings, CPF/CNPJ and pro-seller limits, condition grading, local logistics, returns and honest resale pricing.",
+  description: "Enjoei seller management for Brazil: Portuguese secondhand fashion listings, CPF/CNPJ and pro-seller limits, condition grading, local logistics, returns.",
   alternates: { canonical: "https://dazzlecommerce.com/enjoei-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/enjoei-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Enjoei Seller Management | Brazil Secondhand Fashion Agency",
-    description: "Enjoei seller management for Brazil: Portuguese secondhand fashion listings, CPF/CNPJ and pro-seller limits, condition grading, local logistics, returns and honest resale pricing.",
+    description: "Enjoei seller management for Brazil: Portuguese secondhand fashion listings, CPF/CNPJ and pro-seller limits, condition grading, local logistics, returns.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Enjoei Seller Management | Brazil Secondhand Fashion Agency",
-    description: "Enjoei seller management for Brazil: Portuguese secondhand fashion listings, CPF/CNPJ and pro-seller limits, condition grading, local logistics, returns and honest resale pricing.",
+    description: "Enjoei seller management for Brazil: Portuguese secondhand fashion listings, CPF/CNPJ and pro-seller limits, condition grading, local logistics, returns.",
   },
   other: {
     "twitter:label1": "Time to read",

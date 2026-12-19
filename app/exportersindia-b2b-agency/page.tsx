@@ -6,16 +6,16 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "ExportersIndia Agency | B2B Profile, Product Listings & Lead Management",
-  description: "ExportersIndia agency services: verified supplier profiles, export product listings, buy-lead triage and enquiry management for Indian manufacturers and exporters — directory leads, not guaranteed orders.",
+  title: "ExportersIndia Agency | B2B Profile & Lead Generation",
+  description: "ExportersIndia agency services: verified supplier profiles, export product listings, buy-lead triage and enquiry management for Indian manufacturers.",
   alternates: { canonical: "https://dazzlecommerce.com/exportersindia-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/exportersindia-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "ExportersIndia Agency | B2B Profile, Product Listings & Lead Management", description: "ExportersIndia agency services: verified supplier profiles, export product listings, buy-lead triage and enquiry management for Indian manufacturers and exporters — directory leads, not guaranteed orders.",
+    title: "ExportersIndia Agency | B2B Profile & Lead Generation", description: "ExportersIndia agency services: verified supplier profiles, export product listings, buy-lead triage and enquiry management for Indian manufacturers.",
   },
   twitter: {
-    card: "summary_large_image", title: "ExportersIndia Agency | B2B Profile, Product Listings & Lead Management", description: "ExportersIndia agency services: verified supplier profiles, export product listings, buy-lead triage and enquiry management for Indian manufacturers and exporters — directory leads, not guaranteed orders.",
+    card: "summary_large_image", title: "ExportersIndia Agency | B2B Profile & Lead Generation", description: "ExportersIndia agency services: verified supplier profiles, export product listings, buy-lead triage and enquiry management for Indian manufacturers.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
