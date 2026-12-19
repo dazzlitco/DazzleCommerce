@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "CDON Seller Management Agency | Nordic Marketplace Growth",
   description: "CDON seller management for brands in the Nordics: marketplace onboarding, local-language catalogue content, VAT and compliance, promotions and seasonal trading.",
   alternates: { canonical: "https://dazzlecommerce.com/cdon-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/cdon-seller-management/",

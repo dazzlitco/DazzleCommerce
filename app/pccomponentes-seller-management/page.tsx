@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "PcComponentes Seller Management Agency | Spain Tech Marketplace Growth",
   description: "PcComponentes seller management for technology brands in Spain: marketplace onboarding, Spanish catalogue content, specification-led listings, promotions, EU VAT and compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/pccomponentes-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/pccomponentes-seller-management/",

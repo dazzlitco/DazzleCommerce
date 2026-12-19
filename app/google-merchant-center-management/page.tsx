@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Google Merchant Center Management Agency | Google Shopping Growth",
   description: "Google Merchant Center management: product feed optimisation, free listings, Shopping and Performance Max ads, disapproval and suspension recovery, GTIN, shipping and tax data quality.",
   alternates: { canonical: "https://dazzlecommerce.com/google-merchant-center-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/google-merchant-center-management/",

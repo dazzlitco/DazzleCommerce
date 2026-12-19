@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "SHOPLINE Agency | Hong Kong & Southeast Asia Social Commerce",
   description: "SHOPLINE agency for Hong Kong, Taiwan and Southeast Asia: store management, social and live commerce, SEO, PPC, CRO, POS and retention, with honest plan advice.",
   alternates: { canonical: "https://dazzlecommerce.com/shopline-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/shopline-agency/", siteName: "Dazzle Commerce",
     title: "SHOPLINE Agency | Hong Kong & Southeast Asia Social Commerce", description: "SHOPLINE agency for Hong Kong, Taiwan and Southeast Asia: store management, social and live commerce, SEO, PPC, CRO, POS and retention, with honest plan advice.",
   },

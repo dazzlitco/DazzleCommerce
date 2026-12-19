@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tiendanube & Nuvemshop Agency | LatAm Store Growth",
   description: "Tiendanube and Nuvemshop agency for Latin America: store management, SEO, PPC, CRO and retention, with local payments, shipping and honest plan advice.",
   alternates: { canonical: "https://dazzlecommerce.com/tiendanube-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tiendanube-agency/",

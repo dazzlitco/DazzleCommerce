@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Mumzworld Seller Management Agency | Gulf Mother & Baby Growth",
   description: "Mumzworld seller management for mother, baby and kids brands in the Gulf: curated onboarding, Arabic and English catalogue content, local fulfilment, promotions and compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/mumzworld-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/mumzworld-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Groupon Seller Management Agency | Deals, Goods & Offer Growth",
   description: "Groupon seller management for brands and merchants: deal and Goods offer construction, honest discount economics, catalogue content, fulfilment, vouchers, returns and peak promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/groupon-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/groupon-seller-management/",

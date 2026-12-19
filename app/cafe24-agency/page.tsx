@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Cafe24 Agency | Korean D2C Store Management & Growth",
   description: "Cafe24 agency for Korean and K-brand stores: management, Naver and Google SEO, PPC, CRO, retention and integrations, with honest advice on Korea's SaaS ecosystem.",
   alternates: { canonical: "https://dazzlecommerce.com/cafe24-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/cafe24-agency/", siteName: "Dazzle Commerce",
     title: "Cafe24 Agency | Korean D2C Store Management & Growth", description: "Cafe24 agency for Korean and K-brand stores: management, Naver and Google SEO, PPC, CRO, retention and integrations, with honest advice on Korea's SaaS ecosystem.",
   },

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tradeling Seller Management Agency | Gulf B2B Wholesale Growth",
   description: "Tradeling seller management for wholesale suppliers in the Gulf: B2B marketplace onboarding, verified business buyers, bulk pricing and RFQ catalogue content, logistics and trade terms.",
   alternates: { canonical: "https://dazzlecommerce.com/tradeling-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/tradeling-seller-management/",

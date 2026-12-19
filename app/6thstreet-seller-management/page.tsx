@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "6thStreet Seller Management Agency | Gulf Fashion & Beauty Growth",
   description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns operations, promotions and compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/6thstreet-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/6thstreet-seller-management/",

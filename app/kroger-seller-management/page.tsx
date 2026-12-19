@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kroger Marketplace Seller Management Agency | US Grocery Growth",
   description: "Kroger Marketplace seller management for grocery and household brands: curated onboarding readiness, US catalogue content, pricing, fulfilment, promotions and compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/kroger-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kroger-seller-management/",

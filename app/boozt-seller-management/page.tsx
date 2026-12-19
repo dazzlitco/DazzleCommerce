@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Boozt Seller Management Agency | Nordic Fashion Department Store Growth",
   description: "Boozt seller management for fashion and lifestyle brands in the Nordics: curated department-store onboarding, size-rich catalogue content, promotions and returns control.",
   alternates: { canonical: "https://dazzlecommerce.com/boozt-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/boozt-seller-management/",

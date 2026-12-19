@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ONDC Seller Management Agency | India Open Network Commerce",
   description: "ONDC seller management in India: seller-app selection and onboarding, catalog, logistics, pricing and compliance on the open network \u2014 honestly, not a single marketplace.",
   alternates: { canonical: "https://dazzlecommerce.com/ondc-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/ondc-seller-management/", siteName: "Dazzle Commerce",
     title: "ONDC Seller Management Agency | India Open Network Commerce", description: "ONDC seller management in India: seller-app selection and onboarding, catalog, logistics, pricing and compliance on the open network \u2014 honestly, not a single marketplace.",
   },

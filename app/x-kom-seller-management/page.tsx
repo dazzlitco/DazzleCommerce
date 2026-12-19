@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "x-kom Seller Management Agency | Poland Tech Retail Growth",
   description: "x-kom seller management for technology brands in Poland: category-fit strategy, Polish specification-led catalogue content, pricing, promotions, warranty and returns operations.",
   alternates: { canonical: "https://dazzlecommerce.com/x-kom-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/x-kom-seller-management/",

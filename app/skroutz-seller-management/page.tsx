@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Skroutz Seller Management Agency | Greece Marketplace Growth",
   description: "Skroutz seller management for brands and merchants in Greece: Greek product feeds, price-comparison positioning, marketplace operations, delivery, ratings and promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/skroutz-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/skroutz-seller-management/",
