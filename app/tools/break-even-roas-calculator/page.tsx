@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Break-Even ROAS Calculator | Free, No Email",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Work out the return on ad spend you actually need to break even, after margin, delivery and returns. Free, no email, and the formula is printed on the page.",
   alternates: { canonical: "/tools/break-even-roas-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

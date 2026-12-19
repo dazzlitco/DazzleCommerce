@@ -23,9 +23,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-10-26T06:58:34-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/ecs-measure.jpg",
-        width: 1024,
-        height: 658,
+        url: "/images/ecs-measure.webp",
+        width: 1536,
+        height: 1024,
         alt: "Analytics dashboard open on a laptop showing organic landing page performance",
       },
     ],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     description:
       "Shopify, WooCommerce, BigCommerce, Adobe Commerce, Wix and headless compared on URL control, facets, speed and migration risk. Which fits your catalogue.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/ecs-measure.jpg",
+      "/images/ecs-measure.webp",
     ],
   },
   other: {

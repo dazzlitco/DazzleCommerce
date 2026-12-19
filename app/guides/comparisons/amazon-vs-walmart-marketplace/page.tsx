@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion from "@/components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Amazon vs Walmart Marketplace | Dazzle Commerce",
@@ -18,21 +19,14 @@ export const metadata: Metadata = {
     description:
       "Amazon or Walmart Marketplace? A seller-side comparison of demand, fees, listings, advertising, fulfilment and the operational load each channel adds.",
     modifiedTime: "2026-09-05T21:16:33-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/dzph-vnmbc9szse.jpg",
-        width: 1200,
-        height: 800,
-        alt: "A warehouse of boxes and pallets",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
     title: "Amazon vs Walmart Marketplace | Dazzle Commerce",
     description:
       "Amazon or Walmart Marketplace? A seller-side comparison of demand, fees, listings, advertising, fulfilment and the operational load each channel adds.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/dzph-vnmbc9szse.jpg"],
+    images: ["/images/og-default.png"],
   },
   other: {
     "twitter:label1": "Time to read",

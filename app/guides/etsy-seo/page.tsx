@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Etsy SEO: The Complete Guide for 2026",
@@ -17,21 +18,14 @@ export const metadata: Metadata = {
     description:
       "How Etsy search actually ranks listings: relevance, quality score, shipping price and service record. What you control, in the order worth doing it.",
     modifiedTime: "2026-10-08T21:41:21-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/feed-figure.jpg",
-        width: 1400,
-        height: 900,
-        alt: "Workspace with a laptop, camera and product materials used to prepare catalogue data",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
     title: "Etsy SEO: The Complete Guide for 2026",
     description:
       "How Etsy search actually ranks listings: relevance, quality score, shipping price and service record. What you control, in the order worth doing it.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/feed-figure.jpg"],
+    images: ["/images/og-default.png"],
   },
   other: {
     "twitter:label1": "Time to read",

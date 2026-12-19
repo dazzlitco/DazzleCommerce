@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-18T06:10:13-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/epp-hero.jpg",
-        width: 1600,
-        height: 901,
+        url: "/images/epp-hero.webp",
+        width: 1792,
+        height: 1008,
         alt: "Marketer reviewing an eCommerce paid advertising performance dashboard on a laptop",
       },
     ],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "eCommerce PPC & Paid Advertising Guide | Dazzle",
     description:
       "An eight-chapter eCommerce PPC guide: profit maths, account structure, Shopping feeds, paid search, paid social, retail media, budget pacing and measurement.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/epp-hero.jpg"],
+    images: ["/images/epp-hero.webp"],
   },
   other: {
     "twitter:label1": "Time to read",

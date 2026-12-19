@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion from "@/components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Platform & Marketplace Comparisons | Dazzle Commerce",
@@ -18,21 +19,14 @@ export const metadata: Metadata = {
     description:
       "Side-by-side eCommerce platform and marketplace comparisons that explain how the options really differ, and how to choose between them with confidence.",
     modifiedTime: "2026-09-05T21:16:38-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/dzph-9pwlezargc.jpg",
-        width: 1200,
-        height: 800,
-        alt: "Comparing a printed report against a laptop",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
     title: "Platform & Marketplace Comparisons | Dazzle Commerce",
     description:
       "Side-by-side eCommerce platform and marketplace comparisons that explain how the options really differ, and how to choose between them with confidence.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/dzph-9pwlezargc.jpg"],
+    images: ["/images/og-default.png"],
   },
   other: {
     "twitter:label1": "Time to read",

@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-18T06:05:05-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/ecs-hero.jpg",
-        width: 1024,
-        height: 640,
+        url: "/images/ecs-hero.webp",
+        width: 1792,
+        height: 1120,
         alt: "Shopper browsing an online store category page on a laptop, the layer eCommerce SEO has to win",
       },
     ],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "The Complete Guide to eCommerce SEO | Dazzle Commerce",
     description:
       "An eight-chapter eCommerce SEO guide: demand mapping, category architecture, faceted navigation, product content at scale, technical work and measurement.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/ecs-hero.jpg"],
+    images: ["/images/ecs-hero.webp"],
   },
   other: {
     "twitter:label1": "Time to read",

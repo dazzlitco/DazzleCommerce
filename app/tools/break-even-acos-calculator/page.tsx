@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Break-Even ACoS Calculator for Amazon | Free",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Find your Amazon break-even ACoS after referral fees, FBA and returns, and what it means for a TACoS target. Free, no email, formula printed on the page.",
   alternates: { canonical: "/tools/break-even-acos-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

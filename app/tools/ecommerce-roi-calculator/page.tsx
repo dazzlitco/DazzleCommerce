@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce ROI Calculator | Free, No Email",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Work out the real return on a marketing investment using contribution rather than revenue, and see how far it sits from the ROAS the platform reports.",
   alternates: { canonical: "/tools/ecommerce-roi-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

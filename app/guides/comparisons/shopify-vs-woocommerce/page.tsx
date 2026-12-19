@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion from "@/components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Shopify vs WooCommerce Compared | Dazzle Commerce",
@@ -20,14 +21,7 @@ export const metadata: Metadata = {
     description:
       "A trading-led comparison of Shopify and WooCommerce: true cost of ownership, SEO control, checkout, apps, scale and what it costs to switch later.",
     modifiedTime: "2026-09-05T21:16:25-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/dzph-rqmwnkrlvuw.jpg",
-        width: 1200,
-        height: 800,
-        alt: "Working on a laptop beside a cup of coffee",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
@@ -35,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "A trading-led comparison of Shopify and WooCommerce: true cost of ownership, SEO control, checkout, apps, scale and what it costs to switch later.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/dzph-rqmwnkrlvuw.jpg",
+      "/images/og-default.png",
     ],
   },
   other: {

@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-19T02:06:39-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/ret-hero.jpg",
-        width: 1600,
-        height: 1000,
+        url: "/images/ret-hero.webp",
+        width: 1536,
+        height: 1024,
         alt: "Store owner packing repeat customer orders beside a laptop in a small eCommerce workspace",
       },
     ],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "eCommerce Customer Retention & Email Guide | Dazzle",
     description:
       "An eight-chapter guide to eCommerce retention and email: customer value, cohort measurement, segmentation, the five flows, cadence, deliverability and SMS.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/ret-hero.jpg"],
+    images: ["/images/ret-hero.webp"],
   },
   other: {
     "twitter:label1": "Time to read",

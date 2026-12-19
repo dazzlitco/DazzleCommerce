@@ -18,9 +18,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-19T23:35:10-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/iex-hero.jpg",
-        width: 1600,
-        height: 1000,
+        url: "/images/iex-hero.webp",
+        width: 1536,
+        height: 1024,
         alt: "Container ship docked under port cranes, the physical reality behind cross-border eCommerce",
       },
     ],
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     title: "International eCommerce Expansion Guide | Dazzle",
     description:
       "An eight-chapter international eCommerce guide: readiness, market selection, landed cost and duty, operating model, hreflang, localisation and logistics.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/iex-hero.jpg"],
+    images: ["/images/iex-hero.webp"],
   },
   other: {
     "twitter:label1": "Time to read",

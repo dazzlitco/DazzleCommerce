@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Profit Margin Calculator | Free, No Email",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Work out gross margin, contribution margin and net profit per order after fees, fulfilment, returns and marketing. Free, no email, formula printed on the page.",
   alternates: { canonical: "/tools/ecommerce-profit-margin-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

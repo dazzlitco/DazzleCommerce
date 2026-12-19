@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-19T02:10:59-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/mpg-hero.jpg",
-        width: 1600,
-        height: 1000,
+        url: "/images/mpg-hero.webp",
+        width: 1536,
+        height: 1024,
         alt: "Team packing marketplace orders together in a small eCommerce fulfilment workspace",
       },
     ],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Marketplace Selling & Growth Guide | Dazzle Commerce",
     description:
       "An eight-chapter marketplace selling guide: channel fit, fees and margin, choosing a channel, listing quality, ranking, retail media, operations and reporting.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/mpg-hero.jpg"],
+    images: ["/images/mpg-hero.webp"],
   },
   other: {
     "twitter:label1": "Time to read",

@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import FaqAccordion, { type Faq } from "@/components/FaqAccordion";
 import Calculator from "./Calculator";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Cart Abandonment Calculator | Free, No Email",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Work out what your abandoned checkouts are worth and what a realistic recovery is actually worth in contribution, not just revenue. Free, no email required.",
   alternates: { canonical: "/tools/cart-abandonment-calculator/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "website",
     locale: "en_US",
     siteName: "Dazzle Commerce",

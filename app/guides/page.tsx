@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Guides & Playbooks | Dazzle Commerce",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "Evergreen eCommerce guides published in full: nine complete guides on growth, marketing, SEO, PPC, CRO, retention, marketplaces and international.",
   alternates: { canonical: "https://dazzlecommerce.com/guides/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/guides/",

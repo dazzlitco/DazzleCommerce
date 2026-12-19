@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-19T02:02:29-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/crg-hero.jpg",
+        url: "/images/crg-hero.webp",
         width: 1600,
-        height: 901,
+        height: 900,
         alt: "Shopper entering card details at an online store checkout, the step where most eCommerce conversion is lost",
       },
     ],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "eCommerce Conversion Rate Optimization Guide | Dazzle",
     description:
       "An eight-chapter eCommerce CRO guide: what a point of conversion is worth, where funnels leak, category, product, cart and checkout, testing and cadence.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/crg-hero.jpg"],
+    images: ["/images/crg-hero.webp"],
   },
   other: {
     "twitter:label1": "Time to read",

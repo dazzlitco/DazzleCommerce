@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-18T05:59:26-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/mkg-hero.jpg",
-        width: 1600,
-        height: 1000,
+        url: "/images/mkg-hero.webp",
+        width: 1792,
+        height: 1120,
         alt: "eCommerce marketing team reviewing channel performance charts in a planning meeting",
       },
     ],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "The Complete Guide to eCommerce Marketing | Dazzle",
     description:
       "An eight-chapter eCommerce marketing guide: unit economics, demand mapping, what each channel is for, conversion, retention, creative and measurement.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/mkg-hero.jpg"],
+    images: ["/images/mkg-hero.webp"],
   },
   other: {
     "twitter:label1": "Time to read",

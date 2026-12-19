@@ -18,9 +18,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-19T23:39:34-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/grw-hero.jpg",
-        width: 1600,
-        height: 1000,
+        url: "/images/grw-hero.webp",
+        width: 1920,
+        height: 1280,
         alt: "Laptop showing performance graphs beside stacked cardboard boxes in a small eCommerce office",
       },
     ],
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     title: "eCommerce Growth Guide: Levers and Stages | Dazzle",
     description:
       "An eight-chapter eCommerce growth guide: the growth equation, what matters at each stage, order value, cash and inventory, forecasting, cadence and team.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/grw-hero.jpg"],
+    images: ["/images/grw-hero.webp"],
   },
   other: {
     "twitter:label1": "Time to read",
