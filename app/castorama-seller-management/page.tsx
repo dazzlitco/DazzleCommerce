@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Castorama Seller Management Agency | France & Poland DIY Marketplace Growth",
-  description: "Castorama seller management for DIY brands in France and Poland: marketplace onboarding readiness, French and Polish catalogue content, project merchandising, fulfilment and margin control.",
+  title: "Castorama Seller Management | France & Poland DIY Growth",
+  description: "Join Castorama in France or Poland the prepared way: French catalogue, ADEME EPR, Triman and marketplace readiness. Request your audit.",
   alternates: { canonical: "https://dazzlecommerce.com/castorama-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/castorama-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Castorama Seller Management Agency | France & Poland DIY Marketplace Growth",
-    description: "Castorama seller management for DIY brands in France and Poland: marketplace onboarding readiness, French and Polish catalogue content, project merchandising, fulfilment and margin control.",
+    title: "Castorama Seller Management | France & Poland DIY Growth",
+    description: "Join Castorama in France or Poland the prepared way: French catalogue, ADEME EPR, Triman and marketplace readiness. Request your audit.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Castorama Seller Management Agency | France & Poland DIY Marketplace Growth",
-    description: "Castorama seller management for DIY brands in France and Poland: marketplace onboarding readiness, French and Polish catalogue content, project merchandising, fulfilment and margin control.",
+    title: "Castorama Seller Management | France & Poland DIY Growth",
+    description: "Join Castorama in France or Poland the prepared way: French catalogue, ADEME EPR, Triman and marketplace readiness. Request your audit.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Castorama?",
-    "a": "No — and anyone who tells you otherwise is selling you something. Castorama is Kingfisher’s DIY fascia in France and Poland, and its marketplace extends the store range through selected third-party sellers rather than open registration. Acceptance, category access and range fit sit with Castorama; we build the case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on Castorama — marketplace or supplier?",
+    "a": "Two doors exist and they suit different brands: supplying Castorama's own range, or selling as a selected third-party vendeur on its online marketplace where your category is open. Either way you apply with a range case, company and tax documents, EPR registrations and a catalogue that can pass publication checks. We assess which door is realistic, prepare the file and fiches, and manage the boutique if accepted. Castorama decides; nobody outside it can promise you a place."
   },
   {
-    "q": "How do Castorama fees and terms work?",
-    "a": "Marketplace commission and terms depend on category and agreement, with fulfilment, returns and promotional participation on top — and they differ between France and Poland. We model net margin per market on the actual terms before listing, not on a headline rate."
+    "q": "Who is eligible to sell on Castorama?",
+    "a": "Businesses that can invoice properly, serve French (or Polish) customers in their language, meet dispatch and returns standards, and evidence product compliance and EPR registration for the market. Category fit matters as much as paperwork: the marketplace widens the DIY, jardin, déco and habitat range, it is not a general-merchandise bazaar. Non-EU brands also need GPSR responsible-person arrangements and a credible returns address."
   },
   {
-    "q": "What categories perform best on Castorama?",
-    "a": "Ranges that match why shoppers already come to Castorama — renovation, tools, garden, bathroom and energy improvement — with a clear specification, price and availability story. If your range does not fit that architecture, we will say so before you spend on onboarding, not after."
+    "q": "What are Castorama seller fees?",
+    "a": "Castorama seller fees are set in the seller agreement and generally vary by category, with commission the main element and possible costs around services, promotions or payment handling; supplier terms are different again. We will not invent a percentage for you. Once terms are on the table we model each SKU after commission, livraison, returns under French consumer law and EPR eco-contributions."
   },
   {
-    "q": "Why are our products listed but not selling?",
-    "a": "Usually presentation and comparison, not demand. Thin specifications, weak imagery, unclear sizing or compatibility, or price and availability that lose against established brands. Castorama shoppers compare quickly, and listings that withhold the deciding detail get skipped."
+    "q": "What French compliance do we need before Castorama?",
+    "a": "Commonly: ADEME EPR identifiers (IDU) for packaging and any other streams your products fall into, Triman and Info-tri sorting information, French-language instructions and warnings, GPSR traceability and CE documentation where relevant, energy labels, and clear information on spare-parts availability. Energy-renovation ranges may face extra expectations where customers hope for aid such as MaPrimeRénov' — eligibility rules are specific, so we never promise them in copy."
   },
   {
-    "q": "Who handles fulfilment, returns and customer care?",
-    "a": "It depends on the model agreed with Castorama, but standards are retail-grade either way: click and collect from store, home delivery for bulky project goods, and services shoppers expect around installation. We coordinate dispatch, delivery performance, returns and customer-care monitoring so the promise on the listing is the experience delivered."
+    "q": "Is Castorama Polska just the French store translated?",
+    "a": "No. Polish language, złoty pricing, different housing, climate, competitors and promotional habits make it a separate launch. Product data, compliance registrations, delivery partners and customer service all need Polish versions. Many brands sequence France first, then Poland with the catalogue lessons already learned."
   },
   {
-    "q": "What compliance do we need ready before applying?",
-    "a": "Expect French and Polish labelling and instructions, CE and product-safety requirements, energy information, and packaging, REP/EPR and eco-contribution obligations to be evidenced during onboarding, alongside accurate product data. We map the requirements for your range first, because discovering gaps mid-process is how launches slip a season."
+    "q": "Who handles Castorama livraison, retrait and returns?",
+    "a": "It depends on your agreement and category. Store collection suits the retail range; marketplace vendeurs typically carry clear dispatch, delivery and returns obligations, and French shoppers expect the legal withdrawal period and garantie légale de conformité to be honoured without argument. Bulky jardin, bathroom and flooring lines need appointment delivery priced in from the start."
   },
   {
-    "q": "Who owns the Castorama account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history belong to your business. We operate with the access you grant, document what we do, and hand everything back cleanly if the relationship ends."
+    "q": "Which categories perform on Castorama?",
+    "a": "Jardin and terrasse, peinture and déco, salle de bain, carrelage and sols, rangement, lighting, tools and rénovation énergétique lines that extend the store range rather than duplicate it cheaply. A clear look, complete caractéristiques and reliable stock matter more than an enormous SKU count."
   },
   {
-    "q": "Can you run Castorama alongside our other channels?",
-    "a": "Yes. One catalogue and stock pool can serve Castorama, other marketplaces and your own store, with pricing and promotions planned so channels do not undercut each other. Start with Leroy Merlin or our platforms page for the wider picture."
+    "q": "Who owns our Castorama boutique and catalogue?",
+    "a": "You do — the seller account, ADEME identifiers, fiches produits, imagery and trading history. We operate with granted access, document everything in a form your team can reuse, and hand it back cleanly if you bring the work in-house."
   }
 ];
 
@@ -68,29 +68,29 @@ const heroStats = [
   {
     "icon": "fa-solid fa-screwdriver-wrench",
     "value": "Curated",
-    "label": "Marketplace onboarding"
+    "label": "Vendeur selection"
   },
   {
     "icon": "fa-solid fa-language",
-    "value": "FR + PL",
-    "label": "Two-market selling"
+    "value": "En français",
+    "label": "Catalogue & service"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Higher",
-    "label": "Project basket size"
+    "value": "2 markets",
+    "label": "France & Poland"
   },
   {
     "icon": "fa-solid fa-truck",
-    "value": "Bulky",
-    "label": "Delivery & collection"
+    "value": "Déco-led",
+    "label": "Look plus specification"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: routes onto Castorama are curated — we build the range case and catalogue, and Castorama decides who is accepted",
-  "Catalogue written for French and Polish home improvers planning a project, who compare specifications, check store stock and want delivery or collection that fits a renovation schedule, with delivery and collection promises kept honest",
-  "Pricing modelled after fees, fulfilment and returns, so a busy peak is also a profitable one"
+  "Selected vendeurs, approved categories: we prepare the application and catalogue, Castorama decides — acceptance is never guaranteed",
+  "Native-quality French fiches produits with Triman and Info-tri, pièces détachées and ADEME EPR identifiers in place",
+  "France and Poland run as two markets — language, złoty pricing, climate and promotions — not one translated feed"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No route-to-market case",
-    "body": "Approaching Castorama with a generic deck and no range-fit argument, then hearing nothing back."
+    "title": "Applying with no category story",
+    "body": "A catalogue dump sent to a retailer that selects vendeurs by range fit, then silence."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Compliance file incomplete",
-    "body": "Safety, labelling or product-data gaps stalling onboarding and listing approval."
+    "title": "No ADEME identifier",
+    "body": "EPR registration, Triman and Info-tri discovered mid-onboarding, when fiches should already be publishing."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles shoppers cannot find",
-    "body": "Brand jargon instead of the product, size and specification terms people actually search."
+    "title": "Machine-translated French",
+    "body": "Fiches produits no bricoleur trusts, full of anglicisms and missing the terms people search."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below the retail bar",
-    "body": "Thin image sets beside rich retail content, quietly losing every side-by-side comparison."
+    "title": "Inches, vague colours",
+    "body": "Dimensions, coverage and shades that cannot survive French filters or a déco-led comparison."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during events because full-price listings never earned visibility or trust."
+    "title": "Pièces détachées unmentioned",
+    "body": "Spare-parts and garantie information absent, exactly where French shoppers look for reassurance."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Dispatch and delivery times that do not match what the listing promised shoppers."
+    "title": "Livraison promises from another country",
+    "body": "Parcel assumptions applied to bathroom furniture, flooring and garden buildings."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak moments missed",
-    "body": "spring garden and renovation season arriving with no stock, content or promotion plan in place."
+    "title": "Printemps missed by a month",
+    "body": "Jardin ranges published after the season's visibility has been allocated."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating the margin",
-    "body": "Measurement and compatibility returns, costly on bulky renovation lines never priced in, turning a busy season into a loss."
+    "title": "Returns treated as an insult",
+    "body": "Withdrawal and conformité obligations unpriced, then resented on every order."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Questions answered late by shoppers used to retail service, denting ratings that gate future sales."
+    "title": "Messages answered slowly, in English",
+    "body": "Marketplace service levels slipping while a customer waits mid-renovation."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines out of stock at peak while slow variants tie up cash and warehouse space."
+    "title": "Stock that contradicts the store",
+    "body": "Online availability nobody believes because hero lines keep disappearing."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "Slow lines never marked down or re-presented, so the range ages in public."
+    "title": "One feed for France and Poland",
+    "body": "Złoty pricing, Polish search terms and climate ignored in a translated copy-paste."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Nothing attached to the basket",
-    "body": "Fixings, finishes, tools and consumables that finish the job never merchandised with the main product, leaving basket value behind."
+    "title": "The look sold without the rest",
+    "body": "Paint without preparation, carrelage without colle et joint, lighting without bulbs."
   }
 ];
 
@@ -165,54 +165,54 @@ const services: ServiceCard[] = [
     "num": "01",
     "icon": "fa-solid fa-gears",
     "title": "Castorama Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live on Castorama.",
+    "body": "Application, category approval and daily boutique trading in French or Polish.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, specifications, attributes and imagery completed to the standard the category leader sets."
+    "title": "Fiches Produits & Catalogue",
+    "body": "Caractéristiques, safety, pièces détachées and Info-tri completed to publication standard."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Castorama SEO & Discovery",
-    "body": "Keyword research for how shoppers search renovation, tools, garden, bathroom and energy improvement — product, brand and specification terms.",
+    "title": "Castorama Search & Filters",
+    "body": "French DIY vocabulary and attribute completeness; Polish built separately, never translated.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Event participation and sponsored visibility where eligible, modelled against net margin first.",
+    "title": "Retail Media, Soldes & Events",
+    "body": "Sponsored and promotional visibility where eligible, timed to soldes and seasonal waves.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Spring garden and renovation season, summer outdoor projects, autumn insulation and heating, and Black Friday planned with stock, content and pricing ready ahead of demand."
+    "title": "Printemps-to-Rentrée Planning",
+    "body": "Jardin, terrasse, rentrée, Black Friday and chauffage stocked ahead of demand."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and content that holds its own beside established brands.",
+    "title": "Déco-Led Creative",
+    "body": "Styled rooms, colour-true swatches and specification graphics in one gallery.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, fixings, finishes, tools and consumables that finish the job and honest availability that complete baskets.",
+    "title": "Panier & Conversion Work",
+    "body": "Coverage calculators in copy, complete-the-room bundles and honest delivery dates.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route into adjacent channels beyond Castorama.",
+    "title": "Poland Expansion & Analytics",
+    "body": "Sell-through by category, then Castorama Polska in złoty when France is stable.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Before the feed",
     "items": [
-      "Keyword research from real Castorama shopper search behaviour",
-      "Competitor range, price and presentation analysis in your category",
-      "Category, safety and attribute requirements mapped before listing"
+      "Castorama range and marketplace gaps mapped by category",
+      "French search vocabulary gathered from real bricoleur language",
+      "ADEME streams, Triman and document needs listed per SKU"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "The fiche produit",
     "items": [
-      "Titles with brand, product and the deciding specification up front",
-      "Full specifications, compatibility, sizing and what-is-included detail",
-      "Guarantee, care and safety information stated plainly",
-      "Copy written for shoppers comparing across retailers, not just within one"
+      "Title with product, dimension and material — in French, in centimetres",
+      "Caractéristiques complete enough to pass filters and comparison",
+      "Pièces détachées, garantie and safety information stated",
+      "Coverage, compatibility and what else the job requires"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range structure",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity, finish",
-      "Category placement matched to how Castorama organises the range",
-      "Imagery and content standards benchmarked against category leaders",
-      "Seasonal architecture: core lines separated from promotional heroes"
+      "Variants by dimension, colour and finish as filters expect",
+      "Category placement matching Castorama's habitat logic",
+      "Déco collections kept together, seasonal lines flagged",
+      "Accessories linked: colle, joint, bulbs, fixings"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "After publication",
     "items": [
-      "Sell-through tracked by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes every week",
-      "Slow-line markdown and re-presentation cycle",
-      "Continuous updates on a documented, prioritised cycle"
+      "Suppressed or incomplete fiches fixed weekly",
+      "Return reasons fed back into colour and dimension data",
+      "Seasonal refresh before printemps and rentrée",
+      "Polish catalogue maintained as its own asset"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range case and brand presentation for Castorama",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across comparable retailers"
+    "Vendeur account, category approvals and range reviews",
+    "Fiches, prices and compliance documents kept current",
+    "Price checks against Leroy Merlin, Brico Dépôt and ManoMano"
   ],
   [
-    "Customer-service coordination within retail response standards",
-    "Operational monitoring — dispatch, delivery performance and ratings",
-    "Returns handling with root-cause tracking by product"
+    "French customer messages answered within service levels",
+    "Dispatch, livraison and retrait expectations monitored",
+    "Withdrawals and garantie cases handled without friction"
   ],
   [
-    "Promotion and event participation maintained to deadline",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly, prioritised by revenue impact"
+    "Promotion and event deadlines owned per country",
+    "Reporting on sell-through, returns and net margin",
+    "Weekly fixes ordered by revenue at risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from shopper search behaviour, not brand vocabulary",
-    "Title optimization with product and specification terms first",
-    "Attribute completeness, because filters are a search surface too"
+    "French keywords: perceuse sans fil, meuble vasque, carrelage",
+    "Titles led by product, dimension and material",
+    "Every filter attribute filled, in metric units"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality treated as a click-through factor in grids",
-    "Ratings and review volume managed as standing visibility inputs"
+    "Category placement inside Castorama's habitat tree",
+    "Styled first images that win the grid, specs that win the click",
+    "Reviews and service levels protected as ranking inputs"
   ],
   [
-    "Price position checked against comparable France & Poland retail ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across marketplaces and direct retailers"
+    "Delivered price checked against French DIY rivals",
+    "Seasonal vocabulary refreshed for jardin and chauffage",
+    "Polish search built from Polish terms, not translations"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested category by category",
-    "Bundle pricing that attaches fixings, finishes, tools and consumables that finish the job"
+    "Offers modelled after commission, livraison and returns",
+    "Sponsored placements where the marketplace offers them",
+    "Room bundles: paint plus preparation, tile plus colle et joint"
   ],
   [
-    "Campaign timing built around spring garden and renovation season, summer outdoor projects, autumn insulation and heating, and Black Friday",
-    "Retail-grade creative and copy for every event window",
-    "Launch support separated from evergreen trading activity"
+    "Spend following printemps, rentrée, Black Friday and soldes",
+    "Déco creative for seasonal campaigns",
+    "New-range launches separated from evergreen trading"
   ],
   [
-    "Discount depth modelled against the returns rate",
-    "Budget split across channels so events do not cannibalise each other",
-    "Promotion judged on net margin, not headline revenue"
+    "Discount depth checked against French return behaviour",
+    "Budgets split so France and Poland do not distort each other",
+    "Measured on contribution, not chiffre d'affaires alone"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch time and delivery-performance tracking"
+    "Service levels: dispatch, messages, cancellations",
+    "Unpublished or non-compliant fiches flagged fast",
+    "Livraison and bulky-appointment performance"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across retail competitors"
+    "Returns by cause — colour, dimension, damage, change of mind",
+    "Stock cover through printemps and Black Friday",
+    "Price drift against French competitors"
   ],
   [
-    "Safety, labelling and product-data maintenance",
-    "Event and peak-calendar awareness, with deadlines owned",
-    "Operational reporting as an exception list, not a data dump"
+    "ADEME, GPSR and certificate expiry watch",
+    "Event cut-offs and seasonal deadlines owned",
+    "A short exception list, in plain language"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fur-merchandising.webp",
     "alt": "A styled living room with a white sofa and armchairs",
-    "title": "Renovated-room inspiration"
+    "title": "Salon rénové, styled the French way"
   },
   {
     "img": "/images/case-kitchenary.webp",
     "alt": "Red enamel pots on a gas hob in a bright kitchen",
-    "title": "Kitchen project edit"
+    "title": "Cuisine finished and lived in"
   },
   {
     "img": "/images/noon-case-kitchenary.webp",
     "alt": "Stainless steel kitchen utensils",
-    "title": "Kitchen project edit"
+    "title": "Ustensiles and kitchen fittings"
   },
   {
     "img": "/images/b2b-capabilities.webp",
     "alt": "Cardboard boxes and packaging supplies stacked in a warehouse",
-    "title": "Project materials & packaging"
+    "title": "Entrepôt: marketplace stock packed"
   },
   {
     "img": "/images/squarespace-case-ora.webp",
     "alt": "Living room with wooden shelving, leather chair and house plants",
-    "title": "Home improvement results"
+    "title": "Rangement and déco inspiration"
   },
   {
     "img": "/images/fur-delivery.webp",
     "alt": "A delivery driver unloading furniture from the back of a truck",
-    "title": "Bulky project delivery"
+    "title": "Livraison of bulky habitat"
   },
   {
     "img": "/images/tvv-warehouse.webp",
     "alt": "Operations worker checking catalogue details against a clipboard beside packed cartons",
-    "title": "Stock & catalogue control"
+    "title": "Stock and fiche control"
   },
   {
     "img": "/images/international-ecommerce-expansion-marketplace-eu-warehouse.webp",
     "alt": "A warehouse of boxes and pallets",
-    "title": "EU warehouse operations"
+    "title": "Pallets for France and Poland"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Specification, scale and sizing graphics that prevent returns",
-    "What-is-included and compatibility visuals",
-    "Lifestyle context that shows the product in use"
+    "Styled room sets, not only packshots",
+    "Colour-true swatches for peinture and textiles",
+    "Dimension and coverage graphics in metric units",
+    "Before-and-after renovation sequences"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Peak-season campaign and event creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "Installed bathroom, flooring and terrasse photography",
+    "Printemps and rentrée campaign sets",
+    "Short pose and installation clips",
+    "Packaging shots that set livraison expectations"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Product page",
-  "Availability check",
-  "Repeat purchase"
+  "Inspiration",
+  "Fiche produit",
+  "Stock et livraison",
+  "Projet suivant"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Positioned in habitat",
     "items": [
-      "Price against comparable France & Poland retail ranges",
-      "Range architecture — core lines beside promotional heroes",
-      "Promotion depth planned in advance, not panicked into"
+      "Delivered price against French DIY rivals",
+      "Déco collections with clear good-better-best tiers",
+      "Promotions tied to seasonal waves"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Shown as a look",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, sizing and compatibility clarity",
-      "Stock availability kept honest through peak"
+      "Styled imagery plus rigorous caractéristiques",
+      "Colour, coverage and compatibility up front",
+      "Honest stock and delivery dates"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Reassured in French",
     "items": [
-      "Ratings protected by responsive customer care",
-      "Delivery and collection promises actually kept",
-      "Returns process explained before purchase, not after"
+      "Garantie and pièces détachées explained",
+      "Withdrawal and returns made simple",
+      "Messages answered while the project is live"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Invited back",
     "items": [
-      "Seasonal range drops shoppers return for",
-      "Fixings, finishes, tools and consumables that finish the job replenishment and attachment",
-      "Quality and service that earn the second purchase"
+      "Seasonal déco and jardin drops",
+      "Pièces détachées easy to reorder",
+      "A boutique worth bookmarking"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak event",
-  "Post-peak"
+  "Candidature",
+  "Enregistrements",
+  "Fiches prêtes",
+  "Stock",
+  "Saison",
+  "Bilan"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "France & Poland Retail Calendar",
+    "title": "French waves",
     "items": [
-      "Spring garden and renovation season, summer outdoor projects, autumn insulation and heating, and Black Friday planned well ahead",
-      "Ranges built around seasonal demand, not last year's leftovers",
-      "Stock and fulfilment planned against peak demand"
+      "Printemps jardin, terrasse, rentrée, Black Friday, chauffage",
+      "Rénovation énergétique ranges ready before winter bills",
+      "Stock committed while fiches can still be fixed"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Offer design",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Room and project bundles over blanket cuts",
+      "Markdowns by stock age and season",
+      "Delivered price watched across French channels"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Seasonal visibility",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Déco content refreshed before each wave",
+      "New lines launched into existing traffic",
+      "Retail media only where margin survives"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Bilan de saison",
     "items": [
-      "Net margin after fees, fulfilment and returns",
-      "Sell-through quality, not just event revenue",
-      "Learnings fed into the next peak plan"
+      "Contribution after commission, livraison and returns",
+      "Leftover jardin stock dealt with early",
+      "Lessons carried into Poland, adapted not copied"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for Castorama. You keep the document either way."
+    "title": "Audit de préparation",
+    "body": "Category fit, ADEME and Triman status, French data, delivery economics and timing."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword and competitor-range research, plus a margin model with fees, fulfilment and returns inside it."
+    "title": "French market and margin study",
+    "body": "Castorama's range, French rivals and SKU economics after returns and eco-contributions."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around spring garden and renovation season, summer outdoor projects, autumn insulation and heating, and Black Friday, with named owners and target metrics."
+    "title": "Application and registrations",
+    "body": "Vendeur or supplier file built alongside EPR identifiers and documents."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before spending on promotion."
+    "title": "Catalogue in French",
+    "body": "Fiches produits, imagery and attributes completed to publication standard."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Events and visibility timed to peak demand, scaled into it rather than against it."
+    "title": "Launch into a wave",
+    "body": "Printemps, rentrée or Black Friday — with stock and content ready first."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling into more categories or adjacent channels."
+    "title": "Trade, then Poland",
+    "body": "Service levels and sell-through reviewed weekly; Polska as a second, separate launch."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file for Castorama."
+    "goal": "Get accepted in France",
+    "fit": "Category case, registrations and fiches prepared as one credible application."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, imagery, titles and variant structure."
+    "goal": "Rescue unpublished fiches",
+    "fit": "Attribute, compliance and imagery gaps fixed SKU by SKU."
   },
   {
-    "goal": "Improve on-site discovery",
-    "fit": "Castorama SEO plus category placement and attribute completeness."
+    "goal": "Be found on Castorama.fr",
+    "fit": "French vocabulary, filters and habitat-correct placement."
   },
   {
-    "goal": "Grow full-price sales",
-    "fit": "Catalogue optimization and presentation first, promotions second — in that order."
+    "goal": "Sell the look, not the SKU",
+    "fit": "Déco creative and complete-the-room bundles."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for spring garden and renovation season and the moments after it."
+    "goal": "Win printemps or rentrée",
+    "fit": "Stock, content and offers ready before the wave."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Customer care, dispatch discipline and delivery promises kept."
+    "goal": "Protect service levels",
+    "fit": "French messages, dispatch discipline and clean returns."
   },
   {
-    "goal": "Clear slow lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Clear seasonal stock",
+    "fit": "Bundles and timed markdowns before jardin ages."
   },
   {
-    "goal": "Expand beyond Castorama",
-    "fit": "Multi-channel strategy across Castorama, Leroy Merlin and your own store on one catalogue plan."
+    "goal": "Launch in Poland",
+    "fit": "Polish catalogue, złoty pricing and local delivery, built properly."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "France & Poland Retail Focus",
-    "body": "Castorama shoppers are French and Polish home improvers planning a project, who compare specifications, check store stock and want delivery or collection that fits a renovation schedule; we build listings that win that comparison."
+    "title": "Kingfisher-market fluency",
+    "body": "We know Castorama is not B&Q with subtitles — France and Poland get their own plans."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Castorama. We prepare you properly and say so before you spend anything."
+    "title": "Straight about vendeur selection",
+    "body": "Vendeurs are chosen. We prepare you well and never sell a guaranteed place."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin to be rushed at upload."
+    "title": "French compliance handled",
+    "body": "ADEME IDU, Triman and Info-tri, GPSR, pièces détachées and garanties mapped early."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Native-quality catalogue",
+    "body": "Fiches a bricoleur trusts, in centimetres and correct French."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Spring garden and renovation season, summer outdoor projects, autumn insulation and heating, and Black Friday planned ahead rather than reacted to."
+    "title": "Déco plus rigour",
+    "body": "Styled imagery that sells the look, caractéristiques that survive comparison."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive the decisions."
+    "title": "Seasonal wave planning",
+    "body": "Printemps, rentrée and chauffage prepared in the quiet months."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, fulfilment and returns — less flattering, more useful."
+    "title": "Contribution, not turnover",
+    "body": "Net after commission, livraison, returns and eco-contributions."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Castorama alongside Leroy Merlin and your own store, catalogue and pricing kept in harmony."
+    "title": "France and Poland, one team",
+    "body": "France and Poland coordinated without pretending they are the same market."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Atelier Bois",
-    "sub": "Castorama — timber & storage",
+    "name": "Paint and déco brand",
+    "sub": "Illustrative — Castorama France, peinture",
     "img": "/images/fur-acquisition.webp",
     "alt": "A furnished living room with artwork on the wall",
-    "gallery": "Atelier Bois project content",
-    "challenge": "Storage ranges listed without dimensions in the title or assembly guidance, in French copy translated word-for-word from English.",
-    "services": "Localised catalogue, imagery and search.",
-    "strategy": "Native French listings with dimensions first, room-planning imagery and fixings attached to every unit.",
-    "result": "Conversion rose and measurement returns fell.",
+    "gallery": "Colour made trustworthy",
+    "challenge": "Shades photographed inconsistently, coverage missing, preparation products nowhere near the paint.",
+    "services": "Fiches produits, swatches, bundles.",
+    "strategy": "Colour-true imagery, coverage per litre by surface, sous-couche and tools attached to every hero shade.",
+    "result": "Fewer colour returns and more complete decorating baskets.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
-      },
-      {
         "value": "Fewer",
-        "label": "Size returns"
+        "label": "Colour returns"
       },
       {
         "value": "Larger",
-        "label": "Basket size"
+        "label": "Paniers"
+      },
+      {
+        "value": "Clearer",
+        "label": "Coverage"
       }
     ]
   },
   {
-    "name": "Hydroline",
-    "sub": "Castorama — bathroom & plumbing",
+    "name": "Garden furniture maker",
+    "sub": "Illustrative — jardin et terrasse",
     "img": "/images/etsy-case-grooming.webp",
     "alt": "Black bathroom fittings and a pump bottle against white tiles",
-    "gallery": "Hydroline compatibility rebuild",
-    "challenge": "Compatibility questions and wrong-fitting returns on a range shoppers wanted, because thread sizes and standards were buried.",
-    "services": "Catalogue structure, content and support deflection.",
-    "strategy": "Compatibility tables by standard, project kits and installation guidance in French and Polish.",
-    "result": "Fewer returns and larger project baskets in both markets.",
-    "metrics": [
-      {
-        "value": "Fewer",
-        "label": "Returns"
-      },
-      {
-        "value": "Larger",
-        "label": "Project baskets"
-      },
-      {
-        "value": "Higher",
-        "label": "Ratings"
-      }
-    ]
-  },
-  {
-    "name": "Jardin & Co",
-    "sub": "Castorama — garden",
-    "img": "/images/uk-ind-home.webp",
-    "alt": "Bright living room with a grey sofa, shelving and garden views",
-    "gallery": "Jardin spring season plan",
-    "challenge": "Garden ranges arriving online after spring demand peaked, with bulky delivery options unclear at checkout.",
-    "services": "Seasonal planning, listings and fulfilment.",
-    "strategy": "Spring range, content and stock committed in winter, delivery and collection options stated on the listing.",
-    "result": "Earlier sell-through with steadier full-price sales.",
+    "gallery": "Printemps, prepared in winter",
+    "challenge": "Terrasse ranges published in April with parcel delivery promises on bulky sets.",
+    "services": "Seasonal planning, livraison, creative.",
+    "strategy": "Fiches and stock ready in January, appointment delivery and assembled dimensions stated plainly.",
+    "result": "Earlier sell-through and calmer service levels.",
     "metrics": [
       {
         "value": "Earlier",
         "label": "Sell-through"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Calmer",
+        "label": "Service"
       },
       {
-        "value": "Higher",
-        "label": "Availability"
+        "value": "Steadier",
+        "label": "Ratings"
+      }
+    ]
+  },
+  {
+    "name": "Bathroom range entering Poland",
+    "sub": "Illustrative — Castorama Polska",
+    "img": "/images/uk-ind-home.webp",
+    "alt": "Bright living room with a grey sofa, shelving and garden views",
+    "gallery": "A second launch, not a translation",
+    "challenge": "French feed copied into Poland: euro logic, French terms, wrong delivery assumptions.",
+    "services": "Polish catalogue, pricing, operations.",
+    "strategy": "Polish fiches and search terms, złoty price architecture and local delivery partners.",
+    "result": "A boutique Polish shoppers could actually buy from.",
+    "metrics": [
+      {
+        "value": "Local",
+        "label": "Catalogue"
+      },
+      {
+        "value": "Correct",
+        "label": "Pricing"
+      },
+      {
+        "value": "Fewer",
+        "label": "Returns"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Castorama Seller Management</Pill>
-              <h1>Castorama Seller Management for France & Poland Retail Brands</h1>
-              <p className="lead">Castorama is Kingfisher’s DIY fascia in France and Poland, and its marketplace extends the store range through selected third-party sellers rather than open registration. That selectivity is the opportunity: shoppers arrive trusting the range, and presentation, availability and service decide who earns the sale. We prepare brands for that bar and run the Castorama catalogue like a retail concession — renovation, tools, garden, bathroom and energy improvement, peak season included.</p>
+              <Pill icon="fa-solid fa-store">Castorama · Kingfisher Group</Pill>
+              <h1>Castorama Seller Management for France and Poland</h1>
+              <p className="lead">Castorama is Kingfisher's French and Polish home-improvement banner — sister to B&Q and Screwfix, but very much its own retailer. In France it mixes big-box stores, retrait en magasin and an online marketplace that has widened the range beyond what any aisle could hold; in Poland, Castorama Polska serves a different language, currency and housing stock altogether. We prepare brands for that curated, marketplace-style model and run the boutique in French or Polish, not in translated English.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,10 +741,10 @@ export default function CastoramaSellerManagementPage() {
               </ul>
               <div className="btn-row cas-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Castorama audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Castorama audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  View pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -781,10 +781,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
+              Frictions We Remove
             </Pill>
-            <h2>Castorama seller challenges we solve</h2>
-            <p className="lead">Castorama rewards brands that fit its range architecture and can serve French and Polish home improvers planning a project, who compare specifications, check store stock and want delivery or collection that fits a renovation schedule at retail speed. Most stalled sellers have an onboarding, content or fulfilment problem long before price is the issue.</p>
+            <h2>Where foreign brands trip up on Castorama</h2>
+            <p className="lead">The failures are rarely about product quality. They are about an ADEME identifier nobody applied for, fiches produits written by machine translation, dimensions in inches, and delivery promises that ignore how France actually receives bulky goods.</p>
           </div>
           <div className="cas-prob-grid">
             {problems.map((pr) => (
@@ -807,10 +807,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
+              Our Castorama Work
             </Pill>
-            <h2>Our Castorama services</h2>
-            <p className="lead">Eight services covering the whole Castorama operation. Acceptance, range fit and service capability gate everything else, so that is where the work starts.</p>
+            <h2>Castorama services for vendeurs and suppliers</h2>
+            <p className="lead">Eight services shaped around a Mirakl-style marketplace inside a traditional retailer: category approval first, catalogue quality second, and only then visibility — because Castorama can simply not publish a sloppy feed.</p>
           </div>
           <div className="cas-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function CastoramaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cas-closing">Selling elsewhere too? See <Link href="/leroy-merlin-seller-management/">Leroy Merlin</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="cas-closing">Weighing French DIY options? Compare our <Link href="/leroy-merlin-seller-management/">Leroy Merlin</Link> work or browse <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 
@@ -830,13 +830,13 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-globe" center>
-              Operations
+              Boutique Operations
             </Pill>
-            <h2>Castorama account &amp; store management</h2>
-            <p className="lead">The daily operational work behind Castorama trading. Availability at peak and service speed are the two things that most often hold a seller back.</p>
+            <h2>Running the boutique: orders, messages and retraits</h2>
+            <p className="lead">Marketplace orders, customer messages in French, returns under the garantie légale de conformité and stock that must also make sense next to store availability. We run that rhythm daily so your team does not have to.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="cas-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Castorama.</p>
+          <p className="cas-closing">The operating backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to vendeur service levels and French consumer law.</p>
         </div>
       </section>
 
@@ -845,10 +845,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-box-open" center>
-              Catalog
+              Catalogue en Français
             </Pill>
-            <h2>Castorama listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded on Castorama, because curated acceptance and specification-led comparison both judge the listing before the shopper does.</p>
+            <h2>Product sheets a French bricoleur will actually trust</h2>
+            <p className="lead">A fiche produit carries legal as well as commercial weight in France: caractéristiques, disponibilité des pièces détachées, safety warnings and Info-tri sorting information all belong there, in correct French.</p>
           </div>
           <div className="cas-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function CastoramaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cas-closing">On the last few brands we took on, most listings were missing the detail shoppers compare on. Adding it is usually free conversion and fewer returns.</p>
+          <p className="cas-closing">A complete fiche produit is the cheapest media you will ever buy on Castorama: it publishes faster, filters better and returns less.</p>
         </div>
       </section>
 
@@ -867,13 +867,13 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-magnifying-glass" center>
-              Organic
+              Discovery on Castorama.fr
             </Pill>
-            <h2>Castorama search &amp; organic visibility</h2>
-            <p className="lead">Castorama discovery mixes site search, category browsing, events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Search in French, filters in centimetres</h2>
+            <p className="lead">Shoppers type perceuse sans fil, meuble vasque, carrelage imitation parquet — and filter hard by dimension, material and colour. We write for that vocabulary in France and start again, properly, in Polish for Castorama Polska.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="cas-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="cas-closing">Google.fr and Castorama.fr reward different French. The web side lives on our <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,13 +882,13 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-bullseye" center>
-              Paid
+              Retail Media &amp; Events
             </Pill>
-            <h2>Castorama advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Castorama centre on events, seasonal campaigns and sponsored visibility where eligible. Timing them to spring garden and renovation season, summer outdoor projects, autumn insulation and heating, and Black Friday matters more than spend.</p>
+            <h2>Promotions around soldes, printemps and Black Friday</h2>
+            <p className="lead">France trades in waves: printemps for jardin and terrasse, the rentrée for rangement and small renovation, Black Friday, then winter heating and rénovation énergétique. Promotional spend follows those waves or it is wasted.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="cas-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="cas-closing">Retail media is one instrument; the full paid approach is set out on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -897,10 +897,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-camera" center>
-              Creative
+              Déco-Led Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in Castorama comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Imagery with déco sensibility, specs with rigour</h2>
+            <p className="lead">French DIY is unusually déco-led. Paint, flooring, lighting and bathroom ranges are bought as a look, then checked as a specification. Creative has to do both jobs in the same gallery.</p>
           </div>
           <div className="cas-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function CastoramaSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="cas-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="cas-closing">Déco-led sets, colour-true swatches and spec graphics come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> studio.</p>
         </div>
       </section>
 
@@ -926,10 +926,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
-              Conversion
+              The French DIY Journey
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Castorama, specification clarity, price and availability do much of the selling.</p>
+            <h2>From inspiration to panier: converting Castorama traffic</h2>
+            <p className="lead">Inspiration, comparison, a store-stock check, then livraison or retrait. Conversion work means removing doubt at each of those moments — colour accuracy, coverage, compatibility and an honest delivery date.</p>
           </div>
           <div className="cas-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function CastoramaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cas-closing cas-closing-navy">A brand that only trades during events quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="cas-closing cas-closing-navy">French shoppers forgive a higher price sooner than a vague delivery date. Certainty converts; discounts merely subsidise doubt.</p>
         </div>
       </section>
 
@@ -962,10 +962,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-shield-halved" center>
-              Health
+              Account Standing
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. On Castorama, ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Service levels, garanties and compliance under watch</h2>
+            <p className="lead">Marketplace standing rests on dispatch times, message response, cancellation and return handling. Add French consumer law and EPR registrations to that list and monitoring stops being optional.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,10 +976,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-compass" center>
-              Campaigns
+              Printemps to Rentrée
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Castorama year concentrates around spring garden and renovation season, summer outdoor projects, autumn insulation and heating, and Black Friday. Planning range and stock around those moments decides a large share of the year.</p>
+            <h2>The French and Polish DIY calendar, planned properly</h2>
+            <p className="lead">Printemps jardin, summer terrasse and climatisation, rentrée projects, Black Friday, chauffage — and in Poland a calendar shifted by climate and its own promotional habits. One plan per country, never a copy-paste.</p>
           </div>
           <div className="cas-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function CastoramaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cas-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating them as normal weeks is the common mistake.</p>
+          <p className="cas-closing">Printemps is won in winter, when ranges, fiches and stock are still fixable. By April you are only choosing markdowns.</p>
         </div>
       </section>
 
@@ -1008,10 +1008,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
+              Becoming a Vendeur
             </Pill>
-            <h2>Our Castorama growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else on Castorama can start until the brand is approved and products are shoppable.</p>
+            <h2>How to sell on Castorama without the false promises</h2>
+            <p className="lead">Sellers are selected, categories are approved and catalogues are checked before publication. Here is the honest sequence, including the registrations that must exist before your first fiche goes live.</p>
           </div>
           <div className="cas-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function CastoramaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cas-closing">Promoting a thin catalogue harder is the most common wasted effort on Castorama. The foundations come first.</p>
+          <p className="cas-closing">Applying before the ADEME identifier and French fiches exist just earns a slower no. Sequence matters.</p>
         </div>
       </section>
 
@@ -1031,14 +1031,14 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-map-location-dot" center>
-              Fit
+              Goals, Translated
             </Pill>
-            <h2>Castorama services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Castorama help matched to your objective</h2>
+            <p className="lead">Whether the goal is a first French listing, a Polish launch in złoty, or rescuing a boutique that publishes but does not sell, start from the row that matches.</p>
           </div>
           <div className="cas-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>Your objective</h4>
+            <h4>Our Castorama response</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`cas-compare-row${i % 2 === 1 ? " cas-compare-row-alt" : ""}`} key={r.goal}>
@@ -1054,10 +1054,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-award" center>
-              Why Us
+              Why Work With Us
             </Pill>
-            <h2>Why choose us for Castorama</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Kingfisher-market fluency, in two languages</h2>
+            <p className="lead">We speak the language of the category team and the customer — ADEME, Triman, pièces détachées, retrait — and we will tell you when Leroy Merlin or an open marketplace should come first.</p>
           </div>
           <div className="cas-why-grid">
             {whyUs.map((w) => (
@@ -1075,10 +1075,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-chart-line" center>
-              Proof
+              Illustrative Examples
             </Pill>
-            <h2>Castorama results &amp; case studies</h2>
-            <p className="lead">Three France & Poland brands with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Castorama scenarios, clearly labelled</h2>
+            <p className="lead">Illustrative scenarios based on the problems we are asked to fix, with directional outcomes only. They are not named Castorama clients and carry no invented percentages; your forecast comes from your own audit.</p>
           </div>
           <div className="cas-case-grid">
             {cases.map((c) => (
@@ -1088,19 +1088,19 @@ export default function CastoramaSellerManagementPage() {
                 <Image className="cas-case-img" src={c.img} alt={c.alt} width={1920} height={1280} />
                 <h4 className="cas-case-gallery">{c.gallery}</h4>
                 <div>
-                  <p className="cas-case-label">CHALLENGE</p>
+                  <p className="cas-case-label">LE PROBLÈME</p>
                   <p>{c.challenge}</p>
                 </div>
                 <div>
-                  <p className="cas-case-label">SERVICES</p>
+                  <p className="cas-case-label">INTERVENTION</p>
                   <p>{c.services}</p>
                 </div>
                 <div>
-                  <p className="cas-case-label">STRATEGY</p>
+                  <p className="cas-case-label">APPROCHE</p>
                   <p>{c.strategy}</p>
                 </div>
                 <div>
-                  <p className="cas-case-label">RESULT</p>
+                  <p className="cas-case-label">TENDANCE</p>
                   <p>{c.result}</p>
                 </div>
                 <div className="cas-case-metrics">
@@ -1116,10 +1116,10 @@ export default function CastoramaSellerManagementPage() {
           </div>
           <div className="btn-row cas-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              See real case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Open the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -1130,10 +1130,10 @@ export default function CastoramaSellerManagementPage() {
         <div className="container">
           <div className="cas-head">
             <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
+              Vendeur Questions
             </Pill>
-            <h2>Castorama FAQs</h2>
-            <p className="lead">Eight questions that come up in most Castorama conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Castorama seller fees, eligibility and FAQs</h2>
+            <p className="lead">Eligibility, Castorama seller fees, EPR identifiers and the difference between France and Poland, answered straight. Broader questions are covered on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,14 +1142,14 @@ export default function CastoramaSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section cas-page final-cta-blue cas-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Castorama</h2>
-          <p className="lead">Book a Castorama audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Ready for Castorama.fr? Find out before you apply</h2>
+          <p className="lead">Send us your range and we will audit category fit, French catalogue readiness, ADEME and Triman obligations, delivery economics and seasonal timing — then tell you plainly whether Castorama, Poland or another channel should be first.</p>
           <div className="btn-row cas-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Castorama audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Castorama audit
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Compare our packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>

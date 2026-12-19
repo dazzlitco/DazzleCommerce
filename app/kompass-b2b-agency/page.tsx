@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Kompass B2B Agency | Global Company Directory Visibility",
-  description: "Kompass agency services for B2B suppliers: Kompass company profile and Booster visibility, product and keyword listings, classification accuracy and inquiry generation across global markets.",
+  title: "Kompass B2B Agency | Global Directory Profile & Booster",
+  description: "Make your Kompass company profile findable across country sites: classification, keywords and Booster judged on inquiries. Request a profile audit.",
   alternates: { canonical: "https://dazzlecommerce.com/kompass-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/kompass-b2b-agency/",
     siteName: "Dazzle Commerce",
-    title: "Kompass B2B Agency | Global Company Directory Visibility",
-    description: "Kompass agency services for B2B suppliers: Kompass company profile and Booster visibility, product and keyword listings, classification accuracy and inquiry generation across global markets.",
+    title: "Kompass B2B Agency | Global Directory Profile & Booster",
+    description: "Make your Kompass company profile findable across country sites: classification, keywords and Booster judged on inquiries. Request a profile audit.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kompass B2B Agency | Global Company Directory Visibility",
-    description: "Kompass agency services for B2B suppliers: Kompass company profile and Booster visibility, product and keyword listings, classification accuracy and inquiry generation across global markets.",
+    title: "Kompass B2B Agency | Global Directory Profile & Booster",
+    description: "Make your Kompass company profile findable across country sites: classification, keywords and Booster judged on inquiries. Request a profile audit.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "What is Kompass and who uses it?",
-    "a": "Kompass is an international B2B company directory and database with country sites worldwide. Buyers, procurement and sales teams use it to find and longlist suppliers by activity, product and location, then contact companies directly."
+    "q": "How do I sell on Kompass if it is a directory?",
+    "a": "You do not transact there. A complete Kompass company profile, correctly classified products and services, and keywords in the languages of your target countries put you in front of buyers researching suppliers; they then email, call or send an inquiry, and the deal happens off-platform."
   },
   {
-    "q": "How do Kompass listings and Booster work?",
-    "a": "Basic company records exist in the directory, with paid Booster products adding keywords, products, languages and ranking visibility; pricing is by quote. We model the upgrade against inquiry and engagement data before recommending it."
+    "q": "What are Kompass seller fees and Booster costs?",
+    "a": "Basic company data may already exist in the database, while profile enhancement and visibility products such as Booster are generally sold by quotation or package depending on country and scope. Ask which country sites, keywords and reporting are included before comparing any price."
   },
   {
-    "q": "Will Kompass guarantee leads or orders?",
-    "a": "No. Kompass supports discovery and longlisting; inquiries and orders depend on profile completeness, classification accuracy, competitiveness and response speed."
+    "q": "Who is eligible for a Kompass company profile?",
+    "a": "Registered B2B companies — manufacturers, distributors, wholesalers and service firms — with verifiable identity, address and activity. Pure consumer sellers and firms that cannot document who they are gain little from a database buyers use for verification."
   },
   {
-    "q": "Why is our Kompass record not generating inquiries?",
-    "a": "Commonly wrong or missing classification codes, thin product/keyword data, stale company details, or no local-language content on the country sites that matter."
+    "q": "Why does Kompass classification matter so much?",
+    "a": "Kompass organises companies by detailed product and service classifications alongside keywords. If your real lines sit under vague or legacy headings, buyers filtering precisely will never meet you, however polished the description."
   },
   {
-    "q": "How important is the classification system?",
-    "a": "Central. Buyers filter by Kompass activity and product classifications, so miscoded records are filtered out before a human ever sees your name. We audit and correct coding first."
+    "q": "What company data do buyers check on Kompass?",
+    "a": "Legal identity, address, executives or contacts, activity, size indicators, export areas and identifiers such as a DUNS number where available. Inconsistencies between Kompass, your website and registries quietly cost trust."
   },
   {
-    "q": "Which country sites should we prioritise?",
-    "a": "The markets you can actually serve, with local-language profile content where buyers search natively. Spreading thinly across every country site wastes budget."
+    "q": "Do I need separate Kompass profiles per country?",
+    "a": "Not separate companies, but country sites and languages matter. We prioritise the markets you can actually supply, localise keywords and descriptions there, and avoid paying for global visibility you cannot service."
   },
   {
-    "q": "Who owns the Kompass profile?",
-    "a": "You do — the company record and inquiry history belong to your business; we manage with the access you grant."
+    "q": "Can Kompass guarantee export leads?",
+    "a": "No. Directory inquiry quality varies widely by sector and country, and some contacts will be researchers or competitors. We score what arrives and tell you when a market is not paying."
   },
   {
-    "q": "Can Kompass run alongside Europages and wlw?",
-    "a": "Yes. Kompass supports global longlisting while Europages and wlw drive European/DACH inquiries; one accurate company dataset can feed all three."
+    "q": "How is Kompass different from Alibaba or wlw?",
+    "a": "Kompass is verification-led and global; Alibaba is product-and-price led, wlw is German-speaking supplier search. Many exporters use Kompass as the credibility layer beneath more transactional channels."
   }
 ];
 
@@ -68,92 +68,269 @@ const heroStats = [
   {
     "icon": "fa-solid fa-globe",
     "value": "Global",
-    "label": "Country sites"
+    "label": "Country directories"
   },
   {
     "icon": "fa-solid fa-sitemap",
     "value": "Classified",
-    "label": "Company data"
+    "label": "Products and services"
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "value": "Directory",
-    "label": "Discovery"
+    "value": "Company",
+    "label": "Data buyers check"
   },
   {
     "icon": "fa-solid fa-envelope-open-text",
-    "value": "Qualified",
-    "label": "Inquiries"
+    "value": "Inquiries",
+    "label": "No checkout"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Kompass is a directory and database — it supports discovery and longlisting, not checkout orders",
-  "Profile accuracy first: correct classification codes, products, keywords and company data, because buyers filter on them",
-  "Booster and visibility spend judged on qualified inquiries and profile engagement by market"
+  "Kompass is a company database with country sites, not a marketplace till: buyers verify who you are, then contact you directly",
+  "Classification and keywords do the heavy lifting — a firm filed under the wrong headings is invisible in every country at once",
+  "Booster and other paid visibility assessed against inquiries and target markets, not directory page views"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { "icon": "fa-solid fa-door-closed", "title": "Profile never completed", "body": "A bare company page with no verification, certifications or export history." },
-  { "icon": "fa-solid fa-file-circle-exclamation", "title": "Specifications missing", "body": "Listings without dimensions, materials, standards or packaging detail." },
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Keywords buyers don't search", "body": "Internal product codes instead of the terms importers type." },
-  { "icon": "fa-solid fa-camera", "title": "Photos below trade bar", "body": "Dark factory snapshots beside competitors' clean product imagery." },
-  { "icon": "fa-solid fa-envelope", "title": "Inquiries answered late", "body": "Buying leads replied to days later, after competitors have quoted." },
-  { "icon": "fa-solid fa-tags", "title": "No MOQ or trade terms", "body": "Buyers unable to judge fit, so they never inquire at all." },
-  { "icon": "fa-solid fa-certificate", "title": "Certifications unproven", "body": "CE, ISO or test claims with no documents uploaded to back them." },
-  { "icon": "fa-solid fa-globe", "title": "Wrong markets targeted", "body": "Listings aimed everywhere, converting nowhere in particular." },
-  { "icon": "fa-solid fa-comments", "title": "Weak quote follow-up", "body": "One price sent, then silence while the buyer decides elsewhere." },
-  { "icon": "fa-solid fa-box-open", "title": "Catalogue out of date", "body": "Discontinued lines listed, new products never added." },
-  { "icon": "fa-solid fa-chart-pie", "title": "No lead-quality view", "body": "Inquiries counted, never qualified, so spend cannot be judged." },
-  { "icon": "fa-solid fa-layer-group", "title": "Marketplaces in silos", "body": "Kompass, Alibaba and trade shows run separately with no shared pipeline." }
+  {
+    "icon": "fa-solid fa-door-closed",
+    "title": "A database entry you never wrote",
+    "body": "Kompass holds legacy company data — old address, departed executives, activities you dropped years ago."
+  },
+  {
+    "icon": "fa-solid fa-file-circle-exclamation",
+    "title": "Filed under the wrong headings",
+    "body": "Classification chosen from a registration form, not from what buyers search today."
+  },
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Keywords in one language only",
+    "body": "English terms on country sites where buyers search in Spanish, French or German."
+  },
+  {
+    "icon": "fa-solid fa-camera",
+    "title": "Identity that does not match",
+    "body": "Name, address or identifiers differing from your website and official registry."
+  },
+  {
+    "icon": "fa-solid fa-envelope",
+    "title": "No export areas",
+    "body": "Buyers cannot tell which countries you supply, so they assume you do not supply theirs."
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Products listed as a paragraph",
+    "body": "Lines buried in description text instead of classified products and services."
+  },
+  {
+    "icon": "fa-solid fa-certificate",
+    "title": "Size and capability blank",
+    "body": "Employees, facilities and certifications missing where buyers screen for substance."
+  },
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Contacts nobody monitors",
+    "body": "Inquiries routed to a former employee or a generic mailbox nobody opens."
+  },
+  {
+    "icon": "fa-solid fa-comments",
+    "title": "Booster bought globally",
+    "body": "Paid visibility in countries you cannot ship to, flattering views and nothing else."
+  },
+  {
+    "icon": "fa-solid fa-box-open",
+    "title": "Duplicate or split entries",
+    "body": "Subsidiaries and old names scattering your presence across the database."
+  },
+  {
+    "icon": "fa-solid fa-chart-pie",
+    "title": "No proof attached",
+    "body": "Certificates, brands and references absent from a profile buyers use to verify."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Never revisited",
+    "body": "A profile built once, then left while ranges, markets and people change."
+  }
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { "num": "01", "icon": "fa-solid fa-gears", "title": "Kompass Account Management", "body": "Profile, membership and the weekly inquiry and listing rhythm.", "href": "/ecommerce-management/" },
-  { "num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Product Listing & Catalog Management", "body": "Specifications, MOQ, certifications and imagery completed to trade standard." },
-  { "num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Kompass SEO & Buyer Discovery", "body": "Keyword research for how global buyers search products and suppliers.", "href": "/ecommerce-seo/" },
-  { "num": "04", "icon": "fa-solid fa-envelope-open-text", "title": "Directory Visibility & Inquiries", "body": "Classification accuracy, Booster visibility and inquiry follow-up systems." },
-  { "num": "05", "icon": "fa-solid fa-rectangle-ad", "title": "Kompass Promotion & Visibility", "body": "Membership tiers and promotional placements modelled against qualified leads.", "href": "/ecommerce-ppc/" },
-  { "num": "06", "icon": "fa-solid fa-camera", "title": "Photography & Creative", "body": "Product, factory and certification imagery that builds buyer trust.", "href": "/ecommerce-creative-content/" },
-  { "num": "07", "icon": "fa-solid fa-arrow-up-right-dots", "title": "Inquiry Conversion Optimization", "body": "Response templates, quote structure and sample follow-up.", "href": "/conversion-rate-optimization/" },
-  { "num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & Export Expansion", "body": "Lead quality by market and category, plus routes across B2B channels.", "href": "/ecommerce-marketing/" }
+  {
+    "num": "01",
+    "icon": "fa-solid fa-gears",
+    "title": "Kompass Profile Correction",
+    "body": "Company data, executives, address and activity brought back to the truth.",
+    "href": "/ecommerce-management/"
+  },
+  {
+    "num": "02",
+    "icon": "fa-solid fa-boxes-stacked",
+    "title": "Classification and Product Listings",
+    "body": "Products and services filed under the headings buyers filter by."
+  },
+  {
+    "num": "03",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "title": "Multilingual Keyword Work",
+    "body": "Search terms per target country, in the language of that country site.",
+    "href": "/ecommerce-seo/"
+  },
+  {
+    "num": "04",
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Inquiry Routing",
+    "body": "Contacts, triage and response templates so directory leads reach sales."
+  },
+  {
+    "num": "05",
+    "icon": "fa-solid fa-rectangle-ad",
+    "title": "Booster and Package Advice",
+    "body": "Visibility proposals judged by country, keyword and inquiry potential.",
+    "href": "/ecommerce-ppc/"
+  },
+  {
+    "num": "06",
+    "icon": "fa-solid fa-camera",
+    "title": "Credibility Assets",
+    "body": "Certificates, facility imagery and company documents buyers can verify.",
+    "href": "/ecommerce-creative-content/"
+  },
+  {
+    "num": "07",
+    "icon": "fa-solid fa-arrow-up-right-dots",
+    "title": "Verification-Stage Conversion",
+    "body": "The evidence and consistency that get you past a buyer’s first check.",
+    "href": "/conversion-rate-optimization/"
+  },
+  {
+    "num": "08",
+    "icon": "fa-solid fa-chart-column",
+    "title": "Country-by-Country Reporting",
+    "body": "Inquiries and quality by market, with weak countries named plainly.",
+    "href": "/ecommerce-marketing/"
+  }
 ];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
 const catalogCards: OpsCard[] = [
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Keyword research from global buyer search behaviour", "Competitor supplier and price-position analysis", "Certification and documentation requirements by market"] },
-  { "icon": "fa-solid fa-align-left", "title": "Listing Content", "items": ["Titles with product, material and application clear", "Full specifications, MOQ, lead time and trade terms", "Certifications and test reports uploaded and referenced", "Copy written for importers comparing suppliers"] },
-  { "icon": "fa-solid fa-sitemap", "title": "Catalogue Structure", "items": ["Product groups matched to how buyers browse categories", "Variants by size, grade and specification", "Company profile with factory, capacity and export history", "Seasonal and new-line architecture kept current"] },
-  { "icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Inquiry tracking by listing, keyword and market", "Unqualified-lead analysis feeding listing fixes", "Slow listings re-written or retired on a cycle", "Continuous updates on a documented cadence"] }
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Data Forensics",
+    "items": [
+      "Existing Kompass entries and duplicates found",
+      "Registry, website and directory data compared",
+      "Classifications audited against real lines"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-align-left",
+    "title": "Company Identity",
+    "items": [
+      "Legal name, address and identifiers aligned",
+      "Executives and contacts who still work there",
+      "Size, facilities and certifications stated",
+      "Export areas you can genuinely serve"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-sitemap",
+    "title": "Classified Offer",
+    "items": [
+      "Products and services under precise headings",
+      "Brands represented, where relevant",
+      "Keywords per country and language",
+      "Legacy activities removed, not hidden"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "title": "Governance",
+    "items": [
+      "One owner for directory data",
+      "Changes pushed when people or lines move",
+      "Country priorities reviewed twice a year",
+      "Duplicates merged or suppressed where possible"
+    ]
+  }
 ];
 
 const operationsLists: string[][] = [
-  ["Account management — profile, verification and membership", "Catalogue maintenance and new-line additions included", "Competitor and market monitoring across B2B platforms"],
-  ["Inquiry inbox coverage within one business day", "Quote, sample and follow-up coordination", "Buyer communication in professional trade English"],
-  ["Promotion and featured-listing maintenance", "Reporting on inquiries, qualification rate and quote pipeline", "Weekly optimization queued by lead impact"]
+  [
+    "Company data and contacts kept accurate",
+    "New lines classified as they launch",
+    "Country-site presence checked"
+  ],
+  [
+    "Inquiries routed to named sales owners",
+    "Researchers separated from real buyers",
+    "Replies in the buyer’s language where we can"
+  ],
+  [
+    "Monthly market note, no vanity metrics",
+    "Booster deliverables verified",
+    "Corrections queued by buyer impact"
+  ]
 ];
 
 const organicLists: string[][] = [
-  ["Keyword research from buyer search behaviour", "Title optimization with product and application terms up front", "Attribute and specification completeness feeding search filters"],
-  ["Category placement done properly", "Imagery quality as a click-through factor in results", "Verified profile and certifications as trust inputs"],
-  ["MOQ and price position against comparable suppliers", "Listings refreshed ahead of trade seasons", "Competitor tracking across B2B marketplaces"]
+  [
+    "Classification headings chosen precisely",
+    "Keywords researched per language",
+    "Synonyms buyers use in each market"
+  ],
+  [
+    "Country sites prioritised by supply ability",
+    "Export areas and sectors explicit",
+    "Profile completeness as a ranking input"
+  ],
+  [
+    "Certificates and brands as trust signals",
+    "Fresh products ahead of sector events",
+    "Rival entries re-checked periodically"
+  ]
 ];
 
 const paidLists: string[][] = [
-  ["Membership tier selection modelled on cost per qualified inquiry", "Featured and promotional listings tested by category", "Buying-lead targeting by market and product fit"],
-  ["Campaign timing around trade fairs and sourcing seasons", "Trade-grade creative and copy for every placement", "Launch support separated from evergreen listings"],
-  ["Spend split across Kompass, Alibaba and Made-in-China", "Promotion measured on qualified inquiries, not clicks", "Budget reallocated by lead quality each quarter"]
+  [
+    "Booster scope read country by country",
+    "Keywords in the proposal challenged",
+    "Free data corrected before paid reach"
+  ],
+  [
+    "Priority markets tested before global spend",
+    "Package length and renewal terms questioned",
+    "Reporting requirements agreed up front"
+  ],
+  [
+    "Cost per qualified inquiry by country",
+    "Markets cut when leads stay poor",
+    "Budget moved to channels that convert"
+  ]
 ];
 
 const healthLists: string[][] = [
-  ["Profile verification and certification status monitoring", "Listing status — rejected or incomplete products", "Inquiry response-time tracking"],
-  ["Quote and sample follow-up monitoring", "Lead qualification rate by market and category", "Competitor pricing and MOQ monitoring"],
-  ["Documentation and compliance maintenance", "Trade-fair and sourcing-season calendar awareness", "Operational reporting with an exception list, not a data dump"]
+  [
+    "Executive and contact changes",
+    "Certificate expiry and address moves",
+    "Duplicate entries reappearing"
+  ],
+  [
+    "Inquiry source and quality by country",
+    "Response time to directory leads",
+    "Competitor and researcher contacts filtered"
+  ],
+  [
+    "Registry changes mirrored promptly",
+    "Sector event calendars per market",
+    "Exceptions reported, not buried"
+  ]
 ];
 
 type CreativeTile = { img: string; alt: string; title: string };
@@ -161,107 +338,264 @@ type CreativeTile = { img: string; alt: string; title: string };
 const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/b2b-hero.webp",
-    "alt": "A warehouse team preparing export shipments",
-    "title": "Export operations"
+    "alt": "A team verifying international company records",
+    "title": "Company identity"
   },
   {
     "img": "/images/b2b-acquisition.webp",
-    "alt": "Buyer acquisition planning on a screen",
-    "title": "Buyer acquisition"
+    "alt": "Products catalogued for export markets",
+    "title": "Classified products"
   },
   {
     "img": "/images/b2b-conversion.webp",
-    "alt": "Conversion funnel charts for B2B leads",
-    "title": "Lead conversion"
+    "alt": "Certificates and registration documents",
+    "title": "Documents"
   },
   {
     "img": "/images/b2b-insight-demand.webp",
-    "alt": "Demand insight charts by market",
-    "title": "Demand insight"
+    "alt": "Quality checks before export shipment",
+    "title": "Quality evidence"
   },
   {
     "img": "/images/mic-tile-custom.webp",
-    "alt": "Custom product samples on a bench",
-    "title": "Custom & OEM"
+    "alt": "Colleagues planning target export countries",
+    "title": "Market selection"
   },
   {
     "img": "/images/mic-tile-drawings.webp",
-    "alt": "Technical drawings and specifications",
-    "title": "Technical drawings"
+    "alt": "Charts of demand by country",
+    "title": "Country demand"
   },
   {
     "img": "/images/b2b-insight-capability.webp",
-    "alt": "Capability assessment documents",
-    "title": "Capability proof"
+    "alt": "Freight prepared for several destinations",
+    "title": "Export logistics"
   },
   {
     "img": "/images/b2b-insight-growth.webp",
-    "alt": "Growth charts for export markets",
-    "title": "Market growth"
+    "alt": "A corporate film introducing a facility",
+    "title": "Company film"
   }
 ];
 
 const creativeLists: string[][] = [
-  ["Clean product photography on plain backgrounds", "Specification and dimension graphics buyers can forward internally", "Factory, line and QC imagery that proves capacity", "Certification documents presented clearly"],
-  ["Company profile visuals matched to export markets", "Trade-fair and campaign creative", "Short factory and product videos for listings", "Catalogue PDFs buyers can download and share"]
+  [
+    "Facility and team photography that looks real",
+    "Certificates and registrations, legible",
+    "Product imagery per classified line",
+    "Company presentation in priority languages"
+  ],
+  [
+    "Brand and reference sheets",
+    "Country-specific capability summaries",
+    "Short corporate video with subtitles",
+    "Documents buyers can forward to compliance"
+  ]
 ];
 
 const journeyLabels = [
-  "Buyer search",
-  "Company profile",
-  "Inquiry",
-  "Quote & order"
+  "Buyer researches",
+  "Company verified",
+  "Inquiry sent",
+  "Negotiation off-platform"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
-  { "title": "Positioning", "items": ["MOQ and price against comparable suppliers", "Target markets chosen, not everywhere at once", "Membership tier matched to category competition"] },
-  { "title": "Presentation", "items": ["Imagery that survives supplier comparison", "Specification and certification clarity", "Lead times and trade terms stated up front"] },
-  { "title": "Trust", "items": ["Verified company profile and documents", "Same-day inquiry responses", "Samples and references handled professionally"] },
-  { "title": "Retention", "items": ["Follow-up rhythm until the buyer decides", "Reorder and range-extension offers", "Reliability that earns the second order"] }
+  {
+    "title": "Consistency",
+    "items": [
+      "Directory, registry and website agree",
+      "Identifiers and address exact",
+      "People named still work there"
+    ]
+  },
+  {
+    "title": "Substance",
+    "items": [
+      "Facilities, size and certifications shown",
+      "Export areas with evidence",
+      "Brands and references stated"
+    ]
+  },
+  {
+    "title": "Reachability",
+    "items": [
+      "Monitored contacts per market",
+      "Replies in the buyer’s language",
+      "Clear next step in every answer"
+    ]
+  },
+  {
+    "title": "Patience",
+    "items": [
+      "Long research cycles respected",
+      "Follow-up without pestering",
+      "Credibility that survives compliance checks"
+    ]
+  }
 ];
 
-const campaignTimeline = ["Plan", "Profile & verification", "Catalogue ready", "Lead launch", "Trade season", "Post-season"];
+const campaignTimeline = [
+  "Data corrected",
+  "Classified",
+  "Countries chosen",
+  "Booster test",
+  "Sector events",
+  "Market review"
+];
 
 const campaignCards: OpsCard[] = [
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar", "items": ["Sourcing seasons and trade fairs planned ahead", "Ranges refreshed before buyer peaks", "Capacity and sample planning against inquiry spikes"] },
-  { "icon": "fa-solid fa-tags", "title": "Promotion Mechanics", "items": ["Featured listings with modelled cost per lead", "Membership upgrades tied to proven categories", "Competitor monitoring during sourcing peaks"] },
-  { "icon": "fa-solid fa-bullhorn", "title": "Campaign Traffic", "items": ["Visibility scaled for trade-fair windows", "Listing refresh ahead of buyer seasons", "New-line support inside peak traffic"] },
-  { "icon": "fa-solid fa-chart-line", "title": "Post-Season", "items": ["Cost per qualified inquiry by category", "Quote-to-order rate from campaign leads", "Learnings fed into the next season plan"] }
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Market Calendar",
+    "items": [
+      "Sector fairs in priority countries",
+      "Budget cycles that drive supplier reviews",
+      "Holiday patterns per region"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Country Focus",
+    "items": [
+      "Visibility concentrated where you deliver",
+      "Localised keywords before events",
+      "New markets entered one at a time"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-bullhorn",
+    "title": "Credibility Pushes",
+    "items": [
+      "Certificates and references refreshed",
+      "Company news where the profile allows",
+      "Agents and partners aligned"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "Review",
+    "items": [
+      "Qualified inquiries by country",
+      "Booster return, honestly stated",
+      "Countries kept, cut or added"
+    ]
+  }
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { "num": "01", "title": "Audit", "body": "Profile completeness, catalogue quality, keywords, certifications and inquiry handling. You keep the document either way." },
-  { "num": "02", "title": "Research", "body": "Buyer keyword and competitor research, plus a lead-economics model with membership costs in it." },
-  { "num": "03", "title": "Build the Strategy", "body": "A twelve-month plan around sourcing seasons, with named owners and target metrics." },
-  { "num": "04", "title": "Optimize & Implement", "body": "Fix profile, listings and response system before buying promotion." },
-  { "num": "05", "title": "Promote & Grow", "body": "Membership and featured visibility timed to buyer demand." },
-  { "num": "06", "title": "Monitor & Scale", "body": "Inquiries, qualification and quotes weekly, then scaling — more categories, or adjacent B2B channels." }
+  {
+    "num": "01",
+    "title": "Find every entry",
+    "body": "We locate your Kompass records, duplicates and country presence, and compare them with official data."
+  },
+  {
+    "num": "02",
+    "title": "Correct the company",
+    "body": "Identity, people, activity and export areas fixed before anyone pays for visibility."
+  },
+  {
+    "num": "03",
+    "title": "Classify the offer",
+    "body": "Products and services placed under precise headings, with keywords per priority language."
+  },
+  {
+    "num": "04",
+    "title": "Choose countries",
+    "body": "Markets you can supply get attention; the rest are deliberately left quiet."
+  },
+  {
+    "num": "05",
+    "title": "Wire up inquiries",
+    "body": "Monitored contacts, triage and templates so research-stage leads are handled well."
+  },
+  {
+    "num": "06",
+    "title": "Test Booster carefully",
+    "body": "Paid visibility in proven markets only, reviewed on qualified inquiries."
+  }
 ];
 
 const fitRows = [
-  { "goal": "Start generating export leads", "fit": "Profile, verification and catalogue built to trade standard." },
-  { "goal": "Fix listings that get no inquiries", "fit": "Specifications, keywords, MOQ and imagery completed." },
-  { "goal": "Improve buyer discovery", "fit": "Kompass SEO plus category placement and profile trust signals." },
-  { "goal": "Qualify leads faster", "fit": "Inquiry triage, response templates and quote follow-up." },
-  { "goal": "Win sourcing seasons", "fit": "Listings and promotion ready before trade peaks." },
-  { "goal": "Prove credibility", "fit": "Certifications, factory imagery and verified documentation." },
-  { "goal": "Judge membership ROI", "fit": "Cost per qualified inquiry by category and market." },
-  { "goal": "Expand across B2B channels", "fit": "Kompass alongside Alibaba and Made-in-China on one catalogue plan." }
+  {
+    "goal": "Buyers find outdated company data",
+    "fit": "Profile correction and duplicate clean-up across Kompass."
+  },
+  {
+    "goal": "Invisible under your real products",
+    "fit": "Classification and keyword rebuild, per language."
+  },
+  {
+    "goal": "Entering two or three export markets",
+    "fit": "Country-focused presence instead of global scatter."
+  },
+  {
+    "goal": "A Booster proposal on your desk",
+    "fit": "Independent judgement on scope, countries and terms."
+  },
+  {
+    "goal": "Compliance checks stalling deals",
+    "fit": "Consistent identity, documents and identifiers."
+  },
+  {
+    "goal": "Distributors researching you first",
+    "fit": "Credibility layer that supports agent recruitment."
+  },
+  {
+    "goal": "Subsidiaries muddling the picture",
+    "fit": "Entries organised so buyers reach the right entity."
+  },
+  {
+    "goal": "Directory leads going nowhere",
+    "fit": "Routing, scoring and honest market reporting."
+  }
 ];
 
 const whyUs = [
-  { "icon": "fa-solid fa-globe", "title": "Global B2B Focus", "body": "Kompass buyers shortlist on specification, MOQ and credibility; we build listings that win that comparison." },
-  { "icon": "fa-solid fa-handshake", "title": "Honest About Leads", "body": "Kompass delivers inquiries, not orders; we say so and optimize everything after the inquiry." },
-  { "icon": "fa-solid fa-list-check", "title": "Specification Discipline", "body": "Product data treated as conversion work, not admin." },
-  { "icon": "fa-solid fa-envelope-open-text", "title": "Fast Inquiry Handling", "body": "Same-business-day responses, because the first credible quote usually wins." },
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar Discipline", "body": "Sourcing seasons planned well ahead rather than reactively." },
-  { "icon": "fa-solid fa-chart-line", "title": "Lead-Quality Data", "body": "Qualification rate and quote pipeline drive decisions, not raw inquiry counts." },
-  { "icon": "fa-solid fa-file-invoice", "title": "Transparent Reporting", "body": "Cost per qualified inquiry — less flattering, more useful." },
-  { "icon": "fa-solid fa-layer-group", "title": "Multi-Channel Capability", "body": "Kompass alongside Alibaba and Made-in-China, with one catalogue and pipeline." }
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Data Before Decoration",
+    "body": "We fix the record buyers verify, then worry about presentation."
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "Classification Obsession",
+    "body": "Headings and keywords are the targeting on Kompass."
+  },
+  {
+    "icon": "fa-solid fa-list-check",
+    "title": "Country Discipline",
+    "body": "Visibility only where you can deliver and reply."
+  },
+  {
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Multilingual Realism",
+    "body": "Priority languages done well, not forty done badly."
+  },
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "No Lead Guarantees",
+    "body": "Directory quality varies; we score it and say so."
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "Proposal Scrutiny",
+    "body": "Booster scope questioned line by line."
+  },
+  {
+    "icon": "fa-solid fa-file-invoice",
+    "title": "Consistency Checks",
+    "body": "Registry, website and directory kept in agreement."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Your Data, Your Control",
+    "body": "Profile ownership and inquiry history stay with you."
+  }
 ];
 
 type CaseStudy = {
@@ -281,76 +615,76 @@ type CaseStudy = {
 const cases: CaseStudy[] = [
   {
     "name": "Atlas Industrial Group",
-    "sub": "Kompass — industrial equipment",
+    "sub": "Illustrative example — industrial group, several entities",
     "img": "/images/mic-case-weiland.webp",
-    "alt": "Atlas classification audit",
-    "gallery": "Atlas classification audit",
-    "challenge": "Miscoded activity classifications kept the company out of buyer filters.",
-    "services": "Classification, profile and keywords.",
-    "strategy": "Recode activities and products, complete company data across key country sites.",
-    "result": "Profile engagement and inquiries from target markets.",
+    "alt": "Illustrative duplicate clean-up",
+    "gallery": "Illustrative scenario",
+    "challenge": "Old names and subsidiaries scattered across Kompass, with buyers reaching a closed office.",
+    "services": "Data forensics and profile correction.",
+    "strategy": "Entries organised, contacts fixed, classifications aligned to current lines.",
+    "result": "Illustrative outcome: inquiries landing with the right entity first time.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "One",
+        "label": "Clear identity"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Current",
+        "label": "Contacts"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Fewer",
+        "label": "Dead ends"
       }
     ]
   },
   {
     "name": "Helvetia Components",
-    "sub": "Kompass — electronic components",
+    "sub": "Illustrative example — components maker entering Iberia",
     "img": "/images/mic-case-kaisen.webp",
-    "alt": "Helvetia Booster visibility programme",
-    "gallery": "Helvetia Booster visibility programme",
-    "challenge": "Accurate record, no visibility products, buried under larger rivals.",
-    "services": "Booster, products and languages.",
-    "strategy": "Add product keywords and local-language content in priority markets.",
-    "result": "Longlist appearances up in DACH and France.",
+    "alt": "Illustrative country focus",
+    "gallery": "Illustrative scenario",
+    "challenge": "Global English visibility, near-zero presence in the two markets the firm could actually serve.",
+    "services": "Localised keywords and country priorities.",
+    "strategy": "Spanish and Portuguese terms, export areas and certificates published.",
+    "result": "Illustrative outcome: fewer countries, more relevant research-stage inquiries.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Focused",
+        "label": "Markets"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Local",
+        "label": "Keywords"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Better",
+        "label": "Lead fit"
       }
     ]
   },
   {
     "name": "Iberia Food Machinery",
-    "sub": "Kompass — food processing equipment",
+    "sub": "Illustrative example — food machinery exporter",
     "img": "/images/mic-case-nordray.webp",
-    "alt": "Iberia multi-country profile build",
-    "gallery": "Iberia multi-country profile build",
-    "challenge": "Spanish-only profile invisible on the country sites buyers actually used.",
-    "services": "Profile localisation and data accuracy.",
-    "strategy": "Localise profiles for priority European markets with certifications.",
-    "result": "Export inquiries from two new countries.",
+    "alt": "Illustrative Booster test",
+    "gallery": "Illustrative scenario",
+    "challenge": "A broad paid package produced views from countries with no delivery route.",
+    "services": "Package review and inquiry scoring.",
+    "strategy": "Spend narrowed to serviceable markets, leads scored monthly.",
+    "result": "Illustrative outcome: a smaller bill and a pipeline sales would open.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Narrower",
+        "label": "Spend"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Scored",
+        "label": "Inquiries"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Honest",
+        "label": "Reporting"
       }
     ]
   }
@@ -398,8 +732,8 @@ export default function KompassB2bAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Kompass B2B Agency</Pill>
-              <h1>Kompass Agency for Global B2B Visibility</h1>
-              <p className="lead">Kompass is one of the world's long-established B2B company directories, with country sites across Europe and beyond and a classification system buyers and sales teams use to build supplier longlists. It is a directory and data platform, not a transactional marketplace: value comes from an accurate, complete, well-classified profile that surfaces in the right searches. We build and run Kompass presences — including Booster visibility — that turn directory discovery into inquiries.</p>
+              <h1>Kompass Agency for Companies Buyers Verify Before They Call</h1>
+              <p className="lead">Kompass is a global company database with country directories, used by buyers, distributors and compliance teams to find and verify B2B suppliers. Nothing is bought on the platform. A researcher filters by classification and country, checks your identity, size, certifications and export areas, and only then makes contact. We make that record accurate, findable in the right languages and worth trusting — then judge any paid Booster on inquiries, not views.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -418,7 +752,7 @@ export default function KompassB2bAgencyPage() {
               <div className="hero-img">
                 <Image
                   src="/images/b2b-conversion.webp"
-                  alt="A warehouse team preparing export shipments"
+                  alt="An export team checking company data across international markets"
                   width={1920}
                   height={1280}
                   priority
@@ -449,8 +783,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Kompass seller challenges we solve</h2>
-            <p className="lead">Kompass records are only as good as their data: wrong classification or stale company details quietly remove you from buyer longlists before price is ever discussed.</p>
+            <h2>The Kompass record buyers find before you do</h2>
+            <p className="lead">Most Kompass problems predate your marketing: legacy data, wrong headings and contacts who left. Twelve common versions, each quietly costing shortlist places.</p>
           </div>
           <div className="kmp-prob-grid">
             {problems.map((pr) => (
@@ -475,8 +809,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Kompass services</h2>
-            <p className="lead">Eight services covering the whole B2B lead operation. Profile credibility, listing completeness and inquiry handling gate everything else, so that is where the work starts.</p>
+            <h2>Correcting, classifying and localising your profile</h2>
+            <p className="lead">Eight services in data order. Identity and classification first, because paid visibility on a wrong record simply broadcasts the error.</p>
           </div>
           <div className="kmp-services-grid">
             {services.map((sv) => (
@@ -487,7 +821,7 @@ export default function KompassB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="kmp-closing">Selling B2B elsewhere too? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="kmp-closing">Pairing credibility with product-led channels? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 
@@ -498,11 +832,11 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Inquiry response speed and catalogue freshness are the two things that most often hold a supplier back.</p>
+            <h2>Directory housekeeping across country sites</h2>
+            <p className="lead">People move, lines change, duplicates reappear. A directory profile needs an owner and a rhythm, which this provides.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="kmp-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Kompass.</p>
+          <p className="kmp-closing">The same maintenance discipline as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to company data.</p>
         </div>
       </section>
 
@@ -513,8 +847,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because buyers shortlist suppliers from listings before any conversation starts.</p>
+            <h2>Classification: where Kompass visibility is won</h2>
+            <p className="lead">Kompass buyers filter precisely. This work files your products and services where those filters can actually find them.</p>
           </div>
           <div className="kmp-ops-grid">
             {catalogCards.map((c) => (
@@ -524,7 +858,7 @@ export default function KompassB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="kmp-closing">On the last few exporters we took on, listings had no MOQ or lead time. Adding both is usually free inquiry quality.</p>
+          <p className="kmp-closing">Correcting classification and export areas is usually free and frequently the whole problem.</p>
         </div>
       </section>
 
@@ -535,11 +869,11 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Kompass search &amp; organic visibility</h2>
-            <p className="lead">Kompass discovery mixes classification filters, company records, product keywords and country sites. Keywords alone address one of four.</p>
+            <h2>Keywords in the language of each market</h2>
+            <p className="lead">Country sites mean country languages. Keywords researched per market beat one English list pasted everywhere.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="kmp-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="kmp-closing">Database search is not web search; our Google-side method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -550,11 +884,11 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Kompass advertising &amp; paid growth</h2>
-            <p className="lead">Paid levers on Kompass centre on membership tiers and featured visibility. Timing them to sourcing seasons matters more than spend.</p>
+            <h2>Kompass seller fees and Booster, without the sales gloss</h2>
+            <p className="lead">Enhancement and Booster-style visibility are generally packaged and quoted, so scope — countries, keywords, reporting — is where value hides or leaks.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="kmp-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="kmp-closing">Our approach to any paid visibility is set out on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -565,8 +899,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in B2B comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Evidence a compliance-minded buyer can file</h2>
+            <p className="lead">Real facilities, real certificates, real people. On a verification platform, stock-photo polish can work against you.</p>
           </div>
           <div className="kmp-tiles-grid">
             {creativeTiles.map((t) => (
@@ -583,7 +917,7 @@ export default function KompassB2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="kmp-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="kmp-closing">Company documents and facility imagery come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -594,8 +928,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control the buyer, so optimization means everything upstream — and on Kompass, specification clarity, credibility and response speed do much of the selling.</p>
+            <h2>Passing the verification check</h2>
+            <p className="lead">The sale happens later and elsewhere. Kompass decides whether you survive the first check, and consistency is the currency.</p>
           </div>
           <div className="kmp-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -619,7 +953,7 @@ export default function KompassB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="kmp-closing kmp-closing-navy">A supplier that only chases inquiry volume drowns in unqualified leads. Building qualification into listings is often worth more.</p>
+          <p className="kmp-closing kmp-closing-navy">A thousand directory views from countries you cannot ship to are worth less than one verified inquiry.</p>
         </div>
       </section>
 
@@ -630,8 +964,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Verification status, response times and lead quality affect buyer trust and pipeline directly.</p>
+            <h2>Duplicates, departures and data drift</h2>
+            <p className="lead">Data drift is slow and invisible until a buyer emails a former employee. We watch for it on a schedule.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -644,8 +978,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The trade calendar concentrates around sourcing seasons and major trade fairs. Planning listings and promotion around them decides a large share of the year.</p>
+            <h2>Fairs and budget cycles, country by country</h2>
+            <p className="lead">Supplier reviews cluster around fairs and budget cycles that differ by country. Presence planned per market beats global noise.</p>
           </div>
           <div className="kmp-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -665,7 +999,7 @@ export default function KompassB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="kmp-closing">Sourcing peaks are won on catalogue and documentation preparation, not last-minute upgrades. Treating trade season as a normal month is the common mistake.</p>
+          <p className="kmp-closing">Country focus is prepared before sector events, not improvised during them.</p>
         </div>
       </section>
 
@@ -676,8 +1010,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Kompass growth process</h2>
-            <p className="lead">Six steps. Profile credibility and catalogue completeness sit at the front, because nothing else can start until buyers can find and trust you.</p>
+            <h2>How to sell on Kompass when nothing is sold there</h2>
+            <p className="lead">Six steps from inherited database entry to a classified, localised profile with inquiries routed to sales.</p>
           </div>
           <div className="kmp-steps-grid">
             {steps.map((st) => (
@@ -688,7 +1022,7 @@ export default function KompassB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="kmp-closing">Buying promotion for incomplete listings is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="kmp-closing">Never pay to amplify a record you have not read. Correction first, Booster second.</p>
         </div>
       </section>
 
@@ -699,12 +1033,12 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Kompass services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Start from the visibility gap you have</h2>
+            <p className="lead">Outdated data, wrong headings and unserviceable global spend need different fixes. Find your row.</p>
           </div>
           <div className="kmp-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>The visibility gap</h4>
+            <h4>The Kompass fix</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`kmp-compare-row${i % 2 === 1 ? " kmp-compare-row-alt" : ""}`} key={r.goal}>
@@ -722,8 +1056,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Kompass</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why exporters trust us with company data</h2>
+            <p className="lead">Eight reasons about accuracy and restraint. If you want guaranteed leads, we are the wrong agency and will say so.</p>
           </div>
           <div className="kmp-why-grid">
             {whyUs.map((w) => (
@@ -743,8 +1077,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Kompass results &amp; case studies</h2>
-            <p className="lead">Three exporters with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Kompass scenarios</h2>
+            <p className="lead">Illustrative scenarios based on typical Kompass situations, labelled as such — not client case studies with invented numbers.</p>
           </div>
           <div className="kmp-case-grid">
             {cases.map((c) => (
@@ -798,8 +1132,8 @@ export default function KompassB2bAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Kompass FAQs</h2>
-            <p className="lead">Eight questions that come up in most Kompass conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Kompass questions, answered</h2>
+            <p className="lead">Eligibility, fees, classification and DUNS-style identifiers. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -808,8 +1142,8 @@ export default function KompassB2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section kmp-page final-cta-blue kmp-cta">
         <div className="container">
-          <h2>Find out what your company could do on Kompass</h2>
-          <p className="lead">Book an Kompass audit. We will review profile credibility, catalogue quality, keywords, certifications and inquiry handling, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>See your company as Kompass shows it</h2>
+          <p className="lead">Book a Kompass audit. We will pull your entries, check classification and countries, and show you exactly what a buyer sees.</p>
           <div className="btn-row kmp-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your Kompass audit

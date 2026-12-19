@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "BigBasket Seller Management Agency | Online Grocery Growth in India",
-  description: "BigBasket seller and brand management for online grocery in India: onboarding readiness, catalogue and pack-size strategy, search visibility, offers, availability and retail media.",
+  title: "BigBasket Seller Management | Planned Grocery in India",
+  description: "BigBasket brand management: Tata-era online grocery, slotted weekly baskets, bbnow top-ups, private-label rivalry, unit pricing and city supply.",
   alternates: { canonical: "https://dazzlecommerce.com/bigbasket-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/bigbasket-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "BigBasket Seller Management Agency | Online Grocery Growth in India",
-    description: "BigBasket seller and brand management for online grocery in India: onboarding readiness, catalogue and pack-size strategy, search visibility, offers, availability and retail media.",
+    title: "BigBasket Seller Management | Planned Grocery in India",
+    description: "BigBasket brand management: Tata-era online grocery, slotted weekly baskets, bbnow top-ups, private-label rivalry, unit pricing and city supply.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BigBasket Seller Management Agency | Online Grocery Growth in India",
-    description: "BigBasket seller and brand management for online grocery in India: onboarding readiness, catalogue and pack-size strategy, search visibility, offers, availability and retail media.",
+    title: "BigBasket Seller Management | Planned Grocery in India",
+    description: "BigBasket brand management: Tata-era online grocery, slotted weekly baskets, bbnow top-ups, private-label rivalry, unit pricing and city supply.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can any brand sell on BigBasket?",
-    "a": "Not by simply opening a store. BigBasket is an Indian online grocer: brands and sellers are onboarded through its commercial process, assortment is ranged by city and fulfilment model, and availability depends on supply into that network. We prepare the pitch, catalogue and supply readiness, but listing and ranging decisions sit with BigBasket."
+    "q": "How to sell on BigBasket — can I just register as a seller?",
+    "a": "BigBasket is an online grocer with a curated range, not an open marketplace with a sign-up button that puts you live. Brands and suppliers go through its category teams: product and pricing proposal, quality and compliance checks, commercial terms, then city-by-city ranging into its warehouses. We prepare that case and run what follows, but BigBasket decides what its shelves carry."
   },
   {
-    "q": "How do BigBasket commercial terms work?",
-    "a": "Terms are generally negotiated rather than published: margins or commissions, listing and marketing costs, and offer funding vary by category and agreement. We model contribution per order — margin, offer funding, media and wastage included — before committing to a range or promotion."
+    "q": "Who is eligible to supply BigBasket?",
+    "a": "Generally a GST-registered business with the licences its category needs — FSSAI for food above all — compliant labels and barcodes, dependable case supply into city warehouses, and pricing that survives comparison with BigBasket's own labels. Fresh and chilled suppliers face extra quality, grading and cold-chain scrutiny. Eligibility is practical as much as legal: can you fill orders, at spec, every week?"
   },
   {
-    "q": "How is BigBasket different from quick commerce?",
-    "a": "BigBasket's core strength is the planned grocery basket — wider assortment and scheduled delivery — alongside faster options in many cities. Pack architecture should serve weekly and monthly shops as well as top-up missions, not only urgent ones."
+    "q": "What are BigBasket seller fees?",
+    "a": "There is no published commission table to quote. Supplier economics are negotiated and typically combine the margin BigBasket earns, promotion and visibility funding, and sometimes listing or activation support, varying by category and brand strength. We model your net per case — after offers, wastage allowances and logistics to their warehouses — before you sign, rather than inventing a fee percentage."
   },
   {
-    "q": "Why is our product not selling on BigBasket?",
-    "a": "Usually availability, pack economics or search position: out of stock in key cities, a pack priced uncompetitively per unit, or buried below competitors and private label in category search."
+    "q": "How is BigBasket different from Zepto or Blinkit?",
+    "a": "Tempo and basket. BigBasket was built on the planned weekly and monthly shop: big baskets, chosen delivery slots, staples by the kilo and careful unit-price comparison. bbnow adds a faster top-up layer, but the centre of gravity is still the household's main grocery order — which rewards value packs, subscriptions and reliability over midnight urgency."
   },
   {
-    "q": "Which categories suit BigBasket?",
-    "a": "Groceries, fresh, staples, snacks, beverages, personal care, household essentials and other planned-basket categories tend to suit it well. Narrow impulse ranges may need a different channel mix."
+    "q": "Will I be competing with BigBasket's own brands?",
+    "a": "In many staples, yes. Labels such as Fresho and BB Royal sit exactly where a branded atta, dal or dry-fruit range wants to be, often at sharp unit prices. That is not a reason to stay away; it is a reason to arrive with a clear difference — origin, grade, fortification, regional taste — and packs that make the comparison fair."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "BigBasket's network handles fulfilment and last-mile delivery. Your responsibility is supply quality, shelf-life, packaging integrity and keeping the agreed assortment in stock."
+    "q": "What does Tata ownership change for suppliers?",
+    "a": "BigBasket sits within Tata Digital and the Tata Neu ecosystem, which brings loyalty currency, cross-promotion and a more corporate procurement discipline. Expect structured category reviews, service-level expectations and promotional calendars planned well ahead. Brands that treat it like a casual listing tend to be surprised; brands that plan quarterly tend to do well."
   },
   {
-    "q": "Who owns the brand presence on BigBasket?",
-    "a": "You do. Your brand, catalogue content and commercial relationship sit with your business. We operate as your partner, and content, pricing history and documentation stay with you if the relationship ends."
+    "q": "Which pack sizes belong here?",
+    "a": "The ones a household budgets for: monthly staples, family packs, buy-two formats and the sizes that win on price per kilo or litre. Keep the tiny trial pack for quick commerce if you must, but on BigBasket the shopper is doing arithmetic, and your ladder should help them do it in your favour."
   },
   {
-    "q": "Can you manage BigBasket alongside Zepto and Blinkit?",
-    "a": "Yes, and most Indian grocery brands need channel harmony: one assortment and pricing plan across online grocery and quick commerce so channels do not undercut each other."
+    "q": "Who delivers, and who owns quality complaints?",
+    "a": "BigBasket runs warehousing, slotted delivery and customer service. You own what arrives at their dock: grade, shelf life, pack integrity and honest weights. Fresh complaints in particular travel back to the supplier quickly, so quality discipline is commercial protection."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "value": "+36%",
-    "label": "Basket penetration"
+    "value": "Slotted",
+    "label": "Delivery windows shoppers plan around"
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "value": "95%",
-    "label": "City availability"
+    "value": "bbnow",
+    "label": "The faster top-up layer"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "2.5x",
-    "label": "Offer conversion"
+    "value": "Tata Neu",
+    "label": "The ecosystem around the basket"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "4.6",
-    "label": "Product rating held"
+    "value": "Per kilo",
+    "label": "How your price is really judged"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: BigBasket is an Indian online grocer — brands are onboarded and ranged by city, not self-listed overnight",
-  "Availability and unit-price competitiveness treated as ranking inputs, not supply-chain footnotes",
-  "Pack sizes and prices built for planned weekly baskets as well as top-up missions"
+  "Planned grocery first: weekly and monthly baskets, chosen slots and unit-price arithmetic — with bbnow handled as the top-up layer it is",
+  "Private label faced squarely: Fresho and BB Royal are on the shelf beside you, so differentiation is designed, not hoped for",
+  "Warehouse-grade supply discipline — case specs, shelf life and fill rates that survive a Tata-era category review"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-camera",
-    "title": "Onboarding with no pitch",
-    "body": "Approaching BigBasket with no category story, supply plan or city priorities."
+    "title": "Pitched like quick commerce",
+    "body": "Trial packs and urgency language sent to a grocer whose shoppers plan the month and compare price per kilo."
   },
   {
     "icon": "fa-solid fa-share-nodes",
-    "title": "Out of stock where it matters",
-    "body": "Ranged on paper, unavailable in the cities that drive basket volume."
+    "title": "Beaten by the house label",
+    "body": "A branded staple priced against BB Royal with no stated reason — grade, origin or quality — to pay more."
   },
   {
     "icon": "fa-solid fa-shirt",
-    "title": "Pack economics uncompetitive",
-    "body": "Per-unit pricing that loses to competitors and private label on the same screen."
+    "title": "Unit price nobody checked",
+    "body": "A pack that looks competitive until the per-100g figure beside it tells the shopper otherwise."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing copied from other channels",
-    "body": "Prices that ignore grocery margins, offers and wastage economics."
+    "title": "Slots missed at the warehouse",
+    "body": "Deliveries that arrive late, short or out of spec, so the chosen evening slot has nothing to pick."
   },
   {
     "icon": "fa-solid fa-users-slash",
-    "title": "Buried in category search",
-    "body": "Weak titles and attributes while competitors own the first screen."
+    "title": "Fresh quality drift",
+    "body": "Grading and shelf life that slip a little each week until complaints and rejections do the talking."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Offers with no contribution model",
-    "body": "Discounts funded blindly, volume up and contribution per order down."
+    "title": "Offers without a basket logic",
+    "body": "Discounts on single lines while BigBasket shoppers respond to thresholds, combos and monthly savings."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Shelf-life and quality issues",
-    "body": "Short-dated or poorly packed supply creating waste and delisting risk."
+    "title": "Monthly cycle ignored",
+    "body": "Promotions timed randomly instead of to salary week, when the big staple order is actually placed."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Product names missing the words Indian shoppers actually type."
+    "title": "Search terms from the factory",
+    "body": "Titles in trade language while households search by dish, region, diet and the name their mother uses."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Festive peaks missed",
-    "body": "Diwali, monsoon and wedding-season demand skipped because supply was not planned."
+    "title": "Regional taste flattened",
+    "body": "One national range for a grocer whose cities cook differently — rice, oils, spices and snacks included."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Ratings and reviews ignored",
-    "body": "Quality feedback sitting unanswered while repeat purchase quietly falls."
+    "title": "bbnow treated as the whole shop",
+    "body": "Chasing minutes while the planned basket, where the volume sits, goes unmanaged."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No city-level view",
-    "body": "National averages hiding the cities where sales actually happen."
+    "title": "Category reviews unprepared",
+    "body": "Arriving at a Tata-era review with anecdotes instead of fill rate, sell-through and complaint data."
   },
   {
     "icon": "fa-solid fa-clock",
-    "title": "Managed in spare moments",
-    "body": "Availability, offers and content squeezed around everything else."
+    "title": "Subscriptions and repeats neglected",
+    "body": "Winning the first monthly order and doing nothing to become the default second one."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "BigBasket Brand Management",
-    "body": "Onboarding readiness, assortment planning, availability rhythm and the weekly operating routine.",
+    "title": "BigBasket Supplier Onboarding",
+    "body": "Category proposal, quality and compliance file, case specs and a city sequence buyers can approve.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Catalogue & Listing Management",
-    "body": "Titles, pack sizes, attributes, images and compliance completed for every SKU."
+    "title": "Warehouse Availability & Fill Rate",
+    "body": "Purchase orders, slot adherence and shelf-life cover tracked city by city, before salary week tests them."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "BigBasket SEO & Search Visibility",
-    "body": "Keyword research for how Indian shoppers search grocery and essentials on BigBasket.",
+    "title": "Grocery Search & Smart Basket Presence",
+    "body": "Titles and attributes for dish, diet and regional searches — and the repeat lists shoppers reorder from.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Offers & Retail Media",
-    "body": "Offer construction and sponsored placements where available, modelled on contribution.",
+    "title": "Monthly Offers & Visibility",
+    "body": "Thresholds, combos and sponsored placements timed to the big shop, funded against case economics.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Festive & Event Management",
-    "body": "Festive, monsoon and seasonal moments planned with supply ready in the right cities."
+    "title": "Salary-Week & Festival Planning",
+    "body": "Monthly staples, Diwali, Pongal, Onam, Ramadan and regional calendars planned as supply events."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Pack shots, lifestyle imagery and campaign creative that earn the tap at feed speed.",
+    "title": "Pack and Label Creative",
+    "body": "Imagery that shows grade, quantity and origin clearly enough to justify a premium over house labels.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Pack, price and offer architecture that turns search into larger baskets.",
+    "title": "Unit-Price & Pack Architecture",
+    "body": "Family, monthly and combo formats arranged so the per-kilo comparison works for you.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Grocery Strategy",
-    "body": "Availability, sell-through by city and multi-channel grocery planning.",
+    "title": "Basket and Repeat Analytics",
+    "body": "Sell-through, repeat intervals and offer payback read by city, category and basket role.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Study the household",
     "items": [
-      "Keyword research from shopper search behaviour",
-      "Competitor and private-label price analysis by city",
-      "Category, labelling and compliance requirement mapping"
+      "Weekly versus monthly missions by category",
+      "House-label prices and pack sizes, line by line",
+      "Regional preferences in rice, oil, spice and snacks"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Describe like a grocer",
     "items": [
-      "Titles with brand, product and pack size clear",
-      "Ingredients, nutrition and usage detail in full",
-      "Shelf-life and storage information stated",
-      "Copy written for shoppers comparing unit prices"
+      "Grade, origin, variety and net weight up front",
+      "FSSAI, nutrition and allergen detail complete",
+      "Storage and shelf life a home cook can use",
+      "Regional names where shoppers search by them"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Build the monthly ladder",
     "items": [
-      "SKU setup and category placement",
-      "Pack-size ladder for weekly and monthly baskets",
-      "Image standards across the range",
-      "New-launch readiness and city rollout plan"
+      "Family and monthly formats as the heroes",
+      "Combos that complete a dish or a week",
+      "Case configurations warehouses can receive cleanly",
+      "bbnow-suitable lines identified, not assumed"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Tend the shelf",
     "items": [
-      "Availability tracking by city",
-      "Slow-SKU repricing and delisting cycle",
-      "Search-to-order conversion reviewed weekly",
-      "Continuous updates on a documented cycle"
+      "Out-of-stock and delisted lines caught weekly",
+      "Unit prices rechecked as rivals and house labels move",
+      "Slow regional lines rotated rather than left to age",
+      "Repeat-list presence protected through availability"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Brand management — assortment, cities and availability",
-    "Supply and fulfilment-centre stock monitoring",
-    "Pricing and competitor monitoring by city"
+    "1. Qualify — GST, FSSAI or category licences, labels, barcodes, case specs",
+    "2. Propose to the category team: range, cities, pricing versus house labels",
+    "3. Pass quality checks and agree margin, offers and service levels"
   ],
   [
-    "Festive and seasonal supply planning",
-    "Operational monitoring — availability, quality and ratings",
-    "Inventory coordination including shelf-life management"
+    "4. Set up catalogue data — weights, grades, shelf life, images, taxes",
+    "5. Supply the first city warehouses and prove fill rate at spec",
+    "6. Survive salary week without gaps before asking for more cities"
   ],
   [
-    "Offer and campaign maintenance",
-    "Performance reporting on sales, availability and contribution",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "7. Earn search and repeat-list presence through availability and ratings",
+    "8. Layer monthly offers, combos and visibility where economics allow",
+    "9. Add bbnow lines and new cities on sell-through evidence"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from shopper search behaviour",
-    "Title optimization with brand and pack size up front",
-    "Attribute completeness, which feeds search filtering"
+    "Dish, diet and regional search language in titles",
+    "Variety, grade and weight attributes completed",
+    "Category placement a home cook would browse"
   ],
   [
-    "Availability keeping products visible and orderable",
-    "Category placement and collection presence",
-    "Ratings and reviews as standing trust inputs"
+    "In stock for the chosen slot — visibility's first condition",
+    "Repeat and smart-basket lists defended by reliability",
+    "Ratings earned on freshness and honest weights"
   ],
   [
-    "Unit-price position against comparable packs",
-    "Pack-shot quality as a click-through factor",
-    "Competitor and private-label tracking by city"
+    "Unit price positioned deliberately against house labels",
+    "Pack imagery that proves grade at a glance",
+    "Rival and private-label moves tracked monthly"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Offer structure by margin and stock position",
-    "Bundle and threshold offers that lift basket size",
-    "Sponsored placements where available, tested by category"
+    "Negotiated retail margin, varying by category and brand",
+    "Possible listing, activation or sampling support in the deal",
+    "Promotion funding for monthly offers and combos"
   ],
   [
-    "Offer timing built around festive and payday peaks",
-    "Search and click analysis reviewed weekly",
-    "Launch support separated from evergreen availability work"
+    "Sponsored search and category visibility where offered",
+    "Threshold and bank-offer participation, costed in advance",
+    "Tata Neu-linked promotions assessed on net, not noise"
   ],
   [
-    "Discount funding modelled against margin",
-    "Channel-level split across BigBasket, Zepto and Blinkit",
-    "Promotion measured on contribution, not gross sales"
+    "Your logistics to city warehouses and quality rejections",
+    "Wastage and near-expiry exposure, especially in fresh",
+    "Net per case modelled before terms — no published fee card exists"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and complaint monitoring",
-    "Listing status — delisted, flagged or non-compliant SKUs",
-    "Availability by city and fulfilment model"
+    "Fill rate and on-time, in-spec delivery by warehouse",
+    "Availability through salary week and festival peaks",
+    "Rejections and their causes, named and fixed"
   ],
   [
-    "Quality and wastage tracking with cause analysis",
-    "Inventory age and shelf-life monitoring",
-    "Pricing monitoring across comparable brands"
+    "Shelf life on arrival; fresh grading consistency",
+    "Complaints and ratings read by city and batch",
+    "Near-expiry stock before it becomes a write-off"
   ],
   [
-    "Labelling and policy compliance maintenance",
-    "Festive and promotion calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Unit-price gaps versus Fresho, BB Royal and branded rivals",
+    "Offer spend against incremental cases, not gross sales",
+    "A category-review pack ready before anyone asks"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fdb-freshness.webp",
     "alt": "A courier carrying a cardboard box of fresh vegetables",
-    "title": "Fresh delivery promise"
+    "title": "Fresh, graded honestly"
   },
   {
     "img": "/images/fdb-insight-cro.webp",
     "alt": "A table covered with fresh vegetables",
-    "title": "Fresh category imagery"
+    "title": "Vegetables for the week"
   },
   {
     "img": "/images/case-studies-verdano-foods.webp",
     "alt": "Shelves of jars and pouches of pantry foods in a shop",
-    "title": "Pantry range presentation"
+    "title": "Pantry shelves that compare well"
   },
   {
     "img": "/images/fdb-subscription.webp",
     "alt": "A gourmet subscription box packed with pastries, fruit and chocolate",
-    "title": "Planned basket building"
+    "title": "The monthly combo box"
   },
   {
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare products and a jade roller laid out as a daily routine",
-    "title": "Personal care range"
+    "title": "Household and personal care"
   },
   {
     "img": "/images/ind-journey-deliver.webp",
     "alt": "Courier delivering packages to a customer at home",
-    "title": "Scheduled doorstep delivery"
+    "title": "Slotted delivery at the door"
   },
   {
     "img": "/images/fdb-hero.webp",
     "alt": "Bags of roasted coffee lined up on a shelf",
-    "title": "Pack-shot lineup"
+    "title": "Coffee by the month"
   },
   {
     "img": "/images/daraz-case-kitchenary.webp",
     "alt": "A frying pan photographed flat lay with tomatoes",
-    "title": "Kitchen & cooking content"
+    "title": "Kitchen lines beyond food"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Pack shots that read clearly at thumbnail size",
-    "Size, quantity and unit-price clarity on every image",
-    "Ingredient and nutrition graphics where relevant",
-    "Lifestyle imagery matched to planned baskets"
+    "Grade, variety and quantity visible without zooming",
+    "Real colour for fresh and staples — no borrowed gloss",
+    "Label panels shoppers check: nutrition, origin, FSSAI",
+    "Combo imagery showing every item included"
   ],
   [
-    "Colour-accurate packaging under consistent lighting",
-    "Festive and seasonal campaign creative",
-    "Brand storefront presentation maintained",
-    "Short product video where the format allows"
+    "Regional and festival creative, not one national banner",
+    "Recipe and usage imagery where it aids the weekly plan",
+    "Pack changes updated before old images mislead",
+    "Consistent shelf look across the whole range"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Product page",
-  "Offer / basket",
-  "Repeat order"
+  "The list is made",
+  "Slots chosen",
+  "Monthly basket",
+  "Reordered by habit"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Win the comparison",
     "items": [
-      "Pack and unit price against comparable SKUs",
-      "Titles aligned to shopper search intent",
-      "Assortment matched to city demand"
+      "Unit price that withstands arithmetic",
+      "Grade and origin stated, not implied",
+      "House-label gap explained in one glance"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Fit the plan",
     "items": [
-      "Pack-shot sequence and legibility",
-      "Quantity, shelf-life and usage clarity",
-      "Offer and threshold framing"
+      "Monthly and family formats in stock",
+      "Combos that finish a week of cooking",
+      "Thresholds aligned to real basket sizes"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Deserve trust",
     "items": [
-      "Ratings and reviews answered",
-      "Honest pack and quantity information",
-      "Consistent city-level availability"
+      "Fresh quality that does not drift",
+      "Honest weights and shelf life",
+      "Complaints fixed at batch level"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Become the default",
     "items": [
-      "Repeat-purchase pack architecture",
-      "Festive and seasonal range planning",
-      "Supply matched to proven city demand"
+      "Availability every salary week",
+      "Repeat-list presence protected",
+      "Regional range that tastes like home"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Supply ready",
-  "Catalogue live",
-  "Availability push",
-  "Festive / peak",
-  "Post-campaign"
+  "Calendar set",
+  "Stock committed",
+  "Warehouses filled",
+  "Salary week",
+  "Festival peak",
+  "Review with data"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Grocery Calendar",
+    "title": "A grocer's calendar",
     "items": [
-      "Festive and seasonal moments planned ahead",
-      "Assortment built around peak baskets",
-      "Supply planning against city-level demand"
+      "Salary week, month-end and school terms",
+      "Diwali, Pongal, Onam, Ramadan, Christmas",
+      "Regional harvests and fasting seasons"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Basket mechanics",
     "items": [
-      "Offer construction with modelled contribution",
-      "Threshold and bundle design",
-      "Price monitoring across channels during events"
+      "Threshold savings on the big shop",
+      "Dish and week combos, not random pairs",
+      "Bank and wallet offers costed before joining"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility with intent",
     "items": [
-      "Media intensity scaled for peak windows",
-      "Creative and pack-shot refresh",
-      "New-launch support inside event traffic"
+      "Sponsored places during planning hours",
+      "Festival collections your range belongs in",
+      "New lines introduced to existing repeat buyers"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Campaign",
+    "title": "The honest debrief",
     "items": [
-      "Contribution after margin, offers and media",
-      "Repeat-purchase quality from event buyers",
-      "Learnings fed into the next festive cycle"
+      "Incremental cases versus total funding",
+      "Wastage and rejections the peak left behind",
+      "What the category review should hear from us first"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, assortment, availability, search visibility, pricing, offers and ratings. You keep the document either way."
+    "title": "Supplier readiness audit",
+    "body": "Licences, labels, case specs, cold chain where relevant, and pricing versus house labels — tested before a buyer tests them."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Shopper keyword research, competitor analysis by city, plus a contribution model with margin and offer funding in it."
+    "title": "City and basket research",
+    "body": "Which cities cook what, when the monthly order lands, and where your range genuinely beats the shelf."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the festive calendar, with named owners and target metrics."
+    "title": "Proposal and economics",
+    "body": "A category case with net-per-case maths, a festival and salary-week calendar, and named owners."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, pack architecture and availability before pushing media."
+    "title": "Catalogue and first warehouses",
+    "body": "Clean data, honest imagery and deep cover in the first cities rather than thin national hope."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Offers and placements timed to peaks, scaled into festive windows."
+    "title": "Trade the monthly cycle",
+    "body": "Offers and visibility timed to planning moments, always behind confirmed warehouse stock."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Availability, quality and sell-through monitored weekly, then scaling — more cities, more categories, or adjacent channels."
+    "title": "Expand on evidence",
+    "body": "New cities, bbnow lines and regional variants added where repeat purchase proved the case."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get onboarded and ranged",
-    "fit": "Onboarding readiness — category pitch, supply plan and city priorities."
+    "goal": "Become a BigBasket supplier",
+    "fit": "Eligibility, quality file and a category proposal priced against the house labels."
   },
   {
-    "goal": "Fix products that do not sell",
-    "fit": "Catalogue management — titles, pack sizes, images and attributes."
+    "goal": "Stop losing to private label",
+    "fit": "Grade, origin and pack architecture that justify the premium in one glance."
   },
   {
-    "goal": "Improve search visibility",
-    "fit": "BigBasket SEO plus availability and category placement."
+    "goal": "Hold availability at salary week",
+    "fit": "Warehouse fill-rate discipline and peak cover planned a month out."
   },
   {
-    "goal": "Increase sales",
-    "fit": "Availability plus catalogue plus offers, in that order."
+    "goal": "Grow the monthly basket",
+    "fit": "Combos, thresholds and formats designed for the big shop."
   },
   {
-    "goal": "Grow repeat orders",
-    "fit": "Pack architecture, quality discipline and festive planning."
+    "goal": "Fix fresh complaints",
+    "fit": "Grading, shelf-life and batch-level quality work at source."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Shelf-life, packaging quality and review management."
+    "goal": "Enter new regions properly",
+    "fit": "Regional ranges and search language, city by city."
   },
   {
-    "goal": "Clear slow SKUs",
-    "fit": "Repricing, bundling and delisting discipline for aged stock."
+    "goal": "Prepare for category reviews",
+    "fit": "Fill rate, sell-through and complaint data assembled before the meeting."
   },
   {
-    "goal": "Expand across Indian grocery",
-    "fit": "Multi-channel strategy across BigBasket, Zepto and Blinkit on one plan."
+    "goal": "Balance planned and instant",
+    "fit": "BigBasket for the month, quick commerce for the moment, packs kept apart."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-shirt",
-    "title": "Grocery-Native Focus",
-    "body": "BigBasket shoppers compare unit price and ratings in seconds, and we build listings that win that comparison."
+    "title": "We respect the list",
+    "body": "BigBasket shoppers plan. We design for the household list and the salary-week order, not impulse."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Onboarding",
-    "body": "Ranging sits with BigBasket; we prepare you properly and say so before you spend anything."
+    "title": "Private label is in the plan",
+    "body": "Fresho and BB Royal are priced into every recommendation, never discovered later."
   },
   {
     "icon": "fa-solid fa-share-nodes",
-    "title": "Availability as the Engine",
-    "body": "City-level in-stock treated as distribution work, not a supply-chain footnote."
+    "title": "Arithmetic before advertising",
+    "body": "Unit price, net per case and offer funding settled before visibility is bought."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Quality, shelf-life and reviews monitored weekly, because trust gates repeat baskets."
+    "title": "Warehouse realism",
+    "body": "Case specs, slots and rejections managed as marketing problems, because empty shelves are."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Festive Calendar Discipline",
-    "body": "Peak baskets planned well ahead rather than reactively."
+    "title": "Regional fluency",
+    "body": "Cities cook differently. Ranges and search terms follow the kitchen, not the head office."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Availability, sell-through and contribution drive decisions."
+    "title": "Review-ready reporting",
+    "body": "The data a Tata-era category team will ask for, prepared before they ask."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Contribution after margin, offers and media — less flattering, more useful."
+    "title": "No invented fee tables",
+    "body": "Terms are negotiated. We model your deal instead of quoting someone else's."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "BigBasket alongside Zepto and Blinkit, with assortment kept in harmony."
+    "title": "Repeat over reach",
+    "body": "Becoming the default monthly choice beats one discounted trial, every time."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Verdano Foods",
-    "sub": "BigBasket — packaged foods",
+    "name": "Illustrative: a staples brand",
+    "sub": "BigBasket — against the house label",
     "img": "/images/daraz-case-nutriblend.webp",
     "alt": "A black jar with a plain white label",
-    "gallery": "Verdano pack-shot refresh",
-    "challenge": "Good product, invisible range: out of stock in key cities and buried in category search.",
-    "services": "Brand management, catalogue and availability.",
-    "strategy": "Rebuild titles and pack ladder, fix city-level supply, and sequence offers around payday peaks.",
-    "result": "Basket penetration and repeat orders up across core cities.",
+    "gallery": "Grade made visible",
+    "challenge": "Branded pulses priced above BB Royal with nothing on the listing explaining why a careful shopper should pay it.",
+    "services": "Pack architecture, catalogue content and unit-price work.",
+    "strategy": "State variety, grade and origin; resize packs so per-kilo maths is fair; time offers to salary week.",
+    "result": "An illustrative scenario, not a client result: the premium becomes a choice shoppers can understand.",
     "metrics": [
       {
-        "value": "+36%",
-        "label": "Basket penetration"
+        "value": "Per kilo",
+        "label": "Comparison faced"
       },
       {
-        "value": "95%",
-        "label": "Availability"
+        "value": "Salary week",
+        "label": "Offer timing"
       },
       {
-        "value": "+25%",
-        "label": "Repeat orders"
+        "value": "Grade first",
+        "label": "Listing logic"
       }
     ]
   },
   {
-    "name": "Harvest Pantry",
-    "sub": "BigBasket — staples",
+    "name": "Illustrative: a regional foods label",
+    "sub": "BigBasket — cities that cook differently",
     "img": "/images/ind-ind-food.webp",
     "alt": "Bags of roasted coffee lined up on a shelf",
-    "gallery": "Harvest festive range",
-    "challenge": "Festive demand missed because supply and creative were planned after competitors.",
-    "services": "Festive planning, creative and media.",
-    "strategy": "Festive assortment and supply locked a month out, with threshold offers built for family baskets.",
-    "result": "Peak-week sales captured instead of conceded to competitors.",
+    "gallery": "Regional range planning",
+    "challenge": "One national assortment underperforming in cities whose rice, oil and spice habits it never matched.",
+    "services": "City research, regional ranging and search language.",
+    "strategy": "Rebuild the range city by city, with the names households actually search by.",
+    "result": "Illustrative only: fewer lines, each at home in its city, instead of a long list ageing in warehouses.",
     "metrics": [
       {
-        "value": "+48%",
-        "label": "Festive sales"
+        "value": "City by city",
+        "label": "Range logic"
       },
       {
-        "value": "59%",
-        "label": "Sales in peaks"
+        "value": "Local names",
+        "label": "Search terms"
       },
       {
-        "value": "+22%",
-        "label": "Basket size"
+        "value": "Shorter",
+        "label": "But faster list"
       }
     ]
   },
   {
-    "name": "Nutriblend",
-    "sub": "BigBasket — nutrition",
+    "name": "Illustrative: a fresh supplier",
+    "sub": "BigBasket — quality as the contract",
     "img": "/images/fdb-insight-retention.webp",
     "alt": "A table of packaged food and drink products",
-    "gallery": "Nutriblend launch creative",
-    "challenge": "Pack economics that lost on unit price, so trial never happened and stock aged.",
-    "services": "Pack architecture, offers and analytics.",
-    "strategy": "Rebuild the pack ladder for weekly baskets, model offer funding on contribution, and prune slow SKUs.",
-    "result": "Trial conversion up and waste down on the same range.",
+    "gallery": "Fill rate and grading",
+    "challenge": "Good produce, inconsistent grading, and rejections that arrive as surprises at the warehouse dock.",
+    "services": "Quality discipline, slot planning and review reporting.",
+    "strategy": "Grade specs agreed in writing, shelf-life cover tracked, complaint patterns traced to batches.",
+    "result": "An example of method, not measured results: fewer surprises for the buyer, which is how fresh ranges survive.",
     "metrics": [
       {
-        "value": "2.5x",
-        "label": "Offer conversion"
+        "value": "In spec",
+        "label": "Delivery standard"
       },
       {
-        "value": "-29%",
-        "label": "Stock age"
+        "value": "Batch level",
+        "label": "Complaint tracing"
       },
       {
-        "value": "+16%",
-        "label": "Contribution/order"
+        "value": "Ready",
+        "label": "For category review"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function BigBasketSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">BigBasket Seller Management</Pill>
-              <h1>BigBasket Seller Management for Online Grocery in India</h1>
-              <p className="lead">BigBasket is an Indian online grocer, not a conventional web store: onboarded brands are ranged by city, and shoppers build planned weekly baskets alongside faster top-up orders. Visibility comes from availability, search position and unit-price competitiveness as much as from offers. We run online grocery like a business, with that availability engine worked deliberately.</p>
+              <Pill icon="fa-solid fa-store">BigBasket, planned</Pill>
+              <h1>BigBasket Seller Management for the Planned Indian Grocery Basket</h1>
+              <p className="lead">BigBasket is where urban India does the serious shop: the weekly list, the monthly staples, a delivery slot chosen around family life — now inside Tata Digital and Tata Neu, with bbnow for the gaps. Suppliers win here on unit price, grade, availability and habit. That is the operation we run.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,10 +741,10 @@ export default function BigBasketSellerManagementPage() {
               </ul>
               <div className="btn-row bgb-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a BigBasket audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a BigBasket supplier review
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  Pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -780,11 +780,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
-            </Pill>
-            <h2>BigBasket seller challenges we solve</h2>
-            <p className="lead">BigBasket rewards available, well-packed ranges priced competitively per unit. Most stalled brands are out of stock or hard to find long before demand is the problem.</p>
+            <Pill icon="fa-solid fa-triangle-exclamation" center>Where suppliers slip</Pill>
+            <h2>Why brands lose the weekly shop on BigBasket</h2>
+            <p className="lead">Nobody impulse-buys five kilos of atta. Brands stall on BigBasket because the arithmetic, the warehouse or the house label beat them long before advertising enters the story.</p>
           </div>
           <div className="bgb-prob-grid">
             {problems.map((pr) => (
@@ -806,11 +804,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section section-soft bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
-            </Pill>
-            <h2>Our BigBasket services</h2>
-            <p className="lead">Eight services covering the whole brand operation. On BigBasket, onboarding and availability gate everything else, so that is where the work starts.</p>
+            <Pill icon="fa-solid fa-layer-group" center>Our grocery work</Pill>
+            <h2>BigBasket services for suppliers, not storefronts</h2>
+            <p className="lead">Eight services shaped for a curated grocer: supplier readiness and warehouse reliability first, visibility once the slot can be honoured.</p>
           </div>
           <div className="bgb-services-grid">
             {services.map((sv) => (
@@ -821,7 +817,7 @@ export default function BigBasketSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bgb-closing">Selling grocery elsewhere too? See <Link href="/blinkit-seller-management/">Blinkit</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="bgb-closing">Running the instant apps alongside? See <Link href="/blinkit-seller-management/">Blinkit</Link>, or <Link href="/platforms/">every platform we support</Link> for how the jobs divide.</p>
         </div>
       </section>
 
@@ -829,14 +825,12 @@ export default function BigBasketSellerManagementPage() {
       <section className="section section-soft bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-globe" center>
-              Operations
-            </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. City-level availability and shelf-life discipline are the two things that most often hold a brand back.</p>
+            <Pill icon="fa-solid fa-globe" center>Becoming a supplier</Pill>
+            <h2>How to sell on BigBasket, from quality file to warehouse</h2>
+            <p className="lead">There is no open seller registration that puts you live. Category teams, quality checks and city warehouses stand between a good product and a household list — here is the path in order.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="bgb-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to BigBasket.</p>
+          <p className="bgb-closing">It is our <Link href="/ecommerce-management/">eCommerce management</Link> discipline, retimed to salary weeks and delivery slots.</p>
         </div>
       </section>
 
@@ -844,11 +838,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-box-open" center>
-              Catalog
-            </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because an online-grocery SKU sells on its pack shot, size clarity and search title.</p>
+            <Pill icon="fa-solid fa-box-open" center>Shelf & data</Pill>
+            <h2>A catalogue that withstands unit-price arithmetic</h2>
+            <p className="lead">Shoppers compare per kilo, read grades and remember last month's quality. Catalogue work here is evidence, presented tidily.</p>
           </div>
           <div className="bgb-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +850,7 @@ export default function BigBasketSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bgb-closing">On the last few brands we took on, most SKUs had no pack-size ladder. Adding one is usually free conversion and fewer wasted offers.</p>
+          <p className="bgb-closing">The commonest quiet loss we find is a pack size that makes a fair product look expensive. Resizing beats discounting.</p>
         </div>
       </section>
 
@@ -866,14 +858,12 @@ export default function BigBasketSellerManagementPage() {
       <section className="section section-soft bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-magnifying-glass" center>
-              Organic
-            </Pill>
-            <h2>BigBasket search &amp; organic visibility</h2>
-            <p className="lead">BigBasket discovery mixes search, availability, category placement and ratings. Keywords alone address one of four.</p>
+            <Pill icon="fa-solid fa-magnifying-glass" center>Found on the list</Pill>
+            <h2>Search, repeat lists and the smart basket</h2>
+            <p className="lead">Discovery is search, browsing and — most valuable — the repeat list. Reliability is what keeps you on the third one.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="bgb-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="bgb-closing">Google is a different shelf; our method there is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -881,14 +871,12 @@ export default function BigBasketSellerManagementPage() {
       <section className="section  bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-bullseye" center>
-              Paid
-            </Pill>
-            <h2>BigBasket advertising &amp; paid growth</h2>
-            <p className="lead">Paid levers on BigBasket are offers and sponsored placements where available. Timing them to availability and peaks matters more than spend.</p>
+            <Pill icon="fa-solid fa-bullseye" center>Margins & offers</Pill>
+            <h2>BigBasket seller fees, margins and monthly offers</h2>
+            <p className="lead">No public fee card exists. Margin, promotion funding and visibility are negotiated, and your true cost includes logistics, rejections and wastage. Here is the full bill, so terms can be judged properly.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="bgb-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="bgb-closing">Broader paid-media thinking sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -896,11 +884,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section section-soft bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-camera" center>
-              Creative
-            </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">The pack shot is the storefront on BigBasket. Eight asset types below, in the order they usually matter.</p>
+            <Pill icon="fa-solid fa-camera" center>Honest imagery</Pill>
+            <h2>Imagery that proves grade, not gloss</h2>
+            <p className="lead">A household budgeting for the month wants proof of grade and quantity, not atmosphere. Eight image types, in the order they persuade.</p>
           </div>
           <div className="bgb-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +903,7 @@ export default function BigBasketSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="bgb-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="bgb-closing">The full studio approach is on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -925,11 +911,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section bgb-page bgb-navy">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
-              Conversion
-            </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout or delivery, so optimization means everything upstream — and on BigBasket, availability and trust do much of the selling.</p>
+            <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">The monthly decision</Pill>
+            <h2>Conversion when a household is budgeting</h2>
+            <p className="lead">BigBasket owns slots, vans and service. You own the comparison on screen and the quality in the bag — the two moments that decide next month.</p>
           </div>
           <div className="bgb-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +937,7 @@ export default function BigBasketSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bgb-closing bgb-closing-navy">A brand that is out of stock in key cities quietly caps its own sales no matter how good the offers are. Fixing availability is often worth more than new SKUs.</p>
+          <p className="bgb-closing bgb-closing-navy">Missing one salary week teaches a household to reorder the house label instead. Availability here compounds.</p>
         </div>
       </section>
 
@@ -961,11 +945,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section  bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-shield-halved" center>
-              Health
-            </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Availability, shelf-life, quality and ratings affect repeat purchase and ranging directly.</p>
+            <Pill icon="fa-solid fa-shield-halved" center>Warehouse discipline</Pill>
+            <h2>Fill rates, freshness and category-review discipline</h2>
+            <p className="lead">The monitoring a Tata-era category team expects, done before the review rather than during it.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -975,11 +957,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-compass" center>
-              Campaigns
-            </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The grocery calendar concentrates around festive, monsoon, wedding-season and payday peaks. Planning supply and offers around them decides a large share of the year.</p>
+            <Pill icon="fa-solid fa-compass" center>Salary week & festivals</Pill>
+            <h2>Salary week to Diwali: trading a grocer's calendar</h2>
+            <p className="lead">Salary week, festivals that differ by state, fasting seasons and school terms: a grocer's year has a shape, and stock must be committed to it early.</p>
           </div>
           <div className="bgb-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +979,7 @@ export default function BigBasketSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bgb-closing">Peak moments are won on supply and catalogue preparation, not last-minute discounts. Treating festive weeks as normal weeks is the common mistake.</p>
+          <p className="bgb-closing">A festival offer cannot rescue a warehouse that was never filled. Peaks are supply decisions wearing marketing clothes.</p>
         </div>
       </section>
 
@@ -1007,11 +987,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section section-soft bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
-            </Pill>
-            <h2>Our BigBasket growth process</h2>
-            <p className="lead">Six steps. Onboarding, catalogue and availability sit at the front, because nothing else can start until products are ranged and in stock.</p>
+            <Pill icon="fa-solid fa-diagram-project" center>Sequence</Pill>
+            <h2>How we would build your BigBasket supply</h2>
+            <p className="lead">Six stages from quality file to repeat list, sequenced so spend never runs ahead of stock.</p>
           </div>
           <div className="bgb-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1000,7 @@ export default function BigBasketSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bgb-closing">Running offers on unavailable products is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="bgb-closing">Discounting a line the warehouse cannot supply is the expensive habit this sequence prevents.</p>
         </div>
       </section>
 
@@ -1030,15 +1008,13 @@ export default function BigBasketSellerManagementPage() {
       <section className="section bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-map-location-dot" center>
-              Fit
-            </Pill>
-            <h2>BigBasket services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most sellers need two of these, not eight.</p>
+            <Pill icon="fa-solid fa-map-location-dot" center>Your situation</Pill>
+            <h2>Start from the grocery problem you actually have</h2>
+            <p className="lead">Choose the row nearest your quarter. Most suppliers need two fixes, and we will name them before selling eight.</p>
           </div>
           <div className="bgb-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>Your grocery problem</h4>
+            <h4>The supplier work</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`bgb-compare-row${i % 2 === 1 ? " bgb-compare-row-alt" : ""}`} key={r.goal}>
@@ -1053,11 +1029,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section section-soft bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-award" center>
-              Why Us
-            </Pill>
-            <h2>Why choose us for BigBasket</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <Pill icon="fa-solid fa-award" center>Why us, plainly</Pill>
+            <h2>Why suppliers trust us with the monthly basket</h2>
+            <p className="lead">Eight reasons grounded in how this grocer actually buys, stocks and reviews.</p>
           </div>
           <div className="bgb-why-grid">
             {whyUs.map((w) => (
@@ -1074,11 +1048,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-chart-line" center>
-              Proof
-            </Pill>
-            <h2>BigBasket results &amp; case studies</h2>
-            <p className="lead">Three brands with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <Pill icon="fa-solid fa-chart-line" center>Illustrative scenarios</Pill>
+            <h2>What BigBasket work looks like in practice</h2>
+            <p className="lead">Three illustrative scenarios, labelled as such — method shown honestly instead of percentages invented.</p>
           </div>
           <div className="bgb-case-grid">
             {cases.map((c) => (
@@ -1116,10 +1088,10 @@ export default function BigBasketSellerManagementPage() {
           </div>
           <div className="btn-row bgb-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              Read our case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Browse the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -1129,11 +1101,9 @@ export default function BigBasketSellerManagementPage() {
       <section className="section bgb-page">
         <div className="container">
           <div className="bgb-head">
-            <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
-            </Pill>
-            <h2>BigBasket FAQs</h2>
-            <p className="lead">Eight questions that come up in most BigBasket conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <Pill icon="fa-solid fa-circle-question" center>Supplier questions</Pill>
+            <h2>BigBasket questions, answered like a supplier</h2>
+            <p className="lead">Eligibility, fees, private label and Tata-era reviews. Wider questions live on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,14 +1112,14 @@ export default function BigBasketSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section bgb-page final-cta-blue bgb-cta">
         <div className="container">
-          <h2>Find out what your BigBasket range is actually capable of</h2>
-          <p className="lead">Book a BigBasket audit. We will review onboarding readiness, assortment, availability, search visibility, pricing, offers and ratings, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Find out if your range can beat the house label</h2>
+          <p className="lead">Ask for a BigBasket supplier review. We will price your range against the house labels, check licences, case specs and city fit, and tell you whether to propose now or fix the packs first.</p>
           <div className="btn-row bgb-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a BigBasket audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a BigBasket supplier review
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              See engagement pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Xometry B2B Agency | Manufacturing Partner & Marketplace Growth",
-  description: "Xometry agency services for manufacturers: Xometry partner onboarding and capability profile, instant-quote job flow, quality and delivery performance, and manufacturing marketplace growth.",
+  title: "Xometry Agency | Fill Idle Spindles With Instant-Quote Jobs",
+  description: "Xometry agency for machine shops: partner vetting, capability envelope, instant-quote job selection, ITAR readiness and delivery scores. No volume promised.",
   alternates: { canonical: "https://dazzlecommerce.com/xometry-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/xometry-b2b-agency/",
     siteName: "Dazzle Commerce",
-    title: "Xometry B2B Agency | Manufacturing Partner & Marketplace Growth",
-    description: "Xometry agency services for manufacturers: Xometry partner onboarding and capability profile, instant-quote job flow, quality and delivery performance, and manufacturing marketplace growth.",
+    title: "Xometry Agency | Fill Idle Spindles With Instant-Quote Jobs",
+    description: "Xometry agency for machine shops: partner vetting, capability envelope, instant-quote job selection, ITAR readiness and delivery scores. No volume promised.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Xometry B2B Agency | Manufacturing Partner & Marketplace Growth",
-    description: "Xometry agency services for manufacturers: Xometry partner onboarding and capability profile, instant-quote job flow, quality and delivery performance, and manufacturing marketplace growth.",
+    title: "Xometry Agency | Fill Idle Spindles With Instant-Quote Jobs",
+    description: "Xometry agency for machine shops: partner vetting, capability envelope, instant-quote job selection, ITAR readiness and delivery scores. No volume promised.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,129 +31,307 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "What is Xometry and how do partners earn?",
-    "a": "Xometry is a marketplace for custom manufacturing. Buyers quote and order parts online; vetted manufacturing partners receive matched jobs, produce to specification and get paid through the platform. Earnings depend on job fit, pricing and performance."
+    "q": "How do I join Xometry as a manufacturing partner?",
+    "a": "You apply with your processes, equipment, certifications and capacity, and Xometry vets the shop before any work is offered. We assemble the evidence and draw the capability envelope first, because an application built from brochure claims is the slowest route in. Acceptance is Xometry’s decision."
   },
   {
-    "q": "How do fees and partner economics work?",
-    "a": "Partners are paid per job under Xometry's terms rather than buying listings; the margin question is whether matched work fits your machines, materials and lead times. We model job-level economics before scaling volume."
+    "q": "Am I eligible for Xometry if we are a small shop?",
+    "a": "Size matters less than provable capability: machines in good order, inspection equipment with calibration, material traceability and the ability to hit ship dates. Certifications such as ISO 9001 help, and some work needs more. If the gaps are fixable we will name them; if the fit is poor we will say so."
   },
   {
-    "q": "Will Xometry guarantee job volume?",
-    "a": "No. Volume follows capability coverage, responsiveness, quality and on-time delivery scores. We improve each driver and report acceptance and margin honestly."
+    "q": "What are Xometry seller fees for partners?",
+    "a": "Partners are generally paid per accepted job under Xometry’s terms rather than buying listings or advertising. Your real costs are material, tooling, setup, inspection, packaging, freight and any rework, carried before payment arrives. We model those per process rather than quoting a headline fee."
   },
   {
-    "q": "What capabilities and certifications help?",
-    "a": "Clear process coverage (CNC, additive, sheet metal, molding), materials, tolerance capability, inspection equipment and certifications such as ISO 9001 or AS9100 where relevant. Accurate capability data improves match quality."
+    "q": "Can you guarantee Xometry job volume?",
+    "a": "No. Offers follow buyer demand, your declared envelope, response speed and your quality and delivery record. We improve each input and report offers, accepts and contribution honestly, including the months when demand is thin."
   },
   {
-    "q": "Why are we getting unsuitable jobs?",
-    "a": "Usually an over-broad capability profile. Tightening processes, materials, size envelopes and lead times improves fit and margin more than accepting everything."
+    "q": "How does Xometry instant quoting affect our margin?",
+    "a": "The buyer price comes from the quoting engine, so you cannot negotiate each part the way you would a direct RFQ. Margin is protected by selection: accepting quantities and geometries where your setup and rates work, and declining the rest quickly."
   },
   {
-    "q": "How important are quality and delivery scores?",
-    "a": "Decisive for repeat flow. Late or nonconforming parts reduce future matching; we build inspection, packaging and communication routines that protect scores."
+    "q": "Do we need ITAR registration for Xometry work?",
+    "a": "Only for controlled defence work. Plenty of commercial machining, printing and sheet metal needs no ITAR registration, but if you want that category you need the registration and the handling controls behind it. We keep unregistered shops out of controlled jobs."
   },
   {
-    "q": "Who owns the partner account?",
-    "a": "You do — the partner account, capability profile and performance history belong to your business."
+    "q": "Why are we offered Xometry jobs that do not fit?",
+    "a": "Almost always an envelope declared too wide — materials, tolerances or quantity bands you can manage occasionally rather than profitably. Tightening the declaration and logging decline reasons fixes the queue faster than complaining about it."
   },
   {
-    "q": "Can Xometry run alongside Thomasnet?",
-    "a": "Yes, and they are related: Thomas is part of Xometry. Thomasnet drives industrial discovery while Xometry delivers transactional manufacturing jobs; one capability story can serve both."
+    "q": "Who owns our Xometry partner account?",
+    "a": "Your company does. The account, certifications and job history sit in your legal name; we work under granted access and document the routines so your own team can run the queue without us."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-gears",
-    "value": "On-demand",
-    "label": "Manufacturing"
+    "value": "CAD in",
+    "label": "Instant buyer quotes"
   },
   {
     "icon": "fa-solid fa-file-arrow-up",
-    "value": "CAD",
-    "label": "Instant quoting"
+    "value": "CNC · AM",
+    "label": "Moulding & sheet metal"
   },
   {
     "icon": "fa-solid fa-industry",
-    "value": "Partner",
-    "label": "Job matching"
+    "value": "Vetted",
+    "label": "Partner shops only"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Quality",
-    "label": "Delivery scores"
+    "value": "Per job",
+    "label": "Paid on accepted work"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Xometry is transactional, but job flow is earned — capability fit, responsiveness and quality scores decide volume",
-  "Capability profile built precisely: processes, materials, tolerances, certifications and capacity stated to match the right jobs",
-  "Partner economics modelled job by job — margin, lead time and rework risk — not just revenue"
+  "Vetting is Xometry’s call: we prepare the application and evidence, and never promise acceptance or a volume of jobs",
+  "Capability envelope drawn from your real machines — work area, materials, tolerances, finishes and certifications",
+  "Every offer costed against setup, material and inspection before anyone clicks accept"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { "icon": "fa-solid fa-door-closed", "title": "Profile never completed", "body": "A bare company page with no verification, certifications or export history." },
-  { "icon": "fa-solid fa-file-circle-exclamation", "title": "Specifications missing", "body": "Listings without dimensions, materials, standards or packaging detail." },
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Keywords buyers don't search", "body": "Internal product codes instead of the terms importers type." },
-  { "icon": "fa-solid fa-camera", "title": "Photos below trade bar", "body": "Dark factory snapshots beside competitors' clean product imagery." },
-  { "icon": "fa-solid fa-envelope", "title": "Inquiries answered late", "body": "Buying leads replied to days later, after competitors have quoted." },
-  { "icon": "fa-solid fa-tags", "title": "No MOQ or trade terms", "body": "Buyers unable to judge fit, so they never inquire at all." },
-  { "icon": "fa-solid fa-certificate", "title": "Certifications unproven", "body": "CE, ISO or test claims with no documents uploaded to back them." },
-  { "icon": "fa-solid fa-globe", "title": "Wrong markets targeted", "body": "Listings aimed everywhere, converting nowhere in particular." },
-  { "icon": "fa-solid fa-comments", "title": "Weak quote follow-up", "body": "One price sent, then silence while the buyer decides elsewhere." },
-  { "icon": "fa-solid fa-box-open", "title": "Catalogue out of date", "body": "Discontinued lines listed, new products never added." },
-  { "icon": "fa-solid fa-chart-pie", "title": "No lead-quality view", "body": "Inquiries counted, never qualified, so spend cannot be judged." },
-  { "icon": "fa-solid fa-layer-group", "title": "Marketplaces in silos", "body": "Xometry, Alibaba and trade shows run separately with no shared pipeline." }
+  {
+    "icon": "fa-solid fa-door-closed",
+    "title": "Envelope drawn too wide",
+    "body": "Every process and material declared, so the queue fills with parts your machines do badly."
+  },
+  {
+    "icon": "fa-solid fa-file-circle-exclamation",
+    "title": "Accepting to stay busy",
+    "body": "Jobs taken at the engine’s price without checking setup time against quantity."
+  },
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Tolerances you can hit sometimes",
+    "body": "Capability claimed from a best day, then rework when the shop is under pressure."
+  },
+  {
+    "icon": "fa-solid fa-camera",
+    "title": "Offers answered tomorrow",
+    "body": "Good work taken by another partner while the queue sat unread."
+  },
+  {
+    "icon": "fa-solid fa-envelope",
+    "title": "Inspection as an afterthought",
+    "body": "Parts measured at the packing bench, records written from memory."
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Certificates out of date",
+    "body": "ISO 9001 or AS9100 lapsed, discovered during vetting rather than before it."
+  },
+  {
+    "icon": "fa-solid fa-certificate",
+    "title": "ITAR assumed, not held",
+    "body": "Controlled defence work chased without registration or handling controls."
+  },
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Material certs missing",
+    "body": "Traceability broken between stock rack, traveller and shipped part."
+  },
+  {
+    "icon": "fa-solid fa-comments",
+    "title": "Finishing outsourced late",
+    "body": "Anodising or coating booked after machining, eating the ship date."
+  },
+  {
+    "icon": "fa-solid fa-box-open",
+    "title": "Late without a warning",
+    "body": "Slippage found by Xometry instead of reported by the shop."
+  },
+  {
+    "icon": "fa-solid fa-chart-pie",
+    "title": "No cost per job",
+    "body": "Revenue tracked, contribution per process never calculated."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Drawings in personal inboxes",
+    "body": "Customer CAD forwarded casually, with no control over who holds it."
+  }
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { "num": "01", "icon": "fa-solid fa-gears", "title": "Xometry Account Management", "body": "Profile, membership and the weekly inquiry and listing rhythm.", "href": "/ecommerce-management/" },
-  { "num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Product Listing & Catalog Management", "body": "Specifications, MOQ, certifications and imagery completed to trade standard." },
-  { "num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Xometry SEO & Buyer Discovery", "body": "Keyword research for how global buyers search products and suppliers.", "href": "/ecommerce-seo/" },
-  { "num": "04", "icon": "fa-solid fa-envelope-open-text", "title": "Job Flow & Partner Matching", "body": "Capability positioning, job selection and quote-response systems." },
-  { "num": "05", "icon": "fa-solid fa-rectangle-ad", "title": "Xometry Promotion & Visibility", "body": "Membership tiers and promotional placements modelled against qualified leads.", "href": "/ecommerce-ppc/" },
-  { "num": "06", "icon": "fa-solid fa-camera", "title": "Photography & Creative", "body": "Product, factory and certification imagery that builds buyer trust.", "href": "/ecommerce-creative-content/" },
-  { "num": "07", "icon": "fa-solid fa-arrow-up-right-dots", "title": "Inquiry Conversion Optimization", "body": "Response templates, quote structure and sample follow-up.", "href": "/conversion-rate-optimization/" },
-  { "num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & Export Expansion", "body": "Lead quality by market and category, plus routes across B2B channels.", "href": "/ecommerce-marketing/" }
+  {
+    "num": "01",
+    "icon": "fa-solid fa-gears",
+    "title": "Xometry Partner Account Management",
+    "body": "Profile, standing and the daily offer queue owned by a named person.",
+    "href": "/ecommerce-management/"
+  },
+  {
+    "num": "02",
+    "icon": "fa-solid fa-boxes-stacked",
+    "title": "Capability Envelope Build",
+    "body": "Processes, envelopes, materials, tolerances, finishes and certifications declared precisely."
+  },
+  {
+    "num": "03",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "title": "Job-Fit & Demand Research",
+    "body": "Which part families and quantities actually suit your machines and shift pattern.",
+    "href": "/ecommerce-seo/"
+  },
+  {
+    "num": "04",
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Offer Triage & Accept/Decline Rules",
+    "body": "Costing thresholds so good jobs are taken fast and poor ones refused without debate."
+  },
+  {
+    "num": "05",
+    "icon": "fa-solid fa-rectangle-ad",
+    "title": "Partner Economics & Pricing Review",
+    "body": "Job price against setup, material, tooling, inspection, freight and rework risk.",
+    "href": "/ecommerce-ppc/"
+  },
+  {
+    "num": "06",
+    "icon": "fa-solid fa-camera",
+    "title": "Shop Photography & Evidence",
+    "body": "Machines, metrology and certificates documented the way vetters read them.",
+    "href": "/ecommerce-creative-content/"
+  },
+  {
+    "num": "07",
+    "icon": "fa-solid fa-arrow-up-right-dots",
+    "title": "Quality & Delivery Score Recovery",
+    "body": "Inspection plans, packaging standards and early-warning communication.",
+    "href": "/conversion-rate-optimization/"
+  },
+  {
+    "num": "08",
+    "icon": "fa-solid fa-chart-column",
+    "title": "Job Analytics & Channel Expansion",
+    "body": "Contribution by process and quantity band, plus adjacent demand routes.",
+    "href": "/ecommerce-marketing/"
+  }
 ];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
 const catalogCards: OpsCard[] = [
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Keyword research from global buyer search behaviour", "Competitor supplier and price-position analysis", "Certification and documentation requirements by market"] },
-  { "icon": "fa-solid fa-align-left", "title": "Listing Content", "items": ["Titles with product, material and application clear", "Full specifications, MOQ, lead time and trade terms", "Certifications and test reports uploaded and referenced", "Copy written for importers comparing suppliers"] },
-  { "icon": "fa-solid fa-sitemap", "title": "Catalogue Structure", "items": ["Product groups matched to how buyers browse categories", "Variants by size, grade and specification", "Company profile with factory, capacity and export history", "Seasonal and new-line architecture kept current"] },
-  { "icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Inquiry tracking by listing, keyword and market", "Unqualified-lead analysis feeding listing fixes", "Slow listings re-written or retired on a cycle", "Continuous updates on a documented cadence"] }
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Read the floor first",
+    "items": [
+      "Machine list with travels, axes and condition",
+      "Materials you stock versus materials you can source fast",
+      "Finishes in-house and finishes you subcontract",
+      "Shift pattern and genuine spare capacity"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-align-left",
+    "title": "Declare the envelope",
+    "items": [
+      "Work envelope per process, not one optimistic number",
+      "Tolerances you hold in production, not on a test piece",
+      "Quantity bands where setup still makes sense",
+      "Lead times by process and finish"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-sitemap",
+    "title": "Attach the proof",
+    "items": [
+      "ISO 9001, AS9100 or other certificates in date",
+      "Calibration records for inspection equipment",
+      "Material traceability and cert handling",
+      "ITAR registration where controlled work is wanted"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "title": "Tune it from results",
+    "items": [
+      "Declined offers reviewed for envelope errors",
+      "Rework traced back to a declaration",
+      "Processes widened only after clean jobs",
+      "Quarterly envelope review with the shop lead"
+    ]
+  }
 ];
 
 const operationsLists: string[][] = [
-  ["Account management — profile, verification and membership", "Catalogue maintenance and new-line additions included", "Competitor and market monitoring across B2B platforms"],
-  ["Inquiry inbox coverage within one business day", "Quote, sample and follow-up coordination", "Buyer communication in professional trade English"],
-  ["Promotion and featured-listing maintenance", "Reporting on inquiries, qualification rate and quote pipeline", "Weekly optimization queued by lead impact"]
+  [
+    "Offer queue checked through the working day",
+    "Drawings and revisions controlled in one place",
+    "Accepted jobs entered on the production board"
+  ],
+  [
+    "Material and tooling ordered against ship dates",
+    "Subcontract finishing booked at acceptance, not completion",
+    "Buyer and platform messages answered same day"
+  ],
+  [
+    "Inspection records attached before dispatch",
+    "Packaging and carrier booked to the promised date",
+    "Weekly report: offers, accepts, declines, margin"
+  ]
 ];
 
 const organicLists: string[][] = [
-  ["Keyword research from buyer search behaviour", "Title optimization with product and application terms up front", "Attribute and specification completeness feeding search filters"],
-  ["Category placement done properly", "Imagery quality as a click-through factor in results", "Verified profile and certifications as trust inputs"],
-  ["MOQ and price position against comparable suppliers", "Listings refreshed ahead of trade seasons", "Competitor tracking across B2B marketplaces"]
+  [
+    "Process coverage matched to how parts are categorised",
+    "Materials and grades declared in full, not abbreviated",
+    "Work envelope and tolerance data kept accurate"
+  ],
+  [
+    "Certifications current, because filters use them",
+    "Location and shipping reach stated plainly",
+    "Response speed treated as a matching input"
+  ],
+  [
+    "Quality and on-time record protected job by job",
+    "Capacity signals updated when the shop fills",
+    "Envelope widened deliberately, never by accident"
+  ]
 ];
 
 const paidLists: string[][] = [
-  ["Membership tier selection modelled on cost per qualified inquiry", "Featured and promotional listings tested by category", "Buying-lead targeting by market and product fit"],
-  ["Campaign timing around trade fairs and sourcing seasons", "Trade-grade creative and copy for every placement", "Launch support separated from evergreen listings"],
-  ["Spend split across Xometry, Alibaba and Made-in-China", "Promotion measured on qualified inquiries, not clicks", "Budget reallocated by lead quality each quarter"]
+  [
+    "Job price checked against setup plus run time",
+    "Material, tooling and fixturing carried before payment",
+    "Inspection and documentation time costed in"
+  ],
+  [
+    "Packaging and freight by size, weight and destination",
+    "Rework and scrap allowance by process",
+    "Subcontract finishing priced before accepting"
+  ],
+  [
+    "Working capital reserved for stock and inserts",
+    "Contribution per process reviewed monthly",
+    "Quantity bands that never pay removed from the envelope"
+  ]
 ];
 
 const healthLists: string[][] = [
-  ["Profile verification and certification status monitoring", "Listing status — rejected or incomplete products", "Inquiry response-time tracking"],
-  ["Quote and sample follow-up monitoring", "Lead qualification rate by market and category", "Competitor pricing and MOQ monitoring"],
-  ["Documentation and compliance maintenance", "Trade-fair and sourcing-season calendar awareness", "Operational reporting with an exception list, not a data dump"]
+  [
+    "Certificate and calibration expiry dates watched",
+    "Standing and score changes flagged immediately",
+    "Open jobs tracked against promised ship dates"
+  ],
+  [
+    "Nonconformances logged with a cause, not a shrug",
+    "Late-risk jobs escalated while recovery is possible",
+    "Drawing revision changes checked before cutting"
+  ],
+  [
+    "ITAR and customer-IP handling audited",
+    "Payment status per job reconciled",
+    "Exceptions reported weekly, in plain language"
+  ]
 ];
 
 type CreativeTile = { img: string; alt: string; title: string };
@@ -162,106 +340,263 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/mic-tile-factory.webp",
     "alt": "A modern factory floor with production lines",
-    "title": "Factory capability"
+    "title": "Machines and work envelopes"
   },
   {
     "img": "/images/mic-tile-main.webp",
     "alt": "Products arranged for a B2B catalogue photograph",
-    "title": "Product catalogue"
+    "title": "Parts you make well"
   },
   {
     "img": "/images/mic-tile-cert.webp",
     "alt": "Certification documents and quality seals",
-    "title": "Certifications & compliance"
+    "title": "Certificates in date"
   },
   {
     "img": "/images/mic-tile-quality.webp",
     "alt": "Quality inspection of finished products",
-    "title": "Quality control"
+    "title": "Metrology and inspection"
   },
   {
     "img": "/images/b2b-capabilities.webp",
     "alt": "A team reviewing manufacturing capabilities",
-    "title": "Supplier capabilities"
+    "title": "Capability in one view"
   },
   {
     "img": "/images/b2b-demand.webp",
     "alt": "Charts showing global product demand",
-    "title": "Global buyer demand"
+    "title": "Demand by process"
   },
   {
     "img": "/images/mic-tile-packaging.webp",
     "alt": "Export packaging prepared for shipment",
-    "title": "Export packaging"
+    "title": "Packing that survives freight"
   },
   {
     "img": "/images/mic-tile-video.webp",
     "alt": "Filming a factory tour video",
-    "title": "Factory video tours"
+    "title": "A short shop-floor film"
   }
 ];
 
 const creativeLists: string[][] = [
-  ["Clean product photography on plain backgrounds", "Specification and dimension graphics buyers can forward internally", "Factory, line and QC imagery that proves capacity", "Certification documents presented clearly"],
-  ["Company profile visuals matched to export markets", "Trade-fair and campaign creative", "Short factory and product videos for listings", "Catalogue PDFs buyers can download and share"]
+  [
+    "Clean photographs of each machine and cell",
+    "Example parts by process and material",
+    "Inspection equipment and calibration evidence",
+    "Certificates scanned legibly, with expiry visible"
+  ],
+  [
+    "Capability sheet engineers can forward internally",
+    "Finishing and packaging standards shown, not described",
+    "Short floor video for vetting and direct sales",
+    "A dated asset library so nothing stale is submitted"
+  ]
 ];
 
 const journeyLabels = [
-  "CAD upload",
-  "Instant quote",
-  "Partner match",
-  "Production & delivery"
+  "CAD quoted instantly",
+  "Job offered to partners",
+  "Part machined & inspected",
+  "Shipped on the date"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
-  { "title": "Positioning", "items": ["MOQ and price against comparable suppliers", "Target markets chosen, not everywhere at once", "Membership tier matched to category competition"] },
-  { "title": "Presentation", "items": ["Imagery that survives supplier comparison", "Specification and certification clarity", "Lead times and trade terms stated up front"] },
-  { "title": "Trust", "items": ["Verified company profile and documents", "Same-day inquiry responses", "Samples and references handled professionally"] },
-  { "title": "Retention", "items": ["Follow-up rhythm until the buyer decides", "Reorder and range-extension offers", "Reliability that earns the second order"] }
+  {
+    "title": "Select",
+    "items": [
+      "Accept only inside the declared envelope",
+      "Quantity and setup checked before committing",
+      "Poor-fit offers declined quickly, with reasons"
+    ]
+  },
+  {
+    "title": "Make",
+    "items": [
+      "Setup sheets reused for repeat part families",
+      "Material certs tied to the traveller",
+      "Finishing scheduled alongside machining"
+    ]
+  },
+  {
+    "title": "Prove",
+    "items": [
+      "Inspection plan written before first cut",
+      "Records completed as parts are measured",
+      "Packaging matched to finish and fragility"
+    ]
+  },
+  {
+    "title": "Repeat",
+    "items": [
+      "Ship dates hit or flagged early",
+      "Nonconformances closed with a corrective action",
+      "Clean record widening the work you are offered"
+    ]
+  }
 ];
 
-const campaignTimeline = ["Plan", "Profile & verification", "Catalogue ready", "Lead launch", "Trade season", "Post-season"];
+const campaignTimeline = [
+  "Audit the floor",
+  "Draw the envelope",
+  "Apply & vet",
+  "First jobs",
+  "Score building",
+  "Widen carefully"
+];
 
 const campaignCards: OpsCard[] = [
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar", "items": ["Sourcing seasons and trade fairs planned ahead", "Ranges refreshed before buyer peaks", "Capacity and sample planning against inquiry spikes"] },
-  { "icon": "fa-solid fa-tags", "title": "Promotion Mechanics", "items": ["Featured listings with modelled cost per lead", "Membership upgrades tied to proven categories", "Competitor monitoring during sourcing peaks"] },
-  { "icon": "fa-solid fa-bullhorn", "title": "Campaign Traffic", "items": ["Visibility scaled for trade-fair windows", "Listing refresh ahead of buyer seasons", "New-line support inside peak traffic"] },
-  { "icon": "fa-solid fa-chart-line", "title": "Post-Season", "items": ["Cost per qualified inquiry by category", "Quote-to-order rate from campaign leads", "Learnings fed into the next season plan"] }
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Demand surges",
+    "items": [
+      "Prototype rushes and quarter-end orders anticipated",
+      "Spare capacity signalled before the surge",
+      "Overtime rules agreed in advance"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Capacity honesty",
+    "items": [
+      "Queue paused when machines are genuinely full",
+      "Lead times lengthened rather than dates missed",
+      "Subcontract finishers warned early"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-bullhorn",
+    "title": "Repeat part families",
+    "items": [
+      "Setup knowledge captured for recurring geometries",
+      "Fixturing kept where repeats justify it",
+      "Material remnants tracked and reused"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "After the surge",
+    "items": [
+      "Contribution by process, not just hours billed",
+      "Late and reworked jobs reviewed by cause",
+      "Envelope adjusted before the next cycle"
+    ]
+  }
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { "num": "01", "title": "Audit", "body": "Profile completeness, catalogue quality, keywords, certifications and inquiry handling. You keep the document either way." },
-  { "num": "02", "title": "Research", "body": "Buyer keyword and competitor research, plus a lead-economics model with membership costs in it." },
-  { "num": "03", "title": "Build the Strategy", "body": "A twelve-month plan around sourcing seasons, with named owners and target metrics." },
-  { "num": "04", "title": "Optimize & Implement", "body": "Fix profile, listings and response system before buying promotion." },
-  { "num": "05", "title": "Promote & Grow", "body": "Membership and featured visibility timed to buyer demand." },
-  { "num": "06", "title": "Monitor & Scale", "body": "Inquiries, qualification and quotes weekly, then scaling — more categories, or adjacent B2B channels." }
+  {
+    "num": "01",
+    "title": "Walk the floor",
+    "body": "Machines, metrology, certificates, capacity and how jobs are costed today. The notes are yours either way."
+  },
+  {
+    "num": "02",
+    "title": "Model the economics",
+    "body": "Likely part families priced against your setup, rates and material costs before anyone applies."
+  },
+  {
+    "num": "03",
+    "title": "Prepare the evidence",
+    "body": "Certificates, calibration, traceability and IP handling brought up to vetting standard."
+  },
+  {
+    "num": "04",
+    "title": "Apply and declare",
+    "body": "Application submitted with an envelope drawn from production reality, not brochure claims."
+  },
+  {
+    "num": "05",
+    "title": "Run the first jobs tightly",
+    "body": "Small, clean, on time. Early record shapes what you are offered next."
+  },
+  {
+    "num": "06",
+    "title": "Widen on evidence",
+    "body": "Processes, materials or quantity bands added only where contribution is proven."
+  }
 ];
 
 const fitRows = [
-  { "goal": "Start generating export leads", "fit": "Profile, verification and catalogue built to trade standard." },
-  { "goal": "Fix listings that get no inquiries", "fit": "Specifications, keywords, MOQ and imagery completed." },
-  { "goal": "Improve buyer discovery", "fit": "Xometry SEO plus category placement and profile trust signals." },
-  { "goal": "Qualify leads faster", "fit": "Inquiry triage, response templates and quote follow-up." },
-  { "goal": "Win sourcing seasons", "fit": "Listings and promotion ready before trade peaks." },
-  { "goal": "Prove credibility", "fit": "Certifications, factory imagery and verified documentation." },
-  { "goal": "Judge membership ROI", "fit": "Cost per qualified inquiry by category and market." },
-  { "goal": "Expand across B2B channels", "fit": "Xometry alongside Alibaba and Made-in-China on one catalogue plan." }
+  {
+    "goal": "Fill idle spindle time",
+    "fit": "An envelope aimed at the machines and shifts with genuine spare hours."
+  },
+  {
+    "goal": "Stop losing money on small batches",
+    "fit": "Quantity bands and accept rules that respect setup time."
+  },
+  {
+    "goal": "Get through vetting cleanly",
+    "fit": "Certificates, calibration and traceability assembled before applying."
+  },
+  {
+    "goal": "Pursue ITAR work properly",
+    "fit": "Registration and handling controls checked before controlled jobs are chased."
+  },
+  {
+    "goal": "Recover a damaged score",
+    "fit": "Inspection, packaging and communication routines rebuilt job by job."
+  },
+  {
+    "goal": "Answer offers faster",
+    "fit": "A daily job desk with costing thresholds instead of ad-hoc decisions."
+  },
+  {
+    "goal": "Know contribution per process",
+    "fit": "Job-level costing across CNC, printing, sheet metal or moulding."
+  },
+  {
+    "goal": "Add a second demand channel",
+    "fit": "Xometry alongside direct engineering sales on one capacity board."
+  }
 ];
 
 const whyUs = [
-  { "icon": "fa-solid fa-globe", "title": "Global B2B Focus", "body": "Xometry buyers shortlist on specification, MOQ and credibility; we build listings that win that comparison." },
-  { "icon": "fa-solid fa-handshake", "title": "Honest About Leads", "body": "Xometry delivers inquiries, not orders; we say so and optimize everything after the inquiry." },
-  { "icon": "fa-solid fa-list-check", "title": "Specification Discipline", "body": "Product data treated as conversion work, not admin." },
-  { "icon": "fa-solid fa-envelope-open-text", "title": "Fast Inquiry Handling", "body": "Same-business-day responses, because the first credible quote usually wins." },
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar Discipline", "body": "Sourcing seasons planned well ahead rather than reactively." },
-  { "icon": "fa-solid fa-chart-line", "title": "Lead-Quality Data", "body": "Qualification rate and quote pipeline drive decisions, not raw inquiry counts." },
-  { "icon": "fa-solid fa-file-invoice", "title": "Transparent Reporting", "body": "Cost per qualified inquiry — less flattering, more useful." },
-  { "icon": "fa-solid fa-layer-group", "title": "Multi-Channel Capability", "body": "Xometry alongside Alibaba and Made-in-China, with one catalogue and pipeline." }
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "We price the setup",
+    "body": "Instant quotes reward shops that know their setup cost. We start there."
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "No acceptance promises",
+    "body": "Xometry vets its network. Anyone selling a guaranteed place is mis-selling it."
+  },
+  {
+    "icon": "fa-solid fa-list-check",
+    "title": "Declining is allowed",
+    "body": "We would rather refuse a bad job than report a busy, unprofitable month."
+  },
+  {
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Paperwork treated as production",
+    "body": "Certs, calibration and inspection records kept as carefully as tooling."
+  },
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Scores watched weekly",
+    "body": "Quality and delivery standing monitored before it becomes a problem."
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "IP handled properly",
+    "body": "Customer CAD controlled by named access, not forwarded around."
+  },
+  {
+    "icon": "fa-solid fa-file-invoice",
+    "title": "Your account, your record",
+    "body": "The partner account and history sit in your company name."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "One capacity board",
+    "body": "Network work and direct customers scheduled together, never double-sold."
+  }
 ];
 
 type CaseStudy = {
@@ -280,77 +615,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "PrecisionWorks Ohio",
-    "sub": "Xometry — CNC machining partner",
+    "name": "Illustrative: Three-Axis CNC Shop",
+    "sub": "Xometry — machined parts, envelope reset",
     "img": "/images/mic-case-kaisen.webp",
-    "alt": "PrecisionWorks capability tightening",
-    "gallery": "PrecisionWorks capability tightening",
-    "challenge": "Accepting every job, including poor-fit work that destroyed margin.",
-    "services": "Capability profile and job selection.",
-    "strategy": "Narrow processes and envelopes to profitable work, speed quote responses.",
-    "result": "Margin per job up, rework down.",
+    "alt": "Capability envelope review on the shop floor",
+    "gallery": "Capability envelope review on the shop floor",
+    "challenge": "Every offer accepted, including tiny batches whose setup swallowed the job price.",
+    "services": "Envelope build and accept/decline rules.",
+    "strategy": "Quantity bands and materials narrowed to work the machines do profitably.",
+    "result": "A shorter queue the shop could actually plan and price.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Narrower",
+        "label": "Envelope"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Costed",
+        "label": "Every offer"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Logged",
+        "label": "Decline reasons"
       }
     ]
   },
   {
-    "name": "AdditiveLab UK",
-    "sub": "Xometry — 3D printing partner",
+    "name": "Illustrative: Additive Manufacturing Partner",
+    "sub": "Xometry — 3D printing, score recovery",
     "img": "/images/mic-case-nordray.webp",
-    "alt": "AdditiveLab quality score programme",
-    "gallery": "AdditiveLab quality score programme",
-    "challenge": "Good printers, weak inspection and packaging causing score damage.",
-    "services": "Quality routines and delivery performance.",
-    "strategy": "Inspection checklists, packaging standards and proactive buyer updates.",
-    "result": "Scores recovered, job flow stabilised.",
+    "alt": "Inspection and packaging routine for printed parts",
+    "gallery": "Inspection and packaging routine for printed parts",
+    "challenge": "Good prints undermined by thin inspection records and damaged shipments.",
+    "services": "Quality routines and packaging standards.",
+    "strategy": "Checklists per material, records completed at the bench, packing by fragility.",
+    "result": "Fewer arguments about parts that were right when they left.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Per job",
+        "label": "Records"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "By material",
+        "label": "Checklists"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Protected",
+        "label": "Finishes"
       }
     ]
   },
   {
-    "name": "SheetMetal Dynamics",
-    "sub": "Xometry — sheet metal partner",
+    "name": "Illustrative: Sheet Metal Fabricator",
+    "sub": "Xometry — sheet metal, capacity signalling",
     "img": "/images/mic-case-weiland.webp",
-    "alt": "SheetMetal capacity planning",
-    "gallery": "SheetMetal capacity planning",
-    "challenge": "Job spikes overwhelming capacity, late deliveries following.",
-    "services": "Capacity and lead-time management.",
-    "strategy": "Realistic lead times, capacity signalling and job triage.",
-    "result": "On-time delivery up without turning away good work.",
+    "alt": "Capacity board for cutting, bending and finishing",
+    "gallery": "Capacity board for cutting, bending and finishing",
+    "challenge": "Surges accepted on top of direct customers, ship dates missed in both directions.",
+    "services": "Capacity signalling and job triage.",
+    "strategy": "One board for all work, lead times lengthened honestly when full.",
+    "result": "Dates promised from the schedule rather than optimism.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "One",
+        "label": "Capacity board"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Honest",
+        "label": "Lead times"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Early",
+        "label": "Warnings"
       }
     ]
   }
@@ -397,9 +732,9 @@ export default function XometryB2bAgencyPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Xometry B2B Agency</Pill>
-              <h1>Xometry Agency for Manufacturing Partners</h1>
-              <p className="lead">Xometry is an AI-enabled marketplace for on-demand manufacturing: buyers upload CAD files, get instant quotes for CNC machining, 3D printing, sheet metal, injection molding and more, and Xometry matches jobs to vetted manufacturing partners. Unlike directories, it is transactional — but partner economics depend on capability fit, quoting discipline, quality and on-time delivery. We help manufacturers onboard, position capabilities and run the job flow profitably.</p>
+              <Pill icon="fa-solid fa-store">Xometry Partner Agency</Pill>
+              <h1>Turn Xometry’s Instant-Quote Demand Into Profitable Spindle Time</h1>
+              <p className="lead">A buyer uploads a CAD file, Xometry’s instant-quoting engine prices CNC machining, 3D printing, sheet metal or injection moulding in minutes, and vetted partner shops are offered the work. You do not set that buyer price — so profit is decided by which jobs you accept, how tightly your capability envelope is drawn, and whether parts ship conforming and on time. That is the operation we manage.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -407,10 +742,10 @@ export default function XometryB2bAgencyPage() {
               </ul>
               <div className="btn-row xom-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your Xometry audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Xometry shop review
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  See agency pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -446,11 +781,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
-            </Pill>
-            <h2>Xometry seller challenges we solve</h2>
-            <p className="lead">Xometry partners do not control buyer pricing; profitability comes from capability fit, fast accurate quoting and quality performance, and unsuitable jobs should be declined.</p>
+            <Pill icon="fa-solid fa-triangle-exclamation" center>Where Margin Leaks</Pill>
+            <h2>Why good shops lose money on Xometry jobs</h2>
+            <p className="lead">None of these is a machining problem. They are envelope, quoting and paperwork problems, and each one quietly taxes every part that leaves the building.</p>
           </div>
           <div className="xom-prob-grid">
             {problems.map((pr) => (
@@ -472,11 +805,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section section-soft xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
-            </Pill>
-            <h2>Our Xometry services</h2>
-            <p className="lead">Eight services covering the whole B2B lead operation. Profile credibility, listing completeness and inquiry handling gate everything else, so that is where the work starts.</p>
+            <Pill icon="fa-solid fa-layer-group" center>Shop-Floor Services</Pill>
+            <h2>What we run for Xometry manufacturing partners</h2>
+            <p className="lead">Eight pieces of work, sequenced the way a shop actually feels them: get vetted, draw the envelope, then run the offer queue like a production schedule rather than an inbox.</p>
           </div>
           <div className="xom-services-grid">
             {services.map((sv) => (
@@ -487,7 +818,7 @@ export default function XometryB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="xom-closing">Selling B2B elsewhere too? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="xom-closing">Also exporting standard, catalogue parts rather than custom ones? That is a different trade — see our <Link href="/alibaba-b2b-agency/">Alibaba</Link> work or browse <Link href="/platforms/">every platform we support</Link>.</p>
         </div>
       </section>
 
@@ -495,14 +826,12 @@ export default function XometryB2bAgencyPage() {
       <section className="section section-soft xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-globe" center>
-              Operations
-            </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Inquiry response speed and catalogue freshness are the two things that most often hold a supplier back.</p>
+            <Pill icon="fa-solid fa-globe" center>Daily Job Desk</Pill>
+            <h2>The daily job desk: offers, drawings and deadlines</h2>
+            <p className="lead">Offers expire, drawings get revised and ship dates do not move because a machine went down. Someone has to watch the queue every working day; usually nobody does.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="xom-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Xometry.</p>
+          <p className="xom-closing">The same daily-operations discipline behind our <Link href="/ecommerce-management/">eCommerce management</Link> service, pointed at a job queue instead of a storefront.</p>
         </div>
       </section>
 
@@ -510,11 +839,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-box-open" center>
-              Catalog
-            </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because buyers shortlist suppliers from listings before any conversation starts.</p>
+            <Pill icon="fa-solid fa-box-open" center>Capability Envelope</Pill>
+            <h2>Setting your capability envelope so the right parts arrive</h2>
+            <p className="lead">Xometry can only match what you declare. Declare every process you have ever touched and you will be offered work your machines hate; declare too little and the queue stays thin.</p>
           </div>
           <div className="xom-ops-grid">
             {catalogCards.map((c) => (
@@ -524,7 +851,7 @@ export default function XometryB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="xom-closing">On the last few exporters we took on, listings had no MOQ or lead time. Adding both is usually free inquiry quality.</p>
+          <p className="xom-closing">The commonest fix is subtraction: removing a material or tolerance you can hit only on a good day usually improves margin faster than adding a process.</p>
         </div>
       </section>
 
@@ -532,14 +859,12 @@ export default function XometryB2bAgencyPage() {
       <section className="section section-soft xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-magnifying-glass" center>
-              Organic
-            </Pill>
-            <h2>Xometry search &amp; organic visibility</h2>
-            <p className="lead">Xometry matching mixes capability data, materials, tolerances and performance scores. A profile alone addresses one of four.</p>
+            <Pill icon="fa-solid fa-magnifying-glass" center>How Matching Works</Pill>
+            <h2>How Xometry matching reads processes, tolerances and scores</h2>
+            <p className="lead">There is no keyword trick here. Matching weighs process coverage, materials, work envelope, tolerances, certifications, location and your record on previous jobs.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="xom-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="xom-closing">Matching algorithms and search engines reward different things. If you also want engineers finding your own website, that method sits on our <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -547,14 +872,12 @@ export default function XometryB2bAgencyPage() {
       <section className="section  xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-bullseye" center>
-              Paid
-            </Pill>
-            <h2>Xometry advertising &amp; paid growth</h2>
-            <p className="lead">Paid levers on Xometry centre on membership tiers and featured visibility. Timing them to sourcing seasons matters more than spend.</p>
+            <Pill icon="fa-solid fa-bullseye" center>Partner Economics</Pill>
+            <h2>Xometry seller fees and partner costs, without the sales gloss</h2>
+            <p className="lead">Partners are generally paid per accepted job under Xometry’s terms rather than buying listings, but that does not make the channel free. Material, tooling, inspection time, packaging, freight and rework all land before payment does.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="xom-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="xom-closing">There is no ad auction to win inside a vetted network. Where paid media genuinely applies to your shop, our <Link href="/ecommerce-ppc/">PPC and paid advertising</Link> page explains how we run it.</p>
         </div>
       </section>
 
@@ -562,11 +885,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section section-soft xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-camera" center>
-              Creative
-            </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in B2B comparison. Eight asset types below, in the order they usually matter.</p>
+            <Pill icon="fa-solid fa-camera" center>Evidence, Not Gloss</Pill>
+            <h2>Shop evidence: machines, inspection kit and certificates</h2>
+            <p className="lead">Buyers never tour your shop, so the platform’s view of you is built from documents and photographs. Dated, legible and specific beats polished and vague.</p>
           </div>
           <div className="xom-tiles-grid">
             {creativeTiles.map((t) => (
@@ -583,7 +904,7 @@ export default function XometryB2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="xom-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="xom-closing">Photography and document presentation follow the process on our <Link href="/ecommerce-creative-content/">creative and content</Link> page, adapted for a shop floor.</p>
         </div>
       </section>
 
@@ -591,11 +912,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section xom-page xom-navy">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
-              Conversion
-            </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control the buyer, so optimization means everything upstream — and on Xometry, specification clarity, credibility and response speed do much of the selling.</p>
+            <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">Accept or Decline</Pill>
+            <h2>Accept, decline or requote — the decision that sets your margin</h2>
+            <p className="lead">The quoting engine has already priced the part. Your remaining levers are selection, setup discipline and not shipping a nonconformance. Used well, they are enough.</p>
           </div>
           <div className="xom-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -619,7 +938,7 @@ export default function XometryB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="xom-closing xom-closing-navy">A supplier that only chases inquiry volume drowns in unqualified leads. Building qualification into listings is often worth more.</p>
+          <p className="xom-closing xom-closing-navy">A shop that accepts everything is busy and broke. Declining poor-fit work quickly, with reasons logged, is a margin strategy rather than a failure.</p>
         </div>
       </section>
 
@@ -627,11 +946,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section  xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-shield-halved" center>
-              Health
-            </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Verification status, response times and lead quality affect buyer trust and pipeline directly.</p>
+            <Pill icon="fa-solid fa-shield-halved" center>Scores & Standing</Pill>
+            <h2>Quality scores, late parts and staying in good standing</h2>
+            <p className="lead">One late or out-of-tolerance job echoes through future matching. Standing is easier to keep than to win back, so we monitor it like a machine alarm.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -641,11 +958,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-compass" center>
-              Campaigns
-            </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The trade calendar concentrates around sourcing seasons and major trade fairs. Planning listings and promotion around them decides a large share of the year.</p>
+            <Pill icon="fa-solid fa-compass" center>Capacity Cycles</Pill>
+            <h2>Planning capacity around surges in quoted work</h2>
+            <p className="lead">Quoted demand is lumpy — prototype rushes, end-of-quarter orders, a customer’s launch. Capacity signalling decides whether a surge becomes overtime profit or late parts.</p>
           </div>
           <div className="xom-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -665,7 +980,7 @@ export default function XometryB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="xom-closing">Sourcing peaks are won on catalogue and documentation preparation, not last-minute upgrades. Treating trade season as a normal month is the common mistake.</p>
+          <p className="xom-closing">Surges reward shops that signalled capacity honestly weeks earlier. The ones that over-accepted spend the surge apologising.</p>
         </div>
       </section>
 
@@ -673,11 +988,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section section-soft xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
-            </Pill>
-            <h2>Our Xometry growth process</h2>
-            <p className="lead">Six steps. Profile credibility and catalogue completeness sit at the front, because nothing else can start until buyers can find and trust you.</p>
+            <Pill icon="fa-solid fa-diagram-project" center>Joining the Network</Pill>
+            <h2>How to join Xometry as a manufacturing partner</h2>
+            <p className="lead">Six stages from first look at your floor to a queue you can plan around. Vetting comes before volume, always, and acceptance is Xometry’s decision rather than ours.</p>
           </div>
           <div className="xom-steps-grid">
             {steps.map((st) => (
@@ -688,7 +1001,7 @@ export default function XometryB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="xom-closing">Buying promotion for incomplete listings is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="xom-closing">Applying before the inspection records and certificates are in order is the slowest route in. Paperwork first, application second.</p>
         </div>
       </section>
 
@@ -696,15 +1009,13 @@ export default function XometryB2bAgencyPage() {
       <section className="section xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-map-location-dot" center>
-              Fit
-            </Pill>
-            <h2>Xometry services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <Pill icon="fa-solid fa-map-location-dot" center>By Shop Goal</Pill>
+            <h2>Xometry help matched to what your shop needs next</h2>
+            <p className="lead">Pick the row that sounds like your shop this quarter. Most partners need two of these fixed, not all eight at once.</p>
           </div>
           <div className="xom-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>What your shop needs</h4>
+            <h4>What we put in place</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`xom-compare-row${i % 2 === 1 ? " xom-compare-row-alt" : ""}`} key={r.goal}>
@@ -719,11 +1030,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section section-soft xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-award" center>
-              Why Us
-            </Pill>
-            <h2>Why choose us for Xometry</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <Pill icon="fa-solid fa-award" center>Our Ground Rules</Pill>
+            <h2>Rules we work to on partner accounts</h2>
+            <p className="lead">Eight commitments you can hold us to in writing, starting with the one most agencies avoid: no promise of acceptance or job volume.</p>
           </div>
           <div className="xom-why-grid">
             {whyUs.map((w) => (
@@ -740,11 +1049,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-chart-line" center>
-              Proof
-            </Pill>
-            <h2>Xometry results &amp; case studies</h2>
-            <p className="lead">Three exporters with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <Pill icon="fa-solid fa-chart-line" center>Illustrative Shops</Pill>
+            <h2>Three illustrative Xometry shop programmes</h2>
+            <p className="lead">Illustrative programmes, labelled as such, showing the pattern of work rather than invented percentages. Your numbers will come from your own job history.</p>
           </div>
           <div className="xom-case-grid">
             {cases.map((c) => (
@@ -754,19 +1061,19 @@ export default function XometryB2bAgencyPage() {
                 <Image className="xom-case-img" src={c.img} alt={c.alt} width={1920} height={1280} />
                 <h4 className="xom-case-gallery">{c.gallery}</h4>
                 <div>
-                  <p className="xom-case-label">CHALLENGE</p>
+                  <p className="xom-case-label">THE SITUATION</p>
                   <p>{c.challenge}</p>
                 </div>
                 <div>
-                  <p className="xom-case-label">SERVICES</p>
+                  <p className="xom-case-label">OUR WORK</p>
                   <p>{c.services}</p>
                 </div>
                 <div>
-                  <p className="xom-case-label">STRATEGY</p>
+                  <p className="xom-case-label">THE APPROACH</p>
                   <p>{c.strategy}</p>
                 </div>
                 <div>
-                  <p className="xom-case-label">RESULT</p>
+                  <p className="xom-case-label">WHERE IT LANDED</p>
                   <p>{c.result}</p>
                 </div>
                 <div className="xom-case-metrics">
@@ -782,10 +1089,10 @@ export default function XometryB2bAgencyPage() {
           </div>
           <div className="btn-row xom-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              Read our case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Browse the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -795,11 +1102,9 @@ export default function XometryB2bAgencyPage() {
       <section className="section xom-page">
         <div className="container">
           <div className="xom-head">
-            <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
-            </Pill>
-            <h2>Xometry FAQs</h2>
-            <p className="lead">Eight questions that come up in most Xometry conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <Pill icon="fa-solid fa-circle-question" center>Partner Questions</Pill>
+            <h2>Xometry partner FAQs</h2>
+            <p className="lead">Questions machine-shop owners ask us before applying to Xometry. Broader agency answers live on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -808,14 +1113,14 @@ export default function XometryB2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section xom-page final-cta-blue xom-cta">
         <div className="container">
-          <h2>Find out what your company could do on Xometry</h2>
-          <p className="lead">Book an Xometry audit. We will review profile credibility, catalogue quality, keywords, certifications and inquiry handling, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Find out whether your machines suit Xometry work</h2>
+          <p className="lead">Send us your machine list and certifications. We will tell you which processes are worth declaring, where ITAR or inspection gaps would stall vetting, and whether the job economics look worth chasing at all.</p>
           <div className="btn-row xom-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your Xometry audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Xometry shop review
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Compare pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>

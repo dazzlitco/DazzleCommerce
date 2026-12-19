@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "HCL Commerce Agency | Management, SEO & Growth",
-  description: "HCL Commerce agency for HCL Commerce+ and WebSphere heritage estates: management, SEO, PPC and CRO, with honest advice on licensing and legacy migration.",
+  title: "HCL Commerce Agency | WebSphere Commerce Modernisation",
+  description: "HCL Commerce agency for ex-IBM WebSphere estates: V9 upgrades, React storefronts, Solr search, B2B punchout, licensing review and migration.",
   alternates: { canonical: "https://dazzlecommerce.com/hcl-commerce-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/hcl-commerce-agency/",
     siteName: "Dazzle Commerce",
-    title: "HCL Commerce Agency | Management, SEO & Growth",
-    description: "HCL Commerce agency for HCL Commerce+ and WebSphere heritage estates: management, SEO, PPC and CRO, with honest advice on licensing and legacy migration.",
+    title: "HCL Commerce Agency | WebSphere Commerce Modernisation",
+    description: "HCL Commerce agency for ex-IBM WebSphere estates: V9 upgrades, React storefronts, Solr search, B2B punchout, licensing review and migration.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "HCL Commerce Agency | Management, SEO & Growth",
-    description: "HCL Commerce agency for HCL Commerce+ and WebSphere heritage estates: management, SEO, PPC and CRO, with honest advice on licensing and legacy migration.",
+    title: "HCL Commerce Agency | WebSphere Commerce Modernisation",
+    description: "HCL Commerce agency for ex-IBM WebSphere estates: V9 upgrades, React storefronts, Solr search, B2B punchout, licensing review and migration.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
+    "q": "What exactly is HCL Commerce?",
+    "a": "It is the platform formerly known as IBM WebSphere Commerce, acquired by HCL and developed since by HCLSoftware. Current releases — the V9 line and HCL Commerce+ positioning around it — move the old WebSphere-era estate toward containerised services, APIs and a React storefront, while keeping the deep catalogue, pricing and B2B machinery large retailers built on for decades."
+  },
+  {
     "q": "How much does HCL Commerce cost?",
-    "a": "HCL Commerce is enterprise software sold by quote rather than published price — edition, deployment model (cloud or on-premise), environments and support terms all shape the licence, and implementation, integration and partner support usually cost more than the licence itself. There is no honest headline number without your volumes and contract. We review what you actually use against what you pay for, before renewal, and scope total cost against the revenue the operation has to carry."
+    "a": "There is no public price list, and estates arrive with very different histories: IBM-era perpetual licences, HCL subscription arrangements, support tiers and licence metrics defined in your own agreement. Hosting or cloud infrastructure, upgrade projects and scarce specialist skills usually matter as much as the licence. We read the agreement against the deployed estate before renewal, rather than quoting a number invented for a web page."
   },
   {
-    "q": "HCL Commerce or the old WebSphere Commerce?",
-    "a": "They are the same lineage: IBM WebSphere Commerce became HCL Commerce, and HCL Commerce+ is the composable, headless-ready evolution with containerised services and packaged business capabilities. Staying on an old version means owning upgrades and scarce Java skills. Most estates should be sequencing modernisation — or an honest exit — rather than deferring it. We assess both paths on cost and risk."
+    "q": "We are on WebSphere Commerce V7 or V8. Must we upgrade?",
+    "a": "You must decide with eyes open. Older versions mean ageing Java and WebSphere Application Server stacks, shrinking skills, security patching pain and an Aurora storefront shoppers can feel. Upgrading to V9, replatforming, or running a deliberately contained estate while you exit are all defensible — drifting is not. We inventory customisations first, because they set the price of every option."
   },
   {
-    "q": "HCL Commerce or Adobe Commerce or Salesforce Commerce Cloud?",
-    "a": "All three are enterprise options. Adobe Commerce is the open, extension-rich option; Salesforce Commerce Cloud suits businesses already deep in Salesforce; HCL Commerce suits complex B2B, B2C and marketplace operations already invested in the platform or needing its scale. Partner pool and total contract cost often decide it. We recommend based on your estate and capability, not vendor preference."
+    "q": "Aurora or the React storefront?",
+    "a": "Aurora, the JSP-era reference storefront, still trades for many retailers, but new investment generally belongs in HCL's React-based headless storefront or your own frontend over the APIs. The sensible path is usually phased: stabilise what trades, rebuild high-value journeys properly, and stop pouring design money into templates you intend to leave."
   },
   {
-    "q": "How long does an HCL Commerce implementation take?",
-    "a": "Months, typically — discovery, edition and environment setup, catalog and pricing configuration, B2B account setup, ERP and payment integrations, testing and training. Timelines expand when every legacy WebSphere process must be replicated. We scope in phases so trading starts on a solid core."
+    "q": "Who is HCL Commerce actually for?",
+    "a": "Large, complex retailers and B2B operations already built on it: extended sites, multiple catalogues and currencies, contract pricing, punchout procurement, dynamic kits and promotions of real intricacy. Few businesses should choose it fresh over simpler platforms, and we will say that plainly. The valuable question is usually how to modernise or leave an estate you already own."
   },
   {
-    "q": "Can you take over an HCL Commerce estate another partner built?",
-    "a": "Yes. Onboarding starts with a documented audit: licensing position, customisation inventory, catalog and pricing configuration, integrations, performance, and tracking reconciliation. You keep that document whether or not we continue together, and it tells us both what we actually inherited."
+    "q": "Can you find people who still know this platform?",
+    "a": "That scarcity is the industry's open secret: WebSphere Commerce skills retired, retrained or got expensive. Our model is to document the estate so knowledge lives in the business, automate the routine, and reserve scarce specialists for work that genuinely needs them — instead of renting memory by the day forever."
   },
   {
-    "q": "Do we need a headless HCL Commerce storefront?",
-    "a": "Not always on day one, but it is usually where modernisation value sits: a headless storefront decouples trading experience from the legacy core and lets you move at frontend speed. It earns its cost when performance, multiple frontends or release cadence are the constraint. We sequence it against your roadmap rather than selling a big-bang rewrite."
+    "q": "What happens to Solr search and merchandising in a modernisation?",
+    "a": "Search based on Solr, with years of relevancy rules, e-spots and precision-marketing logic, is often where trading knowledge hides. We extract and judge those rules before any upgrade or replatform, so merchandisers do not discover after launch that the new shop cannot do what the old one did every Christmas."
   },
   {
-    "q": "Can you migrate us to or from HCL Commerce?",
-    "a": "Both directions, including WebSphere-era estates. Migrations are scoped as projects with URL mapping and redirects per language, catalog and pricing data checks, customer and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves."
-  },
-  {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the data, the domain, the ad accounts and the email platform, subject to your HCL licensing agreement. Exit terms deserve reading before signature, not after. We work under our own logins, and if we part ways our access is removed and everything stays with you, documented."
+    "q": "Can you migrate us away from HCL Commerce?",
+    "a": "Yes, and sometimes that is the right answer. Catalogues, contracts, customers, order history, promotions logic and URLs are mapped to the destination, integrations re-pointed, and rankings protected per language. The customisations that made WebSphere Commerce yours are exactly what must be understood before anything moves."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-building",
-    "value": "B2B+B2C",
-    "label": "And D2C, one platform"
+    "value": "Ex-IBM",
+    "label": "WebSphere Commerce lineage"
   },
   {
     "icon": "fa-solid fa-cubes",
-    "value": "Composable",
-    "label": "Headless-ready core"
+    "value": "V9",
+    "label": "Containerised, API-first direction"
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "value": "+26%",
-    "label": "Organic revenue"
+    "value": "React",
+    "label": "Storefront beyond Aurora"
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "value": "2.5s",
-    "label": "Mobile LCP"
+    "value": "Documented",
+    "label": "Knowledge back in the business"
   }
 ];
 
 const heroChecks = [
-  "Licensing scoped honestly — HCL Commerce edition, deployment model and partner support weighed against actual trading needs before renewal, not after",
-  "Catalog, pricing, promotions and search configured as one operation across B2B, B2C and D2C, not separate stores sharing a licence",
-  "Reporting by account, channel and margin, so modernisation decisions rest on numbers rather than vendor enthusiasm"
+  "Customisations inventoried before options are priced — in a WebSphere-era estate, they are the price of upgrading, staying or leaving",
+  "Trading knowledge rescued from Solr rules, e-spots and promotions logic before any modernisation touches it",
+  "Licence and support read against the deployed estate, whether your paperwork began with IBM or with HCLSoftware"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Licence cost, unclear return",
-    "body": "An enterprise licence renewed before anyone checked which editions, environments or capabilities the business actually uses."
+    "title": "V7 habits in a V9 world",
+    "body": "An estate several releases behind, where every security patch and browser change becomes a project."
   },
   {
     "icon": "fa-solid fa-puzzle-piece",
-    "title": "Thin partner ecosystem",
-    "body": "Fewer implementation partners and extensions than rival platforms, so queues and rates reflect scarcity."
+    "title": "Custom Java without authors",
+    "body": "WebSphere-era extensions the business depends on, written by people who left a decade ago."
   },
   {
     "icon": "fa-solid fa-arrow-up-from-bracket",
-    "title": "WebSphere-era customisations",
-    "body": "Years of Java customisation nobody fully documents, making every upgrade or migration feel risky."
+    "title": "Aurora showing its age",
+    "body": "JSP templates, slow pages and a mobile experience shoppers compare with everyone else."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "B2B complexity in spreadsheets",
-    "body": "Contract pricing, dealer terms, approvals and quotes maintained outside the platform bought to handle them."
+    "title": "Management Center as oral tradition",
+    "body": "Catalogue and promotion work only two employees know how to do, neither of them documented."
   },
   {
     "icon": "fa-solid fa-pen-ruler",
-    "title": "Storefront content gone stale",
-    "body": "Pages built at launch and never touched, while campaigns point at generic category pages."
+    "title": "Solr rules nobody dares touch",
+    "body": "Years of relevancy and e-spot logic that trades Christmas well and explains itself to no one."
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "title": "Slow storefront",
-    "body": "Heavy pages, unoptimised media and integration overhead turning an enterprise platform into a slow shop window."
+    "title": "Extended sites, extended drift",
+    "body": "Stores, catalogues and currencies multiplied until governance gave up keeping track."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "SEO lost in migration",
-    "body": "URL structure, canonicals and language versions mishandled moving from WebSphere Commerce or another platform."
+    "title": "Punchout and contracts by exception",
+    "body": "B2B procurement integrations maintained by heroics whenever a key account complains."
   },
   {
     "icon": "fa-solid fa-cart-arrow-down",
-    "title": "Checkout friction",
-    "body": "Payment, account and approval flows that ignore how each market and buyer type actually buys."
+    "title": "DB2 and infrastructure archaeology",
+    "body": "Databases, application servers and batch jobs whose original sizing reasons are lost."
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "title": "One-and-done customers",
-    "body": "Strong acquisition, weak repeat. No lifecycle automation by account or segment."
+    "title": "Specialists at scarcity prices",
+    "body": "Day rates set by how few WebSphere Commerce people remain, not by the work in hand."
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Stock that disagrees",
-    "body": "ERP, warehouse and storefront inventory drifting apart, so overselling and cancellations follow."
+    "title": "Upgrade quotes without inventories",
+    "body": "Vendors pricing a V9 move before anyone has counted the customisations being moved."
   },
   {
     "icon": "fa-solid fa-users-slash",
-    "title": "Split vendors",
-    "body": "A systems integrator, a marketing freelancer and an internal team each owning a slice and nobody owning the outcome."
+    "title": "Promotions too clever to test",
+    "body": "Dynamic kits and stacked offers nobody can fully simulate before a peak weekend."
   },
   {
     "icon": "fa-solid fa-lock",
-    "title": "Modernisation paralysis",
-    "body": "A composable roadmap everyone agrees with and nobody sequences, so the legacy storefront carries another year."
+    "title": "Modernisation as architecture theatre",
+    "body": "Container diagrams admired in meetings while the shop trades exactly as before."
   }
 ];
 
@@ -164,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "HCL Commerce Management",
+    "title": "HCL Commerce Trading Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day storefront, catalog, merchandising and account management on a documented weekly rhythm."
+    "body": "Catalogues, contracts, promotions and extended sites run weekly, with the knowledge written down."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
-    "title": "HCL Commerce Marketing",
+    "title": "Marketing for Complex Ranges",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition across search, paid, social, email and account-based programmes, planned per market."
+    "body": "Campaigns across brands, sites and account segments that respect contract pricing and eligibility."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "HCL Commerce SEO",
+    "title": "SEO Through Upgrades",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization in every language and market you sell in."
+    "body": "URL, canonical and language protection when storefronts change, plus catalogue SEO at scale."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "HCL Commerce PPC & Paid Advertising",
+    "title": "Paid Media off Governed Feeds",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds that are actually maintained."
+    "body": "Search and Shopping built on catalogue data cleansed of a decade of drift."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "HCL Commerce CRO",
+    "title": "CRO Beyond Aurora",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, search, cart and checkout optimization for B2B and B2C buyers, tested rather than assumed."
+    "body": "High-value journeys rebuilt and tested, whether on React or a stabilised existing storefront."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "HCL Commerce Email & Retention",
+    "title": "Retention and Reorder",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing and automation by account and segment, so the second order is cheaper than the first."
+    "body": "Lifecycle and B2B replenishment programmes using contract and order history the estate already holds."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
-    "title": "HCL Commerce Development",
+    "title": "V9 Upgrades & React Storefronts",
     "href": "/ecommerce-development/",
-    "body": "Storefront development, API integrations, extensions and the release discipline enterprise commerce demands."
+    "body": "Containerised modernisation, API work and headless frontends, phased around trading."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "HCL Commerce Creative & Content",
+    "title": "Content and Catalogue Governance",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and account content, localized properly rather than translated at the last minute."
+    "body": "Product data, technical content and taxonomy cleaned once and governed thereafter."
   }
 ];
 
@@ -224,47 +224,47 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Catalogues & Extended Sites",
     "img": "/images/jwl-merchandising.webp",
     "alt": "A jeweller working on a piece at a workbench",
     "items": [
-      "Product, variant and pricing updates across catalogs",
-      "Categories, attributes and assortments kept to a defined taxonomy",
-      "Merchandising — cross-sells, accessories and account ranges",
-      "Media management and image quality checks"
+      "Master and sales catalogues kept in deliberate shape",
+      "Contracts, price rules and eligibility where the platform can use them",
+      "Attributes governed so Solr and filters stay honest",
+      "Site and currency drift caught before customers do"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Promotions & Merchandising",
     "img": "/images/fsh-returns.webp",
     "alt": "Folded clothing packed into a box ready for delivery or return",
     "items": [
-      "Pricing, promotions and contract configuration per account",
-      "B2B approvals, budgets and quote configuration",
-      "Pages, navigation and search tuning in each language"
+      "E-spots, relevancy rules and campaigns documented, not remembered",
+      "Dynamic kits and stacked offers tested before peaks",
+      "Management Center work shared beyond two heroes"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Orders & Fulfilment",
+    "title": "Orders & Procurement",
     "img": "/images/ecommerce-web-design-category-template.webp",
     "alt": "Laptop showing an online store category page with product cards",
     "items": [
-      "Order states, documents and payment status monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Returns, cancellations and exception handling reviewed daily"
+      "Punchout, EDI and ERP flows monitored as revenue, not plumbing",
+      "Inventory, tax and payment breaks flagged each morning",
+      "Batch jobs owned, timed and explained"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Reporting With a Memory",
     "img": "/images/ret-report.webp",
     "alt": "Laptop showing analytics charts and bar graphs on a desk",
     "items": [
-      "Sales by account, channel, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Revenue by site, catalogue, account and channel",
+      "Licence and infrastructure cost beside trading results",
+      "An estate register that survives staff changes"
     ]
   }
 ];
@@ -274,89 +274,95 @@ type Lane = { labels: string[]; title: string; body: string; img: string; alt: s
 const lanes: Lane[] = [
   {
     "labels": [
-      "SEO",
-      "Google Ads",
-      "Meta Ads",
-      "Content"
+      "Catalogue SEO",
+      "Feeds",
+      "Account demand"
     ],
-    "title": "Traffic",
+    "title": "Demand",
     "img": "/images/fsh-acquisition.webp",
     "alt": "Creator filming a fashion video on a camera",
-    "body": "Qualified sessions in each market and account segment, with category content written for that audience rather than translated as an afterthought."
+    "body": "Decades of catalogue depth and named B2B accounts are assets. Clean data and protected URLs turn them back into search and campaign performance."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "React journeys",
+      "Solr tuning",
+      "Checkout"
     ],
     "title": "Conversion",
     "img": "/images/bty-conversion.webp",
     "alt": "Three skincare products arranged on a white table",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, search and a checkout that shows account pricing and delivery early."
+    "body": "Shoppers judge you against modern storefronts; buyers judge contract accuracy. We rebuild the journeys that matter and tune the search merchandisers rely on."
   },
   {
     "labels": [
-      "Email",
-      "SMS",
-      "Retention"
+      "Reorder",
+      "Contracts",
+      "Lifecycle"
     ],
     "title": "Repeat Revenue",
     "img": "/images/ret-email.webp",
     "alt": "Hand holding a phone showing an email inbox beside a coffee cup",
-    "body": "Second and third orders won by account and segment, without paying for the click again — which is what makes the licence maths work."
+    "body": "Punchout buyers, replenishment cycles and contract renewals are the cheapest revenue in the estate — once someone is actually managing them."
   }
 ];
 
 const buildItemsA = [
-  "HCL Commerce implementation support — edition, deployment model and phased launch planning",
-  "Headless storefront development with performance budgets",
-  "Multi-language, multi-currency and multi-catalog configuration",
-  "Migrations from WebSphere Commerce, Magento, Salesforce and custom platforms",
-  "Composable adoption sequenced honestly against your team and roadmap"
+  "Customisation and integration inventory across the WebSphere-era estate",
+  "V9 upgrade, replatform or contained-run options priced from that inventory",
+  "Containerised deployment and environment design with HCLSoftware releases",
+  "React headless storefront builds, phased journey by journey",
+  "Data migration: catalogues, contracts, customers, promotions logic, URLs"
 ];
 
 const buildItemsB = [
-  "B2B configuration — contract pricing, dealer terms, approvals and quote flows",
-  "API and system integrations — ERP, PIM, WMS, CRM and payments",
-  "Custom extensions where standard capability genuinely cannot do the job",
-  "Performance optimization against Core Web Vitals and real device data",
-  "Upgrade management, staging workflow, monitoring and incident response"
+  "Solr search, relevancy rules and e-spots extracted, judged and rebuilt",
+  "ERP, PIM, warehouse, tax, payment and punchout integrations by API",
+  "B2B configuration: contracts, approvals, dynamic kits and procurement",
+  "Performance work on real devices, not lab machines in the data centre",
+  "Upgrade, patching and release discipline with named owners and rollback"
 ];
 
-const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
+const journeyLabels = [
+  "Site & catalogue",
+  "Solr search",
+  "Contract price",
+  "Kit or cart",
+  "Punchout / checkout",
+  "Order in ERP"
+];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
-    "title": "Discovery",
+    "title": "Find it in a deep catalogue",
     "items": [
-      "Navigation and category structure per language",
-      "Search and filtering that stays fast",
-      "Category page layout, content and sort logic"
+      "Solr relevancy tuned on real queries",
+      "Facets that match how buyers specify",
+      "E-spots used deliberately, not decoratively"
     ]
   },
   {
-    "title": "Product",
+    "title": "Trust the price",
     "items": [
-      "Product page structure and content order",
-      "Variant, stock, contract-price and delivery messaging",
-      "Trust elements — reviews, guarantees, returns promise"
+      "Contract and promotion maths shown clearly",
+      "Dynamic kits that explain themselves",
+      "Stock and lead time before commitment"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Buy without archaeology",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across B2C and B2B price rules",
-      "Accessories and cross-sells that do not interrupt the flow"
+      "Modern journeys where Aurora hurts most",
+      "Punchout that returns clean carts to procurement",
+      "Approvals matched to real authority"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Come back easily",
     "items": [
-      "Checkout fields, payment options and approval clarity per segment",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per catalog, monitoring and documentation"
+      "Order history and lists worth reusing",
+      "Replenishment and contract renewal prompts",
+      "Consumer checkout kept ordinary and fast"
     ]
   }
 ];
@@ -366,47 +372,47 @@ type StackCard = { icon: string; title: string; items: string[] };
 const stackCards: StackCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Licence & Support",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "IBM-era or HCL terms in your own agreement",
+      "Metrics, tiers and environments actually deployed",
+      "Renewal dates known before they are urgent"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
-    "title": "Analytics",
+    "title": "The Upgrade Question",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "V7 or V8 to V9 scope set by customisations",
+      "React storefront versus Aurora stabilisation",
+      "Replatform costed as a real alternative"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Operations",
+    "title": "Infrastructure",
     "items": [
-      "Inventory and order management",
-      "Carriers, rates and labels",
-      "Fulfilment and 3PL connections"
+      "Containers, databases and application servers",
+      "Cloud or hosted running costs, honestly loaded",
+      "Batch and integration middleware licences"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Scarce Skills",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "Specialist day rates and key-person risk",
+      "Documentation that reduces both",
+      "Training so routine work comes home"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Running and Leaving",
     "items": [
-      "CRM",
-      "ERP and PIM",
-      "Accounting and reconciliation"
+      "Patching, releases and peak capacity",
+      "Search, reviews and marketing tools around the core",
+      "Data extraction understood while you still own the estate"
     ]
   }
 ];
@@ -416,123 +422,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Storefront, catalog, SEO, paid media, CRO and retention, plus licensing position, customisation inventory and integrations. You keep the document either way."
+    "title": "Estate archaeology",
+    "body": "Versions, customisations, Solr rules, integrations, licence and trading performance — documented in one register you keep."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per segment, so sequencing is argued on evidence."
+    "title": "Upgrade, contain or leave",
+    "body": "Each option priced from the inventory, including the answer HCL would not choose for you."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "A phased modernisation plan",
+    "body": "Trading protected first, high-value journeys next, with peak season treated as immovable."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with changes going through staging environments before they touch live trading."
+    "title": "Build in staging, test like peak",
+    "body": "Promotions, punchout and contracts simulated before customers and key accounts meet them."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by segment, plus what we learned and what changes."
+    "title": "Measure trading, not diagrams",
+    "body": "Conversion, reorder and account revenue beside licence and infrastructure cost."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add markets, catalogs or B2B segments once the operation can carry them."
+    "title": "Hand knowledge back",
+    "body": "Documentation, training and governance so the estate no longer depends on memory."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on HCL Commerce",
-    "fit": "Implementation support — edition and deployment setup, storefront and catalog configuration, launch checklist and post-launch monitoring."
+    "goal": "Upgrade to V9",
+    "fit": "Inventory-led scope, containerised deployment and storefront phasing around peak."
   },
   {
-    "goal": "Modernise a WebSphere estate",
-    "fit": "Migration programme — customisation inventory, data and URL mapping, phased move to HCL Commerce+ or an honest alternative."
+    "goal": "Escape Aurora gradually",
+    "fit": "React journeys where revenue justifies them, stabilisation where it does not."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "HCL Commerce SEO — technical foundation, language versions, category and product optimization in every market."
+    "goal": "Understand what we own",
+    "fit": "A customisation, rules and integration register your team can actually use."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Renegotiate licence and support",
+    "fit": "Deployed estate versus agreement, assembled before the renewal conversation."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "HCL Commerce CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Fix Solr and merchandising",
+    "fit": "Relevancy, e-spots and promotion logic tuned and documented."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by account and customer group."
+    "goal": "Make B2B procurement reliable",
+    "fit": "Punchout, contracts and approvals monitored as revenue systems."
   },
   {
-    "goal": "Cut licence and extension waste",
-    "fit": "Technical clean-up — contract review, extension consolidation and performance work in staging first."
+    "goal": "Cut key-person risk",
+    "fit": "Management Center knowledge documented, shared and trained."
   },
   {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane and segment running on one plan, one forecast and one owner."
+    "goal": "Replatform away well",
+    "fit": "Data, logic and URL mapping to the destination, rankings and accounts protected."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "We start with archaeology",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "No vendor loyalty",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "Trading knowledge respected",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Documentation as deliverable",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Peak season is immovable",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "B2B plumbing treated as revenue",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "Honest about fresh choices",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Costs beside revenue",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On HCL Commerce these three are inseparable. Here they sit in one team, so the pricing fix and the campaign change happen in the same week.",
-  "If HCL Commerce is the wrong fit for your scale or partner pool, we will say so and recommend the simpler platform instead of defending the licence.",
-  "We report contribution after ad spend and COGS, by account and channel — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, HCL Commerce and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging environments, version control, code review and rollback. No changes applied live on a Friday afternoon.",
-  "You own the data and the accounts, subject to your HCL contract. Reporting shows what we did, what it cost and what moved — including failures."
+  "In WebSphere-era estates the inventory is the strategy. Options priced without one are fiction.",
+  "Upgrade, contain or leave are all answers we are willing to recommend and execute.",
+  "Solr rules and e-spots encode years of merchandising. We rescue them before touching architecture.",
+  "Knowledge returned to the business, so scarcity stops setting your day rates.",
+  "Modernisation phased around Christmas and contract cycles, not vendor quarters.",
+  "Punchout and EDI monitored with the seriousness of a checkout.",
+  "Few should pick HCL Commerce new. Owning it well, or leaving it well, is the real work.",
+  "Licence, infrastructure and skills reported next to trading, every month."
 ];
 
 type CaseStudy = {
@@ -550,77 +556,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Hartwell Motors",
-    "sub": "HCL Commerce — automotive parts, dealer network",
+    "name": "Illustrative: a department-store estate",
+    "sub": "HCL Commerce — V8 estate, peak-dependent",
     "img": "/images/aus-ind-auto.webp",
     "alt": "A car presented for sale in bright light",
-    "challenge": "Dealer pricing lived in spreadsheets, fitment search frustrated buyers, and the licence renewal was approaching unexamined.",
-    "services": "HCL Commerce management, B2B configuration and SEO.",
-    "strategy": "Configure dealer terms properly, rebuild fitment-led category content, and audit the licence before renewal rather than after.",
-    "execution": "Account pricing configuration, search tuning, category content rewrite and contract review.",
-    "result": "Organic revenue up 26% in seven months, with dealer ordering moving online and renewal terms renegotiated from evidence.",
+    "challenge": "Extended sites, Aurora templates and promotion logic only two employees can operate, with Christmas approaching.",
+    "services": "Estate inventory, storefront phasing and knowledge capture.",
+    "strategy": "Stabilise trading first, document the rules, and rebuild high-value journeys after peak.",
+    "execution": "Customisation register, Solr rule extraction, staging tests and a phased React plan.",
+    "result": "An illustrative scenario, not a client result: modernisation that begins by protecting the season that pays for it.",
     "metrics": [
       {
-        "value": "+26%",
-        "label": "Organic revenue"
+        "value": "Peak first",
+        "label": "Sequencing"
       },
       {
-        "value": "+33%",
-        "label": "Dealer online orders"
+        "value": "Rules rescued",
+        "label": "Solr and e-spots"
       },
       {
-        "value": "2.5s",
-        "label": "Mobile LCP"
+        "value": "Written down",
+        "label": "Key-person risk"
       }
     ]
   },
   {
-    "name": "Bramley Distribution",
-    "sub": "HCL Commerce — wholesale, legacy modernisation",
+    "name": "Illustrative: a B2B distributor",
+    "sub": "HCL Commerce — contracts and punchout",
     "img": "/images/b2b-capabilities.webp",
     "alt": "Stacked cardboard boxes and packaging rolls on wooden pallets",
-    "challenge": "A WebSphere-era estate with undocumented customisations, quotes handled by email, and upgrades deferred for years.",
-    "services": "Modernisation planning, integrations and management.",
-    "strategy": "Inventory every customisation, keep what earns its keep, and phase the move to a headless storefront so trading never stops.",
-    "execution": "Customisation audit, data and URL mapping, phased storefront rebuild and approval workflow training.",
-    "result": "Modernisation completed without a rankings collapse, manual quote handling down sharply within one quarter.",
+    "challenge": "Key accounts ordering by phone because punchout carts and contract prices cannot be trusted.",
+    "services": "B2B configuration, integration monitoring and catalogue governance.",
+    "strategy": "Fix contract data at source, monitor procurement flows daily, and retrain buyers on self-service.",
+    "execution": "Price-rule audit, punchout testing with real accounts and exception reporting.",
+    "result": "Illustrative only: procurement plumbing treated with checkout seriousness.",
     "metrics": [
       {
-        "value": "-41%",
-        "label": "Manual quotes"
+        "value": "Contract truth",
+        "label": "Data first"
       },
       {
-        "value": "0",
-        "label": "Rankings lost"
+        "value": "Daily",
+        "label": "Exception watch"
       },
       {
-        "value": "+23%",
-        "label": "B2B repeat rate"
+        "value": "Self-service",
+        "label": "Buyer goal"
       }
     ]
   },
   {
-    "name": "Célia Beauty Group",
-    "sub": "HCL Commerce — beauty, D2C and retail",
+    "name": "Illustrative: a heritage brand",
+    "sub": "HCL Commerce — upgrade or leave",
     "img": "/images/bty-socialproof.webp",
     "alt": "Customer showing her skin after a skincare routine",
-    "challenge": "Overlapping extensions, a slow storefront, and lifecycle marketing that ignored the account data the platform already held.",
-    "services": "Development, CRO and email & retention.",
-    "strategy": "Consolidate extensions, fix performance, then build lifecycle flows on real segment data.",
-    "execution": "Extension audit and removal, performance budget, product-page redesign and nine lifecycle flows.",
-    "result": "Mobile load time cut, complaint-free release cycle restored, repeat rate up within two quarters.",
+    "challenge": "An IBM-era licence, scarce skills and upgrade quotes that arrived before anyone counted the customisations.",
+    "services": "Options assessment and migration planning.",
+    "strategy": "Inventory everything, then price V9, containment and replatforming from the same evidence.",
+    "execution": "Estate archaeology, logic mapping and a board-ready comparison.",
+    "result": "An example of method, not measured results: a decision made from an inventory instead of a sales cycle.",
     "metrics": [
       {
-        "value": "-46%",
-        "label": "Mobile load time"
+        "value": "Three options",
+        "label": "Priced fairly"
       },
       {
-        "value": "12",
-        "label": "Extensions removed"
+        "value": "One inventory",
+        "label": "Evidence base"
       },
       {
-        "value": "+21%",
-        "label": "Repeat rate"
+        "value": "No drift",
+        "label": "Decision made"
       }
     ]
   }
@@ -655,9 +661,9 @@ export default function HclCommerceAgencyPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">HCL Commerce Agency</Pill>
-              <h1>An HCL Commerce Agency for Enterprises Modernising WebSphere-Era Commerce</h1>
-              <p className="lead">Management, marketing, development and creative for HCL Commerce — the platform formerly known as IBM WebSphere Commerce, now HCL Commerce+ with a composable, headless-ready architecture. We run the trading as well as the technology, so modernisation produces revenue, not just architecture diagrams.</p>
+              <Pill icon="fa-solid fa-store">HCL Commerce, ex-IBM</Pill>
+              <h1>An HCL Commerce Agency for WebSphere-Era Estates Deciding What Next</h1>
+              <p className="lead">HCL Commerce is IBM WebSphere Commerce under HCLSoftware: decades of catalogue, contract and promotion machinery, now pointed toward containerised V9 releases, APIs and React storefronts. The estates are valuable and the knowledge is fragile. We modernise, run or exit them — starting with what you actually own.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -665,10 +671,10 @@ export default function HclCommerceAgencyPage() {
               </ul>
               <div className="btn-row hcl-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a HCL Commerce audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an HCL estate audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  Pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -704,11 +710,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
-            </Pill>
-            <h2>HCL Commerce challenges we solve</h2>
-            <p className="lead">HCL Commerce powers some of the largest, oldest retail operations in the world. That heritage brings scale and stability — and Java-era customisations, a smaller partner pool and licensing questions that punish vague scope.</p>
+            <Pill icon="fa-solid fa-triangle-exclamation" center>Where estates age</Pill>
+            <h2>How WebSphere-era estates quietly become expensive</h2>
+            <p className="lead">Ageing versions, undocumented Java, Solr rules nobody dares touch and specialists at scarcity prices. The licence is seldom the largest cost of standing still.</p>
           </div>
           <div className="hcl-prob-grid">
             {problems.map((p) => (
@@ -730,11 +734,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section section-soft hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
-            </Pill>
-            <h2>Our HCL Commerce services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on HCL Commerce specifically.</p>
+            <Pill icon="fa-solid fa-layer-group" center>The work</Pill>
+            <h2>HCL Commerce services, archaeology to React</h2>
+            <p className="lead">Eight services in estate order: inventory and trading stability first, architecture once the evidence supports it.</p>
           </div>
           <div className="hcl-services-grid">
             {services.map((s) => (
@@ -745,10 +747,7 @@ export default function HclCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hcl-closing">
-            Not sure where the money is leaking? A{" "}
-            <Link href="/contact/">HCL Commerce audit</Link> covers all eight plus the licensing and customisation inventory. Package detail is on the <Link href="/pricing/">pricing page</Link>.
-          </p>
+          <p className="hcl-closing">Not sure whether to upgrade or leave? An <Link href="/contact/">HCL estate audit</Link> prices both from one inventory. Engagement shapes are on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 
@@ -756,11 +755,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section section-soft hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-compass" center>
-              Operations
-            </Pill>
-            <h2>HCL Commerce store management</h2>
-            <p className="lead">Everything that has to happen every week, across B2B, B2C and D2C, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <Pill icon="fa-solid fa-compass" center>Weekly operation</Pill>
+            <h2>Running catalogues, contracts and e-spots weekly</h2>
+            <p className="lead">Catalogues, contracts, promotions and punchout, tended weekly and written down — so the estate survives holidays and resignations.</p>
           </div>
           <div className="hcl-ops-grid">
             {opsCards.map((c) => (
@@ -777,10 +774,7 @@ export default function HclCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hcl-closing">
-            Same operating model as our{" "}
-            <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to the way HCL Commerce catalogs, accounts and B2B operations actually behave.
-          </p>
+          <p className="hcl-closing">It is our <Link href="/ecommerce-management/">eCommerce management</Link> discipline, adapted to extended sites and Management Center realities.</p>
         </div>
       </section>
 
@@ -788,11 +782,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-arrow-trend-up" center>
-              Growth Model
-            </Pill>
-            <h2>HCL Commerce marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On HCL Commerce the first lane has a head start many enterprises waste: deep catalogs and account data that make category content and account-based campaigns convert harder.</p>
+            <Pill icon="fa-solid fa-arrow-trend-up" center>Depth to demand</Pill>
+            <h2>Growth from catalogue depth you already own</h2>
+            <p className="lead">Deep catalogues, named accounts and reorder cycles are already paid for. Clean data and reliable procurement turn them back into growth.</p>
           </div>
           <div className="hcl-lanes-grid">
             {lanes.map((lane) => (
@@ -823,12 +815,7 @@ export default function HclCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hcl-closing">
-            Detail on each lane lives on{" "}
-            <Link href="/ecommerce-marketing/">eCommerce marketing</Link>,{" "}
-            <Link href="/conversion-rate-optimization/">CRO</Link> and{" "}
-            <Link href="/email-retention-marketing/">email &amp; retention</Link>.
-          </p>
+          <p className="hcl-closing">Method detail lives on <Link href="/ecommerce-marketing/">eCommerce marketing</Link>, <Link href="/conversion-rate-optimization/">CRO</Link> and <Link href="/email-retention-marketing/">email &amp; retention</Link>.</p>
         </div>
       </section>
 
@@ -836,11 +823,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section section-soft hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-code" center>
-              Build
-            </Pill>
-            <h2>HCL Commerce development &amp; technology</h2>
-            <p className="lead">HCL Commerce+ is composable and API-first, with containerised services and headless storefront options — so the work is sequencing modernisation around the operation the business has to run, not a big-bang rewrite.</p>
+            <Pill icon="fa-solid fa-code" center>Upgrade or leave</Pill>
+            <h2>How to build, upgrade or migrate from HCL Commerce</h2>
+            <p className="lead">Building on HCL Commerce today usually means upgrading toward V9, replacing Aurora journeys with React, or migrating away well. All three start the same way: count the customisations.</p>
           </div>
           <Image
             className="hcl-build-img"
@@ -849,16 +834,12 @@ export default function HclCommerceAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="hcl-build-intro">Ten areas we work in on HCL Commerce. The licensing position and customisation inventory are where most engagements start, because they are usually where cost quietly accumulates.</p>
+          <p className="hcl-build-intro">Ten areas of upgrade and migration work. Architecture appears after archaeology, deliberately.</p>
           <div className="hcl-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
           </div>
-          <p className="hcl-closing">
-            The full engineering process, stack and QA approach sits on our{" "}
-            <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link>{" "}
-            page.
-          </p>
+          <p className="hcl-closing">How we engineer, test and release is set out on our <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link> page.</p>
         </div>
       </section>
 
@@ -866,11 +847,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section hcl-page hcl-navy">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-user-group" center tone="dark">
-              Conversion
-            </Pill>
-            <h2>HCL Commerce CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and on a B2B and B2C operation it leaks for two buyer types at once. We measure which step and which segment leaks most before changing anything.</p>
+            <Pill icon="fa-solid fa-user-group" center tone="dark">Modern journeys</Pill>
+            <h2>Conversion when Aurora meets modern expectations</h2>
+            <p className="lead">Consumers compare you with modern storefronts; procurement compares your punchout cart with the contract they signed. Both journeys get measured.</p>
           </div>
           <div className="hcl-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -897,10 +876,7 @@ export default function HclCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hcl-closing hcl-closing-navy">
-            HCL Commerce pricing, promotions and approval flows are configurable enough to help or to hurt. We change them against evidence, using the method on the{" "}
-            <Link href="/conversion-rate-optimization/">CRO page</Link>.
-          </p>
+          <p className="hcl-closing hcl-closing-navy">Promotion and price logic this intricate must be changed against evidence, using the method on the <Link href="/conversion-rate-optimization/">CRO page</Link>.</p>
         </div>
       </section>
 
@@ -908,11 +884,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-screwdriver-wrench" center>
-              Stack
-            </Pill>
-            <h2>HCL Commerce apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every extension is code to maintain and a contract to renew.</p>
+            <Pill icon="fa-solid fa-screwdriver-wrench" center>Costs, itemised</Pill>
+            <h2>HCL Commerce licensing costs, skills and infrastructure</h2>
+            <p className="lead">No public price list exists, and your paperwork may begin with IBM. Licence, infrastructure, scarce skills and the upgrade itself form the real bill — here it is, itemised.</p>
           </div>
           <div className="hcl-stack-grid">
             {stackCards.map((c) => (
@@ -922,7 +896,7 @@ export default function HclCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hcl-closing">Every engagement starts with a licensing, customisation and integration audit. Across recent HCL Commerce estates we have taken on, consolidation typically removes duplicate extensions and unused licence capacity with no loss of function.</p>
+          <p className="hcl-closing">Reading the agreement against the deployed estate routinely finds environments, tiers and tools nobody uses. That is the cheapest modernisation funding available.</p>
         </div>
       </section>
 
@@ -930,11 +904,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section section-soft hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
-            </Pill>
-            <h2>Our HCL Commerce growth process</h2>
-            <p className="lead">Six steps. On HCL Commerce the audit has to cover licensing, customisations and integrations as well as marketing, because an approval rule or a slow page can cap a whole segment's conversion rate.</p>
+            <Pill icon="fa-solid fa-diagram-project" center>Sequence</Pill>
+            <h2>How we would take on your heritage estate</h2>
+            <p className="lead">Six stages from archaeology to knowledge handed back, with peak season treated as immovable throughout.</p>
           </div>
           <div className="hcl-steps-grid">
             {steps.map((s) => (
@@ -945,7 +917,7 @@ export default function HclCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hcl-closing">The audit covers storefront, SEO, paid media, CRO, retention and technology together. On HCL Commerce the constraint is as often configuration as it is traffic.</p>
+          <p className="hcl-closing">On HCL Commerce the constraint is often memory — who knows how the estate works. The audit writes it down first.</p>
         </div>
       </section>
 
@@ -953,15 +925,13 @@ export default function HclCommerceAgencyPage() {
       <section className="section hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-bullseye" center>
-              Fit
-            </Pill>
-            <h2>HCL Commerce services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most enterprises need two of these, not all eight.</p>
+            <Pill icon="fa-solid fa-bullseye" center>Your situation</Pill>
+            <h2>Start from the decision, not the diagram</h2>
+            <p className="lead">Pick the decision in front of the board: upgrade, contain, fix B2B, or replatform.</p>
           </div>
           <div className="hcl-compare-head">
-            <h4>Your goal</h4>
-            <h4>How we help</h4>
+            <h4>The decision</h4>
+            <h4>What we would do</h4>
           </div>
           {fitRows.map((r, i) => (
             <div
@@ -979,11 +949,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section section-soft hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-award" center>
-              Why Us
-            </Pill>
-            <h2>Why choose us as your HCL Commerce agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <Pill icon="fa-solid fa-award" center>Our edge</Pill>
+            <h2>Why estates trust us with their history</h2>
+            <p className="lead">Eight claims you can test in a first call, starting with our lack of vendor loyalty.</p>
           </div>
           <div className="hcl-why-grid">
             {whyUs.map((w, i) => (
@@ -1000,11 +968,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-chart-line" center>
-              Proof
-            </Pill>
-            <h2>HCL Commerce results &amp; case studies</h2>
-            <p className="lead">Three HCL Commerce engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <Pill icon="fa-solid fa-chart-line" center>Illustrative scenarios</Pill>
+            <h2>What HCL Commerce work looks like in practice</h2>
+            <p className="lead">Three labelled illustrations of method; no percentages were invented to decorate them.</p>
           </div>
           <div className="hcl-case-grid">
             {cases.map((c) => (
@@ -1051,10 +1017,10 @@ export default function HclCommerceAgencyPage() {
           </div>
           <div className="btn-row hcl-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              Read our case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio{" "}
+              Browse the portfolio{" "}
               <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
@@ -1065,14 +1031,9 @@ export default function HclCommerceAgencyPage() {
       <section className="section hcl-page">
         <div className="container">
           <div className="hcl-head">
-            <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
-            </Pill>
-            <h2>HCL Commerce FAQs</h2>
-            <p className="lead">
-              Eight questions that come up in most HCL Commerce conversations. More on{" "}
-              <Link href="/faqs/">our full FAQ page</Link>.
-            </p>
+            <Pill icon="fa-solid fa-circle-question" center>Estate questions</Pill>
+            <h2>HCL Commerce questions, answered from the estate</h2>
+            <p className="lead">Versions, licences, Aurora and exit routes. Broader questions live on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1081,18 +1042,18 @@ export default function HclCommerceAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section hcl-page final-cta-blue hcl-cta">
         <div className="container">
-          <h2>Find out what your HCL Commerce estate is costing you</h2>
-          <p className="lead">Book an HCL Commerce audit. We will review licensing, customisations, catalog, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Inventory the estate before anyone prices its future</h2>
+          <p className="lead">Book an HCL estate audit. We will inventory customisations, rules, integrations and licence, test the journeys that matter, and price upgrading, containing or leaving from the same evidence.</p>
           <div className="btn-row hcl-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a HCL Commerce audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an HCL estate audit
             </Link>
             <Link
               className="btn"
               href="/pricing/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              See pricing and packages{" "}
+              See engagement pricing{" "}
               <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>

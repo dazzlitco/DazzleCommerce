@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Superbalist Seller Management Agency | South Africa Fashion Growth",
-  description: "Superbalist seller management for fashion brands in South Africa: curated onboarding, editorial catalogue content, seasonal drops, promotions and local fulfilment.",
+  title: "Superbalist Seller Management | South African Fashion",
+  description: "Superbalist brand management in South Africa: curated range fit, size curves, editorial imagery, payday and Black Friday trading, returns discipline.",
   alternates: { canonical: "https://dazzlecommerce.com/superbalist-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/superbalist-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Superbalist Seller Management Agency | South Africa Fashion Growth",
-    description: "Superbalist seller management for fashion brands in South Africa: curated onboarding, editorial catalogue content, seasonal drops, promotions and local fulfilment.",
+    title: "Superbalist Seller Management | South African Fashion",
+    description: "Superbalist brand management in South Africa: curated range fit, size curves, editorial imagery, payday and Black Friday trading, returns discipline.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Superbalist Seller Management Agency | South Africa Fashion Growth",
-    description: "Superbalist seller management for fashion brands in South Africa: curated onboarding, editorial catalogue content, seasonal drops, promotions and local fulfilment.",
+    title: "Superbalist Seller Management | South African Fashion",
+    description: "Superbalist brand management in South Africa: curated range fit, size curves, editorial imagery, payday and Black Friday trading, returns discipline.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Superbalist?",
-    "a": "No. Superbalist is a curated South African retailer, not an open marketplace: acceptance, category access and range fit sit with Superbalist, and some categories are invite-led. We prepare the range case, English catalogue and compliance file so you present credibly, but acceptance is not guaranteed and neither is a start date."
+    "q": "How to sell on Superbalist — is it an open marketplace?",
+    "a": "Not in the Takealot sense of listing anything with a barcode. Superbalist is the Takealot group's fashion and lifestyle shop, and its range is bought and curated like an edit: brand fit, price architecture, imagery and service capability decide who gets in. We prepare labels for that conversation and run the trading afterwards, but acceptance is Superbalist's call and nobody honest can guarantee it."
   },
   {
-    "q": "How do Superbalist fees work?",
-    "a": "Expect category-dependent commission and possible fulfilment, returns or promotional costs under the terms offered to you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product in rand on the actual terms before any range is committed."
+    "q": "Who is eligible to sell through Superbalist?",
+    "a": "Typically an established label or distributor that can supply South African customers properly: registered business, tax and import paperwork in order where stock is imported, consistent size curves, barcode and catalogue data to standard, and the ability to replenish and absorb returns. A beautiful lookbook with three units per size is not yet a retail range."
   },
   {
-    "q": "What do we need for South Africa specifically?",
-    "a": "Plan for a South African entity with local tax registration, English-language listings and customer care, local invoicing and consumer-law compliance, and local fulfilment and returns handling inside South Africa, where size exchanges are part of fashion trading. We map the requirements for your range before applying, including labelling and import rules where they apply."
+    "q": "What are Superbalist seller fees?",
+    "a": "There is no public tariff we can responsibly quote. Commercials are agreed brand by brand and generally involve the retail margin or commission, promotional funding, and who carries fulfilment, delivery and returns costs under the arrangement. Fashion maths must also include markdown and return rates, so we model net per kept garment — not per dispatched one — before terms are signed."
   },
   {
-    "q": "What categories fit Superbalist best?",
-    "a": "Womenswear, menswear, footwear, beauty, sport and homeware with clear sizing, specification or shade information and imagery that survives comparison. Lines outside that architecture rarely fit; we will say so before you spend on onboarding."
+    "q": "How does Superbalist differ from Takealot itself?",
+    "a": "Same group, different shopper mind. Takealot is search-and-compare general merchandise; Superbalist is browsing, edits, new drops and how a garment looks on a body. A listing style that wins a Takealot spec comparison will look lifeless in a fashion feed, and vice versa. Brands in both need two catalogues with one stock truth."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually presentation and trust clarity: missing size, specification or material detail, weak imagery, or delivery and returns terms that lose against established brands. Superbalist shoppers are fashion shoppers browsing edits, new drops and size availability, and thin listings lose that comparison quietly."
+    "q": "Why do returns matter so much here?",
+    "a": "Because fit is the product. Shoppers order sizes to try, returns windows are a reason people buy fashion online at all, and every returned garment costs courier, checking and often markdown. Size guides, honest fabric notes and model measurements are not copywriting niceties — they are margin protection."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Superbalist, but the promise on the listing has to match the experience at the door. We coordinate local fulfilment and returns handling inside South Africa, where size exchanges are part of fashion trading, and track returns by reason so listing fixes follow."
+    "q": "When does South African fashion actually sell?",
+    "a": "Around payday at month end, Black Friday and the festive season, winter's first cold snap, and summer drops that land while the northern hemisphere is buying coats. Seasons are reversed and regional: a Cape Town winter and a Durban one are different ranges. Planning to a European calendar is a reliable way to miss."
   },
   {
-    "q": "Who owns the Superbalist account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Do pay-later options change pricing?",
+    "a": "They change what a basket can hold. Pay-later and card options at checkout let shoppers commit to the full outfit rather than one item, which rewards complete looks and sensible price ladders. It does not rescue a garment priced beyond its fabric and finish."
   },
   {
-    "q": "Can you run Superbalist alongside other South Africa channels?",
-    "a": "Yes. One catalogue and stock pool can serve several channels — Superbalist, Zando, Bash and Takealot — with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Can an international brand enter South Africa through Superbalist?",
+    "a": "It can be a sensible first shelf, provided duties, VAT, labelling, sizing conventions and returns logistics are solved before the pitch. South African shoppers know international brands well and compare prices globally, so landed-cost honesty matters more than launch noise."
   }
 ];
 
@@ -68,29 +68,29 @@ const heroStats = [
   {
     "icon": "fa-solid fa-shirt",
     "value": "Curated",
-    "label": "Fashion edit"
+    "label": "An edit, not a warehouse list"
   },
   {
     "icon": "fa-solid fa-bag-shopping",
-    "value": "Takealot",
-    "label": "Group reach"
+    "value": "Takealot group",
+    "label": "Fashion sibling, different shopper"
   },
   {
     "icon": "fa-solid fa-camera",
-    "value": "Editorial",
-    "label": "Imagery standard"
+    "value": "Payday",
+    "label": "When baskets get serious"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Steadier",
-    "label": "Season sell-through"
+    "value": "Kept, not sent",
+    "label": "How we count a sale"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Superbalist access is curated — category fit and presentation decide acceptance, Superbalist makes that call, and it is not guaranteed",
-  "Catalogue written in English for fashion shoppers browsing edits, new drops and size availability, with delivery and returns promises kept honest",
-  "Pricing modelled after commission, fulfilment and returns — and with the reality that pay-later options and payday timing influence basket size, so price architecture has to suit how shoppers actually pay"
+  "Curation respected: Superbalist buys an edit for South African shoppers, so range fit and imagery earn the meeting — acceptance is never ours to promise",
+  "Size curves, fit notes and returns economics built in from the first range plan, because a dispatched garment is not yet a sale",
+  "Southern-hemisphere seasons, payday and Black Friday traded deliberately, not copied from a northern retail calendar"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Superbalist with a generic deck and no category-fit case, then hearing nothing back."
+    "title": "A lookbook instead of a range",
+    "body": "Beautiful samples with no size depth, replenishment plan or price ladder a buyer can actually range."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Entity & compliance gaps",
-    "body": "No a South African entity ready, or labelling and invoicing gaps stalling seller setup."
+    "title": "Sizes gone by the second week",
+    "body": "Core sizes sold through while extremes linger, so the edit looks stocked and sells like it is not."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Brand jargon instead of the product terms South Africa shoppers type in English."
+    "title": "Imagery below the edit",
+    "body": "Flat supplier photos beside editorial content, quietly telling shoppers the brand does not belong."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich department content, quietly losing every comparison."
+    "title": "Fit information missing",
+    "body": "No model measurements, fabric behaviour or true-to-size guidance — then surprise at the returns rate."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during Black Friday and sale events because full-price listings never earned visibility."
+    "title": "Northern seasons, southern shop",
+    "body": "Coats promoted into a Cape summer because a global calendar said so."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Dispatch and delivery times that do not match what the listing promised."
+    "title": "Payday treated as any Friday",
+    "body": "Stock and visibility flat across the month while South African baskets swell at month end."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "Payday weekends, black friday, festive season and seasonal sale drops arriving with no stock, content or promotion plan."
+    "title": "Black Friday or nothing",
+    "body": "A year of waiting for one discount weekend, training shoppers never to pay full price."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Size, fit and change-of-mind returns unplanned in pricing and content."
+    "title": "Price beyond the fabric",
+    "body": "Imported landed costs passed on without the quality story that might justify them."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Size, delivery and warranty questions answered late or not in English."
+    "title": "Takealot copy in a fashion feed",
+    "body": "Spec-sheet titles and bullet points where shoppers are browsing looks, occasions and new drops."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines and core sizes out of stock in peak while slow variants tie up cash."
+    "title": "Returns as an afterthought",
+    "body": "No plan for checking, reconditioning and re-ranging returned garments while they still have season left."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-season lines never marked down or re-presented, cash stuck in old stock."
+    "title": "One range for every climate",
+    "body": "Durban, Joburg and Cape Town offered identical winter weights and colour stories."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Add-ons unattached",
-    "body": "Accessories, care products and complementary lines never merchandised with the main product."
+    "title": "Markdown by panic",
+    "body": "Price cuts made when the season is already lost, instead of a planned exit while sizes remain."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Superbalist Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "Superbalist Range & Brand Pitch",
+    "body": "Edit fit, price architecture, size curves and service capability assembled the way fashion buyers judge them.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "English titles, attributes, sizing and imagery completed to retail standard."
+    "title": "Catalogue, Sizes & Fit Content",
+    "body": "Garment data, measurements, fabric notes and size guidance that reduce both hesitation and returns."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Superbalist SEO & Discovery",
-    "body": "Keyword research for how South Africa shoppers search your category in English.",
+    "title": "Browse, Search & Edit Visibility",
+    "body": "Category, occasion and brand-page presence for shoppers who scroll looks rather than type SKUs.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Black Friday and seasonal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Promotions & Paid Visibility",
+    "body": "Payday, sale and Black Friday mechanics funded against net per kept garment, not dispatch volume.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Payday weekends, black friday, festive season and seasonal sale drops planned with stock and content ready."
+    "title": "Season & Drop Management",
+    "body": "Southern-hemisphere drops, winter snaps and festive dressing planned with stock behind them."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and detail graphics that survive comparison.",
+    "title": "Editorial Photography & Styling",
+    "body": "On-body imagery, detail shots and campaign creative that can sit inside a curated edit.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Presentation clarity, add-on attachment and availability that complete baskets.",
+    "title": "Fit, Basket & Outfit Conversion",
+    "body": "Complete-look merchandising and price ladders that suit pay-later baskets.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across South Africa retail channels.",
+    "title": "Sell-Through & Returns Analytics",
+    "body": "Size, colour and return-reason reporting that feeds the next range, not just the next report.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Read the edit first",
     "items": [
-      "Keyword research from South Africa shopper search behaviour in English",
-      "Competitor range and price analysis in your category",
-      "Category and attribute requirement mapping"
+      "Where your label sits among local and international brands",
+      "Price points South African shoppers accept by category",
+      "Climate and occasion differences across provinces"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Describe the garment honestly",
     "items": [
-      "English titles with brand, product and key detail clear",
-      "Full size, material, specification and compatibility detail",
-      "Delivery, returns and warranty information up front",
-      "Copy written for fashion shoppers browsing edits, new drops and size availability"
+      "Fabric, weight, stretch and care in plain English",
+      "Model height, size worn and true-to-size guidance",
+      "Colour names shoppers recognise, not factory codes",
+      "Occasion language: work, wedding, weekend, festival"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Build a range, not a pile",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity",
-      "Category placement matched to Superbalist’s range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "Size curves weighted to real demand",
+      "Core, fashion and statement pieces in proportion",
+      "Barcode and catalogue data to Superbalist standard",
+      "Replenishment triggers for core sizes"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Trade it weekly",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Broken size curves spotted before the edit looks empty",
+      "Slow colours marked down while season remains",
+      "Return reasons fed back into fit notes",
+      "New drops sequenced, not dumped"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across South Africa retail"
+    "1. Qualify — business, tax and import paperwork; stock depth by size",
+    "2. Pitch the edit: brand fit, price ladder, imagery, service plan",
+    "3. Agree commercials, fulfilment and who carries returns"
   ],
   [
-    "Customer service coordination in English within retail response standards",
-    "Operational monitoring — dispatch, delivery, returns and ratings",
-    "Returns handling and root-cause tracking by product"
+    "4. Build the catalogue — measurements, fabrics, barcodes, photography",
+    "5. Land the first drop complete, core sizes deepest",
+    "6. Watch sell-through and returns by size from week one"
   ],
   [
-    "Promotion and event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "7. Earn edit and category presence with availability and imagery",
+    "8. Trade payday, drops and sale moments deliberately",
+    "9. Expand categories only where kept sales proved the case"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from South Africa shopper search behaviour",
-    "Title optimization with English product terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Occasion and style language shoppers browse by",
+    "Size, colour and fabric filters completed in full",
+    "Brand page kept current with each drop"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Core sizes in stock — the quiet ranking condition",
+    "New-in and edit placement earned by imagery quality",
+    "Ratings protected by honest fit information"
   ],
   [
-    "Price position against comparable South Africa ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Superbalist, Zando, Bash and Takealot"
+    "Price positioned against the labels beside you",
+    "First image that works in a scrolling feed",
+    "Rival drops and sale moves tracked weekly"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and complementary lines"
+    "Negotiated margin or commission, agreed brand by brand",
+    "Promotional funding for payday, sale and Black Friday",
+    "Fulfilment, delivery and returns costs per the arrangement"
   ],
   [
-    "Campaign timing built around payday weekends, Black Friday, festive season and seasonal sale drops",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Sponsored or featured visibility where Superbalist offers it",
+    "Markdown planned as a cost, not discovered as one",
+    "Photography and campaign creative to edit standard"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Superbalist and other South Africa channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Returns checking, reconditioning and unsaleable stock",
+    "Duties and VAT inside landed cost for imported labels",
+    "Net per kept garment modelled first — no public fee card exists"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and returns performance tracking"
+    "Size-curve health and broken ranges, weekly",
+    "Sell-through by colour, size and province",
+    "Return rate and reasons, garment by garment"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across South Africa competitors"
+    "Delivery and returns turnaround under your arrangement",
+    "Ratings read for fit and fabric patterns",
+    "Ageing stock while it still has season to sell in"
   ],
   [
-    "Entity, tax and product-data maintenance",
-    "Black Friday and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Markdown depth against plan, not against hope",
+    "Price gaps versus comparable labels in the edit",
+    "An exception list before payday, not after it"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/aus-ind-fashion.webp",
     "alt": "Colourful clothing rails inside a bright fashion store",
-    "title": "Womenswear range presentation"
+    "title": "The rail shoppers imagine"
   },
   {
     "img": "/images/can-ind-fashion.webp",
     "alt": "Boutique interior with rails of patterned garments",
-    "title": "Seasonal edit imagery"
+    "title": "Boutique-level presentation"
   },
   {
     "img": "/images/usa-ind-fashion.webp",
     "alt": "Rails of patterned garments beside sketches on a studio wall",
-    "title": "Design-led collection story"
+    "title": "Studio and sketch story"
   },
   {
     "img": "/images/bty-acquisition.webp",
     "alt": "Beauty shopper holding an open compact",
-    "title": "Beauty department range"
+    "title": "Beauty beside the outfit"
   },
   {
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare products and a jade roller laid out as a daily routine",
-    "title": "Beauty routine content"
+    "title": "Skincare in the edit"
   },
   {
     "img": "/images/dub-ind-fashion.webp",
     "alt": "Rails of colourful garments in a fashion boutique",
-    "title": "Menswear & unisex rails"
+    "title": "Colour stories by season"
   },
   {
     "img": "/images/aus-ind-sports.webp",
     "alt": "A group training together in a gym",
-    "title": "Sport & active range"
+    "title": "Active and athleisure"
   },
   {
     "img": "/images/dub-commerce-mobile.webp",
     "alt": "Smartphone used for mobile shopping",
-    "title": "Mobile-first product pages"
+    "title": "The phone feed where it sells"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Size, fit and detail graphics that prevent returns",
-    "Material, shade and what’s-included visuals",
-    "Lifestyle context for seasonal lines"
+    "On-body first image, movement where fabric needs it",
+    "Detail shots: stitching, lining, hardware, drape",
+    "True colour under consistent light",
+    "Size and fit graphics shoppers actually read"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Black Friday and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "Complete looks rather than orphan garments",
+    "Local light and settings, not borrowed northern winter",
+    "Campaign creative for payday, festive and sale",
+    "Beauty and accessory styling that lifts the basket"
   ]
 ];
 
 const journeyLabels = [
-  "Browse & search",
-  "Compare & check",
-  "Buy with confidence",
-  "Come back next season"
+  "Scroll the edit",
+  "Check the fit",
+  "Order the look",
+  "Keep it — or return"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Belong in the edit",
     "items": [
-      "Price against comparable South Africa ranges",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Imagery at the standard around you",
+      "Price ladder a shopper can read",
+      "Drops that feel current, locally"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Remove fit doubt",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, specification and material clarity",
-      "Stock availability kept honest in peak"
+      "Measurements and model sizing",
+      "Fabric behaviour stated plainly",
+      "Honest true-to-size guidance"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Complete the outfit",
     "items": [
-      "Ratings and responsive English customer care",
-      "Delivery and returns promises kept",
-      "Payment and credit terms explained before purchase"
+      "Shoes, beauty and layers merchandised together",
+      "Pay-later-friendly basket architecture",
+      "Occasion bundles without forced discounts"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Keep the garment",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Replenishment and complementary lines",
-      "Quality that earns the second purchase"
+      "Quality that matches the photograph",
+      "Returns handled without friction",
+      "Next drop ready when payday returns"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Black Friday peak",
-  "Post-peak"
+  "Range bought",
+  "Stock landed",
+  "Drop live",
+  "Payday push",
+  "Black Friday",
+  "Markdown exit"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "South Africa Retail Calendar",
+    "title": "A southern calendar",
     "items": [
-      "Payday weekends, black friday, festive season and seasonal sale drops planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Month-end payday and long weekends",
+      "Black Friday into festive dressing",
+      "Winter snaps, summer drops, wedding season"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Mechanics with margin",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across South Africa channels during events"
+      "Sale depth set by stock age and size health",
+      "Outfit and threshold offers over blanket cuts",
+      "Full-price newness protected during sale noise"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility in the feed",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Edit and category presence for peak browsing",
+      "Creative refreshed per drop and occasion",
+      "Local creators and looks where they genuinely fit"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the returns land",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Kept sales versus dispatched, honestly separated",
+      "Return reasons converted into fit fixes",
+      "Markdown lessons carried into the next buy"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Range readiness review",
+    "body": "Brand fit, size depth, imagery, landed costs and returns capability tested against a curated edit's standards."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "English keyword research, competitor range analysis, plus a margin model with fees, delivery and returns in it."
+    "title": "Shopper and shelf research",
+    "body": "Comparable labels, accepted price points, provincial climates and the occasions your garments serve."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the South Africa retail calendar, with named owners and target metrics."
+    "title": "Pitch, calendar and economics",
+    "body": "A buyer-ready range proposal, southern-season trading calendar and net-per-kept-garment maths."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and detail before pushing promotions."
+    "title": "Catalogue and first drop",
+    "body": "Measurements, photography and data completed; first drop landed whole, core sizes deepest."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Events and visibility timed to peak, scaled into demand."
+    "title": "Trade payday and peaks",
+    "body": "Visibility and promotions timed to month end, drops and Black Friday — behind real size cover."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent South Africa channels."
+    "title": "Learn, markdown, expand",
+    "body": "Return reasons and sell-through shape the next buy; categories added only where kept sales earned them."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file."
+    "goal": "Get into the edit",
+    "fit": "Range fit, imagery and a buyer-ready pitch with service capability proved."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, sizing, imagery and variants."
+    "goal": "Stop broken size curves",
+    "fit": "Size-weighted buying, replenishment triggers and weekly curve checks."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Superbalist SEO plus category placement and attribute completeness."
+    "goal": "Cut returns",
+    "fit": "Fit notes, measurements and fabric honesty at listing level."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Sell full price longer",
+    "fit": "Drops, edit presence and payday timing instead of permanent sale."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for Black Friday and seasonal events."
+    "goal": "Survive Black Friday profitably",
+    "fit": "Stock, markdown plan and returns capacity set months ahead."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "English customer care, delivery discipline and promises kept."
+    "goal": "Enter South Africa",
+    "fit": "Landed cost, duties, sizing and returns logistics solved before launch."
   },
   {
-    "goal": "Clear end-of-season lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Clear ageing stock",
+    "fit": "Planned markdown while sizes and season remain."
   },
   {
-    "goal": "Expand across South Africa",
-    "fit": "Multi-channel strategy across Superbalist, Zando, Bash and Takealot on one catalogue plan."
+    "goal": "Trade Takealot and Superbalist",
+    "fit": "Two catalogues, one stock truth, no channel undermining the other."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "South Africa Retail Focus",
-    "body": "Superbalist shoppers are fashion shoppers browsing edits, new drops and size availability, and we build listings that win that comparison."
+    "title": "Fashion, not general merchandise",
+    "body": "We manage edits, drops and size curves — not barcode listings with prettier pictures."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Superbalist; we prepare you properly and say so before you spend anything."
+    "title": "Kept sales are the metric",
+    "body": "Dispatches flatter. Net per kept garment is what we report and plan against."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Southern seasons, local paydays",
+    "body": "Cape winter, Durban summer and month-end baskets shape every calendar we write."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "No acceptance promises",
+    "body": "Curation means Superbalist chooses. We make the case strong and say so plainly."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Payday weekends, black friday, festive season and seasonal sale drops planned well ahead rather than reactively."
+    "title": "Fit content as margin work",
+    "body": "Measurements and fabric notes treated as returns prevention, because they are."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Imagery to edit standard",
+    "body": "Photography judged against the labels beside you, not against your old lookbook."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery and returns — less flattering, more useful."
+    "title": "Markdown with a plan",
+    "body": "Exits scheduled while sizes remain, instead of panic at season's end."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Superbalist alongside other South Africa channels, with catalogue and pricing kept in harmony."
+    "title": "Group-aware channel thinking",
+    "body": "Superbalist and Takealot given different jobs under one stock and price truth."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Label Local",
-    "sub": "Superbalist — womenswear",
+    "name": "Illustrative: a local womenswear label",
+    "sub": "Superbalist — first curated shelf",
     "img": "/images/daraz-case-aurelia.webp",
     "alt": "Womenswear styled for marketplace campaign photography",
-    "gallery": "Label Local drop calendar",
-    "challenge": "Strong product, thin content: missing detail and imagery that lost every comparison.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rebuild listings in English with full detail and retail-grade imagery, then plan Black Friday stock a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core lines.",
+    "gallery": "From lookbook to range",
+    "challenge": "Strong Instagram following, shallow size runs and photography that would sit uneasily inside a curated edit.",
+    "services": "Range planning, editorial imagery and pitch preparation.",
+    "strategy": "Deepen core sizes, build a price ladder, reshoot on body, and pitch a tight first drop.",
+    "result": "An illustrative scenario, not a client result: a label a buyer can range without betting on three units per size.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Core sizes",
+        "label": "Depth first"
       },
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "On body",
+        "label": "Imagery standard"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price sales"
+        "value": "No promises",
+        "label": "Curation respected"
       }
     ]
   },
   {
-    "name": "Studio Skin",
-    "sub": "Superbalist — beauty",
+    "name": "Illustrative: a beauty brand",
+    "sub": "Superbalist — beside the outfit",
     "img": "/images/shopee-case-aurelia.webp",
     "alt": "Beauty products styled for campaign photography",
-    "gallery": "Studio Skin routine content",
-    "challenge": "Slow variants tying up cash and seasonal moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
+    "gallery": "Basket, not aisle",
+    "challenge": "Skincare described like a pharmacy shelf, in a shop where beauty is bought as part of a look.",
+    "services": "Catalogue content, styling and outfit merchandising.",
+    "strategy": "Rewrite around occasions and routines, pair with fashion drops, and time visibility to payday.",
+    "result": "Illustrative only: beauty that belongs in the feed shoppers are already scrolling.",
     "metrics": [
       {
-        "value": "Lower",
-        "label": "Stock age"
+        "value": "The look",
+        "label": "Merchandising unit"
       },
       {
-        "value": "Higher",
-        "label": "Margin/season"
+        "value": "Payday",
+        "label": "Visibility timing"
       },
       {
-        "value": "More",
-        "label": "Repeat buyers"
+        "value": "Routines",
+        "label": "Copy angle"
       }
     ]
   },
   {
-    "name": "Atelier Cape",
-    "sub": "Superbalist — occasionwear",
+    "name": "Illustrative: an imported label",
+    "sub": "Superbalist — South African entry",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Fashion studio with a clothing rack and styled garments",
-    "gallery": "Atelier Cape size-curve rebuild",
-    "challenge": "Sales only on deal events, with add-ons unattached and hero lines unavailable in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Add-on attachment, peak availability planning, and promotion timing matched to the retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
+    "gallery": "Landed cost, honestly",
+    "challenge": "International pricing copied across, northern seasons intact, and returns logistics unplanned.",
+    "services": "Entry economics, season replanning and returns design.",
+    "strategy": "Reprice from landed cost, flip the calendar, and build checking and re-ranging into the model.",
+    "result": "An example of method, not measured results: an entry case that survives its first returns cycle.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Landed",
+        "label": "Price basis"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Flipped",
+        "label": "Season calendar"
       },
       {
-        "value": "Higher",
-        "label": "Peak availability"
+        "value": "Planned",
+        "label": "Returns loop"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function SuperbalistSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Superbalist Seller Management</Pill>
+              <Pill icon="fa-solid fa-store">Superbalist, curated</Pill>
               <h1>Superbalist Seller Management for Fashion Brands in South Africa</h1>
-              <p className="lead">Superbalist is South Africa’s online fashion and lifestyle destination within the Takealot group, and its range is curated like a wardrobe, not listed like a warehouse. Brands earn their place on fit with the edit, imagery quality and size availability through the season. We prepare labels for that fashion bar and run the catalogue drop by drop, from payday peaks to Black Friday.</p>
+              <p className="lead">Superbalist is the Takealot group's fashion and lifestyle destination — an edit South African shoppers browse for looks, drops and occasions, not a warehouse they search by barcode. Labels earn their place on range fit, imagery, size depth and service. We prepare brands for that judgement and trade the seasons that follow.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,10 +741,10 @@ export default function SuperbalistSellerManagementPage() {
               </ul>
               <div className="btn-row sup-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Superbalist audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Superbalist range review
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  Pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -780,11 +780,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
-            </Pill>
-            <h2>Superbalist seller challenges we solve</h2>
-            <p className="lead">Superbalist rewards brands that fit its curated range architecture and can match its service expectations in South Africa. Most stalled sellers have an onboarding, catalogue or fulfilment problem long before price is the issue.</p>
+            <Pill icon="fa-solid fa-triangle-exclamation" center>Where labels stall</Pill>
+            <h2>Why good labels go quiet in a curated edit</h2>
+            <p className="lead">Curation is unforgiving in a specific way: broken sizes, flat photography and missing fit notes do not look like small faults here. They look like a brand that does not belong.</p>
           </div>
           <div className="sup-prob-grid">
             {problems.map((pr) => (
@@ -806,11 +804,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section section-soft sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
-            </Pill>
-            <h2>Our Superbalist services</h2>
-            <p className="lead">Eight services covering the whole South Africa retail operation. On Superbalist, acceptance, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <Pill icon="fa-solid fa-layer-group" center>Fashion work</Pill>
+            <h2>Superbalist services, from range pitch to returns</h2>
+            <p className="lead">Eight services in fashion order — range and fit before promotion, because discounting a broken size curve only sells the sizes nobody wanted.</p>
           </div>
           <div className="sup-services-grid">
             {services.map((sv) => (
@@ -821,7 +817,7 @@ export default function SuperbalistSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sup-closing">Selling in South Africa elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider South Africa picture.</p>
+          <p className="sup-closing">Selling elsewhere in South Africa too? See <Link href="/platforms/">every platform we support</Link> for how Superbalist and Takealot divide the work.</p>
         </div>
       </section>
 
@@ -829,14 +825,12 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section section-soft sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-globe" center>
-              Operations
-            </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery and returns reliability are the two things that most often hold a seller back.</p>
+            <Pill icon="fa-solid fa-globe" center>Earning the edit</Pill>
+            <h2>How to sell on Superbalist, curation and all</h2>
+            <p className="lead">There is no open registration that lists you by Friday. Buyers, edits and service standards stand at the door — here is the honest route through it.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="sup-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Superbalist.</p>
+          <p className="sup-closing">The weekly discipline comes from our <Link href="/ecommerce-management/">eCommerce management</Link> service, retimed to drops and paydays.</p>
         </div>
       </section>
 
@@ -844,11 +838,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-box-open" center>
-              Catalog
-            </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and comparison-led shopping both judge the listing before the shopper does.</p>
+            <Pill icon="fa-solid fa-box-open" center>Garments & data</Pill>
+            <h2>A catalogue of garments, sizes and honest fit</h2>
+            <p className="lead">Every garment carries measurements, fabric behaviour and a size curve behind it. Catalogue work here is returns prevention wearing good clothes.</p>
           </div>
           <div className="sup-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +850,7 @@ export default function SuperbalistSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sup-closing">On the last few South Africa brands we took on, most listings had no size, material or delivery detail worth the name. Adding it is usually free conversion and fewer returns.</p>
+          <p className="sup-closing">The quietest margin leak we find is fit information nobody wrote. One honest size note outperforms a sale banner.</p>
         </div>
       </section>
 
@@ -866,14 +858,12 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section section-soft sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-magnifying-glass" center>
-              Organic
-            </Pill>
-            <h2>Superbalist search &amp; organic visibility</h2>
-            <p className="lead">Superbalist discovery mixes site search, category browsing, seasonal edits and promotional events. Keywords alone address one of four.</p>
+            <Pill icon="fa-solid fa-magnifying-glass" center>Seen in the feed</Pill>
+            <h2>Browse, edits and new drops: being seen</h2>
+            <p className="lead">Shoppers scroll edits, filter by size and check new drops. Visibility is earned by imagery and availability as much as keywords.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="sup-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="sup-closing">Google shopping is a different rail; our method there is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -881,14 +871,12 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section  sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-bullseye" center>
-              Paid
-            </Pill>
-            <h2>Superbalist advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Superbalist centre on payday weekends, Black Friday, festive season and seasonal sale drops and sponsored visibility where eligible. Timing them to the South Africa retail calendar matters more than spend.</p>
+            <Pill icon="fa-solid fa-bullseye" center>Margins & markdown</Pill>
+            <h2>Superbalist seller fees, markdown and kept sales</h2>
+            <p className="lead">No public seller-fee table exists to quote. Margin, promotion funding, fulfilment and returns are agreed brand by brand — and markdown belongs in the same calculation. Here is the whole bill.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="sup-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="sup-closing">Wider paid-media thinking lives on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -896,11 +884,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section section-soft sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-camera" center>
-              Creative
-            </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when fashion shoppers browsing edits, new drops and size availability compare. Eight asset types below, in the order they usually matter.</p>
+            <Pill icon="fa-solid fa-camera" center>Editorial standard</Pill>
+            <h2>Photography that can sit inside the edit</h2>
+            <p className="lead">Your first image is judged against editorial content, not supplier catalogues. Eight kinds of imagery that hold their place in that feed.</p>
           </div>
           <div className="sup-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +903,7 @@ export default function SuperbalistSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="sup-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="sup-closing">See the studio process behind it on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -925,11 +911,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section sup-page sup-navy">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
-              Conversion
-            </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Superbalist, presentation clarity, price and service do much of the selling.</p>
+            <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">Fit and feeling</Pill>
+            <h2>Conversion when fit is the product</h2>
+            <p className="lead">Superbalist owns checkout and the customer relationship. You own the look, the fit information and whether the garment that arrives matches the photograph.</p>
           </div>
           <div className="sup-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +937,7 @@ export default function SuperbalistSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sup-closing sup-closing-navy">A brand that only trades during Black Friday quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="sup-closing sup-closing-navy">A returned garment was never a sale. Managing fit and quality upstream is worth more than any traffic you can buy.</p>
         </div>
       </section>
 
@@ -961,11 +945,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section  sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-shield-halved" center>
-              Health
-            </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <Pill icon="fa-solid fa-shield-halved" center>Size discipline</Pill>
+            <h2>Size curves, returns and season discipline</h2>
+            <p className="lead">The weekly monitoring that keeps a range alive: size curves, return reasons and stock age against the season left.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -975,11 +957,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-compass" center>
-              Campaigns
-            </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The South Africa retail calendar concentrates around payday weekends, Black Friday, festive season and seasonal sale drops. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <Pill icon="fa-solid fa-compass" center>Payday to Black Friday</Pill>
+            <h2>Payday, Black Friday and southern seasons</h2>
+            <p className="lead">Month-end payday, Black Friday, festive dressing and a winter that arrives in July — South African fashion has its own clock, and stock must be bought to it.</p>
           </div>
           <div className="sup-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +979,7 @@ export default function SuperbalistSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sup-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday as a normal week is the common mistake.</p>
+          <p className="sup-closing">Black Friday is won in the buy, months earlier. Panic markdown on broken sizes is just an expensive confession.</p>
         </div>
       </section>
 
@@ -1007,11 +987,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section section-soft sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
-            </Pill>
-            <h2>Our Superbalist growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable — and approval is never ours to promise.</p>
+            <Pill icon="fa-solid fa-diagram-project" center>Sequence</Pill>
+            <h2>How we would run your Superbalist label</h2>
+            <p className="lead">Six stages from range readiness to the next buy, sequenced so promotion never runs ahead of size cover.</p>
           </div>
           <div className="sup-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1000,7 @@ export default function SuperbalistSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sup-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="sup-closing">Advertising sizes you no longer hold is fashion's most common waste. Our order of work prevents it.</p>
         </div>
       </section>
 
@@ -1030,15 +1008,13 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-map-location-dot" center>
-              Fit
-            </Pill>
-            <h2>Superbalist services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <Pill icon="fa-solid fa-map-location-dot" center>Your label</Pill>
+            <h2>Match the work to your label's actual problem</h2>
+            <p className="lead">Pick the row that sounds like your label this season. Most need two fixes before they need eight services.</p>
           </div>
           <div className="sup-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>Your label's problem</h4>
+            <h4>The fashion work</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`sup-compare-row${i % 2 === 1 ? " sup-compare-row-alt" : ""}`} key={r.goal}>
@@ -1053,11 +1029,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section section-soft sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-award" center>
-              Why Us
-            </Pill>
-            <h2>Why choose us for Superbalist</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <Pill icon="fa-solid fa-award" center>Our edge</Pill>
+            <h2>Why fashion brands hand us the edit</h2>
+            <p className="lead">Eight reasons you can test in a first conversation — starting with kept sales over dispatches.</p>
           </div>
           <div className="sup-why-grid">
             {whyUs.map((w) => (
@@ -1074,11 +1048,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-chart-line" center>
-              Proof
-            </Pill>
-            <h2>Superbalist results &amp; case studies</h2>
-            <p className="lead">Three brands in South Africa with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <Pill icon="fa-solid fa-chart-line" center>Illustrative scenarios</Pill>
+            <h2>What Superbalist work looks like in practice</h2>
+            <p className="lead">Three illustrative scenarios, clearly labelled. Method shown honestly beats percentages invented confidently.</p>
           </div>
           <div className="sup-case-grid">
             {cases.map((c) => (
@@ -1116,10 +1088,10 @@ export default function SuperbalistSellerManagementPage() {
           </div>
           <div className="btn-row sup-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              Read our case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Browse the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -1129,11 +1101,9 @@ export default function SuperbalistSellerManagementPage() {
       <section className="section sup-page">
         <div className="container">
           <div className="sup-head">
-            <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
-            </Pill>
-            <h2>Superbalist FAQs</h2>
-            <p className="lead">Eight questions that come up in most Superbalist conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <Pill icon="fa-solid fa-circle-question" center>Straight answers</Pill>
+            <h2>Superbalist questions, without a tariff card</h2>
+            <p className="lead">Curation, fees, returns and seasons, answered plainly. Broader questions live on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,14 +1112,14 @@ export default function SuperbalistSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section sup-page final-cta-blue sup-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Superbalist</h2>
-          <p className="lead">Book a Superbalist audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Find out whether your label belongs in the edit</h2>
+          <p className="lead">Ask for a Superbalist range review. We will judge edit fit, size depth, imagery, landed costs and returns readiness, and tell you whether to pitch now or rebuild the range first.</p>
           <div className="btn-row sup-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Superbalist audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Superbalist range review
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              See engagement pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>

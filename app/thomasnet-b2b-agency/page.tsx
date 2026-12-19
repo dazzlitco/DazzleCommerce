@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Thomasnet B2B Agency | Industrial Supplier Marketing on Thomas",
-  description: "Thomasnet agency services for North American industrial suppliers: Thomas profile and catalog listings, category visibility, RFQ and inquiry management, and supplier marketing that engineers and procurement teams actually find.",
+  title: "Thomasnet B2B Agency | US Industrial Supplier Marketing",
+  description: "Get found by US engineers and buyers on Thomasnet: supplier profile, CAD-ready catalog and category visibility built for RFQs. Book an audit.",
   alternates: { canonical: "https://dazzlecommerce.com/thomasnet-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/thomasnet-b2b-agency/",
     siteName: "Dazzle Commerce",
-    title: "Thomasnet B2B Agency | Industrial Supplier Marketing on Thomas",
-    description: "Thomasnet agency services for North American industrial suppliers: Thomas profile and catalog listings, category visibility, RFQ and inquiry management, and supplier marketing that engineers and procurement teams actually find.",
+    title: "Thomasnet B2B Agency | US Industrial Supplier Marketing",
+    description: "Get found by US engineers and buyers on Thomasnet: supplier profile, CAD-ready catalog and category visibility built for RFQs. Book an audit.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Thomasnet B2B Agency | Industrial Supplier Marketing on Thomas",
-    description: "Thomasnet agency services for North American industrial suppliers: Thomas profile and catalog listings, category visibility, RFQ and inquiry management, and supplier marketing that engineers and procurement teams actually find.",
+    title: "Thomasnet B2B Agency | US Industrial Supplier Marketing",
+    description: "Get found by US engineers and buyers on Thomasnet: supplier profile, CAD-ready catalog and category visibility built for RFQs. Book an audit.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,129 +31,306 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "What is Thomasnet and who buys there?",
-    "a": "Thomasnet is the online Thomas Register: a North American industrial sourcing platform where engineers, procurement managers and MRO buyers find suppliers of products, components, materials and services. Buyers research and shortlist there, then contact suppliers directly — there is no cart or checkout."
+    "q": "How do I sell on Thomasnet if there is no checkout?",
+    "a": "You list as a supplier, not a storefront. Engineers and procurement teams search Thomas Supplier Discovery by product, process or service, compare profiles, then send an RFQ or call you directly. The sale closes in your normal quoting process — Thomasnet supplies the introduction, never the purchase order."
   },
   {
-    "q": "How do Thomasnet listings and advertising cost?",
-    "a": "Basic listings exist, with paid profile, catalog and advertising programmes that increase visibility in category search — pricing is quoted by category and programme rather than published. We model cost per qualified RFQ on the actual proposal before recommending spend."
+    "q": "What are Thomasnet seller fees and listing costs?",
+    "a": "A basic company listing can be claimed without a large programme, while enhanced profiles, catalogs, CAD models and category advertising are generally quoted by Thomas based on categories and scope rather than one published rate card. We review the actual proposal against likely RFQ value before you sign anything."
   },
   {
-    "q": "Will Thomasnet guarantee orders?",
-    "a": "No directory can. Thomasnet delivers discovery and inquiries; orders depend on your capabilities, pricing, lead times, certifications and response speed. We improve each conversion factor and report inquiry quality honestly."
+    "q": "Who is eligible to list on Thomasnet?",
+    "a": "North American industrial suppliers fit best: custom manufacturers, OEMs, distributors, fabricators and industrial service firms with verifiable company details. Consumer brands and general retailers rarely belong here, and we will say so before taking a fee."
   },
   {
-    "q": "Why are we listed but getting no inquiries?",
-    "a": "Usually an incomplete profile: no catalog depth, missing capabilities or certifications, wrong category placement, or no service-area detail. Industrial buyers shortlist on evidence, and thin profiles are skipped."
+    "q": "Does Thomasnet work for custom manufacturers with no catalog?",
+    "a": "Yes — much of Thomas is capability search. A job shop is found on processes such as CNC machining, injection molding or metal fabrication, plus materials, tolerances, equipment, secondary operations and industries served. No SKU catalog is required."
   },
   {
-    "q": "How fast must RFQs be answered?",
-    "a": "Same business day, ideally within hours. Buyers typically contact several suppliers at once, and the first credible, complete quote often wins the conversation."
+    "q": "Why do CAD models matter on Thomasnet?",
+    "a": "Design engineers often download a 2D or 3D CAD model and drop it into an assembly long before procurement gets involved. A component that is easy to specify has a real head start when the bill of materials is approved."
   },
   {
-    "q": "What verification and credentials matter?",
-    "a": "Expect company verification, with certifications (ISO, AS9100, ITAR where relevant), diversity status and capability statements strengthening your profile. We assemble the documentation before upgrading."
+    "q": "Can Thomasnet guarantee RFQs or orders?",
+    "a": "No, and neither can we. Lead quality varies by category, geography and how complete your evidence is. Orders still depend on price, lead time, certifications and how fast an estimator answers."
   },
   {
-    "q": "Who owns the Thomasnet profile and leads?",
-    "a": "You do, always. The profile, catalog, inquiry history and buyer contacts belong to your business; we operate with the access you grant."
+    "q": "Which certifications should a Thomasnet profile show?",
+    "a": "Only ones you hold: ISO quality registrations, AS9100 for aerospace, ITAR registration where applicable, plus diversity status and compliance statements buyers filter on. Expired certificates do more harm than none."
   },
   {
-    "q": "Can Thomasnet run alongside Xometry and Alibaba?",
-    "a": "Yes — Thomas is part of Xometry, and one capability catalog can serve Thomasnet, Xometry's manufacturing marketplace and global B2B channels with listings tailored to each audience."
+    "q": "Should Thomasnet sit alongside Xometry or Alibaba?",
+    "a": "Often, yes. Thomas is part of Xometry and suits North American sourcing; Alibaba reaches a different, price-led global buyer. One clean capability dataset can feed both, with wording changed for each audience."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-industry",
-    "value": "Industrial",
-    "label": "Buyer audience"
+    "value": "Engineers",
+    "label": "And MRO buyers"
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "value": "Category",
-    "label": "Search visibility"
+    "value": "Thomas",
+    "label": "Supplier Discovery"
   },
   {
     "icon": "fa-solid fa-envelope-open-text",
-    "value": "Qualified",
-    "label": "RFQs & inquiries"
+    "value": "CAD-ready",
+    "label": "Product data"
   },
   {
     "icon": "fa-solid fa-certificate",
-    "value": "Verified",
-    "label": "Supplier profile"
+    "value": "RFQs",
+    "label": "Not checkout sales"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Thomasnet is a supplier directory — it generates discovery and inquiries, not orders, and we optimize everything after the click",
-  "Profile, catalog and category listings written for how engineers and procurement teams search: capabilities, certifications, materials and service areas up front",
-  "Advertising and profile upgrades modelled against qualified RFQs, not profile views"
+  "Thomasnet is supplier discovery, not a store: we earn the shortlist spot, then help your estimators turn RFQs into quoted jobs",
+  "Custom manufacturer, distributor or service company — your profile is built around processes, tolerances, materials and certifications, not slogans",
+  "Category advertising is only recommended after the free profile and catalog can actually convert a procurement visit"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { "icon": "fa-solid fa-door-closed", "title": "Profile never completed", "body": "A bare company page with no verification, certifications or export history." },
-  { "icon": "fa-solid fa-file-circle-exclamation", "title": "Specifications missing", "body": "Listings without dimensions, materials, standards or packaging detail." },
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Keywords buyers don't search", "body": "Internal product codes instead of the terms importers type." },
-  { "icon": "fa-solid fa-camera", "title": "Photos below trade bar", "body": "Dark factory snapshots beside competitors' clean product imagery." },
-  { "icon": "fa-solid fa-envelope", "title": "Inquiries answered late", "body": "Buying leads replied to days later, after competitors have quoted." },
-  { "icon": "fa-solid fa-tags", "title": "No MOQ or trade terms", "body": "Buyers unable to judge fit, so they never inquire at all." },
-  { "icon": "fa-solid fa-certificate", "title": "Certifications unproven", "body": "CE, ISO or test claims with no documents uploaded to back them." },
-  { "icon": "fa-solid fa-globe", "title": "Wrong markets targeted", "body": "Listings aimed everywhere, converting nowhere in particular." },
-  { "icon": "fa-solid fa-comments", "title": "Weak quote follow-up", "body": "One price sent, then silence while the buyer decides elsewhere." },
-  { "icon": "fa-solid fa-box-open", "title": "Catalogue out of date", "body": "Discontinued lines listed, new products never added." },
-  { "icon": "fa-solid fa-chart-pie", "title": "No lead-quality view", "body": "Inquiries counted, never qualified, so spend cannot be judged." },
-  { "icon": "fa-solid fa-layer-group", "title": "Marketplaces in silos", "body": "Thomasnet, Alibaba and trade shows run separately with no shared pipeline." }
+  {
+    "icon": "fa-solid fa-door-closed",
+    "title": "An unclaimed Thomas Register stub",
+    "body": "Your company appears with a phone number and little else, while rivals show equipment lists and certifications."
+  },
+  {
+    "icon": "fa-solid fa-file-circle-exclamation",
+    "title": "Wrong supplier type",
+    "body": "Listed as a distributor when you manufacture, or the reverse — buyers filtering by supplier type never see you."
+  },
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Processes buried in prose",
+    "body": "Five-axis machining and wire EDM mentioned in a paragraph instead of the structured fields search reads."
+  },
+  {
+    "icon": "fa-solid fa-camera",
+    "title": "No tolerances or materials",
+    "body": "An engineer cannot tell whether you hold their tolerance in their alloy, so the RFQ goes elsewhere."
+  },
+  {
+    "icon": "fa-solid fa-envelope",
+    "title": "Categories chosen by ego",
+    "body": "Placed in broad headings you like, missing the narrow product and service terms buyers actually type."
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Certifications out of date",
+    "body": "An ISO certificate that lapsed two audits ago quietly removes you from approved-vendor conversations."
+  },
+  {
+    "icon": "fa-solid fa-certificate",
+    "title": "Service area left blank",
+    "body": "MRO buyers with a down line search locally first; no geography means no emergency calls."
+  },
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Catalog without part numbers",
+    "body": "Distributors list product families but not the SKUs and standards procurement searches by."
+  },
+  {
+    "icon": "fa-solid fa-comments",
+    "title": "No CAD downloads",
+    "body": "Designers specify the competitor whose model dropped straight into their assembly."
+  },
+  {
+    "icon": "fa-solid fa-box-open",
+    "title": "RFQs sitting in a shared inbox",
+    "body": "Inquiries wait behind invoices until the buyer has already received three quotes."
+  },
+  {
+    "icon": "fa-solid fa-chart-pie",
+    "title": "Advertising bought too early",
+    "body": "Paid category placement sending engineers to a profile with nothing to evaluate."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Views reported as success",
+    "body": "Profile traffic celebrated while nobody tracks which RFQs became quoted jobs."
+  }
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { "num": "01", "icon": "fa-solid fa-gears", "title": "Thomasnet Account Management", "body": "Profile, membership and the weekly inquiry and listing rhythm.", "href": "/ecommerce-management/" },
-  { "num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Product Listing & Catalog Management", "body": "Specifications, MOQ, certifications and imagery completed to trade standard." },
-  { "num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Thomasnet SEO & Buyer Discovery", "body": "Keyword research for how global buyers search products and suppliers.", "href": "/ecommerce-seo/" },
-  { "num": "04", "icon": "fa-solid fa-envelope-open-text", "title": "RFQ & Inquiry Generation", "body": "Category visibility, inquiry qualification and quote follow-up systems." },
-  { "num": "05", "icon": "fa-solid fa-rectangle-ad", "title": "Thomasnet Promotion & Visibility", "body": "Membership tiers and promotional placements modelled against qualified leads.", "href": "/ecommerce-ppc/" },
-  { "num": "06", "icon": "fa-solid fa-camera", "title": "Photography & Creative", "body": "Product, factory and certification imagery that builds buyer trust.", "href": "/ecommerce-creative-content/" },
-  { "num": "07", "icon": "fa-solid fa-arrow-up-right-dots", "title": "Inquiry Conversion Optimization", "body": "Response templates, quote structure and sample follow-up.", "href": "/conversion-rate-optimization/" },
-  { "num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & Export Expansion", "body": "Lead quality by market and category, plus routes across B2B channels.", "href": "/ecommerce-marketing/" }
+  {
+    "num": "01",
+    "icon": "fa-solid fa-gears",
+    "title": "Thomasnet Profile Management",
+    "body": "Claiming, verifying and maintaining the supplier profile, contacts and capability fields.",
+    "href": "/ecommerce-management/"
+  },
+  {
+    "num": "02",
+    "icon": "fa-solid fa-boxes-stacked",
+    "title": "Industrial Catalog & CAD Listings",
+    "body": "Part numbers, standards, specifications and downloadable models where your products suit them."
+  },
+  {
+    "num": "03",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "title": "Thomas Supplier Discovery SEO",
+    "body": "Product, process and service terms mapped to how engineers and buyers search Thomas.",
+    "href": "/ecommerce-seo/"
+  },
+  {
+    "num": "04",
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "RFQ Triage for Estimators",
+    "body": "Routing inquiries by process and urgency, with response templates your shop can actually use."
+  },
+  {
+    "num": "05",
+    "icon": "fa-solid fa-rectangle-ad",
+    "title": "Category Advertising Advice",
+    "body": "Enhanced listings and placements weighed against quoted-job value, not impressions.",
+    "href": "/ecommerce-ppc/"
+  },
+  {
+    "num": "06",
+    "icon": "fa-solid fa-camera",
+    "title": "Shop-Floor Photography",
+    "body": "Machines, inspection gear and finished parts photographed as evidence, not decoration.",
+    "href": "/ecommerce-creative-content/"
+  },
+  {
+    "num": "07",
+    "icon": "fa-solid fa-arrow-up-right-dots",
+    "title": "Quote-Stage Conversion",
+    "body": "Capability sheets, tolerance tables and follow-up that help estimators win the shortlist.",
+    "href": "/conversion-rate-optimization/"
+  },
+  {
+    "num": "08",
+    "icon": "fa-solid fa-chart-column",
+    "title": "Sourcing Analytics",
+    "body": "RFQs, quote rate and industries served, reviewed against your other industrial channels.",
+    "href": "/ecommerce-marketing/"
+  }
 ];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
 const catalogCards: OpsCard[] = [
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Keyword research from global buyer search behaviour", "Competitor supplier and price-position analysis", "Certification and documentation requirements by market"] },
-  { "icon": "fa-solid fa-align-left", "title": "Listing Content", "items": ["Titles with product, material and application clear", "Full specifications, MOQ, lead time and trade terms", "Certifications and test reports uploaded and referenced", "Copy written for importers comparing suppliers"] },
-  { "icon": "fa-solid fa-sitemap", "title": "Catalogue Structure", "items": ["Product groups matched to how buyers browse categories", "Variants by size, grade and specification", "Company profile with factory, capacity and export history", "Seasonal and new-line architecture kept current"] },
-  { "icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Inquiry tracking by listing, keyword and market", "Unqualified-lead analysis feeding listing fixes", "Slow listings re-written or retired on a cycle", "Continuous updates on a documented cadence"] }
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Capability Audit",
+    "items": [
+      "Processes, equipment and secondary operations inventoried",
+      "Materials, size envelopes and tolerances confirmed with the shop",
+      "Certifications and registrations checked for expiry"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-align-left",
+    "title": "Structured Profile Fields",
+    "items": [
+      "Supplier type, industries served and service area set correctly",
+      "Diversity status and compliance statements where they apply",
+      "Contacts routed to people who can quote",
+      "Company description written for procurement, not a brochure"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-sitemap",
+    "title": "Catalog Depth",
+    "items": [
+      "Part numbers, standards and specifications per line",
+      "CAD models and drawings for specifiable components",
+      "Brands carried listed for distributors",
+      "Discontinued lines removed before buyers find them"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "title": "Keeping It Current",
+    "items": [
+      "New machines and certifications added as they arrive",
+      "Category coverage reviewed against RFQs received",
+      "Thin categories merged, strong ones expanded",
+      "A named owner for the profile, not a shared login"
+    ]
+  }
 ];
 
 const operationsLists: string[][] = [
-  ["Account management — profile, verification and membership", "Catalogue maintenance and new-line additions included", "Competitor and market monitoring across B2B platforms"],
-  ["Inquiry inbox coverage within one business day", "Quote, sample and follow-up coordination", "Buyer communication in professional trade English"],
-  ["Promotion and featured-listing maintenance", "Reporting on inquiries, qualification rate and quote pipeline", "Weekly optimization queued by lead impact"]
+  [
+    "Profile, contacts and capability fields kept accurate",
+    "New equipment, processes and certifications published promptly",
+    "Category rivals checked for claims you should be matching"
+  ],
+  [
+    "RFQ inbox watched on business days",
+    "Urgent MRO inquiries flagged ahead of routine quotes",
+    "Drawings and attachments passed to estimators intact"
+  ],
+  [
+    "Advertising placements reviewed by category",
+    "Monthly note on RFQs, quotes and jobs — plain English",
+    "Fixes queued by quoting impact, not cosmetic preference"
+  ]
 ];
 
 const organicLists: string[][] = [
-  ["Keyword research from buyer search behaviour", "Title optimization with product and application terms up front", "Attribute and specification completeness feeding search filters"],
-  ["Category placement done properly", "Imagery quality as a click-through factor in results", "Verified profile and certifications as trust inputs"],
-  ["MOQ and price position against comparable suppliers", "Listings refreshed ahead of trade seasons", "Competitor tracking across B2B marketplaces"]
+  [
+    "Search terms taken from drawings and purchase orders",
+    "Synonyms engineers use for the same process",
+    "Narrow categories favoured over vanity headings"
+  ],
+  [
+    "Structured fields completed so filters can find you",
+    "Geography set for local and regional sourcing",
+    "Certifications surfaced where buyers screen on them"
+  ],
+  [
+    "Catalog depth for part-number searches",
+    "CAD downloads as a specification route",
+    "Rival profiles re-checked each quarter"
+  ]
 ];
 
 const paidLists: string[][] = [
-  ["Membership tier selection modelled on cost per qualified inquiry", "Featured and promotional listings tested by category", "Buying-lead targeting by market and product fit"],
-  ["Campaign timing around trade fairs and sourcing seasons", "Trade-grade creative and copy for every placement", "Launch support separated from evergreen listings"],
-  ["Spend split across Thomasnet, Alibaba and Made-in-China", "Promotion measured on qualified inquiries, not clicks", "Budget reallocated by lead quality each quarter"]
+  [
+    "Quoted Thomas programmes read line by line",
+    "Categories priced against average job value",
+    "Free profile fixed before any paid placement"
+  ],
+  [
+    "Enhanced profile tested where rivals are thin",
+    "Catalog and CAD options judged per product line",
+    "No multi-year commitment without RFQ evidence"
+  ],
+  [
+    "Spend compared with trade shows and reps",
+    "Cost per quoted job, not cost per click",
+    "Categories cut when inquiries stay unqualified"
+  ]
 ];
 
 const healthLists: string[][] = [
-  ["Profile verification and certification status monitoring", "Listing status — rejected or incomplete products", "Inquiry response-time tracking"],
-  ["Quote and sample follow-up monitoring", "Lead qualification rate by market and category", "Competitor pricing and MOQ monitoring"],
-  ["Documentation and compliance maintenance", "Trade-fair and sourcing-season calendar awareness", "Operational reporting with an exception list, not a data dump"]
+  [
+    "Certificate expiry dates diarised",
+    "Contacts and phone numbers tested",
+    "Broken catalog links and stale drawings"
+  ],
+  [
+    "First-response time on RFQs",
+    "Quote rate by process and industry",
+    "Inquiries lost to missing capability, logged"
+  ],
+  [
+    "Rival certification and equipment changes",
+    "Seasonal shutdown and maintenance demand",
+    "One exception list each month, no data dump"
+  ]
 ];
 
 type CreativeTile = { img: string; alt: string; title: string };
@@ -161,107 +338,264 @@ type CreativeTile = { img: string; alt: string; title: string };
 const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/mic-tile-factory.webp",
-    "alt": "A modern factory floor with production lines",
-    "title": "Factory capability"
+    "alt": "CNC machines running on a job-shop floor",
+    "title": "The shop floor"
   },
   {
     "img": "/images/mic-tile-main.webp",
-    "alt": "Products arranged for a B2B catalogue photograph",
-    "title": "Product catalogue"
+    "alt": "Finished industrial components laid out for inspection",
+    "title": "Parts and products"
   },
   {
     "img": "/images/mic-tile-cert.webp",
-    "alt": "Certification documents and quality seals",
-    "title": "Certifications & compliance"
+    "alt": "ISO and industry certification documents",
+    "title": "Registrations"
   },
   {
     "img": "/images/mic-tile-quality.webp",
-    "alt": "Quality inspection of finished products",
-    "title": "Quality control"
+    "alt": "A coordinate measuring machine checking a part",
+    "title": "Inspection capability"
   },
   {
     "img": "/images/b2b-capabilities.webp",
-    "alt": "A team reviewing manufacturing capabilities",
-    "title": "Supplier capabilities"
+    "alt": "Engineers reviewing a drawing together",
+    "title": "Engineering support"
   },
   {
     "img": "/images/b2b-demand.webp",
-    "alt": "Charts showing global product demand",
-    "title": "Global buyer demand"
+    "alt": "Demand charts for industrial categories",
+    "title": "Category demand"
   },
   {
     "img": "/images/mic-tile-packaging.webp",
-    "alt": "Export packaging prepared for shipment",
-    "title": "Export packaging"
+    "alt": "Crated equipment ready for freight",
+    "title": "Freight and crating"
   },
   {
     "img": "/images/mic-tile-video.webp",
-    "alt": "Filming a factory tour video",
-    "title": "Factory video tours"
+    "alt": "Filming a walkthrough of a machining facility",
+    "title": "Facility tours"
   }
 ];
 
 const creativeLists: string[][] = [
-  ["Clean product photography on plain backgrounds", "Specification and dimension graphics buyers can forward internally", "Factory, line and QC imagery that proves capacity", "Certification documents presented clearly"],
-  ["Company profile visuals matched to export markets", "Trade-fair and campaign creative", "Short factory and product videos for listings", "Catalogue PDFs buyers can download and share"]
+  [
+    "Machines photographed with capacity captions",
+    "Tolerance and material tables buyers can forward",
+    "Inspection equipment shown, not just claimed",
+    "Certificates legible and in date"
+  ],
+  [
+    "Capability statement as a downloadable PDF",
+    "Part photography on clean backgrounds",
+    "Short facility video for distant buyers",
+    "Drawings and CAD previews where useful"
+  ]
 ];
 
 const journeyLabels = [
-  "Buyer search",
-  "Supplier profile",
-  "RFQ / inquiry",
-  "Quote & order"
+  "Engineer searches",
+  "Profile compared",
+  "RFQ with drawing",
+  "Quote, then PO"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
-  { "title": "Positioning", "items": ["MOQ and price against comparable suppliers", "Target markets chosen, not everywhere at once", "Membership tier matched to category competition"] },
-  { "title": "Presentation", "items": ["Imagery that survives supplier comparison", "Specification and certification clarity", "Lead times and trade terms stated up front"] },
-  { "title": "Trust", "items": ["Verified company profile and documents", "Same-day inquiry responses", "Samples and references handled professionally"] },
-  { "title": "Retention", "items": ["Follow-up rhythm until the buyer decides", "Reorder and range-extension offers", "Reliability that earns the second order"] }
+  {
+    "title": "Being Specified",
+    "items": [
+      "CAD models designers can drop in",
+      "Standards and materials stated plainly",
+      "Tolerances matched to real capability"
+    ]
+  },
+  {
+    "title": "Passing Screening",
+    "items": [
+      "Certifications procurement filters on",
+      "Industries served, with examples",
+      "Service area and lead-time honesty"
+    ]
+  },
+  {
+    "title": "Quoting Fast",
+    "items": [
+      "Same-day acknowledgement of every RFQ",
+      "Missing drawing details asked for once",
+      "Capability sheet attached to the quote"
+    ]
+  },
+  {
+    "title": "Becoming the Vendor",
+    "items": [
+      "Follow-up until the job is awarded",
+      "Blanket and repeat-order conversations",
+      "Performance that earns approved-vendor status"
+    ]
+  }
 ];
 
-const campaignTimeline = ["Plan", "Profile & verification", "Catalogue ready", "Lead launch", "Trade season", "Post-season"];
+const campaignTimeline = [
+  "Claim profile",
+  "Capabilities live",
+  "Catalog & CAD",
+  "Category test",
+  "Shutdown season",
+  "Review RFQs"
+];
 
 const campaignCards: OpsCard[] = [
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar", "items": ["Sourcing seasons and trade fairs planned ahead", "Ranges refreshed before buyer peaks", "Capacity and sample planning against inquiry spikes"] },
-  { "icon": "fa-solid fa-tags", "title": "Promotion Mechanics", "items": ["Featured listings with modelled cost per lead", "Membership upgrades tied to proven categories", "Competitor monitoring during sourcing peaks"] },
-  { "icon": "fa-solid fa-bullhorn", "title": "Campaign Traffic", "items": ["Visibility scaled for trade-fair windows", "Listing refresh ahead of buyer seasons", "New-line support inside peak traffic"] },
-  { "icon": "fa-solid fa-chart-line", "title": "Post-Season", "items": ["Cost per qualified inquiry by category", "Quote-to-order rate from campaign leads", "Learnings fed into the next season plan"] }
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Industrial Calendar",
+    "items": [
+      "Plant shutdowns and turnarounds anticipated",
+      "Maintenance budgets that open with the fiscal year",
+      "Trade shows where your buyers already gather"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Category Timing",
+    "items": [
+      "Visibility raised before sourcing peaks",
+      "New processes launched with evidence ready",
+      "Rivals watched during busy quoting months"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-bullhorn",
+    "title": "Design-In Work",
+    "items": [
+      "CAD and catalog pushed to engineers early",
+      "Specification wins tracked long before POs",
+      "Samples and prototypes coordinated"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "Honest Review",
+    "items": [
+      "RFQs that became quotes, by category",
+      "Jobs won and lost, with reasons",
+      "Next season funded only where it paid"
+    ]
+  }
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { "num": "01", "title": "Audit", "body": "Profile completeness, catalogue quality, keywords, certifications and inquiry handling. You keep the document either way." },
-  { "num": "02", "title": "Research", "body": "Buyer keyword and competitor research, plus a lead-economics model with membership costs in it." },
-  { "num": "03", "title": "Build the Strategy", "body": "A twelve-month plan around sourcing seasons, with named owners and target metrics." },
-  { "num": "04", "title": "Optimize & Implement", "body": "Fix profile, listings and response system before buying promotion." },
-  { "num": "05", "title": "Promote & Grow", "body": "Membership and featured visibility timed to buyer demand." },
-  { "num": "06", "title": "Monitor & Scale", "body": "Inquiries, qualification and quotes weekly, then scaling — more categories, or adjacent B2B channels." }
+  {
+    "num": "01",
+    "title": "Check the stub",
+    "body": "We look at what Thomas already shows for your company, which categories you sit in and who outranks you there."
+  },
+  {
+    "num": "02",
+    "title": "Interview the shop",
+    "body": "Processes, envelopes, tolerances, materials and certifications gathered from the people who run the machines."
+  },
+  {
+    "num": "03",
+    "title": "Decide the categories",
+    "body": "Narrow product and service headings chosen from buyer language, with paid options priced but not yet bought."
+  },
+  {
+    "num": "04",
+    "title": "Publish the evidence",
+    "body": "Profile, catalog, CAD and photography go live complete, so the first engineer who lands can evaluate you."
+  },
+  {
+    "num": "05",
+    "title": "Work the RFQs",
+    "body": "Triage, response templates and follow-up installed with your estimators, not imposed on them."
+  },
+  {
+    "num": "06",
+    "title": "Scale what quotes",
+    "body": "Categories producing quoted jobs get investment; the rest are trimmed or left on the free listing."
+  }
 ];
 
 const fitRows = [
-  { "goal": "Start generating export leads", "fit": "Profile, verification and catalogue built to trade standard." },
-  { "goal": "Fix listings that get no inquiries", "fit": "Specifications, keywords, MOQ and imagery completed." },
-  { "goal": "Improve buyer discovery", "fit": "Thomasnet SEO plus category placement and profile trust signals." },
-  { "goal": "Qualify leads faster", "fit": "Inquiry triage, response templates and quote follow-up." },
-  { "goal": "Win sourcing seasons", "fit": "Listings and promotion ready before trade peaks." },
-  { "goal": "Prove credibility", "fit": "Certifications, factory imagery and verified documentation." },
-  { "goal": "Judge membership ROI", "fit": "Cost per qualified inquiry by category and market." },
-  { "goal": "Expand across B2B channels", "fit": "Thomasnet alongside Alibaba and Made-in-China on one catalogue plan." }
+  {
+    "goal": "A job shop nobody finds online",
+    "fit": "Capability profile built on processes, tolerances and equipment."
+  },
+  {
+    "goal": "Distributor SKUs invisible to buyers",
+    "fit": "Catalog published with part numbers, brands and standards."
+  },
+  {
+    "goal": "Components designers should specify",
+    "fit": "CAD models and drawings placed where engineers look."
+  },
+  {
+    "goal": "Certifications doing no work",
+    "fit": "ISO, AS9100 or ITAR status surfaced in the fields buyers filter."
+  },
+  {
+    "goal": "RFQs answered too slowly",
+    "fit": "Triage and templates that get estimators moving same day."
+  },
+  {
+    "goal": "A Thomas sales proposal to judge",
+    "fit": "Independent reading of categories, scope and likely return."
+  },
+  {
+    "goal": "New process or machine to fill",
+    "fit": "Categories and evidence added around the capacity you bought."
+  },
+  {
+    "goal": "Approved-vendor ambitions",
+    "fit": "Documentation and profile depth procurement can defend internally."
+  }
 ];
 
 const whyUs = [
-  { "icon": "fa-solid fa-globe", "title": "Global B2B Focus", "body": "Thomasnet buyers shortlist on specification, MOQ and credibility; we build listings that win that comparison." },
-  { "icon": "fa-solid fa-handshake", "title": "Honest About Leads", "body": "Thomasnet delivers inquiries, not orders; we say so and optimize everything after the inquiry." },
-  { "icon": "fa-solid fa-list-check", "title": "Specification Discipline", "body": "Product data treated as conversion work, not admin." },
-  { "icon": "fa-solid fa-envelope-open-text", "title": "Fast Inquiry Handling", "body": "Same-business-day responses, because the first credible quote usually wins." },
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar Discipline", "body": "Sourcing seasons planned well ahead rather than reactively." },
-  { "icon": "fa-solid fa-chart-line", "title": "Lead-Quality Data", "body": "Qualification rate and quote pipeline drive decisions, not raw inquiry counts." },
-  { "icon": "fa-solid fa-file-invoice", "title": "Transparent Reporting", "body": "Cost per qualified inquiry — less flattering, more useful." },
-  { "icon": "fa-solid fa-layer-group", "title": "Multi-Channel Capability", "body": "Thomasnet alongside Alibaba and Made-in-China, with one catalogue and pipeline." }
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Industrial, Not Generic",
+    "body": "We know a tolerance table outsells a tagline with this audience."
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "No Order Promises",
+    "body": "Thomasnet introduces buyers; your quote wins the job. We never blur that."
+  },
+  {
+    "icon": "fa-solid fa-list-check",
+    "title": "Estimators Included",
+    "body": "Response systems designed with the people who price the work."
+  },
+  {
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Structured Data First",
+    "body": "Filters and fields before prose, because that is how discovery works."
+  },
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "CAD Where It Counts",
+    "body": "Models for specifiable parts, skipped where they would be theatre."
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "Quoted Jobs as the Metric",
+    "body": "RFQ quality and quote rate, not profile views."
+  },
+  {
+    "icon": "fa-solid fa-file-invoice",
+    "title": "Proposal Scrutiny",
+    "body": "We will talk you out of categories that cannot pay."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Your Profile, Your Leads",
+    "body": "Logins, catalog and inquiry history stay with your company."
+  }
 ];
 
 type CaseStudy = {
@@ -281,76 +615,76 @@ type CaseStudy = {
 const cases: CaseStudy[] = [
   {
     "name": "Hartwell Machining",
-    "sub": "Thomasnet — precision CNC machining",
+    "sub": "Illustrative example — precision CNC machining",
     "img": "/images/mic-case-kaisen.webp",
-    "alt": "Hartwell capability profile rebuild",
-    "gallery": "Hartwell capability profile rebuild",
-    "challenge": "Strong shop, invisible profile: no catalog, no certifications shown, categories chosen by guesswork.",
-    "services": "Profile, catalog and category placement.",
-    "strategy": "Rebuild around buyer search terms with materials, tolerances, certifications and equipment listed.",
-    "result": "RFQs from two new industries within two quarters.",
+    "alt": "Illustrative machining profile rebuild",
+    "gallery": "Illustrative scenario",
+    "challenge": "A capable shop sat on Thomas as a name and phone number, with no processes, tolerances or certifications shown.",
+    "services": "Profile claim, capability fields and categories.",
+    "strategy": "Rebuild around five-axis work, materials and inspection evidence, in buyer language.",
+    "result": "The kind of outcome we aim for: RFQs that match the machines, from industries the shop wanted.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Matched",
+        "label": "RFQ fit"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Same day",
+        "label": "Acknowledgement"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Clearer",
+        "label": "Quote pipeline"
       }
     ]
   },
   {
     "name": "Meridian Fasteners",
-    "sub": "Thomasnet — industrial fasteners",
+    "sub": "Illustrative example — industrial fastener distributor",
     "img": "/images/mic-case-nordray.webp",
-    "alt": "Meridian catalog depth programme",
-    "gallery": "Meridian catalog depth programme",
-    "challenge": "Thousands of SKUs, none listed; buyers searching part numbers never found the company.",
-    "services": "Catalog listings and search visibility.",
-    "strategy": "Publish the catalog with specifications and standards, then target category advertising.",
-    "result": "Part-number searches converting into quote requests.",
+    "alt": "Illustrative catalog depth programme",
+    "gallery": "Illustrative scenario",
+    "challenge": "Thousands of SKUs in the warehouse, none searchable; part-number searches found national rivals instead.",
+    "services": "Catalog listings and standards data.",
+    "strategy": "Publish lines by standard and part number, then test a few categories before spending more.",
+    "result": "Illustrative result: specification-led inquiries instead of generic price checks.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Searchable",
+        "label": "Part numbers"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Fewer",
+        "label": "Dead-end leads"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Steadier",
+        "label": "Repeat buyers"
       }
     ]
   },
   {
     "name": "Allegheny Process Systems",
-    "sub": "Thomasnet — process equipment",
+    "sub": "Illustrative example — process equipment builder",
     "img": "/images/mic-case-weiland.webp",
-    "alt": "Allegheny RFQ response system",
-    "gallery": "Allegheny RFQ response system",
-    "challenge": "Good inquiries answered in days, by which time competitors had quoted.",
-    "services": "Inquiry handling and follow-up.",
-    "strategy": "Same-day response templates, capability attachments and quote follow-up rhythm.",
-    "result": "Quote rate up, first-response time down to hours.",
+    "alt": "Illustrative RFQ response system",
+    "gallery": "Illustrative scenario",
+    "challenge": "Good inquiries waited days in a shared inbox while competitors quoted first.",
+    "services": "RFQ triage and estimator templates.",
+    "strategy": "Same-day acknowledgement, one clarifying question list, capability sheet attached.",
+    "result": "Illustrative result: more of the same inquiries reaching a real quote.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
-      },
-      {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Hours",
+        "label": "First response"
       },
       {
         "value": "Higher",
         "label": "Quote rate"
+      },
+      {
+        "value": "Tracked",
+        "label": "Win reasons"
       }
     ]
   }
@@ -398,8 +732,8 @@ export default function ThomasnetB2bAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Thomasnet B2B Agency</Pill>
-              <h1>Thomasnet Agency for Industrial Suppliers</h1>
-              <p className="lead">Thomasnet — the Thomas Register online — is where North American engineers, procurement teams and MRO buyers search for industrial suppliers, products and services. It is a sourcing directory, not a checkout marketplace: buyers compare supplier profiles, catalogs, certifications and capabilities, then contact you directly. We build and run Thomasnet presences that win that comparison, so category searches turn into RFQs and qualified conversations.</p>
+              <h1>Thomasnet Marketing for North American Industrial Suppliers</h1>
+              <p className="lead">Thomasnet, the old Thomas Register in digital form, is where North American engineers, maintenance managers and procurement teams look for manufacturers, distributors and industrial services. Nobody checks out there. A buyer searches a process or a part, screens suppliers on certifications and capability, and sends an RFQ to the few who look credible. Our work is making sure your company is one of the few — and that the inquiry is answered while it is still winnable.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -418,7 +752,7 @@ export default function ThomasnetB2bAgencyPage() {
               <div className="hero-img">
                 <Image
                   src="/images/b2b-hero.webp"
-                  alt="A warehouse team preparing export shipments"
+                  alt="A machining floor where engineers source custom industrial components"
                   width={1920}
                   height={1280}
                   priority
@@ -449,8 +783,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Thomasnet seller challenges we solve</h2>
-            <p className="lead">Thomasnet rewards complete, capability-led profiles; a bare listing with no catalog, certifications or service area is invisible beside competitors who invested in theirs.</p>
+            <h2>Why good shops stay invisible on Thomasnet</h2>
+            <p className="lead">Most weak Thomasnet results are self-inflicted: an unclaimed listing, the wrong categories, or capability claims locked in a paragraph search cannot read. Twelve versions of that problem, all fixable.</p>
           </div>
           <div className="thm-prob-grid">
             {problems.map((pr) => (
@@ -475,8 +809,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Thomasnet services</h2>
-            <p className="lead">Eight services covering the whole B2B lead operation. Profile credibility, listing completeness and inquiry handling gate everything else, so that is where the work starts.</p>
+            <h2>What we actually do inside Thomas Supplier Discovery</h2>
+            <p className="lead">Eight services, sequenced the way sourcing actually happens. Evidence first, advertising only once the profile can hold an engineer’s attention.</p>
           </div>
           <div className="thm-services-grid">
             {services.map((sv) => (
@@ -487,7 +821,7 @@ export default function ThomasnetB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="thm-closing">Selling B2B elsewhere too? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="thm-closing">Also sourcing demand beyond North America? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">every platform we support</Link>.</p>
         </div>
       </section>
 
@@ -498,11 +832,11 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Inquiry response speed and catalogue freshness are the two things that most often hold a supplier back.</p>
+            <h2>Running the profile week to week</h2>
+            <p className="lead">The unglamorous weekly work: accurate fields, watched inboxes and RFQs reaching an estimator the same business day.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="thm-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Thomasnet.</p>
+          <p className="thm-closing">The same operating discipline as our <Link href="/ecommerce-management/">eCommerce management</Link> service, pointed at a supplier profile instead of a store.</p>
         </div>
       </section>
 
@@ -513,8 +847,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because buyers shortlist suppliers from listings before any conversation starts.</p>
+            <h2>Capabilities, catalogs and CAD: the evidence layer</h2>
+            <p className="lead">Buyers shortlist on evidence. This is where processes, tolerances, part numbers and CAD models get published properly.</p>
           </div>
           <div className="thm-ops-grid">
             {catalogCards.map((c) => (
@@ -524,7 +858,7 @@ export default function ThomasnetB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="thm-closing">On the last few exporters we took on, listings had no MOQ or lead time. Adding both is usually free inquiry quality.</p>
+          <p className="thm-closing">Adding tolerances, materials and service area costs nothing and is usually the fastest inquiry-quality improvement available.</p>
         </div>
       </section>
 
@@ -535,11 +869,11 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Thomasnet search &amp; organic visibility</h2>
-            <p className="lead">Thomasnet discovery mixes category search, supplier profiles, catalogs and capability filters. Keywords alone address one of four.</p>
+            <h2>Getting found when an engineer searches Thomas</h2>
+            <p className="lead">Thomas search blends categories, structured filters, geography and catalog depth. Keywords alone cover perhaps a quarter of it.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="thm-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="thm-closing">Directory search is not Google. Our web-side method lives on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -550,11 +884,11 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Thomasnet advertising &amp; paid growth</h2>
-            <p className="lead">Paid levers on Thomasnet centre on membership tiers and featured visibility. Timing them to sourcing seasons matters more than spend.</p>
+            <h2>Thomasnet seller fees, advertising and what is worth paying for</h2>
+            <p className="lead">Thomas generally quotes enhanced profiles, catalogs and category placement rather than publishing one price. That makes independent scrutiny of the proposal the valuable part.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="thm-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="thm-closing">How we judge any paid placement is set out on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -565,8 +899,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in B2B comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography that proves capacity</h2>
+            <p className="lead">A clean photo of the machine that will run the job beats a stock image of sparks. Eight asset types, in the order buyers use them.</p>
           </div>
           <div className="thm-tiles-grid">
             {creativeTiles.map((t) => (
@@ -583,7 +917,7 @@ export default function ThomasnetB2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="thm-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="thm-closing">Shop-floor shoots and capability documents are covered on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -594,8 +928,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control the buyer, so optimization means everything upstream — and on Thomasnet, specification clarity, credibility and response speed do much of the selling.</p>
+            <h2>From shortlist to purchase order</h2>
+            <p className="lead">Thomasnet hands you a conversation, not an order. Specification, screening, quoting speed and follow-up decide what that conversation is worth.</p>
           </div>
           <div className="thm-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -619,7 +953,7 @@ export default function ThomasnetB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="thm-closing thm-closing-navy">A supplier that only chases inquiry volume drowns in unqualified leads. Building qualification into listings is often worth more.</p>
+          <p className="thm-closing thm-closing-navy">Chasing RFQ volume alone buries estimators in work you cannot run. Filtering for fit in the profile is worth more.</p>
         </div>
       </section>
 
@@ -630,8 +964,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Verification status, response times and lead quality affect buyer trust and pipeline directly.</p>
+            <h2>Keeping registrations and contacts from going stale</h2>
+            <p className="lead">Expired certificates and dead phone numbers quietly end sourcing conversations. This layer catches them first.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -644,8 +978,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The trade calendar concentrates around sourcing seasons and major trade fairs. Planning listings and promotion around them decides a large share of the year.</p>
+            <h2>Shutdowns, turnarounds and the industrial calendar</h2>
+            <p className="lead">Industrial demand has a calendar — shutdowns, turnarounds, fiscal-year maintenance budgets. Visibility planned around it beats visibility bought evenly.</p>
           </div>
           <div className="thm-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -665,7 +999,7 @@ export default function ThomasnetB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="thm-closing">Sourcing peaks are won on catalogue and documentation preparation, not last-minute upgrades. Treating trade season as a normal month is the common mistake.</p>
+          <p className="thm-closing">Shutdown work is won on preparation done months earlier, not on a category upgrade bought in the same week.</p>
         </div>
       </section>
 
@@ -676,8 +1010,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Thomasnet growth process</h2>
-            <p className="lead">Six steps. Profile credibility and catalogue completeness sit at the front, because nothing else can start until buyers can find and trust you.</p>
+            <h2>How to sell on Thomasnet, step by step</h2>
+            <p className="lead">Six steps from unclaimed stub to a profile that produces quoted jobs, with paid placement deliberately late in the sequence.</p>
           </div>
           <div className="thm-steps-grid">
             {steps.map((st) => (
@@ -688,7 +1022,7 @@ export default function ThomasnetB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="thm-closing">Buying promotion for incomplete listings is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="thm-closing">Paying to promote an empty profile is the classic Thomasnet waste. Evidence first, every time.</p>
         </div>
       </section>
 
@@ -699,12 +1033,12 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Thomasnet services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Pick the job you need Thomasnet to do</h2>
+            <p className="lead">A job shop, a distributor and an OEM need different things from Thomas. Start from your situation, not our service list.</p>
           </div>
           <div className="thm-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>What your shop needs</h4>
+            <h4>The Thomasnet work</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`thm-compare-row${i % 2 === 1 ? " thm-compare-row-alt" : ""}`} key={r.goal}>
@@ -722,8 +1056,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Thomasnet</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why industrial suppliers hire us for Thomas</h2>
+            <p className="lead">Eight claims you can test in a first call. Ask for the reasoning behind any of them.</p>
           </div>
           <div className="thm-why-grid">
             {whyUs.map((w) => (
@@ -743,8 +1077,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Thomasnet results &amp; case studies</h2>
-            <p className="lead">Three exporters with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Thomasnet scenarios</h2>
+            <p className="lead">Illustrative scenarios based on common Thomasnet situations, labelled as such — not client results, and no invented percentages.</p>
           </div>
           <div className="thm-case-grid">
             {cases.map((c) => (
@@ -798,8 +1132,8 @@ export default function ThomasnetB2bAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Thomasnet FAQs</h2>
-            <p className="lead">Eight questions that come up in most Thomasnet conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Thomasnet questions, answered straight</h2>
+            <p className="lead">Fees, eligibility, CAD models and lead quality — the questions suppliers ask before listing. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -808,8 +1142,8 @@ export default function ThomasnetB2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section thm-page final-cta-blue thm-cta">
         <div className="container">
-          <h2>Find out what your company could do on Thomasnet</h2>
-          <p className="lead">Book an Thomasnet audit. We will review profile credibility, catalogue quality, keywords, certifications and inquiry handling, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>See what Thomasnet could send your estimators</h2>
+          <p className="lead">Book a Thomasnet audit. We will check your listing, categories, certifications and RFQ handling, then name the two fixes that matter most — whether or not you hire us.</p>
           <div className="btn-row thm-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your Thomasnet audit

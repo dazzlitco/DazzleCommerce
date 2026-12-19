@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Oracle Commerce Agency | CX Commerce Management & Growth",
-  description: "Oracle Commerce agency for Oracle CX Commerce: management, SEO, PPC, CRO and retention, with honest advice on subscription licensing and ATG legacy migration.",
+  title: "Oracle Commerce Agency | CX Commerce, ATG Migration",
+  description: "Oracle CX Commerce agency: OSF storefronts, B2B accounts and price groups, Fusion and CPQ integration, ATG migration and subscription review.",
   alternates: { canonical: "https://dazzlecommerce.com/oracle-commerce-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/oracle-commerce-agency/",
     siteName: "Dazzle Commerce",
-    title: "Oracle Commerce Agency | CX Commerce Management & Growth",
-    description: "Oracle Commerce agency for Oracle CX Commerce: management, SEO, PPC, CRO and retention, with honest advice on subscription licensing and ATG legacy migration.",
+    title: "Oracle Commerce Agency | CX Commerce, ATG Migration",
+    description: "Oracle CX Commerce agency: OSF storefronts, B2B accounts and price groups, Fusion and CPQ integration, ATG migration and subscription review.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oracle Commerce Agency | CX Commerce Management & Growth",
-    description: "Oracle Commerce agency for Oracle CX Commerce: management, SEO, PPC, CRO and retention, with honest advice on subscription licensing and ATG legacy migration.",
+    title: "Oracle Commerce Agency | CX Commerce, ATG Migration",
+    description: "Oracle CX Commerce agency: OSF storefronts, B2B accounts and price groups, Fusion and CPQ integration, ATG migration and subscription review.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does Oracle Commerce cost?",
-    "a": "Oracle CX Commerce is sold as an enterprise subscription, generally quoted rather than published — historically structured around measures such as page views or revenue, with terms set in your Oracle agreement. Implementation, integration, extensions and partner support usually cost more than the subscription itself. There is no honest headline number without your volumes and contract. We review what you actually use against what you pay for, before renewal, and scope total cost against the revenue the operation has to carry."
+    "q": "How much does Oracle CX Commerce cost?",
+    "a": "There is no public price list to quote from. Oracle CX Commerce is sold as an enterprise cloud subscription under an order document, with the meter and capacity — historically measures such as page views or orders — plus environments and term set in your agreement. Implementation, integration and partner support routinely outweigh the subscription. We read the order document against actual usage before renewal, because that is where the money is."
   },
   {
-    "q": "Oracle CX Commerce or the legacy ATG platform?",
-    "a": "CX Commerce is the SaaS successor: Oracle runs the infrastructure and pushes updates, and extensibility happens through APIs and storefront extensions. The ATG-era on-premise platform gives more control at the price of owning upgrades, hosting and scarce Java skills. Most estates should be planning the move — or an honest exit to another platform — rather than deferring it. We assess both paths on cost and risk."
+    "q": "We are still on ATG. Must we move to CX Commerce?",
+    "a": "You must decide, which is different. On-premise Oracle Commerce (the ATG lineage, often with Endeca search) gives deep control and deep obligations: Java skills, patching, hosting and customisations only their authors understand. CX Commerce trades some of that control for Oracle-run SaaS. Sometimes the honest answer is CX Commerce, sometimes another platform entirely — we assess the estate before recommending the destination."
   },
   {
-    "q": "Oracle Commerce or Adobe Commerce or Salesforce Commerce Cloud?",
-    "a": "All three are enterprise options with different centres of gravity. Adobe Commerce is the open, extension-rich option; Salesforce Commerce Cloud suits businesses already deep in Salesforce; Oracle Commerce suits B2B and B2C operations already invested in Oracle CX, ERP or CPQ. Partner pool and total contract cost often decide it. We recommend based on your estate and capability, not vendor preference."
+    "q": "Classic storefront or Open Storefront Framework?",
+    "a": "Storefront Classic, the Knockout-based widget storefront, still runs many estates perfectly well. OSF is Oracle's React-based, headless-leaning path and where new investment generally belongs if you have the frontend team to own it. Rebuilding a working Classic storefront purely for fashion is hard to justify; building new on Classic without a reason is equally hard."
   },
   {
     "q": "How long does an Oracle Commerce implementation take?",
-    "a": "Months, typically — discovery, subscription and environment setup, catalog and pricing configuration, B2B account setup, ERP and payment integrations, testing and training. Timelines expand when every legacy ATG process must be replicated. We scope in phases so trading starts on a solid core."
+    "a": "Months, and the calendar is set by integrations and B2B rules rather than page design. Catalogues, price groups, accounts, approvals, Fusion ERP or other order systems, CPQ, tax and payments each carry decisions. Phasing — a trading core first, exotic legacy behaviour later or never — is what keeps programmes honest."
   },
   {
-    "q": "Can you take over an Oracle Commerce estate another partner built?",
-    "a": "Yes. Onboarding starts with a documented audit: subscription position, extension inventory, catalog and pricing configuration, integrations, performance, and tracking reconciliation. You keep that document whether or not we continue together, and it tells us both what we actually inherited."
+    "q": "Who is Oracle CX Commerce actually for?",
+    "a": "Organisations already invested in Oracle — Fusion ERP, CPQ, CX Sales, Eloqua or Responsys — running B2B and B2C together, with contract pricing, delegated account administration and complex catalogues. A straightforward direct-to-consumer brand will usually be better served by a simpler platform, and we will say so before a subscription is signed."
   },
   {
-    "q": "Do we need a headless Oracle Commerce storefront?",
-    "a": "Usually not at first. The standard storefront, properly built and optimised, serves most operations well. Headless earns its cost when you have multiple frontends, an app, or a team that genuinely wants a separate frontend stack. We assess it against your roadmap rather than selling it as a default."
+    "q": "Can you take over an estate another integrator built?",
+    "a": "Yes, starting with evidence: subscription and environment inventory, server-side extensions, widgets or OSF applications, catalogue and price-group configuration, integration map and tracking reconciliation. Undocumented server-side extensions are the usual surprise. You keep the audit whichever way the relationship goes."
   },
   {
-    "q": "Can you migrate us to or from Oracle Commerce?",
-    "a": "Both directions, including ATG-era estates. Migrations are scoped as projects with URL mapping and redirects per language, catalog and pricing data checks, customer and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves."
+    "q": "What happens to our data if we leave Oracle?",
+    "a": "That is governed by your cloud services agreement, and exit and data-retrieval terms deserve reading at signature, not at termination. Practically, catalogues, customers, accounts and order history can be extracted through APIs and exports if the work is planned while the subscription is live. We plan it that way."
   },
   {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the data, the domain, the ad accounts and the email platform, subject to your Oracle subscription agreement. Exit terms deserve reading before signature, not after. We work under our own logins, and if we part ways our access is removed and everything stays with you, documented."
+    "q": "Do we need Oracle's whole CX suite to make commerce work?",
+    "a": "No. CX Commerce integrates happily with non-Oracle email, search, reviews and analytics through its APIs and extensions. Suite deals can be commercially attractive and architecturally lazy at the same time; each module should earn its place against the alternative you already own."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-building",
-    "value": "B2B+B2C",
-    "label": "One commerce platform"
+    "value": "OSF",
+    "label": "React storefront path"
   },
   {
     "icon": "fa-solid fa-plug",
-    "value": "API",
-    "label": "First, extensible SaaS"
+    "value": "SSEs",
+    "label": "Server-side extensions, inventoried"
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "value": "+24%",
-    "label": "Organic revenue"
+    "value": "B2B + B2C",
+    "label": "Accounts and consumers together"
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "value": "2.6s",
-    "label": "Mobile LCP"
+    "value": "Order doc",
+    "label": "Where the real price lives"
   }
 ];
 
 const heroChecks = [
-  "Subscription scoped honestly — Oracle CX Commerce licensing, implementation and partner support weighed against actual trading needs before renewal, not after",
-  "Catalog, pricing, promotions and accounts configured as one operation across B2B and B2C, not two stores sharing a contract",
-  "Reporting by account, channel and margin, so enterprise decisions rest on numbers rather than vendor enthusiasm"
+  "Subscription read before it is renewed: meters, environments and unused capacity in your order document, checked against how the business actually trades",
+  "Price groups, accounts, approvals and catalogues configured as one B2B-and-B2C operation, not two stores sharing a contract",
+  "ATG heritage handled honestly — customisations inventoried and judged, whether the destination is CX Commerce or somewhere else"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Subscription cost, unclear return",
-    "body": "An enterprise subscription renewed before anyone checked which capabilities, page volumes or accounts it actually covers."
+    "title": "A subscription nobody has reread",
+    "body": "Capacity, environments and modules renewed on last year's assumptions while trading moved on."
   },
   {
     "icon": "fa-solid fa-puzzle-piece",
-    "title": "Thin partner ecosystem",
-    "body": "Fewer implementation partners and extensions than rival platforms, so queues and rates reflect scarcity."
+    "title": "Server-side extensions as folklore",
+    "body": "Node.js extensions doing critical pricing or order work, documented nowhere, feared by everyone."
   },
   {
     "icon": "fa-solid fa-arrow-up-from-bracket",
-    "title": "Legacy ATG estate",
-    "body": "On-premise Oracle Commerce customisations nobody fully documents, making every upgrade or migration feel risky."
+    "title": "ATG customisations without authors",
+    "body": "Java-era behaviour the business depends on and no current employee can fully explain."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "B2B complexity in spreadsheets",
-    "body": "Contract pricing, approvals and quotes maintained outside the platform bought to handle them."
+    "title": "Classic storefront, OSF ambitions",
+    "body": "A Knockout widget estate and a React roadmap, with no funded path between them."
   },
   {
     "icon": "fa-solid fa-pen-ruler",
-    "title": "Storefront content gone stale",
-    "body": "Pages built at launch and never touched, while campaigns point at generic category pages."
+    "title": "Contract pricing in spreadsheets",
+    "body": "Price groups exist in the platform; the real deals live in a sales team's workbook."
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "title": "Slow storefront",
-    "body": "Heavy widgets, unoptimised media and integration overhead turning an enterprise platform into a slow shop window."
+    "title": "Approvals that buyers route around",
+    "body": "B2B approval chains so rigid that account managers take orders by phone instead."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "SEO lost in migration",
-    "body": "URL structure, canonicals and language versions mishandled moving from ATG or another platform."
+    "title": "Fusion integration by batch and hope",
+    "body": "Orders, stock and customer data drifting between commerce and ERP until someone reconciles by hand."
   },
   {
     "icon": "fa-solid fa-cart-arrow-down",
-    "title": "Checkout friction",
-    "body": "Payment, account and approval flows that ignore how each market and buyer type actually buys."
+    "title": "Endeca-era search expectations",
+    "body": "Merchandisers missing the control they had, shoppers meeting search nobody has tuned since launch."
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "title": "One-and-done customers",
-    "body": "Strong acquisition, weak repeat. No lifecycle automation by account or segment."
+    "title": "Design Studio pages gone stale",
+    "body": "Campaign pages built for a launch three reorganisations ago, still receiving paid traffic."
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Stock that disagrees",
-    "body": "ERP, warehouse and storefront inventory drifting apart, so overselling and cancellations follow."
+    "title": "Suite modules bought, not used",
+    "body": "Eloqua, Responsys or service tools in the contract while the team works in something else."
   },
   {
     "icon": "fa-solid fa-users-slash",
-    "title": "Split vendors",
-    "body": "A systems integrator, a marketing freelancer and an internal team each owning a slice and nobody owning the outcome."
+    "title": "Release fear",
+    "body": "Oracle's update cadence met with crossed fingers because preview testing is nobody's named job."
   },
   {
     "icon": "fa-solid fa-lock",
-    "title": "Vendor lock-in anxiety",
-    "body": "Roadmap, pricing and exit terms that make the business feel trapped rather than served."
+    "title": "Integrator, agency, IT — no owner",
+    "body": "Three parties each holding a slice of commerce and none accountable for revenue."
   }
 ];
 
@@ -164,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Oracle Commerce Management",
+    "title": "Oracle Commerce Trading Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day storefront, catalog, merchandising and account management on a documented weekly rhythm."
+    "body": "Catalogues, price groups, promotions and accounts run weekly, across B2B and B2C, on a visible board."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
-    "title": "Oracle Commerce Marketing",
+    "title": "Account-Based & Consumer Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition across search, paid, social, email and account-based programmes, planned per market."
+    "body": "Campaigns that know the difference between a procurement manager and a Saturday shopper."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Oracle Commerce SEO",
+    "title": "SEO for Deep Catalogues",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization in every language and market you sell in."
+    "body": "Technical structure, faceted navigation, language sites and product content at enterprise catalogue scale."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Oracle Commerce PPC & Paid Advertising",
+    "title": "Paid Media off Clean Feeds",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds that are actually maintained."
+    "body": "Search and Shopping built on catalogue data that reflects real stock, price groups and eligibility."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Oracle Commerce CRO",
+    "title": "CRO for Two Kinds of Buyer",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, search, cart and checkout optimization for B2B and B2C buyers, tested rather than assumed."
+    "body": "Consumer checkout and B2B reorder, quote and approval flows tested separately, because they fail separately."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "Oracle Commerce Email & Retention",
+    "title": "Lifecycle & Reorder Retention",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing and automation by account and segment, so the second order is cheaper than the first."
+    "body": "Replenishment, contract renewal and consumer lifecycle programmes using the account data Oracle already holds."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
-    "title": "Oracle Commerce Development",
+    "title": "OSF, Widgets & Extensions",
     "href": "/ecommerce-development/",
-    "body": "Storefront extensions, API integrations, widgets and the release discipline enterprise SaaS demands."
+    "body": "Open Storefront Framework builds, Classic widget work and server-side extensions with documentation attached."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "Oracle Commerce Creative & Content",
+    "title": "Content Buyers Can Use",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and account content, localized properly rather than translated at the last minute."
+    "body": "Product, technical and campaign content localised properly, not machine-translated at the deadline."
   }
 ];
 
@@ -224,47 +224,47 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Catalogues & Price Groups",
     "img": "/images/fsh-merchandising.webp",
     "alt": "Folded shirt, wallet, glasses and accessories arranged as a flat lay",
     "items": [
-      "Product, variant and pricing updates across catalogs",
-      "Categories, attributes and assortments kept to a defined taxonomy",
-      "Merchandising — cross-sells, accessories and account ranges",
-      "Media management and image quality checks"
+      "Products, variants and assortments per catalogue and site",
+      "Price groups and contract terms kept where the platform can use them",
+      "Attributes governed, so search and filters stay trustworthy",
+      "Media and technical documents versioned, not duplicated"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Accounts & Approvals",
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare tubes, jars and a perfume bottle arranged on striped linen",
     "items": [
-      "Pricing, promotions and contract configuration per account",
-      "B2B approvals, budgets and quote configuration",
-      "Pages, navigation and content in each language"
+      "B2B accounts, delegated administrators and buyer roles",
+      "Approval rules, budgets and spending limits that match policy",
+      "Quotes and scheduled reorders configured, not improvised"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Orders & Fulfilment",
+    "title": "Orders & the Oracle Estate",
     "img": "/images/ecommerce-web-design-category-template.webp",
     "alt": "Laptop showing an online store category page with product cards",
     "items": [
-      "Order states, documents and payment status monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Returns, cancellations and exception handling reviewed daily"
+      "Order flow into Fusion ERP or your order system, monitored",
+      "Stock, tax and payment exceptions surfaced daily",
+      "Returns and cancellations reconciled, not accumulated"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Reporting That Settles Arguments",
     "img": "/images/ret-unbox.webp",
     "alt": "Hands opening a cardboard delivery box lined with tissue paper",
     "items": [
-      "Sales by account, channel, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Revenue by account, site, catalogue and channel",
+      "Subscription usage against the meter you pay for",
+      "Conversion and reorder rates split by buyer type"
     ]
   }
 ];
@@ -274,89 +274,95 @@ type Lane = { labels: string[]; title: string; body: string; img: string; alt: s
 const lanes: Lane[] = [
   {
     "labels": [
-      "SEO",
-      "Google Ads",
-      "Meta Ads",
-      "Content"
+      "Catalogue SEO",
+      "Paid search",
+      "Account campaigns"
     ],
-    "title": "Traffic",
+    "title": "Demand",
     "img": "/images/ecommerce-creative-content-buying-guides.webp",
     "alt": "Desktop monitor showing mobile content layouts in a bright office",
-    "body": "Qualified sessions in each market and account segment, with category content written for that audience rather than translated as an afterthought."
+    "body": "Deep catalogues and named accounts are an advantage most Oracle estates underuse: technical content for search, and campaigns aimed at accounts you can actually list."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "OSF experience",
+      "Search tuning",
+      "Checkout"
     ],
     "title": "Conversion",
     "img": "/images/ecommerce-development-luxury-comforts-desktop.webp",
     "alt": "Desktop monitor showing a furniture store product page with fabric options",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, search and a checkout that shows account pricing and delivery early."
+    "body": "Consumers need speed and clarity; buyers need contract prices, stock truth and approvals that do not humiliate them. We optimise both journeys, separately."
   },
   {
     "labels": [
-      "Email",
-      "SMS",
-      "Retention"
+      "Reorder",
+      "Lifecycle",
+      "Contracts"
     ],
     "title": "Repeat Revenue",
     "img": "/images/ecommerce-audit-seo.webp",
     "alt": "Laptop showing search results for a gardening guide on a wooden desk",
-    "body": "Second and third orders won by account and segment, without paying for the click again — which is what makes the subscription maths work."
+    "body": "Scheduled orders, replenishment reminders and renewal moments turn an enterprise subscription from a cost line into the cheapest revenue you own."
   }
 ];
 
 const buildItemsA = [
-  "Oracle CX Commerce implementation support — subscription, environments and phased launch planning",
-  "Storefront theming and widget development with performance budgets",
-  "Multi-language, multi-currency and multi-catalog configuration",
-  "Migrations from ATG-era Oracle Commerce, Magento, Salesforce and custom platforms",
-  "Headless storefront options assessed honestly against your team and roadmap"
+  "Discovery that inventories ATG customisations before anyone promises to replicate them",
+  "Subscription, environments and site structure set up against the order document",
+  "OSF storefront builds, or Classic stabilisation where that is the honest call",
+  "Catalogue, price-group and account migration with data checks at each gate",
+  "URL mapping and redirects per language, so rankings survive the move"
 ];
 
 const buildItemsB = [
-  "B2B configuration — contract pricing, approvals, budgets and quote flows",
-  "API and system integrations — ERP, CPQ, CRM, WMS and payments",
-  "Custom extensions where standard capability genuinely cannot do the job",
-  "Performance optimization against Core Web Vitals and real device data",
-  "Release management, preview workflow, monitoring and incident response"
+  "Server-side extensions written, documented and owned — never folklore",
+  "Fusion ERP, CPQ, CRM, warehouse, tax and payment integrations via API",
+  "B2B configuration: approvals, budgets, quotes and delegated administration",
+  "Search tuning and merchandising rules merchandisers can actually operate",
+  "Preview-environment testing against Oracle's release cadence, with rollback plans"
 ];
 
-const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
+const journeyLabels = [
+  "Site & catalogue",
+  "Search",
+  "Product & price",
+  "Cart or quote",
+  "Approval",
+  "Order in ERP"
+];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
-    "title": "Discovery",
+    "title": "Find it",
     "items": [
-      "Navigation and category structure per language",
-      "Search and filtering that stays fast",
-      "Category page layout, content and sort logic"
+      "Search relevance tuned on real queries",
+      "Facets that reflect how buyers specify",
+      "Category content for deep, technical ranges"
     ]
   },
   {
-    "title": "Product",
+    "title": "Price it truthfully",
     "items": [
-      "Product page structure and content order",
-      "Variant, stock, contract-price and delivery messaging",
-      "Trust elements — reviews, guarantees, returns promise"
+      "Contract price shown to the account entitled to it",
+      "Stock and lead time before the cart, not after",
+      "Quote paths that do not dead-end in an inbox"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Approve it without theatre",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across B2C and B2B price rules",
-      "Accessories and cross-sells that do not interrupt the flow"
+      "Approval chains matched to real authority",
+      "Budgets visible to buyers before checkout",
+      "Delegated administration that removes tickets"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Reorder it easily",
     "items": [
-      "Checkout fields, payment options and approval clarity per segment",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per catalog, monitoring and documentation"
+      "Order history and lists buyers can reuse",
+      "Scheduled and replenishment orders",
+      "Consumer checkout kept fast and ordinary"
     ]
   }
 ];
@@ -366,47 +372,47 @@ type StackCard = { icon: string; title: string; items: string[] };
 const stackCards: StackCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "The Subscription",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "Meter and capacity in your order document",
+      "Environments, sites and modules actually used",
+      "Renewal and uplift terms, read early"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
-    "title": "Analytics",
+    "title": "Implementation & Partners",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "Integrator scope, rates and scarce Oracle skills",
+      "OSF or Classic decisions and their team cost",
+      "Documentation you will own at the end"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Operations",
+    "title": "Integrations",
     "items": [
-      "Inventory and order management",
-      "Carriers, rates and labels",
-      "Fulfilment and 3PL connections"
+      "Fusion ERP, CPQ, CRM and warehouse systems",
+      "Tax, payments, search and reviews",
+      "Middleware licences hiding in the architecture"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "The CX Suite Question",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "Eloqua, Responsys and service modules judged singly",
+      "Non-Oracle tools you already own, kept where better",
+      "Suite discounts weighed against shelfware"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Running It",
     "items": [
-      "CRM and CX suite",
-      "ERP and CPQ",
-      "Accounting and reconciliation"
+      "Preview testing for every Oracle release",
+      "Extension and widget maintenance",
+      "Exit and data-extraction terms, understood now"
     ]
   }
 ];
@@ -416,123 +422,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Storefront, catalog, SEO, paid media, CRO and retention, plus subscription position, extension inventory and integrations. You keep the document either way."
+    "title": "Estate and contract audit",
+    "body": "Storefront, extensions, catalogues, integrations, marketing — and the order document. You keep the document either way."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per segment, so sequencing is argued on evidence."
+    "title": "Keep, fix or leave",
+    "body": "Each customisation and module judged on revenue and risk, including the option that Oracle is no longer the answer."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "A phased plan",
+    "body": "Twelve months with a detailed first quarter, named owners, and the subscription renewal date marked in red."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with changes going through preview environments before they touch live trading."
+    "title": "Build and configure in preview",
+    "body": "OSF, widgets, extensions and price groups tested before they touch live trading or a key account."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by segment, plus what we learned and what changes."
+    "title": "Measure by buyer type",
+    "body": "Consumer conversion and B2B reorder reported separately, with subscription usage beside them."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add markets, catalogs or B2B segments once the operation can carry them."
+    "title": "Scale what proved out",
+    "body": "New sites, catalogues or account segments added once the operation — and the contract — can carry them."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on Oracle Commerce",
-    "fit": "Implementation support — subscription and environment setup, storefront and catalog configuration, launch checklist and post-launch monitoring."
+    "goal": "Migrate off ATG",
+    "fit": "Customisation inventory, destination assessment, phased move with rankings and accounts protected."
   },
   {
-    "goal": "Modernise a legacy ATG estate",
-    "fit": "Migration programme — customisation inventory, data and URL mapping, phased move to CX Commerce or an honest alternative."
+    "goal": "Build on OSF",
+    "fit": "React storefront with performance budgets and a team model you can staff after launch."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "Oracle Commerce SEO — technical foundation, language versions, category and product optimization in every market."
+    "goal": "Renegotiate the subscription",
+    "fit": "Usage evidence, unused modules and environment sprawl assembled before Oracle's renewal call."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Make B2B self-service real",
+    "fit": "Price groups, approvals, quotes and reorder configured so buyers stop phoning account managers."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "Oracle Commerce CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Fix search and catalogue SEO",
+    "fit": "Relevance tuning, facets and technical structure for deep ranges."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by account and customer group."
+    "goal": "Connect Fusion properly",
+    "fit": "Orders, stock and customers flowing by API, exceptions visible daily."
   },
   {
-    "goal": "Cut subscription and extension waste",
-    "fit": "Technical clean-up — contract review, extension consolidation and performance work in preview first."
+    "goal": "Grow consumer revenue",
+    "fit": "Feeds, paid media, CRO and lifecycle on the B2C side of the same estate."
   },
   {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane and segment running on one plan, one forecast and one owner."
+    "goal": "Leave Oracle well",
+    "fit": "Data extraction, URL mapping and a migration plan executed while the subscription is live."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "We read order documents",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "ATG and CX Commerce, both",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "Willing to recommend leaving",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "B2B taken seriously",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Extensions with documentation",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "Trading, not just technology",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "Release discipline",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Reporting by account and margin",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On Oracle Commerce these three are inseparable. Here they sit in one team, so the pricing fix and the campaign change happen in the same week.",
-  "If Oracle Commerce is the wrong fit for your scale or partner pool, we will say so and recommend the simpler platform instead of defending the contract.",
-  "We report contribution after ad spend and COGS, by account and channel — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, Oracle Commerce and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Preview environments, version control, code review and rollback. No changes applied live on a Friday afternoon.",
-  "You own the data and the accounts, subject to your Oracle contract. Reporting shows what we did, what it cost and what moved — including failures."
+  "Enterprise commerce cost hides in meters, environments and modules. We start where the money is, not where the homepage is.",
+  "Heritage estates and SaaS storefronts in one team, so migration advice is not a sales funnel.",
+  "If a simpler platform fits your scale, we will say so and plan the exit properly.",
+  "Approvals, budgets and contract pricing treated as revenue features, not configuration chores.",
+  "Server-side code you can hand to the next team without a séance.",
+  "Catalogues, campaigns and conversion run by the people who understand the platform beneath them.",
+  "Preview testing against Oracle's cadence, named owners, rollback plans.",
+  "Subscription usage beside revenue, so renewal conversations start from evidence."
 ];
 
 type CaseStudy = {
@@ -550,77 +556,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Aldermere Living",
-    "sub": "Oracle Commerce — furniture, B2B and B2C",
+    "name": "Illustrative: a manufacturer",
+    "sub": "Oracle CX Commerce — B2B and D2C together",
     "img": "/images/aus-ind-home.webp",
     "alt": "A modern living room furnished around a large window",
-    "challenge": "Trade and consumer catalogs had diverged, contract pricing lived in spreadsheets, and the subscription renewal was approaching unexamined.",
-    "services": "Oracle Commerce management, B2B configuration and SEO.",
-    "strategy": "Unify catalog governance, configure contract pricing properly, and audit the subscription before renewal rather than after.",
-    "execution": "Catalog rebuild, account pricing configuration, category content rewrite and contract review.",
-    "result": "Organic revenue up 24% in seven months, with trade ordering moving online and renewal terms renegotiated from evidence.",
+    "challenge": "Contract pricing in spreadsheets, approvals buyers route around, and a renewal approaching unread.",
+    "services": "Contract review, B2B configuration and catalogue governance.",
+    "strategy": "Move real deals into price groups, simplify approvals to match authority, and audit the subscription first.",
+    "execution": "Order-document analysis, account workshops, preview-tested configuration and buyer training.",
+    "result": "An illustrative scenario, not a client result: self-service buyers can use, and a renewal negotiated from usage.",
     "metrics": [
       {
-        "value": "+24%",
-        "label": "Organic revenue"
+        "value": "Price groups",
+        "label": "Where deals belong"
       },
       {
-        "value": "+31%",
-        "label": "Trade online orders"
+        "value": "Preview first",
+        "label": "Change discipline"
       },
       {
-        "value": "2.6s",
-        "label": "Mobile LCP"
+        "value": "Usage",
+        "label": "Renewal evidence"
       }
     ]
   },
   {
-    "name": "Kestrel Industrial",
-    "sub": "Oracle Commerce — B2B supplies, legacy migration",
+    "name": "Illustrative: an ATG estate",
+    "sub": "Oracle Commerce — heritage, decided",
     "img": "/images/b2b-capabilities.webp",
     "alt": "Stacked cardboard boxes and packaging rolls on wooden pallets",
-    "challenge": "An ATG-era estate with undocumented customisations, quotes handled by email, and upgrades deferred for years.",
-    "services": "Migration planning, integrations and management.",
-    "strategy": "Inventory every customisation, keep what earns its keep, and phase the move so trading never stops.",
-    "execution": "Customisation audit, data and URL mapping, phased migration and approval workflow training.",
-    "result": "Migration completed without a rankings collapse, manual quote handling down sharply within one quarter.",
+    "challenge": "Java customisations nobody fully documents, Endeca-era search habits and upgrades deferred for years.",
+    "services": "Customisation inventory and destination assessment.",
+    "strategy": "Judge every customisation on revenue and risk; replicate what earns, retire what merely exists.",
+    "execution": "Estate audit, data and URL mapping, phased migration planning to the chosen platform.",
+    "result": "Illustrative only: a decision made from an inventory, rather than another year of deferral.",
     "metrics": [
       {
-        "value": "-39%",
-        "label": "Manual quotes"
+        "value": "Inventoried",
+        "label": "Every customisation"
       },
       {
-        "value": "0",
-        "label": "Rankings lost"
+        "value": "Phased",
+        "label": "Trading continues"
       },
       {
-        "value": "+22%",
-        "label": "B2B repeat rate"
+        "value": "Chosen",
+        "label": "Not assumed, destination"
       }
     ]
   },
   {
-    "name": "Atelier Marchand",
-    "sub": "Oracle Commerce — fashion, extension clean-up",
+    "name": "Illustrative: a retail group",
+    "sub": "Oracle CX Commerce — Classic to OSF",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Rail of neutral-toned garments in a bright clothing studio",
-    "challenge": "Overlapping extensions, a slow storefront, and lifecycle marketing that ignored the account data the platform already held.",
-    "services": "Development, CRO and email & retention.",
-    "strategy": "Consolidate extensions, fix performance, then build lifecycle flows on real segment data.",
-    "execution": "Extension audit and removal, performance budget, product-page redesign and nine lifecycle flows.",
-    "result": "Mobile load time cut, complaint-free release cycle restored, repeat rate up within two quarters.",
+    "challenge": "A working Knockout storefront, a React-hungry team and no funded path between the two.",
+    "services": "Storefront strategy, performance and lifecycle marketing.",
+    "strategy": "Stabilise Classic where it trades well; build new experiences on OSF with a staffable team model.",
+    "execution": "Performance budgets, component standards and lifecycle flows on real account data.",
+    "result": "An example of method, not measured results: modernisation sequenced around trading, not fashion.",
     "metrics": [
       {
-        "value": "-44%",
-        "label": "Mobile load time"
+        "value": "OSF",
+        "label": "For new investment"
       },
       {
-        "value": "14",
-        "label": "Extensions removed"
+        "value": "Classic",
+        "label": "Kept where it earns"
       },
       {
-        "value": "+20%",
-        "label": "Repeat rate"
+        "value": "Staffable",
+        "label": "Team model"
       }
     ]
   }
@@ -655,9 +661,9 @@ export default function OracleCommerceAgencyPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Oracle Commerce Agency</Pill>
-              <h1>An Oracle Commerce Agency for Enterprises Running B2B and B2C on One Platform</h1>
-              <p className="lead">Management, marketing, development and creative for Oracle Commerce — Oracle CX Commerce, the SaaS successor to the ATG-era platform, sitting inside the wider Oracle CX suite. We run the trading as well as the technology, so an enterprise contract produces enterprise results.</p>
+              <Pill icon="fa-solid fa-store">Oracle CX Commerce</Pill>
+              <h1>An Oracle Commerce Agency for CX Commerce and the ATG Estates Behind It</h1>
+              <p className="lead">Oracle CX Commerce is the SaaS successor to the ATG-era platform, sitting beside Fusion ERP, CPQ and the wider CX suite. It can run contract-priced B2B and consumer retail on one estate — or it can become an expensive subscription with folklore for documentation. We manage the trading, the technology and the contract together.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -665,10 +671,10 @@ export default function OracleCommerceAgencyPage() {
               </ul>
               <div className="btn-row orc-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Oracle Commerce audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an Oracle estate audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  Pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -704,11 +710,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
-            </Pill>
-            <h2>Oracle Commerce challenges we solve</h2>
-            <p className="lead">Oracle Commerce carries ATG heritage and an enterprise sales motion. The platform can run complex B2B and B2C operations — and the contract, partner pool and legacy estate around it can just as easily become the constraint.</p>
+            <Pill icon="fa-solid fa-triangle-exclamation" center>Where estates stall</Pill>
+            <h2>Where Oracle estates quietly lose money</h2>
+            <p className="lead">The platform is rarely the whole problem. Unread order documents, undocumented server-side extensions and approvals buyers route around do more damage than any missing feature.</p>
           </div>
           <div className="orc-prob-grid">
             {problems.map((p) => (
@@ -730,11 +734,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section section-soft orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
-            </Pill>
-            <h2>Our Oracle Commerce services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on Oracle Commerce specifically.</p>
+            <Pill icon="fa-solid fa-layer-group" center>The work</Pill>
+            <h2>Oracle Commerce services, contract to catalogue</h2>
+            <p className="lead">Eight services, ordered the way estates actually heal: contract and configuration first, campaigns once prices and stock can be trusted.</p>
           </div>
           <div className="orc-services-grid">
             {services.map((s) => (
@@ -745,10 +747,7 @@ export default function OracleCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="orc-closing">
-            Not sure where the money is leaking? A{" "}
-            <Link href="/contact/">Oracle Commerce audit</Link> covers all eight plus the subscription and extension inventory. Package detail is on the <Link href="/pricing/">pricing page</Link>.
-          </p>
+          <p className="orc-closing">Unsure which layer is leaking? An <Link href="/contact/">Oracle estate audit</Link> covers all eight plus the subscription. Engagement shapes are on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 
@@ -756,11 +755,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section section-soft orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-compass" center>
-              Operations
-            </Pill>
-            <h2>Oracle Commerce store management</h2>
-            <p className="lead">Everything that has to happen every week, across B2B and B2C, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <Pill icon="fa-solid fa-compass" center>Weekly operation</Pill>
+            <h2>Running catalogues, accounts and price groups weekly</h2>
+            <p className="lead">Catalogues, price groups, accounts and integrations, tended weekly — because B2B buyers notice a wrong contract price faster than any analytics tool.</p>
           </div>
           <div className="orc-ops-grid">
             {opsCards.map((c) => (
@@ -777,10 +774,7 @@ export default function OracleCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="orc-closing">
-            Same operating model as our{" "}
-            <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to the way Oracle Commerce catalogs, accounts and B2B operations actually behave.
-          </p>
+          <p className="orc-closing">It is our <Link href="/ecommerce-management/">eCommerce management</Link> discipline, adapted to sites, catalogues and delegated administrators.</p>
         </div>
       </section>
 
@@ -788,11 +782,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-arrow-trend-up" center>
-              Growth Model
-            </Pill>
-            <h2>Oracle Commerce marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On Oracle Commerce the first lane has a head start many enterprises waste: deep catalogs and account data that make category content and account-based campaigns convert harder.</p>
+            <Pill icon="fa-solid fa-arrow-trend-up" center>Demand to reorder</Pill>
+            <h2>Growth when half your buyers have procurement jobs</h2>
+            <p className="lead">Named accounts, deep catalogues and reorder cycles give Oracle estates growth levers pure consumer brands would envy. Most are left idle.</p>
           </div>
           <div className="orc-lanes-grid">
             {lanes.map((lane) => (
@@ -823,12 +815,7 @@ export default function OracleCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="orc-closing">
-            Detail on each lane lives on{" "}
-            <Link href="/ecommerce-marketing/">eCommerce marketing</Link>,{" "}
-            <Link href="/conversion-rate-optimization/">CRO</Link> and{" "}
-            <Link href="/email-retention-marketing/">email &amp; retention</Link>.
-          </p>
+          <p className="orc-closing">The methods behind each lane live on <Link href="/ecommerce-marketing/">eCommerce marketing</Link>, <Link href="/conversion-rate-optimization/">CRO</Link> and <Link href="/email-retention-marketing/">email &amp; retention</Link>.</p>
         </div>
       </section>
 
@@ -836,11 +823,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section section-soft orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-code" center>
-              Build
-            </Pill>
-            <h2>Oracle Commerce development &amp; technology</h2>
-            <p className="lead">Oracle CX Commerce is API-first SaaS, so the work is storefront extensions, integrations and configuration discipline rather than server ownership — planned around the operation the business has to run.</p>
+            <Pill icon="fa-solid fa-code" center>Build or migrate</Pill>
+            <h2>How to build or migrate to Oracle CX Commerce</h2>
+            <p className="lead">Whether you are implementing CX Commerce fresh, leaving ATG, or moving a Classic storefront toward OSF, the sequence matters more than the slideware: inventory, decide, phase, test in preview.</p>
           </div>
           <Image
             className="orc-build-img"
@@ -849,16 +834,12 @@ export default function OracleCommerceAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="orc-build-intro">Ten areas we work in on Oracle Commerce. The subscription position and extension inventory are where most engagements start, because they are usually where cost quietly accumulates.</p>
+          <p className="orc-build-intro">Ten areas of build and migration work. Note what comes first — the customisation inventory and the order document, not the homepage design.</p>
           <div className="orc-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
           </div>
-          <p className="orc-closing">
-            The full engineering process, stack and QA approach sits on our{" "}
-            <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link>{" "}
-            page.
-          </p>
+          <p className="orc-closing">Engineering process and QA in full sit on our <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link> page.</p>
         </div>
       </section>
 
@@ -866,11 +847,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section orc-page orc-navy">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-user-group" center tone="dark">
-              Conversion
-            </Pill>
-            <h2>Oracle Commerce CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and on a B2B and B2C operation it leaks for two buyer types at once. We measure which step and which segment leaks most before changing anything.</p>
+            <Pill icon="fa-solid fa-user-group" center tone="dark">Two buyer types</Pill>
+            <h2>Conversion for shoppers and approval chains alike</h2>
+            <p className="lead">A consumer abandons a slow checkout; a buyer abandons an approval chain and phones your account manager. Both are conversion problems, measured separately.</p>
           </div>
           <div className="orc-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -897,10 +876,7 @@ export default function OracleCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="orc-closing orc-closing-navy">
-            Oracle Commerce pricing, promotions and approval flows are configurable enough to help or to hurt. We change them against evidence, using the method on the{" "}
-            <Link href="/conversion-rate-optimization/">CRO page</Link>.
-          </p>
+          <p className="orc-closing orc-closing-navy">Price groups and approvals are configurable enough to help or to humiliate. We change them against evidence, using the method on the <Link href="/conversion-rate-optimization/">CRO page</Link>.</p>
         </div>
       </section>
 
@@ -908,11 +884,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-screwdriver-wrench" center>
-              Stack
-            </Pill>
-            <h2>Oracle Commerce apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every extension is code to maintain and a contract to renew.</p>
+            <Pill icon="fa-solid fa-screwdriver-wrench" center>Costs, itemised</Pill>
+            <h2>Oracle Commerce licensing costs, and everything around them</h2>
+            <p className="lead">Oracle does not publish a CX Commerce price list, and the subscription is only the first line. Here is the full cost stack we model before anyone signs or renews anything.</p>
           </div>
           <div className="orc-stack-grid">
             {stackCards.map((c) => (
@@ -922,7 +896,7 @@ export default function OracleCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="orc-closing">Every engagement starts with a subscription, extension and integration audit. Across recent Oracle Commerce estates we have taken on, consolidation typically removes duplicate extensions and unused contract capacity with no loss of function.</p>
+          <p className="orc-closing">Every engagement starts by reading the order document against usage. Unused modules and environment sprawl are the closest thing enterprise commerce has to free money.</p>
         </div>
       </section>
 
@@ -930,11 +904,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section section-soft orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
-            </Pill>
-            <h2>Our Oracle Commerce growth process</h2>
-            <p className="lead">Six steps. On Oracle Commerce the audit has to cover subscription, extensions and integrations as well as marketing, because an approval rule or a slow widget can cap a whole segment's conversion rate.</p>
+            <Pill icon="fa-solid fa-diagram-project" center>Sequence</Pill>
+            <h2>How we would take on your Oracle estate</h2>
+            <p className="lead">Six stages, with the contract audit inside the first one — because a renewal date can matter more than a roadmap.</p>
           </div>
           <div className="orc-steps-grid">
             {steps.map((s) => (
@@ -945,7 +917,7 @@ export default function OracleCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="orc-closing">The audit covers storefront, SEO, paid media, CRO, retention and technology together. On Oracle Commerce the constraint is as often configuration as it is traffic.</p>
+          <p className="orc-closing">On Oracle, the constraint is as often configuration or contract as traffic. The audit refuses to choose in advance.</p>
         </div>
       </section>
 
@@ -953,15 +925,13 @@ export default function OracleCommerceAgencyPage() {
       <section className="section orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-bullseye" center>
-              Fit
-            </Pill>
-            <h2>Oracle Commerce services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most enterprises need two of these, not all eight.</p>
+            <Pill icon="fa-solid fa-bullseye" center>Your situation</Pill>
+            <h2>Start from the decision in front of you</h2>
+            <p className="lead">Pick the decision actually in front of you: migrate, renegotiate, fix B2B, or leave well.</p>
           </div>
           <div className="orc-compare-head">
-            <h4>Your goal</h4>
-            <h4>How we help</h4>
+            <h4>The decision</h4>
+            <h4>What we would do</h4>
           </div>
           {fitRows.map((r, i) => (
             <div
@@ -979,11 +949,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section section-soft orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-award" center>
-              Why Us
-            </Pill>
-            <h2>Why choose us as your Oracle Commerce agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <Pill icon="fa-solid fa-award" center>Our edge</Pill>
+            <h2>Why enterprises hand us the Oracle contract too</h2>
+            <p className="lead">Eight claims you can test in a first call, starting with our willingness to recommend a simpler platform.</p>
           </div>
           <div className="orc-why-grid">
             {whyUs.map((w, i) => (
@@ -1000,11 +968,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-chart-line" center>
-              Proof
-            </Pill>
-            <h2>Oracle Commerce results &amp; case studies</h2>
-            <p className="lead">Three Oracle Commerce engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <Pill icon="fa-solid fa-chart-line" center>Illustrative scenarios</Pill>
+            <h2>What Oracle Commerce work looks like in practice</h2>
+            <p className="lead">Three illustrative scenarios, clearly labelled — method instead of invented percentages.</p>
           </div>
           <div className="orc-case-grid">
             {cases.map((c) => (
@@ -1051,10 +1017,10 @@ export default function OracleCommerceAgencyPage() {
           </div>
           <div className="btn-row orc-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              Read our case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio{" "}
+              Browse the portfolio{" "}
               <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
@@ -1065,14 +1031,9 @@ export default function OracleCommerceAgencyPage() {
       <section className="section orc-page">
         <div className="container">
           <div className="orc-head">
-            <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
-            </Pill>
-            <h2>Oracle Commerce FAQs</h2>
-            <p className="lead">
-              Eight questions that come up in most Oracle Commerce conversations. More on{" "}
-              <Link href="/faqs/">our full FAQ page</Link>.
-            </p>
+            <Pill icon="fa-solid fa-circle-question" center>Contract questions</Pill>
+            <h2>Oracle Commerce questions, answered from the order document</h2>
+            <p className="lead">Subscriptions, ATG, OSF and exit terms. Broader questions live on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1081,18 +1042,18 @@ export default function OracleCommerceAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section orc-page final-cta-blue orc-cta">
         <div className="container">
-          <h2>Find out what your Oracle Commerce estate is costing you</h2>
-          <p className="lead">Book an Oracle Commerce audit. We will review subscription, extensions, catalog, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Read your Oracle estate before Oracle renews it</h2>
+          <p className="lead">Book an Oracle estate audit. We will read the order document, inventory extensions and integrations, test B2B and consumer journeys, and name the two fixes worth funding first.</p>
           <div className="btn-row orc-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Oracle Commerce audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an Oracle estate audit
             </Link>
             <Link
               className="btn"
               href="/pricing/"
               style={{ background: "transparent", borderColor: "#fff" }}
             >
-              See pricing and packages{" "}
+              See engagement pricing{" "}
               <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>

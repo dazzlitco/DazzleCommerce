@@ -6,69 +6,587 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Hubs Agency | Protolabs Network Manufacturing Partner Services",
-  description: "Hubs (Protolabs Network) agency services: manufacturing partner readiness, capability, quality, quoting and delivery — vetted network, acceptance and orders never promised.",
+  title: "Hubs Agency | Protolabs Network Manufacturing Partners",
+  description: "Hubs agency for Protolabs Network partners: local CNC, 3D printing and sheet metal capacity, standard materials, quality checks and repeat orders.",
   alternates: { canonical: "https://dazzlecommerce.com/hubs-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/hubs-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "Hubs Agency | Protolabs Network Manufacturing Partner Services", description: "Hubs (Protolabs Network) agency services: manufacturing partner readiness, capability, quality, quoting and delivery — vetted network, acceptance and orders never promised.",
+    title: "Hubs Agency | Protolabs Network Manufacturing Partners", description: "Hubs agency for Protolabs Network partners: local CNC, 3D printing and sheet metal capacity, standard materials, quality checks and repeat orders.",
   },
   twitter: {
-    card: "summary_large_image", title: "Hubs Agency | Protolabs Network Manufacturing Partner Services", description: "Hubs (Protolabs Network) agency services: manufacturing partner readiness, capability, quality, quoting and delivery — vetted network, acceptance and orders never promised.",
+    card: "summary_large_image", title: "Hubs Agency | Protolabs Network Manufacturing Partners", description: "Hubs agency for Protolabs Network partners: local CNC, 3D printing and sheet metal capacity, standard materials, quality checks and repeat orders.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 
-const faqs: Faq[] = [{"q": "What is Hubs, and what is the Protolabs Network?", "a": "Hubs began as 3D Hubs and was acquired by Protolabs; it now operates as the Protolabs Network, routing custom manufactured parts to vetted partners for CNC machining, 3D printing, sheet metal and injection moulding. It is no longer an open hobbyist printing marketplace."}, {"q": "Can you get us accepted as a manufacturing partner?", "a": "We can get you ready; acceptance is Protolabs' decision, based on capability, equipment, quality systems, location and current network needs. We never promise acceptance, and you should walk away from anyone who does."}, {"q": "Can you guarantee jobs or revenue?", "a": "No. Job flow depends on demand in your processes and region, your pricing and lead times, and the quality and delivery record you build. We work on those inputs and report job-level margin, not vanity volume."}, {"q": "What does participation cost in general?", "a": "Generally onboarding and quality requirements, inspection time and equipment, materials and tooling carried before payment, packing and shipping, and the commercial terms of your partner agreement. We model the full landed job cost, freight included, before you accept work."}, {"q": "What quality standards are expected?", "a": "A functioning quality system, calibrated inspection, material certificates and traceability, and honest root-cause handling when something is rejected. ISO 9001 and sector certifications matter for some work; consistent parts and records matter for all of it."}, {"q": "How is customer IP protected?", "a": "Design files are customer intellectual property: restricted access, no unauthorised subcontracting or sharing, controlled retention and secure transfer. We build those controls into your job routine from day one."}, {"q": "What about export controls and ITAR?", "a": "Some parts are export-controlled, and ITAR applies to certain defence work in the United States. Registration, eligibility and handling rules decide what you may take; we keep unqualified work out of your queue."}, {"q": "Who owns the partner account?", "a": "Your company, in its legal name, with its certifications and production history. We operate under granted access and document everything so your team can continue without us."}];
+const faqs: Faq[] = [
+  {
+    "q": "How do I join Hubs as a manufacturing partner?",
+    "a": "You apply to the Protolabs Network with machines, processes, materials and quality evidence, and Hubs vets the shop before orders are routed. We map your capability to network standard first, because vague declarations are where applications stall."
+  },
+  {
+    "q": "Who is eligible for Hubs partner work?",
+    "a": "Shops and print farms that can repeatedly meet network standards: maintained machines, standard materials, measurement and quality checks, reliable dispatch and packaging. Certifications help for some work. If uptime or stock would let you down, we will say so before you apply."
+  },
+  {
+    "q": "What are Hubs seller fees and partner costs in general?",
+    "a": "Payment follows your network agreement rather than a public price list, and your costs are stocked material, machine time, post-processing, packaging, freight and remakes. We model your actual terms per process instead of inventing a fee percentage."
+  },
+  {
+    "q": "Can you guarantee Hubs acceptance or order volume?",
+    "a": "No. Hubs controls vetting and matching, and engineers control demand. We make declarations exact, stock ready and records clean, then report orders and repeats honestly."
+  },
+  {
+    "q": "How is Hubs different from Xometry or Fictiv?",
+    "a": "Hubs grew from 3D Hubs into the Protolabs Network, with standardised processes and a strong local-matching flavour across printing, CNC and sheet metal. Programme-led or purely transactional networks suit some shops better; we will compare them against your floor."
+  },
+  {
+    "q": "Why are we matched to so few Hubs orders?",
+    "a": "Usually declarations: missing standard materials, fuzzy finishes, stale lead times or machines listed that are not running. Matching can only trust current data, so we fix the declaration before blaming demand."
+  },
+  {
+    "q": "What quality standards does Hubs expect?",
+    "a": "Parts to the quoted material, finish and tolerance, checked and packaged so an engineer receives the same result from any partner. Records per shipment and honest remake analysis are how standing is kept."
+  },
+  {
+    "q": "Who owns our Hubs partner account?",
+    "a": "Your company does, including declarations and order history. We work under granted access and document the order-desk routines for your team."
+  }
+];
 
-const heroStats = [{"icon": "fa-solid fa-network-wired", "value": "Network", "label": "Protolabs Network"}, {"icon": "fa-solid fa-gears", "value": "CNC +", "label": "Printing, sheet metal, moulding"}, {"icon": "fa-solid fa-user-check", "value": "Vetted", "label": "Manufacturing partners"}, {"icon": "fa-solid fa-globe", "value": "Global", "label": "Regional production"}];
+const heroStats = [
+  {
+    "icon": "fa-solid fa-network-wired",
+    "value": "Local",
+    "label": "Partners near engineers"
+  },
+  {
+    "icon": "fa-solid fa-gears",
+    "value": "CNC · 3D",
+    "label": "Sheet metal & moulding"
+  },
+  {
+    "icon": "fa-solid fa-user-check",
+    "value": "Instant",
+    "label": "Quotes with DFM checks"
+  },
+  {
+    "icon": "fa-solid fa-globe",
+    "value": "Standard",
+    "label": "Materials & finishes"
+  }
+];
 
-const heroChecks = ["Honest model first: Hubs is the Protolabs Network of vetted partners — acceptance and job flow are earned, never promised", "Capability, materials, tolerances and certifications stated exactly as the floor can prove them", "Quality, inspection and shipping discipline built for customers who may be a continent away"];
+const heroChecks = [
+  "Hubs vets Protolabs Network partners — we prepare the shop and never promise acceptance or order flow",
+  "Machines, build volumes, materials and finishes declared exactly as the network menu describes them",
+  "Stock, lead times and quality checks kept current so local matching can trust you"
+];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
-const problems: ProblemCard[] = [{"icon": "fa-solid fa-door-closed", "title": "Old 3D Hubs assumptions", "body": "Preparing for a hobbyist marketplace that no longer exists."}, {"icon": "fa-solid fa-file-circle-exclamation", "title": "Capability inflated", "body": "Every process ticked, half of them subcontracted quietly."}, {"icon": "fa-solid fa-certificate", "title": "Documents out of date", "body": "Certifications and insurance lapsed before review."}, {"icon": "fa-solid fa-gavel", "title": "Inspection by eyeball", "body": "No measurement records when a part is questioned."}, {"icon": "fa-solid fa-dollar-sign", "title": "Shipping unpriced", "body": "Cross-border freight and duties eating the job margin."}, {"icon": "fa-solid fa-clock", "title": "Lead times optimistic", "body": "Dates accepted against a full shop and a long courier route."}, {"icon": "fa-solid fa-file-invoice", "title": "Customer files loose", "body": "Designs shared beyond the people making the part."}, {"icon": "fa-solid fa-truck-fast", "title": "Packing as an afterthought", "body": "Precision parts damaged in transit, remade at your cost."}, {"icon": "fa-solid fa-shield-halved", "title": "Controlled work misunderstood", "body": "Export-controlled or ITAR-relevant work taken without the controls."}, {"icon": "fa-solid fa-box-open", "title": "Materials substituted", "body": "Equivalent material used without approval or certificate."}, {"icon": "fa-solid fa-chart-pie", "title": "No margin by process", "body": "Printing subsidising machining, nobody able to see it."}, {"icon": "fa-solid fa-handshake", "title": "Rejections unexamined", "body": "Quality feedback filed instead of fixed at root cause."}];
+const problems: ProblemCard[] = [
+  {
+    "icon": "fa-solid fa-door-closed",
+    "title": "Machines declared, not running",
+    "body": "A printer or mill listed while it waits for parts and repair."
+  },
+  {
+    "icon": "fa-solid fa-file-circle-exclamation",
+    "title": "Standard materials out of stock",
+    "body": "Orders declined for want of a common alloy, resin or filament."
+  },
+  {
+    "icon": "fa-solid fa-certificate",
+    "title": "Build volume exaggerated",
+    "body": "Parts accepted that only fit diagonally and badly."
+  },
+  {
+    "icon": "fa-solid fa-gavel",
+    "title": "Finishes promised casually",
+    "body": "Bead blast, anodise or powder coat improvised after making."
+  },
+  {
+    "icon": "fa-solid fa-dollar-sign",
+    "title": "Lead times never updated",
+    "body": "A full shop still advertising quiet-week dispatch."
+  },
+  {
+    "icon": "fa-solid fa-clock",
+    "title": "Sheet metal limits fuzzy",
+    "body": "Bend radii, thicknesses and hardware insertion left unclear."
+  },
+  {
+    "icon": "fa-solid fa-file-invoice",
+    "title": "Post-processing uncosted",
+    "body": "Support removal and sanding eating the order value."
+  },
+  {
+    "icon": "fa-solid fa-truck-fast",
+    "title": "Quality checks skipped on repeats",
+    "body": "Familiar parts shipped unmeasured, until one drifts."
+  },
+  {
+    "icon": "fa-solid fa-shield-halved",
+    "title": "Packaging below network bar",
+    "body": "Good parts arriving scratched, bent or mixed up."
+  },
+  {
+    "icon": "fa-solid fa-box-open",
+    "title": "Remakes treated as normal",
+    "body": "Rework absorbed silently instead of traced to a cause."
+  },
+  {
+    "icon": "fa-solid fa-chart-pie",
+    "title": "Location advantage wasted",
+    "body": "Nearby demand lost to slower responses from further away."
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "No repeat-order view",
+    "body": "One-off and production work never separated in the numbers."
+  }
+];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
-const services: ServiceCard[] = [{"num": "01", "icon": "fa-solid fa-gears", "title": "Hubs Account Management", "href": "/ecommerce-management/", "body": "Setup, verification or partner configuration, and the weekly capability profile rhythm."}, {"num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Capability Profile Build", "body": "Structured by process, material, tolerance and finish, with processes, materials, tolerances, certifications and real capacity stated up front."}, {"num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Buyer & Category Research", "href": "/ecommerce-seo/", "body": "Which engineering and procurement teams actually need this capability, at what margin."}, {"num": "04", "icon": "fa-solid fa-handshake", "title": "Job Readiness & Quoting", "body": "Work matched to your machines and materials, priced from real cycle time, accepted only when the date is real."}, {"num": "05", "icon": "fa-solid fa-calculator", "title": "Pricing & Terms", "body": "Margin, partner onboarding and quality requirements, inspection, materials, tooling and shipping under your current agreement modelled together."}, {"num": "06", "icon": "fa-solid fa-camera", "title": "Product Content & Imagery", "href": "/ecommerce-creative-content/", "body": "Imagery and data a buyer can commit budget from."}, {"num": "07", "icon": "fa-solid fa-truck-fast", "title": "Order Operations", "body": "Production, inspection and on-time shipment of accepted jobs, confirmations, changes and follow-up owned end to end."}, {"num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & B2B Expansion", "href": "/ecommerce-marketing/", "body": "First jobs, repeat jobs and contribution by account, plus adjacent B2B routes."}];
+const services: ServiceCard[] = [
+  {
+    "num": "01",
+    "icon": "fa-solid fa-gears",
+    "title": "Hubs Partner Account Management",
+    "body": "Standing, declarations and the daily order rhythm.",
+    "href": "/ecommerce-management/"
+  },
+  {
+    "num": "02",
+    "icon": "fa-solid fa-boxes-stacked",
+    "title": "Machine, Material & Finish Declaration",
+    "body": "CNC, printing, sheet metal and moulding mapped to network standard."
+  },
+  {
+    "num": "03",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "title": "Local Demand Research",
+    "body": "Which engineers and industries near you actually order what.",
+    "href": "/ecommerce-seo/"
+  },
+  {
+    "num": "04",
+    "icon": "fa-solid fa-handshake",
+    "title": "Order Triage & Lead-Time Control",
+    "body": "Accept rules and dispatch dates that reflect the real schedule."
+  },
+  {
+    "num": "05",
+    "icon": "fa-solid fa-calculator",
+    "title": "Material Stock & Order Economics",
+    "body": "Standard stock, post-processing and remake risk costed per process."
+  },
+  {
+    "num": "06",
+    "icon": "fa-solid fa-camera",
+    "title": "Process Photography & Documents",
+    "body": "Cells, checks and certificates shown the way vetters read them.",
+    "href": "/ecommerce-creative-content/"
+  },
+  {
+    "num": "07",
+    "icon": "fa-solid fa-truck-fast",
+    "title": "Quality Standard & Remake Reduction",
+    "body": "Inspection routines and packaging that protect your record."
+  },
+  {
+    "num": "08",
+    "icon": "fa-solid fa-chart-column",
+    "title": "Repeat-Order Analytics & Expansion",
+    "body": "Production repeats by process, plus adjacent channels.",
+    "href": "/ecommerce-marketing/"
+  }
+];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
-const catalogCards: OpsCard[] = [{"icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Category and buyer demand among engineering and procurement teams", "Competitor ranges, packs and price positions reviewed", "Requirements by process, material, tolerance and finish checked before upload"]}, {"icon": "fa-solid fa-align-left", "title": "Catalog Content", "items": ["Titles, specifications and process, material, tolerance and finish complete per item", "Processes, materials, tolerances, certifications and real capacity stated, not implied", "Compliance and product data buyers can verify", "Copy written for a buying decision, not consumers"]}, {"icon": "fa-solid fa-sitemap", "title": "Catalog Structure", "items": ["The capability profile in the categories buyers use", "Variants by real buying unit, not marketing names", "Permissions, eligibility or verification respected", "New lines and discontinued items tracked"]}, {"icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Rejected or incomplete items fixed at data level", "Margin and landed cost reviewed against the market", "Slow lines pruned, proven ones deepened", "Availability and dates maintained on a calendar"]}];
+const catalogCards: OpsCard[] = [
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Audit the machines",
+    "items": [
+      "Mills, lathes, printers, lasers and brakes",
+      "Build volumes and work envelopes",
+      "Condition, calibration and uptime",
+      "Post-processing in-house or nearby"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-align-left",
+    "title": "Map to the menu",
+    "items": [
+      "Standard materials and grades stocked",
+      "Finishes offered exactly as described",
+      "Tolerances and thicknesses per process",
+      "Hardware, inserts and assembly where real"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-sitemap",
+    "title": "Prove the standard",
+    "items": [
+      "Quality checks and measurement kit",
+      "Material certificates and traceability",
+      "Packaging and labelling routine",
+      "Certifications in date where held"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "title": "Keep it live",
+    "items": [
+      "Stock and lead times refreshed weekly",
+      "Down machines removed same day",
+      "Remakes traced into declaration fixes",
+      "New processes added after clean orders"
+    ]
+  }
+];
 
-const operationsLists: string[][] = [["Account management — capability profile, terms and buyer access", "Catalogue and data maintenance included", "Buyer, category and competitor monitoring"], ["Enquiries, RFQs or orders answered to a service level", "Samples, documents or data requests tracked", "Changes and cancellations kept in the system of record"], ["Order coordination — production, inspection and on-time shipment of accepted jobs", "Invoice, payment and credit follow-up", "Weekly pipeline reporting with owners and dates"]];
+const operationsLists: string[][] = [
+  [
+    "Orders and files checked on arrival",
+    "Material reserved before accepting dates",
+    "Jobs nested and scheduled by dispatch"
+  ],
+  [
+    "Post-processing booked with production",
+    "Quality check recorded per shipment",
+    "Network messages answered same day"
+  ],
+  [
+    "Packaging matched to finish and fragility",
+    "Carrier booked to the promised date",
+    "Weekly report: orders, remakes, repeats"
+  ]
+];
 
-const organicLists: string[][] = [["Placement engineering and procurement teams actually browse and filter by", "Completeness by process, material, tolerance and finish against platform requirements", "Data that survives buyer and system validation"], ["Discovery built on verified capability, location, certifications, capacity and delivery record", "Margin and availability as trust inputs", "Reviews, velocity or delivery evidence where genuine"], ["Territories, categories and capability stated accurately", "The capability profile refreshed as ranges and rules change", "Competitor tracking across B2B channels"]];
+const organicLists: string[][] = [
+  [
+    "Capability mapped to standard process names",
+    "Materials and finishes declared in full",
+    "Location and shipping reach accurate"
+  ],
+  [
+    "Lead times current, including busy weeks",
+    "Build volumes and envelopes exact",
+    "Response speed on new orders"
+  ],
+  [
+    "Conformance record protected shipment by shipment",
+    "Certifications uploaded and in date",
+    "Declarations updated as machines change"
+  ]
+];
 
-const paidLists: string[][] = [["Real costs first: partner onboarding and quality requirements, inspection, materials, tooling and shipping under your current agreement", "No spend presented as guaranteed distribution or job flow", "Samples and promotions tied to named accounts"], ["Economics of first jobs separated from repeat jobs", "Discount floors agreed before promotions run", "Freight costed by zone and order size"], ["Working capital reserved for stock or materials before payment", "Spend judged on repeat jobs and contribution", "Quarterly review of lines that never convert"]];
+const paidLists: string[][] = [
+  [
+    "Network terms from your agreement, modelled generally",
+    "Standard material stock carried on the shelf",
+    "Machine and operator time per process"
+  ],
+  [
+    "Post-processing and finishing honestly timed",
+    "Packaging and local or national freight",
+    "Remake and scrap allowance by material"
+  ],
+  [
+    "Maintenance and calibration in the rate",
+    "Working capital between order and payment",
+    "Repeat production priced apart from one-offs"
+  ]
+];
 
-const healthLists: string[][] = [["Account, data and document expiry monitoring", "Catalogue status — rejected, hidden or incomplete items", "Buyer enquiries, orders and deadlines tracked"], ["Delivery monitoring — quality escapes, late jobs, capacity overcommitment and document expiry", "Payment, credit and dispute exposure", "Competitor pricing in your categories"], ["Tax, label and authorisation validity where relevant", "Prototype cycles, product launches and production ramp schedules awareness", "Exception reporting, not a data dump"]];
+const healthLists: string[][] = [
+  [
+    "Machine uptime and declaration accuracy",
+    "Stock levels of standard materials",
+    "Quality cases and remake causes"
+  ],
+  [
+    "Dispatch dates at risk this week",
+    "Certificate and calibration expiry",
+    "Packaging damage reports"
+  ],
+  [
+    "Lead-time promises versus reality",
+    "Payment reconciliation per order",
+    "Weekly exceptions in plain language"
+  ]
+];
 
-const creativeLists: string[][] = [["Clean photography per process, material, tolerance and finish", "Detail imagery buyers can judge quality from", "Production and QC imagery that proves capacity", "Certificates and compliance documents presented legibly"], ["Price lists, terms and sell sheets organised by account", "Velocity, delivery or range evidence where genuine", "Samples and documents tracked to outcome", "A versioned asset library, dated and owned"]];
+const creativeLists: string[][] = [
+  [
+    "Clean photographs of each cell",
+    "Part examples by process and material",
+    "Finish samples shown side by side",
+    "Measurement and calibration evidence"
+  ],
+  [
+    "Capability sheet mapped to network terms",
+    "Packaging standards demonstrated",
+    "Short workshop video for vetting",
+    "Dated assets, refreshed when machines change"
+  ]
+];
 
 type CreativeTile = { img: string; alt: string; title: string };
 
-const creativeTiles: CreativeTile[] = [{"img": "/images/mic-tile-factory.webp", "alt": "Products moving along a factory conveyor", "title": "Production & supply"}, {"img": "/images/mic-tile-main.webp", "alt": "Products arranged for a B2B catalogue photograph", "title": "Catalogue imagery"}, {"img": "/images/mic-tile-cert.webp", "alt": "Certification documents and quality seals", "title": "Compliance & documents"}, {"img": "/images/mic-tile-quality.webp", "alt": "A worker folding and inspecting fabric in a factory", "title": "Quality control"}, {"img": "/images/b2b-capabilities.webp", "alt": "A team reviewing manufacturing capabilities", "title": "Capability"}, {"img": "/images/b2b-demand.webp", "alt": "Charts showing global product demand", "title": "Buyer demand"}, {"img": "/images/mic-tile-packaging.webp", "alt": "Rows of pallets in a distribution warehouse", "title": "Packing & dispatch"}, {"img": "/images/mic-tile-video.webp", "alt": "Filming a factory tour video", "title": "Company video"}];
+const creativeTiles: CreativeTile[] = [
+  {
+    "img": "/images/mic-tile-factory.webp",
+    "alt": "Products moving along a factory conveyor",
+    "title": "Machines in production"
+  },
+  {
+    "img": "/images/mic-tile-main.webp",
+    "alt": "Products arranged for a B2B catalogue photograph",
+    "title": "Printed and machined parts"
+  },
+  {
+    "img": "/images/mic-tile-cert.webp",
+    "alt": "Certification documents and quality seals",
+    "title": "Standards and certificates"
+  },
+  {
+    "img": "/images/mic-tile-quality.webp",
+    "alt": "A worker folding and inspecting fabric in a factory",
+    "title": "Measurement and checks"
+  },
+  {
+    "img": "/images/b2b-capabilities.webp",
+    "alt": "A team reviewing manufacturing capabilities",
+    "title": "Capability at a glance"
+  },
+  {
+    "img": "/images/b2b-demand.webp",
+    "alt": "Charts showing global product demand",
+    "title": "Local engineering demand"
+  },
+  {
+    "img": "/images/mic-tile-packaging.webp",
+    "alt": "Rows of pallets in a distribution warehouse",
+    "title": "Protected packaging"
+  },
+  {
+    "img": "/images/mic-tile-video.webp",
+    "alt": "Filming a factory tour video",
+    "title": "A short workshop film"
+  }
+];
 
-const journeyLabels = ["Capability vetted", "Job accepted", "Parts produced", "Inspected & shipped"];
+const journeyLabels = [
+  "Engineer uploads design",
+  "Instant quote & checks",
+  "Local partner makes it",
+  "Repeat order placed"
+];
 
 type ConversionCard = { title: string; items: string[] };
 
-const conversionCards: ConversionCard[] = [{"title": "Ready", "items": ["The capability profile complete and accurate", "Processes, materials, tolerances, certifications and real capacity stated", "Stock, capacity and dates buyers can trust"]}, {"title": "Chosen", "items": ["Margin and fit clear for engineering and procurement teams", "Imagery and data that answer questions", "Enquiries and samples followed up"]}, {"title": "Ordered", "items": ["Minimums and scope a first commitment can meet", "Landed cost known before commitment", "Credit and payment terms unambiguous"]}, {"title": "Reordered", "items": ["Production, inspection and on-time shipment of accepted jobs on time", "Problems fixed without argument", "Replenishment or repeat work prompted on rhythm"]}];
+const conversionCards: ConversionCard[] = [
+  {
+    "title": "Matchable",
+    "items": [
+      "Declarations exact and current",
+      "Standard materials in stock",
+      "Lead times believable"
+    ]
+  },
+  {
+    "title": "Fast",
+    "items": [
+      "Orders confirmed quickly",
+      "Material reserved immediately",
+      "Post-processing pre-booked"
+    ]
+  },
+  {
+    "title": "Right first time",
+    "items": [
+      "Checks recorded per shipment",
+      "Finishes to network description",
+      "Packaging that protects the part"
+    ]
+  },
+  {
+    "title": "Repeated",
+    "items": [
+      "No-drama delivery history",
+      "Setup knowledge kept for repeats",
+      "Capacity signalled before surges"
+    ]
+  }
+];
 
-const campaignTimeline = ["Audit", "Capability", "Quoting", "Production", "Inspection", "Review"];
+const campaignTimeline = [
+  "Audit",
+  "Declare",
+  "Vetting",
+  "First orders",
+  "Clean record",
+  "Repeats"
+];
 
-const campaignCards: OpsCard[] = [{"icon": "fa-solid fa-calendar-days", "title": "B2B Calendar", "items": ["Prototype cycles, product launches and production ramp schedules planned ahead", "Catalogue, stock or capacity ready before buyers commit", "Capacity checked against likely demand"]}, {"icon": "fa-solid fa-handshake", "title": "Buyer Mechanics", "items": ["Accounts and jobs prioritised by fit and margin", "Outreach, quoting and follow-up with named owners", "Samples and terms never left dangling"]}, {"icon": "fa-solid fa-bullhorn", "title": "Range Focus", "items": ["Proven lines and processes deepened first", "New lines entered with evidence", "Exclusives, territories and controls respected"]}, {"icon": "fa-solid fa-chart-line", "title": "Post-Season", "items": ["First jobs and repeat jobs by account", "Contribution after freight and promotions", "Learnings fed into the next cycle"]}];
+const campaignCards: OpsCard[] = [
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Demand waves",
+    "items": [
+      "Prototype seasons and budget deadlines anticipated",
+      "Standard stock built ahead of surges",
+      "Overtime and outsourcing rules agreed"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "Repeat production",
+    "items": [
+      "Recurring parts given kept setups",
+      "Material reserved for known repeats",
+      "Quality checks never skipped on familiarity"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-bullhorn",
+    "title": "Local industries",
+    "items": [
+      "Nearby sectors and their materials tracked",
+      "Finishes added where demand proves out",
+      "Distance used as a lead-time advantage"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "After the wave",
+    "items": [
+      "Remakes and delays reviewed by cause",
+      "Stock levels reset from evidence",
+      "Declarations corrected before the next surge"
+    ]
+  }
+];
 
 type Step = { num: string; title: string; body: string };
 
-const steps: Step[] = [{"num": "01", "title": "Audit", "body": "Account, capability profile, pricing, terms, fulfilment and past orders. You keep the document either way."}, {"num": "02", "title": "Research", "body": "Buyer and category demand among engineering and procurement teams, with unit economics and working capital in it."}, {"num": "03", "title": "Build the Strategy", "body": "Twelve months around prototype cycles, product launches and production ramp schedules, with target accounts and named owners."}, {"num": "04", "title": "Set Up Properly", "body": "The capability profile, data, eligibility and terms before any buyer is chased."}, {"num": "05", "title": "Sell with Discipline", "body": "Fitted accounts and jobs only, priced to deliver, followed up on schedule."}, {"num": "06", "title": "Deliver & Scale", "body": "Repeat jobs protected first, then adjacent categories or B2B channels."}];
+const steps: Step[] = [
+  {
+    "num": "01",
+    "title": "Audit machines and stock",
+    "body": "Equipment, materials, finishes, checks and uptime. Notes are yours regardless."
+  },
+  {
+    "num": "02",
+    "title": "Map local demand",
+    "body": "Processes and materials engineers near you order, priced against your rates."
+  },
+  {
+    "num": "03",
+    "title": "Declare to standard",
+    "body": "Capability written in the network’s own terms, with evidence attached."
+  },
+  {
+    "num": "04",
+    "title": "Go through vetting",
+    "body": "An application the floor can back up on any given Tuesday."
+  },
+  {
+    "num": "05",
+    "title": "Ship clean first orders",
+    "body": "Right material, right finish, right date, recorded."
+  },
+  {
+    "num": "06",
+    "title": "Earn repeats",
+    "body": "Capacity and stock widened only where orders repeat."
+  }
+];
 
-const fitRows = [{"goal": "Set up Hubs correctly", "fit": "Account, capability profile and terms in your legal name, configured once."}, {"goal": "Get the catalogue complete", "fit": "Data, imagery and process, material, tolerance and finish fixed together, not piecemeal."}, {"goal": "Stop losing on terms", "fit": "Processes, materials, tolerances, certifications and real capacity plain before the first commitment."}, {"goal": "Reach fitted buyers", "fit": "Focus on engineering and procurement teams who can actually buy the capability."}, {"goal": "Price B2B safely", "fit": "Margin, platform costs, freight and credit in every price."}, {"goal": "Deliver without drama", "fit": "Production, inspection and on-time shipment of accepted jobs, tracked to the buyer."}, {"goal": "Turn tests into repeat jobs", "fit": "Samples and first jobs followed to repeat business."}, {"goal": "Expand B2B beyond Hubs", "fit": "Xometry, Thomasnet and direct engineering sales on one catalogue plan."}];
+const fitRows = [
+  {
+    "goal": "Feed idle printers or spindles",
+    "fit": "Declarations aimed at machines with genuine spare hours."
+  },
+  {
+    "goal": "Win local engineering work",
+    "fit": "Distance, stock and response speed turned into lead time."
+  },
+  {
+    "goal": "Stop remake losses",
+    "fit": "Checks and packaging rebuilt around first-time conformance."
+  },
+  {
+    "goal": "Stock the right materials",
+    "fit": "Standard alloys, resins and filaments chosen from demand."
+  },
+  {
+    "goal": "Make sheet metal matchable",
+    "fit": "Thicknesses, bends and hardware declared precisely."
+  },
+  {
+    "goal": "Turn one-offs into repeats",
+    "fit": "Kept setups and a record that needs no conversation."
+  },
+  {
+    "goal": "Pass network vetting",
+    "fit": "Evidence and standards assembled before applying."
+  },
+  {
+    "goal": "Balance network and direct work",
+    "fit": "One schedule, so neither customer is double-sold."
+  }
+];
 
-const whyUs = [{"icon": "fa-solid fa-store", "title": "B2B, Not Retail", "body": "Hubs buyers commit working capital; we work to buying logic, not consumer habits."}, {"icon": "fa-solid fa-handshake", "title": "No Order Guarantees", "body": "Anyone guaranteeing B2B orders or acceptance is selling something else. We say so plainly."}, {"icon": "fa-solid fa-file-invoice", "title": "Data Discipline", "body": "Buying decisions are won in the capability profile long before the pitch."}, {"icon": "fa-solid fa-calculator", "title": "Unit Economics", "body": "Platform costs, freight, credit and returns in every price."}, {"icon": "fa-solid fa-calendar-days", "title": "Season Systems", "body": "Prototype cycles, product launches and production ramp schedules tracked, not remembered."}, {"icon": "fa-solid fa-chart-line", "title": "Reorder Data", "body": "First jobs flatter; repeat jobs and contribution decide."}, {"icon": "fa-solid fa-shield-halved", "title": "Your Account", "body": "Your business, your data, an audit trail on every change."}, {"icon": "fa-solid fa-layer-group", "title": "Multi-Channel B2B", "body": "Hubs alongside Xometry, Thomasnet and direct engineering sales, one catalogue and pipeline."}];
+const whyUs = [
+  {
+    "icon": "fa-solid fa-store",
+    "title": "Declared means running",
+    "body": "Only machines and materials available this week stay listed."
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "No acceptance promises",
+    "body": "Hubs vets the Protolabs Network; we prepare, it decides."
+  },
+  {
+    "icon": "fa-solid fa-file-invoice",
+    "title": "Stock is strategy",
+    "body": "Standard material on the shelf wins orders brochures cannot."
+  },
+  {
+    "icon": "fa-solid fa-calculator",
+    "title": "First-time conformance",
+    "body": "Remakes traced to causes, never absorbed as overhead."
+  },
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Lead times kept honest",
+    "body": "Busy weeks declared busy, before dates are missed."
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "Local advantage used",
+    "body": "Distance converted into dispatch speed engineers feel."
+  },
+  {
+    "icon": "fa-solid fa-shield-halved",
+    "title": "Your account, your record",
+    "body": "Partner standing stays in your company name."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Repeats over volume",
+    "body": "Production repeats judged above anonymous one-offs."
+  }
+];
 
 type CaseStudy = {
   name: string; href?: string; sub: string; img: string; alt: string; gallery: string;
@@ -76,7 +594,83 @@ type CaseStudy = {
   metrics: { value: string; label: string }[];
 };
 
-const cases: CaseStudy[] = [{"name": "Illustrative: European CNC Partner", "sub": "Hubs — Protolabs Network, CNC machining", "img": "/images/mic-case-kaisen.webp", "alt": "Wholesale supplier catalog programme", "gallery": "Capability and document preparation", "challenge": "Strong shop presenting itself like the old open marketplace.", "services": "Capability profile and quality evidence.", "strategy": "Processes, tolerances and certificates matched to the floor.", "result": "A credible partner file for a vetted network.", "metrics": [{"value": "Vetted", "label": "Ready"}, {"value": "Current", "label": "Documents"}, {"value": "Proven", "label": "Tolerances"}]}, {"name": "Illustrative: Industrial 3D Printing Bureau", "sub": "Hubs — 3D printing, regional production", "img": "/images/mic-case-nordray.webp", "alt": "Wholesale supplier operations", "gallery": "Capacity and shipping operations", "challenge": "Machine time sold twice, parts damaged in cross-border transit.", "services": "Capacity board, packing and job costing.", "strategy": "Builds scheduled to real machines, packing specified per part.", "result": "Fewer remakes, dates the courier could keep too.", "metrics": [{"value": "Real", "label": "Capacity"}, {"value": "Specified", "label": "Packing"}, {"value": "Costed", "label": "Freight"}]}, {"name": "Illustrative: Sheet Metal and Moulding Shop", "sub": "Hubs — sheet metal and injection moulding", "img": "/images/mic-case-weiland.webp", "alt": "A wholesale team at work", "gallery": "Quality and IP discipline", "challenge": "Material substitutions and loose design files.", "services": "Traceability, IP control and inspection.", "strategy": "Certificates per batch, named access to customer designs.", "result": "Trust a distant customer could audit.", "metrics": [{"value": "Traced", "label": "Materials"}, {"value": "Controlled", "label": "IP"}, {"value": "Recorded", "label": "Inspection"}]}];
+const cases: CaseStudy[] = [
+  {
+    "name": "Illustrative: 3D Printing Partner",
+    "sub": "Hubs — FDM, SLS and resin printing",
+    "img": "/images/mic-case-kaisen.webp",
+    "alt": "Material stock and build-volume declaration",
+    "gallery": "Material stock and build-volume declaration",
+    "challenge": "Printers listed beyond their reliable volume, common materials often out of stock.",
+    "services": "Declaration reset and stock discipline.",
+    "strategy": "Exact envelopes, standard materials shelved, post-processing costed.",
+    "result": "Orders the farm could finish without heroics.",
+    "metrics": [
+      {
+        "value": "Exact",
+        "label": "Volumes"
+      },
+      {
+        "value": "Stocked",
+        "label": "Materials"
+      },
+      {
+        "value": "Costed",
+        "label": "Finishing"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: CNC Machine Shop",
+    "sub": "Hubs — machined parts, local matching",
+    "img": "/images/mic-case-nordray.webp",
+    "alt": "Lead-time and quality-check routine",
+    "gallery": "Lead-time and quality-check routine",
+    "challenge": "Quiet-week lead times advertised through busy months, remakes following.",
+    "services": "Order triage and inspection records.",
+    "strategy": "Current dispatch dates, checks per shipment, protected packaging.",
+    "result": "A local record engineers could be matched to twice.",
+    "metrics": [
+      {
+        "value": "Current",
+        "label": "Lead times"
+      },
+      {
+        "value": "Recorded",
+        "label": "Checks"
+      },
+      {
+        "value": "Protected",
+        "label": "Parts"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: Sheet Metal Fabricator",
+    "sub": "Hubs — laser cutting and bending",
+    "img": "/images/mic-case-weiland.webp",
+    "alt": "Thickness, bend and hardware declaration",
+    "gallery": "Thickness, bend and hardware declaration",
+    "challenge": "Capability described in workshop shorthand the network could not match.",
+    "services": "Standardised declaration and evidence.",
+    "strategy": "Thicknesses, radii, finishes and inserts stated to menu.",
+    "result": "Enclosure and bracket work arriving in the right shape.",
+    "metrics": [
+      {
+        "value": "Stated",
+        "label": "Thicknesses"
+      },
+      {
+        "value": "Clear",
+        "label": "Bends"
+      },
+      {
+        "value": "Declared",
+        "label": "Hardware"
+      }
+    ]
+  }
+];
 
 function CheckList({ items }: { items: string[] }) {
   return (
@@ -119,9 +713,9 @@ export default function HubsB2bAgencyPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Hubs B2B Agency</Pill>
-              <h1>Hubs Agency for Manufacturers in the Protolabs Network</h1>
-              <p className="lead">Hubs, now part of Protolabs as the Protolabs Network, routes custom parts — CNC machining, 3D printing, sheet metal and injection moulding — to vetted manufacturing partners worldwide. It is a screened production network, not a listing site, and a place in it is earned on capability, quality and delivery.</p>
+              <Pill icon="fa-solid fa-store">Hubs · Protolabs Network</Pill>
+              <h1>Become the Local Hubs Partner Engineers Get Matched To</h1>
+              <p className="lead">Hubs, the Protolabs Network that grew out of 3D Hubs, gives engineers an instant quote and design feedback for CNC machining, 3D printing, sheet metal and injection moulding, then routes the order to a vetted manufacturing partner — often a local one, because distance is lead time. Winning here is about standard materials in stock, declared machines that match reality, and a record clean enough to be matched again. That is what we manage.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -129,10 +723,10 @@ export default function HubsB2bAgencyPage() {
               </ul>
               <div className="btn-row hbs-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your Hubs audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Hubs partner review
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  Pricing in brief <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -168,11 +762,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
-            </Pill>
-            <h2>Hubs challenges we solve</h2>
-            <p className="lead">Hubs rewards a ready capability, clear terms and reliable delivery. Most accounts we inherit are listed but incomplete, priced without freight, or waiting for engineering and procurement teams to arrive uninvited.</p>
+            <Pill icon="fa-solid fa-triangle-exclamation" center>Why Orders Go Elsewhere</Pill>
+            <h2>Why Hubs orders land with another partner down the road</h2>
+            <p className="lead">Network orders are lost on mundane things: a material not stocked, a finish not declared, a lead time nobody updated when the shop filled up.</p>
           </div>
           <div className="hbs-prob-grid">
             {problems.map((pr) => (
@@ -194,11 +786,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section section-soft hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
-            </Pill>
-            <h2>Our Hubs services</h2>
-            <p className="lead">Eight services covering the whole B2B operation. The capability profile and terms gate everything else, so that is where the work starts.</p>
+            <Pill icon="fa-solid fa-layer-group" center>Partner Services</Pill>
+            <h2>Services for shops inside the Protolabs Network</h2>
+            <p className="lead">Eight services shaped by network life — vetting, standardised capability, stock discipline and the repeat orders that make it worthwhile.</p>
           </div>
           <div className="hbs-services-grid">
             {services.map((sv) => (
@@ -209,7 +799,7 @@ export default function HubsB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hbs-closing">Running manufacturing demand elsewhere too? See <Link href="/xometry-b2b-agency/">Xometry</Link>, <Link href="/thomasnet-b2b-agency/">Thomasnet</Link> or <Link href="/platforms/">all 484 platforms we support</Link> — 76 storefronts, 371 consumer marketplaces and 37 B2B platforms.</p>
+          <p className="hbs-closing">Comparing networks before committing capacity? Read our <Link href="/xometry-b2b-agency/">Xometry</Link> and <Link href="/thomasnet-b2b-agency/">Thomasnet</Link> pages, or browse <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 
@@ -217,14 +807,12 @@ export default function HubsB2bAgencyPage() {
       <section className="section section-soft hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-globe" center>
-              Operations
-            </Pill>
-            <h2>Hubs account &amp; order management</h2>
-            <p className="lead">The daily work: buyer enquiries, catalogue accuracy, order changes and dispatch. Response speed is part of the product here.</p>
+            <Pill icon="fa-solid fa-globe" center>Order Desk</Pill>
+            <h2>The order desk: files, materials and dispatch dates</h2>
+            <p className="lead">Files arrive quoted and checked; your job is making exactly that, in that material, by that date. Small drifts become quality cases.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="hbs-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to B2B deadlines.</p>
+          <p className="hbs-closing">Order discipline follows our <Link href="/ecommerce-management/">eCommerce management</Link> model, tuned to dispatch dates.</p>
         </div>
       </section>
 
@@ -232,11 +820,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-box-open" center>
-              Catalog
-            </Pill>
-            <h2>Capability profile, data &amp; terms</h2>
-            <p className="lead">Catalogue work is buying work. Engineering and procurement teams validate the process, material, tolerance and finish, margin and terms before committing working capital.</p>
+            <Pill icon="fa-solid fa-box-open" center>Machines & Materials</Pill>
+            <h2>Machines, materials and finishes declared to network standard</h2>
+            <p className="lead">The network sells standardised processes, materials and finishes. Your declaration has to map onto that menu precisely, machine by machine.</p>
           </div>
           <div className="hbs-ops-grid">
             {catalogCards.map((c) => (
@@ -246,7 +832,7 @@ export default function HubsB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hbs-closing">In most B2B accounts we audit, the blockers are data, eligibility and terms problems, not product problems. Fixing them together is the work.</p>
+          <p className="hbs-closing">Removing a material you no longer stock beats apologising for it order after order.</p>
         </div>
       </section>
 
@@ -254,14 +840,12 @@ export default function HubsB2bAgencyPage() {
       <section className="section section-soft hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-magnifying-glass" center>
-              Organic
-            </Pill>
-            <h2>Hubs visibility &amp; buyer discovery</h2>
-            <p className="lead">There is no shortcut to B2B demand. Discovery comes from verified capability, location, certifications, capacity and delivery record, and a price buyers can justify.</p>
+            <Pill icon="fa-solid fa-magnifying-glass" center>Local Matching</Pill>
+            <h2>Local matching: distance, lead time and a clean record</h2>
+            <p className="lead">Matching weighs capability, location, lead time, price signals and your history of conforming parts. Being nearby helps only if the record does too.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="hbs-closing">B2B discovery and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="hbs-closing">Network matching is not web ranking. For direct engineer traffic, our <Link href="/ecommerce-seo/">eCommerce SEO page</Link> explains the separate craft.</p>
         </div>
       </section>
 
@@ -269,14 +853,12 @@ export default function HubsB2bAgencyPage() {
       <section className="section  hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-bullseye" center>
-              Paid
-            </Pill>
-            <h2>Hubs costs, pricing &amp; B2B economics</h2>
-            <p className="lead">Paid growth here means partner onboarding and quality requirements, inspection, materials, tooling and shipping under your current agreement — modelled per line or job, not discovered after the first commitment.</p>
+            <Pill icon="fa-solid fa-bullseye" center>Order Economics</Pill>
+            <h2>Hubs seller fees, material costs and repeat-order economics</h2>
+            <p className="lead">Partner payment follows your network agreement; the costs that decide profit are stocked material, machine time, post-processing, packaging and remakes. We model them generally from your terms, never from invented rates.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="hbs-closing">No agency can buy distribution, acceptance or guaranteed B2B orders. Our wider paid media work, where ads do exist, is on the <Link href="/ecommerce-ppc/">PPC page</Link>.</p>
+          <p className="hbs-closing">Visibility cannot be bought inside a vetted network. Where ads do fit, see our <Link href="/ecommerce-ppc/">PPC page</Link>.</p>
         </div>
       </section>
 
@@ -284,11 +866,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section section-soft hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-camera" center>
-              Creative
-            </Pill>
-            <h2>Product content &amp; buyer documents</h2>
-            <p className="lead">Presentation is evidence in B2B. Eight asset types below, in the order buyers usually need them.</p>
+            <Pill icon="fa-solid fa-camera" center>Proof of Process</Pill>
+            <h2>Showing process control, not just finished parts</h2>
+            <p className="lead">Engineers buying through a network cannot walk your floor, so process control has to be visible in documents and photographs.</p>
           </div>
           <div className="hbs-tiles-grid">
             {creativeTiles.map((t) => (
@@ -305,7 +885,7 @@ export default function HubsB2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="hbs-closing">Full creative process on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="hbs-closing">Process photography follows our <Link href="/ecommerce-creative-content/">creative and content</Link> standards.</p>
         </div>
       </section>
 
@@ -313,11 +893,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section hbs-page hbs-navy">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
-              Conversion
-            </Pill>
-            <h2>From catalogue to reordered account</h2>
-            <p className="lead">You do not control the buyer or the platform. You control readiness, terms, your floor price and whether delivery earns the repeat business.</p>
+            <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">Quote to Repeat</Pill>
+            <h2>Instant quote to repeat production order</h2>
+            <p className="lead">The quote is instant and the design already checked. Margin lives in material readiness, nesting, setup reuse and not remaking parts.</p>
           </div>
           <div className="hbs-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -341,7 +919,7 @@ export default function HubsB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hbs-closing hbs-closing-navy">A business that chases every account drowns in unprofitable first jobs. Fit and repeat discipline are worth more.</p>
+          <p className="hbs-closing hbs-closing-navy">A partner who remakes parts cheaply is still losing; first-time conformance is the whole game.</p>
         </div>
       </section>
 
@@ -349,11 +927,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section  hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-shield-halved" center>
-              Health
-            </Pill>
-            <h2>Hubs operations, delivery &amp; compliance</h2>
-            <p className="lead">The monitoring layer: data expiry, stock or capacity, quality escapes, late jobs, capacity overcommitment and document expiry, credit and dispute exposure.</p>
+            <Pill icon="fa-solid fa-shield-halved" center>Network Standards</Pill>
+            <h2>Network quality standards and staying matchable</h2>
+            <p className="lead">Network standards exist so an engineer gets the same part in any country. Standing depends on meeting them without drama.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -363,11 +939,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-compass" center>
-              Campaigns
-            </Pill>
-            <h2>B2B seasons &amp; buying cycles</h2>
-            <p className="lead">B2B follows prototype cycles, product launches and production ramp schedules. Catalogue, stock or capacity ready before buyers commit decide how much of it you can win.</p>
+            <Pill icon="fa-solid fa-compass" center>Repeat Production</Pill>
+            <h2>Repeat production and seasonal engineering demand</h2>
+            <p className="lead">Repeat production, end-of-year budgets and student-to-startup prototype waves all move demand. Stocked, current partners absorb it.</p>
           </div>
           <div className="hbs-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -387,7 +961,7 @@ export default function HubsB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hbs-closing">Buying cycles are won on catalogue, stock and capacity preparation, not last-minute uploads.</p>
+          <p className="hbs-closing">Repeat orders go to partners whose last shipment needed no conversation.</p>
         </div>
       </section>
 
@@ -395,11 +969,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section section-soft hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
-            </Pill>
-            <h2>Our Hubs growth process</h2>
-            <p className="lead">Six steps. Setup and catalogue sit at the front, because no outreach survives unclear terms.</p>
+            <Pill icon="fa-solid fa-diagram-project" center>Joining Hubs</Pill>
+            <h2>How to join Hubs as a Protolabs Network partner</h2>
+            <p className="lead">Six stages from machine audit to repeat orders. Hubs vets its partners, and acceptance is the network’s decision rather than an agency promise.</p>
           </div>
           <div className="hbs-steps-grid">
             {steps.map((st) => (
@@ -410,7 +982,7 @@ export default function HubsB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="hbs-closing">Chasing buyers with an incomplete capability profile is the most common wasted effort on Hubs. Foundations first.</p>
+          <p className="hbs-closing">Declaring a machine that is down for repair is how a clean record ends.</p>
         </div>
       </section>
 
@@ -418,15 +990,13 @@ export default function HubsB2bAgencyPage() {
       <section className="section hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-map-location-dot" center>
-              Fit
-            </Pill>
-            <h2>Hubs services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most manufacturing partners need catalogue and repeat discipline, not more listings.</p>
+            <Pill icon="fa-solid fa-map-location-dot" center>By Partner Goal</Pill>
+            <h2>Hubs help by partner goal</h2>
+            <p className="lead">Print farms, machine shops and sheet metal fabricators need different preparation. Start from your row.</p>
           </div>
           <div className="hbs-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>Partner goal</h4>
+            <h4>First move</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`hbs-compare-row${i % 2 === 1 ? " hbs-compare-row-alt" : ""}`} key={r.goal}>
@@ -441,11 +1011,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section section-soft hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-award" center>
-              Why Us
-            </Pill>
-            <h2>Why choose us for Hubs</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <Pill icon="fa-solid fa-award" center>Working Principles</Pill>
+            <h2>Principles we run network accounts by</h2>
+            <p className="lead">Eight principles, beginning with declaring only machines and materials you can run this week.</p>
           </div>
           <div className="hbs-why-grid">
             {whyUs.map((w) => (
@@ -462,11 +1030,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-chart-line" center>
-              Proof
-            </Pill>
-            <h2>Hubs programmes &amp; illustrative cases</h2>
-            <p className="lead">Three illustrative programmes with the baseline, the work and the outcome — reported without invented statistics or order guarantees.</p>
+            <Pill icon="fa-solid fa-chart-line" center>Illustrative Partners</Pill>
+            <h2>Three illustrative Hubs partner programmes</h2>
+            <p className="lead">Illustrative programmes, clearly labelled, without invented order counts. The operating pattern is the transferable part.</p>
           </div>
           <div className="hbs-case-grid">
             {cases.map((c) => (
@@ -476,19 +1042,19 @@ export default function HubsB2bAgencyPage() {
                 <Image className="hbs-case-img" src={c.img} alt={c.alt} width={1920} height={1280} />
                 <h4 className="hbs-case-gallery">{c.gallery}</h4>
                 <div>
-                  <p className="hbs-case-label">CHALLENGE</p>
+                  <p className="hbs-case-label">SITUATION</p>
                   <p>{c.challenge}</p>
                 </div>
                 <div>
-                  <p className="hbs-case-label">SERVICES</p>
+                  <p className="hbs-case-label">SCOPE</p>
                   <p>{c.services}</p>
                 </div>
                 <div>
-                  <p className="hbs-case-label">STRATEGY</p>
+                  <p className="hbs-case-label">METHOD</p>
                   <p>{c.strategy}</p>
                 </div>
                 <div>
-                  <p className="hbs-case-label">RESULT</p>
+                  <p className="hbs-case-label">OUTCOME</p>
                   <p>{c.result}</p>
                 </div>
                 <div className="hbs-case-metrics">
@@ -504,10 +1070,10 @@ export default function HubsB2bAgencyPage() {
           </div>
           <div className="btn-row hbs-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              Read the case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              See our portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -517,11 +1083,9 @@ export default function HubsB2bAgencyPage() {
       <section className="section hbs-page">
         <div className="container">
           <div className="hbs-head">
-            <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
-            </Pill>
-            <h2>Hubs FAQs</h2>
-            <p className="lead">Eight questions that come up in most Hubs conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <Pill icon="fa-solid fa-circle-question" center>Partner Questions</Pill>
+            <h2>Hubs partner FAQs</h2>
+            <p className="lead">Questions shops ask about joining Hubs and the Protolabs Network. General answers are on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -530,14 +1094,14 @@ export default function HubsB2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section hbs-page final-cta-blue hbs-cta">
         <div className="container">
-          <h2>Find out whether your capability fits Hubs</h2>
-          <p className="lead">Book a Hubs audit. We will review fit and eligibility, the capability profile, processes, materials, tolerances, certifications and real capacity, fulfilment and pricing, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>See how your shop maps onto Hubs demand</h2>
+          <p className="lead">Send your machine list, materials and location. We will map them against network demand, flag standards or stock gaps, and tell you whether local matching is likely to feed your floor.</p>
           <div className="btn-row hbs-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your Hubs audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Hubs partner review
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Compare packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>

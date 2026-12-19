@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Go4WorldBusiness B2B Agency | Verified Buyer Lead Generation",
-  description: "Go4WorldBusiness agency services for exporters and manufacturers: supplier profile and product listings, verified buy-lead targeting, inquiry management and premium membership strategy.",
+  title: "Go4WorldBusiness Agency | Buy Leads for Indian Exporters",
+  description: "Work Go4WorldBusiness buy and sell offers properly: profile, product posts and lead checks for exporters. Ask for a straight-talking audit.",
   alternates: { canonical: "https://dazzlecommerce.com/go4worldbusiness-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/go4worldbusiness-b2b-agency/",
     siteName: "Dazzle Commerce",
-    title: "Go4WorldBusiness B2B Agency | Verified Buyer Lead Generation",
-    description: "Go4WorldBusiness agency services for exporters and manufacturers: supplier profile and product listings, verified buy-lead targeting, inquiry management and premium membership strategy.",
+    title: "Go4WorldBusiness Agency | Buy Leads for Indian Exporters",
+    description: "Work Go4WorldBusiness buy and sell offers properly: profile, product posts and lead checks for exporters. Ask for a straight-talking audit.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Go4WorldBusiness B2B Agency | Verified Buyer Lead Generation",
-    description: "Go4WorldBusiness agency services for exporters and manufacturers: supplier profile and product listings, verified buy-lead targeting, inquiry management and premium membership strategy.",
+    title: "Go4WorldBusiness Agency | Buy Leads for Indian Exporters",
+    description: "Work Go4WorldBusiness buy and sell offers properly: profile, product posts and lead checks for exporters. Ask for a straight-talking audit.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,129 +31,306 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "What is Go4WorldBusiness and who buys there?",
-    "a": "Go4WorldBusiness is a B2B trade platform where importers and distributors post buying requirements and search suppliers, with particular strength in Indian supply and buyers across Asia, the Middle East, Africa and beyond."
+    "q": "How do I sell on Go4WorldBusiness?",
+    "a": "Create a supplier profile, post products and sell offers with quantities and terms, and respond to matching buy offers and inquiries. Negotiation, samples, payment and shipment then happen directly between you and the buyer — the platform introduces, it does not transact."
   },
   {
-    "q": "How do memberships and fees work?",
-    "a": "Free registration exists, with premium memberships that unlock verified buy-lead contact details and greater visibility; pricing varies by plan and term. We model cost per qualified lead before recommending a tier."
+    "q": "What are Go4WorldBusiness seller fees and premium costs?",
+    "a": "Basic registration is generally free, with premium membership and visibility services sold in packages that change over time. We verify what lead access, contact details and placement a current package actually includes, and compare it with your free results before advising."
   },
   {
-    "q": "Are the buy leads really verified?",
-    "a": "The platform verifies buyer contact details, which improves on open directories — but a verified contact is not a guaranteed order. Budget, MOQ fit and documentation still have to be qualified on every lead."
+    "q": "Who is eligible to join Go4WorldBusiness?",
+    "a": "Manufacturers, exporters, traders and importers with a genuine business. Indian exporters should have their IEC and export paperwork in order first; a profile that wins an inquiry you cannot legally ship helps nobody."
   },
   {
-    "q": "Will Go4WorldBusiness guarantee orders?",
-    "a": "No. It delivers matched requirements and inquiries; conversion depends on pricing, MOQ, certifications, samples and how fast you respond."
+    "q": "Are Go4WorldBusiness buy leads verified?",
+    "a": "Treat every lead as unverified until you have checked it, whatever label it carries. Real buyers exist alongside vague postings, intermediaries and occasional fraud. Company evidence, specific quantities, destination and a sensible payment conversation separate them."
   },
   {
-    "q": "Why are we not getting matched to leads?",
-    "a": "Usually an incomplete profile: product categories too narrow or too broad, missing specifications, or no MOQ and trade terms for the matching to work with."
+    "q": "Can Go4WorldBusiness guarantee export orders?",
+    "a": "No directory can, and we will not pretend otherwise. Orders follow samples, price, compliance and trust built off-platform. Anyone guaranteeing containers from a membership fee should be shown the door."
   },
   {
-    "q": "How fast must leads be answered?",
-    "a": "Same business day. Matched suppliers are contacted in parallel, and early, complete quotes win disproportionately."
+    "q": "Buy offers or sell offers — which matter on Go4WorldBusiness?",
+    "a": "Both, differently. Sell offers and product posts make you findable; buy offers reward speed and specificity. Most exporters do one lazily and ignore the other, then blame the platform."
   },
   {
-    "q": "Who owns the account and lead history?",
-    "a": "You do, always. Account, listings and buyer contacts belong to your business; we work with the access you grant."
+    "q": "Which Indian clusters suit Go4WorldBusiness?",
+    "a": "Export-oriented manufacturing generally: metalware, textiles and knitwear, engineering goods, handicrafts, agro and food lines among others. Regulated products need their compliance ready before any listing."
   },
   {
-    "q": "Can it run alongside ExportHub and IndiaMART?",
-    "a": "Yes — one catalogue and qualification pipeline can serve several lead platforms, with spend shifted to whichever produces qualified leads cheapest."
+    "q": "How should Go4WorldBusiness sit with IndiaMART or Alibaba?",
+    "a": "IndiaMART is largely domestic demand, Alibaba global product search, Go4WorldBusiness an additional trade-lead net. One catalogue, one price discipline and one lead log should govern all three."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-circle-check",
-    "value": "Verified",
-    "label": "Buy leads"
+    "value": "Buy offers",
+    "label": "Checked before reply"
   },
   {
     "icon": "fa-solid fa-globe",
-    "value": "Global",
-    "label": "Buyer reach"
+    "value": "Sell offers",
+    "label": "Posted with terms"
   },
   {
     "icon": "fa-solid fa-envelope-open-text",
-    "value": "Matched",
-    "label": "Requirements"
+    "value": "India + global",
+    "label": "Exporter clusters"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Faster",
-    "label": "Lead response"
+    "value": "Direct deals",
+    "label": "No platform payment"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Go4WorldBusiness sells access to buy leads, not orders — we qualify every lead against MOQ, market and documentation fit",
-  "Profile and listings written for buyer matching: products, specifications, certifications and trade terms stated clearly",
-  "Premium membership judged on cost per qualified lead, with lead quality reported by category and market"
+  "Go4WorldBusiness trades in introductions — buy offers, sell offers and supplier profiles — so we build the checking system the platform cannot give you",
+  "Especially relevant for Indian manufacturing clusters selling abroad, provided IEC, samples and freight basics are already in place",
+  "Premium membership only after free activity shows which categories and countries produce buyers worth quoting"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { "icon": "fa-solid fa-door-closed", "title": "Profile never completed", "body": "A bare company page with no verification, certifications or export history." },
-  { "icon": "fa-solid fa-file-circle-exclamation", "title": "Specifications missing", "body": "Listings without dimensions, materials, standards or packaging detail." },
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Keywords buyers don't search", "body": "Internal product codes instead of the terms importers type." },
-  { "icon": "fa-solid fa-camera", "title": "Photos below trade bar", "body": "Dark factory snapshots beside competitors' clean product imagery." },
-  { "icon": "fa-solid fa-envelope", "title": "Inquiries answered late", "body": "Buying leads replied to days later, after competitors have quoted." },
-  { "icon": "fa-solid fa-tags", "title": "No MOQ or trade terms", "body": "Buyers unable to judge fit, so they never inquire at all." },
-  { "icon": "fa-solid fa-certificate", "title": "Certifications unproven", "body": "CE, ISO or test claims with no documents uploaded to back them." },
-  { "icon": "fa-solid fa-globe", "title": "Wrong markets targeted", "body": "Listings aimed everywhere, converting nowhere in particular." },
-  { "icon": "fa-solid fa-comments", "title": "Weak quote follow-up", "body": "One price sent, then silence while the buyer decides elsewhere." },
-  { "icon": "fa-solid fa-box-open", "title": "Catalogue out of date", "body": "Discontinued lines listed, new products never added." },
-  { "icon": "fa-solid fa-chart-pie", "title": "No lead-quality view", "body": "Inquiries counted, never qualified, so spend cannot be judged." },
-  { "icon": "fa-solid fa-layer-group", "title": "Marketplaces in silos", "body": "Go4WorldBusiness, Alibaba and trade shows run separately with no shared pipeline." }
+  {
+    "icon": "fa-solid fa-door-closed",
+    "title": "Sell offers posted once, forgotten",
+    "body": "A product post from two seasons ago, with old prices, representing your factory today."
+  },
+  {
+    "icon": "fa-solid fa-file-circle-exclamation",
+    "title": "Buy offers answered in bulk",
+    "body": "The same copied message sent to every lead, including the obviously hopeless ones."
+  },
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "No buyer checking",
+    "body": "Company name taken on faith until a fake order wastes a week of the export desk."
+  },
+  {
+    "icon": "fa-solid fa-camera",
+    "title": "Quantities left vague",
+    "body": "Offers without MOQ, packing or port, attracting retail questions on a wholesale platform."
+  },
+  {
+    "icon": "fa-solid fa-envelope",
+    "title": "Cluster rivals, identical photos",
+    "body": "Every unit in the town using similar images, so buyers choose on price alone."
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "IEC and documents not ready",
+    "body": "Inquiry won, then paperwork scrambled while the buyer’s confidence cools."
+  },
+  {
+    "icon": "fa-solid fa-certificate",
+    "title": "Premium sold, basics missing",
+    "body": "Membership purchased before profile, products and reply system existed."
+  },
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Samples without a policy",
+    "body": "Free pieces couriered worldwide, untracked, to addresses nobody verified."
+  },
+  {
+    "icon": "fa-solid fa-comments",
+    "title": "English that undersells the factory",
+    "body": "Capable production described in copy no importer would forward to a boss."
+  },
+  {
+    "icon": "fa-solid fa-box-open",
+    "title": "Countries chosen by hope",
+    "body": "Leads chased in markets with no freight economics or compliance route."
+  },
+  {
+    "icon": "fa-solid fa-chart-pie",
+    "title": "Intermediaries everywhere",
+    "body": "Agents and resellers treated as end buyers, distorting price and effort."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "No lead log",
+    "body": "Nobody can say which offers produced samples, so renewal is a guess."
+  }
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { "num": "01", "icon": "fa-solid fa-gears", "title": "Go4WorldBusiness Account Management", "body": "Profile, membership and the weekly inquiry and listing rhythm.", "href": "/ecommerce-management/" },
-  { "num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Product Listing & Catalog Management", "body": "Specifications, MOQ, certifications and imagery completed to trade standard." },
-  { "num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Go4WorldBusiness SEO & Buyer Discovery", "body": "Keyword research for how global buyers search products and suppliers.", "href": "/ecommerce-seo/" },
-  { "num": "04", "icon": "fa-solid fa-envelope-open-text", "title": "Buying-Lead Generation", "body": "Lead targeting, inquiry qualification and quote follow-up systems." },
-  { "num": "05", "icon": "fa-solid fa-rectangle-ad", "title": "Go4WorldBusiness Promotion & Visibility", "body": "Membership tiers and promotional placements modelled against qualified leads.", "href": "/ecommerce-ppc/" },
-  { "num": "06", "icon": "fa-solid fa-camera", "title": "Photography & Creative", "body": "Product, factory and certification imagery that builds buyer trust.", "href": "/ecommerce-creative-content/" },
-  { "num": "07", "icon": "fa-solid fa-arrow-up-right-dots", "title": "Inquiry Conversion Optimization", "body": "Response templates, quote structure and sample follow-up.", "href": "/conversion-rate-optimization/" },
-  { "num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & Export Expansion", "body": "Lead quality by market and category, plus routes across B2B channels.", "href": "/ecommerce-marketing/" }
+  {
+    "num": "01",
+    "icon": "fa-solid fa-gears",
+    "title": "Go4WorldBusiness Profile Management",
+    "body": "Company profile, documents and contacts kept buyer-ready.",
+    "href": "/ecommerce-management/"
+  },
+  {
+    "num": "02",
+    "icon": "fa-solid fa-boxes-stacked",
+    "title": "Product Posts and Sell Offers",
+    "body": "Quantities, packing, port and specifications on everything posted."
+  },
+  {
+    "num": "03",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "title": "Category and Keyword Placement",
+    "body": "Terms importers use for your cluster’s products, precisely filed.",
+    "href": "/ecommerce-seo/"
+  },
+  {
+    "num": "04",
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Buy-Offer Response Desk",
+    "body": "Checked leads, specific replies, speed where it counts."
+  },
+  {
+    "num": "05",
+    "icon": "fa-solid fa-rectangle-ad",
+    "title": "Premium Membership Advice",
+    "body": "Packages interrogated against free-tier evidence.",
+    "href": "/ecommerce-ppc/"
+  },
+  {
+    "num": "06",
+    "icon": "fa-solid fa-camera",
+    "title": "Cluster-Beating Photography",
+    "body": "Your unit and products, distinct from every neighbour’s listings.",
+    "href": "/ecommerce-creative-content/"
+  },
+  {
+    "num": "07",
+    "icon": "fa-solid fa-arrow-up-right-dots",
+    "title": "Sample and Quotation System",
+    "body": "Policy, tracking and follow-up until a yes or a no.",
+    "href": "/conversion-rate-optimization/"
+  },
+  {
+    "num": "08",
+    "icon": "fa-solid fa-chart-column",
+    "title": "Lead Log and Market Reporting",
+    "body": "Offers, samples and quotes by country, intermediaries labelled.",
+    "href": "/ecommerce-marketing/"
+  }
 ];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
 const catalogCards: OpsCard[] = [
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Keyword research from global buyer search behaviour", "Competitor supplier and price-position analysis", "Certification and documentation requirements by market"] },
-  { "icon": "fa-solid fa-align-left", "title": "Listing Content", "items": ["Titles with product, material and application clear", "Full specifications, MOQ, lead time and trade terms", "Certifications and test reports uploaded and referenced", "Copy written for importers comparing suppliers"] },
-  { "icon": "fa-solid fa-sitemap", "title": "Catalogue Structure", "items": ["Product groups matched to how buyers browse categories", "Variants by size, grade and specification", "Company profile with factory, capacity and export history", "Seasonal and new-line architecture kept current"] },
-  { "icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Inquiry tracking by listing, keyword and market", "Unqualified-lead analysis feeding listing fixes", "Slow listings re-written or retired on a cycle", "Continuous updates on a documented cadence"] }
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Export Readiness",
+    "items": [
+      "IEC, registrations and certificates confirmed",
+      "Lines with freight economics selected",
+      "Cluster competitors and MOQs reviewed"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-align-left",
+    "title": "Offers With Terms",
+    "items": [
+      "Specifications and materials per product",
+      "MOQ, packing and loading port stated",
+      "Lead time and customisation limits clear",
+      "Sell offers refreshed, not abandoned"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-sitemap",
+    "title": "Profile Buyers Can Check",
+    "items": [
+      "Factory, capacity and quality steps shown",
+      "Main markets and ports named",
+      "Documents current and legible",
+      "A contact who answers export mail"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "title": "Rhythm of Posting",
+    "items": [
+      "New lines timed to buying windows",
+      "Stale offers retired on schedule",
+      "Prices reviewed as inputs move",
+      "Seasonal ranges prepared with samples"
+    ]
+  }
 ];
 
 const operationsLists: string[][] = [
-  ["Account management — profile, verification and membership", "Catalogue maintenance and new-line additions included", "Competitor and market monitoring across B2B platforms"],
-  ["Inquiry inbox coverage within one business day", "Quote, sample and follow-up coordination", "Buyer communication in professional trade English"],
-  ["Promotion and featured-listing maintenance", "Reporting on inquiries, qualification rate and quote pipeline", "Weekly optimization queued by lead impact"]
+  [
+    "Profile and offers maintained on a rhythm",
+    "Documents and verification watched",
+    "Cluster rivals checked for price moves"
+  ],
+  [
+    "Buy offers screened before any reply",
+    "Credible leads answered specifically, fast",
+    "Intermediaries and fraud patterns logged"
+  ],
+  [
+    "Samples and quotations followed to outcome",
+    "Monthly lead log by country",
+    "Work ordered by order potential"
+  ]
 ];
 
 const organicLists: string[][] = [
-  ["Keyword research from buyer search behaviour", "Title optimization with product and application terms up front", "Attribute and specification completeness feeding search filters"],
-  ["Category placement done properly", "Imagery quality as a click-through factor in results", "Verified profile and certifications as trust inputs"],
-  ["MOQ and price position against comparable suppliers", "Listings refreshed ahead of trade seasons", "Competitor tracking across B2B marketplaces"]
+  [
+    "Importer vocabulary for your products",
+    "Material, finish and application terms",
+    "Categories filed without wishful thinking"
+  ],
+  [
+    "Complete fields for platform filters",
+    "Quantities and port visible in results",
+    "Factory evidence behind every offer"
+  ],
+  [
+    "Fresh posts before buying seasons",
+    "Photography distinct from the cluster",
+    "Rival offers re-read each quarter"
+  ]
 ];
 
 const paidLists: string[][] = [
-  ["Membership tier selection modelled on cost per qualified inquiry", "Featured and promotional listings tested by category", "Buying-lead targeting by market and product fit"],
-  ["Campaign timing around trade fairs and sourcing seasons", "Trade-grade creative and copy for every placement", "Launch support separated from evergreen listings"],
-  ["Spend split across Go4WorldBusiness, Alibaba and Made-in-China", "Promotion measured on qualified inquiries, not clicks", "Budget reallocated by lead quality each quarter"]
+  [
+    "Current premium packages decoded",
+    "Contact and lead access verified in writing",
+    "Free evidence required before upgrading"
+  ],
+  [
+    "Visibility tested where buyers already respond",
+    "Renewal and contract terms challenged",
+    "No package bought on a sales call alone"
+  ],
+  [
+    "Cost per checked, qualified lead",
+    "Markets dropped when noise dominates",
+    "Spend balanced with Alibaba and fairs"
+  ]
 ];
 
 const healthLists: string[][] = [
-  ["Profile verification and certification status monitoring", "Listing status — rejected or incomplete products", "Inquiry response-time tracking"],
-  ["Quote and sample follow-up monitoring", "Lead qualification rate by market and category", "Competitor pricing and MOQ monitoring"],
-  ["Documentation and compliance maintenance", "Trade-fair and sourcing-season calendar awareness", "Operational reporting with an exception list, not a data dump"]
+  [
+    "IEC and certificate currency",
+    "Stale offers and old prices",
+    "Contacts who no longer answer"
+  ],
+  [
+    "Reply speed on checked leads",
+    "Sample-to-quotation rate",
+    "Fraud and intermediary log"
+  ],
+  [
+    "Fair and festival buying calendars",
+    "Freight and input price shifts",
+    "A short monthly exception note"
+  ]
 ];
 
 type CreativeTile = { img: string; alt: string; title: string };
@@ -161,107 +338,264 @@ type CreativeTile = { img: string; alt: string; title: string };
 const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/b2b-hero.webp",
-    "alt": "A warehouse team preparing export shipments",
-    "title": "Export operations"
+    "alt": "Skilled workers in an Indian export unit",
+    "title": "The unit at work"
   },
   {
     "img": "/images/b2b-acquisition.webp",
-    "alt": "Buyer acquisition planning on a screen",
-    "title": "Buyer acquisition"
+    "alt": "Finished goods with export packing",
+    "title": "Products and packing"
   },
   {
     "img": "/images/b2b-conversion.webp",
-    "alt": "Conversion funnel charts for B2B leads",
-    "title": "Lead conversion"
+    "alt": "Registration and test documents",
+    "title": "Paperwork"
   },
   {
     "img": "/images/b2b-insight-demand.webp",
-    "alt": "Demand insight charts by market",
-    "title": "Demand insight"
+    "alt": "Final inspection before carton sealing",
+    "title": "Inspection"
   },
   {
     "img": "/images/mic-tile-custom.webp",
-    "alt": "Custom product samples on a bench",
-    "title": "Custom & OEM"
+    "alt": "An export desk checking a buyer inquiry",
+    "title": "Buyer checks"
   },
   {
     "img": "/images/mic-tile-drawings.webp",
-    "alt": "Technical drawings and specifications",
-    "title": "Technical drawings"
+    "alt": "Demand by destination market",
+    "title": "Destination demand"
   },
   {
     "img": "/images/b2b-insight-capability.webp",
-    "alt": "Capability assessment documents",
-    "title": "Capability proof"
+    "alt": "Cartons stacked for container stuffing",
+    "title": "Container loading"
   },
   {
     "img": "/images/b2b-insight-growth.webp",
-    "alt": "Growth charts for export markets",
-    "title": "Market growth"
+    "alt": "A short film of production for buyers",
+    "title": "Factory film"
   }
 ];
 
 const creativeLists: string[][] = [
-  ["Clean product photography on plain backgrounds", "Specification and dimension graphics buyers can forward internally", "Factory, line and QC imagery that proves capacity", "Certification documents presented clearly"],
-  ["Company profile visuals matched to export markets", "Trade-fair and campaign creative", "Short factory and product videos for listings", "Catalogue PDFs buyers can download and share"]
+  [
+    "Photography that separates you from the cluster",
+    "Packing and carton shots importers request",
+    "Process and QC images with captions",
+    "Documents presented legibly"
+  ],
+  [
+    "Range catalogue for buyer teams",
+    "Sample kit with printed specifications",
+    "Subtitled factory film",
+    "Seasonal sheets per destination"
+  ]
 ];
 
 const journeyLabels = [
-  "Buy requirement",
-  "Supplier match",
-  "Inquiry",
-  "Quote & sample"
+  "Buy offer posted",
+  "Buyer checked",
+  "Sample approved",
+  "Order shipped"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
-  { "title": "Positioning", "items": ["MOQ and price against comparable suppliers", "Target markets chosen, not everywhere at once", "Membership tier matched to category competition"] },
-  { "title": "Presentation", "items": ["Imagery that survives supplier comparison", "Specification and certification clarity", "Lead times and trade terms stated up front"] },
-  { "title": "Trust", "items": ["Verified company profile and documents", "Same-day inquiry responses", "Samples and references handled professionally"] },
-  { "title": "Retention", "items": ["Follow-up rhythm until the buyer decides", "Reorder and range-extension offers", "Reliability that earns the second order"] }
+  {
+    "title": "Specificity",
+    "items": [
+      "Replies that quote the buyer’s own specs",
+      "Quantities and port in the first message",
+      "No copied bulk pitches"
+    ]
+  },
+  {
+    "title": "Proof",
+    "items": [
+      "Your unit, your workers, your packing",
+      "Documents ready before they are asked",
+      "Capacity stated without inflation"
+    ]
+  },
+  {
+    "title": "Caution",
+    "items": [
+      "Buyer identity checked every time",
+      "Payment terms that protect the factory",
+      "Intermediaries priced as intermediaries"
+    ]
+  },
+  {
+    "title": "Persistence",
+    "items": [
+      "Sample follow-up with dates and owners",
+      "Seasonal re-contact of real buyers",
+      "Reliability that turns trial into repeat"
+    ]
+  }
 ];
 
-const campaignTimeline = ["Plan", "Profile & verification", "Catalogue ready", "Lead launch", "Trade season", "Post-season"];
+const campaignTimeline = [
+  "Documents ready",
+  "Offers live",
+  "Leads checked",
+  "Buying window",
+  "Fairs and samples",
+  "Log reviewed"
+];
 
 const campaignCards: OpsCard[] = [
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar", "items": ["Sourcing seasons and trade fairs planned ahead", "Ranges refreshed before buyer peaks", "Capacity and sample planning against inquiry spikes"] },
-  { "icon": "fa-solid fa-tags", "title": "Promotion Mechanics", "items": ["Featured listings with modelled cost per lead", "Membership upgrades tied to proven categories", "Competitor monitoring during sourcing peaks"] },
-  { "icon": "fa-solid fa-bullhorn", "title": "Campaign Traffic", "items": ["Visibility scaled for trade-fair windows", "Listing refresh ahead of buyer seasons", "New-line support inside peak traffic"] },
-  { "icon": "fa-solid fa-chart-line", "title": "Post-Season", "items": ["Cost per qualified inquiry by category", "Quote-to-order rate from campaign leads", "Learnings fed into the next season plan"] }
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Seasonal Windows",
+    "items": [
+      "Festival and retail seasons worked backwards",
+      "Capacity and sample stock planned",
+      "Freight checked before promises"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Offer Timing",
+    "items": [
+      "Sell offers refreshed for peaks",
+      "Buy-offer desk staffed when leads flow",
+      "Cluster pricing watched closely"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-bullhorn",
+    "title": "Fair Follow-Up",
+    "items": [
+      "Profile ready when contacts search you",
+      "Catalogues matching platform offers",
+      "Fair and platform leads in one log"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "The Reckoning",
+    "items": [
+      "Checked leads, samples and quotes counted",
+      "Countries and categories ranked",
+      "Renewal decided from the log"
+    ]
+  }
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { "num": "01", "title": "Audit", "body": "Profile completeness, catalogue quality, keywords, certifications and inquiry handling. You keep the document either way." },
-  { "num": "02", "title": "Research", "body": "Buyer keyword and competitor research, plus a lead-economics model with membership costs in it." },
-  { "num": "03", "title": "Build the Strategy", "body": "A twelve-month plan around sourcing seasons, with named owners and target metrics." },
-  { "num": "04", "title": "Optimize & Implement", "body": "Fix profile, listings and response system before buying promotion." },
-  { "num": "05", "title": "Promote & Grow", "body": "Membership and featured visibility timed to buyer demand." },
-  { "num": "06", "title": "Monitor & Scale", "body": "Inquiries, qualification and quotes weekly, then scaling — more categories, or adjacent B2B channels." }
+  {
+    "num": "01",
+    "title": "Read the account and the leads",
+    "body": "Profile, offers and recent buy leads examined, with the junk separated from the plausible."
+  },
+  {
+    "num": "02",
+    "title": "Get export-ready",
+    "body": "Documents, range, MOQs and markets settled before another offer is posted."
+  },
+  {
+    "num": "03",
+    "title": "Repost with terms",
+    "body": "Products and sell offers rebuilt with specifications, packing, port and real photography."
+  },
+  {
+    "num": "04",
+    "title": "Staff the buy-offer desk",
+    "body": "Checking routine, specific reply templates and a lead log your team will keep."
+  },
+  {
+    "num": "05",
+    "title": "Decide premium on evidence",
+    "body": "Upgrade only if free activity proves buyers in your categories and countries."
+  },
+  {
+    "num": "06",
+    "title": "Renew or walk away",
+    "body": "Each season judged from samples and quotations, not from a salesperson’s summary."
+  }
 ];
 
 const fitRows = [
-  { "goal": "Start generating export leads", "fit": "Profile, verification and catalogue built to trade standard." },
-  { "goal": "Fix listings that get no inquiries", "fit": "Specifications, keywords, MOQ and imagery completed." },
-  { "goal": "Improve buyer discovery", "fit": "Go4WorldBusiness SEO plus category placement and profile trust signals." },
-  { "goal": "Qualify leads faster", "fit": "Inquiry triage, response templates and quote follow-up." },
-  { "goal": "Win sourcing seasons", "fit": "Listings and promotion ready before trade peaks." },
-  { "goal": "Prove credibility", "fit": "Certifications, factory imagery and verified documentation." },
-  { "goal": "Judge membership ROI", "fit": "Cost per qualified inquiry by category and market." },
-  { "goal": "Expand across B2B channels", "fit": "Go4WorldBusiness alongside Alibaba and Made-in-China on one catalogue plan." }
+  {
+    "goal": "Buy leads that waste the week",
+    "fit": "Screening and specific replies, junk refused early."
+  },
+  {
+    "goal": "Indistinguishable from the cluster",
+    "fit": "Photography, terms and proof that separate your unit."
+  },
+  {
+    "goal": "Premium renewal under pressure",
+    "fit": "Package decoded against your own lead log."
+  },
+  {
+    "goal": "Samples disappearing abroad",
+    "fit": "Policy, verification and tracked follow-up."
+  },
+  {
+    "goal": "First export market to test",
+    "fit": "Countries chosen on freight and compliance, not hope."
+  },
+  {
+    "goal": "Agents posing as buyers",
+    "fit": "Intermediaries identified and priced accordingly."
+  },
+  {
+    "goal": "Offers nobody can act on",
+    "fit": "Quantities, packing, port and specs on every post."
+  },
+  {
+    "goal": "IndiaMART and Alibaba also running",
+    "fit": "One catalogue and lead log across all three."
+  }
 ];
 
 const whyUs = [
-  { "icon": "fa-solid fa-globe", "title": "Global B2B Focus", "body": "Go4WorldBusiness buyers shortlist on specification, MOQ and credibility; we build listings that win that comparison." },
-  { "icon": "fa-solid fa-handshake", "title": "Honest About Leads", "body": "Go4WorldBusiness delivers inquiries, not orders; we say so and optimize everything after the inquiry." },
-  { "icon": "fa-solid fa-list-check", "title": "Specification Discipline", "body": "Product data treated as conversion work, not admin." },
-  { "icon": "fa-solid fa-envelope-open-text", "title": "Fast Inquiry Handling", "body": "Same-business-day responses, because the first credible quote usually wins." },
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar Discipline", "body": "Sourcing seasons planned well ahead rather than reactively." },
-  { "icon": "fa-solid fa-chart-line", "title": "Lead-Quality Data", "body": "Qualification rate and quote pipeline drive decisions, not raw inquiry counts." },
-  { "icon": "fa-solid fa-file-invoice", "title": "Transparent Reporting", "body": "Cost per qualified inquiry — less flattering, more useful." },
-  { "icon": "fa-solid fa-layer-group", "title": "Multi-Channel Capability", "body": "Go4WorldBusiness alongside Alibaba and Made-in-China, with one catalogue and pipeline." }
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Fine Print First",
+    "body": "Packages, labels and lead claims read sceptically, always."
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "Checking as a Service",
+    "body": "Buyer verification built into the routine, not left to instinct."
+  },
+  {
+    "icon": "fa-solid fa-list-check",
+    "title": "Cluster Awareness",
+    "body": "We position you against the units buyers compare you with."
+  },
+  {
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "No Container Promises",
+    "body": "Introductions are introductions. Orders are earned later."
+  },
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Documents Before Offers",
+    "body": "IEC and compliance ready before inquiries arrive."
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "A Log, Not Impressions",
+    "body": "Renewal decided from samples and quotes."
+  },
+  {
+    "icon": "fa-solid fa-file-invoice",
+    "title": "Specific Replies",
+    "body": "Buyers get answers to their offer, not a brochure."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Your Account, Your Buyers",
+    "body": "Profile, offers and history stay in your hands."
+  }
 ];
 
 type CaseStudy = {
@@ -281,76 +615,76 @@ type CaseStudy = {
 const cases: CaseStudy[] = [
   {
     "name": "Moradabad Metal Exports",
-    "sub": "Go4WorldBusiness — metalware",
+    "sub": "Illustrative example — Moradabad metalware unit",
     "img": "/images/mic-case-kaisen.webp",
-    "alt": "Moradabad lead qualification system",
-    "gallery": "Moradabad lead qualification system",
-    "challenge": "Premium leads bought but never qualified; sales time burned on poor fits.",
-    "services": "Lead targeting and follow-up.",
-    "strategy": "MOQ/market qualification script and same-day response templates.",
-    "result": "Qualified share of leads up, wasted quotes down.",
+    "alt": "Illustrative cluster differentiation",
+    "gallery": "Illustrative scenario",
+    "challenge": "Good brassware hidden among near-identical listings, competing on price alone.",
+    "services": "Photography, terms and offer rhythm.",
+    "strategy": "Distinct imagery, packing and MOQ clarity, seasonal reposting.",
+    "result": "Illustrative outcome: buyers able to tell the unit apart and ask better questions.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Distinct",
+        "label": "Listings"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Clear",
+        "label": "Terms"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Better",
+        "label": "Inquiries"
       }
     ]
   },
   {
     "name": "Tirupur Knitwear Co",
-    "sub": "Go4WorldBusiness — apparel",
+    "sub": "Illustrative example — Rajkot engineering works",
     "img": "/images/mic-case-nordray.webp",
-    "alt": "Tirupur profile and catalogue rebuild",
-    "gallery": "Tirupur profile and catalogue rebuild",
-    "challenge": "Profile categories too broad, so matching sent irrelevant requirements.",
-    "services": "Profile, catalogue and keywords.",
-    "strategy": "Narrow categories to real capability with specifications and MOQs.",
-    "result": "Matched leads aligned to production strengths.",
+    "alt": "Illustrative buy-offer desk",
+    "gallery": "Illustrative scenario",
+    "challenge": "Every buy offer answered with the same message, real RFQs lost among intermediaries.",
+    "services": "Screening and specific reply templates.",
+    "strategy": "Leads checked, specs quoted back, agents labelled in the log.",
+    "result": "Illustrative outcome: engineering time spent on drawings that existed.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Checked",
+        "label": "Leads"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Specific",
+        "label": "Replies"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Logged",
+        "label": "Outcomes"
       }
     ]
   },
   {
     "name": "Rajkot Engineering Works",
-    "sub": "Go4WorldBusiness — machinery parts",
+    "sub": "Illustrative example — Tirupur knitwear exporter",
     "img": "/images/mic-case-weiland.webp",
-    "alt": "Rajkot verified-buyer programme",
-    "gallery": "Rajkot verified-buyer programme",
-    "challenge": "Good factory, no documentation shown, buyers choosing documented rivals.",
-    "services": "Verification, creative and listings.",
-    "strategy": "Upload certifications, factory imagery and capacity proof.",
-    "result": "Larger buyers responding to quotes.",
+    "alt": "Illustrative sample discipline",
+    "gallery": "Illustrative scenario",
+    "challenge": "Garment samples couriered free to unverified addresses each season.",
+    "services": "Sample policy and buyer checks.",
+    "strategy": "Verified buyers, priced samples, dated follow-up.",
+    "result": "Illustrative outcome: fewer parcels, more quotations per parcel.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Verified",
+        "label": "Buyers"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Tracked",
+        "label": "Samples"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Honest",
+        "label": "Renewal call"
       }
     ]
   }
@@ -398,8 +732,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Go4WorldBusiness B2B Agency</Pill>
-              <h1>Go4WorldBusiness Agency for Exporters</h1>
-              <p className="lead">Go4WorldBusiness is a global B2B marketplace built around verified buy leads: importers post requirements, and suppliers with complete profiles and catalogues get matched and contacted. It is a lead platform, not a transactional marketplace — the value is in lead quality and response discipline. We build and run supplier presences that turn verified requirements into quoted, qualified conversations.</p>
+              <h1>Go4WorldBusiness Agency for Exporters Who Read the Fine Print</h1>
+              <p className="lead">Go4WorldBusiness is an India-rooted trade platform of supplier profiles, product posts, sell offers and buy offers connecting exporters with importers worldwide. Nothing is paid for or shipped through it. That openness is its value and its hazard: genuine buyers sit beside intermediaries, vague postings and the occasional fraud. We run the profile and offers properly, check leads before your team invests in them, and keep a log that makes renewal an evidence decision.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -418,7 +752,7 @@ export default function Go4worldbusinessB2bAgencyPage() {
               <div className="hero-img">
                 <Image
                   src="/images/b2b-demand.webp"
-                  alt="A warehouse team preparing export shipments"
+                  alt="An Indian export unit preparing goods for an overseas order"
                   width={1920}
                   height={1280}
                   priority
@@ -449,8 +783,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Go4WorldBusiness seller challenges we solve</h2>
-            <p className="lead">Go4WorldBusiness leads still need qualifying — verified contact details are not the same as a funded purchase order, and MOQ/market fit decides value.</p>
+            <h2>How Go4WorldBusiness wastes an exporter’s week</h2>
+            <p className="lead">Most wasted weeks on this platform are predictable — stale offers, bulk replies, unchecked buyers. Twelve patterns we see across export clusters.</p>
           </div>
           <div className="g4w-prob-grid">
             {problems.map((pr) => (
@@ -475,8 +809,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Go4WorldBusiness services</h2>
-            <p className="lead">Eight services covering the whole B2B lead operation. Profile credibility, listing completeness and inquiry handling gate everything else, so that is where the work starts.</p>
+            <h2>Profile, offers and a checking desk</h2>
+            <p className="lead">Eight services arranged defensively as well as commercially, because on an open lead platform screening is a sales activity.</p>
           </div>
           <div className="g4w-services-grid">
             {services.map((sv) => (
@@ -487,7 +821,7 @@ export default function Go4worldbusinessB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="g4w-closing">Selling B2B elsewhere too? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="g4w-closing">Comparing nets? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 
@@ -498,11 +832,11 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Inquiry response speed and catalogue freshness are the two things that most often hold a supplier back.</p>
+            <h2>Posting, screening, following up</h2>
+            <p className="lead">The rhythm that keeps offers fresh, leads checked and samples followed until somebody decides.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="g4w-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Go4WorldBusiness.</p>
+          <p className="g4w-closing">Run with the same discipline as our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to trade leads.</p>
         </div>
       </section>
 
@@ -513,8 +847,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because buyers shortlist suppliers from listings before any conversation starts.</p>
+            <h2>Sell offers an importer can act on</h2>
+            <p className="lead">Quantities, packing, port and specifications in the post itself, so an importer need not start an email chain to judge fit.</p>
           </div>
           <div className="g4w-ops-grid">
             {catalogCards.map((c) => (
@@ -524,7 +858,7 @@ export default function Go4worldbusinessB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="g4w-closing">On the last few exporters we took on, listings had no MOQ or lead time. Adding both is usually free inquiry quality.</p>
+          <p className="g4w-closing">Refreshing stale offers with terms and packing costs nothing and changes who replies.</p>
         </div>
       </section>
 
@@ -535,11 +869,11 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Go4WorldBusiness search &amp; organic visibility</h2>
-            <p className="lead">Go4WorldBusiness discovery mixes product search, category browsing, buying leads and supplier profiles. Keywords alone address one of four.</p>
+            <h2>Categories and terms buyers search</h2>
+            <p className="lead">Precise categories and importer vocabulary, aimed at buyers with quantities rather than browsers with curiosity.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="g4w-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="g4w-closing">Platform search is its own craft; our Google method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -550,11 +884,11 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Go4WorldBusiness advertising &amp; paid growth</h2>
-            <p className="lead">Paid levers on Go4WorldBusiness centre on membership tiers and featured visibility. Timing them to sourcing seasons matters more than spend.</p>
+            <h2>Go4WorldBusiness seller fees and premium, decoded</h2>
+            <p className="lead">Free registration and premium packages change over time; what matters is verified lead access and terms, which we get in writing.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="g4w-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="g4w-closing">How we interrogate paid packages generally is on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -565,8 +899,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in B2B comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Looking different from the rest of the cluster</h2>
+            <p className="lead">When every unit in town lists similar goods, real photography and paperwork are how a buyer tells you apart.</p>
           </div>
           <div className="g4w-tiles-grid">
             {creativeTiles.map((t) => (
@@ -583,7 +917,7 @@ export default function Go4worldbusinessB2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="g4w-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="g4w-closing">Cluster-beating photography comes from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -594,8 +928,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control the buyer, so optimization means everything upstream — and on Go4WorldBusiness, specification clarity, credibility and response speed do much of the selling.</p>
+            <h2>From buy offer to shipped order</h2>
+            <p className="lead">An introduction becomes an order through specificity, proof, caution and persistence — in roughly that order.</p>
           </div>
           <div className="g4w-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -619,7 +953,7 @@ export default function Go4worldbusinessB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="g4w-closing g4w-closing-navy">A supplier that only chases inquiry volume drowns in unqualified leads. Building qualification into listings is often worth more.</p>
+          <p className="g4w-closing g4w-closing-navy">Answering every buy offer is not diligence. Checking them is.</p>
         </div>
       </section>
 
@@ -630,8 +964,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Verification status, response times and lead quality affect buyer trust and pipeline directly.</p>
+            <h2>Documents, stale offers and fake buyers</h2>
+            <p className="lead">Expired documents, old prices and unbriefed staff cost more than poor rankings. This layer watches them.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -644,8 +978,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The trade calendar concentrates around sourcing seasons and major trade fairs. Planning listings and promotion around them decides a large share of the year.</p>
+            <h2>Festival seasons, fairs and freight</h2>
+            <p className="lead">Retail and festival seasons, fairs and freight swings set the tempo. Offers planned around them beat constant noise.</p>
           </div>
           <div className="g4w-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -665,7 +999,7 @@ export default function Go4worldbusinessB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="g4w-closing">Sourcing peaks are won on catalogue and documentation preparation, not last-minute upgrades. Treating trade season as a normal month is the common mistake.</p>
+          <p className="g4w-closing">Seasonal ranges are ready while rivals are still reposting last year’s offers.</p>
         </div>
       </section>
 
@@ -676,8 +1010,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Go4WorldBusiness growth process</h2>
-            <p className="lead">Six steps. Profile credibility and catalogue completeness sit at the front, because nothing else can start until buyers can find and trust you.</p>
+            <h2>How to sell on Go4WorldBusiness, cautiously</h2>
+            <p className="lead">Six steps, with premium membership near the end and walking away kept as a respectable option.</p>
           </div>
           <div className="g4w-steps-grid">
             {steps.map((st) => (
@@ -688,7 +1022,7 @@ export default function Go4worldbusinessB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="g4w-closing">Buying promotion for incomplete listings is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="g4w-closing">If the free tier shows no buyers in your category, premium rarely invents them.</p>
         </div>
       </section>
 
@@ -699,12 +1033,12 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Go4WorldBusiness services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Pick the pain you recognise</h2>
+            <p className="lead">Junk leads, cluster sameness and renewal pressure need different responses. Find yours.</p>
           </div>
           <div className="g4w-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>Where it hurts</h4>
+            <h4>The practical response</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`g4w-compare-row${i % 2 === 1 ? " g4w-compare-row-alt" : ""}`} key={r.goal}>
@@ -722,8 +1056,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Go4WorldBusiness</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why exporters keep us between them and the pitch</h2>
+            <p className="lead">Eight reasons, mostly about scepticism and records. Test them against any sales pitch you have heard.</p>
           </div>
           <div className="g4w-why-grid">
             {whyUs.map((w) => (
@@ -743,8 +1077,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Go4WorldBusiness results &amp; case studies</h2>
-            <p className="lead">Three exporters with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Go4WorldBusiness scenarios</h2>
+            <p className="lead">Illustrative scenarios from common cluster situations, clearly labelled — not client results, not promised orders.</p>
           </div>
           <div className="g4w-case-grid">
             {cases.map((c) => (
@@ -798,8 +1132,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Go4WorldBusiness FAQs</h2>
-            <p className="lead">Eight questions that come up in most Go4WorldBusiness conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Go4WorldBusiness questions, no gloss</h2>
+            <p className="lead">Eligibility, IEC readiness, fees and lead quality. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -808,8 +1142,8 @@ export default function Go4worldbusinessB2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section g4w-page final-cta-blue g4w-cta">
         <div className="container">
-          <h2>Find out what your company could do on Go4WorldBusiness</h2>
-          <p className="lead">Book an Go4WorldBusiness audit. We will review profile credibility, catalogue quality, keywords, certifications and inquiry handling, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Have your buy leads checked before you renew</h2>
+          <p className="lead">Book an audit before you renew anything. We will check your offers and recent leads and tell you what the log really says.</p>
           <div className="btn-row g4w-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your Go4WorldBusiness audit

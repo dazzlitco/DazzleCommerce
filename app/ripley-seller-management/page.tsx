@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Ripley Seller Management Agency | Chile & Peru Marketplace Growth",
-  description: "Ripley seller management for brands in Chile and Peru: Spanish catalogue content, local entity and tax readiness, department-store presentation, Cyber events and operations.",
+  title: "Ripley Seller Management | Chile & Peru Retail Growth",
+  description: "Sell on Ripley.com in Chile and Peru with Spanish catalogues, cuotas-aware pricing and Cyber readiness. Get an honest eligibility audit.",
   alternates: { canonical: "https://dazzlecommerce.com/ripley-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ripley-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Ripley Seller Management Agency | Chile & Peru Marketplace Growth",
-    description: "Ripley seller management for brands in Chile and Peru: Spanish catalogue content, local entity and tax readiness, department-store presentation, Cyber events and operations.",
+    title: "Ripley Seller Management | Chile & Peru Retail Growth",
+    description: "Sell on Ripley.com in Chile and Peru with Spanish catalogues, cuotas-aware pricing and Cyber readiness. Get an honest eligibility audit.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ripley Seller Management Agency | Chile & Peru Marketplace Growth",
-    description: "Ripley seller management for brands in Chile and Peru: Spanish catalogue content, local entity and tax readiness, department-store presentation, Cyber events and operations.",
+    title: "Ripley Seller Management | Chile & Peru Retail Growth",
+    description: "Sell on Ripley.com in Chile and Peru with Spanish catalogues, cuotas-aware pricing and Cyber readiness. Get an honest eligibility audit.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Ripley?",
-    "a": "No. Marketplace acceptance, category access and range fit sit with Ripley, and sellers generally need a local entity in Chile and/or Peru with the corresponding tax registrations; each country is a separate setup. We prepare the range case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on Ripley — what does the process look like?",
+    "a": "You apply as a selected marketplace seller (or, for some ranges, pursue a supplier relationship), with company and tax documents, a category case, a Spanish catalogue and a despacho and returns model that meets Ripley standards. Categories are approved and listings reviewed before publication. We prepare the file, fichas and operations; Ripley makes the decision, so treat any guaranteed-acceptance offer as a warning sign."
   },
   {
-    "q": "How do Ripley fees work?",
-    "a": "Expect category-dependent commission and possible fulfilment, delivery or campaign costs under the terms offered to you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product — after commission, delivery, returns and taxes — on the actual terms before any range is committed."
+    "q": "Who is eligible to sell on Ripley in Chile or Peru?",
+    "a": "Businesses that can invoice locally — in Chile that means RUT, SII registration and boletas or facturas; in Peru, RUC and SUNAT-compliant invoicing — hold or reliably access local stock, serve customers in Spanish and meet dispatch and cambios standards. Foreign brands usually need a local entity, importer or partner first. Category fit matters too: moda, belleza, deporte, hogar, electro and infantil extend the store; random general merchandise does not."
   },
   {
-    "q": "What do we need for Chile and Peru specifically?",
-    "a": "Plan for a local entity in Chile and/or Peru with the corresponding tax registrations; each country is a separate setup, Spanish-language listings and customer care, Chilean and Peruvian tax and electronic invoicing rules — IVA/IGV, boleta/factura and comprobantes — plus import duties where stock is brought in, and local product, labelling and import requirements in each country. Pricing is a modelling exercise, not a currency conversion. We map the requirements for your range before applying."
+    "q": "What are Ripley seller fees?",
+    "a": "Ripley seller fees sit in the seller agreement and generally centre on category-based commission, with possible charges around services, campaigns or logistics depending on the model and country. We will not quote an invented percentage. Once terms are offered we model every SKU after commission, despacho a regiones, cambios, Cyber discounting and the cost of cuotas promotions where they apply."
   },
   {
-    "q": "What categories fit Ripley best?",
-    "a": "Fashion, beauty, home, technology and department-store ranges with clear specifications and competitive total cost. Lines outside that fit rarely perform; we will say so before you spend on onboarding, and point you to a better-fitting channel if one exists."
+    "q": "Why do cuotas and the Tarjeta Ripley matter to pricing?",
+    "a": "Because many Ripley shoppers judge electro, hogar and even moda by the monthly cuota, and cardholder campaigns can move demand sharply. A price that looks fine as a total can read badly in cuotas, and event mechanics need margin room. We plan price architecture and campaign participation with that behaviour in mind, not as an afterthought."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually total-cost and trust clarity: Chilean and Peruvian shoppers weigh delivery time, returns ease and department-store presentation as much as the product itself. Missing specification detail, thin imagery or unclear delivery and returns terms quietly lose every comparison."
+    "q": "Is Ripley Peru just Chile with soles?",
+    "a": "No. Vocabulary, climate, school and holiday calendars, competitors and delivery geography all differ — Peru's Fiestas Patrias fall in July, Chile's in September, and Lima is not Santiago with different currency. Catalogues, pricing, stock and service are built per country; lessons transfer, feeds do not."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Ripley, but delivery coverage and returns handling set the bar shoppers judge you by, region by region. We coordinate operations so the promise on the listing is the service delivered, and returns are costed into pricing from the start."
+    "q": "Who handles Ripley despacho, retiro and cambios?",
+    "a": "It depends on the agreed model, but shoppers expect clear despacho a domicilio dates, retiro en tienda where offered, and painless cambios — especially de talla in moda and calzado. Delivery to regiones costs and takes longer than Santiago or Lima, so promises and prices must say so honestly before checkout, not after."
   },
   {
-    "q": "Who owns the Ripley account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "What makes a Ripley listing convert during Cyber?",
+    "a": "Stock in the tallas people want, a ficha that answers sizing and specification questions without a message, a credible before-and-after price, cuotas clarity and despacho dates the operation can keep. Cyber multiplies whatever is already true about your tienda, good or bad."
   },
   {
-    "q": "Can you run Ripley alongside Falabella, Paris and Mercado Libre?",
-    "a": "Yes. One Spanish catalogue and stock pool can serve several channels in Chile and Peru, with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Who owns our Ripley tienda and catalogue?",
+    "a": "You do — the seller account, fichas, imagery, customer ratings and trading history, in each country. We work with the access you grant, document campaign and pricing decisions, and hand everything back cleanly if you build an in-house team in Santiago or Lima."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Chile & Peru",
-    "label": "Department-store reach"
+    "value": "Curated",
+    "label": "Selected sellers"
   },
   {
     "icon": "fa-solid fa-bolt",
-    "value": "Cyber events",
-    "label": "Peak trading moments"
+    "value": "2 countries",
+    "label": "Chile & Peru"
   },
   {
     "icon": "fa-solid fa-shirt",
-    "value": "Fashion-led",
-    "label": "Beauty, home & tech"
+    "value": "Cuotas-aware",
+    "label": "Tarjeta Ripley pricing"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Steadier",
-    "label": "Peak sell-through"
+    "value": "Cyber-ready",
+    "label": "Event operations"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: selling on Ripley generally needs a local entity in Chile and/or Peru — acceptance, category access and range fit sit with Ripley, and each country is set up separately",
-  "Catalogue written in Spanish for shoppers comparing fit, size, delivery and returns, with presentation held to department-store standard",
-  "Pricing modelled after commission, fulfilment, returns and local taxes, so a busy CyberDay is also a profitable one"
+  "Selected sellers, approved categories: we build the application and catalogue, Ripley decides — acceptance is never guaranteed",
+  "Chilean and Peruvian Spanish, CLP and PEN pricing, boletas and local tax readiness handled per country",
+  "Cuotas, Cyber discounts, despacho a regiones and cambios modelled before any campaign price is agreed"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Ripley with a generic deck and no category-fit, entity or tax case, then hearing nothing back."
+    "title": "No category case",
+    "body": "A catalogue sent to a department store that selects sellers by assortment fit, then silence."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Entity & tax gaps",
-    "body": "Missing local entity, tax registration or invoicing setup stalling seller approval in Chile and Peru."
+    "title": "Paperwork not local",
+    "body": "RUT, RUC, boletas or importer arrangements unresolved while merchandising is already being discussed."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Listings not in Spanish",
-    "body": "Machine-translated titles instead of the product terms Chilean and Peruvian shoppers actually type."
+    "title": "Neutral Spanish, local shoppers",
+    "body": "Titles that never say zapatillas or polerón in Chile, and Peruvian terms ignored entirely."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich retail content, quietly losing every comparison."
+    "title": "No tabla de tallas",
+    "body": "Moda and calzado listed without real measurements, guaranteeing cambios and bad reviews."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during CyberDay and deal events because full-price listings never earned visibility."
+    "title": "Cuotas ignored",
+    "body": "Electro and hogar priced as totals while shoppers read the monthly payment first."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Delivery times and costs that do not match what the listing promised, region by region."
+    "title": "Santiago promises, regiones reality",
+    "body": "Despacho dates that work in the capital and fail in Antofagasta, Concepción or Arequipa."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "CyberDay and Cyber Monday and the rest of the calendar arriving with no stock, content or promo plan."
+    "title": "Cyber entered unprepared",
+    "body": "Hero tallas out of stock, fichas unfinished and discounts agreed without margin maths."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Returns and failed deliveries unplanned in pricing, discovered after the season."
+    "title": "Cambios treated as losses",
+    "body": "Size exchanges and returns unpriced, then resented on every order."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Product and delivery questions answered late, or not in Spanish at all."
+    "title": "Preguntas answered late",
+    "body": "Shoppers comparing Falabella and Paris will not wait two days for a sizing answer."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero products out of stock in peak while slow variants tie up the warehouse."
+    "title": "Store-standard traffic, bazaar imagery",
+    "body": "Cluttered marketplace photos beside Ripley's own styled department-store content."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-line products never marked down or re-presented, cash stuck in old stock."
+    "title": "One feed, two countries",
+    "body": "Chilean seasons and prices copied into Peru, soles and July holidays forgotten."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Accessories unattached",
-    "body": "Accessories, consumables and add-ons never merchandised with the main product."
+    "title": "Waiting for the next Cyber",
+    "body": "Full-price listings never earning trust, so every month waits for the next event."
   }
 ];
 
@@ -165,54 +165,54 @@ const services: ServiceCard[] = [
     "num": "01",
     "icon": "fa-solid fa-gears",
     "title": "Ripley Account Management",
-    "body": "Onboarding case, entity and tax readiness, range planning and the weekly trading rhythm once you are live.",
+    "body": "Seller application, category approvals and daily tienda trading per country.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Spanish titles, specifications and imagery completed to retail standard."
+    "title": "Spanish Catalogue & Fichas",
+    "body": "Tallas, composición, garantías and specifications written to department-store standard."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Ripley SEO & Discovery",
-    "body": "Keyword research for how Chilean and Peruvian shoppers search products and specifications.",
+    "title": "Ripley.com Search & Filters",
+    "body": "Chilean and Peruvian vocabulary, attribute completeness and category placement.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "CyberDay and deal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Cyber & Campaign Media",
+    "body": "Event and sponsored visibility where eligible, modelled with cuotas and returns inside.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "CyberDay and Cyber Monday, Fiestas Patrias, Día de la Madre, Navidad and back-to-school planned with stock ready."
+    "title": "Andean Calendar Planning",
+    "body": "Vuelta a clases, Fiestas Patrias, Cyber and Navidad stocked ahead, per country."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery, dimension graphics and content that survives comparison.",
+    "title": "Styled Creative",
+    "body": "On-model moda, belleza texture, hogar rooms and electro specification graphics.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, accessory attachment and availability that complete baskets.",
+    "title": "Conversion & Basket Work",
+    "body": "Size guidance, complete-the-look bundles and despacho certainty that beats another tab.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by product and season, plus a route across Chilean and Peruvian retail channels.",
+    "title": "Peru Expansion & Analytics",
+    "body": "Sell-through by talla and campaign, then Lima when Santiago is stable.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Before the feed",
     "items": [
-      "Keyword research from Chilean and Peruvian shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance requirement mapping"
+      "Ripley assortment and marketplace gaps mapped by category",
+      "Local search vocabulary gathered per country",
+      "Invoicing, labelling and garantía requirements listed"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "The ficha",
     "items": [
-      "Spanish titles with brand, model and key specification clear",
-      "Full dimensions, capacity, materials and compatibility detail",
-      "Warranty, delivery and what's-in-the-box information",
-      "Copy written for shoppers comparing across Chilean and Peruvian retail"
+      "Title with brand, product and deciding detail, in local Spanish",
+      "Tabla de tallas with real measurements, composición and cuidados",
+      "Electro specifications, voltaje and garantía stated plainly",
+      "Despacho, retiro and cambios expectations set honestly"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range structure",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity",
-      "Category placement matched to Ripley's range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core products versus promotional heroes"
+      "Variants by talla and colour as filters expect",
+      "Collections and temporadas kept together",
+      "Core lines separated from Cyber heroes",
+      "Accessories linked: cinturones, fundas, repuestos"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "After publication",
     "items": [
-      "Sell-through tracking by product, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Suppressed fichas and missing attributes fixed weekly",
+      "Cambio reasons fed back into size guides",
+      "Seasonal refresh before Fiestas Patrias and Navidad",
+      "Peruvian catalogue maintained as its own asset"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, entity and tax readiness, range presentation",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across Chilean and Peruvian retail"
+    "Tienda account, categories and range reviews",
+    "Fichas, prices and documents kept current",
+    "Price checks against Falabella, Paris and Mercado Libre"
   ],
   [
-    "Customer service coordination in Spanish within retail response standards",
-    "Operational monitoring — dispatch, delivery and ratings",
-    "Returns handling and root-cause tracking by product"
+    "Preguntas answered in local Spanish, fast",
+    "Despacho a regiones and retiro performance tracked",
+    "Cambios and devoluciones handled without friction"
   ],
   [
-    "Promotion and deal-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Campaign and Cyber deadlines owned per country",
+    "Reporting on sell-through, cambios and net margin",
+    "Weekly fixes ordered by campaign risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Chilean and Peruvian shopper search behaviour",
-    "Title optimization with product and specification terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Local keywords: zapatillas, polerón, chaqueta, licuadora",
+    "Titles led by product and deciding detail",
+    "Every filter filled — talla, colour, material, capacity"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Category placement inside Ripley's department tree",
+    "Styled first images that win the grid",
+    "Reputation guarded as a discovery input"
   ],
   [
-    "Price position against comparable Chilean and Peruvian ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Chile and Peru marketplaces and retailers"
+    "Delivered price and cuotas checked against rivals",
+    "Seasonal terms refreshed for clases, Patrias and Navidad",
+    "Peruvian search built from Peruvian language"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Deal-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "Cyber offers modelled after commission, despacho and cambios",
+    "Sponsored visibility where Ripley offers it, tested by category",
+    "Bundles that complete the look or the room"
   ],
   [
-    "Campaign timing built around CyberDay and Cyber Monday, Fiestas Patrias, Día de la Madre, Navidad and back-to-school",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Spend following CyberDay, Fiestas Patrias and Navidad",
+    "Tarjeta Ripley and cuotas mechanics planned, not improvised",
+    "Launches separated from evergreen trading"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Ripley and other Chilean and Peruvian channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Discount depth checked against cambio rates",
+    "Chile and Peru budgets kept from distorting each other",
+    "Judged on contribution, not event revenue"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch and delivery performance tracking"
+    "Dispatch, preguntas and cancellation service levels",
+    "Unpublished or incomplete fichas flagged fast",
+    "Despacho performance by region, not just capital"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by product and season",
-    "Pricing monitoring across Chilean and Peruvian competitors"
+    "Cambios by cause — talla, colour, damage, expectation",
+    "Stock cover in hero tallas through Cyber",
+    "Price and cuota drift against Falabella and Paris"
   ],
   [
-    "Tax, invoicing and product-data maintenance",
-    "CyberDay and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Tax, labelling and document expiry watch",
+    "Campaign cut-offs owned per country",
+    "A brief weekly exception note"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/uk-ind-fashion.webp",
     "alt": "Clothing rails of colourful dresses and shirts in a fashion studio",
-    "title": "Fashion range imagery"
+    "title": "Moda rails, department-store styled"
   },
   {
     "img": "/images/uk-ind-beauty.webp",
     "alt": "Blue and white pump bottles arranged on white shelves",
-    "title": "Beauty & skincare"
+    "title": "Belleza and skincare shelves"
   },
   {
     "img": "/images/fur-merchandising.webp",
     "alt": "A styled living room with a white sofa and armchairs",
-    "title": "Home & living imagery"
+    "title": "Hogar: living rooms shoppers copy"
   },
   {
     "img": "/images/uk-ind-electronics.webp",
     "alt": "Headphones and round speakers arranged on slatted wooden shelving",
-    "title": "Technology range"
+    "title": "Audio and tecnología detail"
   },
   {
     "img": "/images/aus-ind-jewelry.webp",
     "alt": "Delicate necklaces and earrings laid out for display",
-    "title": "Jewellery & accessories"
+    "title": "Joyería and accessories"
   },
   {
     "img": "/images/fsh-merchandising.webp",
     "alt": "Flat lay of apparel and accessories styled for a product shoot",
-    "title": "Apparel flat lays"
+    "title": "Apparel flat lays with tallas"
   },
   {
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare products and a jade roller laid out as a daily routine",
-    "title": "Beauty routines"
+    "title": "Skincare routines, shade-true"
   },
   {
     "img": "/images/uk-ind-home.webp",
     "alt": "Bright living room with a grey sofa, shelving and garden views",
-    "title": "Home lifestyle imagery"
+    "title": "Home lifestyle for Navidad"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and capacity graphics that prevent returns",
-    "Specification and what's-in-the-box visuals",
-    "Lifestyle context for home and lifestyle lines"
+    "On-model fashion with size reference",
+    "Colour-true belleza and textiles",
+    "Tabla de tallas as a designed graphic",
+    "Electro specification and voltaje visuals"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "CyberDay and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led products"
+    "Hogar rooms shoppers can copy",
+    "Cyber and Navidad campaign sets",
+    "Short fit and texture clips",
+    "Packaging shots that set despacho expectations"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Specification check",
-  "Delivery check",
-  "Repeat purchase"
+  "Descubre",
+  "Compara cuotas",
+  "Despacho o retiro",
+  "Vuelve en Cyber"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Priced as shoppers read",
     "items": [
-      "Price against comparable Chilean and Peruvian ranges",
-      "Range architecture, core products beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Total and cuota both credible",
+      "Good-better-best tiers per department",
+      "Event prices planned, not panicked"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Sized and specified",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, dimension and compatibility clarity",
-      "Stock availability kept honest in peak"
+      "Real measurements and composición",
+      "Styled imagery beside honest detail",
+      "Stock by talla kept truthful"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Delivered as promised",
     "items": [
-      "Ratings and responsive local-language customer care",
-      "Delivery promises kept, region by region",
-      "Warranty and returns process explained before purchase"
+      "Regiones dates stated honestly",
+      "Cambios made painless",
+      "Preguntas answered in local Spanish"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Back next campaign",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Accessory and consumable replenishment",
-      "Quality that earns the second purchase"
+      "Temporadas worth returning for",
+      "Belleza and hogar replenishment",
+      "A tienda shoppers bookmark"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Entity & catalogue",
-  "Catalogue ready",
-  "Season launch",
-  "CyberDay peak",
-  "Post-peak"
+  "Postulación",
+  "Documentos",
+  "Catálogo",
+  "Stock",
+  "Campaña",
+  "Balance"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Chilean and Peruvian Retail Calendar",
+    "title": "Two calendars",
     "items": [
-      "CyberDay and Cyber Monday, Fiestas Patrias, Día de la Madre, Navidad and back-to-school planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Chile: clases, Patrias en septiembre, Cyber, Navidad",
+      "Peru: clases, Patrias en julio, campaigns and Navidad",
+      "Stock committed while fichas can still be fixed"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Offer design",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by product, not blanket cuts",
-      "Price monitoring across Chilean and Peruvian channels during events"
+      "Cuotas-aware price architecture",
+      "Bundles over blanket percentage cuts",
+      "Markdowns by talla and stock age"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Event visibility",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-product support inside event traffic"
+      "Content refreshed before Cyber traffic",
+      "New lines launched into existing demand",
+      "Media only where contribution survives"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the event",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Margin after commission, despacho and cambios",
+      "Leftover tallas dealt with early",
+      "Lessons adapted for the other country, not copied"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, entity and tax setup, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Eligibility audit",
+    "body": "Category fit, RUT or RUC readiness, Spanish data, despacho economics and timing."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Spanish keyword research, competitor range analysis, plus a margin model with fees, delivery and taxes in it."
+    "title": "Market and margin study",
+    "body": "Ripley's assortment, Falabella and Paris prices, cuotas and cambio costs per SKU."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the Chilean and Peruvian retail calendar, with named owners and target metrics."
+    "title": "Application and paperwork",
+    "body": "Seller file, invoicing and importer arrangements completed before merchandising."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before pushing promotions."
+    "title": "Catalogue in local Spanish",
+    "body": "Fichas, tallas, imagery and filters to department-store standard."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Deal events and visibility timed to peak, scaled into demand."
+    "title": "Launch into a campaign",
+    "body": "Stock and content ready ahead of Patrias, Cyber or Navidad."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent Chilean and Peruvian channels."
+    "title": "Trade, then extend",
+    "body": "Service and sell-through weekly; Peru as a second launch, not a copy."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — entity, tax, range-fit case, catalogue and compliance file."
+    "goal": "Get accepted in Chile",
+    "fit": "Category case, local paperwork and fichas as one credible application."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, imagery and variants."
+    "goal": "Fix fichas that do not sell",
+    "fit": "Tallas, composición, specifications and imagery rebuilt."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Ripley SEO plus category placement and attribute completeness."
+    "goal": "Be found on Ripley.com",
+    "fit": "Local vocabulary, filters and department placement."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Win Cyber without losing money",
+    "fit": "Stock, cuotas maths and despacho capacity planned early."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for CyberDay and the wider calendar."
+    "goal": "Cut cambios",
+    "fit": "Real size guides, colour accuracy and honest expectations."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Spanish customer care, delivery discipline and service promises kept."
+    "goal": "Protect reputation",
+    "fit": "Fast preguntas, dispatch discipline and clean returns."
   },
   {
-    "goal": "Clear end-of-line products",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Clear leftover tallas",
+    "fit": "Bundles and timed markdowns before temporada ends."
   },
   {
-    "goal": "Expand across Chile and Peru",
-    "fit": "Multi-channel strategy across Ripley, Falabella, Paris and Mercado Libre on one catalogue plan."
+    "goal": "Launch in Peru",
+    "fit": "Peruvian Spanish, soles and local delivery, built properly."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Chilean and Peruvian Retail Focus",
-    "body": "Ripley shoppers weigh delivery time, returns ease and department-store presentation, and we build listings that win that comparison."
+    "title": "Department-store standard",
+    "body": "We merchandise for Ripley's shopper, not for an open bazaar."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Acceptance",
-    "body": "Acceptance sits with Ripley and local entity and tax setup comes first; we prepare you properly and say so before you spend anything."
+    "title": "Straight about seller selection",
+    "body": "Sellers are chosen. We prepare you well and never sell acceptance."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Local paperwork fluency",
+    "body": "RUT and SII, RUC and SUNAT, boletas, labelling and garantías mapped early."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Spanish that sounds local",
+    "body": "Chilean and Peruvian catalogues written separately."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "CyberDay and Cyber Monday, Fiestas Patrias, Día de la Madre, Navidad and back-to-school planned well ahead rather than reactively."
+    "title": "Cuotas in the maths",
+    "body": "Tarjeta Ripley behaviour and Cyber discounts modelled per SKU."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Regiones respected",
+    "body": "Despacho promises built for Antofagasta and Arequipa, not only capitals."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery, returns and taxes — less flattering, more useful."
+    "title": "Net-of-cambios reporting",
+    "body": "Net after commission, despacho and cambios."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Ripley alongside Falabella, Paris and Mercado Libre, with catalogue and pricing kept in harmony."
+    "title": "Two countries, one team",
+    "body": "Chile and Peru coordinated without pretending they are one market."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Atelier Sur",
-    "sub": "Ripley — women's fashion",
+    "name": "Moda brand",
+    "sub": "Illustrative — Ripley Chile, vestuario",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Fashion studio with a clothing rack and styled garments",
-    "gallery": "Atelier Sur Spanish catalogue rebuild",
-    "challenge": "Listings machine-translated from English with no local size guidance, so fit-related returns ate the margin.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rewrite listings in Spanish with Chilean and Peruvian size context, department-store imagery and CyberDay stock planned a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core products.",
+    "gallery": "Tallas made trustworthy",
+    "challenge": "Strong garments, no real size guide, cambios eating every Cyber gain.",
+    "services": "Fichas, tabla de tallas, operations.",
+    "strategy": "Measured size charts, fit notes by model and hero-talla stock planning before Cyber.",
+    "result": "Fewer cambios and calmer event trading.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Fewer",
+        "label": "Cambios"
+      },
+      {
+        "value": "Better",
+        "label": "Talla cover"
+      },
+      {
+        "value": "Steadier",
+        "label": "Ratings"
+      }
+    ]
+  },
+  {
+    "name": "Belleza and skincare range",
+    "sub": "Illustrative — Ripley Chile, belleza",
+    "img": "/images/case-studies-sabaa-beauty.webp",
+    "alt": "Skincare oil bottles and a cream jar among dried leaves",
+    "gallery": "Routines, not bottles",
+    "challenge": "Good formulas listed singly, shade and skin-type guidance missing, shoppers leaving for clearer rivals.",
+    "services": "Catalogue, routines, campaigns.",
+    "strategy": "Skin-type and shade guidance, ingrediente detail and routine bundles priced for Cyber and cuotas.",
+    "result": "More confident comparison and larger baskets.",
+    "metrics": [
+      {
+        "value": "Clearer",
+        "label": "Guidance"
+      },
+      {
+        "value": "Larger",
+        "label": "Baskets"
+      },
+      {
+        "value": "Fewer",
+        "label": "Questions"
+      }
+    ]
+  },
+  {
+    "name": "Audio brand entering Peru",
+    "sub": "Illustrative — Ripley Peru",
+    "img": "/images/elc-acquisition-2.webp",
+    "alt": "Wireless headphones beside a closed laptop",
+    "gallery": "A second launch, not a copy",
+    "challenge": "Chilean feed copied to Lima: wrong seasons, prices and vocabulary.",
+    "services": "Peruvian catalogue, pricing, service.",
+    "strategy": "Local Spanish, soles architecture and Peruvian campaign calendar.",
+    "result": "A tienda Peruvian shoppers could actually buy from.",
+    "metrics": [
+      {
+        "value": "Local",
+        "label": "Catalogue"
+      },
+      {
+        "value": "Correct",
+        "label": "Pricing"
       },
       {
         "value": "Fewer",
         "label": "Returns"
-      },
-      {
-        "value": "Steadier",
-        "label": "Full-price sales"
-      }
-    ]
-  },
-  {
-    "name": "Piel Andina",
-    "sub": "Ripley — beauty & skincare",
-    "img": "/images/case-studies-sabaa-beauty.webp",
-    "alt": "Skincare oil bottles and a cream jar among dried leaves",
-    "gallery": "Piel Andina seasonal range edit",
-    "challenge": "Slow variants tying up cash and Día de la Madre gift sets never ready in time.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, gift-set architecture planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
-    "metrics": [
-      {
-        "value": "Lower",
-        "label": "Stock age"
-      },
-      {
-        "value": "Higher",
-        "label": "Margin/season"
-      },
-      {
-        "value": "More",
-        "label": "Repeat buyers"
-      }
-    ]
-  },
-  {
-    "name": "Sonido Claro",
-    "sub": "Ripley — headphones & audio",
-    "img": "/images/elc-acquisition-2.webp",
-    "alt": "Wireless headphones beside a closed laptop",
-    "gallery": "Sonido Claro Cyber event creative",
-    "challenge": "Sales only during Cyber events, accessories unattached and hero models unavailable in peak weeks.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Accessory attachment, peak availability planning, and promotion timing matched to the Chilean and Peruvian retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
-    "metrics": [
-      {
-        "value": "Larger",
-        "label": "Basket size"
-      },
-      {
-        "value": "Steadier",
-        "label": "Full-price mix"
-      },
-      {
-        "value": "Higher",
-        "label": "Peak availability"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Ripley Seller Management</Pill>
-              <h1>Ripley Seller Management for Brands in Chile and Peru</h1>
-              <p className="lead">Ripley is one of the Southern Cone's defining department-store names, trading in Chile and Peru across fashion, beauty, home and technology, with a marketplace that extends its range through third-party sellers. Its shoppers expect department-store presentation and shop hard around Cyber events. Winning there takes Spanish listings written for Chilean and Peruvian search habits, local entity and tax setup done properly, and range planning around the Andean retail calendar. That is the work we do.</p>
+              <Pill icon="fa-solid fa-store">Ripley.com · Chile &amp; Peru</Pill>
+              <h1>Ripley Seller Management for Chile and Peru</h1>
+              <p className="lead">Ripley is one of the great Andean department stores: Chilean-born, with stores and Ripley.com in Chile and Peru, its own bank and Tarjeta Ripley, and a shopper who comes for moda, belleza, deporte, hogar and electro — often paying in cuotas. Its online marketplace widened that assortment with selected third-party sellers, but the standard stayed department-store. We prepare brands for that curated bar and run the tienda in Chilean or Peruvian Spanish, pesos or soles, campaign by campaign.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,10 +741,10 @@ export default function RipleySellerManagementPage() {
               </ul>
               <div className="btn-row rip-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Ripley audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Ripley audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  View our pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -781,10 +781,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
+              Where Brands Lose the Sale
             </Pill>
-            <h2>Ripley seller challenges we solve</h2>
-            <p className="lead">Ripley rewards brands that fit its fashion, beauty, home, technology and department-store ranges architecture and can match local service expectations in Chile and Peru. Most stalled sellers have an entity, tax, catalogue or delivery problem long before price is the issue.</p>
+            <h2>Why department-store shoppers skip your Ripley listings</h2>
+            <p className="lead">Ripley traffic is not the problem. Listings with no size guide, delivery promises written for Santiago and broken in Antofagasta, and prices that ignore cuotas and Cyber expectations are.</p>
           </div>
           <div className="rip-prob-grid">
             {problems.map((pr) => (
@@ -807,10 +807,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
+              Our Ripley Work
             </Pill>
-            <h2>Our Ripley services</h2>
-            <p className="lead">Eight services covering the whole Chilean and Peruvian operation. On Ripley, acceptance, local setup, specification depth and delivery capability gate everything else, so that is where the work starts.</p>
+            <h2>Ripley services for fashion, beauty, hogar and electro</h2>
+            <p className="lead">Eight services sequenced for a curated retailer: seller approval and local paperwork first, a Spanish catalogue that passes review second, and campaign visibility only once despacho and cambios can cope.</p>
           </div>
           <div className="rip-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function RipleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rip-closing">Selling in Chile and Peru elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider Chilean and Peruvian picture.</p>
+          <p className="rip-closing">Mapping the Andes before you commit? Browse <Link href="/platforms/">all platforms we support</Link> and we will sequence Chile and Peru honestly.</p>
         </div>
       </section>
 
@@ -830,13 +830,13 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-globe" center>
-              Operations
+              Tienda Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery reliability, region by region, are the two things that most often hold a seller back.</p>
+            <h2>Running your Ripley tienda across Santiago and Lima</h2>
+            <p className="lead">Orders, preguntas, cambios de talla, boletas and stock that has to survive a Cyber weekend. We run the daily tienda so service levels never become the reason a category team stops answering.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="rip-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Ripley.</p>
+          <p className="rip-closing">The backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to Ripley service levels, cambios and campaign weekends.</p>
         </div>
       </section>
 
@@ -845,10 +845,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-box-open" center>
-              Catalog
+              Catálogo en Español
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because acceptance and specification-led comparison in Spanish both judge the listing before the shopper does.</p>
+            <h2>Spanish product pages with tallas, medidas and no guesswork</h2>
+            <p className="lead">A Ripley product page competes with the store's own buyers. Tallas with real measurements, composición, garantía, model specifications and honest despacho dates are the minimum, in Spanish that sounds local.</p>
           </div>
           <div className="rip-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function RipleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rip-closing">On the last few Chilean and Peruvian brands we took on, most listings had no delivery, warranty or full specification information. Adding it is usually free conversion and fewer returns.</p>
+          <p className="rip-closing">A real tabla de tallas is cheaper than any Cyber discount: it converts better and comes back less.</p>
         </div>
       </section>
 
@@ -867,13 +867,13 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-magnifying-glass" center>
-              Organic
+              Found on Ripley.com
             </Pill>
-            <h2>Ripley search &amp; organic visibility</h2>
-            <p className="lead">Ripley discovery mixes site search, category browsing, deal events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Search on Ripley.com: zapatillas, polerón, chaqueta</h2>
+            <p className="lead">Chilean shoppers search zapatillas, polerón and chaqueta; Peruvians have their own vocabulary and seasons. We build titles and filters per country instead of shipping one neutral-Spanish feed to both.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="rip-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="rip-closing">Google.cl and Ripley.com reward different Spanish. The web side is on our <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,13 +882,13 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-bullseye" center>
-              Paid
+              Cyber &amp; Campaigns
             </Pill>
-            <h2>Ripley advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Ripley centre on CyberDay, deal events and sponsored visibility where eligible. Timing them to the Chilean and Peruvian retail calendar matters more than spend.</p>
+            <h2>Campaigns built for CyberDay, cuotas and the Tarjeta Ripley</h2>
+            <p className="lead">Chile trades in events: CyberDay and CyberMonday, Fiestas Patrias, Navidad — and the Tarjeta Ripley shopper reads the cuota before the total. Promotions have to be modelled that way, returns included.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="rip-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="rip-closing">Campaign visibility is one lever; the wider paid approach sits on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -897,10 +897,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-camera" center>
-              Creative
+              Department-Store Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in Chilean and Peruvian retail comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Imagery that belongs in a department store, not a bazaar</h2>
+            <p className="lead">Department-store presentation means styled, consistent and credible: on-model fashion, beauty texture, hogar in real rooms, electro with specification graphics. Marketplace clutter loses here.</p>
           </div>
           <div className="rip-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function RipleySellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="rip-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="rip-closing">On-model, styled and specification creative comes from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> studio.</p>
         </div>
       </section>
 
@@ -926,10 +926,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
-              Conversion
+              The Ripley Shopper
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Ripley, specification clarity, total cost and delivery do much of the selling.</p>
+            <h2>Converting browsers who compare Falabella, Paris and you</h2>
+            <p className="lead">Your shopper has Falabella and Paris open in other tabs. Conversion is won on talla availability, despacho or retiro certainty, cuotas clarity and reviews — rarely on one more discount.</p>
           </div>
           <div className="rip-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function RipleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rip-closing rip-closing-navy">A brand that only trades during CyberDay quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="rip-closing rip-closing-navy">Training shoppers to wait for Cyber is easy and expensive. Full-price credibility between events is the real work.</p>
         </div>
       </section>
 
@@ -962,10 +962,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-shield-halved" center>
-              Health
+              Reputation &amp; Service
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance, tax and invoicing accuracy and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Despacho, cambios and reputation kept under control</h2>
+            <p className="lead">Reputation on Ripley is service: dispatch on time, cambios without drama, preguntas answered in Spanish. We monitor it weekly, by country, before a campaign multiplies any weakness.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,10 +976,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-compass" center>
-              Campaigns
+              CyberDay to Navidad
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Chilean and Peruvian retail calendar concentrates around CyberDay and Cyber Monday, Fiestas Patrias, Día de la Madre, Navidad and back-to-school. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>Vuelta a clases, Fiestas Patrias, Cyber and Navidad</h2>
+            <p className="lead">Vuelta a clases, Día de la Madre, Fiestas Patrias in September, Cyber, Navidad in summer heat — and Peru's own July Fiestas Patrias and school calendar. Two calendars, planned separately.</p>
           </div>
           <div className="rip-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function RipleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rip-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating CyberDay as a normal week is the common mistake.</p>
+          <p className="rip-closing">Cyber is won in the quiet months, when stock, tallas and fichas can still be fixed. By event week you only choose discounts.</p>
         </div>
       </section>
 
@@ -1008,10 +1008,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
+              Becoming a Seller
             </Pill>
-            <h2>Our Ripley growth process</h2>
-            <p className="lead">Six steps. Entity and tax setup, acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>How to sell on Ripley, honestly explained</h2>
+            <p className="lead">Sellers are selected and categories approved; local entity, tax and invoicing questions come before merchandising. Here is the sequence, without the guaranteed-acceptance sales pitch.</p>
           </div>
           <div className="rip-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function RipleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rip-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="rip-closing">Applying before invoicing, despacho and Spanish fichas exist just earns a slower no.</p>
         </div>
       </section>
 
@@ -1031,14 +1031,14 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-map-location-dot" center>
-              Fit
+              Goals in Two Countries
             </Pill>
-            <h2>Ripley services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Ripley help matched to your next campaign</h2>
+            <p className="lead">A first Chilean launch, a Peruvian extension in soles, or a tienda that only sells during Cyber — start from the row that describes your quarter.</p>
           </div>
           <div className="rip-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>Your next campaign</h4>
+            <h4>What we prepare</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`rip-compare-row${i % 2 === 1 ? " rip-compare-row-alt" : ""}`} key={r.goal}>
@@ -1054,10 +1054,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-award" center>
-              Why Us
+              Why Dazzle Commerce
             </Pill>
-            <h2>Why choose us for Ripley</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Andean retail fluency, not translated marketplace tactics</h2>
+            <p className="lead">We will tell you when Ripley should follow Mercado Libre, when your RUT and invoicing setup is not ready, and when Cyber discounting would lose money. Candour first, campaigns second.</p>
           </div>
           <div className="rip-why-grid">
             {whyUs.map((w) => (
@@ -1075,10 +1075,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-chart-line" center>
-              Proof
+              Illustrative Examples
             </Pill>
-            <h2>Ripley results &amp; case studies</h2>
-            <p className="lead">Three brands in Chile and Peru with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Ripley scenarios, clearly labelled</h2>
+            <p className="lead">Illustrative scenarios drawn from common Ripley problems, with directional outcomes only — not named clients and no invented percentages. Your numbers come from your catalogue and your margins.</p>
           </div>
           <div className="rip-case-grid">
             {cases.map((c) => (
@@ -1088,19 +1088,19 @@ export default function RipleySellerManagementPage() {
                 <Image className="rip-case-img" src={c.img} alt={c.alt} width={1920} height={1280} />
                 <h4 className="rip-case-gallery">{c.gallery}</h4>
                 <div>
-                  <p className="rip-case-label">CHALLENGE</p>
+                  <p className="rip-case-label">EL PROBLEMA</p>
                   <p>{c.challenge}</p>
                 </div>
                 <div>
-                  <p className="rip-case-label">SERVICES</p>
+                  <p className="rip-case-label">TRABAJO</p>
                   <p>{c.services}</p>
                 </div>
                 <div>
-                  <p className="rip-case-label">STRATEGY</p>
+                  <p className="rip-case-label">ENFOQUE</p>
                   <p>{c.strategy}</p>
                 </div>
                 <div>
-                  <p className="rip-case-label">RESULT</p>
+                  <p className="rip-case-label">TENDENCIA</p>
                   <p>{c.result}</p>
                 </div>
                 <div className="rip-case-metrics">
@@ -1116,10 +1116,10 @@ export default function RipleySellerManagementPage() {
           </div>
           <div className="btn-row rip-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              See our case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Open the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -1130,10 +1130,10 @@ export default function RipleySellerManagementPage() {
         <div className="container">
           <div className="rip-head">
             <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
+              Ripley Questions
             </Pill>
-            <h2>Ripley FAQs</h2>
-            <p className="lead">Eight questions that come up in most Ripley conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Ripley seller fees, eligibility and FAQs</h2>
+            <p className="lead">Eligibility, Ripley seller fees, boletas, cuotas and Chile-versus-Peru, answered straight. General questions live on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,14 +1142,14 @@ export default function RipleySellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section rip-page final-cta-blue rip-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Ripley</h2>
-          <p className="lead">Book a Ripley audit. We will review entity and tax readiness, onboarding, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Find out if Ripley is your right first door in Chile</h2>
+          <p className="lead">Ask for a Ripley audit and we will score category fit, Chilean and Peruvian paperwork, Spanish catalogue quality, despacho economics and Cyber readiness — then name the two fixes to make first.</p>
           <div className="btn-row rip-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Ripley audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Request a Ripley audit
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Compare packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>

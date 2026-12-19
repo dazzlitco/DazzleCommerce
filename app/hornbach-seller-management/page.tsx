@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Hornbach Seller Management Agency | EU DIY & Garden Marketplace Growth",
-  description: "Hornbach seller management for DIY and garden brands: curated marketplace readiness in Germany and Europe, project-led catalogue content, bulky fulfilment, seasonal peaks and margin control.",
+  title: "Hornbach Seller Management | German DIY & EU Garden Growth",
+  description: "Sell project ranges to Hornbach shoppers in Germany and Europe. Get a curated-route, GPSR, EPR and bulky-delivery audit before you apply.",
   alternates: { canonical: "https://dazzlecommerce.com/hornbach-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/hornbach-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Hornbach Seller Management Agency | EU DIY & Garden Marketplace Growth",
-    description: "Hornbach seller management for DIY and garden brands: curated marketplace readiness in Germany and Europe, project-led catalogue content, bulky fulfilment, seasonal peaks and margin control.",
+    title: "Hornbach Seller Management | German DIY & EU Garden Growth",
+    description: "Sell project ranges to Hornbach shoppers in Germany and Europe. Get a curated-route, GPSR, EPR and bulky-delivery audit before you apply.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hornbach Seller Management Agency | EU DIY & Garden Marketplace Growth",
-    description: "Hornbach seller management for DIY and garden brands: curated marketplace readiness in Germany and Europe, project-led catalogue content, bulky fulfilment, seasonal peaks and margin control.",
+    title: "Hornbach Seller Management | German DIY & EU Garden Growth",
+    description: "Sell project ranges to Hornbach shoppers in Germany and Europe. Get a curated-route, GPSR, EPR and bulky-delivery audit before you apply.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Hornbach?",
-    "a": "No — and anyone who tells you otherwise is selling you something. Hornbach is the German DIY and garden chain whose project-led stores anchor markets across Europe, and third-party selling routes are curated by category rather than opened to every trader. Acceptance, category access and range fit sit with Hornbach; we build the case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on Hornbach — what is the actual route in?",
+    "a": "Start by establishing which route fits your range: a supplier relationship, a third-party marketplace listing where Hornbach offers one in that country, or neither yet. Then prepare a range-fit case, German product data, safety and EPR evidence and a delivery model, and approach the relevant category team. We build that file and the catalogue behind it; Hornbach makes the acceptance decision, so beware anyone selling a guaranteed listing or start date."
   },
   {
-    "q": "How do Hornbach fees and terms work?",
-    "a": "Terms are set by category and agreement — commission, fulfilment for bulky goods, returns handling and promotional participation all differ. Anyone quoting a single Hornbach rate is guessing; we model contribution per product, delivery included, before a range is listed."
+    "q": "Who is eligible to sell on Hornbach?",
+    "a": "Eligibility is judged category by category, not by a sign-up form. Expect scrutiny of range fit against existing building-material, tool, garden and bathroom assortments, your ability to serve German (and later Austrian, Dutch or other) customers, product compliance, packaging registration, returns handling and service in the local language. A foreign brand without EU responsible-person arrangements or a workable freight plan is rarely ready, however good the product."
   },
   {
-    "q": "What categories perform best on Hornbach?",
-    "a": "Ranges that match why shoppers already come to Hornbach — building materials, tools, garden, bathroom and home improvement — with a clear specification, price and availability story. If your range does not fit that architecture, we will say so before you spend on onboarding, not after."
+    "q": "What are Hornbach seller fees?",
+    "a": "There is no single published rate we can honestly quote you. Hornbach seller fees and supplier terms vary by country, category and agreement — commission or wholesale margin, promotional contributions, fulfilment and returns responsibilities all differ. We model contribution per SKU on the terms actually offered, with pallet freight, damage rates and EPR costs included, before you commit stock."
   },
   {
-    "q": "Why are our products listed but not selling?",
-    "a": "Usually presentation and comparison, not demand. Thin specifications, weak imagery, unclear sizing or compatibility, or price and availability that lose against established brands. Hornbach shoppers compare quickly, and listings that withhold the deciding detail get skipped."
+    "q": "What compliance does Germany require before we list on Hornbach?",
+    "a": "Typically: GPSR obligations including an EU responsible person and traceability, CE marking and declarations where the product needs them, German instructions and safety information, VerpackG packaging registration with a LUCID number, and — for electricals and batteries — ElektroG/WEEE and battery registrations. Energy labels, chemical and biocide rules may apply to heating, lighting, paints and garden chemicals. We map your exact list before application, because a missing registration stalls everything."
   },
   {
-    "q": "Who handles fulfilment, returns and customer care?",
-    "a": "It depends on the model agreed with Hornbach, but standards are retail-grade either way: click and collect, bulky-goods delivery and project-sized orders that parcel networks handle badly. We coordinate dispatch, delivery performance, returns and customer-care monitoring so the promise on the listing is the experience delivered."
+    "q": "Which categories suit Hornbach best?",
+    "a": "Ranges that complete a project its stores already serve: tools and battery platforms, garden and outdoor living, bathroom and sanitary, tiles and flooring, timber and building materials, heating, insulation and home energy such as balcony solar. Small, undifferentiated general merchandise usually belongs on an open marketplace instead, and we will say so."
   },
   {
-    "q": "What compliance do we need ready before applying?",
-    "a": "Expect EU product safety and CE marking where relevant, German-language labelling and instructions, energy and chemical information, and packaging and EPR obligations by market to be evidenced during onboarding, alongside accurate product data. We map the requirements for your range first, because discovering gaps mid-process is how launches slip a season."
+    "q": "How does bulky delivery work for Hornbach orders?",
+    "a": "It depends on the agreed model, but sheds, paving, baths and radiators do not travel like parcels. Two-person or pallet delivery, kerbside versus room-of-choice, appointment booking, damage inspection and collection of returns all need pricing and clear listing copy. Under-promising a delivery window you then beat protects ratings far better than a fast promise you miss."
   },
   {
-    "q": "Who owns the Hornbach account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history belong to your business. We operate with the access you grant, document what we do, and hand everything back cleanly if the relationship ends."
+    "q": "Can we sell in Austria, the Netherlands or Czechia through Hornbach too?",
+    "a": "Hornbach trades in several European countries, but access, language, EPR registration, VAT and delivery are country questions, not a single switch. Most brands prove Germany first, then add Austria or the Netherlands with properly localised data — Dutch shoppers do not search in German."
   },
   {
-    "q": "Can you run Hornbach alongside our other channels?",
-    "a": "Yes. One catalogue and stock pool can serve Hornbach, other marketplaces and your own store, with pricing and promotions planned so channels do not undercut each other. Start with ManoMano or our platforms page for the wider picture."
+    "q": "Who owns our Hornbach account, data and trading history?",
+    "a": "You do. Registrations, catalogue, imagery and reporting stay in your name; we work with the access you grant and document decisions so another team could pick the account up. If we part ways, the LUCID numbers and product files leave with you, not with us."
   }
 ];
 
@@ -68,29 +68,29 @@ const heroStats = [
   {
     "icon": "fa-solid fa-screwdriver-wrench",
     "value": "Curated",
-    "label": "Category onboarding"
+    "label": "Range-by-range access"
   },
   {
     "icon": "fa-solid fa-helmet-safety",
-    "value": "Project",
-    "label": "Renovation shoppers"
+    "value": "German-first",
+    "label": "Technical product data"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Higher",
-    "label": "Spring sell-through"
+    "value": "Pallet-ready",
+    "label": "Bulky delivery planned"
   },
   {
     "icon": "fa-solid fa-truck",
-    "value": "Bulky",
-    "label": "Delivery handled properly"
+    "value": "Seasonal",
+    "label": "Garden to heating"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: routes onto Hornbach are curated — we build the range case and catalogue, and Hornbach decides who is accepted",
-  "Catalogue written for project customers — renovators, gardeners and tradespeople — who check measurements, compatibility and stock before they travel or order, with delivery and collection promises kept honest",
-  "Pricing modelled after fees, fulfilment and returns, so a busy peak is also a profitable one"
+  "Curated, not open-door: we build the range case and compliance file, Hornbach decides who lists — no acceptance is ever guaranteed",
+  "German-first product data with dimensions, compatibility and GPSR, VerpackG/LUCID and ElektroG paperwork in order",
+  "Margin modelled with pallet freight, damage and project-change returns inside it, before a single SKU goes live"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No route-to-market case",
-    "body": "Approaching Hornbach with a generic deck and no range-fit argument, then hearing nothing back."
+    "title": "A deck instead of a range case",
+    "body": "Sending Hornbach a generic company presentation with no argument about which project, price tier or gap in the aisle you fill."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Compliance file incomplete",
-    "body": "Safety, labelling or product-data gaps stalling onboarding and listing approval."
+    "title": "LUCID number missing",
+    "body": "Packaging not registered under VerpackG, no EU responsible person under GPSR, or ElektroG paperwork absent — onboarding stops before merchandising starts."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles shoppers cannot find",
-    "body": "Brand jargon instead of the product, size and specification terms people actually search."
+    "title": "English titles, German shoppers",
+    "body": "Listings that never say Akkuschrauber, Trockenbau or Feinsteinzeug, so search and filters quietly pass them by."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below the retail bar",
-    "body": "Thin image sets beside rich retail content, quietly losing every side-by-side comparison."
+    "title": "No dimension diagram",
+    "body": "A shed, bath or radiator photographed beautifully and measured nowhere, inviting the costliest return in the category."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during events because full-price listings never earned visibility or trust."
+    "title": "Freight priced like parcels",
+    "body": "Pallet and two-person delivery discovered after launch, turning a busy spring into a loss-making one."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Dispatch and delivery times that do not match what the listing promised shoppers."
+    "title": "Delivery windows you cannot keep",
+    "body": "Promising parcel speed on paving and timber, then collecting the one-star reviews that follow."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak moments missed",
-    "body": "spring garden season arriving with no stock, content or promotion plan in place."
+    "title": "Listed after the first warm weekend",
+    "body": "Garden ranges arriving when demand has already peaked and the best visibility has gone to prepared rivals."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating the margin",
-    "body": "Wrong-size, wrong-specification and project-change returns on bulky lines never priced in, turning a busy season into a loss."
+    "title": "Project-change returns unpriced",
+    "body": "Wrong size, wrong thread, changed plan — bulky returns and damage never built into the price."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Questions answered late by shoppers used to retail service, denting ratings that gate future sales."
+    "title": "Questions answered in English, late",
+    "body": "A renovator mid-job needs a compatibility answer today, in German, not a translated reply on Monday."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines out of stock at peak while slow variants tie up cash and warehouse space."
+    "title": "Hero lines dry at peak",
+    "body": "The one battery, slab or fitting everyone needs out of stock while slow variants fill the warehouse."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "Slow lines never marked down or re-presented, so the range ages in public."
+    "title": "No view of sell-through",
+    "body": "Seasonal stock ageing in public because nobody marked it down, re-presented it or bundled it in time."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Nothing attached to the basket",
-    "body": "Fixings, consumables, tools and the materials that complete the project never merchandised with the main product, leaving basket value behind."
+    "title": "The job sold without its parts",
+    "body": "Tiles without adhesive, drills without batteries, decking without screws — basket value left on the shelf."
   }
 ];
 
@@ -165,54 +165,54 @@ const services: ServiceCard[] = [
     "num": "01",
     "icon": "fa-solid fa-gears",
     "title": "Hornbach Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live on Hornbach.",
+    "body": "Range case, category approach and the weekly trading rhythm once Hornbach says yes.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, specifications, attributes and imagery completed to the standard the category leader sets."
+    "title": "German Technical Catalogue",
+    "body": "Titles, technical tables, attributes and safety data written for people who measure twice."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Hornbach SEO & Discovery",
-    "body": "Keyword research for how shoppers search building materials, tools, garden, bathroom and home improvement — product, brand and specification terms.",
+    "title": "Hornbach Search & Discovery",
+    "body": "German trade vocabulary, filter attributes and category placement; localised per country after that.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Event participation and sponsored visibility where eligible, modelled against net margin first.",
+    "title": "Seasonal Promotions",
+    "body": "Event and sponsored visibility where eligible, only where freight-inclusive margin survives it.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Spring garden season, summer outdoor living, autumn renovation, heating season and Black Friday tools events planned with stock, content and pricing ready ahead of demand."
+    "title": "Garden-to-Heating Planning",
+    "body": "Spring garden, summer outdoor, autumn renovation and Heizsaison stocked and contented ahead of the weather."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and content that holds its own beside established brands.",
+    "title": "Installed & Dimension Creative",
+    "body": "True-scale photography, measurement diagrams and in-the-box visuals that prevent bulky returns.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, fixings, consumables, tools and the materials that complete the project and honest availability that complete baskets.",
+    "title": "Complete-the-Job Merchandising",
+    "body": "Adhesive with tiles, batteries with tools, substructure with decking — baskets built around the project.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route into adjacent channels beyond Hornbach.",
+    "title": "Country Expansion & Analytics",
+    "body": "Sell-through by SKU and season, then Austria, the Netherlands or Czechia when Germany has earned it.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Category homework",
     "items": [
-      "Keyword research from real Hornbach shopper search behaviour",
-      "Competitor range, price and presentation analysis in your category",
-      "Category, safety and attribute requirements mapped before listing"
+      "Existing Hornbach assortment, price tiers and gaps mapped before you pitch",
+      "German search terms gathered from trade and DIY vocabulary, not translated keywords",
+      "GPSR, CE, energy-label and EPR requirements listed per SKU"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Technical listing copy",
     "items": [
-      "Titles with brand, product and the deciding specification up front",
-      "Full specifications, compatibility, sizing and what-is-included detail",
-      "Guarantee, care and safety information stated plainly",
-      "Copy written for shoppers comparing across retailers, not just within one"
+      "Brand, product and deciding specification in the title — size, power, coverage, platform",
+      "Load ratings, thread sizes, frost resistance, battery compatibility and coverage per litre",
+      "German safety, installation and care information stated plainly",
+      "What is included, and what the customer must buy separately"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity, finish",
-      "Category placement matched to how Hornbach organises the range",
-      "Imagery and content standards benchmarked against category leaders",
-      "Seasonal architecture: core lines separated from promotional heroes"
+      "Variants grouped as filters work: dimensions, finish, capacity, battery platform",
+      "Category placement mirroring how Hornbach lays out the aisle",
+      "Core project lines separated from seasonal and promotional heroes",
+      "Accessories and consumables linked to the parent product"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Keeping it accurate",
     "items": [
-      "Sell-through tracked by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes every week",
-      "Slow-line markdown and re-presentation cycle",
-      "Continuous updates on a documented, prioritised cycle"
+      "Sell-through and damage rate reviewed by SKU",
+      "Return reasons fed back into diagrams and technical tables",
+      "Document and registration expiry dates tracked, not remembered",
+      "Seasonal refresh before garden and heating peaks"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range case and brand presentation for Hornbach",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across comparable retailers"
+    "Category-team liaison, range reviews and brand presentation",
+    "Catalogue, price and document maintenance across countries",
+    "Competitor price checks against German DIY rivals"
   ],
   [
-    "Customer-service coordination within retail response standards",
-    "Operational monitoring — dispatch, delivery performance and ratings",
-    "Returns handling with root-cause tracking by product"
+    "German customer questions answered at project speed",
+    "Pallet, two-person and parcel delivery performance tracked",
+    "Damage and returns root-caused by SKU and carrier"
   ],
   [
-    "Promotion and event participation maintained to deadline",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly, prioritised by revenue impact"
+    "Promotion deadlines and seasonal cut-offs owned",
+    "Reporting on sell-through, freight cost and net contribution",
+    "Weekly fixes queued by money at risk, not by noise"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from shopper search behaviour, not brand vocabulary",
-    "Title optimization with product and specification terms first",
-    "Attribute completeness, because filters are a search surface too"
+    "German keyword research: trade terms, synonyms and misspellings",
+    "Titles led by product and specification, not slogans",
+    "Every filter attribute completed — size, material, colour, platform"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality treated as a click-through factor in grids",
-    "Ratings and review volume managed as standing visibility inputs"
+    "Category and variant structure that matches the aisle",
+    "Hero images that read clearly in a dense results grid",
+    "Ratings protected, because project shoppers read them"
   ],
   [
-    "Price position checked against comparable EU retail ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across marketplaces and direct retailers"
+    "Price position checked against Bauhaus, OBI and open marketplaces",
+    "Seasonal terms refreshed before garden and heating demand",
+    "Dutch, Czech or Romanian data localised, never auto-translated"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested category by category",
-    "Bundle pricing that attaches fixings, consumables, tools and the materials that complete the project"
+    "Offers built per SKU with pallet freight inside the maths",
+    "Sponsored visibility where Hornbach offers it, tested by category",
+    "Bundles that attach fixings, batteries and consumables"
   ],
   [
-    "Campaign timing built around spring garden season, summer outdoor living, autumn renovation, heating season and Black Friday tools events",
-    "Retail-grade creative and copy for every event window",
-    "Launch support separated from evergreen trading activity"
+    "Spend timed to forecasts and seasonal cut-offs, not month-end",
+    "Installed creative for garden, bathroom and energy ranges",
+    "Launch support kept separate from evergreen trading"
   ],
   [
-    "Discount depth modelled against the returns rate",
-    "Budget split across channels so events do not cannibalise each other",
-    "Promotion judged on net margin, not headline revenue"
+    "Discount depth checked against damage and return rates",
+    "Channel budgets set so ManoMano or Amazon do not undercut Hornbach",
+    "Judged on contribution after freight, never on gross sales"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch time and delivery-performance tracking"
+    "Ratings, reviews and unanswered German questions",
+    "Suppressed or non-compliant listings flagged same week",
+    "Dispatch, pallet delivery and damage tracking"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across retail competitors"
+    "Returns by cause: size, compatibility, damage, changed plan",
+    "Stock cover on hero lines through peak weekends",
+    "Price drift against German DIY competitors"
   ],
   [
-    "Safety, labelling and product-data maintenance",
-    "Event and peak-calendar awareness, with deadlines owned",
-    "Operational reporting as an exception list, not a data dump"
+    "LUCID, GPSR, ElektroG and certificate expiry watch",
+    "Seasonal deadlines and promotion cut-offs owned",
+    "One exception list each week, not a data dump"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/b2b-capabilities.webp",
     "alt": "Cardboard boxes and packaging supplies stacked in a warehouse",
-    "title": "Project materials & packaging"
+    "title": "Building materials, properly packed"
   },
   {
     "img": "/images/ecommerce-management-hero.webp",
     "alt": "Warehouse aisle stacked with boxes and pallets",
-    "title": "Bulky-goods warehousing"
+    "title": "Pallet warehousing for bulky lines"
   },
   {
     "img": "/images/fur-merchandising.webp",
     "alt": "A styled living room with a white sofa and armchairs",
-    "title": "Finished-room inspiration"
+    "title": "The finished room, not the parts list"
   },
   {
     "img": "/images/case-kitchenary.webp",
     "alt": "Red enamel pots on a gas hob in a bright kitchen",
-    "title": "Kitchen renovation edit"
+    "title": "Kitchen refit, installed"
   },
   {
     "img": "/images/noon-case-kitchenary.webp",
     "alt": "Stainless steel kitchen utensils",
-    "title": "Kitchen project edit"
+    "title": "Fittings and tools at true scale"
   },
   {
     "img": "/images/squarespace-case-ora.webp",
     "alt": "Living room with wooden shelving, leather chair and house plants",
-    "title": "Home improvement results"
+    "title": "Renovation results worth copying"
   },
   {
     "img": "/images/fur-delivery.webp",
     "alt": "A delivery driver unloading furniture from the back of a truck",
-    "title": "Bulky home delivery"
+    "title": "Two-person home delivery"
   },
   {
     "img": "/images/international-ecommerce-expansion-marketplace-eu-warehouse.webp",
     "alt": "A warehouse of boxes and pallets",
-    "title": "EU fulfilment operations"
+    "title": "European fulfilment, country by country"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Specification, scale and sizing graphics that prevent returns",
-    "What-is-included and compatibility visuals",
-    "Lifestyle context that shows the product in use"
+    "Dimension diagrams with delivered and assembled size",
+    "Installed photography in real German homes and gardens",
+    "What-is-in-the-box and tool-required visuals",
+    "Compatibility charts for batteries, threads and fittings"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Peak-season campaign and event creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "Colour-true finishes for tiles, timber and paint",
+    "Spring garden and heating-season campaign sets",
+    "Short installation clips for confident DIYers",
+    "Packaging and pallet shots that set delivery expectations"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Product page",
-  "Availability check",
-  "Repeat purchase"
+  "Project planned",
+  "Specification checked",
+  "Delivery booked",
+  "Next job started"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Priced for the aisle",
     "items": [
-      "Price against comparable EU retail ranges",
-      "Range architecture — core lines beside promotional heroes",
-      "Promotion depth planned in advance, not panicked into"
+      "Compared with German DIY rivals, delivery included",
+      "Good-better-best tiers a shopper can actually read",
+      "Promotions planned by season, not panicked into"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Measured and shown",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, sizing and compatibility clarity",
-      "Stock availability kept honest through peak"
+      "Dimensions, coverage and compatibility up front",
+      "Installed images beside the technical table",
+      "Honest stock and delivery windows at peak"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Trusted in the driveway",
     "items": [
-      "Ratings protected by responsive customer care",
-      "Delivery and collection promises actually kept",
-      "Returns process explained before purchase, not after"
+      "Pallet and two-person promises kept",
+      "Damage and returns process explained before checkout",
+      "German answers while the job is still live"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Back for the next job",
     "items": [
-      "Seasonal range drops shoppers return for",
-      "Fixings, consumables, tools and the materials that complete the project replenishment and attachment",
-      "Quality and service that earn the second purchase"
+      "Consumables and spares easy to reorder",
+      "Seasonal ranges worth returning for",
+      "Battery platforms that keep customers with you"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak event",
-  "Post-peak"
+  "Range case",
+  "Paperwork",
+  "German catalogue",
+  "Stock in",
+  "Peak weekends",
+  "Season review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "EU Retail Calendar",
+    "title": "The project year",
     "items": [
-      "Spring garden season, summer outdoor living, autumn renovation, heating season and Black Friday tools events planned well ahead",
-      "Ranges built around seasonal demand, not last year's leftovers",
-      "Stock and fulfilment planned against peak demand"
+      "Spring garden, summer outdoor, autumn renovation, winter heating",
+      "Energy ranges — insulation, heating, balcony solar — ready before bills bite",
+      "Stock committed a season ahead, not a fortnight"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Offer mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Bundles around the job rather than blanket percentage cuts",
+      "Markdowns by stock age and weather, line by line",
+      "Delivered price monitored across German channels"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility in season",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Content refreshed before the first warm weekend",
+      "New lines launched into existing seasonal traffic",
+      "Tool and workshop gifting planned for winter"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the peak",
     "items": [
-      "Net margin after fees, fulfilment and returns",
-      "Sell-through quality, not just event revenue",
-      "Learnings fed into the next peak plan"
+      "Contribution after freight, damage and returns",
+      "Leftover seasonal stock dealt with early",
+      "Forecast errors written into next year's plan"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for Hornbach. You keep the document either way."
+    "title": "Readiness audit",
+    "body": "Range fit, GPSR and EPR file, German data, freight economics and timing. The document is yours either way."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword and competitor-range research, plus a margin model with fees, fulfilment and returns inside it."
+    "title": "Category and margin research",
+    "body": "What Hornbach already sells, at what delivered price, and whether your SKU survives pallet freight."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around spring garden season, summer outdoor living, autumn renovation, heating season and Black Friday tools events, with named owners and target metrics."
+    "title": "The range case",
+    "body": "A category argument with seasons, price tiers and service model — not a company brochure."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before spending on promotion."
+    "title": "Catalogue and compliance build",
+    "body": "German technical data, diagrams, registrations and documents completed before anyone asks twice."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Events and visibility timed to peak demand, scaled into it rather than against it."
+    "title": "Launch into a season",
+    "body": "Stock, content and offers ready ahead of garden or heating demand, not behind it."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling into more categories or adjacent channels."
+    "title": "Trade, then expand",
+    "body": "Weekly delivery, damage and sell-through reviews; Austria or the Netherlands only when Germany works."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file for Hornbach."
+    "goal": "Get a hearing from Hornbach",
+    "fit": "Range-fit case, compliance file and German catalogue prepared as one credible approach."
   },
   {
     "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, imagery, titles and variant structure."
+    "fit": "Technical tables, dimension diagrams and compatibility data rebuilt SKU by SKU."
   },
   {
-    "goal": "Improve on-site discovery",
-    "fit": "Hornbach SEO plus category placement and attribute completeness."
+    "goal": "Be found in German search",
+    "fit": "Trade vocabulary, filter attributes and aisle-correct category placement."
   },
   {
-    "goal": "Grow full-price sales",
-    "fit": "Catalogue optimization and presentation first, promotions second — in that order."
+    "goal": "Stop bulky returns bleeding",
+    "fit": "True-scale imagery, honest delivery copy and return-cause fixes every week."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for spring garden season and the moments after it."
+    "goal": "Win spring or Heizsaison",
+    "fit": "Stock, content and offers committed a season ahead of the weather."
   },
   {
     "goal": "Protect ratings",
-    "fit": "Customer care, dispatch discipline and delivery promises kept."
+    "fit": "German service speed, pallet discipline and damage reduction."
   },
   {
-    "goal": "Clear slow lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Clear seasonal leftovers",
+    "fit": "Bundles, re-presentation and timed markdowns before stock ages."
   },
   {
-    "goal": "Expand beyond Hornbach",
-    "fit": "Multi-channel strategy across Hornbach, ManoMano and your own store on one catalogue plan."
+    "goal": "Expand beyond Germany",
+    "fit": "Austria, Netherlands or Czechia with localised data and registrations."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "EU Retail Focus",
-    "body": "Hornbach shoppers are project customers — renovators, gardeners and tradespeople — who check measurements, compatibility and stock before they travel or order; we build listings that win that comparison."
+    "title": "Project retail, understood",
+    "body": "We merchandise jobs — tiles plus adhesive plus spacers — because that is how Hornbach customers shop."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Hornbach. We prepare you properly and say so before you spend anything."
+    "title": "No acceptance fairy tales",
+    "body": "Hornbach decides. We prepare you properly and say plainly when a range is not ready."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin to be rushed at upload."
+    "title": "German paperwork fluency",
+    "body": "GPSR, VerpackG and LUCID, ElektroG, CE and energy labels mapped before application."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Freight in the maths",
+    "body": "Pallets, two-person delivery and damage priced in from the first model."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Spring garden season, summer outdoor living, autumn renovation, heating season and Black Friday tools events planned ahead rather than reacted to."
+    "title": "Weather-aware planning",
+    "body": "Garden and heating seasons stocked ahead of forecasts, not after them."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive the decisions."
+    "title": "Technical data discipline",
+    "body": "Coverage, load ratings and thread sizes treated as conversion copy."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, fulfilment and returns — less flattering, more useful."
+    "title": "Contribution reporting",
+    "body": "Net after fees, freight and returns — the number that pays wages."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Hornbach alongside ManoMano and your own store, catalogue and pricing kept in harmony."
+    "title": "One catalogue, several countries",
+    "body": "German master data localised properly for each Hornbach market and adjacent channel."
   }
 ];
 
@@ -614,23 +614,23 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Baukraft Tools",
-    "sub": "Hornbach — power tools",
+    "name": "Cordless tool brand",
+    "sub": "Illustrative — Hornbach Germany, battery platform",
     "img": "/images/tvv-warehouse.webp",
     "alt": "Operations worker checking catalogue details against a clipboard beside packed cartons",
-    "gallery": "Baukraft specification rebuild",
-    "challenge": "Professional-grade tools listed without torque, battery-platform or compatibility detail, so project customers chose brands that answered their questions.",
-    "services": "Catalogue, compatibility content and search.",
-    "strategy": "Battery-platform grouping, full technical tables and accessory attachment on every hero tool.",
-    "result": "Conversion and accessory attachment rose together.",
+    "gallery": "Compatibility rebuilt",
+    "challenge": "Drills listed without battery-platform, torque or chuck detail, so renovators bought the brand that answered.",
+    "services": "German catalogue, compatibility charts, search.",
+    "strategy": "Platform grouping, full technical tables and batteries and bits attached to every hero tool.",
+    "result": "Fewer compatibility questions and larger, more complete baskets.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Clearer",
+        "label": "Compatibility"
       },
       {
-        "value": "More",
-        "label": "Accessory sales"
+        "value": "Larger",
+        "label": "Baskets"
       },
       {
         "value": "Fewer",
@@ -639,51 +639,51 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Gartenhaus Living",
-    "sub": "Hornbach — garden & outdoor",
+    "name": "Garden buildings maker",
+    "sub": "Illustrative — sheds and outdoor living",
     "img": "/images/uk-ind-home.webp",
     "alt": "Bright living room with a grey sofa, shelving and garden views",
-    "gallery": "Gartenhaus spring range plan",
-    "challenge": "Spring garden ranges listed after the season had started, with dimensions and assembly detail missing on bulky items.",
-    "services": "Seasonal planning, listings and fulfilment.",
-    "strategy": "Range, content and stock ready before spring, with dimensions, assembly time and delivery options stated plainly.",
-    "result": "Earlier sell-through and fewer bulky returns.",
+    "gallery": "Ready before spring",
+    "challenge": "Sheds listed in April with no delivered dimensions and parcel-style delivery promises.",
+    "services": "Seasonal planning, diagrams, pallet delivery.",
+    "strategy": "Range and stock committed in January; assembled and packaged size, base requirements and appointment delivery stated plainly.",
+    "result": "Earlier sell-through and far less damage-led disappointment.",
     "metrics": [
       {
         "value": "Earlier",
         "label": "Sell-through"
       },
       {
-        "value": "Fewer",
-        "label": "Bulky returns"
+        "value": "Less",
+        "label": "Damage"
       },
       {
-        "value": "Higher",
+        "value": "Steadier",
         "label": "Ratings"
       }
     ]
   },
   {
-    "name": "Sanitaer Pro",
-    "sub": "Hornbach — bathroom",
+    "name": "Bathroom fittings range",
+    "sub": "Illustrative — sanitary and installation",
     "img": "/images/etsy-case-grooming.webp",
     "alt": "Black bathroom fittings and a pump bottle against white tiles",
-    "gallery": "Sanitaer project bundles",
-    "challenge": "Fittings sold singly while customers needed complete project kits, and compatibility questions flooded support.",
-    "services": "Merchandising, content and operations.",
-    "strategy": "Project bundles with fixings and seals included, plus compatibility tables by installation type.",
-    "result": "Basket size grew and compatibility questions fell.",
+    "gallery": "Kits, not parts",
+    "challenge": "Taps and fittings sold singly while customers needed seals, fixings and thread guidance.",
+    "services": "Merchandising, technical content, service.",
+    "strategy": "Project kits by installation type, thread charts and German Q&A handled same-day.",
+    "result": "Bigger orders and fewer mid-job support tickets.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Bigger",
+        "label": "Orders"
       },
       {
         "value": "Fewer",
-        "label": "Questions"
+        "label": "Tickets"
       },
       {
-        "value": "Steadier",
+        "value": "Healthier",
         "label": "Full-price mix"
       }
     ]
@@ -731,9 +731,9 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Hornbach Seller Management</Pill>
-              <h1>Hornbach Seller Management for EU Retail Brands</h1>
-              <p className="lead">Hornbach is the German DIY and garden chain whose project-led stores anchor markets across Europe, and third-party selling routes are curated by category rather than opened to every trader. That selectivity is the opportunity: shoppers arrive trusting the range, and presentation, availability and service decide who earns the sale. We prepare brands for that bar and run the Hornbach catalogue like a retail concession — building materials, tools, garden, bathroom and home improvement, peak season included.</p>
+              <Pill icon="fa-solid fa-store">Hornbach Germany &amp; Europe</Pill>
+              <h1>Hornbach Seller Management for Project-Led DIY Brands</h1>
+              <p className="lead">Hornbach is a family-run German DIY and garden retailer built around very large project stores — building materials, timber, tiles, bathroom, tools and garden centres under one roof — with stores in Germany and countries including Austria, the Netherlands, Czechia and Romania. Its customer usually arrives mid-renovation, list in hand, checking dimensions, compatibility and local stock. We help brands earn a curated place in that world and then trade it properly, in German first and country by country after that.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,10 +741,10 @@ export default function HornbachSellerManagementPage() {
               </ul>
               <div className="btn-row hor-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Hornbach audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Get my Hornbach readiness audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
-                  See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                  See our pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -781,10 +781,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-triangle-exclamation" center>
-              The Problem
+              Where Project Ranges Stall
             </Pill>
-            <h2>Hornbach seller challenges we solve</h2>
-            <p className="lead">Hornbach rewards brands that fit its range architecture and can serve project customers — renovators, gardeners and tradespeople — who check measurements, compatibility and stock before they travel or order at retail speed. Most stalled sellers have an onboarding, content or fulfilment problem long before price is the issue.</p>
+            <h2>Why good DIY ranges go nowhere on Hornbach</h2>
+            <p className="lead">Nobody browses Hornbach the way they browse a fashion site. A cracked paving slab, a balcony solar kit or a bathroom refit sets the deadline, so missing measurements, vague delivery dates and incomplete compliance files kill ranges that would have sold perfectly well.</p>
           </div>
           <div className="hor-prob-grid">
             {problems.map((pr) => (
@@ -807,10 +807,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-layer-group" center>
-              What We Do
+              What We Run for You
             </Pill>
-            <h2>Our Hornbach services</h2>
-            <p className="lead">Eight services covering the whole Hornbach operation. Acceptance, range fit and service capability gate everything else, so that is where the work starts.</p>
+            <h2>Hornbach management, from range case to Heizsaison</h2>
+            <p className="lead">Eight pieces of work, sequenced the way Hornbach actually decides things: is the range right, is the paperwork clean, can you deliver a 40-kilo item without drama — and only then, how hard should we promote it?</p>
           </div>
           <div className="hor-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function HornbachSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hor-closing">Selling elsewhere too? See <Link href="/manomano-seller-management/">ManoMano</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="hor-closing">Comparing DIY routes? See how we run <Link href="/manomano-seller-management/">ManoMano</Link>, or browse <Link href="/platforms/">every platform we support</Link> before choosing a first channel.</p>
         </div>
       </section>
 
@@ -830,13 +830,13 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-globe" center>
-              Operations
+              Day-to-Day Trading
             </Pill>
-            <h2>Hornbach account &amp; store management</h2>
-            <p className="lead">The daily operational work behind Hornbach trading. Availability at peak and service speed are the two things that most often hold a seller back.</p>
+            <h2>Running a Hornbach account without dropping the project</h2>
+            <p className="lead">Stock that moves with the weather, questions from people holding a tape measure, and deliveries that need a pallet rather than a jiffy bag. This is the unglamorous layer we own every week.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="hor-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Hornbach.</p>
+          <p className="hor-closing">The same weekly discipline sits behind our <Link href="/ecommerce-management/">eCommerce management</Link> service; here it is tuned to pallets, projects and German paperwork.</p>
         </div>
       </section>
 
@@ -845,10 +845,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-box-open" center>
-              Catalog
+              Technical Catalogue
             </Pill>
-            <h2>Hornbach listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded on Hornbach, because curated acceptance and specification-led comparison both judge the listing before the shopper does.</p>
+            <h2>Specifications a German renovator can build from</h2>
+            <p className="lead">German project shoppers read the technical table before the headline. Thread size, load rating, coverage per litre, battery platform, frost resistance — leave one out and a competitor who stated it takes the order.</p>
           </div>
           <div className="hor-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function HornbachSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hor-closing">On the last few brands we took on, most listings were missing the detail shoppers compare on. Adding it is usually free conversion and fewer returns.</p>
+          <p className="hor-closing">Free conversion usually hides in the technical table: coverage, compatibility and delivered dimensions added once, returns avoided all season.</p>
         </div>
       </section>
 
@@ -867,13 +867,13 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-magnifying-glass" center>
-              Organic
+              Found by Renovators
             </Pill>
-            <h2>Hornbach search &amp; organic visibility</h2>
-            <p className="lead">Hornbach discovery mixes site search, category browsing, events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Hornbach search: Akkuschrauber, not marketing speak</h2>
+            <p className="lead">Search on Hornbach starts in German and often in trade vocabulary: Akkuschrauber, Trockenbau, Feinsteinzeug, Balkonkraftwerk. We build titles and attributes around those terms, then localise properly for Dutch, Czech or Romanian storefronts instead of machine-translating a German feed.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="hor-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="hor-closing">On-site search and Google reward different things in German too. Our web-side method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,13 +882,13 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-bullseye" center>
-              Paid
+              Seasonal Demand
             </Pill>
-            <h2>Hornbach advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Hornbach centre on events, seasonal campaigns and sponsored visibility where eligible. Timing them to spring garden season, summer outdoor living, autumn renovation, heating season and Black Friday tools events matters more than spend.</p>
+            <h2>Promotions timed to weather, not to your quarter</h2>
+            <p className="lead">Demand here is meteorological. The first warm weekend empties garden furniture; the first cold snap moves heaters and insulation. Paid and promotional activity has to be ready before the forecast turns, and priced so bulky freight does not swallow the margin.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="hor-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="hor-closing">Event spend is only one lever; the wider paid-media approach is explained on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -897,10 +897,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-camera" center>
-              Creative
+              Images That Measure Up
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in Hornbach comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Show the shed, the slab and the fitting at true scale</h2>
+            <p className="lead">A white-background packshot tells nobody whether the shed fits the slab or the tap suits the pipework. Dimension diagrams, installed photography and what-is-in-the-box shots do the persuading — and prevent the most expensive returns in retail.</p>
           </div>
           <div className="hor-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function HornbachSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="hor-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="hor-closing">Dimension diagrams, installed shots and seasonal sets come from the process on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -926,10 +926,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
-              Conversion
+              From Plan to Purchase
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Hornbach, specification clarity, price and availability do much of the selling.</p>
+            <h2>Turning a project list into a complete Hornbach basket</h2>
+            <p className="lead">The product is rarely the whole purchase. Tiles need adhesive, grout and spacers; a drill needs batteries and bits; decking needs substructure and screws. Conversion work on Hornbach means merchandising the whole job, honestly.</p>
           </div>
           <div className="hor-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function HornbachSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hor-closing hor-closing-navy">A brand that only trades during events quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="hor-closing hor-closing-navy">Discounting tiles while forgetting the adhesive is how baskets stay small. Attach the job first; cut the price only when the maths says so.</p>
         </div>
       </section>
 
@@ -962,10 +962,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-shield-halved" center>
-              Health
+              Seller Standing
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. On Hornbach, ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Delivery, returns and compliance kept under watch</h2>
+            <p className="lead">Ratings on a project retailer are earned in the driveway as much as on the product page. We watch dispatch, pallet delivery, damage rates and document expiry dates so small failures never become a delisting conversation.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,10 +976,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-compass" center>
-              Campaigns
+              The German Project Year
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Hornbach year concentrates around spring garden season, summer outdoor living, autumn renovation, heating season and Black Friday tools events. Planning range and stock around those moments decides a large share of the year.</p>
+            <h2>Spring garden to heating season: the Hornbach calendar</h2>
+            <p className="lead">Garden in spring, outdoor living and cooling in summer, renovation and insulation in autumn, heating through winter — with tool and workshop gifting layered on top. Ranges planned a season ahead win; ranges listed when the sun comes out queue behind everyone else.</p>
           </div>
           <div className="hor-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function HornbachSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hor-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating them as normal weeks is the common mistake.</p>
+          <p className="hor-closing">A warm March rewards whoever stocked in January. Seasonal readiness, not last-minute markdowns, is the Hornbach advantage.</p>
         </div>
       </section>
 
@@ -1008,10 +1008,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-diagram-project" center>
-              How It Works
+              Route to Market
             </Pill>
-            <h2>Our Hornbach growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else on Hornbach can start until the brand is approved and products are shoppable.</p>
+            <h2>How to sell on Hornbach, step by honest step</h2>
+            <p className="lead">There is no self-service shortcut worth trusting. The route is a credible range case, a complete GPSR and EPR file, a German catalogue that passes scrutiny, and a delivery model that survives a pallet of tiles.</p>
           </div>
           <div className="hor-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function HornbachSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hor-closing">Promoting a thin catalogue harder is the most common wasted effort on Hornbach. The foundations come first.</p>
+          <p className="hor-closing">Promoting a range whose LUCID number or delivery promise is shaky just fails faster. Foundations, then noise.</p>
         </div>
       </section>
 
@@ -1031,14 +1031,14 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-map-location-dot" center>
-              Fit
+              Pick Your Priority
             </Pill>
-            <h2>Hornbach services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>What do you need from Hornbach this season?</h2>
+            <p className="lead">Tell us the outcome and the season it has to land in. Most brands need two of these rows done well, not all eight at once.</p>
           </div>
           <div className="hor-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>Your project</h4>
+            <h4>What we put on the bench</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`hor-compare-row${i % 2 === 1 ? " hor-compare-row-alt" : ""}`} key={r.goal}>
@@ -1054,10 +1054,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-award" center>
-              Why Us
+              Why Dazzle Commerce
             </Pill>
-            <h2>Why choose us for Hornbach</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>A DIY operator, not a generic marketplace agency</h2>
+            <p className="lead">We will tell you when Hornbach is the wrong first channel, when your packaging registration is missing, and when freight makes a hero product unprofitable. That candour is the service.</p>
           </div>
           <div className="hor-why-grid">
             {whyUs.map((w) => (
@@ -1075,10 +1075,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-chart-line" center>
-              Proof
+              Illustrative Scenarios
             </Pill>
-            <h2>Hornbach results &amp; case studies</h2>
-            <p className="lead">Three EU brands with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Hornbach scenarios, not borrowed case studies</h2>
+            <p className="lead">These are illustrative examples of the work and the direction of travel it typically produces — not named clients, not audited figures, and not a promise about your range. Your numbers come from your audit.</p>
           </div>
           <div className="hor-case-grid">
             {cases.map((c) => (
@@ -1088,19 +1088,19 @@ export default function HornbachSellerManagementPage() {
                 <Image className="hor-case-img" src={c.img} alt={c.alt} width={1920} height={1280} />
                 <h4 className="hor-case-gallery">{c.gallery}</h4>
                 <div>
-                  <p className="hor-case-label">CHALLENGE</p>
+                  <p className="hor-case-label">THE SNAG</p>
                   <p>{c.challenge}</p>
                 </div>
                 <div>
-                  <p className="hor-case-label">SERVICES</p>
+                  <p className="hor-case-label">WORK DONE</p>
                   <p>{c.services}</p>
                 </div>
                 <div>
-                  <p className="hor-case-label">STRATEGY</p>
+                  <p className="hor-case-label">THE FIX</p>
                   <p>{c.strategy}</p>
                 </div>
                 <div>
-                  <p className="hor-case-label">RESULT</p>
+                  <p className="hor-case-label">DIRECTION</p>
                   <p>{c.result}</p>
                 </div>
                 <div className="hor-case-metrics">
@@ -1116,10 +1116,10 @@ export default function HornbachSellerManagementPage() {
           </div>
           <div className="btn-row hor-case-btns">
             <Link className="btn" href="/case-studies/">
-              Read the full case studies
+              Read our case studies
             </Link>
             <Link className="btn btn-outline" href="/portfolio/">
-              See the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              Browse the portfolio <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -1130,10 +1130,10 @@ export default function HornbachSellerManagementPage() {
         <div className="container">
           <div className="hor-head">
             <Pill icon="fa-solid fa-circle-question" center>
-              FAQs
+              Hornbach Questions
             </Pill>
-            <h2>Hornbach FAQs</h2>
-            <p className="lead">Eight questions that come up in most Hornbach conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Hornbach seller fees, eligibility and other FAQs</h2>
+            <p className="lead">Eligibility, Hornbach seller fees, LUCID registration and pallet delivery — the questions German and international brands ask us first. More general answers live on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,14 +1142,14 @@ export default function HornbachSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section hor-page final-cta-blue hor-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Hornbach</h2>
-          <p className="lead">Book a Hornbach audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Before you approach Hornbach, know where you stand</h2>
+          <p className="lead">Ask for a Hornbach readiness audit and we will score your range fit, GPSR and EPR paperwork, German product data, bulky-delivery economics and seasonal timing — then name the two fixes that matter most, whether you hire us or not.</p>
           <div className="btn-row hor-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Hornbach audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Get my Hornbach readiness audit
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
-              See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+              View packages and fees <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
           </div>
         </div>

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "ExportHub B2B Agency | Export Lead Generation for Suppliers",
-  description: "ExportHub agency services for manufacturers and exporters: ExportHub storefront and product listings, buyer-lead generation, inquiry management and membership strategy for global trade.",
+  title: "ExportHub B2B Agency | Trade Leads for Exporters",
+  description: "Turn ExportHub listings and trade leads into qualified buyer talks: storefront, MOQ clarity and lead filtering. Get an honest exporter audit.",
   alternates: { canonical: "https://dazzlecommerce.com/exporthub-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/exporthub-b2b-agency/",
     siteName: "Dazzle Commerce",
-    title: "ExportHub B2B Agency | Export Lead Generation for Suppliers",
-    description: "ExportHub agency services for manufacturers and exporters: ExportHub storefront and product listings, buyer-lead generation, inquiry management and membership strategy for global trade.",
+    title: "ExportHub B2B Agency | Trade Leads for Exporters",
+    description: "Turn ExportHub listings and trade leads into qualified buyer talks: storefront, MOQ clarity and lead filtering. Get an honest exporter audit.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ExportHub B2B Agency | Export Lead Generation for Suppliers",
-    description: "ExportHub agency services for manufacturers and exporters: ExportHub storefront and product listings, buyer-lead generation, inquiry management and membership strategy for global trade.",
+    title: "ExportHub B2B Agency | Trade Leads for Exporters",
+    description: "Turn ExportHub listings and trade leads into qualified buyer talks: storefront, MOQ clarity and lead filtering. Get an honest exporter audit.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,129 +31,306 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "What is ExportHub and who buys there?",
-    "a": "ExportHub is a B2B marketplace where importers, distributors and sourcing agents search for products and suppliers and post buying requirements, with strong supply from India and buyers across the Middle East, Africa, Europe and the Americas."
+    "q": "How do I sell on ExportHub?",
+    "a": "You open a supplier storefront, list products with specifications and minimum order quantities, respond to buyer inquiries and matching trade leads, then negotiate samples, price and shipment directly. ExportHub is the introduction; contracts, payment and logistics remain yours to arrange safely."
   },
   {
-    "q": "How do ExportHub memberships and fees work?",
-    "a": "Free listings exist alongside paid membership and promotional products that raise visibility and lead access; pricing depends on tier and term. We model cost per qualified inquiry on the actual package before recommending spend."
+    "q": "What are ExportHub seller fees and membership costs?",
+    "a": "Free registration generally exists, with paid membership and verification or visibility tiers sold in packages whose price and inclusions change over time. We check the current offer, what lead access it really unlocks and whether your category justifies it before you pay."
   },
   {
-    "q": "Will ExportHub guarantee export orders?",
-    "a": "No platform can. ExportHub provides exposure and inquiries; orders depend on your pricing, MOQ, certifications, samples and response speed. We optimize each factor and report honestly."
+    "q": "Who is eligible to list on ExportHub?",
+    "a": "Manufacturers, exporters, wholesalers and trading companies with a real business identity and products they can ship internationally. If you cannot handle export documentation, samples and freight quotations, fix that before listing anywhere."
   },
   {
-    "q": "How is lead quality on ExportHub?",
-    "a": "Mixed, as on all open B2B platforms. Listings that state MOQ, certifications and target markets, plus a fast qualification routine, separate genuine importers from casual enquirers."
+    "q": "Are ExportHub trade leads genuine?",
+    "a": "Some are excellent, many are vague, and a minority are junk or worse. That is true of every open trade-lead platform. We score leads on company evidence, quantity, destination and specificity, and we teach your team the fraud patterns to refuse."
   },
   {
-    "q": "Why are we listed but getting no inquiries?",
-    "a": "Usually incomplete listings: missing specifications, no MOQ or packaging detail, weak imagery, or keywords buyers never type. Importers shortlist quickly and skip thin listings."
+    "q": "Does ExportHub guarantee orders or payment?",
+    "a": "No. There is no checkout holding your money, so use normal export safeguards: verified buyer identity, sensible payment terms, inspection and documentation. Anyone promising guaranteed orders from a directory is selling something else."
   },
   {
-    "q": "What documentation should we prepare?",
-    "a": "Business registration, export credentials and product certifications relevant to your target markets. Verified, documented profiles convert inquiries at a higher rate."
+    "q": "What do ExportHub verification tiers actually do?",
+    "a": "Generally they signal that business details have been checked to some level and may improve placement or lead access. A badge helps a buyer shortlist you; it does not replace specifications, samples or a fast, professional reply."
   },
   {
-    "q": "Who owns the ExportHub account and leads?",
-    "a": "You do, always — account, listings, inquiry history and buyer contacts belong to your business."
+    "q": "Which products suit ExportHub best?",
+    "a": "Exportable lines with clear specifications and container-or-carton economics — textiles, handicrafts, auto parts, food ingredients, building materials and similar. Highly regulated or service-only offers usually do better elsewhere."
   },
   {
-    "q": "Can ExportHub run alongside IndiaMART and TradeWheel?",
-    "a": "Yes. One catalogue and inquiry pipeline can serve domestic and export B2B channels together, with listings tailored to each audience."
+    "q": "Should ExportHub run alongside Alibaba?",
+    "a": "Often as a second net, yes, provided one catalogue and one lead-scoring system serve both. Duplicate effort with different prices on each platform is how exporters confuse the very buyers they want."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-globe",
-    "value": "Global",
-    "label": "Buyer reach"
+    "value": "Trade leads",
+    "label": "Filtered hard"
   },
   {
     "icon": "fa-solid fa-envelope-open-text",
-    "value": "Export",
-    "label": "Buying leads"
+    "value": "Storefront",
+    "label": "Products and MOQ"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Faster",
-    "label": "Inquiry response"
+    "value": "Verified",
+    "label": "Tiers explained"
   },
   {
     "icon": "fa-solid fa-handshake",
-    "value": "Trusted",
-    "label": "Supplier profile"
+    "value": "Off-platform",
+    "label": "Deals close there"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: ExportHub delivers buyer inquiries, not orders — we build the listings and response system that turn leads into quotes",
-  "Listings written for how importers search: specifications, MOQ, certifications, packaging and trade terms up front",
-  "Membership and promotion spend judged on qualified inquiries by market, not vanity traffic"
+  "ExportHub connects exporters with buyer inquiries and trade leads — it does not hold payment or guarantee an order, and we plan around that",
+  "Listings written with MOQ, FOB terms, lead times and packaging, so serious importers can judge fit in seconds",
+  "Lead filtering built in from day one, because raw trade-lead volume always contains noise, resellers and the occasional fraud attempt"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { "icon": "fa-solid fa-door-closed", "title": "Profile never completed", "body": "A bare company page with no verification, certifications or export history." },
-  { "icon": "fa-solid fa-file-circle-exclamation", "title": "Specifications missing", "body": "Listings without dimensions, materials, standards or packaging detail." },
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Keywords buyers don't search", "body": "Internal product codes instead of the terms importers type." },
-  { "icon": "fa-solid fa-camera", "title": "Photos below trade bar", "body": "Dark factory snapshots beside competitors' clean product imagery." },
-  { "icon": "fa-solid fa-envelope", "title": "Inquiries answered late", "body": "Buying leads replied to days later, after competitors have quoted." },
-  { "icon": "fa-solid fa-tags", "title": "No MOQ or trade terms", "body": "Buyers unable to judge fit, so they never inquire at all." },
-  { "icon": "fa-solid fa-certificate", "title": "Certifications unproven", "body": "CE, ISO or test claims with no documents uploaded to back them." },
-  { "icon": "fa-solid fa-globe", "title": "Wrong markets targeted", "body": "Listings aimed everywhere, converting nowhere in particular." },
-  { "icon": "fa-solid fa-comments", "title": "Weak quote follow-up", "body": "One price sent, then silence while the buyer decides elsewhere." },
-  { "icon": "fa-solid fa-box-open", "title": "Catalogue out of date", "body": "Discontinued lines listed, new products never added." },
-  { "icon": "fa-solid fa-chart-pie", "title": "No lead-quality view", "body": "Inquiries counted, never qualified, so spend cannot be judged." },
-  { "icon": "fa-solid fa-layer-group", "title": "Marketplaces in silos", "body": "ExportHub, Alibaba and trade shows run separately with no shared pipeline." }
+  {
+    "icon": "fa-solid fa-door-closed",
+    "title": "Listings with no MOQ",
+    "body": "Importers cannot tell whether you sell cartons or containers, so the serious ones move on."
+  },
+  {
+    "icon": "fa-solid fa-file-circle-exclamation",
+    "title": "Price with no terms",
+    "body": "A number without FOB port, packaging or validity invites arguments, not orders."
+  },
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Photos borrowed from the internet",
+    "body": "Buyers recognise catalogue images instantly and assume the factory may not exist."
+  },
+  {
+    "icon": "fa-solid fa-camera",
+    "title": "Every trade lead chased",
+    "body": "Sales hours burned on vague, anonymous requests while a real importer waits."
+  },
+  {
+    "icon": "fa-solid fa-envelope",
+    "title": "No fraud filter",
+    "body": "Advance-fee and fake-order patterns reaching staff who were never briefed."
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Samples handled casually",
+    "body": "No sample price, courier policy or follow-up, so interest dies at the first test."
+  },
+  {
+    "icon": "fa-solid fa-certificate",
+    "title": "Specifications missing",
+    "body": "Materials, sizes, HS code and certifications absent where buyers compare suppliers."
+  },
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Storefront with no factory",
+    "body": "Products listed, but no capacity, lines or quality process to believe in."
+  },
+  {
+    "icon": "fa-solid fa-comments",
+    "title": "Replies days later",
+    "body": "Trade leads are shared; the first credible quotation usually frames the deal."
+  },
+  {
+    "icon": "fa-solid fa-box-open",
+    "title": "Membership bought on hope",
+    "body": "A paid tier purchased before listings could convert the free traffic."
+  },
+  {
+    "icon": "fa-solid fa-chart-pie",
+    "title": "Countries targeted at random",
+    "body": "Visibility spread across markets with no freight route or compliance fit."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "No record of lead quality",
+    "body": "Inquiries counted monthly, never traced to samples, quotes or shipments."
+  }
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { "num": "01", "icon": "fa-solid fa-gears", "title": "ExportHub Account Management", "body": "Profile, membership and the weekly inquiry and listing rhythm.", "href": "/ecommerce-management/" },
-  { "num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Product Listing & Catalog Management", "body": "Specifications, MOQ, certifications and imagery completed to trade standard." },
-  { "num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "ExportHub SEO & Buyer Discovery", "body": "Keyword research for how global buyers search products and suppliers.", "href": "/ecommerce-seo/" },
-  { "num": "04", "icon": "fa-solid fa-envelope-open-text", "title": "Buying-Lead Generation", "body": "Lead targeting, inquiry qualification and quote follow-up systems." },
-  { "num": "05", "icon": "fa-solid fa-rectangle-ad", "title": "ExportHub Promotion & Visibility", "body": "Membership tiers and promotional placements modelled against qualified leads.", "href": "/ecommerce-ppc/" },
-  { "num": "06", "icon": "fa-solid fa-camera", "title": "Photography & Creative", "body": "Product, factory and certification imagery that builds buyer trust.", "href": "/ecommerce-creative-content/" },
-  { "num": "07", "icon": "fa-solid fa-arrow-up-right-dots", "title": "Inquiry Conversion Optimization", "body": "Response templates, quote structure and sample follow-up.", "href": "/conversion-rate-optimization/" },
-  { "num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & Export Expansion", "body": "Lead quality by market and category, plus routes across B2B channels.", "href": "/ecommerce-marketing/" }
+  {
+    "num": "01",
+    "icon": "fa-solid fa-gears",
+    "title": "ExportHub Storefront Management",
+    "body": "Company profile, verification documents and product range kept credible.",
+    "href": "/ecommerce-management/"
+  },
+  {
+    "num": "02",
+    "icon": "fa-solid fa-boxes-stacked",
+    "title": "Export Product Listings",
+    "body": "Specifications, MOQ, packaging, lead time and terms on every line."
+  },
+  {
+    "num": "03",
+    "icon": "fa-solid fa-magnifying-glass-chart",
+    "title": "Buyer Keyword Research",
+    "body": "Terms importers search by product, material and application.",
+    "href": "/ecommerce-seo/"
+  },
+  {
+    "num": "04",
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "Trade-Lead Filtering",
+    "body": "Scoring, fraud checks and fast replies to the leads worth having."
+  },
+  {
+    "num": "05",
+    "icon": "fa-solid fa-rectangle-ad",
+    "title": "Membership Tier Advice",
+    "body": "Paid packages weighed against qualified inquiries, not lead counts.",
+    "href": "/ecommerce-ppc/"
+  },
+  {
+    "num": "06",
+    "icon": "fa-solid fa-camera",
+    "title": "Factory and Product Photography",
+    "body": "Your lines, your packing, your people — evidence buyers trust.",
+    "href": "/ecommerce-creative-content/"
+  },
+  {
+    "num": "07",
+    "icon": "fa-solid fa-arrow-up-right-dots",
+    "title": "Sample-to-Order Conversion",
+    "body": "Sample policy, quotation structure and follow-up until a decision.",
+    "href": "/conversion-rate-optimization/"
+  },
+  {
+    "num": "08",
+    "icon": "fa-solid fa-chart-column",
+    "title": "Export Market Reporting",
+    "body": "Leads, samples and quotes by country, with weak markets named.",
+    "href": "/ecommerce-marketing/"
+  }
 ];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
 const catalogCards: OpsCard[] = [
-  { "icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Keyword research from global buyer search behaviour", "Competitor supplier and price-position analysis", "Certification and documentation requirements by market"] },
-  { "icon": "fa-solid fa-align-left", "title": "Listing Content", "items": ["Titles with product, material and application clear", "Full specifications, MOQ, lead time and trade terms", "Certifications and test reports uploaded and referenced", "Copy written for importers comparing suppliers"] },
-  { "icon": "fa-solid fa-sitemap", "title": "Catalogue Structure", "items": ["Product groups matched to how buyers browse categories", "Variants by size, grade and specification", "Company profile with factory, capacity and export history", "Seasonal and new-line architecture kept current"] },
-  { "icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Inquiry tracking by listing, keyword and market", "Unqualified-lead analysis feeding listing fixes", "Slow listings re-written or retired on a cycle", "Continuous updates on a documented cadence"] }
+  {
+    "icon": "fa-solid fa-magnifying-glass",
+    "title": "Range Triage",
+    "items": [
+      "Lines with real export economics selected",
+      "Compliance and certification needs per market",
+      "Competitor MOQ and price positioning checked"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-align-left",
+    "title": "Listings Importers Can Use",
+    "items": [
+      "Materials, dimensions and HS code stated",
+      "MOQ, FOB port and lead time up front",
+      "Packaging and carton details included",
+      "Customisation limits said plainly"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-sitemap",
+    "title": "Storefront Credibility",
+    "items": [
+      "Factory, capacity and quality process shown",
+      "Verification documents kept current",
+      "Main markets and ports named",
+      "Contacts who answer export email"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "title": "Range Upkeep",
+    "items": [
+      "Seasonal lines refreshed before buying windows",
+      "Dead listings retired, winners expanded",
+      "Prices and terms reviewed as freight moves",
+      "New products launched with samples ready"
+    ]
+  }
 ];
 
 const operationsLists: string[][] = [
-  ["Account management — profile, verification and membership", "Catalogue maintenance and new-line additions included", "Competitor and market monitoring across B2B platforms"],
-  ["Inquiry inbox coverage within one business day", "Quote, sample and follow-up coordination", "Buyer communication in professional trade English"],
-  ["Promotion and featured-listing maintenance", "Reporting on inquiries, qualification rate and quote pipeline", "Weekly optimization queued by lead impact"]
+  [
+    "Storefront and listings maintained weekly",
+    "Verification status and documents watched",
+    "Competitor offers checked in your categories"
+  ],
+  [
+    "Trade leads scored before sales see them",
+    "Real inquiries answered within a business day",
+    "Fraud patterns blocked and logged"
+  ],
+  [
+    "Samples and quotations tracked to outcome",
+    "Monthly note on lead quality by country",
+    "Fixes ordered by export value"
+  ]
 ];
 
 const organicLists: string[][] = [
-  ["Keyword research from buyer search behaviour", "Title optimization with product and application terms up front", "Attribute and specification completeness feeding search filters"],
-  ["Category placement done properly", "Imagery quality as a click-through factor in results", "Verified profile and certifications as trust inputs"],
-  ["MOQ and price position against comparable suppliers", "Listings refreshed ahead of trade seasons", "Competitor tracking across B2B marketplaces"]
+  [
+    "Importer search terms per product",
+    "Material and application synonyms",
+    "Category placement done precisely"
+  ],
+  [
+    "Specification completeness for filters",
+    "MOQ and port clarity as click factors",
+    "Verification and factory proof visible"
+  ],
+  [
+    "Fresh listings before buying seasons",
+    "Photography that survives comparison",
+    "Rival storefronts re-checked quarterly"
+  ]
 ];
 
 const paidLists: string[][] = [
-  ["Membership tier selection modelled on cost per qualified inquiry", "Featured and promotional listings tested by category", "Buying-lead targeting by market and product fit"],
-  ["Campaign timing around trade fairs and sourcing seasons", "Trade-grade creative and copy for every placement", "Launch support separated from evergreen listings"],
-  ["Spend split across ExportHub, Alibaba and Made-in-China", "Promotion measured on qualified inquiries, not clicks", "Budget reallocated by lead quality each quarter"]
+  [
+    "Current membership tiers compared honestly",
+    "Lead access in each package verified",
+    "Free listings fixed before any upgrade"
+  ],
+  [
+    "Visibility tested in proven categories",
+    "Contract length and renewal questioned",
+    "No tier bought for a badge alone"
+  ],
+  [
+    "Cost per qualified inquiry reported",
+    "Countries cut when leads stay poor",
+    "Budget shared sensibly with Alibaba"
+  ]
 ];
 
 const healthLists: string[][] = [
-  ["Profile verification and certification status monitoring", "Listing status — rejected or incomplete products", "Inquiry response-time tracking"],
-  ["Quote and sample follow-up monitoring", "Lead qualification rate by market and category", "Competitor pricing and MOQ monitoring"],
-  ["Documentation and compliance maintenance", "Trade-fair and sourcing-season calendar awareness", "Operational reporting with an exception list, not a data dump"]
+  [
+    "Verification and certificate expiry",
+    "Listing rejections or missing fields",
+    "Price and freight terms going stale"
+  ],
+  [
+    "Lead response time and score",
+    "Sample-to-quote conversion",
+    "Fraud attempts logged and briefed"
+  ],
+  [
+    "Buying-season and fair calendars",
+    "Competitor MOQ movements",
+    "Exceptions monthly, in plain language"
+  ]
 ];
 
 type CreativeTile = { img: string; alt: string; title: string };
@@ -161,107 +338,264 @@ type CreativeTile = { img: string; alt: string; title: string };
 const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/mic-tile-factory.webp",
-    "alt": "A modern factory floor with production lines",
-    "title": "Factory capability"
+    "alt": "Production lines in an export factory",
+    "title": "Your factory"
   },
   {
     "img": "/images/mic-tile-main.webp",
-    "alt": "Products arranged for a B2B catalogue photograph",
-    "title": "Product catalogue"
+    "alt": "Export products photographed with packaging",
+    "title": "Products and cartons"
   },
   {
     "img": "/images/mic-tile-cert.webp",
-    "alt": "Certification documents and quality seals",
-    "title": "Certifications & compliance"
+    "alt": "Test reports and export certificates",
+    "title": "Compliance"
   },
   {
     "img": "/images/mic-tile-quality.webp",
-    "alt": "Quality inspection of finished products",
-    "title": "Quality control"
+    "alt": "Pre-shipment quality inspection",
+    "title": "Inspection"
   },
   {
     "img": "/images/b2b-capabilities.webp",
-    "alt": "A team reviewing manufacturing capabilities",
-    "title": "Supplier capabilities"
+    "alt": "An export team reviewing buyer requirements",
+    "title": "Export desk"
   },
   {
     "img": "/images/b2b-demand.webp",
-    "alt": "Charts showing global product demand",
-    "title": "Global buyer demand"
+    "alt": "Demand charts by destination country",
+    "title": "Destination demand"
   },
   {
     "img": "/images/mic-tile-packaging.webp",
-    "alt": "Export packaging prepared for shipment",
-    "title": "Export packaging"
+    "alt": "Cartons palletised for container loading",
+    "title": "Container-ready"
   },
   {
     "img": "/images/mic-tile-video.webp",
-    "alt": "Filming a factory tour video",
-    "title": "Factory video tours"
+    "alt": "Filming a factory tour for distant buyers",
+    "title": "Factory film"
   }
 ];
 
 const creativeLists: string[][] = [
-  ["Clean product photography on plain backgrounds", "Specification and dimension graphics buyers can forward internally", "Factory, line and QC imagery that proves capacity", "Certification documents presented clearly"],
-  ["Company profile visuals matched to export markets", "Trade-fair and campaign creative", "Short factory and product videos for listings", "Catalogue PDFs buyers can download and share"]
+  [
+    "Real product photography, never borrowed",
+    "Packaging and carton shots buyers ask for",
+    "Line and QC imagery with captions",
+    "Certificates and test reports, legible"
+  ],
+  [
+    "Catalogue PDF for importer teams",
+    "Sample kit presentation",
+    "Short factory video with subtitles",
+    "Seasonal range sheets per market"
+  ]
 ];
 
 const journeyLabels = [
-  "Buyer search",
-  "Product listing",
-  "Inquiry",
-  "Quote & sample"
+  "Importer searches",
+  "Lead scored",
+  "Sample sent",
+  "Shipment agreed"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
-  { "title": "Positioning", "items": ["MOQ and price against comparable suppliers", "Target markets chosen, not everywhere at once", "Membership tier matched to category competition"] },
-  { "title": "Presentation", "items": ["Imagery that survives supplier comparison", "Specification and certification clarity", "Lead times and trade terms stated up front"] },
-  { "title": "Trust", "items": ["Verified company profile and documents", "Same-day inquiry responses", "Samples and references handled professionally"] },
-  { "title": "Retention", "items": ["Follow-up rhythm until the buyer decides", "Reorder and range-extension offers", "Reliability that earns the second order"] }
+  {
+    "title": "Fit in Seconds",
+    "items": [
+      "MOQ and terms impossible to miss",
+      "Specifications complete enough to quote",
+      "Markets and ports stated"
+    ]
+  },
+  {
+    "title": "Believability",
+    "items": [
+      "Your factory, not stock photos",
+      "Verification and documents current",
+      "Capacity claims you can defend"
+    ]
+  },
+  {
+    "title": "Speed",
+    "items": [
+      "Scored leads answered first",
+      "Quotation template with terms built in",
+      "Sample policy without negotiation theatre"
+    ]
+  },
+  {
+    "title": "Follow-Through",
+    "items": [
+      "Sample follow-up on a rhythm",
+      "Freight and document help offered",
+      "Reliability that earns the repeat container"
+    ]
+  }
 ];
 
-const campaignTimeline = ["Plan", "Profile & verification", "Catalogue ready", "Lead launch", "Trade season", "Post-season"];
+const campaignTimeline = [
+  "Storefront ready",
+  "Listings live",
+  "Leads scored",
+  "Buying season",
+  "Fairs and samples",
+  "Season review"
+];
 
 const campaignCards: OpsCard[] = [
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar", "items": ["Sourcing seasons and trade fairs planned ahead", "Ranges refreshed before buyer peaks", "Capacity and sample planning against inquiry spikes"] },
-  { "icon": "fa-solid fa-tags", "title": "Promotion Mechanics", "items": ["Featured listings with modelled cost per lead", "Membership upgrades tied to proven categories", "Competitor monitoring during sourcing peaks"] },
-  { "icon": "fa-solid fa-bullhorn", "title": "Campaign Traffic", "items": ["Visibility scaled for trade-fair windows", "Listing refresh ahead of buyer seasons", "New-line support inside peak traffic"] },
-  { "icon": "fa-solid fa-chart-line", "title": "Post-Season", "items": ["Cost per qualified inquiry by category", "Quote-to-order rate from campaign leads", "Learnings fed into the next season plan"] }
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Buying Windows",
+    "items": [
+      "Seasonal ranges ready before importers plan",
+      "Freight and capacity checked early",
+      "Sample stock prepared, not promised"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-tags",
+    "title": "Visibility Timing",
+    "items": [
+      "Listings refreshed ahead of peaks",
+      "Paid tier tested when buyers are active",
+      "Competitors watched through the season"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-bullhorn",
+    "title": "Fair Support",
+    "items": [
+      "Storefront ready when fair contacts search you",
+      "Catalogues and sample kits aligned",
+      "Leads from both sources scored together"
+    ]
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "Season Review",
+    "items": [
+      "Qualified leads and samples by country",
+      "Quotes won, lost and why",
+      "Next season range decided on evidence"
+    ]
+  }
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { "num": "01", "title": "Audit", "body": "Profile completeness, catalogue quality, keywords, certifications and inquiry handling. You keep the document either way." },
-  { "num": "02", "title": "Research", "body": "Buyer keyword and competitor research, plus a lead-economics model with membership costs in it." },
-  { "num": "03", "title": "Build the Strategy", "body": "A twelve-month plan around sourcing seasons, with named owners and target metrics." },
-  { "num": "04", "title": "Optimize & Implement", "body": "Fix profile, listings and response system before buying promotion." },
-  { "num": "05", "title": "Promote & Grow", "body": "Membership and featured visibility timed to buyer demand." },
-  { "num": "06", "title": "Monitor & Scale", "body": "Inquiries, qualification and quotes weekly, then scaling — more categories, or adjacent B2B channels." }
+  {
+    "num": "01",
+    "title": "Audit the storefront",
+    "body": "Listings, terms, verification and the last batch of leads, scored honestly. You keep the findings."
+  },
+  {
+    "num": "02",
+    "title": "Pick the exportable range",
+    "body": "Lines, markets and MOQs chosen on economics and compliance, not on everything you make."
+  },
+  {
+    "num": "03",
+    "title": "Rebuild the listings",
+    "body": "Specifications, packaging, FOB terms and real photography on every product that stays."
+  },
+  {
+    "num": "04",
+    "title": "Install lead scoring",
+    "body": "Fraud checks, triage and reply templates so sales time goes to real importers."
+  },
+  {
+    "num": "05",
+    "title": "Test membership if earned",
+    "body": "A paid tier only where free inquiries prove the category, with reporting agreed."
+  },
+  {
+    "num": "06",
+    "title": "Scale by country",
+    "body": "Markets producing samples and quotes get range and attention; noisy ones are dropped."
+  }
 ];
 
 const fitRows = [
-  { "goal": "Start generating export leads", "fit": "Profile, verification and catalogue built to trade standard." },
-  { "goal": "Fix listings that get no inquiries", "fit": "Specifications, keywords, MOQ and imagery completed." },
-  { "goal": "Improve buyer discovery", "fit": "ExportHub SEO plus category placement and profile trust signals." },
-  { "goal": "Qualify leads faster", "fit": "Inquiry triage, response templates and quote follow-up." },
-  { "goal": "Win sourcing seasons", "fit": "Listings and promotion ready before trade peaks." },
-  { "goal": "Prove credibility", "fit": "Certifications, factory imagery and verified documentation." },
-  { "goal": "Judge membership ROI", "fit": "Cost per qualified inquiry by category and market." },
-  { "goal": "Expand across B2B channels", "fit": "ExportHub alongside Alibaba and Made-in-China on one catalogue plan." }
+  {
+    "goal": "Plenty of leads, no real buyers",
+    "fit": "Scoring and fraud filtering before sales touch anything."
+  },
+  {
+    "goal": "Listings that draw price arguments",
+    "fit": "MOQ, FOB terms, packaging and validity stated properly."
+  },
+  {
+    "goal": "A membership renewal to judge",
+    "fit": "Tier inclusions checked against qualified inquiries received."
+  },
+  {
+    "goal": "Samples sent into silence",
+    "fit": "Sample policy and follow-up rhythm with owners."
+  },
+  {
+    "goal": "New export range to launch",
+    "fit": "Listings, photography and markets prepared together."
+  },
+  {
+    "goal": "Buyers doubting the factory exists",
+    "fit": "Real imagery, capacity and verification evidence."
+  },
+  {
+    "goal": "One good market, then the next",
+    "fit": "Country-by-country expansion on sample data."
+  },
+  {
+    "goal": "Alibaba already running",
+    "fit": "One catalogue and lead system across both platforms."
+  }
 ];
 
 const whyUs = [
-  { "icon": "fa-solid fa-globe", "title": "Global B2B Focus", "body": "ExportHub buyers shortlist on specification, MOQ and credibility; we build listings that win that comparison." },
-  { "icon": "fa-solid fa-handshake", "title": "Honest About Leads", "body": "ExportHub delivers inquiries, not orders; we say so and optimize everything after the inquiry." },
-  { "icon": "fa-solid fa-list-check", "title": "Specification Discipline", "body": "Product data treated as conversion work, not admin." },
-  { "icon": "fa-solid fa-envelope-open-text", "title": "Fast Inquiry Handling", "body": "Same-business-day responses, because the first credible quote usually wins." },
-  { "icon": "fa-solid fa-calendar-days", "title": "Trade Calendar Discipline", "body": "Sourcing seasons planned well ahead rather than reactively." },
-  { "icon": "fa-solid fa-chart-line", "title": "Lead-Quality Data", "body": "Qualification rate and quote pipeline drive decisions, not raw inquiry counts." },
-  { "icon": "fa-solid fa-file-invoice", "title": "Transparent Reporting", "body": "Cost per qualified inquiry — less flattering, more useful." },
-  { "icon": "fa-solid fa-layer-group", "title": "Multi-Channel Capability", "body": "ExportHub alongside Alibaba and Made-in-China, with one catalogue and pipeline." }
+  {
+    "icon": "fa-solid fa-globe",
+    "title": "Noise Admitted Up Front",
+    "body": "Open trade leads contain junk. Our first job is filtering, not celebrating volume."
+  },
+  {
+    "icon": "fa-solid fa-handshake",
+    "title": "Export Terms Fluency",
+    "body": "MOQ, FOB, HS codes and packaging treated as sales copy."
+  },
+  {
+    "icon": "fa-solid fa-list-check",
+    "title": "Fraud Briefing Included",
+    "body": "Your team learns the patterns before a fake order teaches them."
+  },
+  {
+    "icon": "fa-solid fa-envelope-open-text",
+    "title": "No Guaranteed Orders",
+    "body": "Directories introduce; samples, price and reliability close."
+  },
+  {
+    "icon": "fa-solid fa-calendar-days",
+    "title": "Tier Scepticism",
+    "body": "Badges and packages must earn their renewal."
+  },
+  {
+    "icon": "fa-solid fa-chart-line",
+    "title": "Sample Discipline",
+    "body": "The stage where most export interest quietly dies, managed."
+  },
+  {
+    "icon": "fa-solid fa-file-invoice",
+    "title": "Country Honesty",
+    "body": "Markets that do not convert get named and cut."
+  },
+  {
+    "icon": "fa-solid fa-layer-group",
+    "title": "Your Storefront, Your Leads",
+    "body": "Logins, catalogue and buyer history remain yours."
+  }
 ];
 
 type CaseStudy = {
@@ -281,76 +615,76 @@ type CaseStudy = {
 const cases: CaseStudy[] = [
   {
     "name": "Jaipur Handicrafts Export",
-    "sub": "ExportHub — handicrafts & home decor",
+    "sub": "Illustrative example — handicrafts exporter, Jaipur",
     "img": "/images/mic-case-weiland.webp",
-    "alt": "Jaipur catalogue photography upgrade",
-    "gallery": "Jaipur catalogue photography upgrade",
-    "challenge": "Beautiful products photographed poorly beside competitors' clean catalogue imagery.",
-    "services": "Creative, listings and keywords.",
-    "strategy": "Reshoot hero lines, complete specifications and MOQs, target Gulf and US buyers.",
-    "result": "Distributor inquiries up, sample conversion improved.",
+    "alt": "Illustrative listing rebuild",
+    "gallery": "Illustrative scenario",
+    "challenge": "Beautiful products, borrowed photos, no MOQ or carton details, and inquiries to match.",
+    "services": "Photography, terms and range triage.",
+    "strategy": "Real imagery, exportable lines only, packaging and lead times stated.",
+    "result": "Illustrative outcome: fewer messages, more importers who could actually order.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Clear",
+        "label": "MOQ and terms"
       },
       {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Real",
+        "label": "Photography"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Better",
+        "label": "Lead fit"
       }
     ]
   },
   {
     "name": "Ludhiana Auto Components",
-    "sub": "ExportHub — auto parts",
+    "sub": "Illustrative example — auto components, Ludhiana",
     "img": "/images/mic-case-kaisen.webp",
-    "alt": "Ludhiana specification rebuild",
-    "gallery": "Ludhiana specification rebuild",
-    "challenge": "Part listings without fitment or standards data buyers need to shortlist.",
-    "services": "Catalogue and documentation.",
-    "strategy": "Add fitment, materials and certification detail to every listing.",
-    "result": "Qualified RFQs from aftermarket distributors.",
+    "alt": "Illustrative lead scoring",
+    "gallery": "Illustrative scenario",
+    "challenge": "Sales drowning in vague trade leads while specific RFQs waited in the same inbox.",
+    "services": "Scoring, fraud checks and templates.",
+    "strategy": "Leads ranked by part, quantity and destination; junk blocked.",
+    "result": "Illustrative outcome: quotation time spent on buyers with drawings.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
+        "value": "Scored",
+        "label": "Every lead"
       },
       {
         "value": "Faster",
-        "label": "Response time"
+        "label": "Real replies"
       },
       {
-        "value": "Higher",
-        "label": "Quote rate"
+        "value": "Logged",
+        "label": "Fraud tries"
       }
     ]
   },
   {
     "name": "Surat Textile Mills",
-    "sub": "ExportHub — fabrics & garments",
+    "sub": "Illustrative example — textile mill, Surat",
     "img": "/images/mic-case-nordray.webp",
-    "alt": "Surat market-targeted lead programme",
-    "gallery": "Surat market-targeted lead programme",
-    "challenge": "Inquiries scattered across markets with no freight economics.",
-    "services": "Lead targeting and follow-up.",
-    "strategy": "Focus listings and promotion on serviceable markets with clear MOQs.",
-    "result": "Quote-to-sample rate up within one season.",
+    "alt": "Illustrative sample system",
+    "gallery": "Illustrative scenario",
+    "challenge": "Swatches posted worldwide with no policy, tracking or follow-up.",
+    "services": "Sample policy and conversion rhythm.",
+    "strategy": "Priced sample kits, courier rules and scheduled follow-up.",
+    "result": "Illustrative outcome: samples becoming quotations instead of souvenirs.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified inquiries"
-      },
-      {
-        "value": "Faster",
-        "label": "Response time"
+        "value": "Tracked",
+        "label": "Samples"
       },
       {
         "value": "Higher",
         "label": "Quote rate"
+      },
+      {
+        "value": "Repeat",
+        "label": "Conversations"
       }
     ]
   }
@@ -398,8 +732,8 @@ export default function ExporthubB2bAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">ExportHub B2B Agency</Pill>
-              <h1>ExportHub Agency for Manufacturers & Exporters</h1>
-              <p className="lead">ExportHub is a B2B trade platform connecting manufacturers and exporters — with deep roots in Indian supply — to buyers searching for products and posting requirements worldwide. Like other trade directories, it generates inquiries rather than checkout orders: results come from complete listings, credible company profiles and disciplined follow-up. We build and run that presence so export leads become quoted, qualified conversations.</p>
+              <h1>ExportHub Agency for Manufacturers Chasing Real Buyers</h1>
+              <p className="lead">ExportHub is a global trade platform where manufacturers and exporters keep a storefront, list products and receive buyer inquiries and trade leads. It is not a checkout and it does not protect payment. Used well, it is a second net for importers your other channels miss; used casually, it is an inbox full of vague requests. We build listings serious buyers can act on and filter everything else before it reaches your sales team.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -418,7 +752,7 @@ export default function ExporthubB2bAgencyPage() {
               <div className="hero-img">
                 <Image
                   src="/images/b2b-capabilities.webp"
-                  alt="A warehouse team preparing export shipments"
+                  alt="An export factory packing cartons for an overseas buyer"
                   width={1920}
                   height={1280}
                   priority
@@ -449,8 +783,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>ExportHub seller challenges we solve</h2>
-            <p className="lead">ExportHub works best for exporters with clear MOQs and documentation; vague listings attract vague inquiries, and lead quality has to be qualified market by market.</p>
+            <h2>Why ExportHub leads disappoint exporters</h2>
+            <p className="lead">Disappointment on ExportHub usually has a cause: missing terms, borrowed photos or unfiltered leads. Twelve familiar ones, all within your control.</p>
           </div>
           <div className="exh-prob-grid">
             {problems.map((pr) => (
@@ -475,8 +809,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our ExportHub services</h2>
-            <p className="lead">Eight services covering the whole B2B lead operation. Profile credibility, listing completeness and inquiry handling gate everything else, so that is where the work starts.</p>
+            <h2>Storefront, listings and a lead filter</h2>
+            <p className="lead">Eight services with filtering near the front, because on an open trade platform the lead system matters as much as the listings.</p>
           </div>
           <div className="exh-services-grid">
             {services.map((sv) => (
@@ -487,7 +821,7 @@ export default function ExporthubB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="exh-closing">Selling B2B elsewhere too? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="exh-closing">Running a bigger net too? See <Link href="/alibaba-b2b-agency/">Alibaba</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 
@@ -498,11 +832,11 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Inquiry response speed and catalogue freshness are the two things that most often hold a supplier back.</p>
+            <h2>The weekly export desk</h2>
+            <p className="lead">Listings maintained, leads scored, samples tracked. The routine that separates an export channel from a hobby.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="exh-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to ExportHub.</p>
+          <p className="exh-closing">Same weekly discipline as our <Link href="/ecommerce-management/">eCommerce management</Link> service, pointed at export leads.</p>
         </div>
       </section>
 
@@ -513,8 +847,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because buyers shortlist suppliers from listings before any conversation starts.</p>
+            <h2>Listings an importer can quote from</h2>
+            <p className="lead">An importer comparing five suppliers needs MOQ, specifications and packaging now, not after three emails. This work puts it in the listing.</p>
           </div>
           <div className="exh-ops-grid">
             {catalogCards.map((c) => (
@@ -524,7 +858,7 @@ export default function ExporthubB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="exh-closing">On the last few exporters we took on, listings had no MOQ or lead time. Adding both is usually free inquiry quality.</p>
+          <p className="exh-closing">Adding MOQ, port and packaging to existing listings is free and usually transforms inquiry quality.</p>
         </div>
       </section>
 
@@ -535,11 +869,11 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>ExportHub search &amp; organic visibility</h2>
-            <p className="lead">ExportHub discovery mixes product search, category browsing, buying leads and supplier profiles. Keywords alone address one of four.</p>
+            <h2>Being found by buyers, not browsers</h2>
+            <p className="lead">Buyer search terms, precise categories and complete fields — visibility aimed at importers with quantities, not curious browsers.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="exh-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="exh-closing">Trade-platform search differs from Google; our web method sits on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -550,11 +884,11 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>ExportHub advertising &amp; paid growth</h2>
-            <p className="lead">Paid levers on ExportHub centre on membership tiers and featured visibility. Timing them to sourcing seasons matters more than spend.</p>
+            <h2>ExportHub seller fees and verification tiers</h2>
+            <p className="lead">Free registration, paid memberships and verification levels change over time, so we read the current package before recommending a rupee or dollar of it.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="exh-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="exh-closing">How we judge paid tiers anywhere is explained on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -565,8 +899,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in B2B comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography that proves the factory</h2>
+            <p className="lead">Your lines, your cartons, your inspection table. Distant buyers believe evidence and discount adjectives.</p>
           </div>
           <div className="exh-tiles-grid">
             {creativeTiles.map((t) => (
@@ -583,7 +917,7 @@ export default function ExporthubB2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="exh-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="exh-closing">Factory shoots and catalogue design come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -594,8 +928,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control the buyer, so optimization means everything upstream — and on ExportHub, specification clarity, credibility and response speed do much of the selling.</p>
+            <h2>From trade lead to container</h2>
+            <p className="lead">ExportHub supplies introductions of very mixed quality. Scoring, samples and follow-up decide what they become.</p>
           </div>
           <div className="exh-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -619,7 +953,7 @@ export default function ExporthubB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="exh-closing exh-closing-navy">A supplier that only chases inquiry volume drowns in unqualified leads. Building qualification into listings is often worth more.</p>
+          <p className="exh-closing exh-closing-navy">Lead volume is the easiest metric to inflate and the least useful to manage.</p>
         </div>
       </section>
 
@@ -630,8 +964,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Verification status, response times and lead quality affect buyer trust and pipeline directly.</p>
+            <h2>Verification, fraud and stale terms</h2>
+            <p className="lead">Expired documents, stale freight terms and unbriefed staff are quiet risks. We watch all three.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -644,8 +978,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The trade calendar concentrates around sourcing seasons and major trade fairs. Planning listings and promotion around them decides a large share of the year.</p>
+            <h2>Buying seasons and fair follow-up</h2>
+            <p className="lead">Importers plan seasons early and search after fairs. Presence timed to that rhythm beats year-round sameness.</p>
           </div>
           <div className="exh-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -665,7 +999,7 @@ export default function ExporthubB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="exh-closing">Sourcing peaks are won on catalogue and documentation preparation, not last-minute upgrades. Treating trade season as a normal month is the common mistake.</p>
+          <p className="exh-closing">Buying-season ranges are prepared while competitors are still refreshing last year’s photos.</p>
         </div>
       </section>
 
@@ -676,8 +1010,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our ExportHub growth process</h2>
-            <p className="lead">Six steps. Profile credibility and catalogue completeness sit at the front, because nothing else can start until buyers can find and trust you.</p>
+            <h2>How to sell on ExportHub without chasing junk</h2>
+            <p className="lead">Six steps from hopeful storefront to a scored pipeline, with paid membership deliberately near the end.</p>
           </div>
           <div className="exh-steps-grid">
             {steps.map((st) => (
@@ -688,7 +1022,7 @@ export default function ExporthubB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="exh-closing">Buying promotion for incomplete listings is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="exh-closing">Paying for a badge before listings can convert is the classic exporter waste.</p>
         </div>
       </section>
 
@@ -699,12 +1033,12 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>ExportHub services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Start from the exporter headache you have</h2>
+            <p className="lead">Junk leads, silent samples and renewal decisions are different problems. Choose the row that sounds like your week.</p>
           </div>
           <div className="exh-compare-head">
-            <h4>Business goal</h4>
-            <h4>How we help</h4>
+            <h4>Exporter headache</h4>
+            <h4>What we change</h4>
           </div>
           {fitRows.map((r, i) => (
             <div className={`exh-compare-row${i % 2 === 1 ? " exh-compare-row-alt" : ""}`} key={r.goal}>
@@ -722,8 +1056,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for ExportHub</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why manufacturers hire us for ExportHub</h2>
+            <p className="lead">Eight reasons, starting with admitting what open trade leads are really like.</p>
           </div>
           <div className="exh-why-grid">
             {whyUs.map((w) => (
@@ -743,8 +1077,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>ExportHub results &amp; case studies</h2>
-            <p className="lead">Three exporters with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative ExportHub scenarios</h2>
+            <p className="lead">Illustrative scenarios based on common exporter situations, clearly labelled — not client results or promised returns.</p>
           </div>
           <div className="exh-case-grid">
             {cases.map((c) => (
@@ -798,8 +1132,8 @@ export default function ExporthubB2bAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>ExportHub FAQs</h2>
-            <p className="lead">Eight questions that come up in most ExportHub conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>ExportHub questions, answered bluntly</h2>
+            <p className="lead">Eligibility, fees, verification and fraud, without varnish. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -808,8 +1142,8 @@ export default function ExporthubB2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section exh-page final-cta-blue exh-cta">
         <div className="container">
-          <h2>Find out what your company could do on ExportHub</h2>
-          <p className="lead">Book an ExportHub audit. We will review profile credibility, catalogue quality, keywords, certifications and inquiry handling, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Get your ExportHub leads scored</h2>
+          <p className="lead">Book an ExportHub audit. We will score your recent leads, read your listings as an importer would and name the first two fixes.</p>
           <div className="btn-row exh-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your ExportHub audit
