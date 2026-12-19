@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "Remote SEO Specialist role at an eCommerce management and marketing agency. Own technical, content and authority workstreams for Shopify and marketplace brands.";
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/careers/seo-specialist/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/careers/seo-specialist/",

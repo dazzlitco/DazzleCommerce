@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Dazzle Commerce",
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
     "How Dazzle Commerce collects, uses, shares and protects personal data, and the privacy rights available to visitors, clients and subscribers.",
   alternates: { canonical: "https://dazzlecommerce.com/privacy-policy/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/privacy-policy/",

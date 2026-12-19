@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sabaa Beauty on Working With Dazzle Commerce",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/testimonials/sabaa-beauty-review/",
   },
   openGraph: {
+    images: ogDefaultImages,
     locale: "en_US",
     siteName: "Dazzle Commerce",
     title: "Sabaa Beauty on Working With Dazzle Commerce",

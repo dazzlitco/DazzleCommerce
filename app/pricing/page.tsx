@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Pill } from "@/components/Pill";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Management Pricing & Packages | Dazzle Commerce",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "Transparent eCommerce management pricing. Three packages from $3,500/month covering store management, SEO, PPC, CRO and reporting. Free scoping audit.",
   alternates: { canonical: "https://dazzlecommerce.com/pricing/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/pricing/",

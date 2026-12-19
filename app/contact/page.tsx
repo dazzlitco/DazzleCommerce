@@ -3,6 +3,7 @@ import { Pill } from "@/components/Pill";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import ContactForm from "./ContactForm";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Contact Dazzle Commerce | Book a Free Strategy Call",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Talk to an eCommerce management and marketing specialist. Free store, ad account and marketplace audit, with a reply within one business day.",
   alternates: { canonical: "https://dazzlecommerce.com/contact/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/contact/",

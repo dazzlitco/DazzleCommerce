@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Pill } from "@/components/Pill";
 import PlatformLogo, { type PlatformLogoKey } from "@/components/PlatformLogo";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Agency Partner Program | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Partner with Dazzle Commerce: referral, white-label, technology and affiliate programmes for agencies, freelancers and platforms serving eCommerce brands.",
   alternates: { canonical: "https://dazzlecommerce.com/partners/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/partners/",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { ogDefaultImages } from "@/components/ogImage";
 
 // Route-level metadata wrapper: page.tsx is a client component, so it cannot
 // export `metadata` itself. Title/description/canonical/OG/Twitter are the
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "What it is like to work with our eCommerce management and marketing agency. Client testimonials by service, results snapshot and full case studies.",
   alternates: { canonical: "https://dazzlecommerce.com/testimonials/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/testimonials/",

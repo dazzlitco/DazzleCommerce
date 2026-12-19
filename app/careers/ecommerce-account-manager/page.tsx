@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "Remote eCommerce Account Manager role. Own client relationships and roadmaps across SEO, PPC, CRO and development pods at an eCommerce management agency.";
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/careers/ecommerce-account-manager/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/careers/ecommerce-account-manager/",

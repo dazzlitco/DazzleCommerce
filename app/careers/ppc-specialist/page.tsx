@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 const DESC =
   "Remote PPC Specialist role at an eCommerce marketing agency. Run Google, Shopping, PMax and Meta on margin-tiered structures for Shopify and marketplace brands.";
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/careers/ppc-specialist/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/careers/ppc-specialist/",

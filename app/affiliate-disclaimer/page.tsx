@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Affiliate Disclaimer | Dazzle Commerce",
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
     "Dazzle Commerce may earn commission from some links on this site. Where affiliate links appear, and the editorial rules that keep recommendations honest.",
   alternates: { canonical: "https://dazzlecommerce.com/affiliate-disclaimer/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/affiliate-disclaimer/",

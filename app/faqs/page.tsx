@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Pill } from "@/components/Pill";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Agency FAQs | Dazzle Commerce",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "Answers to 33 questions about eCommerce management and marketing services: scope, process, SEO, platforms, marketplaces, pricing, reporting and results.",
   alternates: { canonical: "https://dazzlecommerce.com/faqs/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/faqs/",
