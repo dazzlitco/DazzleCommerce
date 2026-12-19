@@ -6,175 +6,175 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "YouCan Agency | COD Store Management & Growth",
-  description: "YouCan agency for Moroccan and MENA COD sellers: Arabic and French stores, cash-on-delivery funnels, confirmation, couriers and ads — with honest platform ceilings.",
+  title: "YouCan Agency Morocco | COD Store Experts",
+  description: "YouCan agency for Moroccan sellers: COD stores and landing pages, Darija and French copy, confirmation calls, regional delivery and costs.",
   alternates: { canonical: "https://dazzlecommerce.com/youcan-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/youcan-agency/", siteName: "Dazzle Commerce",
-    title: "YouCan Agency | COD Store Management & Growth", description: "YouCan agency for Moroccan and MENA COD sellers: Arabic and French stores, cash-on-delivery funnels, confirmation, couriers and ads — with honest platform ceilings.",
+    title: "YouCan Agency Morocco | COD Store Experts", description: "YouCan agency for Moroccan sellers: COD stores and landing pages, Darija and French copy, confirmation calls, regional delivery and costs.",
   },
   twitter: {
-    card: "summary_large_image", title: "YouCan Agency | COD Store Management & Growth", description: "YouCan agency for Moroccan and MENA COD sellers: Arabic and French stores, cash-on-delivery funnels, confirmation, couriers and ads — with honest platform ceilings.",
+    card: "summary_large_image", title: "YouCan Agency Morocco | COD Store Experts", description: "YouCan agency for Moroccan sellers: COD stores and landing pages, Darija and French copy, confirmation calls, regional delivery and costs.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 
 const faqs: Faq[] = [
-  { q: "What is YouCan, and who is it for?", a: "YouCan is a store and selling platform born in Morocco and used across MENA cash-on-delivery markets, built around social advertising, landing pages, COD orders and local courier workflows. It suits COD sellers and small brands whose buyers pay at the door." },
-  { q: "How much does YouCan cost in general?", a: "Generally a subscription or plan-based charge that varies by tier and market, plus courier, COD collection, confirmation, ad and product costs. Fees change, and in COD the real cost is refusals and ads — we model cost per delivered order, not per order." },
-  { q: "Does YouCan bring me customers?", a: "No. Your ads, content and pages bring buyers; YouCan gives them somewhere to order. Anyone promising marketplace traffic from a storefront is selling something." },
-  { q: "What metrics actually run a COD business?", a: "Confirmation rate, delivery rate, refusal rate by city, product and campaign, courier remittance time, and profit per delivered order. We report those weekly and kill campaigns that produce orders nobody accepts." },
-  { q: "How do you reduce refusals?", a: "Fast phone or WhatsApp confirmation, honest product pages and delivery promises, address checks, courier selection by delivery rate, and offers that do not trick people into ordering. Trust converts twice in COD: at the click and at the door." },
-  { q: "Arabic, French or both?", a: "Whichever your buyers read, done properly in each. In Morocco that often means both, with dialect-aware ad copy and clean store copy — never one language machine-mirrored into the other." },
-  { q: "YouCan, Wuilt, ExpandCart or Shopify?", a: "YouCan for COD funnels and social selling in its markets; Wuilt for a simple Arabic store, Egypt especially; ExpandCart for deeper MENA commerce; Shopify for the global ecosystem. We match platform to how your buyers actually pay." },
-  { q: "Can a COD seller become a brand?", a: "Yes, and should: list building, repeat products, prepay incentives where trust allows, and a store that outlives any single winning product. We build that bridge before the product dies." },
+  { q: "How to start a YouCan store in Morocco?", a: "Choose the plan, connect a domain, build product pages in the Arabic, Darija or French your buyers actually read, price in dirhams with cash on delivery at the centre, agree delivery partners for Casablanca and the regions, and set up order confirmation by phone or WhatsApp before buying ads. YouCan removes code; confirmation and delivery still make the business." },
+  { q: "Who is YouCan for?", a: "Moroccan e-commerçants, Instagram and TikTok sellers and small brands across MENA who need COD-first stores and landing pages without developers. Complex catalogues, B2B or deep customisation should compare Shopify or ExpandCart before the ceiling surprises them." },
+  { q: "What does YouCan cost?", a: "Subscription by plan, domain, delivery and COD collection charges, confirmation time, ads and refused parcels. Card payment costs apply where used. We report dirhams kept per delivered order, because plan price is never the business cost." },
+  { q: "Why does confirmation matter so much in Morocco?", a: "COD buyers order easily and refuse easily. A short call or WhatsApp check of address, city and intent — in Darija where it helps — saves courier fees to Agadir and back for a parcel nobody wanted." },
+  { q: "YouCan, Wuilt, ExpandCart or Shopify?", a: "YouCan is rooted in Moroccan COD selling; Wuilt in Egyptian Arabic stores; ExpandCart goes deeper across MENA; Shopify offers the global ecosystem and assembly bill. Country, catalogue and team decide." },
+  { q: "What about Moroccan tax and status?", a: "Auto-entrepreneur or company, ICE, TVA and invoicing depend on your situation and turnover; a Moroccan comptable should set the frame. We keep orders, customers and records exportable and in your name." },
+  { q: "French, Arabic or Darija?", a: "By product and audience. Beauty in Casablanca, home goods in the regions and premium lines do not read alike. We test language on product pages and confirmation scripts rather than translating once and hoping." },
+  { q: "Can we sell beyond Morocco?", a: "Yes where delivery, COD collection, customs and returns genuinely work — Gulf demand is tempting and operationally different. We prove one country before flags multiply." },
 ];
 
 const heroStats = [
-  { icon: "fa-solid fa-money-bill-wave", value: "COD", label: "A system" },
-  { icon: "fa-solid fa-phone-volume", value: "Confirm", label: "Before dispatch" },
-  { icon: "fa-solid fa-bullhorn", value: "Social ads", label: "Funnels tested" },
-  { icon: "fa-solid fa-store", value: "Your store", label: "Your traffic" },
+  { icon: "fa-solid fa-money-bill-wave", value: "MAD + COD", label: "Dirhams at the door" },
+  { icon: "fa-solid fa-phone-volume", value: "Darija / français", label: "Language by audience" },
+  { icon: "fa-solid fa-bullhorn", value: "Casablanca → régions", label: "Delivery that reaches" },
+  { icon: "fa-solid fa-store", value: "Confirmation", label: "Calls before couriers" },
 ];
 
 const heroChecks = [
-  "Confirmation rate, delivery rate and refusal rate reported like revenue, because in COD they are revenue",
-  "Landing pages and offers tested against real ad traffic in Arabic and French, not translated templates",
-  "Honest scope: a COD selling machine, with a plan for the deeper store when brand and catalogue demand it",
+  "COD-first product pages and landing pages, with confirmation scripts in the language the buyer answers in",
+  "Delivery partners and fees tested city by city — Casablanca speed is not a promise to Oujda or Laâyoune",
+  "Dirhams kept after ads, courier, collection and refusals, with the Shopify ceiling named honestly",
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { icon: "fa-solid fa-language", title: "Orders are not sales", body: "COD order counts celebrated while delivery rate quietly halves them." },
-  { icon: "fa-solid fa-credit-card", title: "Confirmation skipped", body: "Parcels shipped to wrong numbers and changed minds." },
-  { icon: "fa-solid fa-bullhorn", title: "No traffic plan", body: "A store launched as if YouCan supplied buyers. It does not." },
-  { icon: "fa-solid fa-truck-fast", title: "Ad costs without delivery maths", body: "Cheap leads that never accept the parcel." },
-  { icon: "fa-solid fa-money-bill-wave", title: "Courier choice by price", body: "The cheapest courier delivering least and remitting slowest." },
-  { icon: "fa-solid fa-file-invoice", title: "Fake orders unfiltered", body: "Competitors and jokers shipped at your expense." },
-  { icon: "fa-solid fa-comments", title: "One product, no brand", body: "Winning products copied weekly, no list, no repeat buyers." },
-  { icon: "fa-solid fa-store", title: "Arabic and French muddled", body: "Copy that reads translated in both languages." },
-  { icon: "fa-solid fa-mobile-screen", title: "Upsells that hurt trust", body: "Funnels squeezing order value while refusals climb." },
-  { icon: "fa-solid fa-layer-group", title: "Stock bought on hope", body: "Inventory for orders, not for delivered sales." },
-  { icon: "fa-solid fa-chart-pie", title: "Returns unexamined", body: "Refused parcels restocked without asking why." },
-  { icon: "fa-solid fa-percent", title: "Tax and registration vague", body: "A COD business treated as if it were not a business." },
+  { icon: "fa-solid fa-language", title: "Ads before confirmation", body: "COD orders shipped on hope, refusals funding couriers." },
+  { icon: "fa-solid fa-credit-card", title: "Casablanca promises nationally", body: "Regional delivery times copied from the capital." },
+  { icon: "fa-solid fa-bullhorn", title: "Language chosen by habit", body: "French pages for Darija buyers, or the reverse, untested." },
+  { icon: "fa-solid fa-truck-fast", title: "Landing page, no trust", body: "Price without delivery fee, phone or returns clarity." },
+  { icon: "fa-solid fa-money-bill-wave", title: "Product copied from suppliers", body: "Same photos and claims as every Moroccan seller." },
+  { icon: "fa-solid fa-file-invoice", title: "Refusals blamed on customers", body: "Campaign, city and script never examined." },
+  { icon: "fa-solid fa-comments", title: "Stock in messages", body: "WhatsApp orders and store stock disagreeing." },
+  { icon: "fa-solid fa-store", title: "Margin in screenshots", body: "Revenue celebrated before courier and collection." },
+  { icon: "fa-solid fa-mobile-screen", title: "No customer list", body: "TikTok and Meta rented for every sale." },
+  { icon: "fa-solid fa-layer-group", title: "Returns improvised", body: "Each refusal and exchange a new negotiation." },
+  { icon: "fa-solid fa-chart-pie", title: "Status and tax postponed", body: "Auto-entrepreneur, ICE and TVA left vague." },
+  { icon: "fa-solid fa-percent", title: "Gulf expansion by flag", body: "Countries added before Morocco delivery works." },
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { num: "01", icon: "fa-solid fa-gears", title: "YouCan Management", href: "/ecommerce-management/", body: "Catalogue, orders, payments, shipping and support run weekly for Moroccan and regional cash-on-delivery sellers, social advertisers and small brands, documented rather than improvised." },
-  { num: "02", icon: "fa-solid fa-bullhorn", title: "YouCan Marketing", href: "/ecommerce-marketing/", body: "Traffic you own: Facebook, Instagram, TikTok, Snapchat and Google — paid and organic traffic you create, because YouCan is not a marketplace, planned as one system because YouCan brings no buyers of its own." },
-  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "YouCan SEO", href: "/ecommerce-seo/", body: "Product, category and guide content in the language your buyers search in, within the platform's real SEO controls — and honest about those limits." },
-  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "PPC & Paid Advertising", href: "/ecommerce-ppc/", body: "Search and social ads judged on delivered, kept orders and margin, never on clicks or order counts alone." },
-  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "YouCan CRO", href: "/conversion-rate-optimization/", body: "Product pages, payment presentation, shipping clarity and checkout tested on the phones your buyers actually use." },
-  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "Email & Retention", href: "/email-retention-marketing/", body: "Email and messaging lists you own, repeat-purchase flows and win-back, so every sale is not bought again." },
-  { num: "07", icon: "fa-solid fa-code", title: "YouCan Setup & Configuration", href: "/ecommerce-development/", body: "Theme, payments, shipping, taxes, tracking and integrations configured inside hosted limits, with Arabic and French selling, cash-on-delivery funnels, local courier and confirmation workflows, and landing-page habits built for social advertising." },
-  { num: "08", icon: "fa-solid fa-camera", title: "Creative & Content", href: "/ecommerce-creative-content/", body: "Product photography, short video and copy written for Morocco and the wider MENA COD markets, not translated supplier text." },
+  { num: "01", icon: "fa-solid fa-gears", title: "YouCan Store Management", href: "/ecommerce-management/", body: "Products, orders, confirmation, delivery and support for Moroccan sellers." },
+  { num: "02", icon: "fa-solid fa-bullhorn", title: "COD Landing Pages and Traffic", href: "/ecommerce-marketing/", body: "Meta, TikTok, Google and WhatsApp in Arabic, Darija or French." },
+  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "Local SEO Within Limits", href: "/ecommerce-seo/", body: "Product and guide content buyers search, platform limits stated." },
+  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "Ads Judged on Delivered Dirhams", href: "/ecommerce-ppc/", body: "Campaigns cut by refusal rate and city, not clicks." },
+  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "Mobile and COD CRO", href: "/conversion-rate-optimization/", body: "Fees, delivery and trust clear before the order form." },
+  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "WhatsApp Retention", href: "/email-retention-marketing/", body: "Lists, repeat offers and service in your name." },
+  { num: "07", icon: "fa-solid fa-code", title: "Setup and Delivery Configuration", href: "/ecommerce-development/", body: "Domain, zones, partners, tracking and records." },
+  { num: "08", icon: "fa-solid fa-camera", title: "Video and Product Creative", href: "/ecommerce-creative-content/", body: "Short demonstrations Moroccan feeds actually watch." },
 ];
 
 type OpsCard = { icon: string; title: string; img: string; alt: string; items: string[] };
 
 const opsCards: OpsCard[] = [
-  { icon: "fa-solid fa-store", title: "Catalogue & Merchandising", img: "/images/ecommerce-web-design-category-template.webp", alt: "Laptop showing an online store category page with product cards", items: ["Products, variants and stock in one truth", "Copy and images written for local buyers", "Collections and search that find things", "Prices with fees and shipping inside them"] },
-  { icon: "fa-solid fa-credit-card", title: "Payments & Checkout", img: "/images/conversion-rate-optimization-hero.webp", alt: "Online checkout screen showing payment details and cart", items: ["Cash on delivery first and honestly, with cards and local methods added where your buyers will actually prepay", "Checkout tested on real phones", "Failed and abandoned payments followed up"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping & Support", img: "/images/ret-unbox.webp", alt: "Hands opening a cardboard delivery box lined with tissue paper", items: ["Local couriers, COD collection and remittance, delivery by city, and refusal and return rates treated as core metrics", "Dispatch and returns documented", "Support where buyers actually message"] },
-  { icon: "fa-solid fa-chart-column", title: "Reporting", img: "/images/tlm-dashboard.webp", alt: "Laptop showing a dark analytics dashboard with world map and charts", items: ["Margin per delivered order", "Traffic and conversion by channel", "Repeat buyers and list growth"] },
+  { icon: "fa-solid fa-store", title: "Products that can travel", img: "/images/ecommerce-web-design-category-template.webp", alt: "Laptop showing an online store category page with product cards", items: ["Margins that survive COD and courier", "Sizes, ingredients and use in local language", "Bundles for delivery-fee sense", "Supplier claims checked, not copied"] },
+  { icon: "fa-solid fa-credit-card", title: "Order and confirmation", img: "/images/conversion-rate-optimization-hero.webp", alt: "Online checkout screen showing payment details and cart", items: ["Phone and WhatsApp scripts by audience", "Address, city and landmark quality", "COD and card options as available"] },
+  { icon: "fa-solid fa-truck-fast", title: "Delivery partners", img: "/images/ret-unbox.webp", alt: "Hands opening a cardboard delivery box lined with tissue paper", items: ["Casablanca, Rabat, Marrakech and regional reality", "Collection and refusal routines", "Returns and exchanges documented"] },
+  { icon: "fa-solid fa-chart-column", title: "Dirham reporting", img: "/images/tlm-dashboard.webp", alt: "Laptop showing a dark analytics dashboard with world map and charts", items: ["Kept per delivered order", "Refusals by city and campaign", "Repeat buyers and list growth"] },
 ];
 
 type Lane = { labels: string[]; title: string; body: string; img: string; alt: string };
 
 const lanes: Lane[] = [
-  { labels: ["SEO", "Social", "Ads", "Email"], title: "Traffic", img: "/images/ecommerce-seo-hero.webp", alt: "Search analytics charts on a laptop screen", body: "YouCan is your store, not a marketplace, so Facebook, Instagram, TikTok, Snapchat and Google — paid and organic traffic you create, because YouCan is not a marketplace must be built deliberately — and measured to delivered orders." },
-  { labels: ["Product page", "Payments", "CRO"], title: "Conversion", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Laptop showing an online checkout page beside a coffee cup on a wooden desk", body: "Local payment presentation, honest shipping and trust signals for Morocco and the wider MENA COD markets, tested rather than assumed." },
-  { labels: ["Email", "Messaging", "Repeat"], title: "Retention", img: "/images/ret-email.webp", alt: "Close-up of a smartphone showing an email inbox", body: "Lists you own, repeat offers and service that earns the second order, because rented traffic only gets dearer." },
+  { labels: ["TikTok", "Meta ads", "WhatsApp", "Google"], title: "Demand from feeds", img: "/images/ecommerce-seo-hero.webp", alt: "Search analytics charts on a laptop screen", body: "YouCan brings no shoppers; Moroccan social and search must be built and filtered by delivery." },
+  { labels: ["Landing page", "COD form", "Trust"], title: "Order without doubt", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Laptop showing an online checkout page beside a coffee cup on a wooden desk", body: "Fee, city and returns clear before a thumb commits." },
+  { labels: ["WhatsApp", "Service", "Repeat"], title: "Second order owned", img: "/images/ret-email.webp", alt: "Close-up of a smartphone showing an email inbox", body: "Buyers reached directly, in their language, without another ad auction." },
 ];
 
 const buildItemsA = [
-  "YouCan setup or rebuild — plan, theme, domain, taxes and records reviewed first",
-  "Payments configured for Morocco and the wider MENA COD markets: cash on delivery first and honestly, with cards and local methods added where your buyers will actually prepay",
-  "Shipping set on reality: local couriers, COD collection and remittance, delivery by city, and refusal and return rates treated as core metrics",
-  "Tax and invoicing aligned to your adviser: local business registration, invoicing and tax records, which a COD store does not exempt you from",
-  "Catalogue, variants, stock and search built for phones first",
+  "Plan, domain and business records first",
+  "COD and local payment options configured",
+  "Delivery zones and partners by region",
+  "Status, ICE and TVA aligned to your comptable",
+  "Products and landing pages for phones",
 ];
 
 const buildItemsB = [
-  "Analytics, ad tracking and consent connected and tested",
-  "Email, messaging and customer lists in your name from day one",
-  "Returns, refunds and support processes documented",
-  "Marketplace and social channels integrated with one stock discipline where they fit",
-  "A step-up plan ready for the ceiling: a COD-funnel specialist rather than a deep commerce platform: bounded apps, SEO, customisation and multi-country depth versus Shopify or ExpandCart",
+  "Tracking tested from ad to delivered parcel",
+  "WhatsApp and customer lists in your name",
+  "Confirmation, refusal and return scripts",
+  "Marketplaces tested without dependence",
+  "Step-up plan for Shopify or ExpandCart",
 ];
 
 const journeyLabels = [
-  "Discovery",
-  "Product page",
-  "Cart",
-  "Local checkout",
+  "Feed video",
+  "Landing page",
+  "COD form",
+  "Confirmation call",
   "Delivery",
-  "Repeat order",
+  "WhatsApp repeat",
 ];
 
 const conversionCards: { title: string; items: string[] }[] = [
-  { title: "Discovery", items: ["Search and social in the buyer's language", "Marketplaces used, not depended on", "List built alongside platforms"] },
-  { title: "Product Page", items: ["Local price, payment and shipping clarity", "Real photos, sizes and promises", "Trust signals buyers recognise"] },
-  { title: "Checkout", items: ["Methods your country actually uses", "No shipping surprises at the end", "Phones tested, not assumed"] },
-  { title: "After the Order", items: ["Dispatch and delivery communicated", "Returns handled without a fight", "Repeat purchase invited, not hoped for"] },
+  { title: "Discovery", items: ["Darija, Arabic or French by audience", "Video showing real use", "List built beside platforms"] },
+  { title: "Landing page", items: ["Dirhams and delivery fee up front", "City times that are true", "Phone and returns visible"] },
+  { title: "Order form", items: ["Short, mobile, COD-clear", "Address quality prompted", "No surprise charges"] },
+  { title: "After the call", items: ["Confirmed before courier", "Tracking on WhatsApp", "Exchange without drama"] },
 ];
 
 type StackCard = { icon: string; title: string; items: string[] };
 
 const stackCards: StackCard[] = [
-  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["Local gateways and methods", "Fraud and chargeback discipline", "Reconciliation that matches payouts"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping", items: ["Carrier rates and zones", "Labels and dispatch workflow", "Returns and refusal tracking"] },
-  { icon: "fa-solid fa-file-invoice", title: "Back Office", items: ["Invoicing and tax integrations", "Accounting and records", "Stock across channels"] },
-  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["Email and messaging lists", "Ads and tracking", "Reviews and loyalty where they fit"] },
-  { icon: "fa-solid fa-chart-simple", title: "Analytics", items: ["Margin per delivered order", "Channel and cohort reporting", "Data backups you own"] },
+  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["COD collection reconciliation", "Cards where buyers use them", "Courier payouts checked"] },
+  { icon: "fa-solid fa-truck-fast", title: "Delivery", items: ["Partners by region", "Labels and dispatch", "Refusal and return tracking"] },
+  { icon: "fa-solid fa-file-invoice", title: "Records", items: ["Invoices and tax files", "Stock and customer exports", "Data in your name"] },
+  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["WhatsApp lists", "Meta and TikTok tracking", "Reviews and user video"] },
+  { icon: "fa-solid fa-chart-simple", title: "Analytics", items: ["Dirhams per delivered order", "City and campaign reports", "Migration-ready backups"] },
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { num: "01", title: "Audit", body: "Store, payments, shipping, taxes, traffic, margins and list. You keep the document, whether or not YouCan is the right platform." },
-  { num: "02", title: "Size the Opportunities", body: "Leaks ranked by margin per delivered order, not by fashion." },
-  { num: "03", title: "Build the Strategy", body: "Twelve months of channels and seasons, ninety days detailed." },
-  { num: "04", title: "Implement", body: "Store, checkout and tracking rebuilt; we place real test orders before buyers do." },
-  { num: "05", title: "Measure & Optimize", body: "Delivered orders, margin, conversion and repeat rate, monthly." },
-  { num: "06", title: "Scale or Step Up", body: "Grow on YouCan — or migrate cleanly when the ceiling starts costing money." },
+  { num: "01", title: "Delivered-order audit", body: "Ads, confirmation, couriers, refusals, records and list." },
+  { num: "02", title: "Find the leak", body: "City, campaign or script ranked by dirhams lost." },
+  { num: "03", title: "Ninety days", body: "Products, landing pages and peaks with owners." },
+  { num: "04", title: "Build and call", body: "Store, zones, tracking and scripts tested live." },
+  { num: "05", title: "Measure kept", body: "Delivered dirhams monthly, not form fills." },
+  { num: "06", title: "Scale or step up", body: "Regions, Gulf or Shopify only on evidence." },
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
-  { goal: "Launch properly in Morocco and the wider MENA COD markets", fit: "Payments, shipping, taxes and catalogue right before ad spend." },
-  { goal: "Fix checkout conversion", fit: "Local methods, shipping clarity and phone testing." },
-  { goal: "Escape marketplace dependence", fit: "Discovery there, margin and customers in your store." },
-  { goal: "Make social selling a system", fit: "Catalogue, stock and confirmation behind the content." },
-  { goal: "Know your real margin", fit: "Fees, shipping, returns and ads in one number." },
-  { goal: "Build repeat buyers", fit: "Lists you own and retention flows." },
-  { goal: "Prepare for peak season", fit: "Stock, promises and support sized to the peak." },
-  { goal: "Decide YouCan or the step up", fit: "Ceilings, cost and control compared honestly." },
+  { goal: "Launch in Morocco properly", fit: "COD, confirmation and regional delivery." },
+  { goal: "Cut refusals", fit: "Scripts, city reporting and campaign cuts." },
+  { goal: "Sell beyond Casablanca", fit: "Partners and promises by region." },
+  { goal: "Choose the right language", fit: "Darija, Arabic and French tested." },
+  { goal: "Know dirhams kept", fit: "Ads, courier, collection and returns." },
+  { goal: "Own repeat buyers", fit: "WhatsApp lists and service." },
+  { goal: "Prepare Ramadan and rentrée", fit: "Stock, callers and couriers early." },
+  { goal: "Expand or step up", fit: "Gulf, ExpandCart or Shopify honestly." },
 ];
 
 const whyUs: StackCard[] = [
-  { icon: "fa-solid fa-earth-americas", title: "Local First", items: [] },
-  { icon: "fa-solid fa-store", title: "Own-Traffic Honesty", items: [] },
-  { icon: "fa-solid fa-percent", title: "Margin Maths", items: [] },
-  { icon: "fa-solid fa-envelope", title: "List Ownership", items: [] },
-  { icon: "fa-solid fa-file-invoice", title: "Tax-Aware", items: [] },
-  { icon: "fa-solid fa-scale-balanced", title: "Honest Ceilings", items: [] },
-  { icon: "fa-solid fa-people-group", title: "Specialists, One Owner", items: [] },
-  { icon: "fa-solid fa-chart-column", title: "Transparent Reporting", items: [] },
+  { icon: "fa-solid fa-earth-americas", title: "Moroccan COD craft", items: [] },
+  { icon: "fa-solid fa-store", title: "Confirmation discipline", items: [] },
+  { icon: "fa-solid fa-percent", title: "Regional realism", items: [] },
+  { icon: "fa-solid fa-envelope", title: "Language testing", items: [] },
+  { icon: "fa-solid fa-file-invoice", title: "Comptable-aware", items: [] },
+  { icon: "fa-solid fa-scale-balanced", title: "Ceiling honesty", items: [] },
+  { icon: "fa-solid fa-people-group", title: "One lead", items: [] },
+  { icon: "fa-solid fa-chart-column", title: "Delivered-dirham reporting", items: [] },
 ];
 
 const whyUsBodies = [
-  "Payments, shipping, language and tax for Morocco and the wider MENA COD markets, not a translated template.",
-  "A storefront brings no buyers; we build the traffic plan with the store.",
-  "Fees, shipping, returns and ads totalled per delivered order.",
-  "Customers reachable without any platform's permission.",
-  "Invoicing and records aligned to your adviser, never assumed handled.",
-  "ExpandCart is the deeper regional store; Shopify is the global ceiling — and we will say when to move.",
-  "One lead for store, traffic and retention.",
-  "Delivered orders, margin and repeat rate monthly.",
+  "Doorstep payment designed for, not apologised for.",
+  "Calls and WhatsApp checks before courier fees.",
+  "Oujda is not Casablanca in any promise we write.",
+  "Darija, Arabic and French tested by audience.",
+  "ICE and TVA questions raised with your comptable.",
+  "We name when Shopify earns its bill.",
+  "Store, ads and delivery under one owner.",
+  "Kept dirhams, never form fills.",
 
 ];
 
@@ -185,9 +185,9 @@ type CaseStudy = {
 };
 
 const cases: CaseStudy[] = [
-  { name: "Illustrative: The Casablanca COD Seller", sub: "YouCan — Morocco social selling", img: "/images/bty-merchandising.webp", alt: "Skincare tubes, jars and a perfume bottle arranged on striped linen", challenge: "Strong order counts, weak delivery rate, courier chosen on price.", services: "Confirmation workflow, courier audit and funnel tests.", strategy: "Profit per delivered order as the only headline metric.", execution: "Call scripts, city-level refusal reporting and honest pages.", result: "Illustrative outcome: fewer parcels shipped, more money kept.", metrics: [{"value": "Delivery", "label": "Measured"}, {"value": "Refusals", "label": "By city"}, {"value": "Profit", "label": "Per parcel"}] },
-  { name: "Illustrative: The Beauty Offer That Copied Well", sub: "YouCan — product to brand", img: "/images/case-studies-lumen-atelier.webp", alt: "Rail of neutral-toned garments in a bright clothing studio", challenge: "A winning product cloned weekly, no list, rising ad costs.", services: "Brand store, retention and creative.", strategy: "Own the customer before the product is commoditised.", execution: "WhatsApp and email capture, repeat offers and prepay tests.", result: "Illustrative outcome: a business that survives its first product.", metrics: [{"value": "List", "label": "Owned"}, {"value": "Repeat", "label": "Built"}, {"value": "Brand", "label": "Real"}] },
-  { name: "Illustrative: The Two-Language Store", sub: "YouCan — Arabic and French", img: "/images/portfolio-hero.webp", alt: "Desk at night with a laptop and lamp overlooking city lights", challenge: "Translated copy trusted in neither language, refusals blamed on couriers.", services: "Copy, landing pages and confirmation.", strategy: "Each language written for its readers, promises kept at the door.", execution: "Dialect-aware ads, clean store copy and delivery expectations.", result: "Illustrative outcome: trust at the click and at the door.", metrics: [{"value": "Arabic", "label": "Written"}, {"value": "French", "label": "Written"}, {"value": "Trust", "label": "Kept"}] },
+  { name: "Illustrative: Casablanca beauty seller", sub: "YouCan — TikTok to COD store", img: "/images/bty-merchandising.webp", alt: "Skincare tubes, jars and a perfume bottle arranged on striped linen", challenge: "Viral orders, refusals and addresses nobody checked.", services: "Landing pages, confirmation and ads.", strategy: "Darija scripts, city fees clear, campaigns cut by delivery.", execution: "Call routine, WhatsApp list, bundle pricing.", result: "Illustrative aim: fewer parcels touring Morocco.", metrics: [{"value": "Confirmed", "label": "Before courier"}, {"value": "Clear", "label": "City fees"}, {"value": "Counted", "label": "Refusals"}] },
+  { name: "Illustrative: Marrakech home goods", sub: "YouCan — regional delivery", img: "/images/case-studies-lumen-atelier.webp", alt: "Rail of neutral-toned garments in a bright clothing studio", challenge: "Capital delivery promises made to every region.", services: "Delivery partners and CRO.", strategy: "Zones and times rebuilt, French and Arabic tested.", execution: "Partner routing, returns script, stock discipline.", result: "Illustrative aim: promises regions can believe.", metrics: [{"value": "Regional", "label": "Promises"}, {"value": "Tested", "label": "Language"}, {"value": "Calmer", "label": "Returns"}] },
+  { name: "Illustrative: Agadir brand eyeing the Gulf", sub: "YouCan — then expansion", img: "/images/portfolio-hero.webp", alt: "Desk at night with a laptop and lamp overlooking city lights", challenge: "Morocco working, Gulf flags tempting, customs vague.", services: "Audit and expansion plan.", strategy: "Prove delivery and COD collection before launch.", execution: "Records, list and catalogue prepared to travel.", result: "Illustrative aim: expansion on operations, not hope.", metrics: [{"value": "Proven", "label": "Home market"}, {"value": "Checked", "label": "Customs"}, {"value": "Planned", "label": "Step up"}] },
 ];
 function CheckList({ items }: { items: string[] }) {
   return (
@@ -218,9 +218,9 @@ export default function YouCanAgencyPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">YouCan Agency</Pill>
-              <h1>A YouCan Agency for Cash-on-Delivery Sellers</h1>
-              <p className="lead">Store build, COD funnel management, ads and conversion work for YouCan merchants in Morocco and across MENA — cash on delivery run as a disciplined system of confirmation, couriers and margins, not a gamble on every parcel.</p>
+              <Pill icon="fa-solid fa-store">Moroccan COD, confirmed first</Pill>
+              <h1>A YouCan Agency for Moroccan Sellers and COD Stores</h1>
+              <p className="lead">YouCan grew out of Moroccan e-commerce as it really is: TikTok and Instagram demand, cash on delivery, confirmation calls and couriers crossing from Casablanca to the regions. We build and run YouCan stores in Darija, Arabic or French, judged in dirhams kept per delivered parcel — not form fills.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -228,7 +228,7 @@ export default function YouCanAgencyPage() {
               </ul>
               <div className="btn-row ycn-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a YouCan audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit my COD refusals
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -270,8 +270,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>YouCan challenges we solve</h2>
-            <p className="lead">YouCan gives you the store and the local plumbing. It does not bring buyers, price your margins, confirm your orders or keep your records straight. Those are the problems we are hired for in Morocco and the wider MENA COD markets.</p>
+            <h2>Why Moroccan parcels come back</h2>
+            <p className="lead">Unconfirmed orders, capital promises to distant cities and landing pages hiding the delivery fee. Twelve leaks behind the refusals:</p>
           </div>
           <div className="ycn-prob-grid">
             {problems.map((p) => (
@@ -296,8 +296,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our YouCan services</h2>
-            <p className="lead">Eight services across the store. Each links to the specialist page; this page is about how they behave when local payments, shipping and language decide the sale.</p>
+            <h2>Landing pages, calls and couriers</h2>
+            <p className="lead">Eight services for COD-first selling, from video creative to regional delivery partners.</p>
           </div>
           <div className="ycn-services-grid">
             {services.map((s) => (
@@ -308,7 +308,7 @@ export default function YouCanAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ycn-closing">Comparing routes? See <Link href="/wuilt-agency/">Wuilt</Link>, <Link href="/expandcart-agency/">ExpandCart</Link> or <Link href="/shopify-agency/">Shopify</Link>, or <Link href="/platforms/">all four hundred and eighty-four platforms we support</Link> — 484 in total: 76 storefronts, 371 consumer marketplaces and 37 B2B. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
+          <p className="ycn-closing">Comparing MENA storefronts? See <Link href="/wuilt-agency/">Wuilt</Link>, <Link href="/expandcart-agency/">ExpandCart</Link> or <Link href="/shopify-agency/">Shopify</Link>, or <Link href="/platforms/">all four hundred and eighty-four platforms we support</Link> in the full index. Packages are on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 
@@ -319,8 +319,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>YouCan store management</h2>
-            <p className="lead">Catalogue, payments, shipping, support and reporting — documented weekly work for Morocco and the wider MENA COD markets, not improvisation in chat.</p>
+            <h2>Confirmation before courier fees</h2>
+            <p className="lead">Orders checked by phone or WhatsApp, stock in one place and delivery partners routed by region.</p>
           </div>
           <div className="ycn-ops-grid">
             {opsCards.map((c) => (
@@ -337,7 +337,7 @@ export default function YouCanAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ycn-closing">Same operating discipline as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to local payments and delivery reality.</p>
+          <p className="ycn-closing">Discipline from our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to Moroccan doorstep payment.</p>
         </div>
       </section>
 
@@ -348,8 +348,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>YouCan marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. You must create the traffic, the store must convert it in the buyer's language and payment habits, and retention decides whether margin compounds.</p>
+            <h2>Feed demand, delivered dirhams</h2>
+            <p className="lead">TikTok and Meta create the order; confirmation, delivery and WhatsApp decide whether it was worth buying.</p>
           </div>
           <div className="ycn-lanes-grid">
             {lanes.map((lane) => (
@@ -380,7 +380,7 @@ export default function YouCanAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ycn-closing">Detail on each lane lives on <Link href="/ecommerce-marketing/">eCommerce marketing</Link>, <Link href="/conversion-rate-optimization/">CRO</Link> and <Link href="/email-retention-marketing/">email &amp; retention</Link>.</p>
+          <p className="ycn-closing">Methods behind the lanes: <Link href="/ecommerce-marketing/">eCommerce marketing</Link>, <Link href="/conversion-rate-optimization/">CRO</Link> and <Link href="/email-retention-marketing/">email &amp; retention</Link>.</p>
         </div>
       </section>
 
@@ -391,8 +391,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>YouCan setup &amp; configuration</h2>
-            <p className="lead">Hosted software with real strengths — Arabic and French selling, cash-on-delivery funnels, local courier and confirmation workflows, and landing-page habits built for social advertising — and real limits: a COD-funnel specialist rather than a deep commerce platform: bounded apps, SEO, customisation and multi-country depth versus Shopify or ExpandCart. We configure it well and keep domain, data, list and records yours.</p>
+            <h2>Setup for COD and regions</h2>
+            <p className="lead">Domain, zones, partners, tracking and records inside YouCan — with status and tax questions sent to your comptable early.</p>
           </div>
           <Image
             className="ycn-build-img"
@@ -401,12 +401,12 @@ export default function YouCanAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="ycn-build-intro">Ten areas we work in on YouCan. Payments, shipping, taxes and margin come first, because a beautiful store that loses money per parcel is not a business.</p>
+          <p className="ycn-build-intro">Ten setup jobs, confirmation and delivery before decoration. A beautiful landing page shipping refusals is an expensive video.</p>
           <div className="ycn-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
           </div>
-          <p className="ycn-closing">Where custom work belongs — tracking, integrations and the eventual step-up store — the approach sits on our <Link href="/ecommerce-development/">eCommerce development</Link> page.</p>
+          <p className="ycn-closing">Custom tracking and the eventual step-up store sit on our <Link href="/ecommerce-development/">eCommerce development</Link> page.</p>
         </div>
       </section>
 
@@ -417,8 +417,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>YouCan CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks in local ways: missing payment methods, shipping surprises, unproofed language, delivery promises nobody believes. We measure delivered orders and margin, not clicks.</p>
+            <h2>Landing pages thumbs can trust</h2>
+            <p className="lead">Fee, city, phone and returns before the form. We test language and measure delivered parcels.</p>
           </div>
           <div className="ycn-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -445,7 +445,7 @@ export default function YouCanAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ycn-closing ycn-closing-navy">Checkout control is bounded on a hosted platform, which makes payment presentation, shipping clarity and trust around it matter more. Method on the <Link href="/conversion-rate-optimization/">CRO page</Link>.</p>
+          <p className="ycn-closing ycn-closing-navy">Hosted checkout is bounded; trust and confirmation around it do the work. Method on the <Link href="/conversion-rate-optimization/">CRO page</Link>.</p>
         </div>
       </section>
 
@@ -456,8 +456,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>YouCan integrations &amp; tools</h2>
-            <p className="lead">The platform bundles the local basics, so gateways, carriers, invoicing, lists and honest reporting are where the value is added.</p>
+            <h2>Partners, lists and ledgers</h2>
+            <p className="lead">Delivery companies, COD reconciliation, WhatsApp lists and exportable records.</p>
           </div>
           <div className="ycn-stack-grid">
             {stackCards.map((c) => (
@@ -467,7 +467,7 @@ export default function YouCanAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ycn-closing">Every engagement starts with an audit of payments, shipping, taxes, tracking and records — including what you could take with you if you stepped up.</p>
+          <p className="ycn-closing">We check what data, customers and catalogue could travel to Shopify or the Gulf tomorrow.</p>
         </div>
       </section>
 
@@ -478,8 +478,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our YouCan growth process</h2>
-            <p className="lead">Six steps. Margin per delivered order sits at the front, because order counts that refuse, return or charge back are not growth.</p>
+            <h2>Six stages from refusal audit</h2>
+            <p className="lead">How to start a YouCan store takes a day; delivered-dirham discipline is the business after it.</p>
           </div>
           <div className="ycn-steps-grid">
             {steps.map((s) => (
@@ -490,7 +490,7 @@ export default function YouCanAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="ycn-closing">The constraint is as often shipping, confirmation or stock as marketing. The audit treats them as one system.</p>
+          <p className="ycn-closing">An unconfirmed COD order is not a sale. It is a courier invoice looking for a door.</p>
         </div>
       </section>
 
@@ -501,8 +501,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>YouCan services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter — delivered, kept, profitable orders beat busy dashboards.</p>
+            <h2>By Moroccan selling problem</h2>
+            <p className="lead">Refusals, regions, language or expansion — choose the leak costing dirhams.</p>
           </div>
           <div className="ycn-compare-head">
             <h4>Your goal</h4>
@@ -527,8 +527,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your YouCan agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust, starting with local payments and margin.</p>
+            <h2>Why e-commerçants trust us</h2>
+            <p className="lead">Confirmation craft, regional realism and reporting that never calls a form fill revenue.</p>
           </div>
           <div className="ycn-why-grid">
             {whyUs.map((w, i) => (
@@ -548,8 +548,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>YouCan results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagements, labelled as such, with the baseline, the work and the kind of outcome we aim for — no invented precise statistics. Full write-ups on the case studies page.</p>
+            <h2>Illustrative YouCan engagements</h2>
+            <p className="lead">Casablanca beauty, Marrakech home goods and an Agadir brand — labelled, no invented delivery rates.</p>
           </div>
           <div className="ycn-case-grid">
             {cases.map((c) => (
@@ -613,8 +613,8 @@ export default function YouCanAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>YouCan FAQs</h2>
-            <p className="lead">Eight questions that come up in most YouCan conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>YouCan costs, COD and expansion questions</h2>
+            <p className="lead">How to start in Morocco, who it fits and what refusals really cost. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -623,11 +623,11 @@ export default function YouCanAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section ycn-page final-cta-blue ycn-cta">
         <div className="container">
-          <h2>Find out what your store is really keeping</h2>
-          <p className="lead">Book a YouCan audit. We will review traffic, payments, shipping, taxes, margins and your list, and tell you which two things to fix first — whether or not you hire us, and whether or not YouCan is still the right platform.</p>
+          <h2>How many dirhams survive delivery?</h2>
+          <p className="lead">We will review ads, landing pages, confirmation, couriers, refusals by city and your records, then name two fixes — and whether YouCan still fits.</p>
           <div className="btn-row ycn-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a YouCan audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit my COD refusals
             </Link>
             <Link
               className="btn"

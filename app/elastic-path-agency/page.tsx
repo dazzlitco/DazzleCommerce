@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Elastic Path Agency | Composable Commerce, SEO & Growth",
-  description: "Elastic Path agency for composable enterprise commerce: management, SEO, PPC, CRO, development and retention, with honest advice on cost, catalogs and fit.",
+  title: "Elastic Path Agency | Composable Commerce Experts",
+  description: "Elastic Path agency for composable commerce: APIs, Product Experience Manager, multi-brand catalogs, subscriptions, integrations and costs.",
   alternates: { canonical: "https://dazzlecommerce.com/elastic-path-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/elastic-path-agency/",
     siteName: "Dazzle Commerce",
-    title: "Elastic Path Agency | Composable Commerce, SEO & Growth",
-    description: "Elastic Path agency for composable enterprise commerce: management, SEO, PPC, CRO, development and retention, with honest advice on cost, catalogs and fit.",
+    title: "Elastic Path Agency | Composable Commerce Experts",
+    description: "Elastic Path agency for composable commerce: APIs, Product Experience Manager, multi-brand catalogs, subscriptions, integrations and costs.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Elastic Path Agency | Composable Commerce, SEO & Growth",
-    description: "Elastic Path agency for composable enterprise commerce: management, SEO, PPC, CRO, development and retention, with honest advice on cost, catalogs and fit.",
+    title: "Elastic Path Agency | Composable Commerce Experts",
+    description: "Elastic Path agency for composable commerce: APIs, Product Experience Manager, multi-brand catalogs, subscriptions, integrations and costs.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does Elastic Path cost?",
-    "a": "Elastic Path is enterprise composable commerce, sold on custom commercial terms rather than a public price list — expect licence, implementation, storefront development, integrations and an internal or partner team to run it. The honest total is a programme budget, not a subscription line. We scope it against the complexity and revenue it has to carry, and tell you plainly if a simpler platform would serve you better."
+    "q": "How to start with Elastic Path?",
+    "a": "Start by deciding what you will compose and what you refuse to build. Elastic Path supplies commerce APIs, catalog and product experience tooling; you choose storefront, CMS, search, payments and the team to integrate them. We map that architecture against trading needs before licences, because freedom without owners becomes a pile of vendors."
   },
   {
-    "q": "Is Elastic Path right for a mid-sized store?",
-    "a": "Only if your complexity is real: many catalogs or price books, account hierarchies, quoting, unusual bundles or multiple business models in one platform. If you sell a standard range to standard customers, composable enterprise tooling is cost without payoff, and we will recommend accordingly."
+    "q": "Who is Elastic Path for?",
+    "a": "Brands and B2B sellers whose model does not fit a template — multi-brand catalogs, complex products, subscriptions or services beside goods, many touchpoints — and who have, or hire, engineering capacity. A simple store wanting themes and apps should buy Shopify and sleep better."
   },
   {
-    "q": "Elastic Path or commercetools or Shopify Plus?",
-    "a": "Elastic Path and commercetools both serve composable enterprise builds; the decision usually turns on B2B depth, catalog and pricing model, and how much your team wants to build versus configure. Shopify Plus trades that control for speed and simplicity. We recommend based on your catalog, accounts and internal capability — not on which generates more billable development."
+    "q": "What does Elastic Path cost?",
+    "a": "Platform subscription on commercial terms, plus storefront and integration build, the composed services around it, and ongoing engineering. Total cost is architecture plus team, so we price the whole stack and compare it with suite and SaaS routes before commitment."
   },
   {
-    "q": "How long does an Elastic Path implementation take?",
-    "a": "Months, not weeks, for most serious scopes — catalog and pricing modelling, storefront build, account and quoting configuration, ERP and payment integrations, testing and training. Timelines compress when scope is disciplined. We phase delivery so trading starts on a solid core rather than waiting for everything at once."
+    "q": "Composable or SAP Commerce?",
+    "a": "SAP brings an enterprise suite and ERP gravity; Elastic Path brings APIs and choice. Choose SAP when account complexity and the SAP estate dominate, composable when unique models and touchpoints do — and your team can own integrations."
   },
   {
-    "q": "Can you take over an Elastic Path store another integrator built?",
-    "a": "Yes. Onboarding starts with a documented audit: catalog and price-book model, extension inventory, account configuration, integrations, performance, and tracking reconciliation. You keep that document whether or not we continue together, and it tells us both what we actually inherited."
+    "q": "Elastic Path, commercetools or BigCommerce?",
+    "a": "commercetools is the other API-first heavyweight, BigCommerce the SaaS with headless options, Elastic Path often considered where product experience and complex catalogs matter. We compare model fit, team and total stack, not keynote vocabulary."
   },
   {
-    "q": "Do we need a headless storefront?",
-    "a": "Elastic Path is API-first, so a frontend has to be built or adopted — that is the honest cost of composable flexibility. How ambitious it needs to be is the real question, and storefront tooling has narrowed the gap for standard cases. We assess it against your roadmap rather than selling a bespoke build as a default."
+    "q": "What is Product Experience Manager for?",
+    "a": "Shaping catalogs, hierarchies and product data for different brands, channels and audiences without cloning the business. It pays when one product must appear differently to dealers, consumers and regions."
   },
   {
-    "q": "Can you migrate us to or from Elastic Path?",
-    "a": "Both directions. Migrations are scoped as projects with URL mapping and redirects, catalog, pricing and account data checks, customer and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves."
+    "q": "Who maintains all the integrations?",
+    "a": "Someone named, with monitoring and contracts. Composer and APIs reduce plumbing; they do not abolish ownership. Our engagements include integration registers, alerts and upgrade duties."
   },
   {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the store, the data, the domain, the ad accounts and the email platform, subject to your Elastic Path contract. We work under our own logins. If we part ways, our access is removed and everything stays with you, documented."
+    "q": "Can we migrate in phases?",
+    "a": "Yes — composable's real advantage. A brand, region or touchpoint can move while the legacy core still trades, provided product, price and customer truth are agreed first."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-layer-group",
-    "value": "API",
-    "label": "Composable core"
+    "value": "API-first",
+    "label": "Commerce as services"
   },
   {
     "icon": "fa-solid fa-book-open",
-    "value": "PB",
-    "label": "Price books & catalogs"
+    "value": "PXM",
+    "label": "Catalogs by audience"
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "value": "+27%",
-    "label": "Organic revenue"
+    "value": "Composer",
+    "label": "Integrations with owners"
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "value": "2.0s",
-    "label": "Mobile LCP"
+    "value": "Phased",
+    "label": "Brand by brand"
   }
 ];
 
 const heroChecks = [
-  "Licence and implementation scoped honestly — platform, storefront, integrations and team weighed against the complexity you actually have",
-  "Catalogs, price books, accounts and promotions modelled as one operation, not a pile of extensions nobody documented",
-  "Reporting by account, catalog and margin, so composable flexibility is judged on revenue rather than architecture diagrams"
+  "Architecture chosen from the business model — brands, dealers, subscriptions and touchpoints — not from composable fashion",
+  "Every composed service with an owner, contract and alert, so freedom does not decay into vendor archaeology",
+  "Storefronts free to differ while product, price and customer truth stay singular"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Enterprise cost, unclear return",
-    "body": "A composable programme signed before anyone checked whether the complexity it solves is the complexity you have."
+    "title": "Composable as fashion",
+    "body": "APIs bought for a store a template would have served."
   },
   {
     "icon": "fa-solid fa-puzzle-piece",
-    "title": "Catalogs multiplied, governance none",
-    "body": "Unlimited catalogs and price books created freely, until nobody knows which customer sees which price."
+    "title": "No engineering owner",
+    "body": "Integrations built by a project team that left."
   },
   {
     "icon": "fa-solid fa-arrow-up-from-bracket",
-    "title": "Extensions nobody owns",
-    "body": "Custom commerce extensions and integrations built once, documented never, feared at every change."
+    "title": "Vendor pile, no register",
+    "body": "Search, CMS, payments and tax each blaming another."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Headless, but slow",
-    "body": "A bespoke storefront that ships heavy JavaScript and loses the speed composable was bought for."
+    "title": "Catalog cloned per brand",
+    "body": "One product maintained five times, differently."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "B2B workflows half-built",
-    "body": "Account hierarchies, quoting and approvals demoed at sale, unfinished in production."
+    "title": "Storefront freedom, data chaos",
+    "body": "Beautiful touchpoints disagreeing on price."
   },
   {
     "icon": "fa-solid fa-pen-ruler",
-    "title": "Merchandisers locked out",
-    "body": "A platform only developers can change, so every campaign waits on a sprint."
+    "title": "SEO forgotten in headless",
+    "body": "Rendering and canonicals left to the frontend backlog."
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "title": "SEO lost in the rebuild",
-    "body": "Composable launches that drop canonicals, structured data and internal linking the old store had."
+    "title": "Checkout reinvented badly",
+    "body": "Custom flows weaker than the SaaS you escaped."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Checkout friction",
-    "body": "A custom checkout that ignores account terms, split payments and how B2B buyers actually approve orders."
+    "title": "Subscriptions bolted on",
+    "body": "Recurring billing and entitlements as afterthoughts."
   },
   {
     "icon": "fa-solid fa-cart-arrow-down",
-    "title": "One-and-done customers",
-    "body": "Strong acquisition, weak repeat. No lifecycle automation by account or segment."
+    "title": "B2B roles improvised",
+    "body": "Dealer pricing and approvals hacked into consumer flows."
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "title": "Stock that disagrees",
-    "body": "ERP, warehouse and commerce inventory drifting apart, so overselling and cancellations follow."
+    "title": "Performance by hope",
+    "body": "API calls stacked until pages crawl."
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Integration sprawl",
-    "body": "iPaaS flows, webhooks and point integrations overlapping until failures are untraceable."
+    "title": "Legacy migration big-bang",
+    "body": "Everything moved at once, nothing reversible."
   },
   {
     "icon": "fa-solid fa-users-slash",
-    "title": "Split vendors",
-    "body": "An integrator, a marketing agency and an internal team each owning a slice and nobody owning the outcome."
+    "title": "Total cost never totalled",
+    "body": "Licence quoted, stack and team ignored."
   }
 ];
 
@@ -164,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Elastic Path Management",
+    "title": "Composable Trading Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day catalog, price-book, account and merchandising management on a documented weekly rhythm."
+    "body": "Catalogs, promotions and touchpoints run as one operation."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
-    "title": "Elastic Path Marketing",
+    "title": "Multi-Brand Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition and growth across search, paid, social, email and content, planned per catalog and market."
+    "body": "Demand planned per brand and audience without cloning data."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Elastic Path SEO",
+    "title": "Headless SEO",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization for composable storefronts — rendering, canonicals and structured data included."
+    "body": "Rendering, structured data and canonicals across storefronts."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Elastic Path PPC & Paid Advertising",
+    "title": "Feeds From Product Truth",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds generated from catalog data that is actually maintained."
+    "body": "Paid media fed by governed catalog data."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Elastic Path CRO",
+    "title": "Touchpoint CRO",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, account buying flows, cart and checkout optimization, tested rather than assumed."
+    "body": "Web, dealer portal and app flows tested separately."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "Elastic Path Email & Retention",
+    "title": "Subscription and Lifecycle Retention",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing and automation by account and segment, so the second order is cheaper than the first."
+    "body": "Replenishment, entitlements and repeat revenue."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
-    "title": "Elastic Path Development",
+    "title": "APIs, Composer and Integrations",
     "href": "/ecommerce-development/",
-    "body": "Storefront builds, commerce extensions, API integrations and the performance work composable commerce demands."
+    "body": "Storefronts, ERP, PIM, OMS, search and payments connected."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "Elastic Path Creative & Content",
+    "title": "Product Experience Content",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and storefront content produced for the frontend you actually run, not a generic theme."
+    "body": "Catalog content shaped per audience in PXM."
   }
 ];
 
@@ -224,47 +224,47 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Product experience",
     "img": "/images/aus-ind-electronics.webp",
     "alt": "A retail display of headphones, audio devices and a speaker",
     "items": [
-      "Product, variant and bundle updates across catalogs",
-      "Categories, attributes and custom fields kept to a defined taxonomy",
-      "Merchandising — cross-sells, dynamic bundles and featured ranges",
-      "Media management and image quality checks"
+      "Hierarchies and catalogs by brand and audience",
+      "Attributes governed once, presented many ways",
+      "Bundles, services and subscriptions modelled",
+      "Media and documents per touchpoint"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Pricing and accounts",
     "img": "/images/b2b-acquisition.webp",
     "alt": "A procurement team meeting around a desk",
     "items": [
-      "Price books, promotions and shipping configuration per account and market",
-      "Account hierarchies, quoting and approval configuration",
-      "Storefront content, navigation and landing pages in each language"
+      "Dealer, consumer and regional price books",
+      "Promotions without storefront hacks",
+      "Roles and approvals where B2B needs them"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Orders & Fulfilment",
+    "title": "Orders across services",
     "img": "/images/ecommerce-growth-assessment-checkout.webp",
     "alt": "Laptop showing an online checkout order summary page",
     "items": [
-      "Order, quote and payment status monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Returns, cancellations and exception handling reviewed daily"
+      "OMS, ERP and payment status reconciled",
+      "Fulfilment promises per channel",
+      "Returns and subscription changes owned"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Stack reporting",
     "img": "/images/ecommerce-growth-assessment-statistics.webp",
     "alt": "Printed performance charts and a laptop used to review eCommerce market data",
     "items": [
-      "Sales by account, catalog, category and market with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Revenue by brand, touchpoint and audience",
+      "API and integration health beside trading",
+      "Vendor cost against orders"
     ]
   }
 ];
@@ -274,89 +274,89 @@ type Lane = { labels: string[]; title: string; body: string; img: string; alt: s
 const lanes: Lane[] = [
   {
     "labels": [
-      "SEO",
-      "Google Ads",
-      "Meta Ads",
+      "Headless SEO",
+      "Product feeds",
+      "Brand campaigns",
       "Content"
     ],
-    "title": "Traffic",
+    "title": "Demand per touchpoint",
     "img": "/images/ecommerce-seo-hero.webp",
     "alt": "Search analytics charts on a laptop screen",
-    "body": "Qualified sessions in each market you sell in, with category and guide content rendered fast and indexed properly — the part composable builds most often forget."
+    "body": "Each storefront earns its own search and campaigns while product truth stays central."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "Dealer UX",
+      "Subscriptions",
+      "Checkout"
     ],
-    "title": "Conversion",
+    "title": "Models templates refuse",
     "img": "/images/ecommerce-ppc-hero.webp",
     "alt": "Advertising performance dashboard on a laptop",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, account flows and a checkout shaped around approval and terms."
+    "body": "Configured products, dealer pricing and recurring orders finished without workarounds."
   },
   {
     "labels": [
-      "Email",
-      "SMS",
-      "Retention"
+      "Entitlements",
+      "Replenishment",
+      "Lifecycle"
     ],
-    "title": "Repeat Revenue",
+    "title": "Repeat by design",
     "img": "/images/email-retention-marketing-hero.webp",
     "alt": "Phone showing unread email notifications",
-    "body": "Second and third orders won by account and segment, without paying for the click again — which is what makes the composable maths work."
+    "body": "Subscriptions, service renewals and reorder built into the model, not bolted on."
   }
 ];
 
 const buildItemsA = [
-  "Elastic Path implementation — catalog modelling, storefront route and phased launch planning",
-  "Headless storefront development with performance budgets and SEO built in",
-  "Multi-catalog, multi-currency and multi-market configuration",
-  "Migrations from SAP, Adobe Commerce, Magento and custom platforms",
-  "Merchandiser tooling and promotions setup your team can run without a sprint"
+  "Composable architecture and vendor selection",
+  "Headless storefronts with rendering and SEO budgets",
+  "PXM catalog and hierarchy modelling",
+  "Phased migration by brand, region or touchpoint",
+  "Dealer portals and B2B roles"
 ];
 
 const buildItemsB = [
-  "B2B configuration — account hierarchies, quoting, approvals and account pricing",
-  "Commerce extensions where the standard model genuinely cannot do the job",
-  "API and system integrations — ERP, PIM, OMS, CRM, payments and tax",
-  "Performance optimization against Core Web Vitals and real device data",
-  "Integration monitoring, staging workflow and incident response"
+  "Subscriptions, bundles and services beside goods",
+  "Composer and API integrations with monitoring",
+  "ERP, PIM, OMS, search, CMS and payments",
+  "API performance and caching discipline",
+  "Integration register, alerts and upgrade duties"
 ];
 
-const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
+const journeyLabels = ["Touchpoint", "Catalog view", "Configured product", "Price book", "Checkout", "Entitlement"];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
     "title": "Discovery",
     "items": [
-      "Navigation and catalog structure per market",
-      "Search and filtering that stays fast at catalog scale",
-      "Category page layout, content and sort logic"
+      "Search tuned per audience",
+      "Catalog views that match the buyer",
+      "Content and commerce together"
     ]
   },
   {
     "title": "Product",
     "items": [
-      "Product page structure and content order",
-      "Account price, stock and delivery messaging",
-      "Trust elements — reviews, guarantees, terms clarity"
+      "Configuration without dead ends",
+      "Dealer or consumer price clear",
+      "Documents and compatibility"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Cart",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across account price books and bundles",
-      "Cross-sells that do not interrupt the buying flow"
+      "Goods, services and subscriptions together",
+      "Promotions that explain themselves",
+      "Tax and delivery by region"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Checkout and after",
     "items": [
-      "Checkout fields, payment terms and approval clarity per account",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per catalog, monitoring and documentation"
+      "Payments per market",
+      "Entitlements activated cleanly",
+      "Testing per touchpoint"
     ]
   }
 ];
@@ -366,47 +366,47 @@ type StackCard = { icon: string; title: string; items: string[] };
 const stackCards: StackCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Demand services",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "CMS and content",
+      "Search and personalisation",
+      "Lifecycle and loyalty"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
-    "title": "Analytics",
+    "title": "Data",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "Analytics and consent",
+      "Product and customer truth",
+      "Integration monitoring"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
     "title": "Operations",
     "items": [
-      "Inventory and order management",
-      "Carriers, rates and labels",
-      "Fulfilment and 3PL connections"
+      "OMS and warehouse",
+      "Payments, tax and fraud",
+      "Returns and subscriptions"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Experience",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "Storefront frameworks",
+      "Apps and dealer portals",
+      "Support and documents"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Core systems",
     "items": [
-      "CRM",
-      "ERP, PIM and OMS",
-      "Accounting and reconciliation"
+      "ERP and PIM",
+      "CRM and finance",
+      "Composer connections"
     ]
   }
 ];
@@ -416,123 +416,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalogs, SEO, paid media, CRO and retention, plus extension inventory and integrations. You keep the document either way."
+    "title": "Model audit",
+    "body": "Brands, audiences, products, touchpoints and the current stack's real cost."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per catalog and market, so sequencing is argued on evidence."
+    "title": "Compose or don't",
+    "body": "Suite, SaaS and API-first compared honestly before licences."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "Architecture plan",
+    "body": "Services, owners, contracts and a phased first slice."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with all development going through staging before it touches the live store."
+    "title": "Build the slice",
+    "body": "One brand or touchpoint trading, integrations monitored."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by account and catalog, plus what we learned and what changes."
+    "title": "Measure the stack",
+    "body": "Orders, API health and vendor cost together."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add catalogs, markets or account segments once the operation can carry them."
+    "title": "Extend by touchpoint",
+    "body": "New brands and regions on governed truth."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on Elastic Path",
-    "fit": "Implementation support — catalog model, storefront, account and integration setup, launch checklist and post-launch monitoring."
+    "goal": "Escape a template",
+    "fit": "Unique models modelled properly in APIs."
   },
   {
-    "goal": "Untangle catalogs and pricing",
-    "fit": "Catalog governance — price-book audit, account mapping and a model merchandisers can actually run."
+    "goal": "Run many brands",
+    "fit": "One product truth, many catalog views."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "Elastic Path SEO — rendering and indexation, category and product optimization in every market."
+    "goal": "Sell to dealers",
+    "fit": "Portals, price books and approvals."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Add subscriptions",
+    "fit": "Billing and entitlements by design."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "Elastic Path CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Fix headless SEO",
+    "fit": "Rendering and canonicals across storefronts."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by account and segment."
+    "goal": "Tame the vendor pile",
+    "fit": "Register, owners, alerts and contracts."
   },
   {
-    "goal": "Fix extensions and integrations",
-    "fit": "Technical clean-up — extension consolidation, integration monitoring and performance work on staging first."
+    "goal": "Migrate in phases",
+    "fit": "Brand by brand, legacy still trading."
   },
   {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane and catalog running on one plan, one forecast and one owner."
+    "goal": "Know total cost",
+    "fit": "Licence, stack and team in one number."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "Model before APIs",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "Vendor sceptics",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "Product-truth governors",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Phased migrators",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Integration owners",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "Honest SaaS advice",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "One architecture lead",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Stack-cost reporting",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On Elastic Path these three are inseparable. Here they sit in one team, so the price-book fix and the campaign change happen in the same week.",
-  "If Elastic Path is more platform than your complexity needs, we will say so and recommend the simpler option instead of selling the bigger programme.",
-  "We report contribution after ad spend and COGS, by account and catalog — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, Elastic Path and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging, version control, code review and rollback. No storefront releases live on a Friday afternoon.",
-  "You own the store and the data. Reporting shows what we did, what it cost and what moved — including failures."
+  "Brands, dealers and subscriptions decide the architecture.",
+  "Every service must earn its contract and alert.",
+  "Catalogs governed once in PXM, presented many ways.",
+  "No big-bang migrations where a slice will do.",
+  "Composer connections monitored like trading.",
+  "If Shopify fits, we will say so plainly.",
+  "Storefront, APIs and marketing under one lead.",
+  "Orders beside vendor and engineering cost."
 ];
 
 type CaseStudy = {
@@ -550,77 +550,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Meridian Electrical",
-    "sub": "Elastic Path — B2B distribution",
+    "name": "Illustrative: Multi-brand manufacturer",
+    "sub": "Elastic Path — catalogs by audience",
     "img": "/images/elc-hero.webp",
     "alt": "A retail display of headphones, audio devices and a speaker",
-    "challenge": "Eleven price books, three catalogs and no agreement on which account saw which price — margin leaking through every quote.",
-    "services": "Catalog governance, B2B configuration and management.",
-    "strategy": "Audit the price-book model, consolidate to governed account pricing, then rebuild quoting around it.",
-    "execution": "Price-book consolidation, account hierarchy rebuild, quote workflow training and margin reporting by account.",
-    "result": "Quote turnaround halved and margin leakage closed within one quarter.",
+    "challenge": "One product maintained differently for dealers, consumers and regions.",
+    "services": "PXM modelling and storefronts.",
+    "strategy": "Govern product truth once, shape catalog views per audience.",
+    "execution": "Hierarchy rebuild, price books, dealer portal.",
+    "result": "Illustrative aim: brands differing without data chaos.",
     "metrics": [
       {
-        "value": "-52%",
-        "label": "Quote turnaround"
+        "value": "Singular",
+        "label": "Product truth"
       },
       {
-        "value": "11→4",
-        "label": "Price books"
+        "value": "Many",
+        "label": "Catalog views"
       },
       {
-        "value": "+18%",
-        "label": "Account repeat rate"
+        "value": "Clear",
+        "label": "Dealer prices"
       }
     ]
   },
   {
-    "name": "Casa Forma",
-    "sub": "Elastic Path — furniture, multi-market",
+    "name": "Illustrative: Equipment plus services",
+    "sub": "Elastic Path — subscriptions",
     "img": "/images/fur-hero.webp",
     "alt": "A modern living room furnished around a large window",
-    "challenge": "A composable storefront that looked superb in four markets and ranked in none, because category content rendered client-side.",
-    "services": "Development, SEO and creative.",
-    "strategy": "Fix rendering and indexation per market, then rebuild category content around real search demand.",
-    "execution": "Server-rendering and metadata overhaul, hreflang and sitemap rebuild, localized category content programme.",
-    "result": "Organic revenue up 27% in seven months across the four markets.",
+    "challenge": "Machines sold online, service plans and parts handled by phone.",
+    "services": "Composable build and lifecycle.",
+    "strategy": "Goods, subscriptions and entitlements in one model.",
+    "execution": "Recurring billing, reorder and service touchpoints.",
+    "result": "Illustrative aim: repeat revenue by design.",
     "metrics": [
       {
-        "value": "+27%",
-        "label": "Organic revenue"
+        "value": "Together",
+        "label": "Goods and services"
       },
       {
-        "value": "4",
-        "label": "Markets localized"
+        "value": "Active",
+        "label": "Entitlements"
       },
       {
-        "value": "2.0s",
-        "label": "Mobile LCP"
+        "value": "Easier",
+        "label": "Reorder"
       }
     ]
   },
   {
-    "name": "Northbeam Outdoors",
-    "sub": "Elastic Path — retail, extension clean-up",
+    "name": "Illustrative: Legacy retailer",
+    "sub": "Elastic Path — phased migration",
     "img": "/images/aus-ind-fashion.webp",
     "alt": "Colourful clothing rails inside a bright fashion store",
-    "challenge": "Custom extensions for every request, integrations failing silently, and merchandisers queuing for developer time to run a promotion.",
-    "services": "Development, CRO and email & retention.",
-    "strategy": "Consolidate extensions, instrument integrations, then hand merchandising back to the trading team.",
-    "execution": "Extension audit and removal, integration monitoring, promotions tooling setup and lifecycle flows by segment.",
-    "result": "Promotion lead time fell from weeks to days and repeat rate rose within two quarters.",
+    "challenge": "A monolith everyone feared, and a new brand that could not wait.",
+    "services": "Architecture and phased delivery.",
+    "strategy": "Move the new brand first, agree truth, leave legacy trading.",
+    "execution": "API slice, integrations monitored, SEO protected.",
+    "result": "Illustrative aim: progress without a big bang.",
     "metrics": [
       {
-        "value": "-61%",
-        "label": "Promo lead time"
+        "value": "Phased",
+        "label": "By brand"
       },
       {
-        "value": "9",
-        "label": "Extensions removed"
+        "value": "Protected",
+        "label": "Search"
       },
       {
-        "value": "+20%",
-        "label": "Repeat rate"
+        "value": "Owned",
+        "label": "Integrations"
       }
     ]
   }
@@ -655,9 +655,9 @@ export default function ElasticPathAgencyPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Elastic Path Agency</Pill>
-              <h1>An Elastic Path Agency for Complex Catalogs and Buying Models</h1>
-              <p className="lead">Management, marketing, development and creative for Elastic Path — composable, API-first commerce built for unlimited catalogs, price books, account hierarchies and quoting — run by a team that owns the trading as well as the architecture.</p>
+              <Pill icon="fa-solid fa-store">Composable, with owners</Pill>
+              <h1>An Elastic Path Agency for Models Templates Refuse</h1>
+              <p className="lead">Elastic Path is commerce as APIs: catalog and product experience at the centre, storefront, search, CMS and payments composed around it. It suits multi-brand, dealer, subscription and touchpoint complexity — provided someone owns the integrations. We architect, build and trade that stack, and we will recommend SaaS when freedom is not what you need.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -665,7 +665,7 @@ export default function ElasticPathAgencyPage() {
               </ul>
               <div className="btn-row elp-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an Elastic Path audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Test the composable case
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -707,8 +707,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Elastic Path challenges we solve</h2>
-            <p className="lead">Elastic Path gives you enterprise-grade flexibility — unlimited catalogs, price books, account hierarchies, quoting — which also means modelling choices have operational consequences. Most of what goes wrong is ungoverned complexity and decisions nobody consciously made.</p>
+            <h2>How composable estates go wrong</h2>
+            <p className="lead">APIs bought as fashion, vendors without owners and catalogs cloned per brand. Freedom needs governance or it becomes archaeology.</p>
           </div>
           <div className="elp-prob-grid">
             {problems.map((p) => (
@@ -733,8 +733,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Elastic Path services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on Elastic Path specifically.</p>
+            <h2>Architecture, catalogs and touchpoints</h2>
+            <p className="lead">Eight services from PXM modelling to stack-cost reporting, for teams composing deliberately.</p>
           </div>
           <div className="elp-services-grid">
             {services.map((s) => (
@@ -746,9 +746,8 @@ export default function ElasticPathAgencyPage() {
             ))}
           </div>
           <p className="elp-closing">
-            Not sure where the money is leaking? A{" "}
-            <Link href="/contact/">Elastic Path audit</Link> covers all eight plus the catalog model and extension inventory.
-            Package detail is on the <Link href="/pricing/">pricing page</Link>.
+            Unsure the model justifies APIs? An{" "}
+            <Link href="/contact/">Elastic Path audit</Link> covers model fit, vendor pile and total stack cost. Packages sit on the <Link href="/pricing/">pricing page</Link>.
           </p>
         </div>
       </section>
@@ -760,8 +759,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>Elastic Path store management</h2>
-            <p className="lead">Everything that has to happen every week, in every catalog and market, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <h2>Many storefronts, one truth</h2>
+            <p className="lead">Catalogs, price books and promotions governed centrally while brands and portals differ in public.</p>
           </div>
           <div className="elp-ops-grid">
             {opsCards.map((c) => (
@@ -779,8 +778,8 @@ export default function ElasticPathAgencyPage() {
             ))}
           </div>
           <p className="elp-closing">
-            Same operating model as our{" "}
-            <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to the way Elastic Path catalogs, price books and account operations actually behave.
+            Governed like our{" "}
+            <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to APIs, audiences and integration health.
           </p>
         </div>
       </section>
@@ -792,8 +791,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>Elastic Path marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On Elastic Path the first lane has a head start many brands waste: a fast custom storefront that can publish category content rigid platforms cannot.</p>
+            <h2>Demand per brand and touchpoint</h2>
+            <p className="lead">Headless storefronts must earn search individually; product truth and feeds stay singular underneath.</p>
           </div>
           <div className="elp-lanes-grid">
             {lanes.map((lane) => (
@@ -825,7 +824,7 @@ export default function ElasticPathAgencyPage() {
             ))}
           </div>
           <p className="elp-closing">
-            Detail on each lane lives on{" "}
+            Methods behind the lanes:{" "}
             <Link href="/ecommerce-marketing/">eCommerce marketing</Link>,{" "}
             <Link href="/conversion-rate-optimization/">CRO</Link> and{" "}
             <Link href="/email-retention-marketing/">email &amp; retention</Link>.
@@ -840,8 +839,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>Elastic Path development &amp; technology</h2>
-            <p className="lead">Elastic Path is composable at its core, so the work is catalog modelling, extensions, APIs and the storefront — planned around the operation the business has to run commercially.</p>
+            <h2>APIs, PXM and Composer</h2>
+            <p className="lead">Build the slice that trades, monitor every connection and extend by brand or region — no big-bang heroics.</p>
           </div>
           <Image
             className="elp-build-img"
@@ -850,13 +849,13 @@ export default function ElasticPathAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="elp-build-intro">Ten areas we work in on Elastic Path. The catalog and price-book model is where most engagements start, because it is usually where cost and confusion quietly accumulate.</p>
+          <p className="elp-build-intro">Ten engineering areas, beginning with what you should refuse to build.</p>
           <div className="elp-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
           </div>
           <p className="elp-closing">
-            The full engineering process, stack and QA approach sits on our{" "}
+            Engineering and QA approach: our{" "}
             <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link>{" "}
             page.
           </p>
@@ -870,8 +869,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>Elastic Path CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and account-based buying leaks in its own places — pricing clarity, approvals, terms. We measure which step leaks most before changing anything.</p>
+            <h2>Configured, dealer and recurring checkout</h2>
+            <p className="lead">The flows templates refuse are the point. We test goods, services and subscriptions together.</p>
           </div>
           <div className="elp-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -899,7 +898,7 @@ export default function ElasticPathAgencyPage() {
             ))}
           </div>
           <p className="elp-closing elp-closing-navy">
-            Elastic Path checkout and promotion logic are custom enough to help or to hurt. We change them against evidence, using the method on the{" "}
+            Custom checkout is a liability until tested by audience; method on the{" "}
             <Link href="/conversion-rate-optimization/">CRO page</Link>.
           </p>
         </div>
@@ -912,8 +911,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>Elastic Path apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every extension and integration is code to maintain and a contract to renew.</p>
+            <h2>The composed stack, registered</h2>
+            <p className="lead">CMS, search, payments, OMS and ERP — each with an owner, contract and alert.</p>
           </div>
           <div className="elp-stack-grid">
             {stackCards.map((c) => (
@@ -923,7 +922,7 @@ export default function ElasticPathAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="elp-closing">Every engagement starts with an extension and integration audit. Across recent Elastic Path stores we have taken on, consolidation typically removes duplicate tooling and fragile custom code with no loss of function.</p>
+          <p className="elp-closing">Most stacks contain a service nobody owns and a contract nobody has read. The register comes first.</p>
         </div>
       </section>
 
@@ -934,8 +933,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Elastic Path growth process</h2>
-            <p className="lead">Six steps. On Elastic Path the audit has to cover catalogs, price books and integrations as well as marketing, because a pricing rule can cap a whole account segment's conversion rate.</p>
+            <h2>Six stages, model first</h2>
+            <p className="lead">How to start with Elastic Path is an architecture decision, so suite and SaaS are compared before licences.</p>
           </div>
           <div className="elp-steps-grid">
             {steps.map((s) => (
@@ -946,7 +945,7 @@ export default function ElasticPathAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="elp-closing">The audit covers store, SEO, paid media, CRO, retention and technology together. On Elastic Path the constraint is as often the pricing model as it is traffic.</p>
+          <p className="elp-closing">A beautiful storefront on disagreeing product data is just faster confusion.</p>
         </div>
       </section>
 
@@ -957,8 +956,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>Elastic Path services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most operations need two of these, not all eight.</p>
+            <h2>By model, not fashion</h2>
+            <p className="lead">Multi-brand, dealers, subscriptions or phased migration — pick the complexity you actually have.</p>
           </div>
           <div className="elp-compare-head">
             <h4>Your goal</h4>
@@ -983,8 +982,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your Elastic Path agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why teams trust us with the stack</h2>
+            <p className="lead">Model-first architecture, vendor scepticism and honest SaaS advice when APIs are overkill.</p>
           </div>
           <div className="elp-why-grid">
             {whyUs.map((w, i) => (
@@ -1004,8 +1003,8 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Elastic Path results &amp; case studies</h2>
-            <p className="lead">Three Elastic Path engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Elastic Path engagements</h2>
+            <p className="lead">Multi-brand, services and phased migration patterns, labelled without invented metrics.</p>
           </div>
           <div className="elp-case-grid">
             {cases.map((c) => (
@@ -1069,9 +1068,9 @@ export default function ElasticPathAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Elastic Path FAQs</h2>
+            <h2>Elastic Path costs, fit and composable questions</h2>
             <p className="lead">
-              Eight questions that come up in most Elastic Path conversations. More on{" "}
+              Costs, eligibility and phased migration, plainly. More on{" "}
               <Link href="/faqs/">our full FAQ page</Link>.
             </p>
           </div>
@@ -1082,11 +1081,11 @@ export default function ElasticPathAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section elp-page final-cta-blue elp-cta">
         <div className="container">
-          <h2>Find out what your Elastic Path store is costing you</h2>
-          <p className="lead">Book an Elastic Path audit. We will review the store, catalog and price-book model, extensions, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Do you need composable, or just a better store?</h2>
+          <p className="lead">We will map brands, audiences, products and touchpoints, price the whole stack and team, and tell you whether Elastic Path, a suite or SaaS deserves the contract.</p>
           <div className="btn-row elp-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an Elastic Path audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Test the composable case
             </Link>
             <Link
               className="btn"

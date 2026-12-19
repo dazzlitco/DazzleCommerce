@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Yahoo! Fleamarket Japan Seller Management | Yahoo!フリマ Resale Agency",
-  description: "Yahoo! Fleamarket Japan (Yahoo!フリマ, formerly PayPay Fleamarket) seller management: local readiness, Japanese listings, PayPay shoppers, coupons, anonymous delivery and C2C limits.",
+  title: "Yahoo! Fleamarket Japan Seller Management | Yahoo!フリマ",
+  description: "Yahoo!フリマ seller management for eligible Japan-based C2C sellers: Japanese listings, grading, PayPay coupons, anonymous delivery and fees.",
   alternates: { canonical: "https://dazzlecommerce.com/yahoo-fleamarket-japan-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/yahoo-fleamarket-japan-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Yahoo! Fleamarket Japan Seller Management | Yahoo!フリマ Resale Agency",
-    description: "Yahoo! Fleamarket Japan (Yahoo!フリマ, formerly PayPay Fleamarket) seller management: local readiness, Japanese listings, PayPay shoppers, coupons, anonymous delivery and C2C limits.",
+    title: "Yahoo! Fleamarket Japan Seller Management | Yahoo!フリマ",
+    description: "Yahoo!フリマ seller management for eligible Japan-based C2C sellers: Japanese listings, grading, PayPay coupons, anonymous delivery and fees.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yahoo! Fleamarket Japan Seller Management | Yahoo!フリマ Resale Agency",
-    description: "Yahoo! Fleamarket Japan (Yahoo!フリマ, formerly PayPay Fleamarket) seller management: local readiness, Japanese listings, PayPay shoppers, coupons, anonymous delivery and C2C limits.",
+    title: "Yahoo! Fleamarket Japan Seller Management | Yahoo!フリマ",
+    description: "Yahoo!フリマ seller management for eligible Japan-based C2C sellers: Japanese listings, grading, PayPay coupons, anonymous delivery and fees.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "What is Yahoo! Fleamarket, exactly?",
-    "a": "It is Yahoo!フリマ, the flea-market app formerly known as PayPay Fleamarket, run within LY Corporation's Yahoo! Japan and PayPay ecosystem. Fixed-price C2C listings sit beside, not inside, Yahoo! Auctions."
+    "q": "How to sell on Yahoo! Fleamarket Japan?",
+    "a": "Start with a seller who can actually operate in Japan: Japanese registration details, a domestic way to receive yen, local dispatch and someone answering buyers in Japanese. Then choose fixed-price stock, photograph the real unit, write the condition plainly and select a supported delivery method. We set up that sequence, but we do not disguise an overseas operation as a domestic account."
   },
   {
-    "q": "Can an overseas business sell there?",
-    "a": "Not in any practical domestic way. The app assumes a Japanese seller, Japanese-language service, domestic delivery and local settlement. We work with Japan-based sellers and will tell you if that foundation is missing."
+    "q": "Who is eligible to use Yahoo!フリマ?",
+    "a": "The service is built around individuals in Japan, so residence, identity checks, age and account rules in force at sign-up matter. A company wanting a branded shop, invoices and catalogue scale is usually knocking on the wrong Yahoo! door; Yahoo! Shopping or a Yahoo! Auctions store deserves the first look."
   },
   {
-    "q": "Is it right for a business seller?",
-    "a": "Only within C2C rules and limits. Businesses reselling used goods in Japan may also need a secondhand dealer licence (古物商許可). If you need a proper store, Yahoo! Shopping or an auctions store may fit better, and we will say so."
+    "q": "What are Yahoo! Fleamarket fees and selling costs?",
+    "a": "Budget for a commission when an item sells, the delivery cost attached to the chosen shipping option, packaging and any optional visibility you buy. Rates and coupon mechanics move, so we check the current help pages and calculate yen left over item by item instead of quoting a percentage that may already be stale."
   },
   {
-    "q": "How do fees work on Yahoo!フリマ?",
-    "a": "Plan in general terms around a sales commission on completed sales, plus shipping and any optional promotion. Commission and shipping terms change and campaigns vary, so net proceeds are modelled per item on current terms."
+    "q": "Does a used-goods business need 古物商許可?",
+    "a": "Possibly. Repeatedly buying secondhand stock to resell in Japan can trigger the secondhand dealer licence, and the permitted categories and premises matter. Take Japanese professional advice before sourcing; an app account does not waive the Secondhand Articles Dealer Act."
   },
   {
-    "q": "Why do PayPay and coupons matter?",
-    "a": "Buyers arrive with PayPay balance, points and platform coupons, which change the price they feel they are paying. Listing and repricing around campaign windows is a real lever here, not a gimmick."
+    "q": "Yahoo!フリマ, Mercari or Rakuma?",
+    "a": "Mercari is the giant many buyers open first; Rakuma leans on Rakuten points; Yahoo!フリマ catches people holding PayPay balance and coupons inside the LY ecosystem. The sensible test is category by category, with one physical unit locked so the same jacket cannot sell in two apps overnight."
   },
   {
-    "q": "Do listings need to be in Japanese?",
-    "a": "Yes, entirely — titles, condition notes, measurements and messages, in a register Japanese buyers trust. English copy on a domestic app is invisible at best."
+    "q": "How does anonymous delivery change packing?",
+    "a": "Supported labels keep home addresses out of the exchange, but size and weight still decide whether the parcel is accepted. We measure before listing, keep suitable boxes by category and never promise a compact service for boots that plainly will not fit."
   },
   {
-    "q": "Who owns the account and ratings?",
-    "a": "You do, always. The account, listings and ratings sit with your Japan-based seller; we operate with the access you grant and documentation stays with you."
+    "q": "Can prices be negotiated?",
+    "a": "Buyers may ask, and coupons already alter what they feel they paid. We agree a floor in yen for each grade beforehand, reply politely in Japanese and avoid public haggling that trains everyone to wait for a cut."
   },
   {
-    "q": "Can you run it alongside Yahoo! Auctions and Mercari?",
-    "a": "Yes — fixed-price app stock, auction-worthy rarities and Mercari demand can share one graded inventory, with strict locks so unique items never sell twice. See our platforms page for the wider picture."
+    "q": "What should never be listed here?",
+    "a": "Counterfeits, unsafe goods, items you do not hold, and anything the platform or Japanese law restricts. Luxury pieces need provenance you can defend; electronics need working-order checks; a vague 'junk' label is not a cure for missing disclosure."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-rotate",
-    "value": "Flea market",
-    "label": "Yahoo!フリマ C2C resale"
+    "value": "¥ fixed price",
+    "label": "No bidding clock"
   },
   {
     "icon": "fa-solid fa-mobile-screen",
-    "value": "PayPay",
-    "label": "Balance, points, coupons"
+    "value": "PayPay wallet",
+    "label": "Coupons and points"
   },
   {
     "icon": "fa-solid fa-location-dot",
-    "value": "Japan-based",
-    "label": "Local seller foundation"
+    "value": "Domestic only",
+    "label": "Japanese service"
   },
   {
     "icon": "fa-solid fa-box",
-    "value": "Anonymous",
-    "label": "Delivery without addresses"
+    "value": "匿名配送",
+    "label": "Address-hidden labels"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Yahoo!フリマ is a domestic C2C app — a Japanese seller foundation, Japanese service and platform limits decide what a business may realistically do",
-  "Fixed prices set for coupon and PayPay-point shoppers, with condition and flaws stated in Japanese before a buyer has to ask",
-  "Margin modelled after sales commission, shipping bands and returns, so a coupon-fuelled sale is still worth having"
+  "Eligibility before inventory: residence, identity, yen settlement and any 古物商許可 question settled before a single sneaker is photographed",
+  "Listings written the way Japanese buyers search — ブランド名, model code, centimetres, and the stain mentioned before they find it",
+  "Coupon weeks treated as pricing events, with a yen floor that survives commission, postage and the occasional return"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-passport",
-    "title": "No local foundation",
-    "body": "Trying to run a domestic Japanese app account from abroad."
+    "title": "Account built from overseas",
+    "body": "Registration, phone, bank and dispatch all point somewhere else, so the first verification or payout problem stops trading."
   },
   {
     "icon": "fa-solid fa-scale-balanced",
-    "title": "C2C limits ignored",
-    "body": "Mall-store behaviour on a flea-market app, until limits or rules bite."
+    "title": "Treating C2C as a mall shop",
+    "body": "Hundreds of identical new units, invoice promises and storefront language in an app designed for person-to-person selling."
   },
   {
     "icon": "fa-solid fa-file-shield",
-    "title": "Licence question unasked",
-    "body": "Used-goods business started without checking 古物商許可 requirements."
+    "title": "Secondhand licence discovered late",
+    "body": "Stock bought for resale before anyone asked whether the business, premises and categories need 古物商許可."
   },
   {
     "icon": "fa-solid fa-gavel",
-    "title": "Wrong Yahoo! channel",
-    "body": "Rarities fixed-priced here while Yahoo! Auctions would have found their price."
+    "title": "Rarities given a guessed price",
+    "body": "A scarce watch or first pressing fixed too cheaply here when competitive bidding on ヤフオク! would test demand."
   },
   {
     "icon": "fa-solid fa-ticket",
-    "title": "Coupon-blind pricing",
-    "body": "Prices and timing set without PayPay points or campaign coupons in mind."
+    "title": "Coupon calendar ignored",
+    "body": "Prices cut on a quiet Tuesday, then nothing left to offer when PayPay users arrive with a platform coupon."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Unsearchable titles",
-    "body": "English shorthand instead of Japanese and romaji brand and size terms."
+    "title": "Katakana missing from titles",
+    "body": "Only roman letters for brands Japanese shoppers type in Japanese, plus no model number or size in centimetres."
   },
   {
     "icon": "fa-solid fa-shirt",
-    "title": "Flaws left for buyers to find",
-    "body": "Scratches and stains undisclosed, ratings paying for it later."
+    "title": "Condition described as 'good'",
+    "body": "No word on pilling, odour, battery health, missing cables or the scratch visible in photo four."
   },
   {
     "icon": "fa-solid fa-ruler",
-    "title": "Measurements missing",
-    "body": "Size questions and returns doing work the listing should have done."
+    "title": "Japanese sizes left ambiguous",
+    "body": "M, L and shoe sizes with no 実寸, inviting questions the listing could have answered in one line."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Catalogue photos",
-    "body": "Stock images instead of the actual item, tags and condition."
+    "title": "Maker's catalogue image",
+    "body": "Buyers cannot see the actual lining, soles, serial plate or accessories they are paying for."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Shipping bands misjudged",
-    "body": "Anonymous-delivery sizes guessed, postage eating the margin."
+    "title": "Parcel measured after the sale",
+    "body": "The chosen anonymous-delivery band is too small and the margin disappears at the convenience-store counter."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Unique stock double-sold",
-    "body": "One item live on Yahoo!フリマ, Mercari and auctions at once."
+    "title": "Same unit in three apps",
+    "body": "Mercari, Rakuma and Yahoo!フリマ all showing one bag because nobody owns the inventory lock."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow Japanese replies",
-    "body": "App buyers move on quickly; unanswered questions expire."
+    "title": "Replies in translated English",
+    "body": "Slow, stiff answers on delivery or flaws while a comparable item is one tap away."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Yahoo! Fleamarket Japan Account Management",
-    "body": "Local readiness, seller-type and range planning, then the weekly listing and service rhythm.",
+    "title": "Yahoo!フリマ Account Readiness",
+    "body": "We test whether you belong in a domestic C2C app at all, then organise seller details, dispatch, templates and a listing cadence.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Condition Management",
-    "body": "Japanese titles, grading, flaws, measurements and delivery detail completed item by item."
+    "title": "Grading and Listing Desk",
+    "body": "Condition grades, measurements, accessory counts and flaw notes recorded once and reused consistently."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Yahoo! Fleamarket Search & Discovery",
-    "body": "Keyword research for brand names in Japanese and romaji, sizes, condition terms and coupon-era price bands.",
+    "title": "Japanese Search Titles",
+    "body": "Brand spellings in katakana and romaji, model codes, colours, sizes and words such as 美品 used only when earned.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Pricing, Campaigns & Promotion",
-    "body": "Resale comparables, campaign timing and optional promotion where eligible, modelled against net proceeds.",
+    "title": "Coupon-Window Pricing",
+    "body": "Sold prices checked against Mercari and Rakuma, then floors set for coupon and PayPay-point behaviour.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Seasonal & Peak Management",
-    "body": "New year clear-outs, spring wardrobe change, golden week, coupon campaigns and year-end ōsōji selling, planned with stock graded and ready."
+    "title": "Ōsōji and Wardrobe Seasons",
+    "body": "Year-end clear-outs, spring 衣替え, Golden Week hobbies and summer festival pieces prepared before demand spikes."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Condition Evidence",
-    "body": "The actual item, its flaws and its completeness — the photography resale buyers trust.",
+    "title": "Evidence Photography",
+    "body": "Tags, soles, linings, ports, serial labels and defects shot in daylight, not hidden behind filters.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Trust Optimization",
-    "body": "Condition honesty, ratings and fast answers that turn views into completed sales.",
+    "title": "Buyer Questions in Japanese",
+    "body": "Polite, specific answers on odour, pet hair, dispatch day and what is included in the box.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through, recovery and stock age, plus a route across Yahoo! Auctions, Mercari and Rakuma.",
+    "title": "Recovery Reporting",
+    "body": "Yen recovered after commission and postage, ageing units, and which categories belong in auctions instead.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Sold-price homework",
     "items": [
-      "Keyword research from brand names in Japanese and romaji, sizes, condition terms and coupon-era price bands",
-      "Sold-comparable and price analysis by grade, not asking prices",
-      "Category, condition and compliance requirement mapping"
+      "Completed Yahoo!フリマ and Mercari sales by grade, not hopeful asking prices",
+      "Katakana, kanji and romaji variants for each brand and model",
+      "Prohibited-item and authenticity checks before sourcing"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "What the listing must say",
     "items": [
-      "Japanese titles with brand, model, size and condition clear",
-      "Honest disclosure of scratches, stains, completeness, working order and original packaging",
-      "Delivery method, charges and timing explained up front",
-      "Copy written for Japanese app shoppers, not translated catalogue text"
+      "Brand, model, colour, size and condition in the title without keyword stuffing",
+      "実寸 in centimetres, weight where postage depends on it",
+      "Flaws, repairs, odour, missing parts and box or papers",
+      "Dispatch timing and delivery method in plain Japanese"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "One unit, one record",
     "items": [
-      "Unique units kept unique, with inventory locks across channels",
-      "Grades and condition bands applied consistently, item after item",
-      "Category placement matched to how buyers browse and filter",
-      "Seasonal architecture, evergreen stock versus campaign pieces"
+      "A shelf code for every physical item and its photographs",
+      "Grades defined in writing so 美品 means the same thing in March and November",
+      "Category and attributes matched to app filters",
+      "Seasonal pieces held back rather than buried all year"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "After publication",
     "items": [
-      "Sell-through and recovery tracking by category and grade",
-      "Questions and returns reasons feeding listing fixes",
-      "Repricing cadence as resale values move",
-      "Continuous updates on a documented cycle"
+      "Views without questions treated as a price or photo problem",
+      "Repeated questions folded back into the template",
+      "Ageing stock repriced once, deliberately, not shaved daily",
+      "Sold units removed everywhere the same hour"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — local readiness, seller type and range presentation",
-    "Listing, grading and seasonal refreshes included",
-    "Pricing and sold-comparable monitoring across Japan resale"
+    "Morning check of questions, offers and items awaiting dispatch",
+    "New stock graded and photographed in batches by category",
+    "Shelf codes reconciled against live listings"
   ],
   [
-    "Japanese customer service within platform response expectations",
-    "Operational monitoring — dispatch, tracking, delivery and ratings",
-    "Returns and dispute handling with root-cause tracking"
+    "Japanese replies that answer the flaw asked about, not a script",
+    "Labels printed and parcels dropped within the promised window",
+    "Cancellations and returns logged by cause"
   ],
   [
-    "Campaign and seasonal listing maintenance",
-    "Performance reporting on sell-through, recovery and net proceeds",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Coupon and campaign dates checked before repricing",
+    "Weekly yen-recovered report after fees and postage",
+    "Units moved to ヤフオク! when bidding suits them better"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from brand names in Japanese and romaji, sizes, condition terms and coupon-era price bands",
-    "Title optimization with brand, model and condition terms up front",
-    "Attribute and category completeness, which feeds filtering"
+    "Titles carrying ブランド名, 型番 and size in the order buyers scan",
+    "Colour words Japanese shoppers use, not the maker's poetry",
+    "Correct category so filters do not bury the item"
   ],
   [
-    "Grade consistency buyers learn to trust",
-    "Actual-item photography as a click-through factor",
-    "Ratings and completed-sale history as standing visibility inputs"
+    "First photograph showing the whole object on a clean background",
+    "Condition grade consistent enough that followers trust it",
+    "Profile explaining dispatch days and packing habits"
   ],
   [
-    "Price position against sold comparables, delivery included",
-    "Seasonal listings refreshed ahead of peak windows",
-    "Competitor tracking across Yahoo! Auctions, Mercari and Rakuma"
+    "Price compared with delivered cost, postage included",
+    "Spring coats and yukata listed before their season, not during",
+    "Mercari and Rakuma sell-through watched for category shifts"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign and coupon-window timing by margin and stock position",
-    "Optional promoted visibility where eligible, tested by category",
-    "Bundle and multi-item offers where the rules allow them"
+    "Coupon weeks planned around stock already graded",
+    "Optional visibility only where the category has proven demand",
+    "Sets and bundles where rules and postage make sense"
   ],
   [
-    "Timing built around coupon campaigns and year-end",
-    "Condition-first creative and copy for every campaign",
-    "New-stock support separated from evergreen trading"
+    "PayPay-point shoppers given a reason to buy now, not a permanent discount",
+    "Fresh photographs before any paid push",
+    "Everyday stock separated from collectables that need auctions"
   ],
   [
-    "Discount depth modelled against commission, shipping and returns",
-    "Budget split across Yahoo! Fleamarket and adjacent channels",
-    "Promotion measured against net recovery, not headline sales"
+    "Floor prices that include commission, box and label",
+    "Spend stopped when questions show the listing, not reach, is weak",
+    "Success counted in yen kept, not gross sales screenshots"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and message-response monitoring",
-    "Listing status — flagged, restricted or non-compliant items",
-    "Dispatch, tracking and delivery performance tracking"
+    "Ratings and comments read for packing or odour complaints",
+    "Restricted or removed listings investigated before relisting",
+    "Dispatch promises checked against actual drop-off times"
   ],
   [
-    "Returns and disputes with cause analysis by category",
-    "Stock age and sell-through monitoring by grade",
-    "Resale price monitoring across Japan competitors"
+    "Returns separated into sizing, condition and changed minds",
+    "Stock age by grade and shelf",
+    "Sold prices drifting on Mercari or Rakuma"
   ],
   [
-    "Licence, category and platform-rule maintenance",
-    "Seasonal and campaign calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Licence categories and platform rule changes reviewed",
+    "Holiday courier congestion built into dispatch notes",
+    "Exceptions sent as a short list with owners"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fsh-insight-seo.webp",
     "alt": "Sneakers beside a folded hoodie on a plain background",
-    "title": "Sneakers and streetwear"
+    "title": "Sneaker soles and size tags"
   },
   {
     "img": "/images/elc-acquisition-2.webp",
     "alt": "Wireless headphones, a closed laptop, a phone and a smartwatch on a desk",
-    "title": "Phones and gadgets"
+    "title": "Battery and port close-ups"
   },
   {
     "img": "/images/jwl-acquisition.webp",
     "alt": "A diamond necklace displayed on a mannequin bust",
-    "title": "Luxury detail shots"
+    "title": "Bag corners and hardware"
   },
   {
     "img": "/images/etsy-tile-lifestyle.webp",
     "alt": "A handcrafted product shown in a warm lifestyle setting",
-    "title": "Hobby and collectable finds"
+    "title": "Figures, cards and media"
   },
   {
     "img": "/images/ebay-tile-swatches.webp",
     "alt": "Coloured textile samples laid side by side for close condition checks",
-    "title": "Fabric condition close-ups"
+    "title": "Pilling, stains and lining"
   },
   {
     "img": "/images/sft-acquisition-2.webp",
     "alt": "A pair of running shoes on a plain background",
-    "title": "Sports and outdoor gear"
+    "title": "Outdoor gear laid flat"
   },
   {
     "img": "/images/fsh-returns.webp",
     "alt": "Folded clothing packed into a box ready for delivery or return",
-    "title": "Packing and shipping bands"
+    "title": "Box, padding and label"
   },
   {
     "img": "/images/ret-unbox.webp",
     "alt": "Hands opening a cardboard delivery box lined with tissue paper",
-    "title": "Anonymous delivery clarity"
+    "title": "What anonymous delivery covers"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "The actual item first, never a catalogue stand-in",
-    "Flaw close-ups that prevent disputes",
-    "Measurements, tags and completeness visuals",
-    "Working-order and accessory evidence"
+    "The unit in hand, never the manufacturer's render",
+    "Defects circled by proximity, not airbrushed away",
+    "Tape measure beside garments and bags",
+    "Accessories laid out and counted"
   ],
   [
-    "Colour-accurate light across every category",
-    "Seasonal and campaign listing creative",
-    "Japanese annotations where they genuinely help",
-    "Short clips for function-led items where supported"
+    "Daylight colour for navy, black and brown",
+    "Seasonal context without props that imply inclusion",
+    "Japanese annotation only where a detail is easy to miss",
+    "Power-on evidence for electronics where practical"
   ]
 ];
 
 const journeyLabels = [
-  "App search",
-  "Coupon check",
-  "Condition check",
-  "Anonymous delivery"
+  "Search in Japanese",
+  "Coupon in wallet",
+  "Flaws inspected",
+  "匿名配送 label"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Price",
     "items": [
-      "Price against sold comparables by grade, delivery included",
-      "Evergreen stock beside seasonal and campaign pieces",
-      "Repricing planned, not panicked"
+      "Set against sold units of the same grade",
+      "Postage included in the comparison",
+      "One planned reduction beats daily tinkering"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Evidence",
     "items": [
-      "Actual-item photography that survives comparison",
-      "Condition, measurement and completeness clarity",
-      "Availability kept honest for one-off stock"
+      "Whole item first, defects soon after",
+      "Centimetres instead of 'about M'",
+      "Box, papers and cables stated explicitly"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Seller trust",
     "items": [
-      "Ratings built on condition honesty, ratings and fast, polite Japanese replies",
-      "Delivery and charges explained before purchase",
-      "Returns and dispute process made simple and visible"
+      "Dispatch day kept even in coupon weeks",
+      "Questions answered in natural Japanese",
+      "Packing that survives a courier sort"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Followers",
     "items": [
-      "Followers and repeat buyers in your categories",
-      "Fresh graded stock listed on a rhythm buyers learn",
-      "Seasonal ranges shoppers return for"
+      "New vintage drops on a predictable day",
+      "Categories kept coherent enough to follow",
+      "Seasonal pieces announced before they are needed"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Grade and measure",
-  "Listings ready",
-  "Coupon campaign",
-  "Year-end peak",
-  "Post-peak"
+  "Sort and grade",
+  "Measure",
+  "Photograph",
+  "Coupon window",
+  "Ōsōji rush",
+  "Leftovers reviewed"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Japanese App Resale Calendar",
+    "title": "Japan's resale calendar",
     "items": [
-      "New year clear-outs, spring wardrobe change, golden week, coupon campaigns and year-end ōsōji selling planned ahead",
-      "Ranges built around seasonal resale demand",
-      "Grading, packing and courier capacity planned against peak"
+      "New Year clear-outs, spring 衣替え, Golden Week, rainy-season hobbies and year-end ōsōji",
+      "School and moving season for furniture and appliances that can ship",
+      "Courier cut-offs noted before holidays"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing Mechanics",
+    "title": "Coupon arithmetic",
     "items": [
-      "Campaign pricing with modelled net recovery",
-      "Markdown cadence by stock age, not blanket cuts",
-      "Sold-comparable monitoring during events"
+      "Floor price fixed before the campaign starts",
+      "Bundles built from slow accessories, not best stock",
+      "Sold prices checked while coupons are live"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Getting seen",
     "items": [
-      "Visibility scaled for campaign windows",
-      "Photography and title refresh ahead of peak",
-      "Fresh stock supported inside event traffic"
+      "Titles refreshed with seasonal words buyers use",
+      "Best photographs moved to the front",
+      "Fresh units released into existing demand"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "When it ends",
     "items": [
-      "Net recovery after commission, shipping and returns",
-      "Sell-through quality by category and grade",
-      "Learnings fed into the next season plan"
+      "Yen kept after commission, labels and returns",
+      "Which grades moved and which merely attracted views",
+      "Unsold rarities considered for ヤフオク!"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Local foundation, seller type, licences, grading, Japanese listings, pricing, photography and shipping. You keep the document either way."
+    "title": "Eligibility check",
+    "body": "Residence, identity, settlement, licence exposure and whether C2C limits fit the stock. If they do not, we say which Yahoo! channel does."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Japanese keyword research, sold-comparable analysis, plus a margin model with commission, shipping and returns in it."
+    "title": "Stock triage",
+    "body": "Every unit assigned to fixed price, auction, Mercari or nowhere, with a yen floor and a shelf code."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around New Year clear-outs, spring wardrobe change, Golden Week, coupon campaigns and year-end ōsōji selling, with named owners and target metrics."
+    "title": "Listing system",
+    "body": "Grades, measurement templates, Japanese title patterns and packing bands agreed before volume starts."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix grading, listings, evidence and shipping before pushing campaigns."
+    "title": "First batches",
+    "body": "Photograph, publish and answer questions, watching where buyers hesitate."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaign windows and seasonal demand, scaled into graded, ready stock."
+    "title": "Coupon trading",
+    "body": "Seasons and PayPay campaigns worked with prepared stock rather than panic discounts."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and disputes monitored weekly, then scaling — more categories, or Yahoo! Auctions and Mercari."
+    "title": "Prune and extend",
+    "body": "Drop categories that return too often; add auctions or Rakuma only when the lock is reliable."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Launch compliantly",
-    "fit": "Local readiness — a Japanese seller foundation — residence or entity appropriate to your seller type — Japanese settlement and domestic shipping, licences checked first."
+    "goal": "Start lawfully in Japan",
+    "fit": "Seller eligibility, yen settlement, dispatch and 古物商許可 advice before sourcing."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Japanese titles, grading honesty, evidence and delivery clarity."
+    "goal": "Stop size questions",
+    "fit": "実寸 templates for clothing, shoes and bags."
   },
   {
-    "goal": "Improve in-app discovery",
-    "fit": "Yahoo! Fleamarket search work plus category and attribute completeness."
+    "goal": "Be found in Japanese",
+    "fit": "Katakana brand names, 型番 and filter attributes."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Condition evidence plus presentation plus campaign timing, in that order."
+    "goal": "Use coupons without losing money",
+    "fit": "Floors that absorb commission and postage."
   },
   {
-    "goal": "Win seasonal peaks",
-    "fit": "Graded stock, content and pricing ready for coupon campaigns and year-end."
+    "goal": "Prepare for ōsōji",
+    "fit": "Grading and boxes ready before year-end clear-outs."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Fast Japanese answers, dispatch discipline and promises kept."
+    "goal": "Keep ratings clean",
+    "fit": "Honest flaws, fast replies, parcels dropped when promised."
   },
   {
-    "goal": "Clear ageing stock",
-    "fit": "Repricing cadence, re-presentation and bundles for aged units."
+    "goal": "Move stale units",
+    "fit": "Rephotograph, bundle or send scarce pieces to bidding."
   },
   {
-    "goal": "Expand across Japan resale",
-    "fit": "Multi-channel strategy across Yahoo! Auctions, Mercari and Rakuma, one locked inventory."
+    "goal": "Add Mercari safely",
+    "fit": "One shelf code and an inventory lock across apps."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-rotate",
-    "title": "Resale-First Thinking",
-    "body": "Yahoo! Fleamarket buyers judge condition and trust before brand; we build listings for that behaviour."
+    "title": "We know it is not a shop",
+    "body": "C2C limits shape the plan instead of being discovered through a warning."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Model",
-    "body": "Local presence, seller-type limits and licences are stated up front, before you spend anything."
+    "title": "Japanese, not translated",
+    "body": "Titles and replies written for domestic buyers and their search habits."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Grading Discipline",
-    "body": "Condition standards applied item after item, so buyers learn what your grades mean."
+    "title": "Grades with definitions",
+    "body": "美品 and 難あり are standards here, not adjectives."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, answers and disputes monitored weekly, because ratings are resale capital."
+    "title": "Postage measured first",
+    "body": "Anonymous-delivery bands chosen from the packed parcel."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Japan Calendar Discipline",
-    "body": "New year clear-outs, spring wardrobe change, golden week, coupon campaigns and year-end ōsōji selling planned well ahead rather than reactively."
+    "title": "Coupon literacy",
+    "body": "PayPay behaviour is part of pricing, not an afterthought."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, recovery, questions and stock age drive decisions."
+    "title": "Channel triage",
+    "body": "Fixed price, ヤフオク! and Mercari each get the stock they suit."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net recovery after commission, shipping and returns — less flattering, more useful."
+    "title": "Yen-kept reporting",
+    "body": "Commission, labels, boxes and returns all in the number."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Yahoo! Fleamarket alongside Yahoo! Auctions, Mercari and Rakuma, unique stock locked so nothing sells twice."
+    "title": "Licence awareness",
+    "body": "Secondhand dealing questions raised before stock is bought."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Shimokitazawa Vintage Rail",
-    "sub": "Yahoo! Fleamarket — vintage fashion",
+    "name": "Illustrative: Shimokitazawa vintage rail",
+    "sub": "Yahoo!フリマ — used clothing",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Fashion studio with a clothing rack and styled garments",
-    "gallery": "Shimokitazawa Japanese listing rebuild",
-    "challenge": "Strong vintage stock titled in English, unmeasured and invisible in app search.",
-    "services": "Japanese search, measurements and photography.",
-    "strategy": "Japanese and romaji titles, measurement templates and flaw close-ups on every piece.",
-    "result": "More app discovery and fewer size returns.",
+    "gallery": "Measurement templates for vintage pieces",
+    "challenge": "Good jackets titled in English with no 実寸 and stains mentioned only in messages.",
+    "services": "Japanese titles, grading and photography.",
+    "strategy": "Katakana brand names, centimetres and flaw close-ups on every garment.",
+    "result": "Illustrative aim: buyers find the piece and know whether it fits.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Discovery"
+        "value": "Found",
+        "label": "In Japanese search"
+      },
+      {
+        "value": "Clear",
+        "label": "Size and flaws"
       },
       {
         "value": "Fewer",
-        "label": "Returns"
-      },
-      {
-        "value": "Higher",
-        "label": "Ratings"
+        "label": "Avoidable questions"
       }
     ]
   },
   {
-    "name": "Nakano Hobby Exchange",
-    "sub": "Yahoo! Fleamarket — hobbies and media",
+    "name": "Illustrative: Nakano hobby shelf",
+    "sub": "Yahoo!フリマ — figures and media",
     "img": "/images/dhg-case-vantail.webp",
     "alt": "A backpack, boots, cameras and folded clothing arranged on a wooden surface",
-    "gallery": "Nakano channel split plan",
-    "challenge": "Rarities and everyday stock all fixed-priced the same way, in the same place.",
-    "services": "Channel strategy and pricing.",
-    "strategy": "Everyday stock priced for coupon windows here, rarities routed to auction, one inventory lock across both.",
-    "result": "Better recovery per item and no double-sales.",
+    "gallery": "Fixed price versus auction triage",
+    "challenge": "Common figures and scarce items all guessed at one fixed price.",
+    "services": "Channel triage and sold-price checks.",
+    "strategy": "Everyday stock priced for coupon weeks; rarities routed to ヤフオク!.",
+    "result": "Illustrative aim: each unit sold where its price is discovered best.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Net recovery"
+        "value": "Split",
+        "label": "By scarcity"
       },
       {
-        "value": "Fewer",
-        "label": "Double-sales"
+        "value": "Locked",
+        "label": "One shelf code"
       },
       {
-        "value": "Faster",
-        "label": "Sell-through"
+        "value": "Priced",
+        "label": "From sold units"
       }
     ]
   },
   {
-    "name": "Kichijoji Home Resale",
-    "sub": "Yahoo! Fleamarket — home and family",
+    "name": "Illustrative: Kichijōji family resale",
+    "sub": "Yahoo!フリマ — home and children",
     "img": "/images/can-ind-home.webp",
     "alt": "Light sofa and shelving beside large windows",
-    "gallery": "Kichijoji seasonal listing calendar",
-    "challenge": "Seasonal home goods listed late, shipping bands guessed.",
-    "services": "Seasonal planning and operations.",
-    "strategy": "Spring and year-end calendars, measured shipping bands and bundle offers.",
-    "result": "In-season clearance with postage under control.",
+    "gallery": "Spring and ōsōji listing calendar",
+    "challenge": "Seasonal goods published late and parcel sizes guessed after sale.",
+    "services": "Season planning and packing bands.",
+    "strategy": "衣替え and year-end batches measured, boxed and ready early.",
+    "result": "Illustrative aim: in-season listings without postage surprises.",
     "metrics": [
       {
-        "value": "Faster",
-        "label": "Clearance"
+        "value": "Ready",
+        "label": "Before season"
       },
       {
-        "value": "Lower",
-        "label": "Stock age"
+        "value": "Measured",
+        "label": "Packed size"
       },
       {
-        "value": "Steadier",
-        "label": "Margin"
+        "value": "Calmer",
+        "label": "Dispatch weeks"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function YahooFleamarketJapanSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Yahoo! Fleamarket Seller Management</Pill>
-              <h1>Yahoo! Fleamarket Japan (Yahoo!フリマ) Seller Management</h1>
-              <p className="lead">Yahoo! Fleamarket (Yahoo!フリマ), formerly PayPay Fleamarket, is LY Corporation's flea-market app, where Japanese shoppers buy pre-owned fashion, hobbies, electronics and everyday goods with PayPay balance, points and coupons close at hand. Like its rivals it is consumer-to-consumer at heart, sitting beside Yahoo! Auctions rather than replacing it: fixed prices, app search and condition honesty decide the sale. We help Japan-based resale sellers work that model properly, and we will say plainly when an auction or mall channel fits better.</p>
+              <Pill icon="fa-solid fa-store">Yahoo!フリマ, run properly</Pill>
+              <h1>Yahoo! Fleamarket Japan Seller Management for Domestic C2C Sellers</h1>
+              <p className="lead">Yahoo!フリマ — the app formerly called PayPay Fleamarket — is where people in Japan sell a jacket, a camera or a figure at a fixed yen price, often to a buyer spending PayPay balance or a coupon. It is not a mall shop and it is not ヤフオク! bidding. We help eligible Japan-based sellers grade honestly, write in Japanese, pack for anonymous delivery and know when Mercari or an auction would serve a unit better.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,7 +741,7 @@ export default function YahooFleamarketJapanSellerManagementPage() {
               </ul>
               <div className="btn-row yfm-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Yahoo! Fleamarket audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Check my Yahoo!フリマ eligibility
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -783,8 +783,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Yahoo! Fleamarket Japan seller challenges we solve</h2>
-            <p className="lead">Yahoo! Fleamarket rewards sellers whose grading, evidence and service buyers can trust. Most stalled accounts have a local-foundation, condition or pricing problem long before traffic is the issue.</p>
+            <h2>Where Yahoo!フリマ accounts usually go wrong</h2>
+            <p className="lead">Rarely traffic first. It is an overseas account, a missing secondhand licence, a stain left out of the description, or a parcel that does not fit the label chosen.</p>
           </div>
           <div className="yfm-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Yahoo! Fleamarket Japan services</h2>
-            <p className="lead">Eight services covering the whole Japan resale operation. On Yahoo! Fleamarket, local readiness, grading and Japanese listings gate everything else, so that is where the work starts.</p>
+            <h2>What we do inside the app</h2>
+            <p className="lead">From eligibility and grading to coupon-week pricing — eight jobs, in the order a domestic C2C seller actually needs them.</p>
           </div>
           <div className="yfm-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function YahooFleamarketJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yfm-closing">Selling elsewhere in Japan too? See <Link href="/platforms/">all platforms we support</Link> for the wider Japan picture.</p>
+          <p className="yfm-closing">Comparing Japanese channels before you commit stock? Start with <Link href="/platforms/">all platforms we support</Link> and we will map fixed price, auctions and mall shops against what you hold.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Honest availability for one-off stock and dispatch reliability are the two things that most often hold a resale seller back.</p>
+            <h2>The daily rhythm of questions, labels and shelf codes</h2>
+            <p className="lead">One-off stock punishes improvisation. Questions, dispatch promises and the inventory lock are checked every day, not when a buyer complains.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="yfm-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Yahoo! Fleamarket Japan.</p>
+          <p className="yfm-closing">It is our <Link href="/ecommerce-management/">eCommerce management</Link> discipline shrunk to fit single units, Japanese messages and convenience-store drop-offs.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is item-by-item here, because every unit has its own condition — scratches, stains, completeness, working order and original packaging — and buyers judge the listing before the price.</p>
+            <h2>Listings that disclose the stain before the buyer asks</h2>
+            <p className="lead">How to sell on Yahoo! Fleamarket comes down to this page of work: a searchable Japanese title, centimetres, a defensible grade and photographs of the unit in your hand.</p>
           </div>
           <div className="yfm-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function YahooFleamarketJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yfm-closing">On the last few resale sellers we took on, most listings never stated the flaws buyers were going to ask about anyway. Fixing that is usually free conversion and fewer disputes.</p>
+          <p className="yfm-closing">Most avoidable returns were visible in the seller's own photographs. Naming the flaw costs a little price and saves the rating.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Yahoo! Fleamarket search &amp; organic visibility</h2>
-            <p className="lead">Yahoo! Fleamarket discovery mixes in-app search, category browsing, campaigns and seasonal demand across fashion, hobbies, electronics, media and everyday goods. Keywords alone address one of four.</p>
+            <h2>Being found by katakana, 型番 and filters</h2>
+            <p className="lead">Buyers search a brand in Japanese, narrow by size and condition, then compare delivered price. We build for that thumb movement, not for Google.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="yfm-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="yfm-closing">Web search is a different craft; ours is described on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Yahoo! Fleamarket campaigns &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers centre on campaign windows, seasonal demand and optional visibility where eligible. Timing them to coupon campaigns and year-end matters more than spend.</p>
+            <h2>Coupon weeks and PayPay points, without giving the margin away</h2>
+            <p className="lead">Yahoo! Fleamarket fees are only half the arithmetic. Coupons change the buyer's price, so floors, bundles and timing decide whether a busy week was a profitable one.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="yfm-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="yfm-closing">Broader media buying lives on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; here, restraint and timing do most of the work.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when the item is one of one. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photographs of soles, linings and serial plates</h2>
+            <p className="lead">A used item has no catalogue to hide behind. These are the eight kinds of evidence Japanese buyers zoom into.</p>
           </div>
           <div className="yfm-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function YahooFleamarketJapanSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="yfm-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="yfm-closing">Our studio process is on the <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page, adapted here to single units and honest defects.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Yahoo! Fleamarket, condition honesty, ratings and fast, polite Japanese replies do much of the selling.</p>
+            <h2>Turning a view into a kept parcel</h2>
+            <p className="lead">Checkout belongs to LY Corporation. Yours is everything before it: grade, price, dispatch day and an answer in Japanese while the buyer still cares.</p>
           </div>
           <div className="yfm-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function YahooFleamarketJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yfm-closing yfm-closing-navy">A seller who only trades on campaign discounts quietly trains buyers to wait. Building trusted, full-price demand is often worth more than deeper cuts.</p>
+          <p className="yfm-closing yfm-closing-navy">Permanent discounts teach followers to wait for the next coupon. A trusted grade and a fair fixed price are worth more.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and dispute outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Ratings, labels and rule changes</h2>
+            <p className="lead">The quiet monitoring that keeps a C2C account in good standing and a shelf of unique stock accurate.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Japan resale year concentrates around New Year clear-outs, spring wardrobe change, Golden Week, coupon campaigns and year-end ōsōji selling. Planning grading, stock and courier capacity around them decides a large share of the year.</p>
+            <h2>衣替え, Golden Week and ōsōji</h2>
+            <p className="lead">Japan clears wardrobes in spring, hobbies over holidays and homes at year-end. Stock graded in advance catches those weeks; stock photographed during them misses.</p>
           </div>
           <div className="yfm-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function YahooFleamarketJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yfm-closing">Peak moments are won on grading and stock preparation, not last-minute price cuts. Treating coupon campaigns and year-end as a normal week is the common mistake.</p>
+          <p className="yfm-closing">Coupon campaigns reward preparation. The box, label band and floor price should exist before the banner appears.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Yahoo! Fleamarket Japan growth process</h2>
-            <p className="lead">Six steps. Local foundation, licences and grading sit at the front, because nothing else can start until the seller is compliant and stock is honestly described.</p>
+            <h2>From eligibility check to coupon trading</h2>
+            <p className="lead">Six stages, with residence, licence and channel fit deliberately before photography.</p>
           </div>
           <div className="yfm-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function YahooFleamarketJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yfm-closing">Promoting thin, evidence-free listings harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="yfm-closing">Promoting a vague listing only shows more people the missing measurements.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Yahoo! Fleamarket Japan services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most sellers need two of these, not eight.</p>
+            <h2>Pick the problem you actually have</h2>
+            <p className="lead">Eligibility, sizing, coupons or stale stock — most sellers need two rows, not eight.</p>
           </div>
           <div className="yfm-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Yahoo! Fleamarket Japan</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why sellers hand us the shelf codes</h2>
+            <p className="lead">Because we will tell you when C2C is the wrong channel, and grade the stock as if the buyer were standing here.</p>
           </div>
           <div className="yfm-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Yahoo! Fleamarket Japan results &amp; case studies</h2>
-            <p className="lead">Three resale sellers in Japan with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Yahoo!フリマ engagements</h2>
+            <p className="lead">Three labelled patterns — vintage, hobbies and family resale — with no invented percentages attached.</p>
           </div>
           <div className="yfm-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function YahooFleamarketJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Yahoo! Fleamarket Japan FAQs</h2>
-            <p className="lead">Eight questions that come up in most Yahoo! Fleamarket Japan conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Yahoo! Fleamarket fees, eligibility and other questions</h2>
+            <p className="lead">How to sell on Yahoo! Fleamarket, who may, and what it costs. Wider answers sit on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,11 +1142,11 @@ export default function YahooFleamarketJapanSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section yfm-page final-cta-blue yfm-cta">
         <div className="container">
-          <h2>Find out what your stock could do on Yahoo! Fleamarket Japan</h2>
-          <p className="lead">Book a Yahoo! Fleamarket audit. We will review your local foundation, seller type, licences, grading, Japanese listings, pricing, photography and shipping, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Is your stock right for Yahoo!フリマ, or for bidding?</h2>
+          <p className="lead">Send us the categories, where the seller lives and how stock is sourced. We will check eligibility, licence exposure, grades, Japanese titles and postage bands, then say plainly which units belong here, on ヤフオク! or nowhere yet.</p>
           <div className="btn-row yfm-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Yahoo! Fleamarket audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Check my Yahoo!フリマ eligibility
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
               See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />

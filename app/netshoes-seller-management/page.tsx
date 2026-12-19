@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Netshoes Marketplace Seller Management Agency | Brazil Sports",
-  description: "Netshoes marketplace seller management in Brazil: Portuguese sporting-goods catalogue, CNPJ and nota fiscal readiness, Pix-era pricing, sizing, freight and campaigns.",
+  title: "Netshoes Seller Management | Brazil Sports Agency",
+  description: "Netshoes seller management in Brazil: CNPJ onboarding, size curves, Portuguese catalogue and margin by CEP. Audit your range before Black Friday.",
   alternates: { canonical: "https://dazzlecommerce.com/netshoes-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/netshoes-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Netshoes Marketplace Seller Management Agency | Brazil Sports",
-    description: "Netshoes marketplace seller management in Brazil: Portuguese sporting-goods catalogue, CNPJ and nota fiscal readiness, Pix-era pricing, sizing, freight and campaigns.",
+    title: "Netshoes Seller Management | Brazil Sports Agency",
+    description: "Netshoes seller management in Brazil: CNPJ onboarding, size curves, Portuguese catalogue and margin by CEP. Audit your range before Black Friday.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Netshoes Marketplace Seller Management Agency | Brazil Sports",
-    description: "Netshoes marketplace seller management in Brazil: Portuguese sporting-goods catalogue, CNPJ and nota fiscal readiness, Pix-era pricing, sizing, freight and campaigns.",
+    title: "Netshoes Seller Management | Brazil Sports Agency",
+    description: "Netshoes seller management in Brazil: CNPJ onboarding, size curves, Portuguese catalogue and margin by CEP. Audit your range before Black Friday.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Do we need a Brazilian company to sell on Netshoes?",
-    "a": "In practice, plan on a local structure: CNPJ, Brazilian bank and tax registrations, nota fiscal capability and local stock or a compliant local partner. Exact onboarding requirements are Netshoes' to confirm, and we would not promise a cross-border shortcut without written confirmation."
+    "q": "How to sell on Netshoes in Brazil?",
+    "a": "Apply as a Brazilian company, pass category and document checks, integrate catalogue and stock, issue nota fiscal on every order and ship to the promised prazo. How to sell on Netshoes well is mostly size availability, Portuguese product truth and dispatch discipline."
   },
   {
-    "q": "Why do nota fiscal and ICMS matter so much?",
-    "a": "Every sale needs correct Brazilian invoicing, and ICMS treatment can vary with origin, destination and product classification. Getting this wrong turns a good headline margin into a tax liability, so local accounting advice sits in the launch plan."
+    "q": "What are Netshoes seller fees?",
+    "a": "Netshoes seller fees are generally category-based commission plus possible campaign, freight-subsidy and payment-related costs, and they change by contract. Check the current rate card, then model Pix, instalments, exchanges and interstate frete before you price a single tênis."
   },
   {
-    "q": "Does the catalogue really need to be in Portuguese?",
-    "a": "Yes — native commercial Portuguese, with Brazilian shoe and apparel sizing, sport terminology and labelling. Athletes search by modality, surface, drop, cushioning or position; translated generic copy loses those searches and their trust."
+    "q": "Who can sell on Netshoes — what is the eligibility?",
+    "a": "Registered Brazilian businesses with CNPJ, tax regularity, nota fiscal issuance and brands or distribution rights the marketplace accepts. Individuals, grey imports and counterfeit-risk sneakers are not eligible, and category approval is never automatic."
   },
   {
-    "q": "How do Pix and instalments affect pricing?",
-    "a": "Brazilian shoppers expect Pix and often card instalments (parcelamento), and promotion mechanics may reward one or the other. We model the net received under your terms rather than pricing from the ticket value alone."
+    "q": "Why do exchanges eat sporting-goods margin?",
+    "a": "Brazilian sizing varies by brand, and a runner who guesses wrong exchanges. Centimetre insole tables, fit notes per model and honest forma guidance prevent more loss than any campaign discount."
   },
   {
-    "q": "How do Netshoes fees work?",
-    "a": "Expect category-dependent commission under your seller terms, plus freight, returns and campaign investment. We do not quote a universal rate; we model your actual terms with tax and interstate delivery included."
+    "q": "Netshoes, Mercado Livre or Centauro?",
+    "a": "Netshoes is the specialist sport destination, Mercado Livre the generalist ocean, Centauro a retail-led rival. Specialists convert considered kit; generalists clear price-led lines. We assign each range a job."
   },
   {
-    "q": "What drives returns in sporting goods?",
-    "a": "Size and fit, above all — followed by colour expectation and wrong surface or use. Brazilian size tables, fit notes per model and honest width guidance prevent more returns than any returns policy."
+    "q": "Who handles freight from São Paulo to Manaus?",
+    "a": "Depending on your programme, you ship or use marketplace logistics options where available — either way prazo and frete by CEP must be truthful. Brazil is continent-sized; a promise priced for Campinas loses money in Belém."
   },
   {
-    "q": "Who owns the account and catalogue?",
-    "a": "Your Brazilian business does: seller account, catalogue, ratings and history. We work with granted access and leave Portuguese documentation with you."
+    "q": "What about ICMS and nota fiscal?",
+    "a": "Interstate sales bring ICMS complexity your contador must configure in the ERP before launch. The marketplace collects documents; tax compliance remains your CNPJ's problem."
   },
   {
-    "q": "Can you run Netshoes with Mercado Livre and Amazon Brazil?",
-    "a": "Yes. One Portuguese catalogue and stock pool can serve all three, with campaign and price governance so Black Friday on one channel does not break margin on another."
+    "q": "When does sport actually sell in Brazil?",
+    "a": "Carnival fitness, football calendar, Dia das Mães, winter running, Black Friday and Christmas — with size curves bought months earlier, because a hero shoe in only size 44 is a poster, not stock."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Netshoes Marketplace Account Management",
-    "body": "Readiness, range planning and the weekly trading rhythm once you are approved and live in Brazil.",
+    "title": "Netshoes Seller Onboarding",
+    "body": "CNPJ, documents, category approval, ERP and nota fiscal flow ready before the first SKU.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, imagery and delivery information completed for running, football, training, fitness, cycling and outdoor."
+    "title": "Portuguese Sport Catalogue",
+    "body": "Tênis, chuteiras, bikes and apparel described by surface, cushioning, fit and use — not supplier copy."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Netshoes SEO & Discovery",
-    "body": "Keyword research around Portuguese sport, model, surface and Brazilian size terms.",
+    "title": "Sport Search Visibility",
+    "body": "Modalidade, marca, tamanho and pisada filters completed so runners find their shoe, not a shoe.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaigns and sponsored visibility where eligible, modelled against net margin.",
+    "title": "Campaigns and Retail Media",
+    "body": "Black Friday, football and fitness events entered with size depth, where eligible and profitable.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Carnival fitness, football season, dia das mães, winter running, black friday and christmas planned with stock and capacity ready."
+    "title": "Season Size Curves",
+    "body": "Curvas de tamanho bought for Carnival, winter running and November, region by region."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery and content that survives comparison in front of Brazilian runners, footballers and training customers.",
+    "title": "Kit Photography",
+    "body": "On-foot, sole, cushioning and scale imagery that answers a runner's questions.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Delivery clarity, attachment and availability that complete the purchase.",
+    "title": "Exchange Reduction",
+    "body": "Insole centimetres, forma notes and comparison tables per model.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across Mercado Livre, Amazon Brazil, Shopee Brazil and your own Brazilian store.",
+    "title": "Margin by CEP",
+    "body": "Commission, frete, instalments and exchanges reported by state, not as one Brazilian average.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Range Fit",
     "items": [
-      "Keyword research from Portuguese sport, model, surface and Brazilian size terms",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance mapping: CNPJ, nota fiscal, ICMS and state tax treatment, Portuguese labelling and Brazilian consumer law"
+      "Running, football, training, cycling and outdoor gaps",
+      "Brands and price bands Netshoes shoppers trust",
+      "Sizes and colours that actually turn"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Truth",
     "items": [
-      "Titles with brand, product and key size or specification clear for Brazilian runners, footballers and training customers",
-      "Full dimensions, materials, compatibility and safety detail where relevant",
-      "Interstate freight cost, lead time and size-exchange process explained up front",
-      "Copy written for this platform's shoppers, not copied from a supplier feed"
+      "Pisada, amortecimento, drop and surface stated",
+      "Insole centimetres for every footwear model",
+      "Fabric, compression and care in Portuguese",
+      "What is in the box, warranty included"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Size Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, pack or finish",
-      "Category placement matched to Netshoes architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "Curves by modalidade and region",
+      "Hero models deep, colourways disciplined",
+      "Kids and womenswear not guessed from menswear",
+      "End-of-line separated from core"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "In-Season Care",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Broken sizes flagged before campaigns",
+      "Exchange reasons fed into fit notes",
+      "Price and instalment checks against rivals",
+      "Stock accuracy between ERP and marketplace"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — readiness file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across Brazil"
+    "Orders, nota fiscal and dispatch cut-offs daily",
+    "Stock sync checked before campaign traffic",
+    "Prazo by CEP kept truthful in every state"
   ],
   [
-    "Customer service coordination within Netshoes response standards",
-    "Operational monitoring — Brazilian dispatch with tracked freight, size exchanges and realistic interstate lead times",
-    "Returns handling and root-cause tracking by product"
+    "Exchanges and returns processed inside SLA",
+    "Customer questions answered in Portuguese, fast",
+    "Carrier performance watched lane by lane"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Price, Pix and parcelas files verified",
+    "Seller metrics reviewed before they become penalties",
+    "Weekly ledger by modalidade, size and state"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Portuguese sport, model, surface and Brazilian size terms",
-    "Title optimization with product and size terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Portuguese terms runners type: pisada pronada, amortecimento",
+    "Modalidade and filter data complete",
+    "Marca, modelo and tamanho in titles"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Size availability protected on heroes",
+    "Reviews answered and learned from",
+    "Season words for corrida, futebol and inverno"
   ],
   [
-    "Price position against comparable ranges in Brazil, delivery included",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Rival prices checked without racing to zero",
+    "Guides and comparisons where the platform allows",
+    "No copied supplier descriptions"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "Campaign slots only with size depth behind them",
+    "Sponsored visibility where eligible, by modalidade",
+    "Black Friday stock and frete pre-negotiated"
   ],
   [
-    "Campaign timing built around Carnival fitness, football season, Dia das Mães, winter running, Black Friday and Christmas",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Football fixtures and race calendar timed",
+    "Pix incentive versus parcelas modelled",
+    "Coupons aimed at kit-building, not single discounts"
   ],
   [
-    "Discount depth modelled against commission, tax, freight and returns",
-    "Budget split across Netshoes and adjacent channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Commission, media and exchanges in one margin",
+    "Spend compared with Mercado Livre honestly",
+    "Judged on kept orders, not gross sales"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, tracking and delivery performance tracking"
+    "Dispatch and delivery SLA by state",
+    "Exchange rate by model and size",
+    "Counterfeit and grey-import risk excluded"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across Brazil competitors"
+    "Nota fiscal errors fixed at ERP source",
+    "Stock-outs during campaigns prevented",
+    "Customer ratings answered in Portuguese"
   ],
   [
-    "Compliance maintenance: CNPJ, nota fiscal, ICMS and state tax treatment, Portuguese labelling and Brazilian consumer law",
-    "Peak and seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "ICMS and tax settings with your contador",
+    "Warranty and defect claims logged",
+    "Penalty risks raised before the platform does"
   ]
 ];
 
@@ -380,16 +380,16 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and size graphics that prevent returns",
-    "What's-in-the-box and pack-count visuals",
-    "Lifestyle context for running, football, training, fitness, cycling and outdoor"
+    "Shoes on foot, sole and cushioning close",
+    "Chuteira studs by surface type",
+    "Apparel on moving bodies, not hangers",
+    "Size and fit graphics in centimetres"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Black friday and christmas campaign creative",
-    "Brand presentation maintained to Netshoes standard",
-    "Short product clips for feature-led lines"
+    "Bike and equipment scale shown",
+    "Colour true under daylight",
+    "Short clips of flex, bounce and fit",
+    "No brand campaign shot hiding the actual model"
   ]
 ];
 
@@ -404,35 +404,35 @@ type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Right Shoe",
     "items": [
-      "Price against comparable ranges in Brazil, delivery included",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Pisada and surface guidance",
+      "Comparison between your own models",
+      "Reviews and questions answered"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Right Size",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, dimension and specification clarity",
-      "Stock availability kept honest in peak"
+      "Insole centimetres per model",
+      "Forma notes from real exchanges",
+      "Core sizes in stock at peak"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Right Price",
     "items": [
-      "Ratings and responsive customer care",
-      "Interstate freight cost, lead time and size-exchange process explained before purchase",
-      "Returns process made simple and visible"
+      "Pix and parcelas shown clearly",
+      "Frete by CEP without surprises",
+      "Kit bundles that make sense"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Right Promise",
     "items": [
-      "Seasonal ranges customers return for",
-      "Replacement shoes, team kits, supplements and seasonal training gear",
-      "Habit built on availability, not only discounts"
+      "Prazo Brazil can actually keep",
+      "Exchange process explained up front",
+      "Nota fiscal and warranty included"
     ]
   }
 ];
@@ -449,38 +449,38 @@ const campaignTimeline = [
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Brazil Retail Calendar",
+    "title": "Sporting Year",
     "items": [
-      "Carnival fitness, football season, dia das mães, winter running, black friday and christmas planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and carrier capacity planned against peak demand"
+      "Carnival fitness, football, Dia das Mães, winter running",
+      "Black Friday and Christmas bought in winter",
+      "Race and fixture calendars on the wall"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Size Mechanics",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Curves deep on heroes, shallow on fashion colour",
+      "Reorder triggers before November",
+      "End-of-line cleared without poisoning core"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Traffic",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Campaign and sponsored slots with stock",
+      "Portuguese content for each modalidade",
+      "Price parity across channels defended"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
     "title": "Post-Peak",
     "items": [
-      "Net margin after commission, tax, freight and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Kept margin after exchanges and frete",
+      "Sizes left over, by state",
+      "Next curve bought from evidence"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns in Brazil. You keep the document either way."
+    "title": "Eligibility Audit",
+    "body": "CNPJ, brands, tax, ERP and category fit checked first."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword research, competitor range analysis, plus a margin model with commission, tax, freight and returns in it."
+    "title": "Margin by State",
+    "body": "Commission, frete, parcelas and exchanges modelled by CEP band."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around Carnival fitness, football season, Dia das Mães, winter running, Black Friday and Christmas, with named owners and target metrics."
+    "title": "Range and Curve Plan",
+    "body": "Modalidades, heroes and size curves for two seasons."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and delivery information before pushing promotions."
+    "title": "Catalogue Build",
+    "body": "Portuguese product truth, fit tables and imagery."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to peak, scaled into demand."
+    "title": "Trade the Calendar",
+    "body": "Campaigns entered only where stock and margin agree."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels."
+    "title": "Learn the Curve",
+    "body": "Exchanges and leftovers rewrite the next buy."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get ready and launch",
-    "fit": "Readiness case, catalogue and compliance file: CNPJ, nota fiscal, ICMS and state tax treatment, Portuguese labelling and Brazilian consumer law."
+    "goal": "Launch with a CNPJ properly",
+    "fit": "Documents, nota fiscal and ERP before SKUs."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, imagery, variants and delivery clarity."
+    "goal": "Cut footwear exchanges",
+    "fit": "Centimetres and forma notes per model."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Netshoes SEO plus category placement and attribute completeness."
+    "goal": "Win Black Friday",
+    "fit": "Size depth, frete and campaign slots planned early."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Sell beyond São Paulo",
+    "fit": "Prazo and margin honest for North and Northeast."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and offer planning for Black Friday and Christmas."
+    "goal": "Escape price-only selling",
+    "fit": "Specialist content instead of generalist discounting."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Responsive customer care, dispatch discipline and delivery promises kept."
+    "goal": "Build kits, not singles",
+    "fit": "Shoes, socks, apparel and accessories bundled sensibly."
   },
   {
-    "goal": "Clear end-of-season stock",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged lines."
+    "goal": "Know margin by state",
+    "fit": "Commission, frete and returns in one ledger."
   },
   {
-    "goal": "Expand across Brazil",
-    "fit": "Multi-channel strategy across Netshoes, Mercado Livre, Amazon Brazil, Shopee Brazil and your own Brazilian store on one catalogue plan."
+    "goal": "Choose Netshoes or Mercado Livre",
+    "fit": "Ranges assigned by intent, not habit."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Platform-Shopper Focus",
-    "body": "Netshoes customers arrive with a specific job in mind; we build listings for Brazilian runners, footballers and training customers, not generic marketplace traffic."
+    "title": "Sport, Not General Retail",
+    "body": "Pisada and surface are conversion data to us."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Bar",
-    "body": "Approval, local structure and standards are real gates on Netshoes Marketplace; we say so before you spend anything."
+    "title": "Size Curves First",
+    "body": "A hero in one size is advertising for rivals."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data and delivery information treated as conversion work, not admin."
+    "title": "Brazilian Tax Realism",
+    "body": "CNPJ, nota fiscal and ICMS with your contador."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, tracking and returns monitored weekly, because service standards decide standing."
+    "title": "Frete by CEP",
+    "body": "Manaus is not a rounding error."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Carnival fitness, football season, dia das mães, winter running, black friday and christmas planned well ahead rather than reactively."
+    "title": "Exchange Economics",
+    "body": "Kept orders reported, gross sales distrusted."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Portuguese That Sells",
+    "body": "Written for runners, not translated from suppliers."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after commission, tax, fulfilment and returns — less flattering, more useful."
+    "title": "Campaign Discipline",
+    "body": "No slot bought without stock behind it."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Netshoes alongside Mercado Livre, Amazon Brazil, Shopee Brazil and your own Brazilian store, with catalogue and pricing kept in harmony."
+    "title": "Channel Honesty",
+    "body": "Centauro and Mercado Livre compared openly."
   }
 ];
 
@@ -784,7 +784,7 @@ export default function NetshoesSellerManagementPage() {
               The Problem
             </Pill>
             <h2>Netshoes Marketplace seller challenges we solve</h2>
-            <p className="lead">Netshoes rewards brands that fit its customers and can meet its service standards in Brazil. Most stalled sellers have a readiness, catalogue or fulfilment problem long before price is the issue.</p>
+            <p className="lead">Netshoes sellers stall on Brazilian details: broken size curves, supplier Portuguese, frete priced for São Paulo, nota fiscal errors, and campaigns entered with heroes already sold out in core sizes.</p>
           </div>
           <div className="net-prob-grid">
             {problems.map((pr) => (
@@ -810,7 +810,7 @@ export default function NetshoesSellerManagementPage() {
               What We Do
             </Pill>
             <h2>Our Netshoes Marketplace services</h2>
-            <p className="lead">Eight services covering the whole Netshoes Marketplace operation. Readiness, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <p className="lead">Eight jobs from CNPJ onboarding to margin by CEP — the whole sporting-goods operation.</p>
           </div>
           <div className="net-services-grid">
             {services.map((sv) => (
@@ -833,7 +833,7 @@ export default function NetshoesSellerManagementPage() {
               Operations
             </Pill>
             <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and delivery reliability are the two things that most often hold a seller back.</p>
+            <p className="lead">Dispatch cut-offs, stock sync, exchanges and seller metrics, run daily in Portuguese.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="net-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Netshoes Marketplace.</p>
@@ -847,8 +847,8 @@ export default function NetshoesSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because Netshoes standards and comparison with established ranges both judge the listing before the shopper does.</p>
+            <h2>How to sell on Netshoes, run daily</h2>
+            <p className="lead">How to sell on Netshoes is a fit-and-availability problem. Netshoes seller fees matter, but an exchanged tênis costs more than commission.</p>
           </div>
           <div className="net-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function NetshoesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="net-closing">On many ranges we review, most listings never explain interstate freight cost, lead time and size-exchange process. Fixing that is usually free conversion and fewer complaints.</p>
+          <p className="net-closing">Most exchanges we audit were predictable from the missing insole table. Centimetres are cheaper than reverse freight.</p>
         </div>
       </section>
 
@@ -870,7 +870,7 @@ export default function NetshoesSellerManagementPage() {
               Organic
             </Pill>
             <h2>Netshoes search &amp; organic visibility</h2>
-            <p className="lead">Netshoes discovery mixes site search, category browsing, campaigns and seasonal moments. Keywords alone address one of four.</p>
+            <p className="lead">Runners filter by modalidade, pisada, marca and tamanho. Complete filter data is the ranking strategy.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="net-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -885,7 +885,7 @@ export default function NetshoesSellerManagementPage() {
               Paid
             </Pill>
             <h2>Netshoes advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers on Netshoes Marketplace centre on campaigns, seasonal events and sponsored visibility where eligible. Timing them to the Brazil calendar matters more than spend.</p>
+            <p className="lead">Campaign slots amplify stock. With broken curves they amplify disappointment, so we buy visibility only behind depth.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="net-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -899,8 +899,8 @@ export default function NetshoesSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when your line sits beside established Netshoes ranges. Eight asset types below, in the order they usually matter.</p>
+            <h2>Netshoes seller fees, campaigns and retail media</h2>
+            <p className="lead">Eight image types for kit bought by body and surface. Illustrative pool photography below; your range is shot properly.</p>
           </div>
           <div className="net-tiles-grid">
             {creativeTiles.map((t) => (
@@ -929,7 +929,7 @@ export default function NetshoesSellerManagementPage() {
               Conversion
             </Pill>
             <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Netshoes, delivery clarity, price and trust do much of the selling.</p>
+            <p className="lead">Netshoes owns checkout. You own the right shoe, in the right size, at a prazo Brazil can keep.</p>
           </div>
           <div className="net-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function NetshoesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="net-closing net-closing-navy">A brand that only trades on campaigns quietly trains shoppers to wait. Building full-price visibility with Brazilian runners, footballers and training customers is often worth more than deeper discounts.</p>
+          <p className="net-closing net-closing-navy">A specialist shopper pays for certainty. Fit guidance outsells another coupon.</p>
         </div>
       </section>
 
@@ -965,7 +965,7 @@ export default function NetshoesSellerManagementPage() {
               Health
             </Pill>
             <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <p className="lead">SLA, exchanges, ratings and tax errors — the metrics that decide your standing.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -979,7 +979,7 @@ export default function NetshoesSellerManagementPage() {
               Campaigns
             </Pill>
             <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The calendar concentrates around Carnival fitness, football season, Dia das Mães, winter running, Black Friday and Christmas. Planning range, stock and carrier capacity around them decides a large share of the year.</p>
+            <p className="lead">Carnival, football, winter running, Black Friday: size curves bought seasons before the demand.</p>
           </div>
           <div className="net-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function NetshoesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="net-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday and Christmas as a normal week is the common mistake.</p>
+          <p className="net-closing">November is won in winter, when curves and frete are negotiated.</p>
         </div>
       </section>
 
@@ -1011,7 +1011,7 @@ export default function NetshoesSellerManagementPage() {
               How It Works
             </Pill>
             <h2>Our Netshoes Marketplace growth process</h2>
-            <p className="lead">Six steps. Readiness, category fit and catalogue quality sit at the front, because nothing else can start until products are approved, compliant and shoppable.</p>
+            <p className="lead">Six stages, eligibility and margin by state before catalogue volume.</p>
           </div>
           <div className="net-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function NetshoesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="net-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="net-closing">Promoting a broken curve just shows more runners their size is gone.</p>
         </div>
       </section>
 
@@ -1034,7 +1034,7 @@ export default function NetshoesSellerManagementPage() {
               Fit
             </Pill>
             <h2>Netshoes Marketplace services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <p className="lead">Launch, exchanges, Black Friday or selling beyond the Southeast — pick the job.</p>
           </div>
           <div className="net-compare-head">
             <h4>Business goal</h4>
@@ -1057,7 +1057,7 @@ export default function NetshoesSellerManagementPage() {
               Why Us
             </Pill>
             <h2>Why choose us for Netshoes Marketplace</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <p className="lead">Ask us which ranges we would keep off Netshoes. Price-only lines usually lead.</p>
           </div>
           <div className="net-why-grid">
             {whyUs.map((w) => (
@@ -1078,7 +1078,7 @@ export default function NetshoesSellerManagementPage() {
               Proof
             </Pill>
             <h2>Netshoes Marketplace results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for running, football, training, fitness, cycling and outdoor in Brazil — directional outcomes, not guaranteed results. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative patterns from running, football and training in Brazil — directional only, never guaranteed results. Full write-ups on the case studies page.</p>
           </div>
           <div className="net-case-grid">
             {cases.map((c) => (
@@ -1133,7 +1133,7 @@ export default function NetshoesSellerManagementPage() {
               FAQs
             </Pill>
             <h2>Netshoes Marketplace FAQs</h2>
-            <p className="lead">Eight questions that come up in most Netshoes Marketplace conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">CNPJ, commission, ICMS and exchanges, answered. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1143,7 +1143,7 @@ export default function NetshoesSellerManagementPage() {
       <section className="section net-page final-cta-blue net-cta">
         <div className="container">
           <h2>Find out what your brand could do on Netshoes Marketplace</h2>
-          <p className="lead">Book a Netshoes audit. We will review readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <p className="lead">Book a Netshoes audit. We will check eligibility, size curves, Portuguese catalogue, commission and frete by state, and tell you which ranges belong here versus Mercado Livre — whether or not you hire us.</p>
           <div className="btn-row net-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Netshoes audit

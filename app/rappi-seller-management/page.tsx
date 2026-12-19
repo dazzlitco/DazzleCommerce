@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Rappi Partner Management | LatAm Delivery Agency",
-  description: "Rappi partner management across Latin America for restaurants, grocery and retail: per-country entity and language, menu and catalogue, radius, peak operations and ratings.",
+  title: "Rappi Seller Management | City Merchant Agency LatAm",
+  description: "Rappi merchant management by city: local eligibility, grocery and restaurant catalogues, Rappitenderos, Turbo, promotions and Rappi fees.",
   alternates: { canonical: "https://dazzlecommerce.com/rappi-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/rappi-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Rappi Partner Management | LatAm Delivery Agency",
-    description: "Rappi partner management across Latin America for restaurants, grocery and retail: per-country entity and language, menu and catalogue, radius, peak operations and ratings.",
+    title: "Rappi Seller Management | City Merchant Agency LatAm",
+    description: "Rappi merchant management by city: local eligibility, grocery and restaurant catalogues, Rappitenderos, Turbo, promotions and Rappi fees.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rappi Partner Management | LatAm Delivery Agency",
-    description: "Rappi partner management across Latin America for restaurants, grocery and retail: per-country entity and language, menu and catalogue, radius, peak operations and ratings.",
+    title: "Rappi Seller Management | City Merchant Agency LatAm",
+    description: "Rappi merchant management by city: local eligibility, grocery and restaurant catalogues, Rappitenderos, Turbo, promotions and Rappi fees.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can one Rappi account cover Latin America?",
-    "a": "No in any useful sense. Partners operate through local entities, premises, currencies and licensing in each country and city. We plan market by market."
+    "q": "How to sell on Rappi?",
+    "a": "Rappi is a city-by-city super-app, not one Latin American shop. You register a merchant — restaurant, supermarket, pharmacy, liquor or specialty store — with premises in a served city, build the catalogue in Spanish or Portuguese as the country requires, set coverage and hours, and fulfil through Rappitenderos or your own arrangement. We manage that per city, because Bogotá and Mexico City are different businesses."
   },
   {
-    "q": "Is Rappi only for restaurants?",
-    "a": "No. Grocery, pharmacy, drinks, flowers, pet and local retail sit in the same superapp, but each vertical has its own approval, operations and regulated-goods rules."
+    "q": "Who is eligible in each country?",
+    "a": "Locally registered merchants with premises, tax identity, bank account and the licences their category needs — food handling, pharmacy, alcohol where relevant. A foreign catalogue without stores in the city has nothing for a Rappitendero to collect."
   },
   {
-    "q": "What do we need to become a partner?",
-    "a": "Typically a local entity and tax registration, physical premises, sanitary or municipal licensing, local banking and Rappi approval for the city and vertical. We verify current terms first."
+    "q": "What are Rappi fees and costs?",
+    "a": "Commission varies by country, category and contract, alongside possible service, payment, delivery and promotion costs. Turbo and other fast-delivery formats have their own economics. We model your signed terms in pesos or reais per delivered order instead of quoting a regional percentage that fits nowhere."
   },
   {
-    "q": "How do fees generally work?",
-    "a": "Commission and delivery or payment charges vary by country, vertical and agreement, plus promotions you fund. We model each market separately rather than quoting a regional average."
+    "q": "What is Rappi Turbo, and should we join?",
+    "a": "Ultra-fast delivery from dark stores or tightly ranged stock in selected cities. It suits convenience lines with ruthless availability; it punishes broad catalogues and sloppy inventory. We test the range before the promise."
   },
   {
-    "q": "Who delivers the order?",
-    "a": "Usually Rappi's courier network, with partner arrangements where the agreement allows. Either way, your prep or picking time is the part you control."
+    "q": "Rappi, iFood, DiDi Food or PedidosYa?",
+    "a": "It depends on the city on the door. iFood dominates Brazilian food habits, DiDi Food and Uber Eats fight over Mexico, PedidosYa matters in the Southern Cone, and Rappi's strength is its super-app basket across food, groceries and pharmacy. We choose by city and category."
   },
   {
-    "q": "Spanish or Portuguese?",
-    "a": "Whatever the city speaks — and local Spanish at that. Menus, ingredients, pack sizes and review replies must read native."
+    "q": "Why do groceries fail differently from restaurants?",
+    "a": "A restaurant cooks to order; a supermarket promises a shelf. Missing items, substitutions and picker speed decide grocery ratings, so inventory accuracy is the whole game."
   },
   {
-    "q": "Why do ratings matter more than ads?",
-    "a": "Because the app rewards fast, accurate, well-rated partners with visibility. Sponsored placement on a slow kitchen buys disappointed customers faster."
+    "q": "What about tax and invoicing?",
+    "a": "Each country brings its own registration, invoicing and consumer rules — DIAN in Colombia, SAT and CFDI in Mexico, and so on. Your local contador sets the rules; catalogues and payouts are reconciled to them."
   },
   {
-    "q": "Can you manage several countries for us?",
-    "a": "Yes, as a portfolio of local operations with shared standards and separate compliance, pricing and calendars — never as one blended account."
+    "q": "Can one team run several countries?",
+    "a": "One playbook, local execution. Language, currency, licences, couriers and paydays differ, so we standardise reporting and keep operations stubbornly municipal."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-mobile-screen",
-    "value": "Superapp",
-    "label": "Food to retail"
+    "value": "Ciudad por ciudad",
+    "label": "City, not continent"
   },
   {
     "icon": "fa-solid fa-map-location-dot",
-    "value": "City by city",
-    "label": "No regional shortcut"
+    "value": "Rappitenderos",
+    "label": "Courier handover"
   },
   {
     "icon": "fa-solid fa-clock",
-    "value": "Minutes",
-    "label": "Prep and picking"
+    "value": "Turbo",
+    "label": "Dark-store speed where it fits"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Ratings",
-    "label": "Visibility earned daily"
+    "value": "Canasta",
+    "label": "Food, grocery, pharmacy"
   }
 ];
 
 const heroChecks = [
-  "Merchant and partner model per country: local entity, tax registration, premises and licensing in each market — not one regional shortcut",
-  "Spanish or Portuguese as the city requires, menus and catalogues built for a phone, a radius and a customer deciding in minutes",
-  "Operations-heavy by nature: prep and picking time, stock accuracy, peak staffing, cancellations and ratings decide visibility"
+  "Premises in the city, local tax identity and category licences — a Rappitendero must have a real counter to collect from",
+  "Catalogues in the country's language and currency, with shelf accuracy for groceries and prep honesty for kitchens",
+  "Commission, promotions and delivery modelled per city contract, never as one imaginary Latin American rate"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-earth-americas",
-    "title": "One account for a continent",
-    "body": "A regional plan drawn on a map, where entity, tax and language reset at every border."
+    "title": "One plan for a continent",
+    "body": "Bogotá, Lima and Mexico City treated as one market with one menu."
   },
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "A web shop in a delivery app",
-    "body": "National catalogue thinking where only a radius and minutes matter."
+    "title": "No store in the city",
+    "body": "A catalogue with nowhere for a Rappitendero to collect."
   },
   {
     "icon": "fa-solid fa-id-card",
-    "title": "No local entity or premises",
-    "body": "Marketing before a kitchen or store may legally operate in that city."
+    "title": "Shelf promised, shelf empty",
+    "body": "Grocery items ordered that sold out yesterday."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Spanish treated as one language",
-    "body": "Colombian copy served to Mexico City, Portuguese forgotten in Brazil."
+    "title": "Substitutions improvised",
+    "body": "Pickers guessing replacements customers never agreed."
   },
   {
     "icon": "fa-solid fa-utensils",
-    "title": "Menus nobody can decide from",
-    "body": "Endless similar items, no combos, portions or best-seller logic."
+    "title": "Turbo joined for vanity",
+    "body": "Ultra-fast promises on inventory nobody controls."
   },
   {
     "icon": "fa-solid fa-clock",
-    "title": "Prep times that lie at peak",
-    "body": "Friday-night promises written on a quiet Tuesday."
+    "title": "Alcohol and pharmacy rules assumed",
+    "body": "Licences and age or prescription rules discovered late."
   },
   {
     "icon": "fa-solid fa-ban",
-    "title": "Stock-outs and cancellations",
-    "body": "Grocery shelves and app catalogue disagreeing in public."
+    "title": "Commission ignored in prices",
+    "body": "Counter prices in the app, margin gone per basket."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Packaging that fails the motorbike",
-    "body": "Food and retail orders arriving as evidence against you."
+    "title": "Coverage drawn too wide",
+    "body": "Ice cream and hot food crossing a city in traffic."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Coupons without country margin maths",
-    "body": "Commission, currency, discount and delivery never modelled per market."
+    "title": "Payday unstaffed",
+    "body": "Quincena demand met with a normal Tuesday rota."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "Ratings drifting city by city",
-    "body": "One weak location quietly dragging the brand's visibility."
+    "title": "Ratings read as marketing",
+    "body": "Missing-item complaints never reaching the shelf."
   },
   {
     "icon": "fa-solid fa-location-dot",
-    "title": "Radius wider than quality",
-    "body": "Orders accepted where nothing arrives worth rating well."
+    "title": "Currency and tax blurred",
+    "body": "Pesos, soles and reais reported as if one ledger."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Reviews unanswered in two languages",
-    "body": "Complaints ignored in Spanish and Portuguese alike."
+    "title": "Capacity sold to every app",
+    "body": "Rappi, DiDi and iFood all promised the same kitchen."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Rappi Partner & Eligibility Management",
-    "body": "Eligibility first: a local entity and tax registration in each country, physical kitchen or store premises, municipal and sanitary licensing, local banking and Rappi partner approval by city and vertical, then the daily rhythm of hours, availability and standards.",
+    "title": "Rappi Merchant Setup by City",
+    "body": "Registration, licences, coverage, hours and courier arrangement per market.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Menu, Catalogue & Availability Management",
-    "body": "Spanish or Portuguese menus and catalogues for restaurants and dark kitchens, grocery and markets, pharmacy, drinks, flowers, pet and local retail partners — items, portions, pack sizes, combos and availability a customer can decide from in minutes."
+    "title": "Catalogue and Shelf Accuracy",
+    "body": "Spanish or Portuguese ranges tied to real inventory and substitutions."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Rappi Search & App Discovery",
-    "body": "Discovery built on local Spanish or Portuguese dish, product and neighbourhood terms — Colombian, Mexican and Peruvian usage are not interchangeable, and on the speed and ratings the app rewards.",
+    "title": "Super-App Search",
+    "body": "Dish, brand and grocery terms customers type in each city.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Coupons, Campaigns & Paid Visibility",
-    "body": "Sponsored placement, banners, coupons and campaign mechanics inside the app where offered — funded only where commission, cost and margin survive the discount.",
+    "title": "Promotions and RappiPrime Maths",
+    "body": "Campaigns and member offers funded from basket margin.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak, Payday & Seasonal Operations",
-    "body": "Staffing, stock and hours timed to weekend and payday peaks, football nights, Día de la Madre, Amor y Amistad and local equivalents, Black Friday moments and Navidad, not to a quiet-week rota."
+    "title": "Quincena and Peak Planning",
+    "body": "Paydays, football, rain and holidays staffed city by city."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Food & Product Photography",
-    "body": "Photographs of what actually arrives, portion and packaging included — appetite and trust in one frame.",
+    "title": "Product and Dish Photography",
+    "body": "Baskets, dishes and shelves shown as customers receive them.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Basket, Prep-Time & Rating Conversion",
-    "body": "Combos, minimums, honest prep or picking times and review recovery that turn views into repeat orders.",
+    "title": "Ratings and Missing-Item Fixes",
+    "body": "Complaints traced to picker, shelf or kitchen.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & City Choice",
-    "body": "Orders, cancellations, ratings and margin by location and city, with an honest view of where a radius is worth opening at all.",
+    "title": "Per-City Reporting",
+    "body": "Pesos, soles or reais kept per delivered order, never blended.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "City homework",
     "items": [
-      "Neighbourhood demand, competitors and price points across Bogotá, Mexico City, Lima, Santiago, Buenos Aires, São Paulo and the cities your premises actually serve",
-      "Spanish or Portuguese dish and product terms customers actually search",
-      "Rules mapping: local food-safety and sanitary licensing, allergen and ingredient honesty, and regulated-goods rules for pharmacy and alcohol in each country"
+      "Competing stores by category, fee and delivery time",
+      "Licence and category rules for that country",
+      "Dishes and lines that survive traffic"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Menu & Catalogue Content",
+    "title": "The catalogue",
     "items": [
-      "Items in Spanish or Portuguese with ingredients, portions, pack sizes and allergen honesty",
-      "Combos and best sellers where a hurried customer looks first",
-      "Modifiers and options that help rather than stall the order",
-      "Preparation or picking times the operation can truly hit"
+      "Names and brands in local language",
+      "Portions, weights and substitution rules",
+      "Prep or picking times that are true at peak",
+      "Alcohol, pharmacy and age rules respected"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Range Structure",
+    "title": "Storefront structure",
     "items": [
-      "A menu or range short enough to execute at peak",
-      "Core items protected; slow lines cut without sentiment",
-      "Availability that matches the kitchen or the shelf",
-      "Hours and radius set by quality, not ambition"
+      "Food, grocery and pharmacy logic kept distinct",
+      "Best baskets and margin lines up front",
+      "Turbo range ruthlessly narrow",
+      "Dark-store stock separated from shop shelves"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "After orders flow",
     "items": [
-      "Views, orders, cancellations and ratings tracked by item and hour",
-      "Stock-outs and late orders reviewed weekly, by cause",
-      "Photos and prices tested on best sellers first",
-      "Reviews in the local language fed back into operations"
+      "Missing items by SKU and hour",
+      "Ratings by neighbourhood",
+      "Prices reviewed against contract fees",
+      "Coverage tightened where quality dies"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Partner management — eligibility, licensing and standards in each Rappi country you enter",
-    "Hours, availability, radius and holiday settings kept current",
-    "Pricing in local currency (COP, MXN, PEN, CLP, ARS, BRL and others by country) with commission and cost in view"
+    "Storefront hours and pauses kept honest",
+    "Picking, prep and Rappitendero handover watched",
+    "Out-of-stocks removed before ordering"
   ],
   [
-    "Prep or picking routines and peak staffing plans",
-    "Stock-out, substitution and cancellation handling",
-    "Packaging standards checked against what arrives"
+    "Substitutions agreed, not guessed",
+    "Complaints answered in local language",
+    "Courier and coverage problems logged"
   ],
   [
-    "Coupon and campaign spend controlled by location",
-    "Ratings and reviews answered in the local language",
-    "Exceptions — late, cold, cancelled, flagged — escalated weekly"
+    "Promotion spend against basket margin",
+    "Inventory reconciled to shelves",
+    "Weekly report per city and currency"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Spanish or Portuguese search terms, cuisines, products and neighbourhood words",
-    "Best sellers and combos named the way customers look",
-    "Category, filter and dietary or product attributes complete"
+    "Local dish and brand words",
+    "Correct super-app category",
+    "Photographs that earn the tap"
   ],
   [
-    "First photograph that earns the tap honestly",
-    "Speed, accuracy and ratings — the ranking you operate, not write",
-    "Open and stocked at the hours demand exists"
+    "Delivery time and fee by neighbourhood",
+    "Ratings protected by complete baskets",
+    "Combos and canastas for real occasions"
   ],
   [
-    "Competitors tracked radius by radius",
-    "Seasonal items added before the peak, removed after",
-    "No keyword stuffing, fake photos or borrowed menus"
+    "Prices against nearby stores, fees included",
+    "Quincena and weather demand anticipated",
+    "DiDi, iFood or PedidosYa watched locally"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Coupons reserved for orders whose margin can carry them",
-    "Free-delivery and campaign mechanics tested by location",
-    "Sponsored placement only on an operation that can cope"
+    "Coupons on baskets with margin",
+    "RappiPrime and campaign placement where contracted",
+    "Delivery offers by zone, not citywide"
   ],
   [
-    "Campaigns around weekend and payday peaks, football nights, Día de la Madre, Amor y Amistad and local equivalents, Black Friday moments and Navidad",
-    "Radius and hours chosen before budget",
-    "Creative refreshed when the menu or season changes"
+    "Payday and match-night timing",
+    "New lines launched into proven demand",
+    "Turbo promoted only on available stock"
   ],
   [
-    "Fees in the model: vertical and country dependent commission, delivery and payment charges, and promotional or coupon costs where you opt in",
-    "Budget split by city and location, never blended",
-    "Measured on repeat orders and margin, not taps"
+    "Commission and picking cost in discounts",
+    "Spend cut when shelves, not reach, fail",
+    "Counted per delivered order, per city"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Late, cancelled and inaccurate orders monitored daily",
-    "Ratings and review themes tracked by location",
-    "Stock-outs and closed-at-peak incidents logged"
+    "Ratings by store and neighbourhood",
+    "Missing items and substitutions",
+    "Cancellations and late handovers"
   ],
   [
-    "Refunds and complaints by cause, with operational fixes",
-    "Packaging and temperature checks before handover",
-    "Courier handover routines that do not waste minutes"
+    "Picking and prep against promise",
+    "Rappitendero wait times",
+    "Food and grocery cost drift"
   ],
   [
-    "Compliance: each country's tax, invoicing and withholding rules — Colombian, Mexican, Peruvian, Chilean, Argentine or Brazilian as applicable",
-    "Food safety and licensing: local food-safety and sanitary licensing, allergen and ingredient honesty, and regulated-goods rules for pharmacy and alcohol in each country",
-    "Operational reporting with an exception list, not a data dump"
+    "Licences, invoicing and rule changes per country",
+    "Rain, football and payday spikes",
+    "Exceptions each store can act on"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fdb-subscription.webp",
     "alt": "A gourmet box packed with pastries, fruit and chocolate",
-    "title": "Food and bakery"
+    "title": "Restaurant dishes"
   },
   {
     "img": "/images/fdb-insight-cro.webp",
     "alt": "A table covered with fresh vegetables",
-    "title": "Fresh grocery"
+    "title": "Supermarket canastas"
   },
   {
     "img": "/images/cs-verdano-hero.webp",
     "alt": "Packaged food products displayed on a retail shelf",
-    "title": "Market shelves"
+    "title": "Pharmacy essentials"
   },
   {
     "img": "/images/bty-hero.webp",
     "alt": "Shelves stocked with skincare and cosmetics products",
-    "title": "Pharmacy and beauty"
+    "title": "Liquor within the rules"
   },
   {
     "img": "/images/elc-lifecycle.webp",
     "alt": "A case filled with cables and electronic accessories",
-    "title": "Local retail"
+    "title": "Turbo convenience"
   },
   {
     "img": "/images/fsh-merchandising.webp",
     "alt": "Folded shirt, wallet, glasses and accessories arranged as a flat lay",
-    "title": "Retail detail"
+    "title": "Fresh and frozen"
   },
   {
     "img": "/images/can-ind-health.webp",
     "alt": "A row of supplement and vitamin bottles on a shelf",
-    "title": "Health and care"
+    "title": "Picker accuracy"
   },
   {
     "img": "/images/fdb-hero.webp",
     "alt": "Bags of roasted coffee lined up on a shelf",
-    "title": "Coffee and drinks"
+    "title": "Rappitendero handover"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "The actual dish or product, portion honest",
-    "Best sellers photographed first and best",
-    "Packaging shown as it arrives",
-    "Combos photographed as a meal, not a list"
+    "Dish or product as received",
+    "Weight, portion and brand legible",
+    "Baskets and combos complete",
+    "Fresh lines shot fresh, not filtered"
   ],
   [
-    "Colour and size kept truthful",
-    "Grocery and retail pack sizes readable at phone size",
-    "Seasonal items shot before the peak",
-    "No stock food passed off as your kitchen's"
+    "Packaging for traffic and rain",
+    "Consistent catalogue images",
+    "Local-language labels where helpful",
+    "Dark-store range kept visual and narrow"
   ]
 ];
 
 const journeyLabels = [
-  "App search",
-  "Menu or catalogue",
-  "Prep or picking",
-  "Courier and rating"
+  "Open the super-app",
+  "Choose store and time",
+  "Pick or cook",
+  "Rappitendero rides"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Catalogue",
     "items": [
-      "Prices in local currency (COP, MXN, PEN, CLP, ARS, BRL and others by country) against the radius, fees included",
-      "Combos and minimums that build a basket",
-      "Discounts planned, not panicked"
+      "Real shelves, real portions",
+      "Substitutions agreed",
+      "Prices including commission"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Fulfilment",
     "items": [
-      "Photos that create appetite or confidence",
-      "Portions, ingredients and pack sizes up front",
-      "Availability and hours always true"
+      "Picking speed at peak",
+      "Prep promises kept",
+      "Handover without queues"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Coverage",
     "items": [
-      "Ratings earned by speed and accuracy",
-      "Allergen and ingredient honesty",
-      "Packaging that survives the journey"
+      "Zones quality can survive",
+      "Turbo only where stock is certain",
+      "Weather plans ready"
     ]
   },
   {
-    "title": "Follow-through",
+    "title": "Repeat",
     "items": [
-      "Reviews answered in the local language",
-      "Regulars recognised with sensible offers",
-      "Weak locations fixed or closed, not hidden"
+      "Complete baskets",
+      "Payday offers with reason",
+      "Neighbourhood habits remembered"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Eligibility & licensing",
-  "Menu ready",
-  "Peak launch",
-  "Peak",
-  "Post-peak"
+  "City chosen",
+  "Catalogue true",
+  "Coverage set",
+  "Quincena peak",
+  "Match night",
+  "Shelves reviewed"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Local Calendar",
+    "title": "Each city's calendar",
     "items": [
-      "Weekend and payday peaks, football nights, Día de la Madre, Amor y Amistad and local equivalents, Black Friday moments and Navidad",
-      "Staffing, stock and packaging ready before demand",
-      "Hours extended where the peak justifies it"
+      "Quincena paydays, football, Carnaval or Fiestas Patrias as the country dictates",
+      "School and office rhythms by neighbourhood",
+      "Holiday hours stated early"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing Mechanics",
+    "title": "Promotion mechanics",
     "items": [
-      "Combos and bundles with margin maths",
-      "Coupons capped by location and hour",
-      "No discounting a kitchen already at capacity"
+      "Coupons from basket margin",
+      "Canastas for families and matches",
+      "Delivery offers by zone"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Radius Traffic",
+    "title": "Attention",
     "items": [
-      "Visibility by radius across Bogotá, Mexico City, Lima, Santiago, Buenos Aires, São Paulo and the cities your premises actually serve",
-      "Seasonal items and photos refreshed",
-      "Sponsored placement only where operations cope"
+      "Hero lines rephotographed",
+      "Seasonal words in local language",
+      "Hours matched to demand"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Afterwards",
     "items": [
-      "Margin after commission, discount, packaging and waste",
-      "Ratings and cancellations by location",
-      "Learnings staffed into the next peak"
+      "Currency kept after fees and picking",
+      "Missing items by cause",
+      "Range pruned where shelves fail"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Eligibility, premises, licensing, radius, fees and operations in each Rappi country you enter. You keep the document either way."
+    "title": "City and contract audit",
+    "body": "Premises, tax identity, licences, commission and courier terms."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Neighbourhood demand and competitor prices, plus a margin model with commission, packaging, waste, discounts and cancellations in it."
+    "title": "Neighbourhood research",
+    "body": "Stores, fees, times and demand by category."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month local calendar, with city and location choice decided by what you can serve well."
+    "title": "Catalogue engineering",
+    "body": "What travels, what shelves can promise, what Turbo deserves."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Spanish or Portuguese menu or catalogue, photography and peak routines fixed before any coupon is funded."
+    "title": "Storefront build",
+    "body": "Local language, coverage, hours and substitution rules."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Seasonal timing and selective in-app visibility, inside platform and licensing rules."
+    "title": "Work the peaks",
+    "body": "Quincena, rain and football managed live."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Speed, cancellations and ratings monitored weekly, then more locations or cities only where the model works."
+    "title": "Add cities deliberately",
+    "body": "New country only with local premises and rules."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Find out if you may operate here",
-    "fit": "Eligibility review first: a local entity and tax registration in each country, physical kitchen or store premises, municipal and sanitary licensing, local banking and Rappi partner approval by city and vertical. Rappi is a local delivery superapp, not a cross-border product marketplace — without premises and a radius in a city there is nothing to manage, and partner approval is Rappi's decision in each country."
+    "goal": "Open in one city properly",
+    "fit": "Registration, licences, catalogue, coverage."
   },
   {
-    "goal": "Open a location properly",
-    "fit": "Licensing, menu or catalogue, radius, hours and peak routines set before launch."
+    "goal": "Stop missing items",
+    "fit": "Shelf accuracy and substitution rules."
   },
   {
-    "goal": "Fix ratings and cancellations",
-    "fit": "Prep or picking honesty, stock accuracy and packaging — the causes, not the symptoms."
+    "goal": "Raise the canasta",
+    "fit": "Combos and grocery bundles with margin."
   },
   {
-    "goal": "Price for the radius",
-    "fit": "Evidence from Bogotá, Mexico City, Lima, Santiago, Buenos Aires, São Paulo and the cities your premises actually serve, in local currency (COP, MXN, PEN, CLP, ARS, BRL and others by country), fees included."
+    "goal": "Survive quincena",
+    "fit": "Pickers, stock and honest pauses."
   },
   {
-    "goal": "Win a peak",
-    "fit": "Staffed and stocked for weekend and payday peaks, football nights, Día de la Madre, Amor y Amistad and local equivalents, Black Friday moments and Navidad."
+    "goal": "Test Turbo honestly",
+    "fit": "Narrow range, certain inventory."
   },
   {
-    "goal": "Grow baskets, not just orders",
-    "fit": "Combos, minimums and core-range availability that raise order value lawfully."
+    "goal": "Run pharmacy or liquor lawfully",
+    "fit": "Licences and category rules first."
   },
   {
-    "goal": "Stay licensed and safe",
-    "fit": "Local food-safety and sanitary licensing, allergen and ingredient honesty, and regulated-goods rules for pharmacy and alcohol in each country, plus each country's tax, invoicing and withholding rules — Colombian, Mexican, Peruvian, Chilean, Argentine or Brazilian as applicable."
+    "goal": "Compare apps by city",
+    "fit": "Rappi against iFood, DiDi or PedidosYa."
   },
   {
-    "goal": "Choose the right cities",
-    "fit": "Radii opened where premises and demand meet, and refused where they do not."
+    "goal": "Expand countries cleanly",
+    "fit": "One playbook, local ledgers."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Operations-First Thinking",
-    "body": "We run Rappi as local delivery operations, not as a pretend web shop."
+    "title": "Municipal thinking",
+    "body": "Cities, not continents, in every plan."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Model",
-    "body": "Rappi is a local delivery superapp, not a cross-border product marketplace — without premises and a radius in a city there is nothing to manage, and partner approval is Rappi's decision in each country — we say so first."
+    "title": "Shelf truth",
+    "body": "Groceries promised only when present."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Menu Discipline",
-    "body": "Portions, availability and prep times treated as the product, not admin."
+    "title": "Contract maths",
+    "body": "Fees from your signed terms, per city."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Late, cold, cancelled and flagged orders monitored weekly."
+    "title": "Local language",
+    "body": "Spanish or Portuguese as customers speak it."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Paydays, football and holidays staffed while rotas can still change."
+    "title": "Picker respect",
+    "body": "Operations behind the ratings."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Orders, repeats and ratings drive decisions, not impressions."
+    "title": "Turbo scepticism",
+    "body": "Speed only where stock is certain."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Margin after commission, discounts and waste — less flattering, more useful."
+    "title": "Licence awareness",
+    "body": "Food, pharmacy and alcohol rules first."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Delivery apps, marketplaces and your own store, each used for what it is good at."
+    "title": "Unblended reporting",
+    "body": "Pesos, soles and reais kept separate."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Restaurant group",
-    "sub": "Rappi — Bogotá and Medellín",
+    "name": "Illustrative: Bogotá supermarket",
+    "sub": "Rappi — groceries and canastas",
     "img": "/images/daraz-case-kitchenary.webp",
     "alt": "A frying pan photographed flat lay with tomatoes",
-    "gallery": "Two cities, two operations",
-    "challenge": "One menu and one prep promise copied across locations with different kitchens.",
-    "services": "Per-location menus in Colombian Spanish, prep-time honesty and peak staffing.",
-    "strategy": "Best sellers protected, radius set by quality, reviews answered daily.",
-    "result": "Steadier ratings in both cities.",
+    "gallery": "Shelf accuracy routine",
+    "challenge": "Missing items and guessed substitutions every quincena.",
+    "services": "Catalogue and picking discipline.",
+    "strategy": "Daily shelf checks, substitution rules, payday pickers.",
+    "result": "Illustrative aim: complete canastas without calls.",
     "metrics": [
       {
-        "value": "Faster",
-        "label": "Prep"
-      },
-      {
-        "value": "Steadier",
-        "label": "Ratings"
-      },
-      {
-        "value": "More",
-        "label": "Repeats"
-      }
-    ]
-  },
-  {
-    "name": "Grocery partner",
-    "sub": "Rappi — market vertical",
-    "img": "/images/case-studies-verdano-foods.webp",
-    "alt": "Shelves of jars and pouches of pantry foods in a shop",
-    "gallery": "The shelf must match the app",
-    "challenge": "Cancellations from stock the catalogue promised and the store lacked.",
-    "services": "Catalogue clean-up, picking routine and core-basket discipline.",
-    "strategy": "Accurate availability, sensible substitutions and payday peaks staffed.",
-    "result": "Fewer cancellations and bigger baskets.",
-    "metrics": [
-      {
-        "value": "Fewer",
-        "label": "Cancellations"
-      },
-      {
-        "value": "Bigger",
+        "value": "Complete",
         "label": "Baskets"
       },
       {
-        "value": "Calmer",
-        "label": "Peaks"
+        "value": "Agreed",
+        "label": "Substitutions"
+      },
+      {
+        "value": "Staffed",
+        "label": "Quincena"
       }
     ]
   },
   {
-    "name": "Retail chain, second country",
-    "sub": "Rappi — expansion market",
-    "img": "/images/bty-merchandising.webp",
-    "alt": "Skincare products and a jade roller laid out as a daily routine",
-    "gallery": "Expansion without shortcuts",
-    "challenge": "A working home-market playbook assumed to transfer across a border.",
-    "services": "Local entity and licensing gate, native-language catalogue and country margin model.",
-    "strategy": "Standards shared, compliance and pricing rebuilt locally.",
-    "result": "A launch that stayed lawful and rated well.",
+    "name": "Illustrative: Mexico City kitchen",
+    "sub": "Rappi — restaurant, dense zones",
+    "img": "/images/case-studies-verdano-foods.webp",
+    "alt": "Shelves of jars and pouches of pantry foods in a shop",
+    "gallery": "Coverage and prep reset",
+    "challenge": "Hot food crossing traffic to zones it could not survive.",
+    "services": "Menu, coverage and operations.",
+    "strategy": "Tighter zones, dishes that travel, DiDi capacity separated.",
+    "result": "Illustrative aim: food arriving as photographed.",
     "metrics": [
       {
-        "value": "Lawful",
-        "label": "Launch"
+        "value": "Hot",
+        "label": "On arrival"
       },
       {
-        "value": "Native",
-        "label": "Catalogue"
+        "value": "Honest",
+        "label": "Prep"
       },
       {
-        "value": "Protected",
-        "label": "Margin"
+        "value": "Shared",
+        "label": "Capacity, not tripled"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: Lima convenience store",
+    "sub": "Rappi Turbo — narrow range",
+    "img": "/images/bty-merchandising.webp",
+    "alt": "Skincare products and a jade roller laid out as a daily routine",
+    "gallery": "Dark-store range test",
+    "challenge": "Broad catalogue promised at ultra-fast speed.",
+    "services": "Range and inventory planning.",
+    "strategy": "Convenience lines only, ruthless availability.",
+    "result": "Illustrative aim: speed the shelf can honour.",
+    "metrics": [
+      {
+        "value": "Narrow",
+        "label": "Range"
+      },
+      {
+        "value": "Certain",
+        "label": "Stock"
+      },
+      {
+        "value": "Fast",
+        "label": "Without refunds"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function RappiSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Rappi Partner Management</Pill>
-              <h1>Rappi Partner Management for Latin America's Superapp</h1>
-              <p className="lead">Rappi sells dinner, groceries, pharmacy, flowers and a phone charger in one app — but it does so city by city, country by country, through local partners who can actually prepare, pick and hand over an order in minutes. There is no single Latin American Rappi account that makes a Bogotá kitchen relevant in Mexico City. Entity, language, currency, licensing and operations reset at every border. We manage Rappi as a portfolio of local delivery businesses inside a superapp, and we start by asking which cities you can genuinely serve.</p>
+              <Pill icon="fa-solid fa-store">Rappi, ciudad por ciudad</Pill>
+              <h1>Rappi Seller Management for City Merchants in Latin America</h1>
+              <p className="lead">Rappi sells dinner, groceries, pharmacy and convenience from real stores in particular cities — Bogotá is not Lima, and neither is Mexico City. A Rappitendero collects from your counter, so premises, shelf accuracy, picking speed and the signed city contract decide everything. We manage Rappi merchants city by city, in the local language and currency, with Turbo only where inventory deserves it.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,7 +741,7 @@ export default function RappiSellerManagementPage() {
               </ul>
               <div className="btn-row rap-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Rappi audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit my Rappi store
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -783,8 +783,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Rappi partner challenges we solve</h2>
-            <p className="lead">Most struggling partners here have an operations problem dressed up as a marketing one. A customer deciding dinner or groceries on a phone will forgive a short menu; they will not forgive late, cold or cancelled.</p>
+            <h2>Why Rappi baskets disappoint</h2>
+            <p className="lead">Empty shelves promised in the app, substitutions guessed, coverage drawn across traffic, and quincena staffed like a Tuesday. Twelve local failures:</p>
           </div>
           <div className="rap-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Rappi services</h2>
-            <p className="lead">Eight services in the order this channel judges you: eligibility and licensing, a menu or catalogue that can be executed, then discovery, selective promotion and ratings.</p>
+            <h2>Catalogue, pickers, zones and contracts</h2>
+            <p className="lead">Eight services per city, because licences, couriers and paydays refuse to be regional.</p>
           </div>
           <div className="rap-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function RappiSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rap-closing">Selling through other marketplaces, delivery apps and your own store too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="rap-closing">Comparing delivery apps and your own store? See <Link href="/platforms/">all platforms we support</Link> for which channel fits each city.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Local delivery partner management</h2>
-            <p className="lead">Daily operations inside Rappi — hours, availability, prep or picking, packaging and no improvising when Friday night arrives.</p>
+            <h2>Picking, pauses and Rappitenderos</h2>
+            <p className="lead">Live store operations: out-of-stocks removed, substitutions agreed and handover kept moving.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="rap-closing">The same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, with a delivery-operations gate in front of it.</p>
+          <p className="rap-closing">Underneath is our <Link href="/ecommerce-management/">eCommerce management</Link> method, rebuilt for shelves, kitchens and couriers.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Menu, catalogue and availability optimization</h2>
-            <p className="lead">Portions, ingredients, pack sizes, availability and honest times are the listing. In delivery, missing detail is not a conversion leak; it is the cancellation, scheduled.</p>
+            <h2>Catalogues tied to real shelves</h2>
+            <p className="lead">How to sell on Rappi begins with truth: portions, weights, brands and stock a picker can actually find.</p>
           </div>
           <div className="rap-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function RappiSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rap-closing">On many menus we review, the real prep time lives only in the kitchen's head. Putting the truth in the Spanish or Portuguese menu is safer and better converting.</p>
+          <p className="rap-closing">A missing item costs more than its price. It costs the next canasta.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Rappi search and app visibility</h2>
-            <p className="lead">Discovery is Spanish or Portuguese search, categories, filters, distance, speed and ratings. Words help; operations rank.</p>
+            <h2>Found in the super-app, locally</h2>
+            <p className="lead">Customers search dishes and brands in their own words, then judge time, fee and rating. We build for that city, not a continent.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="rap-closing">Delivery-app search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="rap-closing">Google is separate, and covered on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Rappi coupons and paid visibility</h2>
-            <p className="lead">Paid visibility here means coupons, campaigns and sponsored placement, not a media plan. Speed and ratings usually beat spend.</p>
+            <h2>Coupons, RappiPrime and quincena</h2>
+            <p className="lead">Rappi fees differ by contract and country. Promotions are funded from basket margin in the local currency, or they are not run.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="rap-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; here, restraint is the skill.</p>
+          <p className="rap-closing">Broader media sits on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; payday peaks are handled here.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Food, product and packaging photography</h2>
-            <p className="lead">Photographs must show what actually arrives. Eight asset types below — illustrative pool photography, not platform screenshots or your kitchen — in the order they usually matter.</p>
+            <h2>Dishes, canastas and shelves</h2>
+            <p className="lead">Eight image jobs across food, grocery and Turbo, shown as customers receive them.</p>
           </div>
           <div className="rap-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function RappiSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="rap-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="rap-closing">Studio process on the <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page, adapted to pickers and traffic.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion from tap to repeat order</h2>
-            <p className="lead">You do not control the app, so conversion is upstream: the right radius, an honest menu, fast preparation and food or goods that arrive as promised.</p>
+            <h2>From app tap to complete basket</h2>
+            <p className="lead">Conversion is availability, delivery time and a rating earned by the last complete order.</p>
           </div>
           <div className="rap-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function RappiSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rap-closing rap-closing-navy">A shorter menu executed brilliantly at peak is worth more than forty items and a 3-star Friday. Speed and accuracy quietly out-earn coupons.</p>
+          <p className="rap-closing rap-closing-navy">Turbo speed on uncertain stock is just a faster refund.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Trust &amp; Performance
             </Pill>
-            <h2>Operations, ratings and partner performance</h2>
-            <p className="lead">The monitoring layer. Cancellations, lateness and ratings affect visibility far more than impression counts.</p>
+            <h2>Missing items, licences and ledgers</h2>
+            <p className="lead">Monitoring per store and city, because blended regional averages hide the broken shelf.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Peaks, paydays and local seasons</h2>
-            <p className="lead">The calendar runs on weekend and payday peaks, football nights, Día de la Madre, Amor y Amistad and local equivalents, Black Friday moments and Navidad — planned with staffing, stock and packaging ready.</p>
+            <h2>Quincena, football and rain</h2>
+            <p className="lead">Paydays and match nights swell demand in every Rappi city, on different dates. Rotas and stock are planned locally.</p>
           </div>
           <div className="rap-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function RappiSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rap-closing">Delivery peaks are won on rotas and stock decided days earlier, not on coupons bought during the rush.</p>
+          <p className="rap-closing">Promoting an empty shelf buys complaints at scale.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Rappi growth process</h2>
-            <p className="lead">Six steps, with eligibility and licensing deliberately first. Photographing a menu you may not legally serve is money spent in the wrong order.</p>
+            <h2>Six stages, one city at a time</h2>
+            <p className="lead">Premises and contract first; expansion only when the first store is boringly reliable.</p>
           </div>
           <div className="rap-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function RappiSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="rap-closing">Discounting a slow or unlicensed operation only disappoints customers faster. Eligibility and operations come first.</p>
+          <p className="rap-closing">The super-app cannot pick your shelves for you.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Rappi services by business goal</h2>
-            <p className="lead">Start from the outcome: a lawful launch, repaired ratings, or a peak that does not break the kitchen.</p>
+            <h2>Kitchen, supermarket or Turbo?</h2>
+            <p className="lead">Different operations, different rows. Choose the store you actually run.</p>
           </div>
           <div className="rap-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Rappi</h2>
-            <p className="lead">Eight reasons you can check. Ask us which cities we would refuse to open on Rappi, and why — that answer tells you more than a portfolio.</p>
+            <h2>Why merchants trust us locally</h2>
+            <p className="lead">Municipal plans, shelf truth and reporting that never blends pesos with soles.</p>
           </div>
           <div className="rap-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Rappi results and case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for restaurants and dark kitchens, grocery and markets, pharmacy, drinks, flowers, pet and local retail partners — directional outcomes only, never guaranteed orders, ratings or approval. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Rappi engagements</h2>
+            <p className="lead">Bogotá groceries, a Mexico City kitchen and Lima Turbo — labelled patterns, no invented baskets.</p>
           </div>
           <div className="rap-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function RappiSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Rappi FAQs</h2>
-            <p className="lead">Eight questions that come up in most Rappi conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Rappi fees, eligibility and Turbo</h2>
+            <p className="lead">How to sell on Rappi, who may join in each city and what contracts cost. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,11 +1142,11 @@ export default function RappiSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section rap-page final-cta-blue rap-cta">
         <div className="container">
-          <h2>Win Rappi city by city, not on a map</h2>
-          <p className="lead">Book a Rappi audit. We will review which countries and cities you can genuinely serve, local entity and licensing, language, menu or catalogue, prep and picking, radius, fees by market and ratings, and tell you where Rappi fits and where it does not — whether or not you hire us.</p>
+          <h2>Which city, which store, which contract?</h2>
+          <p className="lead">Tell us where your premises are and what you sell. We will check licences, catalogue accuracy, coverage, picking and signed fees, then say what Rappi can do there — and what DiDi, iFood or PedidosYa might do better.</p>
           <div className="btn-row rap-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Rappi audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit my Rappi store
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
               See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />

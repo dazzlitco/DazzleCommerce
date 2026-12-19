@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Yahoo! Auctions Japan Seller Management | ヤフオク! Auction Agency",
-  description: "Yahoo! Auctions Japan (Yahoo!オークション / ヤフオク!) seller management: Japanese entity readiness, auction and fixed-price strategy, condition evidence, ratings and compliance.",
+  title: "Yahoo! Auctions Japan Seller Management | ヤフオク! Agency",
+  description: "ヤフオク! seller and store management: Japanese eligibility, lot evidence, starting prices, closing times, ratings and Yahoo! Auctions fees.",
   alternates: { canonical: "https://dazzlecommerce.com/yahoo-auctions-japan-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/yahoo-auctions-japan-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Yahoo! Auctions Japan Seller Management | ヤフオク! Auction Agency",
-    description: "Yahoo! Auctions Japan (Yahoo!オークション / ヤフオク!) seller management: Japanese entity readiness, auction and fixed-price strategy, condition evidence, ratings and compliance.",
+    title: "Yahoo! Auctions Japan Seller Management | ヤフオク! Agency",
+    description: "ヤフオク! seller and store management: Japanese eligibility, lot evidence, starting prices, closing times, ratings and Yahoo! Auctions fees.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yahoo! Auctions Japan Seller Management | ヤフオク! Auction Agency",
-    description: "Yahoo! Auctions Japan (Yahoo!オークション / ヤフオク!) seller management: Japanese entity readiness, auction and fixed-price strategy, condition evidence, ratings and compliance.",
+    title: "Yahoo! Auctions Japan Seller Management | ヤフオク! Agency",
+    description: "ヤフオク! seller and store management: Japanese eligibility, lot evidence, starting prices, closing times, ratings and Yahoo! Auctions fees.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can an overseas seller trade on Yahoo! Auctions Japan?",
-    "a": "Not directly in any practical way. Yahoo!オークション assumes a Japanese seller, Japanese-language service, domestic delivery and local settlement; overseas buyers often arrive through proxies, which is not a seller foundation. We work with Japan-based sellers and stores."
+    "q": "How to sell on Yahoo! Auctions Japan?",
+    "a": "Decide first whether you are an individual seller or a ストア (store), because eligibility, fees and tools differ. A Japan-based seller, Japanese listings, domestic dispatch and local settlement through the platform's payment flow are the practical base. Then the craft begins: starting price, closing day and hour, condition evidence and whether bidding or a fixed price suits the lot."
   },
   {
-    "q": "Individual account or a store?",
-    "a": "It depends on volume and what you sell. A store (ストア出店) suits a real business with a Japanese entity; individual selling has different limits and expectations. We map your stock and volume to the current rules before recommending either."
+    "q": "Can a foreign company open a ヤフオク! store?",
+    "a": "Store opening generally expects a Japanese business presence and the screening that goes with it. Overseas demand often reaches auctions through proxy-buying services, but a proxy bidder is not a seller foundation. If there is no Japanese entity or partner, we will say so before discussing lots."
   },
   {
-    "q": "Do we need a secondhand dealer licence?",
-    "a": "Quite possibly. Buying and reselling used goods as a business in Japan can require 古物商許可, and categories such as vehicles, parts and luxury add their own rules. It is checked at audit stage with proper advice, never assumed away."
+    "q": "What are Yahoo! Auctions fees?",
+    "a": "Individual and store terms differ, and costs can include listing or store charges, a charge on completed sales, optional emphasis options, payment and delivery costs. They change by category and contract, so we model the current schedule against hammer price rather than publish a percentage here."
   },
   {
-    "q": "Auction or fixed price?",
-    "a": "Item by item. Rare, hard-to-price pieces often do better with competitive bidding and a considered start; commodity stock usually belongs at a researched fixed price. End day and time, duration and relisting are planned, not left to defaults."
+    "q": "When is 古物商許可 needed?",
+    "a": "A business buying used goods to resell in Japan may need the secondhand dealer licence, with categories such as vehicles, parts, watches and precious items attracting particular attention. It is a question for Japanese professional advice at audit stage, not an assumption."
   },
   {
-    "q": "How do Yahoo! Auctions fees work?",
-    "a": "Plan in general terms around sales commission, store or optional listing and promotion charges where they apply, plus shipping. Terms differ by seller type and category and change, so net proceeds are modelled on your current terms."
+    "q": "Auction, fixed price, or both?",
+    "a": "Scarce, hard-to-value lots earn their price from competing bidders; known parts with a going rate often do better at a fixed price with no wait. Many stores run both, and the split is reviewed from completed lots, not ideology."
   },
   {
-    "q": "How are payment and delivery handled?",
-    "a": "Through the platform's payment routes and domestic delivery options, including anonymous delivery where eligible, which is why a Japanese foundation matters. Non-paying bidders and relisting are part of operations, planned for rather than lamented."
+    "q": "Why do closing times matter so much?",
+    "a": "Bidders gather at particular evenings, and automatic extension can keep a contested lot alive. Ending a hobby lot when its collectors are at work, or a part when workshops are shut, quietly caps the hammer price."
   },
   {
-    "q": "Who owns the account and rating history?",
-    "a": "You do, always. Ratings are hard-won capital on ヤフオク! and they sit with your Japan-based seller. We operate with the access you grant; documentation stays with you."
+    "q": "What does 'junk' (ジャンク) actually protect?",
+    "a": "Less than sellers hope. It signals untested or faulty, but known defects, missing parts and what was not checked still belong in the description. Ratings remember the surprise, not the label."
   },
   {
-    "q": "Can you run auctions alongside Yahoo! Fleamarket and eBay?",
-    "a": "Yes — rarities to auction, everyday stock to fixed-price apps, export-worthy pieces considered for eBay, all on one locked inventory. See our platforms page for the wider picture."
+    "q": "Who are the proxy buyers bidding on my lots?",
+    "a": "Services that bid and ship for overseas collectors, which is real demand for Japanese hobbies, parts and fashion. Clear domestic delivery terms and honest condition notes serve them and local bidders alike."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-gavel",
-    "value": "Auctions",
-    "label": "ヤフオク! bidding"
+    "value": "ヤフオク!",
+    "label": "Bidding and fixed price"
   },
   {
     "icon": "fa-solid fa-tag",
-    "value": "Fixed price",
-    "label": "Buy-now alongside bids"
+    "value": "ストア出店",
+    "label": "Store route for businesses"
   },
   {
     "icon": "fa-solid fa-location-dot",
-    "value": "Japan-based",
-    "label": "Entity or residence"
+    "value": "Sunday evening",
+    "label": "Closing time is strategy"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Ratings",
-    "label": "History bidders check"
+    "value": "かんたん決済",
+    "label": "Platform payment flow"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Yahoo! Auctions is domestic Japanese trade — residence or a Japanese entity for a store, Japanese service and secondhand-licence questions come before the first listing",
-  "Auction or fixed price chosen item by item, with starting prices, end times and condition evidence planned rather than guessed",
-  "Returns modelled after sales commission, shipping and non-paying-bidder risk, so a headline hammer price becomes real money"
+  "Store or individual decided on eligibility and volume — a Japanese entity, screening and licence categories checked before lots are built",
+  "Starting prices and closing hours chosen per category, so collectors and workshops are actually present when the clock runs down",
+  "Condition evidence strong enough that bidders compete on the lot, not discount it for what you failed to show"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-passport",
-    "title": "No Japan foundation",
-    "body": "Proxy-buyer logic applied to selling, with no entity, settlement or shipping."
+    "title": "No Japanese entity, big plans",
+    "body": "A store assumed from abroad, then screening, settlement and dispatch end the conversation."
   },
   {
     "icon": "fa-solid fa-file-shield",
-    "title": "Licence question unasked",
-    "body": "Used-goods business started without checking 古物商許可 and category rules."
+    "title": "Everything auctioned",
+    "body": "Common parts waiting a week for a bid when a fixed price would have sold them on Tuesday."
   },
   {
     "icon": "fa-solid fa-gavel",
-    "title": "Everything auctioned",
-    "body": "Commodity stock starting at one yen, ending where it ends, margin and all."
+    "title": "Starting price as a wish",
+    "body": "Opening at the hoped-for hammer price, so nobody makes the first bid and the lot looks unwanted."
   },
   {
     "icon": "fa-solid fa-clock",
-    "title": "End times by default",
-    "body": "Auctions closing when collectors are asleep or at work."
+    "title": "Closing at the wrong hour",
+    "body": "Hobby lots ending on a weekday morning; workshop parts ending on a holiday."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Titles collectors cannot search",
-    "body": "Missing model numbers, Japanese maker names and era terms."
+    "title": "ジャンク used as a shield",
+    "body": "Known faults left unstated behind one word, and ratings paying for it."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Evidence-free photos",
-    "body": "No serial, movement, dial, port or flaw close-ups for bidders to judge."
+    "title": "Serial numbers hidden",
+    "body": "Watch, camera and part buyers asked to bid without the identifiers they value by."
   },
   {
     "icon": "fa-solid fa-circle-exclamation",
-    "title": "Working order vague",
-    "body": "Untested, as-is and junk used loosely, so bidders price in the worst."
+    "title": "Compatibility left vague",
+    "body": "Part numbers, model years and fitment missing, so the right bidder never finds the lot."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "Ratings left to chance",
-    "body": "Slow shipping and terse replies eroding the history bidders check first."
+    "title": "Relisting without learning",
+    "body": "The same title, price and photographs sent round again after no bids."
   },
   {
     "icon": "fa-solid fa-user-slash",
-    "title": "Non-paying bidders unplanned",
-    "body": "No relisting, blocking or second-chance routine when a winner vanishes."
+    "title": "Ratings treated as decoration",
+    "body": "Slow dispatch and terse replies in a market where evaluation history is read before bidding."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Fragile shipping guessed",
-    "body": "Cameras, watches and parts packed like clothing, claims included."
+    "title": "Shipping terms as an afterthought",
+    "body": "Bulky lots with no size, weight or collection terms until the winner asks."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Unique stock double-sold",
-    "body": "One rarity live at auction and on a flea-market app simultaneously."
+    "title": "Proxy demand misunderstood",
+    "body": "Overseas collector interest via proxies ignored in titles and condition notes."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "Hammer prices never reviewed",
-    "body": "No record of what starts, times and evidence actually achieved."
+    "title": "One lot, two channels",
+    "body": "A unit under bids here and fixed-priced on Mercari at the same time."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Yahoo! Auctions Japan Account Management",
-    "body": "Local readiness, seller-type and range planning, then the weekly listing and service rhythm.",
+    "title": "ヤフオク! Store and Account Setup",
+    "body": "Individual versus ストア, screening readiness, categories and the operating rules that follow.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Condition Management",
-    "body": "Japanese titles, grading, flaws, measurements and delivery detail completed item by item."
+    "title": "Lot Building and Condition Files",
+    "body": "Identifiers, testing notes, defects, accessories and provenance recorded per lot."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Yahoo! Auctions Search & Discovery",
-    "body": "Keyword research for model numbers, Japanese and romaji maker names, era and condition terms collectors actually use.",
+    "title": "Search Titles for Bidders",
+    "body": "Part numbers, 型番, katakana and romaji, era and compatibility terms collectors actually type.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Pricing, Campaigns & Promotion",
-    "body": "Resale comparables, campaign timing and optional promotion where eligible, modelled against net proceeds.",
+    "title": "Starting Price and Clock Strategy",
+    "body": "Opening bids, fixed-price options, duration and closing evenings set by category.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Seasonal & Peak Management",
-    "body": "New year, golden week, summer and winter bonus seasons, hobby release cycles and year-end collecting, planned with stock graded and ready."
+    "title": "Collector and Seasonal Calendars",
+    "body": "Bonus seasons, New Year, Golden Week and category events planned into lot timing."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Condition Evidence",
-    "body": "The actual item, its flaws and its completeness — the photography resale buyers trust.",
+    "title": "Macro and Serial Photography",
+    "body": "Dials, movements, plates, connectors and flaws shot close enough to bid on.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Trust Optimization",
-    "body": "Condition honesty, ratings and fast answers that turn views into completed sales.",
+    "title": "Bidder Questions and Ratings",
+    "body": "Specific Japanese answers during the auction and dispatch that protects evaluation history.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through, recovery and stock age, plus a route across Yahoo! Fleamarket, Mercari and eBay for export.",
+    "title": "Hammer-Price Analysis",
+    "body": "Completed lots, no-bid causes and relist decisions, plus what belongs on Yahoo!フリマ instead.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Completed-lot research",
     "items": [
-      "Keyword research from model numbers, Japanese and romaji maker names, era and condition terms collectors actually use",
-      "Sold-comparable and price analysis by grade, not asking prices",
-      "Category, condition and compliance requirement mapping"
+      "Hammer prices for the same model, grade and completeness",
+      "Which evenings and durations drew competing bidders",
+      "Licence and restricted-category checks per line"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "The lot description",
     "items": [
-      "Japanese titles with brand, model, size and condition clear",
-      "Honest disclosure of working order, scratches, completeness, provenance, servicing and original box or papers",
-      "Delivery method, charges and timing explained up front",
-      "Copy written for Japanese bidders and collectors, not translated catalogue text"
+      "Model, serial or part number and compatibility up front",
+      "What was tested, what was not, and known faults in plain Japanese",
+      "Accessories, box, papers and provenance where they exist",
+      "Delivery size, cost basis and collection terms before bidding"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Catalogue of lots",
     "items": [
-      "Unique units kept unique, with inventory locks across channels",
-      "Grades and condition bands applied consistently, item after item",
-      "Category placement matched to how buyers browse and filter",
-      "Seasonal architecture, evergreen stock versus campaign pieces"
+      "Scarce pieces auctioned, known-rate stock fixed-priced",
+      "Parts grouped by fitment so workshops can browse",
+      "One record per physical unit, locked against other channels",
+      "Collections released in a sequence, not dumped"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Learning from the clock",
     "items": [
-      "Sell-through and recovery tracking by category and grade",
-      "Questions and returns reasons feeding listing fixes",
-      "Repricing cadence as resale values move",
-      "Continuous updates on a documented cycle"
+      "No-bid lots diagnosed before any relist",
+      "Questions during bidding folded into templates",
+      "Starting prices adjusted from evidence, not pride",
+      "Ratings comments reviewed for packing and disclosure"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — local readiness, seller type and range presentation",
-    "Listing, grading and seasonal refreshes included",
-    "Pricing and sold-comparable monitoring across Japan resale"
+    "Live lots and bidder questions checked through the day",
+    "Closings watched on the evenings that matter",
+    "Winners contacted and payment status followed"
   ],
   [
-    "Japanese customer service within platform response expectations",
-    "Operational monitoring — dispatch, tracking, delivery and ratings",
-    "Returns and dispute handling with root-cause tracking"
+    "Dispatch within the promised window, bulky lots arranged early",
+    "Cancellations and non-payment handled under platform rules",
+    "Ratings and evaluation comments monitored"
   ],
   [
-    "Campaign and seasonal listing maintenance",
-    "Performance reporting on sell-through, recovery and net proceeds",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Relist queue decided from no-bid causes",
+    "Fixed-price stock kept accurate beside auctions",
+    "Weekly hammer-price and fees report in yen"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from model numbers, Japanese and romaji maker names, era and condition terms collectors actually use",
-    "Title optimization with brand, model and condition terms up front",
-    "Attribute and category completeness, which feeds filtering"
+    "型番 and part numbers exactly as stamped",
+    "Katakana, kanji and romaji for maker and model",
+    "Era, size and compatibility words in the title"
   ],
   [
-    "Grade consistency buyers learn to trust",
-    "Actual-item photography as a click-through factor",
-    "Ratings and completed-sale history as standing visibility inputs"
+    "Category placement collectors browse, not the nearest guess",
+    "First photograph identifying the lot at thumbnail size",
+    "Evaluation history that lets bidders bid early"
   ],
   [
-    "Price position against sold comparables, delivery included",
-    "Seasonal listings refreshed ahead of peak windows",
-    "Competitor tracking across Yahoo! Fleamarket, Mercari and eBay for export"
+    "Closing day matched to the audience",
+    "Collections sequenced so lots support each other",
+    "Mercari and eBay completed prices watched for drift"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign and coupon-window timing by margin and stock position",
-    "Optional promoted visibility where eligible, tested by category",
-    "Bundle and multi-item offers where the rules allow them"
+    "Optional listing emphasis only on lots with proven bidder depth",
+    "Fixed-price options for buyers who will not wait",
+    "Store campaigns where the contract and category allow"
   ],
   [
-    "Timing built around bonus seasons and year-end",
-    "Condition-first creative and copy for every campaign",
-    "New-stock support separated from evergreen trading"
+    "Bonus-season and holiday timing for discretionary lots",
+    "Better macro photographs before any paid emphasis",
+    "Rare lots separated from commodity relists"
   ],
   [
-    "Discount depth modelled against commission, shipping and returns",
-    "Budget split across Yahoo! Auctions and adjacent channels",
-    "Promotion measured against net recovery, not headline sales"
+    "Fees modelled against expected hammer price",
+    "Spend cut when the problem is starting price, not reach",
+    "Results counted in yen after charges and delivery"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and message-response monitoring",
-    "Listing status — flagged, restricted or non-compliant items",
-    "Dispatch, tracking and delivery performance tracking"
+    "Evaluation ratings and the comments behind them",
+    "Removed or restricted lots and why",
+    "Non-payment, cancellations and bidder disputes"
   ],
   [
-    "Returns and disputes with cause analysis by category",
-    "Stock age and sell-through monitoring by grade",
-    "Resale price monitoring across Japan competitors"
+    "Dispatch speed on closing-heavy weekends",
+    "No-bid rate by category and starting price",
+    "Hammer prices against Mercari and overseas demand"
   ],
   [
-    "Licence, category and platform-rule maintenance",
-    "Seasonal and campaign calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Licence categories, store terms and rule changes",
+    "Courier congestion around holidays",
+    "Exceptions with a named owner each week"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/jwl-hero.webp",
     "alt": "A jewellery display case filled with rings and necklaces",
-    "title": "Watches and jewellery"
+    "title": "Watches and dials"
   },
   {
     "img": "/images/elc-specification.webp",
     "alt": "A phone, tablet, mouse, stylus and earbuds case laid out on a desk",
-    "title": "Cameras and electronics"
+    "title": "Cameras and lenses"
   },
   {
     "img": "/images/can-ind-auto.webp",
     "alt": "Car accessories arranged for an online listing",
-    "title": "Car and motorcycle parts"
+    "title": "Parts and fitment"
   },
   {
     "img": "/images/etsy-tile-lifestyle.webp",
     "alt": "A handcrafted product shown in a warm lifestyle setting",
-    "title": "Antiques and collectables"
+    "title": "Figures and first pressings"
   },
   {
     "img": "/images/jwl-acquisition.webp",
     "alt": "A diamond necklace displayed on a mannequin bust",
-    "title": "Luxury evidence detail"
+    "title": "Vintage clothing"
   },
   {
     "img": "/images/1688-tile-main.webp",
     "alt": "A plain white ceramic bowl photographed on a light background",
-    "title": "Ceramics and craft"
+    "title": "Audio and connectors"
   },
   {
     "img": "/images/lon-channel-store.webp",
     "alt": "A seller packing online orders among stacked boxes",
-    "title": "Fragile packing and dispatch"
+    "title": "Bulky lots and collection"
   },
   {
     "img": "/images/ret-unbox.webp",
     "alt": "Hands opening a cardboard delivery box lined with tissue paper",
-    "title": "Delivery and claims clarity"
+    "title": "Papers and provenance"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "The actual item first, never a catalogue stand-in",
-    "Flaw close-ups that prevent disputes",
-    "Measurements, tags and completeness visuals",
-    "Working-order and accessory evidence"
+    "Serial plates and model stamps legible",
+    "Macro defects rather than flattering distance",
+    "Movement, lens glass and connector close-ups",
+    "Accessories and papers laid out"
   ],
   [
-    "Colour-accurate light across every category",
-    "Seasonal and campaign listing creative",
-    "Japanese annotations where they genuinely help",
-    "Short clips for function-led items where supported"
+    "Scale reference for small parts",
+    "Power-on or test evidence where claimed",
+    "Packing shown for fragile lots",
+    "No filter that changes the colour bidders judge"
   ]
 ];
 
 const journeyLabels = [
-  "Collector search",
-  "Evidence check",
-  "Bidding",
-  "Payment and delivery"
+  "Search the 型番",
+  "Inspect the macros",
+  "Bid before closing",
+  "かんたん決済"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Opening bid",
     "items": [
-      "Price against sold comparables by grade, delivery included",
-      "Evergreen stock beside seasonal and campaign pieces",
-      "Repricing planned, not panicked"
+      "Low enough to start, honest about value",
+      "Fixed price where the rate is known",
+      "Reserve thinking replaced by evidence"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Evidence",
     "items": [
-      "Actual-item photography that survives comparison",
-      "Condition, measurement and completeness clarity",
-      "Availability kept honest for one-off stock"
+      "Identifiers and faults before adjectives",
+      "Tested and untested separated",
+      "Delivery terms visible pre-bid"
     ]
   },
   {
-    "title": "Trust",
+    "title": "The clock",
     "items": [
-      "Ratings built on condition evidence, rating history and precise Japanese answers",
-      "Delivery and charges explained before purchase",
-      "Returns and dispute process made simple and visible"
+      "Evenings matched to collectors or workshops",
+      "Duration long enough to be found",
+      "Automatic extension left to do its work"
     ]
   },
   {
-    "title": "Retention",
+    "title": "After the hammer",
     "items": [
-      "Followers and repeat buyers in your categories",
-      "Fresh graded stock listed on a rhythm buyers learn",
-      "Seasonal ranges shoppers return for"
+      "Winner contacted promptly",
+      "Packed as photographed",
+      "Rating earned, then the next lot benefits"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Grade and evidence",
-  "Listings ready",
-  "Auction window",
-  "Bonus-season peak",
-  "Post-peak"
+  "Research hammers",
+  "Build lots",
+  "Choose the clock",
+  "Bidding week",
+  "Closing evening",
+  "Relist or retire"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Japanese Auction Calendar",
+    "title": "Japan's bidding calendar",
     "items": [
-      "New year, golden week, summer and winter bonus seasons, hobby release cycles and year-end collecting planned ahead",
-      "Ranges built around seasonal resale demand",
-      "Grading, packing and courier capacity planned against peak"
+      "Summer and winter bonus seasons, New Year, Golden Week and category events",
+      "Collector pay cycles noted for discretionary lots",
+      "Workshop holidays avoided for parts"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing Mechanics",
+    "title": "Price mechanics",
     "items": [
-      "Campaign pricing with modelled net recovery",
-      "Markdown cadence by stock age, not blanket cuts",
-      "Sold-comparable monitoring during events"
+      "Starting bids from completed lots",
+      "Fixed-price lines reviewed against hammers",
+      "Collections sequenced to build bidder lists"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Attention",
     "items": [
-      "Visibility scaled for campaign windows",
-      "Photography and title refresh ahead of peak",
-      "Fresh stock supported inside event traffic"
+      "Macro photography refreshed before peak lots",
+      "Titles carrying the numbers bidders search",
+      "Store followers told what closes when"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Post-closing",
     "items": [
-      "Net recovery after commission, shipping and returns",
-      "Sell-through quality by category and grade",
-      "Learnings fed into the next season plan"
+      "Yen after store, sales and delivery charges",
+      "No-bid causes named honestly",
+      "Next season's lot list built from evidence"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Local foundation, seller type, licences, grading, Japanese listings, pricing, photography and shipping. You keep the document either way."
+    "title": "Entity and licence audit",
+    "body": "Japanese presence, store screening, 古物商許可 categories, ratings and existing lots. No foundation, no false start."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Japanese keyword research, sold-comparable analysis, plus a margin model with commission, shipping and returns in it."
+    "title": "Hammer research",
+    "body": "Completed prices, bidder depth and closing patterns for your exact categories."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around New Year, Golden Week, summer and winter bonus seasons, hobby release cycles and year-end collecting, with named owners and target metrics."
+    "title": "Lot architecture",
+    "body": "What auctions, what fixed-prices, what goes to Yahoo!フリマ, and in what sequence."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix grading, listings, evidence and shipping before pushing campaigns."
+    "title": "Build and list",
+    "body": "Condition files, macros, Japanese titles and delivery terms."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaign windows and seasonal demand, scaled into graded, ready stock."
+    "title": "Work the clock",
+    "body": "Questions answered live, closings watched, winners dispatched fast."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and disputes monitored weekly, then scaling — more categories, or Yahoo! Fleamarket and Mercari."
+    "title": "Compound the ratings",
+    "body": "Evaluation history and bidder lists turn into earlier, braver bids."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Launch compliantly",
-    "fit": "Local readiness — Japanese residence for individual selling or a Japanese entity for a store, Japanese settlement and domestic shipping, licences checked first."
+    "goal": "Open a store properly",
+    "fit": "Entity, screening, categories and licence advice first."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Japanese titles, grading honesty, evidence and delivery clarity."
+    "goal": "End no-bid lots",
+    "fit": "Starting price, title numbers and closing hour fixed together."
   },
   {
-    "goal": "Improve in-app discovery",
-    "fit": "Yahoo! Auctions search work plus category and attribute completeness."
+    "goal": "Reach collectors",
+    "fit": "型番, era and provenance in searchable Japanese."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Condition evidence plus presentation plus campaign timing, in that order."
+    "goal": "Sell parts to workshops",
+    "fit": "Fitment, part numbers and fixed prices where waiting helps nobody."
   },
   {
-    "goal": "Win seasonal peaks",
-    "fit": "Graded stock, content and pricing ready for bonus seasons and year-end."
+    "goal": "Time bonus season",
+    "fit": "Discretionary lots ready when bidders are flush."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Fast Japanese answers, dispatch discipline and promises kept."
+    "goal": "Protect evaluation history",
+    "fit": "Disclosure, dispatch and replies that earn ratings."
   },
   {
-    "goal": "Clear ageing stock",
-    "fit": "Repricing cadence, re-presentation and bundles for aged units."
+    "goal": "Clear a collection",
+    "fit": "Sequenced lots rather than one overwhelming dump."
   },
   {
-    "goal": "Expand across Japan resale",
-    "fit": "Multi-channel strategy across Yahoo! Fleamarket, Mercari and eBay for export, one locked inventory."
+    "goal": "Add fixed-price apps",
+    "fit": "Yahoo!フリマ or Mercari with a strict unit lock."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-rotate",
-    "title": "Resale-First Thinking",
-    "body": "Yahoo! Auctions buyers judge condition and trust before brand; we build listings for that behaviour."
+    "title": "Clock literacy",
+    "body": "Closing evenings chosen per audience, not by default."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Model",
-    "body": "Local presence, seller-type limits and licences are stated up front, before you spend anything."
+    "title": "Evidence over adjectives",
+    "body": "Serials, tests and faults bidders can price."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Grading Discipline",
-    "body": "Condition standards applied item after item, so buyers learn what your grades mean."
+    "title": "Store-route honesty",
+    "body": "Entity and licence questions before lot building."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, answers and disputes monitored weekly, because ratings are resale capital."
+    "title": "No-bid diagnosis",
+    "body": "Relists change something material or do not happen."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Japan Calendar Discipline",
-    "body": "New year, golden week, summer and winter bonus seasons, hobby release cycles and year-end collecting planned well ahead rather than reactively."
+    "title": "Japanese bidder service",
+    "body": "Questions answered while the auction is live."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, recovery, questions and stock age drive decisions."
+    "title": "Proxy-aware",
+    "body": "Overseas collector demand recognised in lot detail."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net recovery after commission, shipping and returns — less flattering, more useful."
+    "title": "Yen-after-fees reporting",
+    "body": "Hammer price is vanity; settlement is the number."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Yahoo! Auctions alongside Yahoo! Fleamarket, Mercari and eBay for export, unique stock locked so nothing sells twice."
+    "title": "Channel triage",
+    "body": "Auctions for scarcity, fixed price for known rates."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Ginza Watch Cabinet",
-    "sub": "Yahoo! Auctions — vintage watches",
+    "name": "Illustrative: Akihabara audio lots",
+    "sub": "ヤフオク! — vintage audio",
     "img": "/images/aus-ind-jewelry.webp",
     "alt": "Delicate necklaces and earrings laid out for display",
-    "gallery": "Ginza evidence-first auction listings",
-    "challenge": "Fine watches, thin evidence: no movement or dial close-ups, servicing unstated, auctions ending at odd hours.",
-    "services": "Photography, Japanese listings and auction timing.",
-    "strategy": "Evidence templates, honest condition language and end times matched to collector behaviour.",
-    "result": "Stronger bidding depth on rare pieces.",
+    "gallery": "Test notes and connector macros",
+    "challenge": "Amplifiers listed as ジャンク with no word on what had been checked.",
+    "services": "Condition files and photography.",
+    "strategy": "Tested and untested separated, serials shown, closings moved to collector evenings.",
+    "result": "Illustrative aim: bidders pricing the unit, not the uncertainty.",
     "metrics": [
       {
-        "value": "Deeper",
-        "label": "Bidding"
+        "value": "Clear",
+        "label": "Test status"
       },
       {
-        "value": "Higher",
-        "label": "Hammer prices"
+        "value": "Timed",
+        "label": "Closing evening"
       },
       {
-        "value": "Fewer",
-        "label": "Disputes"
+        "value": "Priced",
+        "label": "By competition"
       }
     ]
   },
   {
-    "name": "Nakano Camera Exchange",
-    "sub": "Yahoo! Auctions — cameras and lenses",
+    "name": "Illustrative: Osaka parts store",
+    "sub": "ヤフオク!ストア — vehicle parts",
     "img": "/images/elc-hero.webp",
     "alt": "A retail display of headphones, audio devices and a speaker",
-    "gallery": "Nakano grading and start-price plan",
-    "challenge": "Tested and untested bodies described the same way, so bidders discounted everything.",
-    "services": "Grading, pricing and operations.",
-    "strategy": "Tested, as-is and parts grades kept separate, fixed price for commodity bodies, auction for rarities.",
-    "result": "Better recovery and fewer returns.",
+    "gallery": "Fitment and fixed-price split",
+    "challenge": "Known-rate parts waiting through auctions while workshops needed them now.",
+    "services": "Store setup and lot architecture.",
+    "strategy": "Part numbers and fitment in titles; scarce parts auctioned, common ones fixed.",
+    "result": "Illustrative aim: speed for workshops, competition for rarities.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Net recovery"
+        "value": "Fixed",
+        "label": "Known rates"
       },
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "Auctioned",
+        "label": "Scarce parts"
       },
       {
-        "value": "Steadier",
-        "label": "Ratings"
+        "value": "Found",
+        "label": "By part number"
       }
     ]
   },
   {
-    "name": "Yokohama Parts Yard",
-    "sub": "Yahoo! Auctions — vehicle parts",
+    "name": "Illustrative: Kyoto collection sale",
+    "sub": "ヤフオク! — hobbies and media",
     "img": "/images/aut-hero.webp",
     "alt": "A mechanic inspecting a car engine in a workshop",
-    "gallery": "Yokohama fitment and shipping rebuild",
-    "challenge": "Good parts, missing fitment and model terms, fragile shipping guessed.",
-    "services": "Catalogue, search and fulfilment.",
-    "strategy": "Model and fitment titles in Japanese, measured shipping and a non-paying-bidder routine.",
-    "result": "More qualified bids and fewer claims.",
+    "gallery": "Sequenced collection lots",
+    "challenge": "A lifetime collection dumped in one week, bidders forced to choose.",
+    "services": "Sequencing and hammer research.",
+    "strategy": "Lots released by theme across bonus season with provenance notes.",
+    "result": "Illustrative aim: bidder lists building from lot to lot.",
     "metrics": [
       {
-        "value": "More",
-        "label": "Qualified bids"
+        "value": "Sequenced",
+        "label": "By theme"
       },
       {
-        "value": "Fewer",
-        "label": "Claims"
+        "value": "Documented",
+        "label": "Provenance"
       },
       {
-        "value": "Faster",
-        "label": "Relisting"
+        "value": "Watched",
+        "label": "Closing nights"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function YahooAuctionsJapanSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Yahoo! Auctions Seller Management</Pill>
-              <h1>Yahoo! Auctions Japan (Yahoo!オークション) Seller Management</h1>
-              <p className="lead">Yahoo! Auctions (Yahoo!オークション, widely called ヤフオク!) is Japan's long-standing auction marketplace, where collectors, hobbyists and bargain hunters bid on rare media, watches, cameras, car and motorcycle parts, antiques and everyday used goods — alongside plenty of fixed-price listings. Auctions reward evidence and timing: condition proof, starting-price judgement and an unblemished rating history move the final bid more than adjectives do. We help Japan-based sellers and stores run that model deliberately, and we are honest about the local entity, licence and Japanese-service foundation it needs.</p>
+              <Pill icon="fa-solid fa-store">ヤフオク! lots, worked to the clock</Pill>
+              <h1>Yahoo! Auctions Japan Seller Management — Stores, Lots and Closing Times</h1>
+              <p className="lead">Yahoo!オークション, universally ヤフオク!, is where Japan bids on watches, cameras, parts, figures and vintage clothing — and where a store can also fix a price and skip the wait. The money is made in the details bidders trust: 型番 in the title, serials in the photographs, faults stated, and a closing evening when collectors are actually watching. We run lots for eligible Japanese sellers and stores, and we are blunt about entity and licence requirements first.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,7 +741,7 @@ export default function YahooAuctionsJapanSellerManagementPage() {
               </ul>
               <div className="btn-row yau-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Yahoo! Auctions audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit my ヤフオク! lots
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -783,8 +783,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Yahoo! Auctions Japan seller challenges we solve</h2>
-            <p className="lead">Yahoo! Auctions rewards sellers whose grading, evidence and service buyers can trust. Most stalled accounts have a local-foundation, condition or pricing problem long before traffic is the issue.</p>
+            <h2>Why lots close with no bids</h2>
+            <p className="lead">Usually the opening price, the closing hour or the missing serial number — not a shortage of bidders in Japan. These are the twelve faults we find first.</p>
           </div>
           <div className="yau-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Yahoo! Auctions Japan services</h2>
-            <p className="lead">Eight services covering the whole Japan resale operation. On Yahoo! Auctions, local readiness, grading and Japanese listings gate everything else, so that is where the work starts.</p>
+            <h2>Store, lots, clock and ratings</h2>
+            <p className="lead">Eight services built around how bidding actually behaves, from ストア screening to the relist decision nobody enjoys.</p>
           </div>
           <div className="yau-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function YahooAuctionsJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yau-closing">Selling elsewhere in Japan too? See <Link href="/platforms/">all platforms we support</Link> for the wider Japan picture.</p>
+          <p className="yau-closing">Deciding between auctions, fixed-price apps and a mall shop? See <Link href="/platforms/">all platforms we support</Link> before stock is committed to the wrong clock.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Honest availability for one-off stock and dispatch reliability are the two things that most often hold a resale seller back.</p>
+            <h2>Live lots need daily attention</h2>
+            <p className="lead">Questions arrive during bidding, winners expect prompt contact, and ratings are written after dispatch. That rhythm is the job.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="yau-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Yahoo! Auctions Japan.</p>
+          <p className="yau-closing">Underneath sits our <Link href="/ecommerce-management/">eCommerce management</Link> method, adapted to closing evenings and evaluation history.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is item-by-item here, because every unit has its own condition — working order, scratches, completeness, provenance, servicing and original box or papers — and buyers judge the listing before the price.</p>
+            <h2>Lots bidders can value without guessing</h2>
+            <p className="lead">How to sell on Yahoo! Auctions Japan is mostly disclosure: identifiers, tests, faults and delivery terms, in Japanese, before the first bid.</p>
           </div>
           <div className="yau-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function YahooAuctionsJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yau-closing">On the last few resale sellers we took on, most listings never stated the flaws buyers were going to ask about anyway. Fixing that is usually free conversion and fewer disputes.</p>
+          <p className="yau-closing">A bidder who cannot see the serial plate discounts the lot. Showing it is the cheapest price increase on the platform.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Yahoo! Auctions search &amp; organic visibility</h2>
-            <p className="lead">Yahoo! Auctions discovery mixes in-app search, category browsing, campaigns and seasonal demand across collectables, watches, cameras, vehicle parts, antiques, media and used goods. Keywords alone address one of four.</p>
+            <h2>Found by 型番, part number and era</h2>
+            <p className="lead">Collectors and workshops search numbers, not adjectives. Titles and categories are built for those exact strings.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="yau-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="yau-closing">Google is a separate discipline, covered on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Yahoo! Auctions campaigns &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers centre on campaign windows, seasonal demand and optional visibility where eligible. Timing them to bonus seasons and year-end matters more than spend.</p>
+            <h2>Emphasis options, bonus seasons and restraint</h2>
+            <p className="lead">Yahoo! Auctions fees and optional emphasis only pay on lots with bidder depth. Timing a discretionary lot into bonus season usually beats paying to shout in a quiet week.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="yau-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="yau-closing">Wider paid media sits on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; the auction clock is handled here.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when the item is one of one. Eight asset types below, in the order they usually matter.</p>
+            <h2>Macros of dials, plates and connectors</h2>
+            <p className="lead">Bidders zoom. Eight kinds of photograph decide whether they bid early or watch cautiously.</p>
           </div>
           <div className="yau-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function YahooAuctionsJapanSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="yau-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="yau-closing">Studio method on the <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page, pointed at serials and defects.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Yahoo! Auctions, condition evidence, rating history and precise Japanese answers do much of the selling.</p>
+            <h2>From watcher to competing bidder</h2>
+            <p className="lead">You cannot make people bid. You can remove every reason to discount: uncertainty, vague delivery and a closing time nobody attends.</p>
           </div>
           <div className="yau-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function YahooAuctionsJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yau-closing yau-closing-navy">A seller who only trades on campaign discounts quietly trains buyers to wait. Building trusted, full-price demand is often worth more than deeper cuts.</p>
+          <p className="yau-closing yau-closing-navy">The first bid is psychological. An opening price that invites it often finishes higher than one that defends your pride.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and dispute outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Evaluation history and store standing</h2>
+            <p className="lead">Ratings, non-payment, restricted lots and rule changes — monitored because bidders read them before they bid.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Japan resale year concentrates around New Year, Golden Week, summer and winter bonus seasons, hobby release cycles and year-end collecting. Planning grading, stock and courier capacity around them decides a large share of the year.</p>
+            <h2>Bonus seasons and collector evenings</h2>
+            <p className="lead">Japanese bidding swells when bonuses land and collectors are home. Lots prepared for those windows meet more competition.</p>
           </div>
           <div className="yau-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function YahooAuctionsJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yau-closing">Peak moments are won on grading and stock preparation, not last-minute price cuts. Treating bonus seasons and year-end as a normal week is the common mistake.</p>
+          <p className="yau-closing">A great lot closing on the wrong morning is a gift to the one bidder who noticed.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Yahoo! Auctions Japan growth process</h2>
-            <p className="lead">Six steps. Local foundation, licences and grading sit at the front, because nothing else can start until the seller is compliant and stock is honestly described.</p>
+            <h2>Six stages from entity check to ratings</h2>
+            <p className="lead">Eligibility and licence first, hammer research second, photography only once the lot deserves it.</p>
           </div>
           <div className="yau-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function YahooAuctionsJapanSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="yau-closing">Promoting thin, evidence-free listings harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="yau-closing">Relisting an unchanged lot is not persistence. It is the same experiment expecting kinder bidders.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Yahoo! Auctions Japan services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most sellers need two of these, not eight.</p>
+            <h2>What are you trying to move?</h2>
+            <p className="lead">A store opening, a parts catalogue, a collection — each row is a different job.</p>
           </div>
           <div className="yau-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Yahoo! Auctions Japan</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why stores trust us with the clock</h2>
+            <p className="lead">We read completed lots, state faults plainly and will tell you when fixed price beats bidding.</p>
           </div>
           <div className="yau-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Yahoo! Auctions Japan results &amp; case studies</h2>
-            <p className="lead">Three resale sellers in Japan with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative ヤフオク! engagements</h2>
+            <p className="lead">Audio, parts and a collection sale — labelled patterns, no invented hammer prices.</p>
           </div>
           <div className="yau-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function YahooAuctionsJapanSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Yahoo! Auctions Japan FAQs</h2>
-            <p className="lead">Eight questions that come up in most Yahoo! Auctions Japan conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Yahoo! Auctions fees, stores and eligibility</h2>
+            <p className="lead">How to sell on Yahoo! Auctions Japan, what a store requires and what it costs. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,11 +1142,11 @@ export default function YahooAuctionsJapanSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section yau-page final-cta-blue yau-cta">
         <div className="container">
-          <h2>Find out what your stock could do on Yahoo! Auctions Japan</h2>
-          <p className="lead">Book a Yahoo! Auctions audit. We will review your local foundation, seller type, licences, grading, Japanese listings, pricing, photography and shipping, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>What would your lots hammer at, properly built?</h2>
+          <p className="lead">Send the categories and where the seller is based. We will check store eligibility, licence exposure, completed prices, titles and closing times, and tell you which lots should auction, which should fix a price and which should not list yet.</p>
           <div className="btn-row yau-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Yahoo! Auctions audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit my ヤフオク! lots
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
               See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />

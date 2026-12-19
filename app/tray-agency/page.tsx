@@ -6,29 +6,29 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Tray Agency | Brazilian Store Management & Growth",
-  description: "Tray agency for Brazilian brands: Portuguese stores, Pix, boleto and instalments, nota fiscal integrations, frete, marketplaces and SEO — honest ceilings versus Shopify.",
+  title: "Tray Agency | Brazilian Store Management and Growth",
+  description: "Tray agency for established Brazilian brands: ERP, nota fiscal, Pix, marketplaces and delivered margin. Audit the plumbing before Black Friday.",
   alternates: { canonical: "https://dazzlecommerce.com/tray-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/tray-agency/", siteName: "Dazzle Commerce",
-    title: "Tray Agency | Brazilian Store Management & Growth", description: "Tray agency for Brazilian brands: Portuguese stores, Pix, boleto and instalments, nota fiscal integrations, frete, marketplaces and SEO — honest ceilings versus Shopify.",
+    title: "Tray Agency | Brazilian Store Management and Growth", description: "Tray agency for established Brazilian brands: ERP, nota fiscal, Pix, marketplaces and delivered margin. Audit the plumbing before Black Friday.",
   },
   twitter: {
-    card: "summary_large_image", title: "Tray Agency | Brazilian Store Management & Growth", description: "Tray agency for Brazilian brands: Portuguese stores, Pix, boleto and instalments, nota fiscal integrations, frete, marketplaces and SEO — honest ceilings versus Shopify.",
+    card: "summary_large_image", title: "Tray Agency | Brazilian Store Management and Growth", description: "Tray agency for established Brazilian brands: ERP, nota fiscal, Pix, marketplaces and delivered margin. Audit the plumbing before Black Friday.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 
 const faqs: Faq[] = [
-  { q: "What is Tray, and who is it for?", a: "Tray is a Brazilian hosted eCommerce platform for small and mid-sized businesses, deep in local payments, frete, nota fiscal integrations and marketplace connections. It suits Brazilian brands that want local plumbing included rather than assembled app by app on a global platform." },
-  { q: "How much does Tray cost in general?", a: "Generally a subscription that varies by plan, plus gateway and anti-fraud charges, ERP or invoicing tools, apps, domain and frete subsidies. Plans change, so we model total cost at your order mix — Pix share included — rather than quoting a headline price." },
-  { q: "Does Tray bring me customers?", a: "No. Tray is your store; marketplaces, Google, social and WhatsApp bring discovery. The strategy is to let marketplaces introduce you and your store keep the repeat buyer." },
-  { q: "Pix, card instalments or boleto?", a: "All three, priced deliberately: a Pix incentive where margin allows, instalments shown early because parcelas decide Brazilian purchases, and boleto with expiry discipline so stock is not held hostage." },
-  { q: "How does nota fiscal work?", a: "Through ERP or invoicing integrations configured to your contador's position — product tax data, ICMS treatment and issuance flow set up before launch. The platform helps; compliance remains yours." },
-  { q: "Can Tray sell on marketplaces too?", a: "Integrations can connect catalogue and orders to major Brazilian marketplaces, with stock discipline the hard part. We set channel roles and pricing so marketplaces feed the brand instead of eating it." },
-  { q: "Tray, Loja Integrada, Nuvemshop or Shopify?", a: "Tray and Loja Integrada are Brazil specialists at different depths; Nuvemshop brings regional scale; Shopify offers the global ecosystem with more local assembly; VTEX is the enterprise step. Catalogue, ERP and ambition decide." },
-  { q: "What about frete and returns?", a: "Real carrier rates by CEP, free-shipping thresholds tested against margin, and a returns process that respects consumer law and Brazil's distances. Frete is a conversion lever, not a checkout surprise." },
+  { q: "How to start a Tray store in Brazil?", a: "Choose a plan, connect CNPJ, domain, gateway, ERP, nota fiscal and frete, then load Portuguese catalogue data and place test orders. How to open a store on Tray is straightforward; making Pix, stock and invoices agree is the launch." },
+  { q: "What are Tray seller fees and total costs?", a: "Tray seller fees are mainly subscription by plan plus gateway and anti-fraud charges, ERP, apps, domain and freight subsidies. Check current plans; we model Pix share, instalment cost and chargebacks per delivered order." },
+  { q: "Who can sell on Tray — what is the eligibility?", a: "Brazilian businesses, from MEI upward where their activity and tax regime allow, with CNPJ, nota fiscal capability and licences for regulated goods. Your contador confirms regime and ICMS treatment before launch." },
+  { q: "Tray, Loja Integrada, Nuvemshop or Shopify?", a: "Tray suits established Brazilian SMBs wanting local integrations and marketplace connections; Loja Integrada is the accessible start; Nuvemshop brings regional scale; Shopify global apps with more local assembly; VTEX sits enterprise-side." },
+  { q: "Pix discount or parcelas?", a: "Both, priced: Pix incentive where margin allows, instalments displayed early because parcelas decide Brazilian purchases, boleto with expiry discipline so stock returns to sale." },
+  { q: "How does nota fiscal flow?", a: "Through ERP integrations configured to your contador's position — product tax data, ICMS and issuance automated. Tray connects the pipes; compliance remains your CNPJ's." },
+  { q: "Can Tray run marketplaces too?", a: "Integrations can sync catalogue and orders with major Brazilian marketplaces. Stock discipline and channel pricing decide whether that is growth or self-competition." },
+  { q: "What breaks first at Black Friday?", a: "Stock sync, carrier cut-offs, support and fraud review — rarely the storefront. We size all four in winter, not November." },
 ];
 
 const heroStats = [
@@ -47,64 +47,64 @@ const heroChecks = [
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { icon: "fa-solid fa-language", title: "Pix offered, not sold", body: "No discount logic, so buyers default to expensive instalments." },
-  { icon: "fa-solid fa-credit-card", title: "Boleto limbo", body: "Unpaid boletos holding stock nobody releases." },
-  { icon: "fa-solid fa-bullhorn", title: "No traffic plan", body: "A store launched as if Tray supplied buyers. It does not." },
-  { icon: "fa-solid fa-truck-fast", title: "Nota fiscal by hand", body: "Invoices typed at midnight until the first audit or error." },
-  { icon: "fa-solid fa-money-bill-wave", title: "Frete killing conversion", body: "Shipping revealed late, priced without CEP reality." },
-  { icon: "fa-solid fa-file-invoice", title: "Marketplace dependence", body: "Mercado Livre and Shopee own the customer and the margin." },
-  { icon: "fa-solid fa-comments", title: "Instalments hidden", body: "Parcelas buried where Brazilian shoppers never see them." },
-  { icon: "fa-solid fa-store", title: "WhatsApp disconnected", body: "Sales conversations outside stock and order systems." },
-  { icon: "fa-solid fa-mobile-screen", title: "Fraud and chargebacks", body: "Anti-fraud treated as optional until the first big loss." },
-  { icon: "fa-solid fa-layer-group", title: "Portuguese SEO neglected", body: "Product copy copied from suppliers, invisible on Google." },
-  { icon: "fa-solid fa-chart-pie", title: "Black Friday unplanned", body: "Brazil's peak met with ordinary stock and support." },
-  { icon: "fa-solid fa-percent", title: "Margins never totalled", body: "Platform, gateway, frete subsidy and returns never in one number." },
+  { icon: "fa-solid fa-language", title: "Tray Agency | Brazilian Store Management and Growth", body: "No discount logic, so buyers default to expensive instalments." },
+  { icon: "fa-solid fa-credit-card", title: "Tray Agency | Brazilian Store Management and Growth", body: "Unpaid boletos holding stock nobody releases." },
+  { icon: "fa-solid fa-bullhorn", title: "Tray Agency | Brazilian Store Management and Growth", body: "A store launched as if Tray supplied buyers. It does not." },
+  { icon: "fa-solid fa-truck-fast", title: "Tray Agency | Brazilian Store Management and Growth", body: "Invoices typed at midnight until the first audit or error." },
+  { icon: "fa-solid fa-money-bill-wave", title: "Tray Agency | Brazilian Store Management and Growth", body: "Shipping revealed late, priced without CEP reality." },
+  { icon: "fa-solid fa-file-invoice", title: "Tray Agency | Brazilian Store Management and Growth", body: "Mercado Livre and Shopee own the customer and the margin." },
+  { icon: "fa-solid fa-comments", title: "Tray Agency | Brazilian Store Management and Growth", body: "Parcelas buried where Brazilian shoppers never see them." },
+  { icon: "fa-solid fa-store", title: "Tray Agency | Brazilian Store Management and Growth", body: "Sales conversations outside stock and order systems." },
+  { icon: "fa-solid fa-mobile-screen", title: "Tray Agency | Brazilian Store Management and Growth", body: "Anti-fraud treated as optional until the first big loss." },
+  { icon: "fa-solid fa-layer-group", title: "Tray Agency | Brazilian Store Management and Growth", body: "Product copy copied from suppliers, invisible on Google." },
+  { icon: "fa-solid fa-chart-pie", title: "Tray Agency | Brazilian Store Management and Growth", body: "Brazil's peak met with ordinary stock and support." },
+  { icon: "fa-solid fa-percent", title: "Tray Agency | Brazilian Store Management and Growth", body: "Platform, gateway, frete subsidy and returns never in one number." },
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { num: "01", icon: "fa-solid fa-gears", title: "Tray Management", href: "/ecommerce-management/", body: "Catalogue, orders, payments, shipping and support run weekly for Brazilian small and mid-sized brands, marketplace sellers building a store, and regional retailers, documented rather than improvised." },
-  { num: "02", icon: "fa-solid fa-bullhorn", title: "Tray Marketing", href: "/ecommerce-marketing/", body: "Traffic you own: Google in Portuguese, Instagram, TikTok, WhatsApp, email and the marketplaces that discover you first, planned as one system because Tray brings no buyers of its own." },
-  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "Tray SEO", href: "/ecommerce-seo/", body: "Product, category and guide content in the language your buyers search in, within the platform's real SEO controls — and honest about those limits." },
-  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "PPC & Paid Advertising", href: "/ecommerce-ppc/", body: "Search and social ads judged on delivered, kept orders and margin, never on clicks or order counts alone." },
-  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "Tray CRO", href: "/conversion-rate-optimization/", body: "Product pages, payment presentation, shipping clarity and checkout tested on the phones your buyers actually use." },
-  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "Email & Retention", href: "/email-retention-marketing/", body: "Email and messaging lists you own, repeat-purchase flows and win-back, so every sale is not bought again." },
-  { num: "07", icon: "fa-solid fa-code", title: "Tray Setup & Configuration", href: "/ecommerce-development/", body: "Theme, payments, shipping, taxes, tracking and integrations configured inside hosted limits, with Portuguese admin and storefront, Pix, boleto and card instalments, Brazilian gateways, frete calculation, nota fiscal integrations and marketplace connections." },
-  { num: "08", icon: "fa-solid fa-camera", title: "Creative & Content", href: "/ecommerce-creative-content/", body: "Product photography, short video and copy written for Brazil, not translated supplier text." },
+  { num: "01", icon: "fa-solid fa-gears", title: "Tray Store Management", href: "/ecommerce-management/", body: "Catalogue, orders, ERP and marketplace sync run weekly for established Brazilian brands." },
+  { num: "02", icon: "fa-solid fa-bullhorn", title: "Tray Marketing", href: "/ecommerce-marketing/", body: "Google in Portuguese, Instagram, TikTok, WhatsApp and marketplaces with distinct jobs." },
+  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "Tray SEO", href: "/ecommerce-seo/", body: "Category, product and guide content within Tray's real controls, limits stated." },
+  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "Paid Media", href: "/ecommerce-ppc/", body: "Search and social judged on delivered, kept orders after chargebacks." },
+  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "Tray CRO", href: "/conversion-rate-optimization/", body: "Pix and parcelas presentation, frete clarity and mobile checkout testing." },
+  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "Email and WhatsApp Retention", href: "/email-retention-marketing/", body: "Lists you own, replenishment and win-back in Portuguese." },
+  { num: "07", icon: "fa-solid fa-code", title: "Tray Configuration and Integrations", href: "/ecommerce-development/", body: "Gateways, ERP, nota fiscal, carriers, tracking and marketplaces wired properly." },
+  { num: "08", icon: "fa-solid fa-camera", title: "Brazilian Creative", href: "/ecommerce-creative-content/", body: "Photography, short video and copy written here, not supplier text." },
 ];
 
 type OpsCard = { icon: string; title: string; img: string; alt: string; items: string[] };
 
 const opsCards: OpsCard[] = [
-  { icon: "fa-solid fa-store", title: "Catalogue & Merchandising", img: "/images/ecommerce-web-design-category-template.webp", alt: "Laptop showing an online store category page with product cards", items: ["Products, variants and stock in one truth", "Copy and images written for local buyers", "Collections and search that find things", "Prices with fees and shipping inside them"] },
-  { icon: "fa-solid fa-credit-card", title: "Payments & Checkout", img: "/images/conversion-rate-optimization-hero.webp", alt: "Online checkout screen showing payment details and cart", items: ["Pix with a reason to choose it, cards in instalments shoppers expect, boleto where it still earns its place, and local gateways and anti-fraud", "Checkout tested on real phones", "Failed and abandoned payments followed up"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping & Support", img: "/images/ret-unbox.webp", alt: "Hands opening a cardboard delivery box lined with tissue paper", items: ["Correios and private carriers, frete by CEP, pickup and same-day where viable, and delivery promises that respect Brazil's size", "Dispatch and returns documented", "Support where buyers actually message"] },
-  { icon: "fa-solid fa-chart-column", title: "Reporting", img: "/images/tlm-dashboard.webp", alt: "Laptop showing a dark analytics dashboard with world map and charts", items: ["Margin per delivered order", "Traffic and conversion by channel", "Repeat buyers and list growth"] },
+  { icon: "fa-solid fa-store", title: "Catalogue and ERP", img: "/images/ecommerce-web-design-category-template.webp", alt: "Laptop showing an online store category page with product cards", items: ["Products, variants and stock in one truth", "Tax data ready for nota fiscal", "Collections shoppers recognise", "Prices with gateway and frete inside"] },
+  { icon: "fa-solid fa-credit-card", title: "Payments", img: "/images/conversion-rate-optimization-hero.webp", alt: "Online checkout screen showing payment details and cart", items: ["Pix incentive, parcelas, boleto expiry, anti-fraud", "Checkout tested on mid-range phones", "Abandoned Pix and boleto followed up"] },
+  { icon: "fa-solid fa-truck-fast", title: "Frete and Support", img: "/images/ret-unbox.webp", alt: "Hands opening a cardboard delivery box lined with tissue paper", items: ["Correios and private carriers by CEP, pickup where viable", "Dispatch and returns documented", "WhatsApp support with order context"] },
+  { icon: "fa-solid fa-chart-column", title: "Ledger", img: "/images/tlm-dashboard.webp", alt: "Laptop showing a dark analytics dashboard with world map and charts", items: ["Margin per delivered order", "Channel profit, marketplace included", "Repeat buyers and list growth"] },
 ];
 
 type Lane = { labels: string[]; title: string; body: string; img: string; alt: string };
 
 const lanes: Lane[] = [
-  { labels: ["SEO", "Social", "Ads", "Email"], title: "Traffic", img: "/images/ecommerce-seo-hero.webp", alt: "Search analytics charts on a laptop screen", body: "Tray is your store, not a marketplace, so Google in Portuguese, Instagram, TikTok, WhatsApp, email and the marketplaces that discover you first must be built deliberately — and measured to delivered orders." },
-  { labels: ["Product page", "Payments", "CRO"], title: "Conversion", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Laptop showing an online checkout page beside a coffee cup on a wooden desk", body: "Local payment presentation, honest shipping and trust signals for Brazil, tested rather than assumed." },
-  { labels: ["Email", "Messaging", "Repeat"], title: "Retention", img: "/images/ret-email.webp", alt: "Close-up of a smartphone showing an email inbox", body: "Lists you own, repeat offers and service that earns the second order, because rented traffic only gets dearer." },
+  { labels: ["Google", "Social", "Marketplaces", "WhatsApp"], title: "Demand", img: "/images/ecommerce-seo-hero.webp", alt: "Search analytics charts on a laptop screen", body: "Tray brings no buyers, so Portuguese search, feeds and marketplaces introduce you while the store keeps margin." },
+  { labels: ["Product page", "Pix", "Parcelas"], title: "Conversion", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Laptop showing an online checkout page beside a coffee cup on a wooden desk", body: "Payment presentation and frete honesty for shoppers comparing on phones." },
+  { labels: ["Email", "WhatsApp", "Repeat"], title: "Retention", img: "/images/ret-email.webp", alt: "Close-up of a smartphone showing an email inbox", body: "Owned lists and service that earns order two without renting it." },
 ];
 
 const buildItemsA = [
-  "Tray setup or rebuild — plan, theme, domain, taxes and records reviewed first",
-  "Payments configured for Brazil: Pix with a reason to choose it, cards in instalments shoppers expect, boleto where it still earns its place, and local gateways and anti-fraud",
-  "Shipping set on reality: Correios and private carriers, frete by CEP, pickup and same-day where viable, and delivery promises that respect Brazil's size",
-  "Tax and invoicing aligned to your adviser: nota fiscal issuance through the right ERP or integration, ICMS and state complexity, and records your contador actually signs off",
-  "Catalogue, variants, stock and search built for phones first",
+  "Plan, theme, domain and tax regime reviewed first",
+  "Gateway, Pix, parcelas, boleto and anti-fraud configured",
+  "Frete by CEP with Correios and private carriers",
+  "ERP and nota fiscal aligned to your contador",
+  "Catalogue and variants built mobile-first",
 ];
 
 const buildItemsB = [
-  "Analytics, ad tracking and consent connected and tested",
-  "Email, messaging and customer lists in your name from day one",
-  "Returns, refunds and support processes documented",
-  "Marketplace and social channels integrated with one stock discipline where they fit",
-  "A step-up plan ready for the ceiling: a Brazil-deep but globally bounded ecosystem: fewer apps, themes and custom-development options than Shopify, and VTEX above it for enterprise scale",
+  "Analytics, pixels and consent tested with real orders",
+  "Email and WhatsApp lists in your name",
+  "Returns and chargeback routines documented",
+  "Marketplace sync with stock discipline",
+  "Step-up plan for Shopify or VTEX ceilings",
 ];
 
 const journeyLabels = [
@@ -117,64 +117,64 @@ const journeyLabels = [
 ];
 
 const conversionCards: { title: string; items: string[] }[] = [
-  { title: "Discovery", items: ["Search and social in the buyer's language", "Marketplaces used, not depended on", "List built alongside platforms"] },
-  { title: "Product Page", items: ["Local price, payment and shipping clarity", "Real photos, sizes and promises", "Trust signals buyers recognise"] },
-  { title: "Checkout", items: ["Methods your country actually uses", "No shipping surprises at the end", "Phones tested, not assumed"] },
-  { title: "After the Order", items: ["Dispatch and delivery communicated", "Returns handled without a fight", "Repeat purchase invited, not hoped for"] },
+  { title: "Discovery", items: ["Portuguese search and social", "Marketplaces used, not obeyed", "List built from day one"] },
+  { title: "Product Page", items: ["Pix price and parcelas early", "Frete estimate before cart", "Reviews and warranty clear"] },
+  { title: "Checkout", items: ["Methods Brazilians actually use", "Boleto expiry explained", "Phones tested, data plans respected"] },
+  { title: "After Sale", items: ["Tracking in WhatsApp", "Returns without a fight", "Repeat purchase invited"] },
 ];
 
 type StackCard = { icon: string; title: string; items: string[] };
 
 const stackCards: StackCard[] = [
-  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["Local gateways and methods", "Fraud and chargeback discipline", "Reconciliation that matches payouts"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping", items: ["Carrier rates and zones", "Labels and dispatch workflow", "Returns and refusal tracking"] },
-  { icon: "fa-solid fa-file-invoice", title: "Back Office", items: ["Invoicing and tax integrations", "Accounting and records", "Stock across channels"] },
-  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["Email and messaging lists", "Ads and tracking", "Reviews and loyalty where they fit"] },
-  { icon: "fa-solid fa-chart-simple", title: "Analytics", items: ["Margin per delivered order", "Channel and cohort reporting", "Data backups you own"] },
+  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["Gateways and anti-fraud", "Chargeback discipline", "Payout reconciliation"] },
+  { icon: "fa-solid fa-truck-fast", title: "Shipping", items: ["Carrier tables by CEP", "Labels and dispatch", "Returns tracking"] },
+  { icon: "fa-solid fa-file-invoice", title: "Back Office", items: ["ERP and nota fiscal", "ICMS with your contador", "Stock across channels"] },
+  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["Email and WhatsApp", "Ads and tracking", "Reviews and loyalty"] },
+  { icon: "fa-solid fa-chart-simple", title: "Data", items: ["Delivered margin", "Cohorts by channel", "Backups you own"] },
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { num: "01", title: "Audit", body: "Store, payments, shipping, taxes, traffic, margins and list. You keep the document, whether or not Tray is the right platform." },
-  { num: "02", title: "Size the Opportunities", body: "Leaks ranked by margin per delivered order, not by fashion." },
-  { num: "03", title: "Build the Strategy", body: "Twelve months of channels and seasons, ninety days detailed." },
-  { num: "04", title: "Implement", body: "Store, checkout and tracking rebuilt; we place real test orders before buyers do." },
-  { num: "05", title: "Measure & Optimize", body: "Delivered orders, margin, conversion and repeat rate, monthly." },
-  { num: "06", title: "Scale or Step Up", body: "Grow on Tray — or migrate cleanly when the ceiling starts costing money." },
+  { num: "01", title: "Audit", body: "Store, ERP, payments, frete, tax and margins together." },
+  { num: "02", title: "Rank Leaks", body: "By reais per delivered order, not fashion." },
+  { num: "03", title: "Brazilian Year", body: "Carnival, Dia das Mães, Dia dos Namorados, Black Friday mapped." },
+  { num: "04", title: "Rebuild", body: "Checkout, sync and tracking tested with real orders." },
+  { num: "05", title: "Measure", body: "Kept orders, margin and repeat rate monthly." },
+  { num: "06", title: "Scale or Step Up", body: "Grow on Tray or migrate when ceilings cost money." },
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
-  { goal: "Launch properly in Brazil", fit: "Payments, shipping, taxes and catalogue right before ad spend." },
-  { goal: "Fix checkout conversion", fit: "Local methods, shipping clarity and phone testing." },
-  { goal: "Escape marketplace dependence", fit: "Discovery there, margin and customers in your store." },
-  { goal: "Make social selling a system", fit: "Catalogue, stock and confirmation behind the content." },
-  { goal: "Know your real margin", fit: "Fees, shipping, returns and ads in one number." },
-  { goal: "Build repeat buyers", fit: "Lists you own and retention flows." },
-  { goal: "Prepare for peak season", fit: "Stock, promises and support sized to the peak." },
-  { goal: "Decide Tray or the step up", fit: "Ceilings, cost and control compared honestly." },
+  { goal: "Leave marketplace dependence", fit: "Discovery there, margin and list at home." },
+  { goal: "Automate nota fiscal", fit: "ERP flow your contador signs off." },
+  { goal: "Fix Pix and parcelas", fit: "Payment strategy, not payment options." },
+  { goal: "Survive Black Friday", fit: "Stock, fraud, carriers and support sized." },
+  { goal: "Sell beyond the Southeast", fit: "Frete and prazo honest by CEP." },
+  { goal: "Know real margin", fit: "Fees, freight, returns and ads together." },
+  { goal: "Build repeat buyers", fit: "WhatsApp and email you own." },
+  { goal: "Decide Tray or step up", fit: "Ceilings compared with Shopify and VTEX." },
 ];
 
 const whyUs: StackCard[] = [
-  { icon: "fa-solid fa-earth-americas", title: "Local First", items: [] },
-  { icon: "fa-solid fa-store", title: "Own-Traffic Honesty", items: [] },
-  { icon: "fa-solid fa-percent", title: "Margin Maths", items: [] },
-  { icon: "fa-solid fa-envelope", title: "List Ownership", items: [] },
-  { icon: "fa-solid fa-file-invoice", title: "Tax-Aware", items: [] },
+  { icon: "fa-solid fa-earth-americas", title: "Brazilian Plumbing Fluency", items: [] },
+  { icon: "fa-solid fa-store", title: "ERP Before Ads", items: [] },
+  { icon: "fa-solid fa-percent", title: "Pix Economics", items: [] },
+  { icon: "fa-solid fa-envelope", title: "Marketplace Discipline", items: [] },
+  { icon: "fa-solid fa-file-invoice", title: "Contador Friendly", items: [] },
   { icon: "fa-solid fa-scale-balanced", title: "Honest Ceilings", items: [] },
-  { icon: "fa-solid fa-people-group", title: "Specialists, One Owner", items: [] },
-  { icon: "fa-solid fa-chart-column", title: "Transparent Reporting", items: [] },
+  { icon: "fa-solid fa-people-group", title: "One Owner", items: [] },
+  { icon: "fa-solid fa-chart-column", title: "Delivered Reporting", items: [] },
 ];
 
 const whyUsBodies = [
-  "Payments, shipping, language and tax for Brazil, not a translated template.",
-  "A storefront brings no buyers; we build the traffic plan with the store.",
-  "Fees, shipping, returns and ads totalled per delivered order.",
-  "Customers reachable without any platform's permission.",
-  "Invoicing and records aligned to your adviser, never assumed handled.",
-  "Loja Integrada and Nuvemshop are the close local rivals; Shopify and VTEX sit above — and we will say when to move.",
-  "One lead for store, traffic and retention.",
-  "Delivered orders, margin and repeat rate monthly.",
+  "Gateways, frete, nota fiscal and ICMS are our home ground.",
+  "A broken sync wastes media faster than bad creative.",
+  "Discount, instalments and fraud modelled as one decision.",
+  "Channels get jobs and prices, not identical catalogues.",
+  "Tax setup done with your adviser, never around them.",
+  "Loja Integrada, Nuvemshop, Shopify and VTEX compared openly.",
+  "Store, traffic and retention under one lead.",
+  "Kept orders and reais, monthly.",
 
 ];
 
@@ -271,7 +271,7 @@ export default function TrayAgencyPage() {
               The Problem
             </Pill>
             <h2>Tray challenges we solve</h2>
-            <p className="lead">Tray gives you the store and the local plumbing. It does not bring buyers, price your margins, confirm your orders or keep your records straight. Those are the problems we are hired for in Brazil.</p>
+            <p className="lead">Tray suits Brazilian brands past the first store: ERP, marketplaces, nota fiscal and real order volume. It still brings no buyers and forgives no stock sync errors.</p>
           </div>
           <div className="tra-prob-grid">
             {problems.map((p) => (
@@ -297,7 +297,7 @@ export default function TrayAgencyPage() {
               What We Do
             </Pill>
             <h2>Our Tray services</h2>
-            <p className="lead">Eight services across the store. Each links to the specialist page; this page is about how they behave when local payments, shipping and language decide the sale.</p>
+            <p className="lead">Eight services for an established operation — integrations and margin first, decoration later.</p>
           </div>
           <div className="tra-services-grid">
             {services.map((s) => (
@@ -320,7 +320,7 @@ export default function TrayAgencyPage() {
               Operations
             </Pill>
             <h2>Tray store management</h2>
-            <p className="lead">Catalogue, payments, shipping, support and reporting — documented weekly work for Brazil, not improvisation in chat.</p>
+            <p className="lead">Catalogue, ERP, marketplaces, support and ledger, documented weekly.</p>
           </div>
           <div className="tra-ops-grid">
             {opsCards.map((c) => (
@@ -349,7 +349,7 @@ export default function TrayAgencyPage() {
               Growth Model
             </Pill>
             <h2>Tray marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. You must create the traffic, the store must convert it in the buyer's language and payment habits, and retention decides whether margin compounds.</p>
+            <p className="lead">Marketplaces introduce, Tray converts and keeps. That division of labour is the strategy.</p>
           </div>
           <div className="tra-lanes-grid">
             {lanes.map((lane) => (
@@ -392,7 +392,7 @@ export default function TrayAgencyPage() {
               Build
             </Pill>
             <h2>Tray setup &amp; configuration</h2>
-            <p className="lead">Hosted software with real strengths — Portuguese admin and storefront, Pix, boleto and card instalments, Brazilian gateways, frete calculation, nota fiscal integrations and marketplace connections — and real limits: a Brazil-deep but globally bounded ecosystem: fewer apps, themes and custom-development options than Shopify, and VTEX above it for enterprise scale. We configure it well and keep domain, data, list and records yours.</p>
+            <p className="lead">Hosted and Brazil-deep: Portuguese admin, Pix, boleto, parcelas, frete, nota fiscal integrations and marketplace connections — bounded globally, with fewer apps and custom options than Shopify.</p>
           </div>
           <Image
             className="tra-build-img"
@@ -401,7 +401,7 @@ export default function TrayAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="tra-build-intro">Ten areas we work in on Tray. Payments, shipping, taxes and margin come first, because a beautiful store that loses money per parcel is not a business.</p>
+          <p className="tra-build-intro">How to start a Tray store properly is back-office work. Tray seller fees are visible; manual invoices and stock errors are the expensive subscription.</p>
           <div className="tra-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -418,7 +418,7 @@ export default function TrayAgencyPage() {
               Conversion
             </Pill>
             <h2>Tray CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks in local ways: missing payment methods, shipping surprises, unproofed language, delivery promises nobody believes. We measure delivered orders and margin, not clicks.</p>
+            <p className="lead">Leaks are local: frete surprises, hidden parcelas, boleto limbo, fraud review. We measure kept orders.</p>
           </div>
           <div className="tra-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -457,7 +457,7 @@ export default function TrayAgencyPage() {
               Stack
             </Pill>
             <h2>Tray integrations &amp; tools</h2>
-            <p className="lead">The platform bundles the local basics, so gateways, carriers, invoicing, lists and honest reporting are where the value is added.</p>
+            <p className="lead">Gateways, ERP, carriers and lists are where Tray engagements earn their fee.</p>
           </div>
           <div className="tra-stack-grid">
             {stackCards.map((c) => (
@@ -467,7 +467,7 @@ export default function TrayAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="tra-closing">Every engagement starts with an audit of payments, shipping, taxes, tracking and records — including what you could take with you if you stepped up.</p>
+          <p className="tra-closing">We audit sync, tax, tracking and records, including what migrates if you step up.</p>
         </div>
       </section>
 
@@ -479,7 +479,7 @@ export default function TrayAgencyPage() {
               How It Works
             </Pill>
             <h2>Our Tray growth process</h2>
-            <p className="lead">Six steps. Margin per delivered order sits at the front, because order counts that refuse, return or charge back are not growth.</p>
+            <p className="lead">Six stages with delivered margin at the front.</p>
           </div>
           <div className="tra-steps-grid">
             {steps.map((s) => (
@@ -490,7 +490,7 @@ export default function TrayAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="tra-closing">The constraint is as often shipping, confirmation or stock as marketing. The audit treats them as one system.</p>
+          <p className="tra-closing">The constraint is often ERP or freight, not traffic.</p>
         </div>
       </section>
 
@@ -502,7 +502,7 @@ export default function TrayAgencyPage() {
               Fit
             </Pill>
             <h2>Tray services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter — delivered, kept, profitable orders beat busy dashboards.</p>
+            <p className="lead">Marketplace escape, automation, Black Friday or margin — choose the constraint.</p>
           </div>
           <div className="tra-compare-head">
             <h4>Your goal</h4>
@@ -528,7 +528,7 @@ export default function TrayAgencyPage() {
               Why Us
             </Pill>
             <h2>Why choose us as your Tray agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust, starting with local payments and margin.</p>
+            <p className="lead">Eight claims testable in one payout cycle.</p>
           </div>
           <div className="tra-why-grid">
             {whyUs.map((w, i) => (
@@ -549,7 +549,7 @@ export default function TrayAgencyPage() {
               Proof
             </Pill>
             <h2>Tray results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagements, labelled as such, with the baseline, the work and the kind of outcome we aim for — no invented precise statistics. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative Brazilian patterns, directional only, no invented statistics. Full write-ups on the case studies page.</p>
           </div>
           <div className="tra-case-grid">
             {cases.map((c) => (
@@ -614,7 +614,7 @@ export default function TrayAgencyPage() {
               FAQs
             </Pill>
             <h2>Tray FAQs</h2>
-            <p className="lead">Eight questions that come up in most Tray conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">Plans, CNPJ, nota fiscal and Pix, answered. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -624,7 +624,7 @@ export default function TrayAgencyPage() {
       <section className="section tra-page final-cta-blue tra-cta">
         <div className="container">
           <h2>Find out what your store is really keeping</h2>
-          <p className="lead">Book a Tray audit. We will review traffic, payments, shipping, taxes, margins and your list, and tell you which two things to fix first — whether or not you hire us, and whether or not Tray is still the right platform.</p>
+          <p className="lead">Book a Tray audit. We will review ERP sync, payments, frete, tax, marketplaces and delivered margin, and say what to fix first — or whether Shopify or VTEX is now the honest answer.</p>
           <div className="btn-row tra-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Tray audit

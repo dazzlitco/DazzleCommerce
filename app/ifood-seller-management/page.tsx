@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "iFood Partner Management | Brazil Delivery Agency",
-  description: "iFood partner management in Brazil for restaurants, grocery and retail: menu and catalogue in Portuguese, CNPJ and food-safety readiness, delivery radius, peak operations and ratings.",
+  title: "iFood Seller Management Brazil | Restaurant Agency",
+  description: "iFood merchant management in Brazil: CNPJ eligibility, Portuguese menus, delivery radius, couriers, coupons, ratings and iFood fees per order.",
   alternates: { canonical: "https://dazzlecommerce.com/ifood-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ifood-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "iFood Partner Management | Brazil Delivery Agency",
-    description: "iFood partner management in Brazil for restaurants, grocery and retail: menu and catalogue in Portuguese, CNPJ and food-safety readiness, delivery radius, peak operations and ratings.",
+    title: "iFood Seller Management Brazil | Restaurant Agency",
+    description: "iFood merchant management in Brazil: CNPJ eligibility, Portuguese menus, delivery radius, couriers, coupons, ratings and iFood fees per order.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "iFood Partner Management | Brazil Delivery Agency",
-    description: "iFood partner management in Brazil for restaurants, grocery and retail: menu and catalogue in Portuguese, CNPJ and food-safety readiness, delivery radius, peak operations and ratings.",
+    title: "iFood Seller Management Brazil | Restaurant Agency",
+    description: "iFood merchant management in Brazil: CNPJ eligibility, Portuguese menus, delivery radius, couriers, coupons, ratings and iFood fees per order.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Is iFood a marketplace for shipping products nationally?",
-    "a": "No. It is local delivery for restaurants, grocery, pharmacy and retail partners. If you have no kitchen or store and no radius, this is the wrong channel and we will say so."
+    "q": "How to sell on iFood?",
+    "a": "You do not ship parcels into iFood; you open a merchant storefront tied to a real kitchen, market or pharmacy in Brazil, pass the platform's registration, build a Portuguese menu or catalogue, set a delivery radius and hours, and cook or pick to order. We manage that operation for Brazilian merchants — the premises and CNPJ have to be yours."
   },
   {
-    "q": "What do we need to become a partner?",
-    "a": "Typically a Brazilian CNPJ, physical premises, municipal and sanitary licensing, banking and iFood approval for your segment and city. We verify current requirements first."
+    "q": "Who is eligible to join iFood?",
+    "a": "Restaurants, lanchonetes, markets, pharmacies, pet and beverage stores operating in served Brazilian cities, generally with a CNPJ, the licences your category and municipality require, and a bank account for repasses. A foreign eCommerce catalogue with no Brazilian premises is not eligible in any useful sense."
   },
   {
-    "q": "How do fees generally work?",
-    "a": "Commission and charges depend on the plan — marketplace, delivery and payment elements differ — plus any coupons or campaigns you fund. We model your actual plan against food or product cost."
+    "q": "What are iFood fees and costs?",
+    "a": "Expect commission on orders, possible monthly or plan charges, payment costs, delivery economics that depend on whether iFood's couriers or your own entregadores carry the food, plus promotions and packaging. Plans differ, so we model your actual contract in reais per delivered order rather than quote a headline percentage."
   },
   {
-    "q": "Who delivers, iFood or us?",
-    "a": "That depends on the plan and city: iFood's courier network or your own delivery. The choice changes radius, fees, control and who the customer blames."
+    "q": "iFood delivery or my own couriers?",
+    "a": "Platform couriers remove hiring and peak headaches but take control and margin; own entregadores suit dense neighbourhoods and brands that want the doorstep moment. Many merchants test by radius and daypart instead of choosing by faith."
   },
   {
-    "q": "Why does preparation time matter so much?",
-    "a": "Because ranking, conversion and ratings all punish slow and inaccurate partners. Honest prep times and peak staffing out-earn coupons."
+    "q": "Why does radius matter more than reach?",
+    "a": "Food dies in transit. A wide radius buys cold fries, late ratings and refunds; a tight one with fast prep often earns better placement and repeat orders. We set radius by dish, traffic and bairro, not ambition."
   },
   {
-    "q": "Must everything be in Portuguese?",
-    "a": "Yes. Menus, ingredients, portions, allergen notes and review replies in natural Brazilian Portuguese."
+    "q": "iFood, Rappi or 99Food?",
+    "a": "iFood is the Brazilian habit most hungry people open first; Rappi and newer rivals matter in particular cities and categories. Menus can travel, but prep capacity cannot be sold three times at Friday dinner."
   },
   {
-    "q": "Can grocery and retail partners sell too?",
-    "a": "Yes, in the segments and cities iFood operates — markets, pharmacy, pet, drinks and local retail — with stock accuracy and picking speed as the discipline."
+    "q": "What taxes and documents are involved?",
+    "a": "CNPJ, municipal and health licences for food, nota fiscal discipline and the tax regime your contador advises. Platform repasses are not a substitute for Brazilian bookkeeping."
   },
   {
-    "q": "What about food safety?",
-    "a": "ANVISA and municipal sanitary rules, licensing, storage, temperature and allergen honesty are operating requirements, not paperwork. Local advisers confirm your city's rules."
+    "q": "Can you run dark kitchens and multiple brands?",
+    "a": "Yes, where the kitchen, licences and platform rules allow — but each brand needs its own menu logic, prep station discipline and ratings care. Three logos on one overwhelmed chapa is not a strategy."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-utensils",
-    "value": "Delivery",
-    "label": "Restaurants first"
+    "value": "CNPJ + kitchen",
+    "label": "Premises, not parcels"
   },
   {
     "icon": "fa-solid fa-location-dot",
-    "value": "Radius",
-    "label": "Near beats famous"
+    "value": "Raio de entrega",
+    "label": "Radius set by dish"
   },
   {
     "icon": "fa-solid fa-clock",
-    "value": "Minutes",
-    "label": "Prep time is ranking"
+    "value": "Repasse",
+    "label": "Reais after commission"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Ratings",
-    "label": "Memory of every order"
+    "value": "Hora do rush",
+    "label": "Friday dinner capacity"
   }
 ];
 
 const heroChecks = [
-  "Merchant and partner model, not general eCommerce: a Brazilian CNPJ, a real kitchen or store, food-safety readiness and a delivery radius come before marketing",
-  "Portuguese menus and catalogues built for a phone, a hungry customer and a two-minute decision — photos, portions, combos and honest preparation times",
-  "Peak operations are the product: Friday night staffing, stock-outs, cancellations and ratings managed like revenue, because they are"
+  "Merchant reality first: Brazilian premises, CNPJ, licences and a kitchen that can cook the menu at Friday volume",
+  "Portuguese menu engineered for the app — photos, combos, adicionais and prices that survive commission and coupons",
+  "Radius, prep time and courier choice set by bairro and dish, because cold food is the rating you cannot argue with"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "A web shop pasted into a delivery app",
-    "body": "National catalogue thinking where only a radius and a hungry customer exist."
+    "title": "Catalogue with no kitchen",
+    "body": "An eCommerce range imagined into a food app with no premises in Brazil."
   },
   {
     "icon": "fa-solid fa-id-card",
-    "title": "No CNPJ, no licensed kitchen",
-    "body": "Marketing planned before the business may legally cook or sell."
+    "title": "Radius drawn by ambition",
+    "body": "Orders accepted from bairros the food cannot reach hot."
   },
   {
     "icon": "fa-solid fa-utensils",
-    "title": "A menu written for the owner",
-    "body": "Forty similar items, no combos, no portions, no reason to choose quickly."
+    "title": "Menu copied from the counter",
+    "body": "Dine-in names, no photos, no adicionais, no combos built for a phone."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Photos that suppress appetite",
-    "body": "Dark, old or stock images for food that must sell in seconds."
+    "title": "Commission never priced",
+    "body": "Counter prices on the app, margin gone after fees and coupons."
   },
   {
     "icon": "fa-solid fa-clock",
-    "title": "Preparation times that lie",
-    "body": "Promised minutes the kitchen cannot hit on a Friday night."
+    "title": "Prep time as fiction",
+    "body": "Quoted minutes the chapa cannot meet at dinner rush."
   },
   {
     "icon": "fa-solid fa-ban",
-    "title": "Stock-outs at peak",
-    "body": "Best sellers unavailable exactly when the neighbourhood orders."
+    "title": "Coupon addiction",
+    "body": "Discounts funding orders that lose money per bag."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Packaging that arrives as soup",
-    "body": "Containers chosen on unit cost, judged by the customer on arrival."
+    "title": "Packaging afterthought",
+    "body": "Soup in the wrong tub, fries steamed soft, ratings saying so."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Coupons without margin maths",
-    "body": "Commission, discount, delivery and food cost never in one model."
+    "title": "Own couriers unplanned",
+    "body": "Entregadores idle at lunch, absent on Friday night."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "Ratings left to drift",
-    "body": "Late, cold and cancelled orders unreviewed until ranking falls."
+    "title": "Ratings unread",
+    "body": "The same cold, late or missing-item complaint every week."
   },
   {
     "icon": "fa-solid fa-location-dot",
-    "title": "Radius wider than quality",
-    "body": "Delivery accepted where food cannot arrive worth eating."
+    "title": "Market catalogue stale",
+    "body": "Grocery items shown that the shelf sold yesterday."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Closed at the moments that matter",
-    "body": "Hours set for staffing convenience, not payday, football or rain."
+    "title": "Dark brands, one station",
+    "body": "Three menus overwhelming one cook and one fryer."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Reviews unanswered",
-    "body": "Complaints in Portuguese ignored in public."
+    "title": "Repasse confused with profit",
+    "body": "Platform payout celebrated before food, labour and packaging."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "iFood Partner & Eligibility Management",
-    "body": "Eligibility first: a Brazilian business with CNPJ, a physical kitchen or store, municipal and sanitary licensing, bank details and iFood partner approval for your city and segment, then the daily rhythm of hours, availability and standards.",
+    "title": "iFood Merchant Setup",
+    "body": "Registration readiness, storefront, hours, radius and courier model for your city.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Menu, Catalogue & Availability Management",
-    "body": "Portuguese menus and catalogues for restaurants and dark kitchens, grocery and markets, pharmacy, pet, drinks and local retail partners — items, portions, pack sizes, combos and availability a customer can decide from in minutes."
+    "title": "Menu and Catalogue Engineering",
+    "body": "Portuguese names, photos, combos, adicionais and grocery accuracy."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "iFood Search & App Discovery",
-    "body": "Discovery built on Brazilian Portuguese dish, cuisine, ingredient and neighbourhood terms, plus the filters hungry customers tap first, and on the speed and ratings the app rewards.",
+    "title": "App Search and Categories",
+    "body": "Cuisine terms, dish names and neighbourhood demand Brazilians type.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Coupons, Campaigns & Paid Visibility",
-    "body": "Sponsored placement, coupons, free-delivery and campaign mechanics inside the app where offered — funded only where commission, cost and margin survive the discount.",
+    "title": "Promotions and Coupon Maths",
+    "body": "Campaigns funded from margin you have actually calculated.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak, Payday & Seasonal Operations",
-    "body": "Staffing, stock and hours timed to weekend and payday peaks, football nights, Carnaval, Dia das Mães, Dia dos Namorados, Black Friday and Natal, not to a quiet-week rota."
+    "title": "Peak and Payday Planning",
+    "body": "Friday dinner, football nights, payday and rainy-day demand staffed."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Food & Product Photography",
-    "body": "Photographs of what actually arrives, portion and packaging included — appetite and trust in one frame.",
+    "title": "Food Photography",
+    "body": "The dish as it arrives, shot hot and honestly portioned.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Basket, Prep-Time & Rating Conversion",
-    "body": "Combos, minimums, honest prep or picking times and review recovery that turn views into repeat orders.",
+    "title": "Ratings and Recovery",
+    "body": "Complaint patterns fixed in the kitchen, not argued in replies.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & City Choice",
-    "body": "Orders, cancellations, ratings and margin by location and city, with an honest view of where a radius is worth opening at all.",
+    "title": "Reais-per-Order Reporting",
+    "body": "Repasse after commission, food, packaging and delivery.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Neighbourhood homework",
     "items": [
-      "Neighbourhood demand, competitors and price points across São Paulo, Rio de Janeiro, Belo Horizonte, Curitiba, Salvador and the cities your radius actually covers",
-      "Portuguese dish and product terms customers actually search",
-      "Rules mapping: ANVISA and municipal food-safety rules, sanitary licensing, allergen and ingredient honesty, and regulated-goods rules for pharmacy and alcohol"
+      "Competing kitchens by cuisine, price and delivery time",
+      "Dishes that travel versus dishes that die",
+      "Licence and category checks for your municipality"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Menu & Catalogue Content",
+    "title": "The menu itself",
     "items": [
-      "Items in Portuguese with ingredients, portions, pack sizes and allergen honesty",
-      "Combos and best sellers where a hurried customer looks first",
-      "Modifiers and options that help rather than stall the order",
-      "Preparation or picking times the operation can truly hit"
+      "Photos, portions and ingredients in clear Portuguese",
+      "Combos and adicionais that raise the bag honestly",
+      "Prep times the kitchen can keep at rush",
+      "Allergen and dietary detail where relevant"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Range Structure",
+    "title": "Storefront structure",
     "items": [
-      "A menu or range short enough to execute at peak",
-      "Core items protected; slow lines cut without sentiment",
-      "Availability that matches the kitchen or the shelf",
-      "Hours and radius set by quality, not ambition"
+      "Categories in the order hungry people scan",
+      "Best sellers and margin dishes up front",
+      "Grocery and pharmacy accuracy by shelf",
+      "Dark brands separated by station"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "After orders flow",
     "items": [
-      "Views, orders, cancellations and ratings tracked by item and hour",
-      "Stock-outs and late orders reviewed weekly, by cause",
-      "Photos and prices tested on best sellers first",
-      "Reviews in the local language fed back into operations"
+      "Ratings read by dish and bairro",
+      "Cancellations and refunds traced to cause",
+      "Menu prices reviewed against food cost",
+      "Radius tightened where food arrives cold"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Partner management — eligibility, licensing and standards in Brazil",
-    "Hours, availability, radius and holiday settings kept current",
-    "Pricing in Brazilian reais (BRL) with commission and cost in view"
+    "Storefront open, hours and pauses managed honestly",
+    "Orders, prep queue and courier handover watched",
+    "Sold-out items removed before they are ordered"
   ],
   [
-    "Prep or picking routines and peak staffing plans",
-    "Stock-out, substitution and cancellation handling",
-    "Packaging standards checked against what arrives"
+    "Packaging standards by dish",
+    "Complaints and refunds answered in Portuguese",
+    "Entregador or platform-courier problems logged"
   ],
   [
-    "Coupon and campaign spend controlled by location",
-    "Ratings and reviews answered in the local language",
-    "Exceptions — late, cold, cancelled, flagged — escalated weekly"
+    "Promotion spend against reais kept",
+    "Stock and shelf accuracy for markets",
+    "Weekly report by daypart and bairro"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Portuguese search terms, cuisines, products and neighbourhood words",
-    "Best sellers and combos named the way customers look",
-    "Category, filter and dietary or product attributes complete"
+    "Cuisine and dish words Brazilians search",
+    "Correct categories for restaurant, market or pharmacy",
+    "Photos that earn the tap at thumbnail size"
   ],
   [
-    "First photograph that earns the tap honestly",
-    "Speed, accuracy and ratings — the ranking you operate, not write",
-    "Open and stocked at the hours demand exists"
+    "Delivery time and fee position by bairro",
+    "Ratings protected by hot, complete orders",
+    "Combos named for the occasion, not the kitchen"
   ],
   [
-    "Competitors tracked radius by radius",
-    "Seasonal items added before the peak, removed after",
-    "No keyword stuffing, fake photos or borrowed menus"
+    "Prices compared with nearby kitchens, fees included",
+    "Rain, football and payday demand anticipated",
+    "Rappi and rivals watched city by city"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Coupons reserved for orders whose margin can carry them",
-    "Free-delivery and campaign mechanics tested by location",
-    "Sponsored placement only on an operation that can cope"
+    "Coupons on dishes with margin to give",
+    "Campaign placement where the contract allows",
+    "Free-delivery tests by radius, not blanket"
   ],
   [
-    "Campaigns around weekend and payday peaks, football nights, Carnaval, Dia das Mães, Dia dos Namorados, Black Friday and Natal",
-    "Radius and hours chosen before budget",
-    "Creative refreshed when the menu or season changes"
+    "Payday and weekend timing",
+    "New dishes launched into existing demand",
+    "Dark brands promoted separately"
   ],
   [
-    "Fees in the model: plan-dependent commission, payment and delivery charges, and promotional or coupon costs where you opt in",
-    "Budget split by city and location, never blended",
-    "Measured on repeat orders and margin, not taps"
+    "Commission and packaging in every discount",
+    "Spend cut when prep, not reach, is the constraint",
+    "Counted in reais per delivered order"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Late, cancelled and inaccurate orders monitored daily",
-    "Ratings and review themes tracked by location",
-    "Stock-outs and closed-at-peak incidents logged"
+    "Ratings by dish, bairro and daypart",
+    "Late, cold and missing-item complaints",
+    "Cancellations and storefront pauses"
   ],
   [
-    "Refunds and complaints by cause, with operational fixes",
-    "Packaging and temperature checks before handover",
-    "Courier handover routines that do not waste minutes"
+    "Prep time against promise at rush",
+    "Courier handover delays",
+    "Food cost and menu price drift"
   ],
   [
-    "Compliance: Brazilian tax regime for your CNPJ, nota fiscal issuance, and state and municipal obligations that vary by city",
-    "Food safety and licensing: ANVISA and municipal food-safety rules, sanitary licensing, allergen and ingredient honesty, and regulated-goods rules for pharmacy and alcohol",
-    "Operational reporting with an exception list, not a data dump"
+    "Licences, nota fiscal and platform rule changes",
+    "Weather and football demand spikes",
+    "Exceptions the kitchen can act on"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fdb-insight-cro.webp",
     "alt": "A table covered with fresh vegetables",
-    "title": "Fresh ingredients"
+    "title": "Burgers that travel"
   },
   {
     "img": "/images/case-studies-verdano-foods.webp",
     "alt": "Shelves of jars and pouches of pantry foods in a shop",
-    "title": "Market and pantry"
+    "title": "Pizza and esfiha"
   },
   {
     "img": "/images/fdb-hero.webp",
     "alt": "Bags of roasted coffee lined up on a shelf",
-    "title": "Coffee and drinks"
+    "title": "Marmitas and lunch"
   },
   {
     "img": "/images/cs-verdano-hero.webp",
     "alt": "Packaged food products displayed on a retail shelf",
-    "title": "Grocery shelves"
+    "title": "Market shelves"
   },
   {
     "img": "/images/daraz-case-kitchenary.webp",
     "alt": "A frying pan photographed flat lay with tomatoes",
-    "title": "From the kitchen"
+    "title": "Pharmacy essentials"
   },
   {
     "img": "/images/fdb-freshness.webp",
     "alt": "A courier carrying a cardboard box of fresh vegetables",
-    "title": "Fresh delivery"
+    "title": "Desserts and açaí"
   },
   {
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare products and a jade roller laid out as a daily routine",
-    "title": "Pharmacy and care"
+    "title": "Packaging by dish"
   },
   {
     "img": "/images/fdb-insight-retention.webp",
     "alt": "A table of packaged food and drink products",
-    "title": "Packaged range"
+    "title": "Courier handover"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "The actual dish or product, portion honest",
-    "Best sellers photographed first and best",
-    "Packaging shown as it arrives",
-    "Combos photographed as a meal, not a list"
+    "Dish as delivered, not styled beyond recognition",
+    "Portion and protein visible",
+    "Combos shown complete",
+    "Steam and freshness without filters"
   ],
   [
-    "Colour and size kept truthful",
-    "Grocery and retail pack sizes readable at phone size",
-    "Seasonal items shot before the peak",
-    "No stock food passed off as your kitchen's"
+    "Packaging that protects fries and soup",
+    "Menu photos consistent across categories",
+    "Portuguese labels only where helpful",
+    "Dark-brand identities kept distinct"
   ]
 ];
 
 const journeyLabels = [
-  "Hungry search",
-  "Menu and photos",
-  "Order and prep",
-  "Courier and rating"
+  "Hungry in the bairro",
+  "Menu and delivery time",
+  "Kitchen fires the order",
+  "Courier at the door"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Menu",
     "items": [
-      "Prices in Brazilian reais (BRL) against the radius, fees included",
-      "Combos and minimums that build a basket",
-      "Discounts planned, not panicked"
+      "Best sellers first, photos honest",
+      "Combos and adicionais with margin",
+      "Prices that include commission"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Kitchen",
     "items": [
-      "Photos that create appetite or confidence",
-      "Portions, ingredients and pack sizes up front",
-      "Availability and hours always true"
+      "Prep promise kept at rush",
+      "Stations for each brand",
+      "Sold-outs removed fast"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Delivery",
     "items": [
-      "Ratings earned by speed and accuracy",
-      "Allergen and ingredient honesty",
-      "Packaging that survives the journey"
+      "Radius by dish and traffic",
+      "Packaging by temperature",
+      "Courier model tested"
     ]
   },
   {
-    "title": "Follow-through",
+    "title": "Repeat",
     "items": [
-      "Reviews answered in the local language",
-      "Regulars recognised with sensible offers",
-      "Weak locations fixed or closed, not hidden"
+      "Ratings answered and fixed",
+      "Payday offers with reason",
+      "Neighbourhood regulars recognised"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Eligibility & licensing",
-  "Menu ready",
-  "Peak launch",
-  "Peak",
-  "Post-peak"
+  "Menu costed",
+  "Kitchen ready",
+  "Radius set",
+  "Friday rush",
+  "Payday peak",
+  "Ratings reviewed"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Local Calendar",
+    "title": "Brazil's ordering calendar",
     "items": [
-      "Weekend and payday peaks, football nights, Carnaval, Dia das Mães, Dia dos Namorados, Black Friday and Natal",
-      "Staffing, stock and packaging ready before demand",
-      "Hours extended where the peak justifies it"
+      "Friday dinners, football nights, payday, rain, Carnival and festas juninas where they matter",
+      "School and office lunch rhythms by bairro",
+      "Holiday hours stated before orders arrive"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing Mechanics",
+    "title": "Promotion mechanics",
     "items": [
-      "Combos and bundles with margin maths",
-      "Coupons capped by location and hour",
-      "No discounting a kitchen already at capacity"
+      "Coupons funded from dish margin",
+      "Combos for families and match nights",
+      "Delivery offers by radius"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Radius Traffic",
+    "title": "Attention",
     "items": [
-      "Visibility by radius across São Paulo, Rio de Janeiro, Belo Horizonte, Curitiba, Salvador and the cities your radius actually covers",
-      "Seasonal items and photos refreshed",
-      "Sponsored placement only where operations cope"
+      "Photos refreshed for hero dishes",
+      "Seasonal items named in Portuguese",
+      "Storefront hours matched to demand"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the rush",
     "items": [
-      "Margin after commission, discount, packaging and waste",
-      "Ratings and cancellations by location",
-      "Learnings staffed into the next peak"
+      "Reais after commission, food and packaging",
+      "Ratings and refunds by cause",
+      "Menu pruned where the kitchen struggles"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Eligibility, premises, licensing, radius, fees and operations in Brazil. You keep the document either way."
+    "title": "Premises and contract audit",
+    "body": "CNPJ, licences, kitchen capacity, plan, commission and courier model."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Neighbourhood demand and competitor prices, plus a margin model with commission, packaging, waste, discounts and cancellations in it."
+    "title": "Bairro research",
+    "body": "Competing kitchens, delivery times, dish prices and demand by daypart."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month local calendar, with city and location choice decided by what you can serve well."
+    "title": "Menu engineering",
+    "body": "What travels, what earns, what the chapa can cook at volume."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Portuguese menu or catalogue, photography and peak routines fixed before any coupon is funded."
+    "title": "Storefront build",
+    "body": "Portuguese menu, photos, radius, hours and packaging standards."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Seasonal timing and selective in-app visibility, inside platform and licensing rules."
+    "title": "Work the rush",
+    "body": "Prep, handover, ratings and promotions managed live."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Speed, cancellations and ratings monitored weekly, then more locations or cities only where the model works."
+    "title": "Expand carefully",
+    "body": "New bairros, brands or cities only where food arrives hot."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Find out if you may operate here",
-    "fit": "Eligibility review first: a Brazilian business with CNPJ, a physical kitchen or store, municipal and sanitary licensing, bank details and iFood partner approval for your city and segment. IFood is a delivery platform for local merchants, not a national product marketplace — no radius, no kitchen or store, no channel, and partner approval is iFood's decision."
+    "goal": "Open on iFood properly",
+    "fit": "Registration, licences, menu and radius."
   },
   {
-    "goal": "Open a location properly",
-    "fit": "Licensing, menu or catalogue, radius, hours and peak routines set before launch."
+    "goal": "Fix cold-food ratings",
+    "fit": "Radius, packaging and prep promise."
   },
   {
-    "goal": "Fix ratings and cancellations",
-    "fit": "Prep or picking honesty, stock accuracy and packaging — the causes, not the symptoms."
+    "goal": "Raise the bag",
+    "fit": "Combos and adicionais with margin."
   },
   {
-    "goal": "Price for the radius",
-    "fit": "Evidence from São Paulo, Rio de Janeiro, Belo Horizonte, Curitiba, Salvador and the cities your radius actually covers, in Brazilian reais (BRL), fees included."
+    "goal": "Survive Friday dinner",
+    "fit": "Stations, staffing and honest pauses."
   },
   {
-    "goal": "Win a peak",
-    "fit": "Staffed and stocked for weekend and payday peaks, football nights, Carnaval, Dia das Mães, Dia dos Namorados, Black Friday and Natal."
+    "goal": "Use coupons profitably",
+    "fit": "Dish-level maths in reais."
   },
   {
-    "goal": "Grow baskets, not just orders",
-    "fit": "Combos, minimums and core-range availability that raise order value lawfully."
+    "goal": "Run a dark kitchen",
+    "fit": "Brands separated by station and menu."
   },
   {
-    "goal": "Stay licensed and safe",
-    "fit": "ANVISA and municipal food-safety rules, sanitary licensing, allergen and ingredient honesty, and regulated-goods rules for pharmacy and alcohol, plus Brazilian tax regime for your CNPJ, nota fiscal issuance, and state and municipal obligations that vary by city."
+    "goal": "Keep market shelves accurate",
+    "fit": "Catalogue tied to real stock."
   },
   {
-    "goal": "Choose the right cities",
-    "fit": "Radii opened where premises and demand meet, and refused where they do not."
+    "goal": "Add Rappi safely",
+    "fit": "Capacity shared, not triple-sold."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Operations-First Thinking",
-    "body": "We run iFood as local delivery operations, not as a pretend web shop."
+    "title": "Kitchen-first thinking",
+    "body": "Menus the chapa can actually cook at rush."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Model",
-    "body": "IFood is a delivery platform for local merchants, not a national product marketplace — no radius, no kitchen or store, no channel, and partner approval is iFood's decision — we say so first."
+    "title": "Radius honesty",
+    "body": "Hot food over wide maps."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Menu Discipline",
-    "body": "Portions, availability and prep times treated as the product, not admin."
+    "title": "Reais-per-order maths",
+    "body": "Repasse is not profit; we show the rest."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Late, cold, cancelled and flagged orders monitored weekly."
+    "title": "Portuguese menus",
+    "body": "Written for hungry Brazilians, not translated."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Paydays, football and holidays staffed while rotas can still change."
+    "title": "Ratings as operations",
+    "body": "Complaints fixed in prep and packing."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Orders, repeats and ratings drive decisions, not impressions."
+    "title": "Courier-model tests",
+    "body": "Platform or own entregadores by evidence."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Margin after commission, discounts and waste — less flattering, more useful."
+    "title": "Licence awareness",
+    "body": "CNPJ and municipal rules before launch."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Delivery apps, marketplaces and your own store, each used for what it is good at."
+    "title": "Capacity respect",
+    "body": "No promotion the kitchen cannot serve."
   }
 ];
 
@@ -614,48 +614,48 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Neighbourhood restaurant",
-    "sub": "iFood — São Paulo restaurant",
+    "name": "Illustrative: São Paulo burger kitchen",
+    "sub": "iFood — restaurant, one bairro cluster",
     "img": "/images/usa-case-kitchenary.webp",
     "alt": "A red enamel pot on a hob in a bright kitchen",
-    "gallery": "A shorter, faster menu",
-    "challenge": "A long menu, slow Fridays and ratings sliding for lateness.",
-    "services": "Portuguese menu rebuild, combos, prep-time honesty and peak staffing plan.",
-    "strategy": "Fewer items cooked well, best sellers protected, radius trimmed to quality.",
-    "result": "Steadier ratings and repeat orders.",
+    "gallery": "Radius and packaging reset",
+    "challenge": "Wide radius, cold fries and ratings blaming the courier.",
+    "services": "Menu, radius and operations.",
+    "strategy": "Tighter radius, vented packaging, prep promise rebuilt.",
+    "result": "Illustrative aim: hotter food and repeat neighbours.",
     "metrics": [
       {
-        "value": "Faster",
-        "label": "Prep"
+        "value": "Hot",
+        "label": "On arrival"
       },
       {
-        "value": "Steadier",
+        "value": "Honest",
+        "label": "Prep time"
+      },
+      {
+        "value": "Kept",
         "label": "Ratings"
-      },
-      {
-        "value": "More",
-        "label": "Repeats"
       }
     ]
   },
   {
-    "name": "Local market",
-    "sub": "iFood — grocery partner",
+    "name": "Illustrative: Belo Horizonte market",
+    "sub": "iFood — grocery catalogue",
     "img": "/images/aus-ind-food.webp",
     "alt": "Rows of kraft coffee bags on a market table",
-    "gallery": "Stock accuracy first",
-    "challenge": "Grocery orders cancelled for items the shelf did not have.",
-    "services": "Catalogue clean-up, picking routine and stock-out discipline.",
-    "strategy": "Core basket always available, substitutions handled in Portuguese, peaks staffed.",
-    "result": "Fewer cancellations and bigger baskets.",
+    "gallery": "Shelf accuracy routine",
+    "challenge": "Items ordered that the shelf sold yesterday.",
+    "services": "Catalogue and stock discipline.",
+    "strategy": "Daily shelf checks, substitutes agreed, peak hours staffed.",
+    "result": "Illustrative aim: complete bags without refund calls.",
     "metrics": [
       {
-        "value": "Fewer",
-        "label": "Cancellations"
+        "value": "Accurate",
+        "label": "Shelves"
       },
       {
-        "value": "Bigger",
-        "label": "Baskets"
+        "value": "Complete",
+        "label": "Bags"
       },
       {
         "value": "Calmer",
@@ -664,27 +664,27 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Pharmacy and care store",
-    "sub": "iFood — local retail",
+    "name": "Illustrative: Curitiba dark kitchen",
+    "sub": "iFood — two brands, one kitchen",
     "img": "/images/can-ind-health.webp",
     "alt": "A row of supplement and vitamin bottles on a shelf",
-    "gallery": "Regulated, then promoted",
-    "challenge": "Promotions planned before regulated-goods rules were checked.",
-    "services": "Compliance gate, catalogue structure and coupon margin model.",
-    "strategy": "Lawful range, clear pack sizes and discounts only where margin survived.",
-    "result": "A channel that stayed open.",
+    "gallery": "Station and menu separation",
+    "challenge": "Two logos, one fryer, Friday chaos.",
+    "services": "Brand and capacity planning.",
+    "strategy": "Menus pruned to stations, coupons by margin.",
+    "result": "Illustrative aim: brands the kitchen can honour.",
     "metrics": [
       {
-        "value": "Lawful",
-        "label": "Range"
+        "value": "Separated",
+        "label": "Stations"
       },
       {
-        "value": "Clearer",
-        "label": "Catalogue"
+        "value": "Costed",
+        "label": "Coupons"
       },
       {
-        "value": "Protected",
-        "label": "Margin"
+        "value": "Served",
+        "label": "Friday rush"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function IFoodSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">iFood Partner Management</Pill>
-              <h1>iFood Partner Management for Brazilian Restaurants and Retail</h1>
-              <p className="lead">iFood is not a product marketplace and we will not sell it as one. It is Brazil's food-delivery habit: a hungry customer, a delivery radius, a kitchen or store that must perform in minutes, and a rating that remembers every cold, late or cancelled order. Restaurants, grocery, pharmacy and retail partners win on menu clarity in Portuguese, preparation time, packaging, peak staffing and being open, stocked and accurate when demand arrives. We manage iFood as operations with a storefront attached — because that is what it is.</p>
+              <Pill icon="fa-solid fa-store">iFood merchants, kitchen first</Pill>
+              <h1>iFood Seller Management for Brazilian Restaurants and Markets</h1>
+              <p className="lead">iFood is not a marketplace you ship into. It is a hungry person in a Brazilian bairro choosing dinner by photograph, delivery time and rating — and a kitchen, market or pharmacy that must deliver hot and complete. We manage iFood storefronts for merchants with real premises and a CNPJ: menu engineering in Portuguese, radius by dish, coupon maths in reais and Friday-night capacity.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,7 +741,7 @@ export default function IFoodSellerManagementPage() {
               </ul>
               <div className="btn-row ifd-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a iFood audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit my iFood storefront
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -783,8 +783,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>iFood partner challenges we solve</h2>
-            <p className="lead">Most struggling partners here have an operations problem dressed up as a marketing one. A customer deciding dinner or groceries on a phone will forgive a short menu; they will not forgive late, cold or cancelled.</p>
+            <h2>Why iFood ratings slide</h2>
+            <p className="lead">Cold food from an ambitious radius, counter prices that ignore commission, and prep promises the chapa cannot keep. Twelve familiar failures:</p>
           </div>
           <div className="ifd-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our iFood services</h2>
-            <p className="lead">Eight services in the order this channel judges you: eligibility and licensing, a menu or catalogue that can be executed, then discovery, selective promotion and ratings.</p>
+            <h2>Menu, radius, rush and repasse</h2>
+            <p className="lead">Eight services for restaurants, markets and pharmacies, in the order a kitchen feels them.</p>
           </div>
           <div className="ifd-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function IFoodSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ifd-closing">Selling through other marketplaces, delivery apps and your own store too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="ifd-closing">Running other channels beside the kitchen? See <Link href="/platforms/">all platforms we support</Link> for what travels and what must stay local.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Local delivery partner management</h2>
-            <p className="lead">Daily operations inside iFood — hours, availability, prep or picking, packaging and no improvising when Friday night arrives.</p>
+            <h2>Orders, pauses and courier handover</h2>
+            <p className="lead">Live operations: sold-outs removed, prep queue watched and storefront paused honestly before quality collapses.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="ifd-closing">The same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, with a delivery-operations gate in front of it.</p>
+          <p className="ifd-closing">The discipline comes from our <Link href="/ecommerce-management/">eCommerce management</Link> method, rebuilt around dayparts and delivery radius.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Menu, catalogue and availability optimization</h2>
-            <p className="lead">Portions, ingredients, pack sizes, availability and honest times are the listing. In delivery, missing detail is not a conversion leak; it is the cancellation, scheduled.</p>
+            <h2>Menus engineered for a hungry thumb</h2>
+            <p className="lead">How to sell on iFood is menu work: photographs, combos, adicionais and prices that survive commission.</p>
           </div>
           <div className="ifd-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function IFoodSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ifd-closing">On many menus we review, the real prep time lives only in the kitchen's head. Putting the truth in the Portuguese menu is safer and better converting.</p>
+          <p className="ifd-closing">A dish that does not travel should not be on the app, however proud the kitchen is of it.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>iFood search and app visibility</h2>
-            <p className="lead">Discovery is Portuguese search, categories, filters, distance, speed and ratings. Words help; operations rank.</p>
+            <h2>Found by cuisine, dish and bairro</h2>
+            <p className="lead">Brazilians search what they crave and sort by time and fee. Categories, names and ratings decide the tap.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="ifd-closing">Delivery-app search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="ifd-closing">Web search is another craft, on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>iFood coupons and paid visibility</h2>
-            <p className="lead">Paid visibility here means coupons, campaigns and sponsored placement, not a media plan. Speed and ratings usually beat spend.</p>
+            <h2>Coupons that the dish can afford</h2>
+            <p className="lead">iFood fees, promotions and delivery economics meet in one bag. We fund discounts from calculated margin, never from hope.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="ifd-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; here, restraint is the skill.</p>
+          <p className="ifd-closing">Wider media buying sits on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; dinner rush is handled here.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Food, product and packaging photography</h2>
-            <p className="lead">Photographs must show what actually arrives. Eight asset types below — illustrative pool photography, not platform screenshots or your kitchen — in the order they usually matter.</p>
+            <h2>Food photographed as it arrives</h2>
+            <p className="lead">Eight image jobs from burger to packaging, shot hot and portioned honestly.</p>
           </div>
           <div className="ifd-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function IFoodSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="ifd-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="ifd-closing">Studio process on the <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page, adapted to steam and delivery bags.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion from tap to repeat order</h2>
-            <p className="lead">You do not control the app, so conversion is upstream: the right radius, an honest menu, fast preparation and food or goods that arrive as promised.</p>
+            <h2>From craving to repeat neighbour</h2>
+            <p className="lead">Conversion is delivery time, photograph, price and the rating your last cold order left behind.</p>
           </div>
           <div className="ifd-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function IFoodSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ifd-closing ifd-closing-navy">A shorter menu executed brilliantly at peak is worth more than forty items and a 3-star Friday. Speed and accuracy quietly out-earn coupons.</p>
+          <p className="ifd-closing ifd-closing-navy">A tighter radius with hot food beats a wide map full of refunds.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Trust &amp; Performance
             </Pill>
-            <h2>Operations, ratings and partner performance</h2>
-            <p className="lead">The monitoring layer. Cancellations, lateness and ratings affect visibility far more than impression counts.</p>
+            <h2>Ratings, refunds and licence dates</h2>
+            <p className="lead">Monitoring by dish, bairro and daypart — because averages hide the Friday problem.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Peaks, paydays and local seasons</h2>
-            <p className="lead">The calendar runs on weekend and payday peaks, football nights, Carnaval, Dia das Mães, Dia dos Namorados, Black Friday and Natal — planned with staffing, stock and packaging ready.</p>
+            <h2>Football, payday and rainy Fridays</h2>
+            <p className="lead">Brazilian ordering swells on predictable nights. Staffing, stock and coupons prepared for them beat improvisation.</p>
           </div>
           <div className="ifd-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function IFoodSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ifd-closing">Delivery peaks are won on rotas and stock decided days earlier, not on coupons bought during the rush.</p>
+          <p className="ifd-closing">Promoting a kitchen already drowning only buys worse ratings faster.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our iFood growth process</h2>
-            <p className="lead">Six steps, with eligibility and licensing deliberately first. Photographing a menu you may not legally serve is money spent in the wrong order.</p>
+            <h2>Six stages from CNPJ to rush</h2>
+            <p className="lead">Premises, licences and contract first; photography after the menu can be cooked.</p>
           </div>
           <div className="ifd-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function IFoodSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ifd-closing">Discounting a slow or unlicensed operation only disappoints customers faster. Eligibility and operations come first.</p>
+          <p className="ifd-closing">The app cannot fix a kitchen. It can only show more people the queue.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>iFood services by business goal</h2>
-            <p className="lead">Start from the outcome: a lawful launch, repaired ratings, or a peak that does not break the kitchen.</p>
+            <h2>Restaurant, market or dark kitchen?</h2>
+            <p className="lead">Each row is a different operation. Pick the one your premises actually are.</p>
           </div>
           <div className="ifd-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for iFood</h2>
-            <p className="lead">Eight reasons you can check. Ask us which cities we would refuse to open on iFood, and why — that answer tells you more than a portfolio.</p>
+            <h2>Why merchants trust us with dinner</h2>
+            <p className="lead">We respect capacity, count reais per order and will shrink your radius to save your ratings.</p>
           </div>
           <div className="ifd-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>iFood results and case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for restaurants and dark kitchens, grocery and markets, pharmacy, pet, drinks and local retail partners — directional outcomes only, never guaranteed orders, ratings or approval. Full write-ups on the case studies page.</p>
+            <h2>Illustrative iFood engagements</h2>
+            <p className="lead">Burger kitchen, market and dark kitchen — labelled patterns, no invented order counts.</p>
           </div>
           <div className="ifd-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function IFoodSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>iFood FAQs</h2>
-            <p className="lead">Eight questions that come up in most iFood conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>iFood fees, eligibility and couriers</h2>
+            <p className="lead">How to sell on iFood, who may join and what an order really costs. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,11 +1142,11 @@ export default function IFoodSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section ifd-page final-cta-blue ifd-cta">
         <div className="container">
-          <h2>Win the radius you can actually serve</h2>
-          <p className="lead">Book an iFood audit. We will review CNPJ and licensing readiness, segment and city fit, Portuguese menu or catalogue, prep times, packaging, radius, peak staffing, plan fees and ratings, and tell you plainly if iFood fits your business at all — whether or not you hire us.</p>
+          <h2>What does an iFood order actually leave you?</h2>
+          <p className="lead">Tell us the city, premises and menu. We will check eligibility, contract, radius, prep capacity and dish margins, then say what to fix before the next Friday rush.</p>
           <div className="btn-row ifd-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a iFood audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit my iFood storefront
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
               See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />

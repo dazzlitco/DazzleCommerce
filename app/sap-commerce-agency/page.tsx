@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "SAP Commerce Agency | SAP Commerce Cloud Management & Growth",
-  description: "SAP Commerce agency for SAP Commerce Cloud: management, SEO, PPC, CRO, development and retention, with honest advice on licensing, upgrades and fit.",
+  title: "SAP Commerce Agency | Commerce Cloud & B2B Experts",
+  description: "SAP Commerce Cloud agency: S/4HANA integrations, B2B accounts, catalogs, Spartacus storefronts, upgrades, costs and enterprise trading.",
   alternates: { canonical: "https://dazzlecommerce.com/sap-commerce-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/sap-commerce-agency/",
     siteName: "Dazzle Commerce",
-    title: "SAP Commerce Agency | SAP Commerce Cloud Management & Growth",
-    description: "SAP Commerce agency for SAP Commerce Cloud: management, SEO, PPC, CRO, development and retention, with honest advice on licensing, upgrades and fit.",
+    title: "SAP Commerce Agency | Commerce Cloud & B2B Experts",
+    description: "SAP Commerce Cloud agency: S/4HANA integrations, B2B accounts, catalogs, Spartacus storefronts, upgrades, costs and enterprise trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SAP Commerce Agency | SAP Commerce Cloud Management & Growth",
-    description: "SAP Commerce agency for SAP Commerce Cloud: management, SEO, PPC, CRO, development and retention, with honest advice on licensing, upgrades and fit.",
+    title: "SAP Commerce Agency | Commerce Cloud & B2B Experts",
+    description: "SAP Commerce Cloud agency: S/4HANA integrations, B2B accounts, catalogs, Spartacus storefronts, upgrades, costs and enterprise trading.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does SAP Commerce Cloud cost?",
-    "a": "SAP Commerce Cloud is enterprise software sold on custom commercial terms rather than a public price list — expect cloud subscription, implementation, storefront development, integrations and a team to run it. The honest total is a programme budget, not a subscription line. We scope it against the complexity and revenue it has to carry, and tell you plainly if a simpler platform would serve you better."
+    "q": "How to start with SAP Commerce Cloud?",
+    "a": "Not with a theme. Start with the operating model: which catalogs, countries, B2B accounts, price lists and SAP systems must agree, then licence, implementation partner scope, storefront route and a phased launch. If that sentence sounds heavy, SAP Commerce may be more platform than you need — and we will say so before a contract."
   },
   {
-    "q": "Is SAP Commerce right outside an SAP estate?",
-    "a": "It can be, but be honest about the fit. Its deepest advantage is native connection to SAP ERP and the wider SAP portfolio; outside that estate you are paying enterprise prices without the integration dividend, and composable or SaaS options may serve you better. We will tell you when they do."
+    "q": "Who is SAP Commerce actually for?",
+    "a": "Enterprises and complex distributors, often already running SAP ERP or S/4HANA, with B2B and B2C together, contract pricing, account hierarchies, many markets or deep catalogs. A single-country store with simple pricing is usually better served elsewhere."
   },
   {
-    "q": "SAP Commerce or Spryker or Adobe Commerce?",
-    "a": "All three serve enterprise complexity; the decision usually turns on existing SAP estate, business model, marketplace ambitions and how composable your team wants to be. SAP is the natural fit inside an SAP landscape, Spryker the more modular route, Adobe the heavier suite option. We recommend based on your model and capability — not on which generates more billable development."
+    "q": "What does SAP Commerce cost?",
+    "a": "Custom enterprise terms: cloud subscription, implementation, Spartacus or composable storefront work, integrations, testing, training and the team to run it. There is no honest public price list to copy here; we scope total programme cost against complexity and revenue, including the upgrades people forget."
   },
   {
-    "q": "How long does an SAP Commerce implementation take?",
-    "a": "Months, not weeks, for most serious scopes — catalog modelling, storefront build, account configuration, ERP and payment integrations, testing and training. Timelines compress when scope is disciplined. We phase delivery so trading starts on a solid core rather than waiting for everything at once."
+    "q": "Hybris on-premise or Commerce Cloud?",
+    "a": "Support horizons and infrastructure burden point most estates cloudward, but migration should audit every extension first. Some custom code encodes real advantage; some encodes a 2016 workaround nobody dares touch."
   },
   {
-    "q": "Can you take over an SAP Commerce store another integrator built?",
-    "a": "Yes. Onboarding starts with a documented audit: extension inventory, upgrade position, catalog and account configuration, integrations, performance, and tracking reconciliation. You keep that document whether or not we continue together, and it tells us both what we actually inherited."
+    "q": "SAP Commerce, Adobe Commerce or Spryker?",
+    "a": "SAP earns its keep inside an SAP estate with account and catalog complexity. Adobe suits suite-minded retailers; Spryker and composable routes suit teams wanting modular control. The ERP in the building often decides more than the demo."
   },
   {
-    "q": "Should we move from Hybris on-premise to SAP Commerce Cloud?",
-    "a": "Usually yes eventually — support horizons, upgrade cadence and infrastructure burden all point that way — but the move should be scoped as a programme with an extension audit first, not a lift-and-shift of every customisation you accumulated. Some of that code should not make the journey."
+    "q": "Can merchandisers work without developers?",
+    "a": "They should. Backoffice, SmartEdit and promotion tooling exist so campaigns do not queue behind a release train — if roles, workflows and catalog modelling were set up for traders rather than consultants."
   },
   {
-    "q": "Can you migrate us to or from SAP Commerce?",
-    "a": "Both directions. Migrations are scoped as projects with URL mapping and redirects, catalog, pricing and account data checks, order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves."
+    "q": "How long does implementation take?",
+    "a": "Months for serious scope, phased so a core catalog and market trade while accounts, integrations and further countries follow. Anyone promising enterprise B2B in weeks is selling the demo."
   },
   {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the store, the data, the domain, the ad accounts and the email platform, subject to your SAP contract. We work under our own logins. If we part ways, our access is removed and everything stays with you, documented."
+    "q": "Who owns data and extensions?",
+    "a": "You own your data, content and bespoke work subject to your SAP and partner contracts. We document extensions and integrations so ownership is practical, not merely legal."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-building",
-    "value": "SAP",
-    "label": "Native ERP connection"
+    "value": "S/4HANA",
+    "label": "ERP in the building"
   },
   {
     "icon": "fa-solid fa-globe",
-    "value": "B2B/B2C",
-    "label": "Both buying models"
+    "value": "B2B + B2C",
+    "label": "Accounts and consumers"
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "value": "+24%",
-    "label": "Organic revenue"
+    "value": "Backoffice",
+    "label": "Catalogs and price lists"
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "value": "2.4s",
-    "label": "Mobile LCP"
+    "value": "Cloud",
+    "label": "Upgrades, not archaeology"
   }
 ];
 
 const heroChecks = [
-  "Licence and implementation scoped honestly — cloud subscription, storefront, integrations and team weighed against the complexity you actually have",
-  "Catalogs, price lists, accounts and promotions modelled as one operation, not a pile of extensions nobody documented",
-  "Reporting by account, catalog and margin, so enterprise flexibility is judged on revenue rather than architecture diagrams"
+  "Contract pricing, account hierarchies and approvals modelled before storefront pixels, because B2B buyers notice wrong prices first",
+  "Extension inventory with owners and upgrade consequences — no custom code treated as sacred because nobody remembers it",
+  "Trading reported by account, catalog and market, so enterprise flexibility is judged on orders rather than architecture"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Enterprise cost, unclear return",
-    "body": "A cloud contract renewed before anyone checked whether the capabilities it funds are the ones trading needs."
+    "title": "Licence renewed on habit",
+    "body": "Cloud contract paid while traders use a fraction of what it funds."
   },
   {
     "icon": "fa-solid fa-puzzle-piece",
-    "title": "Extensions nobody owns",
-    "body": "Custom extensions and integrations built once, documented never, feared at every upgrade."
+    "title": "Extensions nobody can explain",
+    "body": "Custom code from three partners, feared at every upgrade."
   },
   {
     "icon": "fa-solid fa-arrow-up-from-bracket",
-    "title": "Upgrades deferred forever",
-    "body": "Version updates postponed because nobody knows which customisations will break."
+    "title": "Upgrades postponed for years",
+    "body": "Version debt compounding behind security and feature promises."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Storefront stuck in the past",
-    "body": "A Spartacus or accelerator frontend that feels a decade old next to competitors."
+    "title": "Storefront ageing in public",
+    "body": "Spartacus or accelerator frontend slower than simpler rivals."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "B2B workflows half-built",
-    "body": "Account hierarchies, budgets, approvals and quotes demoed at sale, unfinished in production."
+    "title": "Approvals half-configured",
+    "body": "Budgets, cost centres and quote flows demoed, never finished."
   },
   {
     "icon": "fa-solid fa-pen-ruler",
-    "title": "Merchandisers locked out",
-    "body": "A platform only developers and consultants can change, so every campaign waits on a release train."
+    "title": "Merchandisers queueing for IT",
+    "body": "Promotions waiting on releases while competitors trade."
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "title": "SEO lost in the rebuild",
-    "body": "Relaunches that drop canonicals, structured data and internal linking the old store had."
+    "title": "SEO lost in migration",
+    "body": "Canonicals, hreflang and category content dropped in the rebuild."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Checkout friction",
-    "body": "A checkout that ignores account terms, cost centres and how B2B buyers actually approve orders."
+    "title": "ERP price, storefront price",
+    "body": "Contract terms in S/4HANA, list prices online, buyers phoning instead."
   },
   {
     "icon": "fa-solid fa-cart-arrow-down",
-    "title": "One-and-done customers",
-    "body": "Strong acquisition, weak repeat. No lifecycle automation by account or segment."
+    "title": "Catalogs drifting by market",
+    "body": "Taxonomy and attributes diverging country by country."
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "title": "Stock that disagrees",
-    "body": "ERP, warehouse and commerce inventory drifting apart despite the SAP badge on both."
+    "title": "Inventory disagreeing politely",
+    "body": "ERP, warehouse and commerce each certain, none matching."
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Integration sprawl",
-    "body": "Middleware, point integrations and batch jobs overlapping until failures are untraceable."
+    "title": "Integration spaghetti",
+    "body": "Middleware, batches and point links failing without a trace."
   },
   {
     "icon": "fa-solid fa-users-slash",
-    "title": "Split vendors",
-    "body": "A systems integrator, a marketing agency and an internal team each owning a slice and nobody owning the outcome."
+    "title": "Three vendors, no owner",
+    "body": "Integrator, agency and internal team each holding a slice."
   }
 ];
 
@@ -164,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "SAP Commerce Management",
+    "title": "SAP Commerce Trading Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day catalog, price-list, account and merchandising management on a documented weekly rhythm."
+    "body": "Catalogs, price lists, accounts and promotions run weekly across markets."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
-    "title": "SAP Commerce Marketing",
+    "title": "Enterprise Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition and growth across search, paid, social, email and content, planned per catalog and market."
+    "body": "Search, paid, content and lifecycle planned per catalog and account segment."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "SAP Commerce SEO",
+    "title": "SAP Storefront SEO",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization for SAP storefronts — rendering, canonicals and structured data included."
+    "body": "Rendering, canonicals, hreflang and structured data for deep catalogs."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "SAP Commerce PPC & Paid Advertising",
+    "title": "Feeds and Paid Media",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds generated from catalog data that is actually maintained."
+    "body": "Shopping and search fed by maintained catalog data, not exports of hope."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "SAP Commerce CRO",
+    "title": "B2B and B2C CRO",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, account buying flows, cart and checkout optimization, tested rather than assumed."
+    "body": "Account buying, approvals, cart and checkout tested with real roles."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "SAP Commerce Email & Retention",
+    "title": "Account Retention",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing and automation by account and segment, so the second order is cheaper than the first."
+    "body": "Lifecycle by segment, reorder and quote follow-up."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
-    "title": "SAP Commerce Development",
+    "title": "Extensions, Upgrades and Integrations",
     "href": "/ecommerce-development/",
-    "body": "Storefront builds, extension development, API integrations, upgrades and the performance work enterprise commerce demands."
+    "body": "Storefront, APIs, S/4HANA, PIM, OMS and cloud migration."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "SAP Commerce Creative & Content",
+    "title": "Catalog Content and Creative",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and storefront content produced for the frontend you actually run, not a generic accelerator."
+    "body": "Product and category content at enterprise scale, localised properly."
   }
 ];
 
@@ -224,47 +224,47 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Catalogs and classification",
     "img": "/images/aus-ind-beauty.webp",
     "alt": "Shelves of blue and white skincare products in a bright store",
     "items": [
-      "Product, variant and bundle updates across catalogs",
-      "Categories, classifications and attributes kept to a defined taxonomy",
-      "Merchandising — cross-sells, up-sells and featured ranges",
-      "Media management and image quality checks"
+      "Products, variants and bundles per catalog version",
+      "Taxonomy and attributes governed across markets",
+      "Merchandising rules traders can change",
+      "Media and document quality for technical lines"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Accounts and pricing",
     "img": "/images/ecommerce-audit-hero.webp",
     "alt": "Senior strategists reviewing eCommerce performance charts during an audit session",
     "items": [
-      "Price lists, promotions and shipping configuration per account and market",
-      "Account hierarchies, budgets, approvals and quote configuration",
-      "Storefront content, navigation and landing pages in each language"
+      "Contract price lists and promotions by account",
+      "Hierarchies, budgets, approvals and quotes",
+      "SmartEdit content in each language"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Orders & Fulfilment",
+    "title": "Orders and fulfilment",
     "img": "/images/ecommerce-web-design-basket-checkout.webp",
     "alt": "Laptop and phone showing an ecommerce checkout beside a cup of coffee",
     "items": [
-      "Order, quote and payment status monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Returns, cancellations and exception handling reviewed daily"
+      "Order, quote and payment status against ERP",
+      "Delivery promises by warehouse and market",
+      "Returns and exceptions with owners"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Enterprise reporting",
     "img": "/images/our-technology-stack-analytics.webp",
     "alt": "Analytics workspace showing eCommerce performance charts",
     "items": [
-      "Sales by account, catalog, category and market with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Revenue by account, catalog and country",
+      "Conversion and repeat by segment",
+      "Extension and upgrade risk beside trading"
     ]
   }
 ];
@@ -274,89 +274,89 @@ type Lane = { labels: string[]; title: string; body: string; img: string; alt: s
 const lanes: Lane[] = [
   {
     "labels": [
-      "SEO",
-      "Google Ads",
-      "Meta Ads",
+      "Technical SEO",
+      "Catalog feeds",
+      "Account campaigns",
       "Content"
     ],
-    "title": "Traffic",
+    "title": "Demand from deep catalogs",
     "img": "/images/artcat-hero.webp",
     "alt": "Laptop showing a search engine results page used to research category page demand",
-    "body": "Qualified sessions in each market you sell in, with category and guide content rendered fast and indexed properly — the part enterprise builds most often forget."
+    "body": "Long-tail technical and category search that simple platforms cannot structure — rendered, canonicalised and localised per market."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "Account UX",
+      "Approvals",
+      "Checkout"
     ],
-    "title": "Conversion",
+    "title": "Buying without phoning",
     "img": "/images/crg-hero.webp",
     "alt": "Shopper entering card details at an online store checkout, the step where most eCommerce conversion is lost",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, account flows and a checkout shaped around approvals and terms."
+    "body": "Contract price visible, budgets clear, quotes and approvals that finish online instead of in email."
   },
   {
     "labels": [
-      "Email",
-      "SMS",
-      "Retention"
+      "Reorder",
+      "Lifecycle",
+      "Segments"
     ],
-    "title": "Repeat Revenue",
+    "title": "Repeat accounts",
     "img": "/images/tlv-hero.webp",
     "alt": "Returning customer shopping online at home, the repeat purchase a retention curve is built from",
-    "body": "Second and third orders won by account and segment, without paying for the click again — which is what makes the enterprise maths work."
+    "body": "Replenishment, quote follow-up and segment lifecycle, because enterprise maths lives in the second hundred orders."
   }
 ];
 
 const buildItemsA = [
-  "SAP Commerce Cloud implementation — catalog modelling, storefront route and phased launch planning",
-  "Spartacus and headless storefront development with performance budgets and SEO built in",
-  "Multi-catalog, multi-currency and multi-market configuration",
-  "Migrations from Hybris on-premise, Adobe Commerce, Magento and custom platforms",
-  "Backoffice and merchandising setup your team can run without a release train"
+  "Commerce Cloud implementation scoped by catalog, account and market",
+  "Spartacus or headless storefront with performance and SEO budgets",
+  "Multi-catalog, currency, tax and language configuration",
+  "Hybris-to-cloud migration with extension triage",
+  "Backoffice and SmartEdit set up for traders"
 ];
 
 const buildItemsB = [
-  "B2B configuration — account hierarchies, budgets, approvals and quote flows",
-  "Extension development where the standard platform genuinely cannot do the job",
-  "API and system integrations — S/4HANA, ERP, PIM, OMS, CRM, payments and tax",
-  "Performance optimization against Core Web Vitals and real device data",
-  "Upgrade management, staging workflow, monitoring and incident response"
+  "B2B hierarchies, budgets, approvals and quote flows",
+  "Extensions only where standard SAP genuinely falls short",
+  "S/4HANA, PIM, OMS, CRM, payment and tax integrations",
+  "Core Web Vitals work on real catalog pages",
+  "Upgrade cadence, staging, monitoring and rollback"
 ];
 
-const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
+const journeyLabels = ["Catalog search", "Account price", "Product and documents", "Cart and budget", "Approval", "ERP order"];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
-    "title": "Discovery",
+    "title": "Finding the part",
     "items": [
-      "Navigation and catalog structure per market",
-      "Search and faceting that stays fast at catalog scale",
-      "Category page layout, content and sort logic"
+      "Faceting that survives deep catalogs",
+      "Part numbers and supersessions searchable",
+      "Category content per market"
     ]
   },
   {
-    "title": "Product",
+    "title": "Product confidence",
     "items": [
-      "Product page structure and content order",
-      "Account price, stock and delivery messaging",
-      "Trust elements — reviews, guarantees, terms clarity"
+      "Contract price and stock by account",
+      "Documents, compatibility and delivery",
+      "Terms without a phone call"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Cart and budget",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across account price lists and bundles",
-      "Cross-sells that do not interrupt the buying flow"
+      "Cost centres and budget warnings",
+      "Bundles and required accessories",
+      "Quote request where buying needs it"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Approval and checkout",
     "items": [
-      "Checkout fields, cost centres and approval clarity per account",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per catalog, monitoring and documentation"
+      "Approvers who can act on mobile",
+      "Testing by role, not guest checkout",
+      "Rollout per catalog with monitoring"
     ]
   }
 ];
@@ -366,47 +366,47 @@ type StackCard = { icon: string; title: string; items: string[] };
 const stackCards: StackCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Marketing systems",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "Lifecycle and account campaigns",
+      "Reviews and technical content",
+      "Promotions governed in Backoffice"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
     "title": "Analytics",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "Server-side events and consent",
+      "Account and catalog dashboards",
+      "ERP-reconciled revenue"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
     "title": "Operations",
     "items": [
-      "Inventory and order management",
-      "Carriers, rates and labels",
-      "Fulfilment and 3PL connections"
+      "OMS and warehouse truth",
+      "Carriers and delivery promises",
+      "Returns and service parts"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Experience",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "Search and personalisation",
+      "Recommendations by account",
+      "Support and document libraries"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "SAP estate",
     "items": [
-      "CRM and SAP Customer Data",
-      "ERP, PIM and OMS",
-      "Accounting and reconciliation"
+      "S/4HANA and Customer Data",
+      "PIM, OMS and CRM",
+      "Finance and reconciliation"
     ]
   }
 ];
@@ -416,123 +416,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalogs, SEO, paid media, CRO and retention, plus extension inventory, upgrade position and integrations. You keep the document either way."
+    "title": "Estate audit",
+    "body": "Catalogs, accounts, extensions, version, integrations and trading. The document is yours either way."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per catalog and market, so sequencing is argued on evidence."
+    "title": "Size the constraint",
+    "body": "Wrong prices, slow storefront or upgrade debt ranked by revenue at risk."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "Programme plan",
+    "body": "Phased markets and accounts, ninety days detailed, owners named."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with all development and upgrades going through staging before they touch the live store."
+    "title": "Build on staging",
+    "body": "Extensions, integrations and storefront through environments, never live Fridays."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by account and catalog, plus what we learned and what changes."
+    "title": "Trade and measure",
+    "body": "Account adoption, conversion and margin by catalog monthly."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add catalogs, markets or account segments once the operation can carry them."
+    "title": "Extend the estate",
+    "body": "New markets or segments once the core is boringly stable."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on SAP Commerce",
-    "fit": "Implementation support — catalog model, storefront, account and integration setup, launch checklist and post-launch monitoring."
+    "goal": "Implement Commerce Cloud",
+    "fit": "Operating model, catalogs, accounts and phased launch."
   },
   {
-    "goal": "Move from Hybris to cloud",
-    "fit": "Cloud migration — extension audit, upgrade path, data checks and a rankings-protection plan before anything moves."
+    "goal": "Leave Hybris on-premise",
+    "fit": "Extension triage, cloud migration and rankings protection."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "SAP Commerce SEO — rendering and indexation, category and product optimization in every market."
+    "goal": "Make B2B buy online",
+    "fit": "Contract pricing, approvals and reorder that work."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Win technical search",
+    "fit": "Rendering, taxonomy and localised category depth."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "SAP Commerce CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Free the merchandisers",
+    "fit": "Backoffice and SmartEdit workflows traders own."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by account and segment."
+    "goal": "Catch up upgrades",
+    "fit": "Extension consolidation on staging first."
   },
   {
-    "goal": "Fix upgrades and extensions",
-    "fit": "Technical clean-up — extension consolidation, upgrade catch-up and performance work on staging first."
+    "goal": "Reconcile ERP and store",
+    "fit": "Prices, stock and orders agreeing daily."
   },
   {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane and catalog running on one plan, one forecast and one owner."
+    "goal": "Add markets safely",
+    "fit": "Catalog, tax and language without cloning chaos."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "ERP-aware traders",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "Extension sceptics",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "Account-first CRO",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Catalog governors",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Upgrade discipline",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "Honest fit advice",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "One programme owner",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Reconciled reporting",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On SAP Commerce these three are inseparable. Here they sit in one team, so the price-list fix and the campaign change happen in the same week.",
-  "If SAP Commerce is more platform than your complexity needs — or the wrong fit outside an SAP estate — we will say so and recommend the simpler option.",
-  "We report contribution after ad spend and COGS, by account and catalog — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, SAP Commerce and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging, version control, code review and rollback. No upgrades applied live on a Friday afternoon.",
-  "You own the store and the data. Reporting shows what we did, what it cost and what moved — including failures."
+  "We start with S/4HANA prices and account terms, not homepage banners.",
+  "Every custom extension must justify its upgrade cost.",
+  "Guests are easy; approvers with budgets are the real checkout.",
+  "Taxonomy governed across markets before it drifts.",
+  "Staging, version control and rollback as routine.",
+  "If SAP is too much platform, we recommend simpler.",
+  "Integrator, marketing and trading under one lead.",
+  "Commerce, analytics and ERP numbers reconciled."
 ];
 
 type CaseStudy = {
@@ -550,77 +550,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Hartwell Industrial",
-    "sub": "SAP Commerce — B2B distribution",
+    "name": "Illustrative: Industrial distributor",
+    "sub": "SAP Commerce — B2B accounts",
     "img": "/images/fur-merchandising.webp",
     "alt": "A styled living room with a white sofa and armchairs",
-    "challenge": "Contract pricing in the ERP, list pricing in the storefront, and account buyers phoning orders in rather than trusting either.",
-    "services": "B2B configuration, integrations and management.",
-    "strategy": "Reconcile ERP and storefront pricing, configure account hierarchies and approvals, then onboard buyers properly.",
-    "execution": "Price integration rebuild, account and approval workflow setup, buyer training and margin reporting by account.",
-    "result": "Phone ordering fell sharply and account repeat ordering moved online within one quarter.",
+    "challenge": "Contract pricing lived in ERP while the storefront showed list prices, so buyers phoned.",
+    "services": "B2B configuration and integrations.",
+    "strategy": "Reconcile prices, finish approvals, onboard accounts by segment.",
+    "execution": "Price integration, hierarchy and budget setup, buyer training.",
+    "result": "Illustrative aim: orders online because prices can be trusted.",
     "metrics": [
       {
-        "value": "-39%",
-        "label": "Phone orders"
+        "value": "Trusted",
+        "label": "Contract prices"
       },
       {
-        "value": "+25%",
-        "label": "Account repeat rate"
+        "value": "Online",
+        "label": "Approvals"
       },
       {
-        "value": "ERP",
-        "label": "Prices synced"
+        "value": "Synced",
+        "label": "ERP orders"
       }
     ]
   },
   {
-    "name": "Maison Verre",
-    "sub": "SAP Commerce — retail, multi-market",
+    "name": "Illustrative: Multi-market retailer",
+    "sub": "SAP Commerce — B2C catalogs",
     "img": "/images/elc-acquisition.webp",
     "alt": "A shopper browsing electronics in a brightly lit store",
-    "challenge": "A Spartacus storefront that looked superb in six markets and ranked in none, because category content was never rendered for search.",
-    "services": "Development, SEO and creative.",
-    "strategy": "Fix rendering and indexation per market, then rebuild category content around real search demand.",
-    "execution": "Metadata and sitemap overhaul, hreflang rebuild, localized category content programme and performance budget.",
-    "result": "Organic revenue up 24% in seven months across the six markets.",
+    "challenge": "Elegant storefront, category pages invisible to search in every language.",
+    "services": "Storefront SEO and content.",
+    "strategy": "Fix rendering and hreflang, then localise category depth.",
+    "execution": "Metadata, sitemaps, performance budgets and content programme.",
+    "result": "Illustrative aim: deep catalogs earning long-tail demand.",
     "metrics": [
       {
-        "value": "+24%",
-        "label": "Organic revenue"
+        "value": "Rendered",
+        "label": "Categories"
       },
       {
-        "value": "6",
-        "label": "Markets localized"
+        "value": "Localised",
+        "label": "Markets"
       },
       {
-        "value": "2.4s",
-        "label": "Mobile LCP"
+        "value": "Faster",
+        "label": "Storefront"
       }
     ]
   },
   {
-    "name": "Nordwerk Tools",
-    "sub": "SAP Commerce — extension clean-up",
+    "name": "Illustrative: Tools manufacturer",
+    "sub": "SAP Commerce — extension debt",
     "img": "/images/case-studies-verdano-foods.webp",
     "alt": "Shelves of jars and pouches of pantry foods in a shop",
-    "challenge": "Extensions for every request, upgrades two years behind, and merchandisers queuing for release trains to run a promotion.",
-    "services": "Development, CRO and email & retention.",
-    "strategy": "Consolidate extensions, catch up upgrades on staging, then hand merchandising back to the trading team.",
-    "execution": "Extension audit and removal, staged upgrade programme, promotions tooling setup and lifecycle flows by segment.",
-    "result": "Promotion lead time fell from weeks to days and repeat rate rose within two quarters.",
+    "challenge": "Years of custom extensions, upgrades feared, promotions queueing for releases.",
+    "services": "Development and trading enablement.",
+    "strategy": "Triage extensions, upgrade on staging, hand Backoffice to traders.",
+    "execution": "Consolidation, staged upgrades, promotion workflows.",
+    "result": "Illustrative aim: campaigns in days and a platform that can move.",
     "metrics": [
       {
-        "value": "-58%",
-        "label": "Promo lead time"
+        "value": "Fewer",
+        "label": "Extensions"
       },
       {
-        "value": "12",
-        "label": "Extensions removed"
+        "value": "Current",
+        "label": "Version"
       },
       {
-        "value": "+19%",
-        "label": "Repeat rate"
+        "value": "Trader-led",
+        "label": "Promotions"
       }
     ]
   }
@@ -655,9 +655,9 @@ export default function SapCommerceAgencyPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">SAP Commerce Agency</Pill>
-              <h1>An SAP Commerce Agency for Enterprises That Need Trading, Not Just Technology</h1>
-              <p className="lead">Management, marketing, development and creative for SAP Commerce Cloud — the enterprise platform evolved from Hybris, natively connected to the SAP estate — run by a team that owns the trading as well as the technology.</p>
+              <Pill icon="fa-solid fa-store">Enterprise commerce, trading-led</Pill>
+              <h1>An SAP Commerce Agency for Accounts, Catalogs and the ERP</h1>
+              <p className="lead">SAP Commerce Cloud — Hybris grown up — belongs where contract pricing, account hierarchies, deep catalogs and S/4HANA already run the business. We manage the trading and the technology together: Backoffice for merchandisers, approvals buyers can finish, extensions with owners and upgrades that actually happen.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -665,7 +665,7 @@ export default function SapCommerceAgencyPage() {
               </ul>
               <div className="btn-row sap-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an SAP Commerce audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit the SAP estate
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -707,8 +707,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>SAP Commerce challenges we solve</h2>
-            <p className="lead">SAP Commerce gives you enterprise-grade depth — catalogs, account hierarchies, B2B and B2C in one platform, native SAP integration — which also means modelling choices have operational consequences. Most of what goes wrong is ungoverned extension sprawl and decisions nobody consciously made.</p>
+            <h2>Where SAP estates quietly leak</h2>
+            <p className="lead">Wrong account prices, extension archaeology and merchandisers queueing behind releases. The platform is rarely the problem; governance is.</p>
           </div>
           <div className="sap-prob-grid">
             {problems.map((p) => (
@@ -733,8 +733,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our SAP Commerce services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on SAP Commerce specifically.</p>
+            <h2>Trading, storefront and estate</h2>
+            <p className="lead">Eight services across catalogs, accounts and integrations — because on SAP they are one system.</p>
           </div>
           <div className="sap-services-grid">
             {services.map((s) => (
@@ -746,9 +746,8 @@ export default function SapCommerceAgencyPage() {
             ))}
           </div>
           <p className="sap-closing">
-            Not sure where the money is leaking? A{" "}
-            <Link href="/contact/">SAP Commerce audit</Link> covers all eight plus the extension inventory and upgrade position.
-            Package detail is on the <Link href="/pricing/">pricing page</Link>.
+            Unsure whether prices, extensions or approvals are the constraint? An{" "}
+            <Link href="/contact/">SAP Commerce audit</Link> covers extensions, version debt and account adoption as well as marketing. Packages sit on the <Link href="/pricing/">pricing page</Link>.
           </p>
         </div>
       </section>
@@ -760,8 +759,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>SAP Commerce store management</h2>
-            <p className="lead">Everything that has to happen every week, in every catalog and market, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <h2>Catalogs and accounts, run weekly</h2>
+            <p className="lead">Price lists, promotions, content and orders across every market, documented so traders are not hostages to consultants.</p>
           </div>
           <div className="sap-ops-grid">
             {opsCards.map((c) => (
@@ -779,8 +778,8 @@ export default function SapCommerceAgencyPage() {
             ))}
           </div>
           <p className="sap-closing">
-            Same operating model as our{" "}
-            <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to the way SAP Commerce catalogs, accounts and B2B operations actually behave.
+            Built on our{" "}
+            <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to Backoffice, approvals and ERP truth.
           </p>
         </div>
       </section>
@@ -792,8 +791,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>SAP Commerce marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On SAP Commerce the first lane has a head start many brands waste: deep catalogs that can win long-tail search demand rigid platforms cannot structure.</p>
+            <h2>Demand from catalog depth</h2>
+            <p className="lead">Deep technical catalogs can win search simpler stores cannot structure — if rendering, taxonomy and localisation were finished.</p>
           </div>
           <div className="sap-lanes-grid">
             {lanes.map((lane) => (
@@ -825,7 +824,7 @@ export default function SapCommerceAgencyPage() {
             ))}
           </div>
           <p className="sap-closing">
-            Detail on each lane lives on{" "}
+            The methods behind these lanes:{" "}
             <Link href="/ecommerce-marketing/">eCommerce marketing</Link>,{" "}
             <Link href="/conversion-rate-optimization/">CRO</Link> and{" "}
             <Link href="/email-retention-marketing/">email &amp; retention</Link>.
@@ -840,8 +839,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>SAP Commerce development &amp; technology</h2>
-            <p className="lead">SAP Commerce is a platform to be extended carefully, so the work is catalog modelling, extensions, APIs and the storefront — planned around the operation the business has to run commercially.</p>
+            <h2>Extensions, cloud and integrations</h2>
+            <p className="lead">Extend SAP carefully and upgrade it regularly. Custom code should encode advantage, not forgotten workarounds.</p>
           </div>
           <Image
             className="sap-build-img"
@@ -850,13 +849,13 @@ export default function SapCommerceAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="sap-build-intro">Ten areas we work in on SAP Commerce. The extension inventory and upgrade position are where most engagements start, because they are usually where cost and risk quietly accumulate.</p>
+          <p className="sap-build-intro">Ten engineering areas, starting with the extension inventory most estates are afraid to read.</p>
           <div className="sap-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
           </div>
           <p className="sap-closing">
-            The full engineering process, stack and QA approach sits on our{" "}
+            Engineering process and QA are described on our{" "}
             <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link>{" "}
             page.
           </p>
@@ -870,8 +869,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>SAP Commerce CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and account-based buying leaks in its own places — pricing clarity, approvals, budgets. We measure which step leaks most before changing anything.</p>
+            <h2>Checkout for approvers, not guests</h2>
+            <p className="lead">Budgets, cost centres and quote flows are where B2B conversion lives. We test by account role.</p>
           </div>
           <div className="sap-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -899,7 +898,7 @@ export default function SapCommerceAgencyPage() {
             ))}
           </div>
           <p className="sap-closing sap-closing-navy">
-            SAP Commerce checkout and approval logic are configurable enough to help or to hurt. We change them against evidence, using the method on the{" "}
+            Approval logic can help or quietly cap accounts; we change it against evidence, per the{" "}
             <Link href="/conversion-rate-optimization/">CRO page</Link>.
           </p>
         </div>
@@ -912,8 +911,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>SAP Commerce apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every extension and integration is code to maintain and a contract to renew.</p>
+            <h2>The estate around Commerce Cloud</h2>
+            <p className="lead">S/4HANA, PIM, OMS, search and lifecycle — the smallest stack that keeps prices, stock and orders agreeing.</p>
           </div>
           <div className="sap-stack-grid">
             {stackCards.map((c) => (
@@ -923,7 +922,7 @@ export default function SapCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="sap-closing">Every engagement starts with an extension and integration audit. Across recent SAP Commerce stores we have taken on, consolidation typically removes duplicate tooling and fragile custom code with no loss of function.</p>
+          <p className="sap-closing">We begin by inventorying extensions and integrations. Duplicate tooling and fragile batches usually fund the first improvements.</p>
         </div>
       </section>
 
@@ -934,8 +933,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our SAP Commerce growth process</h2>
-            <p className="lead">Six steps. On SAP Commerce the audit has to cover extensions, upgrades and integrations as well as marketing, because an approval rule can cap a whole account segment's conversion rate.</p>
+            <h2>Six stages, estate first</h2>
+            <p className="lead">How to start with SAP Commerce depends on catalogs and accounts, so the audit precedes any storefront opinion.</p>
           </div>
           <div className="sap-steps-grid">
             {steps.map((s) => (
@@ -946,7 +945,7 @@ export default function SapCommerceAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="sap-closing">The audit covers store, SEO, paid media, CRO, retention and technology together. On SAP Commerce the constraint is as often the account model as it is traffic.</p>
+          <p className="sap-closing">Traffic is seldom the only constraint when an approval rule can cap a whole account segment.</p>
         </div>
       </section>
 
@@ -957,8 +956,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>SAP Commerce services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most operations need two of these, not all eight.</p>
+            <h2>By programme outcome</h2>
+            <p className="lead">Cloud migration, B2B adoption or upgrade debt — choose the constraint costing orders now.</p>
           </div>
           <div className="sap-compare-head">
             <h4>Your goal</h4>
@@ -983,8 +982,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your SAP Commerce agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why enterprises hand us the estate</h2>
+            <p className="lead">ERP-aware trading, extension scepticism and honest advice when SAP is too much platform.</p>
           </div>
           <div className="sap-why-grid">
             {whyUs.map((w, i) => (
@@ -1004,8 +1003,8 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>SAP Commerce results &amp; case studies</h2>
-            <p className="lead">Three SAP Commerce engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative SAP Commerce engagements</h2>
+            <p className="lead">Distributor, retailer and manufacturer patterns, labelled as illustrative with no invented percentages.</p>
           </div>
           <div className="sap-case-grid">
             {cases.map((c) => (
@@ -1069,9 +1068,9 @@ export default function SapCommerceAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>SAP Commerce FAQs</h2>
+            <h2>SAP Commerce costs, fit and cloud questions</h2>
             <p className="lead">
-              Eight questions that come up in most SAP Commerce conversations. More on{" "}
+              Costs, eligibility and Hybris migration, answered plainly. More on{" "}
               <Link href="/faqs/">our full FAQ page</Link>.
             </p>
           </div>
@@ -1082,11 +1081,11 @@ export default function SapCommerceAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section sap-page final-cta-blue sap-cta">
         <div className="container">
-          <h2>Find out what your SAP Commerce store is costing you</h2>
-          <p className="lead">Book an SAP Commerce audit. We will review the store, extensions, upgrade position, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>What is your SAP estate costing in unplaced orders?</h2>
+          <p className="lead">We will review catalogs, accounts, extensions, version, integrations and trading, then name the two constraints to fix first — including if the answer is a simpler platform.</p>
           <div className="btn-row sap-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an SAP Commerce audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Audit the SAP estate
             </Link>
             <Link
               className="btn"

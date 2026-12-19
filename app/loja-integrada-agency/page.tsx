@@ -6,29 +6,29 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Loja Integrada Agency | Brazilian Store Growth",
-  description: "Loja Integrada agency for Brazilian SMBs: Portuguese stores, Pix and instalments, nota fiscal integrations, frete, marketplaces and SEO — with honest platform ceilings.",
+  title: "Loja Integrada Agency | Brazilian Small Store Growth",
+  description: "Loja Integrada agency for Brazilian MEI and small brands: Pix, frete, WhatsApp demand and honest ceilings. Launch properly, graduate when ready.",
   alternates: { canonical: "https://dazzlecommerce.com/loja-integrada-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/loja-integrada-agency/", siteName: "Dazzle Commerce",
-    title: "Loja Integrada Agency | Brazilian Store Growth", description: "Loja Integrada agency for Brazilian SMBs: Portuguese stores, Pix and instalments, nota fiscal integrations, frete, marketplaces and SEO — with honest platform ceilings.",
+    title: "Loja Integrada Agency | Brazilian Small Store Growth", description: "Loja Integrada agency for Brazilian MEI and small brands: Pix, frete, WhatsApp demand and honest ceilings. Launch properly, graduate when ready.",
   },
   twitter: {
-    card: "summary_large_image", title: "Loja Integrada Agency | Brazilian Store Growth", description: "Loja Integrada agency for Brazilian SMBs: Portuguese stores, Pix and instalments, nota fiscal integrations, frete, marketplaces and SEO — with honest platform ceilings.",
+    card: "summary_large_image", title: "Loja Integrada Agency | Brazilian Small Store Growth", description: "Loja Integrada agency for Brazilian MEI and small brands: Pix, frete, WhatsApp demand and honest ceilings. Launch properly, graduate when ready.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 
 const faqs: Faq[] = [
-  { q: "What is Loja Integrada, and who is it for?", a: "Loja Integrada is a Brazilian hosted store builder aimed at micro and small businesses, with Portuguese tooling, local payments, frete and integrations at accessible cost. It suits a first real store for social and marketplace sellers; complex catalogues will feel its limits." },
-  { q: "How much does Loja Integrada cost in general?", a: "Generally entry plans at low or no subscription with paid tiers as you grow, plus gateway fees, apps, domain, invoicing tools and frete costs. Cheap platform, real business costs — we model the total, and check current plans before recommending." },
-  { q: "Does Loja Integrada bring me customers?", a: "No. Your Instagram, TikTok, WhatsApp, marketplaces and Google presence bring buyers. The store's job is to convert them and keep the customer relationship." },
-  { q: "Which payments should a Brazilian SMB offer?", a: "Pix prominently, cards in instalments with parcelas shown on the product page, and boleto only with expiry discipline. Gateway fees compared, not assumed." },
-  { q: "How do nota fiscal and taxes work?", a: "Depending on your registration — MEI or company — invoicing runs through integrations or your contador's process. We configure product and tax data properly and never pretend a store builder made you compliant." },
-  { q: "Can I keep selling on marketplaces?", a: "Yes, and most SMBs should: marketplaces for discovery, your store for margin, bundles and repeat buyers, with one stock discipline across both." },
-  { q: "Loja Integrada, Tray, Nuvemshop or Shopify?", a: "Loja Integrada to start accessibly in Brazil; Tray or Nuvemshop for deeper local operations; Shopify for the global ecosystem at higher cost and assembly. Starting simple on purpose is a strategy, if data stays portable." },
-  { q: "What happens when I outgrow it?", a: "We migrate domain, products, customers and list to the next platform once, properly, with redirects where possible. Outgrowing a starter store is the plan working." },
+  { q: "How to start a Loja Integrada store?", a: "Create the store, choose a theme, connect domain, payments and frete, load products in Portuguese and test a real Pix order. How to open a store on Loja Integrada is deliberately no-code; selling beyond friends and Instagram is the next skill." },
+  { q: "What are Loja Integrada seller fees?", a: "Loja Integrada seller fees depend on plan — entry tiers are accessible — plus gateway charges, apps, domain, nota fiscal tools and freight. Verify current plans and limits; cheap software with expensive ads is not a cheap store." },
+  { q: "Who can sell on Loja Integrada — what is the eligibility?", a: "Brazilian micro and small businesses, often MEI or Simples Nacional, with CNPJ and tax setup their activity requires. Regulated products need licences, and plan limits on products or visits matter as you grow." },
+  { q: "When do we outgrow it?", a: "When catalogue size, ERP needs, checkout control or marketplace sync start costing orders. Tray, Nuvemshop, Shopify or eventually VTEX are the usual steps; we plan the exit before it hurts." },
+  { q: "Free or cheap plan — what is the catch?", a: "Limits and presentation: domain, features, support and room to grow. We choose the smallest plan that looks like a business and takes Pix properly." },
+  { q: "Can I sell from Instagram and WhatsApp too?", a: "Yes, and most beginners should — social for demand, store for payment, stock and nota fiscal. The link in bio finally leads somewhere trustworthy." },
+  { q: "How do Pix, parcelas and boleto work here?", a: "Through Brazilian gateways you configure, with fees and payout timing by provider. Show parcelas early, incentivise Pix carefully, and expire boletos before stock sleeps." },
+  { q: "Do I need a contador from day one?", a: "For MEI limits, nota fiscal and ICMS questions, yes — a short conversation beats a year of wrong invoices. We configure tools to their guidance." },
 ];
 
 const heroStats = [
@@ -47,64 +47,64 @@ const heroChecks = [
 type ProblemCard = { icon: string; title: string; body: string };
 
 const problems: ProblemCard[] = [
-  { icon: "fa-solid fa-language", title: "Free start, unfinished store", body: "A store opened in an afternoon and left half-configured for a year." },
-  { icon: "fa-solid fa-credit-card", title: "Pix without strategy", body: "No incentive, no reconciliation, instalments eating margin." },
-  { icon: "fa-solid fa-bullhorn", title: "No traffic plan", body: "A store launched as if Loja Integrada supplied buyers. It does not." },
-  { icon: "fa-solid fa-truck-fast", title: "Frete guessed", body: "Shipping that loses money to the North and sales in the South-East." },
-  { icon: "fa-solid fa-money-bill-wave", title: "Nota fiscal postponed", body: "Invoicing sorted only when a customer or accountant insists." },
-  { icon: "fa-solid fa-file-invoice", title: "Supplier copy everywhere", body: "Identical product text, invisible on Google, unconvincing to humans." },
-  { icon: "fa-solid fa-comments", title: "Marketplace dependence", body: "Fees rising, customer owned by someone else." },
-  { icon: "fa-solid fa-store", title: "WhatsApp chaos", body: "Orders in chat beside a store nobody updates." },
-  { icon: "fa-solid fa-mobile-screen", title: "Stock in a notebook", body: "Sizes sold on Instagram still live on the store." },
-  { icon: "fa-solid fa-layer-group", title: "Themes left default", body: "A store that looks like every competitor's first afternoon." },
-  { icon: "fa-solid fa-chart-pie", title: "No list, no repeat", body: "Every sale bought again from ads and marketplaces." },
-  { icon: "fa-solid fa-percent", title: "Ceiling hit silently", body: "Team and catalogue needs forced into a starter tool." },
+  { icon: "fa-solid fa-language", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "A store opened in an afternoon and left half-configured for a year." },
+  { icon: "fa-solid fa-credit-card", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "No incentive, no reconciliation, instalments eating margin." },
+  { icon: "fa-solid fa-bullhorn", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "A store launched as if Loja Integrada supplied buyers. It does not." },
+  { icon: "fa-solid fa-truck-fast", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "Shipping that loses money to the North and sales in the South-East." },
+  { icon: "fa-solid fa-money-bill-wave", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "Invoicing sorted only when a customer or accountant insists." },
+  { icon: "fa-solid fa-file-invoice", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "Identical product text, invisible on Google, unconvincing to humans." },
+  { icon: "fa-solid fa-comments", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "Fees rising, customer owned by someone else." },
+  { icon: "fa-solid fa-store", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "Orders in chat beside a store nobody updates." },
+  { icon: "fa-solid fa-mobile-screen", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "Sizes sold on Instagram still live on the store." },
+  { icon: "fa-solid fa-layer-group", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "A store that looks like every competitor's first afternoon." },
+  { icon: "fa-solid fa-chart-pie", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "Every sale bought again from ads and marketplaces." },
+  { icon: "fa-solid fa-percent", title: "Loja Integrada Agency | Brazilian Small Store Growth", body: "Team and catalogue needs forced into a starter tool." },
 ];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { num: "01", icon: "fa-solid fa-gears", title: "Loja Integrada Management", href: "/ecommerce-management/", body: "Catalogue, orders, payments, shipping and support run weekly for Brazilian micro and small businesses, social and marketplace sellers opening a first real store, documented rather than improvised." },
-  { num: "02", icon: "fa-solid fa-bullhorn", title: "Loja Integrada Marketing", href: "/ecommerce-marketing/", body: "Traffic you own: Instagram, TikTok, WhatsApp, Google in Portuguese and marketplaces — traffic you create, because a store is not a marketplace, planned as one system because Loja Integrada brings no buyers of its own." },
-  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "Loja Integrada SEO", href: "/ecommerce-seo/", body: "Product, category and guide content in the language your buyers search in, within the platform's real SEO controls — and honest about those limits." },
-  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "PPC & Paid Advertising", href: "/ecommerce-ppc/", body: "Search and social ads judged on delivered, kept orders and margin, never on clicks or order counts alone." },
-  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "Loja Integrada CRO", href: "/conversion-rate-optimization/", body: "Product pages, payment presentation, shipping clarity and checkout tested on the phones your buyers actually use." },
-  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "Email & Retention", href: "/email-retention-marketing/", body: "Email and messaging lists you own, repeat-purchase flows and win-back, so every sale is not bought again." },
-  { num: "07", icon: "fa-solid fa-code", title: "Loja Integrada Setup & Configuration", href: "/ecommerce-development/", body: "Theme, payments, shipping, taxes, tracking and integrations configured inside hosted limits, with Portuguese no-code selling, Pix, boleto and instalments through Brazilian gateways, frete options, nota fiscal and marketplace integrations at SMB scale." },
-  { num: "08", icon: "fa-solid fa-camera", title: "Creative & Content", href: "/ecommerce-creative-content/", body: "Product photography, short video and copy written for Brazil, not translated supplier text." },
+  { num: "01", icon: "fa-solid fa-gears", title: "Loja Integrada Setup", href: "/ecommerce-management/", body: "Plan, theme, domain, payments and frete launched without code or chaos." },
+  { num: "02", icon: "fa-solid fa-bullhorn", title: "First Traffic", href: "/ecommerce-marketing/", body: "Instagram, TikTok, WhatsApp and local Google before expensive ads." },
+  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "Portuguese SEO Basics", href: "/ecommerce-seo/", body: "Product names and categories shoppers type, within platform limits." },
+  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "Small-Budget Ads", href: "/ecommerce-ppc/", body: "Tests judged on orders, killed quickly when they fail." },
+  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "Mobile CRO", href: "/conversion-rate-optimization/", body: "Pix, parcelas and frete clarity on the phones your buyers own." },
+  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "WhatsApp Retention", href: "/email-retention-marketing/", body: "Broadcasts with consent, reorder and abandoned-cart recovery." },
+  { num: "07", icon: "fa-solid fa-code", title: "Apps and Integrations", href: "/ecommerce-development/", body: "Nota fiscal, carriers and tracking added only when needed." },
+  { num: "08", icon: "fa-solid fa-camera", title: "Phone-First Creative", href: "/ecommerce-creative-content/", body: "Honest product photos and short video you can sustain." },
 ];
 
 type OpsCard = { icon: string; title: string; img: string; alt: string; items: string[] };
 
 const opsCards: OpsCard[] = [
-  { icon: "fa-solid fa-store", title: "Catalogue & Merchandising", img: "/images/conversion-rate-optimization-hero.webp", alt: "Online checkout screen showing payment details and cart", items: ["Products, variants and stock in one truth", "Copy and images written for local buyers", "Collections and search that find things", "Prices with fees and shipping inside them"] },
-  { icon: "fa-solid fa-credit-card", title: "Payments & Checkout", img: "/images/ret-unbox.webp", alt: "Hands opening a cardboard delivery box lined with tissue paper", items: ["Pix first, card instalments shown early, boleto with discipline, and local gateways whose fees you have actually compared", "Checkout tested on real phones", "Failed and abandoned payments followed up"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping & Support", img: "/images/tlm-dashboard.webp", alt: "Laptop showing a dark analytics dashboard with world map and charts", items: ["Correios and carrier options, frete by CEP, pickup where it helps, and promises a small team can keep", "Dispatch and returns documented", "Support where buyers actually message"] },
-  { icon: "fa-solid fa-chart-column", title: "Reporting", img: "/images/ret-report.webp", alt: "Laptop showing a cohort retention dashboard with repeat purchase data", items: ["Margin per delivered order", "Traffic and conversion by channel", "Repeat buyers and list growth"] },
+  { icon: "fa-solid fa-store", title: "Simple Catalogue", img: "/images/conversion-rate-optimization-hero.webp", alt: "Online checkout screen showing payment details and cart", items: ["Products and variants named clearly", "Photos that show scale and colour", "Categories a neighbour understands", "Prices with fees already inside"] },
+  { icon: "fa-solid fa-credit-card", title: "Getting Paid", img: "/images/ret-unbox.webp", alt: "Hands opening a cardboard delivery box lined with tissue paper", items: ["Pix, cards in parcelas, boleto through local gateways", "Test orders before launch", "Failed payments chased kindly"] },
+  { icon: "fa-solid fa-truck-fast", title: "Sending Parcels", img: "/images/tlm-dashboard.webp", alt: "Laptop showing a dark analytics dashboard with world map and charts", items: ["Correios and carrier options by CEP, local pickup", "Packing and dispatch days stated", "Tracking sent on WhatsApp"] },
+  { icon: "fa-solid fa-chart-column", title: "Knowing Numbers", img: "/images/ret-report.webp", alt: "Laptop showing a cohort retention dashboard with repeat purchase data", items: ["Profit per order in reais", "Where buyers came from", "Repeat names, not just totals"] },
 ];
 
 type Lane = { labels: string[]; title: string; body: string; img: string; alt: string };
 
 const lanes: Lane[] = [
-  { labels: ["SEO", "Social", "Ads", "Email"], title: "Traffic", img: "/images/ecommerce-seo-hero.webp", alt: "Search analytics charts on a laptop screen", body: "Loja Integrada is your store, not a marketplace, so Instagram, TikTok, WhatsApp, Google in Portuguese and marketplaces — traffic you create, because a store is not a marketplace must be built deliberately — and measured to delivered orders." },
-  { labels: ["Product page", "Payments", "CRO"], title: "Conversion", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Laptop showing an online checkout page beside a coffee cup on a wooden desk", body: "Local payment presentation, honest shipping and trust signals for Brazil, tested rather than assumed." },
-  { labels: ["Email", "Messaging", "Repeat"], title: "Retention", img: "/images/ret-email.webp", alt: "Close-up of a smartphone showing an email inbox", body: "Lists you own, repeat offers and service that earns the second order, because rented traffic only gets dearer." },
+  { labels: ["Instagram", "TikTok", "WhatsApp", "Google"], title: "First Buyers", img: "/images/ecommerce-seo-hero.webp", alt: "Search analytics charts on a laptop screen", body: "Social and local search bring people; the store makes payment and stock respectable." },
+  { labels: ["Product page", "Pix", "Frete"], title: "Trust", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Laptop showing an online checkout page beside a coffee cup on a wooden desk", body: "Clear prices, delivery and a real CNPJ for shoppers who do not know you yet." },
+  { labels: ["WhatsApp", "Email", "Repeat"], title: "Regulars", img: "/images/ret-email.webp", alt: "Close-up of a smartphone showing an email inbox", body: "Small lists, personal service and reasons to return." },
 ];
 
 const buildItemsA = [
-  "Loja Integrada setup or rebuild — plan, theme, domain, taxes and records reviewed first",
-  "Payments configured for Brazil: Pix first, card instalments shown early, boleto with discipline, and local gateways whose fees you have actually compared",
-  "Shipping set on reality: Correios and carrier options, frete by CEP, pickup where it helps, and promises a small team can keep",
-  "Tax and invoicing aligned to your adviser: MEI or company registration as it applies, nota fiscal through the right integration, and records your contador approves",
-  "Catalogue, variants, stock and search built for phones first",
+  "Plan limits checked against catalogue and ambition",
+  "Theme and domain that look like a business",
+  "Gateway, Pix, parcelas and boleto tested",
+  "Frete by CEP and local pickup configured",
+  "Products written in shoppers' Portuguese",
 ];
 
 const buildItemsB = [
-  "Analytics, ad tracking and consent connected and tested",
-  "Email, messaging and customer lists in your name from day one",
-  "Returns, refunds and support processes documented",
-  "Marketplace and social channels integrated with one stock discipline where they fit",
-  "A step-up plan ready for the ceiling: deliberate accessibility: bounded design, apps, automation and customisation versus Tray, Nuvemshop or Shopify as catalogue and team grow",
+  "Nota fiscal tool aligned to MEI or Simples reality",
+  "Analytics and pixels installed correctly",
+  "WhatsApp catalogue and store in agreement",
+  "Returns policy in plain language",
+  "Migration path kept open from day one",
 ];
 
 const journeyLabels = [
@@ -117,64 +117,64 @@ const journeyLabels = [
 ];
 
 const conversionCards: { title: string; items: string[] }[] = [
-  { title: "Discovery", items: ["Search and social in the buyer's language", "Marketplaces used, not depended on", "List built alongside platforms"] },
-  { title: "Product Page", items: ["Local price, payment and shipping clarity", "Real photos, sizes and promises", "Trust signals buyers recognise"] },
-  { title: "Checkout", items: ["Methods your country actually uses", "No shipping surprises at the end", "Phones tested, not assumed"] },
-  { title: "After the Order", items: ["Dispatch and delivery communicated", "Returns handled without a fight", "Repeat purchase invited, not hoped for"] },
+  { title: "Being Found", items: ["Social profiles pointing home", "Local search basics", "Marketplaces only where margin survives"] },
+  { title: "Being Trusted", items: ["CNPJ, address and reviews visible", "Real photos, real sizes", "Frete before checkout"] },
+  { title: "Being Paid", items: ["Pix without friction", "Parcelas displayed early", "Boleto expiry clear"] },
+  { title: "Being Remembered", items: ["Tracking and thanks on WhatsApp", "Easy exchanges", "Next purchase suggested"] },
 ];
 
 type StackCard = { icon: string; title: string; items: string[] };
 
 const stackCards: StackCard[] = [
-  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["Local gateways and methods", "Fraud and chargeback discipline", "Reconciliation that matches payouts"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping", items: ["Carrier rates and zones", "Labels and dispatch workflow", "Returns and refusal tracking"] },
-  { icon: "fa-solid fa-file-invoice", title: "Back Office", items: ["Invoicing and tax integrations", "Accounting and records", "Stock across channels"] },
-  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["Email and messaging lists", "Ads and tracking", "Reviews and loyalty where they fit"] },
-  { icon: "fa-solid fa-chart-simple", title: "Analytics", items: ["Margin per delivered order", "Channel and cohort reporting", "Data backups you own"] },
+  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["Local gateway", "Pix and parcelas", "Payout calendar"] },
+  { icon: "fa-solid fa-truck-fast", title: "Delivery", items: ["Correios and carriers", "Pickup and motoboy locally", "Tracking messages"] },
+  { icon: "fa-solid fa-file-invoice", title: "Paperwork", items: ["Nota fiscal tool", "Contador access", "Simple stock control"] },
+  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["WhatsApp and email", "Social pixels", "Reviews"] },
+  { icon: "fa-solid fa-chart-simple", title: "Numbers", items: ["Profit per order", "Best sellers", "Plan-limit watch"] },
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { num: "01", title: "Audit", body: "Store, payments, shipping, taxes, traffic, margins and list. You keep the document, whether or not Loja Integrada is the right platform." },
-  { num: "02", title: "Size the Opportunities", body: "Leaks ranked by margin per delivered order, not by fashion." },
-  { num: "03", title: "Build the Strategy", body: "Twelve months of channels and seasons, ninety days detailed." },
-  { num: "04", title: "Implement", body: "Store, checkout and tracking rebuilt; we place real test orders before buyers do." },
-  { num: "05", title: "Measure & Optimize", body: "Delivered orders, margin, conversion and repeat rate, monthly." },
-  { num: "06", title: "Scale or Step Up", body: "Grow on Loja Integrada — or migrate cleanly when the ceiling starts costing money." },
+  { num: "01", title: "Reality Check", body: "Product, margin, plan limits and time you actually have." },
+  { num: "02", title: "Launch Small", body: "Store, payments and frete live with test orders." },
+  { num: "03", title: "First Demand", body: "Social, WhatsApp and local search before big ads." },
+  { num: "04", title: "Fix the Leaks", body: "Photos, frete and checkout from real buyer questions." },
+  { num: "05", title: "Count Reais", body: "Profit per kept order, weekly at first." },
+  { num: "06", title: "Grow or Graduate", body: "Bigger plan here, or Tray and beyond when ready." },
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
-  { goal: "Launch properly in Brazil", fit: "Payments, shipping, taxes and catalogue right before ad spend." },
-  { goal: "Fix checkout conversion", fit: "Local methods, shipping clarity and phone testing." },
-  { goal: "Escape marketplace dependence", fit: "Discovery there, margin and customers in your store." },
-  { goal: "Make social selling a system", fit: "Catalogue, stock and confirmation behind the content." },
-  { goal: "Know your real margin", fit: "Fees, shipping, returns and ads in one number." },
-  { goal: "Build repeat buyers", fit: "Lists you own and retention flows." },
-  { goal: "Prepare for peak season", fit: "Stock, promises and support sized to the peak." },
-  { goal: "Decide Loja Integrada or the step up", fit: "Ceilings, cost and control compared honestly." },
+  { goal: "Start selling properly", fit: "Store beyond the Instagram bio link." },
+  { goal: "Look trustworthy", fit: "Domain, CNPJ, reviews and clear frete." },
+  { goal: "Take Pix and parcelas", fit: "Gateway configured and tested." },
+  { goal: "Stop manual chaos", fit: "Stock, nota fiscal and tracking in order." },
+  { goal: "Get first traffic", fit: "Social and local search on a small budget." },
+  { goal: "Keep regulars", fit: "WhatsApp service that feels personal." },
+  { goal: "Avoid plan-limit surprises", fit: "Growth watched before ceilings hit." },
+  { goal: "Graduate cleanly", fit: "Catalogue and customers ready to move." },
 ];
 
 const whyUs: StackCard[] = [
-  { icon: "fa-solid fa-earth-americas", title: "Local First", items: [] },
-  { icon: "fa-solid fa-store", title: "Own-Traffic Honesty", items: [] },
-  { icon: "fa-solid fa-percent", title: "Margin Maths", items: [] },
-  { icon: "fa-solid fa-envelope", title: "List Ownership", items: [] },
-  { icon: "fa-solid fa-file-invoice", title: "Tax-Aware", items: [] },
-  { icon: "fa-solid fa-scale-balanced", title: "Honest Ceilings", items: [] },
-  { icon: "fa-solid fa-people-group", title: "Specialists, One Owner", items: [] },
-  { icon: "fa-solid fa-chart-column", title: "Transparent Reporting", items: [] },
+  { icon: "fa-solid fa-earth-americas", title: "Beginner Honesty", items: [] },
+  { icon: "fa-solid fa-store", title: "Small Budgets Respected", items: [] },
+  { icon: "fa-solid fa-percent", title: "No-Code, Not No-Strategy", items: [] },
+  { icon: "fa-solid fa-envelope", title: "MEI and Simples Aware", items: [] },
+  { icon: "fa-solid fa-file-invoice", title: "WhatsApp Native", items: [] },
+  { icon: "fa-solid fa-scale-balanced", title: "Ceilings Named Early", items: [] },
+  { icon: "fa-solid fa-people-group", title: "Teaching Included", items: [] },
+  { icon: "fa-solid fa-chart-column", title: "Reais Counted", items: [] },
 ];
 
 const whyUsBodies = [
-  "Payments, shipping, language and tax for Brazil, not a translated template.",
-  "A storefront brings no buyers; we build the traffic plan with the store.",
-  "Fees, shipping, returns and ads totalled per delivered order.",
-  "Customers reachable without any platform's permission.",
-  "Invoicing and records aligned to your adviser, never assumed handled.",
-  "Tray and Nuvemshop are the natural steps up; Shopify is the global ceiling — and we will say when to move.",
-  "One lead for store, traffic and retention.",
-  "Delivered orders, margin and repeat rate monthly.",
+  "We will not sell enterprise process to a first store.",
+  "Ads tested small and stopped when they do not pay.",
+  "Easy software still needs pricing, frete and demand.",
+  "Tax tools configured with your contador's guidance.",
+  "Your buyers live there; your systems should meet them.",
+  "Tray, Nuvemshop or Shopify when limits cost orders.",
+  "You learn to run the store, not depend on us.",
+  "Profit per kept order, in plain Portuguese numbers.",
 
 ];
 
@@ -271,7 +271,7 @@ export default function LojaIntegradaAgencyPage() {
               The Problem
             </Pill>
             <h2>Loja Integrada challenges we solve</h2>
-            <p className="lead">Loja Integrada gives you the store and the local plumbing. It does not bring buyers, price your margins, confirm your orders or keep your records straight. Those are the problems we are hired for in Brazil.</p>
+            <p className="lead">Loja Integrada is Brazil's accessible front door: no code, local payments, a real store for MEI and small brands. It brings no traffic, and its ceilings arrive sooner than founders expect.</p>
           </div>
           <div className="loi-prob-grid">
             {problems.map((p) => (
@@ -297,7 +297,7 @@ export default function LojaIntegradaAgencyPage() {
               What We Do
             </Pill>
             <h2>Our Loja Integrada services</h2>
-            <p className="lead">Eight services across the store. Each links to the specialist page; this page is about how they behave when local payments, shipping and language decide the sale.</p>
+            <p className="lead">Eight services sized for a first or small store — launch, trust, first buyers, then graduation when earned.</p>
           </div>
           <div className="loi-services-grid">
             {services.map((s) => (
@@ -320,7 +320,7 @@ export default function LojaIntegradaAgencyPage() {
               Operations
             </Pill>
             <h2>Loja Integrada store management</h2>
-            <p className="lead">Catalogue, payments, shipping, support and reporting — documented weekly work for Brazil, not improvisation in chat.</p>
+            <p className="lead">Catalogue, parcels, WhatsApp and simple numbers, run without enterprise theatre.</p>
           </div>
           <div className="loi-ops-grid">
             {opsCards.map((c) => (
@@ -349,7 +349,7 @@ export default function LojaIntegradaAgencyPage() {
               Growth Model
             </Pill>
             <h2>Loja Integrada marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. You must create the traffic, the store must convert it in the buyer's language and payment habits, and retention decides whether margin compounds.</p>
+            <p className="lead">Social creates demand, the store takes Pix and keeps stock honest, regulars return on WhatsApp.</p>
           </div>
           <div className="loi-lanes-grid">
             {lanes.map((lane) => (
@@ -392,7 +392,7 @@ export default function LojaIntegradaAgencyPage() {
               Build
             </Pill>
             <h2>Loja Integrada setup &amp; configuration</h2>
-            <p className="lead">Hosted software with real strengths — Portuguese no-code selling, Pix, boleto and instalments through Brazilian gateways, frete options, nota fiscal and marketplace integrations at SMB scale — and real limits: deliberate accessibility: bounded design, apps, automation and customisation versus Tray, Nuvemshop or Shopify as catalogue and team grow. We configure it well and keep domain, data, list and records yours.</p>
+            <p className="lead">No-code Portuguese selling with Pix, boleto, parcelas, frete and nota fiscal options — and real limits on customisation, integrations and scale that we name before you hit them.</p>
           </div>
           <Image
             className="loi-build-img"
@@ -401,7 +401,7 @@ export default function LojaIntegradaAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="loi-build-intro">Ten areas we work in on Loja Integrada. Payments, shipping, taxes and margin come first, because a beautiful store that loses money per parcel is not a business.</p>
+          <p className="loi-build-intro">How to start a Loja Integrada store is an afternoon; Loja Integrada seller fees are modest. Demand, frete and trust are the actual project.</p>
           <div className="loi-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -418,7 +418,7 @@ export default function LojaIntegradaAgencyPage() {
               Conversion
             </Pill>
             <h2>Loja Integrada CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks in local ways: missing payment methods, shipping surprises, unproofed language, delivery promises nobody believes. We measure delivered orders and margin, not clicks.</p>
+            <p className="lead">Unknown shops leak trust: no CNPJ visible, frete surprises, blurry photos. We fix belief before ads.</p>
           </div>
           <div className="loi-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -457,7 +457,7 @@ export default function LojaIntegradaAgencyPage() {
               Stack
             </Pill>
             <h2>Loja Integrada integrations &amp; tools</h2>
-            <p className="lead">The platform bundles the local basics, so gateways, carriers, invoicing, lists and honest reporting are where the value is added.</p>
+            <p className="lead">A gateway, carrier, invoice tool and list — small stack, correctly wired.</p>
           </div>
           <div className="loi-stack-grid">
             {stackCards.map((c) => (
@@ -467,7 +467,7 @@ export default function LojaIntegradaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="loi-closing">Every engagement starts with an audit of payments, shipping, taxes, tracking and records — including what you could take with you if you stepped up.</p>
+          <p className="loi-closing">We audit plan limits, payments, tax tools and what you can take when you graduate.</p>
         </div>
       </section>
 
@@ -479,7 +479,7 @@ export default function LojaIntegradaAgencyPage() {
               How It Works
             </Pill>
             <h2>Our Loja Integrada growth process</h2>
-            <p className="lead">Six steps. Margin per delivered order sits at the front, because order counts that refuse, return or charge back are not growth.</p>
+            <p className="lead">Six stages from reality check to graduation, at small-business speed.</p>
           </div>
           <div className="loi-steps-grid">
             {steps.map((s) => (
@@ -490,7 +490,7 @@ export default function LojaIntegradaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="loi-closing">The constraint is as often shipping, confirmation or stock as marketing. The audit treats them as one system.</p>
+          <p className="loi-closing">Often the constraint is time and photos, not software.</p>
         </div>
       </section>
 
@@ -502,7 +502,7 @@ export default function LojaIntegradaAgencyPage() {
               Fit
             </Pill>
             <h2>Loja Integrada services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter — delivered, kept, profitable orders beat busy dashboards.</p>
+            <p className="lead">Launch, trust, first traffic or graduation — pick this quarter's job.</p>
           </div>
           <div className="loi-compare-head">
             <h4>Your goal</h4>
@@ -528,7 +528,7 @@ export default function LojaIntegradaAgencyPage() {
               Why Us
             </Pill>
             <h2>Why choose us as your Loja Integrada agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust, starting with local payments and margin.</p>
+            <p className="lead">Eight claims, including teaching you to run it yourself.</p>
           </div>
           <div className="loi-why-grid">
             {whyUs.map((w, i) => (
@@ -549,7 +549,7 @@ export default function LojaIntegradaAgencyPage() {
               Proof
             </Pill>
             <h2>Loja Integrada results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagements, labelled as such, with the baseline, the work and the kind of outcome we aim for — no invented precise statistics. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative small-business patterns, directional only. Full write-ups on the case studies page.</p>
           </div>
           <div className="loi-case-grid">
             {cases.map((c) => (
@@ -614,7 +614,7 @@ export default function LojaIntegradaAgencyPage() {
               FAQs
             </Pill>
             <h2>Loja Integrada FAQs</h2>
-            <p className="lead">Eight questions that come up in most Loja Integrada conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">Plans, MEI, Pix and ceilings, answered. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -624,7 +624,7 @@ export default function LojaIntegradaAgencyPage() {
       <section className="section loi-page final-cta-blue loi-cta">
         <div className="container">
           <h2>Find out what your store is really keeping</h2>
-          <p className="lead">Book a Loja Integrada audit. We will review traffic, payments, shipping, taxes, margins and your list, and tell you which two things to fix first — whether or not you hire us, and whether or not Loja Integrada is still the right platform.</p>
+          <p className="lead">Book a Loja Integrada audit. We will check plan limits, payments, frete, nota fiscal, traffic and profit per order, and tell you whether to grow here or graduate — whether or not you hire us.</p>
           <div className="btn-row loi-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Loja Integrada audit

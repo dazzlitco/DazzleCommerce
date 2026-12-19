@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Mytheresa Seller Management Agency | Luxury Brand Partnerships",
-  description: "Mytheresa seller management for luxury brands: buying-team readiness, seasonal assortment and exclusives, catalogue presentation, clienteling moments and full-price trading.",
+  title: "Mytheresa Seller Management | Luxury Brand Agency",
+  description: "Mytheresa seller management for approved luxury brands: buyer readiness, exclusives and VIP clienteling. No listing promises — an honest audit.",
   alternates: { canonical: "https://dazzlecommerce.com/mytheresa-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/mytheresa-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Mytheresa Seller Management Agency | Luxury Brand Partnerships",
-    description: "Mytheresa seller management for luxury brands: buying-team readiness, seasonal assortment and exclusives, catalogue presentation, clienteling moments and full-price trading.",
+    title: "Mytheresa Seller Management | Luxury Brand Agency",
+    description: "Mytheresa seller management for approved luxury brands: buyer readiness, exclusives and VIP clienteling. No listing promises — an honest audit.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mytheresa Seller Management Agency | Luxury Brand Partnerships",
-    description: "Mytheresa seller management for luxury brands: buying-team readiness, seasonal assortment and exclusives, catalogue presentation, clienteling moments and full-price trading.",
+    title: "Mytheresa Seller Management | Luxury Brand Agency",
+    description: "Mytheresa seller management for approved luxury brands: buyer readiness, exclusives and VIP clienteling. No listing promises — an honest audit.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Mytheresa?",
-    "a": "No. Mytheresa is a curated luxury retailer that buys through its own team, and brand acceptance, category access and seasonal assortment sit with Mytheresa. We prepare the brand case, assortment and presentation file so you present credibly, but we cannot guarantee being stocked or a start date."
+    "q": "How to sell on Mytheresa as a brand?",
+    "a": "There is no seller sign-up or dashboard to open. How to sell on Mytheresa means earning a wholesale buy: a coherent collection, credible price architecture, delivery reliability and a reason its Munich buying team needs you beside the houses already in the edit. We prepare that case; the decision is entirely theirs."
   },
   {
-    "q": "How do Mytheresa fees and terms work?",
-    "a": "Terms depend on the wholesale partnership agreed, and margin, markdown support, delivery and returns arrangements vary by brand and category. We model net margin per style on the actual terms offered before any seasonal buy is committed, rather than quoting generic rates."
+    "q": "What are Mytheresa seller fees and costs?",
+    "a": "Mytheresa seller fees are not a published commission card, because most brands trade wholesale or on negotiated terms. Your real costs are wholesale margin, samples, imagery, exclusives, freight, returns arrangements and markdown support where agreed. Model the season on signed terms, never on marketplace folklore."
   },
   {
-    "q": "What brands fit Mytheresa best?",
-    "a": "Distinctive luxury labels with a clear designer story and seasonal depth — the pieces its clients cannot find identically everywhere else. If your range overlaps heavily with houses already stocked, we will tell you before you spend on an approach."
+    "q": "Who can sell on Mytheresa — what is the eligibility?",
+    "a": "Approved luxury and designer brands only, chosen by its buyers for womenswear, menswear, kidswear, shoes, bags and fine jewellery. Resellers, grey-market stock and white-label ranges are not eligible, and nobody can promise you a listing."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually presentation and comparison: thin fit detail, weak imagery, missing sizes, or price architecture that loses against neighbouring brands. Luxury clients compare quickly, and listings that withhold detail get skipped."
+    "q": "Mytheresa, NET-A-PORTER or Farfetch?",
+    "a": "Mytheresa is a tight, service-led edit with powerful VIP clienteling; NET-A-PORTER is editorial scale; Farfetch is boutique breadth. The right first door depends on your price point, category gaps and how much control you need over presentation."
   },
   {
-    "q": "Who handles fulfilment, returns and customer care?",
-    "a": "That depends on the partnership model agreed with Mytheresa, but service standards are boutique-grade either way. We coordinate deliveries, content supply, returns analysis and presentation monitoring so promises made on the listing are kept."
+    "q": "What does the buying team judge first?",
+    "a": "Whether the collection sits credibly between neighbouring brands, whether hero pieces photograph at their standard, and whether you deliver complete size runs on the promised week. A beautiful lookbook with late production loses to a reliable rival."
   },
   {
-    "q": "What do we need ready before approaching?",
-    "a": "Expect brand credentials, seasonal line sheets and pricing, imagery to standard, and accurate product and delivery data to be evidenced during discussions. We map them for your range before approaching rather than discovering gaps mid-process."
+    "q": "Who handles fulfilment and the yellow box?",
+    "a": "Mytheresa owns the client experience — its warehousing, packaging, shipping and returns — under your agreement. Your job is compliant, labelled, on-time inbound stock and product data that needs no chasing."
   },
   {
-    "q": "Who owns the brand relationship and catalogue?",
-    "a": "You do, always. The brand, catalogue and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "How do exclusives and capsules work?",
+    "a": "A colourway, capsule or early window can give buyers and VIP stylists a story, but only if production and imagery are ready. We plan exclusives a season ahead, not as a favour requested at delivery."
   },
   {
-    "q": "Can you run Mytheresa alongside other luxury channels?",
-    "a": "Yes. One catalogue and stock pool can serve several luxury channels, with pricing, exclusives and sale periods planned so channels do not undercut each other. See our Farfetch and platforms pages for the wider picture."
+    "q": "Can you guarantee acceptance or sell-through?",
+    "a": "No, and walk away from anyone who does. We improve readiness, assortment and presentation; Mytheresa chooses brands and its clients choose dresses."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Mytheresa Account Management",
-    "body": "Brand case, seasonal assortment planning and the trading rhythm once stocked.",
+    "title": "Buying-Team Readiness",
+    "body": "Brand book, price architecture, distribution list and delivery record assembled the way a Munich buyer reads them.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, sizing and imagery completed to boutique standard."
+    "title": "Seasonal Assortment",
+    "body": "Hero dresses, tailoring, shoes and bags edited for her client, not your full line sheet dumped online."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Mytheresa SEO & Discovery",
-    "body": "Keyword and designer-search research for how luxury clients browse categories and edits.",
+    "title": "Edit and Search Presence",
+    "body": "Designer-page, category and occasion visibility — wedding guest, ski, evening — where wealthy clients actually browse.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Seasonal Sale",
-    "body": "Sale-period and private-offer planning where eligible, modelled against net margin.",
+    "title": "Clienteling Moments",
+    "body": "Private previews, VIP styling hooks and gifting stories prepared for the stylists who move full-price units.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Season, Capsule & Exclusive Planning",
-    "body": "Pre-collections, main seasons, capsules and exclusive pieces timed to the buy."
+    "title": "Fashion Calendar",
+    "body": "Pre-fall, resort, party season and sale handled as four different businesses with four different buys."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Editorial-grade imagery and styling content that holds its own beside global houses.",
+    "title": "Luxury Imagery",
+    "body": "On-model, detail and fabric photography to house standard, with fit notes that prevent the return.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Fit clarity, size availability and styling that complete luxury baskets.",
+    "title": "Full-Price Conversion",
+    "body": "Size availability, exclusives and story before markdown, because her client rarely needs persuading on price alone.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by style, size and season, plus a route across luxury channels.",
+    "title": "Season Review",
+    "body": "Sell-through by style and size, returns causes, and an honest case for next season's buy.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Edit Fit",
     "items": [
-      "Designer and category search behaviour among luxury clients",
-      "Competitor brand assortment and price analysis in the edit",
-      "Category, attribute and imagery requirement mapping"
+      "Neighbouring brands and price gaps in your category",
+      "Occasions the client shops: evening, resort, ski, work",
+      "Sizes and regions where demand concentrates"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Data",
     "items": [
-      "Titles with designer, style and key fabric detail clear",
-      "Fit, sizing and model-worn guidance stated plainly",
-      "Provenance, care and composition information complete",
-      "Copy written for clients comparing across luxury edits"
+      "Fabric, lining, care and country of origin complete",
+      "Fit guidance from a real fitting, not the pattern card",
+      "Model height and size worn, every time",
+      "Colour names clients and stylists understand"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Assortment Shape",
     "items": [
-      "Variants grouped the way clients filter — size, colour, material",
-      "Category placement matched to Mytheresa edit architecture",
-      "Imagery standards for boutique comparison",
-      "Seasonal architecture, carryover icons versus seasonal pieces"
+      "Hero pieces bought deep, experiments bought shallow",
+      "Exclusives and capsules separated from core",
+      "Kidswear and menswear only where credible",
+      "Carryover icons protected from sale fatigue"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "In-Season Care",
     "items": [
-      "Sell-through tracking by style, size and season",
-      "Returns-reason analysis feeding listing fixes",
-      "Slow style re-presentation and next-buy planning",
-      "Continuous updates on a documented cycle"
+      "Broken size runs flagged to the buyer early",
+      "Reorder and swap conversations with evidence",
+      "Returns reasons fed into fit notes",
+      "Markdown timing agreed, never improvised"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — brand file, presentation and seasonal assortment plan",
-    "Catalogue maintenance, sizing data and seasonal refreshes included",
-    "Pricing and competitor monitoring across luxury retailers"
+    "Order confirmations and delivery windows tracked weekly",
+    "Inbound labelling and compliance to warehouse spec",
+    "Product data delivered before stock, not after"
   ],
   [
-    "Delivery-window and shipment coordination to agreed standards",
-    "Operational monitoring — sell-through, returns and size availability",
-    "Content and imagery supply aligned to each seasonal drop"
+    "Sample and imagery deadlines owned by one person",
+    "Size-run gaps escalated while reorders still help",
+    "Price and currency files checked per region"
   ],
   [
-    "Capsule, exclusive and sale-period maintenance",
-    "Performance reporting on sell-through, returns and net margin by season",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Returns and quality claims answered fast",
+    "Buyer meetings prepared with sell-through evidence",
+    "Season ledger: bought, delivered, sold, returned"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from luxury client search behaviour",
-    "Title optimization with designer and style terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Designer page story a stylist can retell",
+    "Occasion edits: wedding, evening, resort, ski",
+    "Category filters completed — length, sleeve, material"
   ],
   [
-    "Category and edit placement done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Size availability as a standing visibility input"
+    "New-in timing matched to delivery reality",
+    "Exclusives labelled and explained",
+    "Search words clients use, not studio nicknames"
   ],
   [
-    "Price position against comparable luxury retailers",
-    "Seasonal content refreshed ahead of new-season drops",
-    "Competitor tracking across luxury platforms and retailers"
+    "Neighbouring brands watched each drop",
+    "Gifting content ready before December",
+    "No discount language on full-price pieces"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Sale-period offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Capsule and exclusive support separated from evergreen trading"
+    "Co-op and sponsored visibility only where offered",
+    "Private-sale and preview windows respected",
+    "VIP events supported with product, not banners"
   ],
   [
-    "Campaign timing built around new-season, sale and gifting peaks",
-    "Editorial-grade creative and copy for every event",
-    "Launch support for new brands entering the edit"
+    "Party, resort and gifting peaks planned a season out",
+    "Exclusives launched with imagery already approved",
+    "Sale depth agreed with the buyer in advance"
   ],
   [
-    "Discount depth modelled against returns rate",
-    "Channel-level budget split across Mytheresa and other luxury channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Wholesale margin and markdown in one model",
+    "Spend compared with NET-A-PORTER and Farfetch honestly",
+    "Judged on full-price sell-through, not clicks"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Sell-through and size-availability monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Delivery-window and shipment performance tracking"
+    "Delivery punctuality scored like the buyer scores it",
+    "Quality and defect claims logged by style",
+    "Returns rate watched by size and fabric"
   ],
   [
-    "Returns tracking with cause analysis by style and size",
-    "Stock and sell-through monitoring by season",
-    "Pricing monitoring across luxury competitors"
+    "Grey-market and price-parity risks policed",
+    "Imagery and data rejections fixed at source",
+    "Stock accuracy between your ERP and their warehouse"
   ],
   [
-    "Product-data and imagery standard maintenance",
-    "Sale-period and new-season calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Duties, origin and labelling compliance current",
+    "Exclusivity promises kept across retailers",
+    "One exception list before every buyer call"
   ]
 ];
 
@@ -380,16 +380,16 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Editorial hero imagery, not just wholesale packshots",
-    "Fit, fabric and scale detail that prevents returns",
-    "On-model and flat-lay sets for every key style",
-    "Styling context for occasion and edit placement"
+    "On-model front, back and movement",
+    "Fabric and embellishment in macro",
+    "Dress length shown on a known height",
+    "Bag interior, hardware and scale"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "New-season and sale-period campaign creative",
-    "Brand presentation maintained to boutique standard",
-    "Short styling clips for feature-led pieces"
+    "Shoes on foot, heel height honest",
+    "Evening pieces lit as they will be worn",
+    "Short film for drape and sequins",
+    "No runway shot hiding a production change"
   ]
 ];
 
@@ -404,35 +404,35 @@ type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "The Edit",
     "items": [
-      "Price against comparable luxury retailers",
-      "Assortment architecture, icons beside seasonal heroes",
-      "Sale depth planned, not panicked"
+      "A reason to exist beside famous neighbours",
+      "Hero pieces easy to find and style",
+      "Exclusives that feel like access"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Fit Certainty",
     "items": [
-      "Imagery that survives boutique grid comparison",
-      "Fit, fabric and sizing clarity",
-      "Size availability kept honest in peak"
+      "Real fit notes and model size",
+      "Fabric behaviour explained plainly",
+      "Size runs complete at launch"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Clienteling",
     "items": [
-      "Delivery promises kept season after season",
-      "Returns process explained before purchase",
-      "Quality and provenance stated plainly"
+      "Stylists briefed before the drop",
+      "Gifting and occasion hooks ready",
+      "VIP previews stocked properly"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Price Integrity",
     "items": [
-      "New-season drops clients return for",
-      "Exclusives and capsules that reward loyal clients",
-      "Service that earns the second purchase"
+      "Full price defended by story",
+      "Sale timed, not panicked",
+      "Parity kept across retailers"
     ]
   }
 ];
@@ -449,38 +449,38 @@ const campaignTimeline = [
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Luxury Calendar",
+    "title": "Luxury Year",
     "items": [
-      "New-season, sale and gifting peaks planned ahead",
-      "Assortments built around seasonal demand",
-      "Delivery planning against drop and peak demand"
+      "Resort, pre-fall, party season, ski and gifting",
+      "Deliveries landed before clients travel",
+      "Sale treated as clearance, not strategy"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Assortment Mechanics",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by style, not blanket cuts",
-      "Price monitoring across luxury channels during sale"
+      "Depth on icons, breadth with discipline",
+      "Capsules and colour exclusives pre-sold internally",
+      "Reorder triggers agreed at the buy"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Client Moments",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-brand support inside event traffic"
+      "Private previews and stylist picks",
+      "Wedding-guest and evening edits",
+      "Yellow-box gifting deadlines respected"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Season",
+    "title": "Season Post-Mortem",
     "items": [
-      "Net margin after wholesale terms and returns",
-      "Sell-through quality from sale-period buyers",
-      "Learnings fed into the next seasonal buy"
+      "Sell-through and returns by style",
+      "What the VIP client actually wore",
+      "Next buy argued from evidence"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Partnership readiness, edit fit, catalogue quality, pricing, imagery, delivery capability and returns. You keep the document either way."
+    "title": "Readiness Audit",
+    "body": "Collection, prices, distribution and delivery record judged as a buyer would."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Luxury keyword research, competitor edit analysis, plus a margin model with wholesale terms and returns in it."
+    "title": "Gap Analysis",
+    "body": "Where her edit has room — category, occasion, price — and where it does not."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the fashion calendar, with named owners and target metrics."
+    "title": "Season Case",
+    "body": "Assortment, exclusives and imagery plan for one credible first buy."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and fit detail before pushing promotions."
+    "title": "Approach and Samples",
+    "body": "Introductions and materials prepared; no listing is ever promised."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Sale periods, capsules and visibility timed to season, scaled into demand."
+    "title": "Deliver Impeccably",
+    "body": "Data, stock and imagery on time, complete, labelled correctly."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Sell-through, delivery and returns monitored weekly, then scaling — more categories, or adjacent luxury channels."
+    "title": "Earn the Reorder",
+    "body": "Sell-through reviewed style by style before the next appointment."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get stocked and launch",
-    "fit": "Partnership readiness — brand case, seasonal assortment and presentation file."
+    "goal": "Get buyer-ready",
+    "fit": "Brand book, prices and delivery proof assembled properly."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — fit guidance, imagery, titles and variants."
+    "goal": "Win an exclusive",
+    "fit": "Capsule or colourway planned a season ahead with imagery."
   },
   {
-    "goal": "Improve platform discovery",
-    "fit": "Mytheresa SEO plus category placement and attribute completeness."
+    "goal": "Sell evening and occasion",
+    "fit": "Edits, fit certainty and stylist hooks for event dressing."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Protect full price",
+    "fit": "Story, scarcity and parity instead of early markdown."
   },
   {
-    "goal": "Win sale season",
-    "fit": "Stock, content and offer planning for seasonal sale periods."
+    "goal": "Fix returns",
+    "fit": "Fit notes, fabric truth and size data from real fittings."
   },
   {
-    "goal": "Protect the next buy",
-    "fit": "Sell-through discipline, delivery windows and presentation kept to standard."
+    "goal": "Deliver without drama",
+    "fit": "Inbound compliance and deadlines owned weekly."
   },
   {
-    "goal": "Clear slow styles",
-    "fit": "Markdown cadence, re-presentation and next-buy planning for aged stock."
+    "goal": "Grow VIP demand",
+    "fit": "Previews and clienteling product prepared for stylists."
   },
   {
-    "goal": "Expand across luxury channels",
-    "fit": "Multi-channel strategy across Mytheresa, Farfetch and your own store on one catalogue plan."
+    "goal": "Choose your luxury doors",
+    "fit": "Mytheresa, NET-A-PORTER, Farfetch sequenced honestly."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-gem",
-    "title": "Boutique Presentation Focus",
-    "body": "Mytheresa clients compare on designer, edit and presentation, and we build listings that win that comparison."
+    "title": "Wholesale Realism",
+    "body": "This is a buy to earn, not a dashboard to open."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Stocking decisions sit with the Mytheresa buying team; we prepare you properly and say so before you spend anything."
+    "title": "No Acceptance Promises",
+    "body": "Anyone guaranteeing a Mytheresa listing is selling fiction."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Seasonal Assortment Discipline",
-    "body": "The buy treated as conversion work, not admin."
+    "title": "Edit Thinking",
+    "body": "We position you between neighbours, not in a vacuum."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect the Next Buy",
-    "body": "Sell-through, delivery and returns monitored weekly, because buyers reorder what performs."
+    "title": "Delivery Discipline",
+    "body": "Late size runs lose reorders; we manage the calendar."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Fashion Calendar Discipline",
-    "body": "New-season and sale periods planned well ahead rather than reactively."
+    "title": "Clienteling Aware",
+    "body": "Stylists and VIP previews move units banners never will."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Fit Before Film",
+    "body": "Returns prevented in data, not apologised for later."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after wholesale terms and returns — less flattering, more useful."
+    "title": "Margin Honesty",
+    "body": "Wholesale, markdown and exclusives in one season model."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Mytheresa alongside Farfetch and your own store, with catalogue and pricing kept in harmony."
+    "title": "Door Sequencing",
+    "body": "Luxury retailers chosen in an order that protects price."
   }
 ];
 
@@ -784,7 +784,7 @@ export default function MytheresaSellerManagementPage() {
               The Problem
             </Pill>
             <h2>Mytheresa brand challenges we solve</h2>
-            <p className="lead">Mytheresa rewards brands that fit its edit, deliver seasonal collections cleanly and give its clients a reason to buy at full price. Most stalled approaches have a positioning or seasonal-planning problem long before product quality is the issue.</p>
+            <p className="lead">Brands stall at Mytheresa for buyer reasons: no clear place in the edit, prices that confuse the rail, samples that photograph poorly, or production that cannot land a complete size run in the promised week.</p>
           </div>
           <div className="myt-prob-grid">
             {problems.map((pr) => (
@@ -810,7 +810,7 @@ export default function MytheresaSellerManagementPage() {
               What We Do
             </Pill>
             <h2>Our Mytheresa services</h2>
-            <p className="lead">Eight services covering the whole luxury wholesale partnership. With Mytheresa, buying-team fit, seasonal assortment and presentation gate everything else, so that is where the work starts.</p>
+            <p className="lead">Eight pieces of work from buyer readiness to the reorder meeting — because the second buy is the real prize.</p>
           </div>
           <div className="myt-services-grid">
             {services.map((sv) => (
@@ -833,7 +833,7 @@ export default function MytheresaSellerManagementPage() {
               Operations
             </Pill>
             <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Seasonal delivery discipline and presentation quality are the two things that most often hold a brand back.</p>
+            <p className="lead">Delivery windows, product data, imagery deadlines and size-run gaps. Unglamorous precision is what luxury buyers remember.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="myt-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Mytheresa.</p>
@@ -847,8 +847,8 @@ export default function MytheresaSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because buying-team judgement and boutique comparison both assess the listing before the client does.</p>
+            <h2>How to sell on Mytheresa: the wholesale operation</h2>
+            <p className="lead">How to sell on Mytheresa begins in the data file: fabric, fit, origin and model size. Mytheresa seller fees matter less than a return caused by a missing lining note.</p>
           </div>
           <div className="myt-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function MytheresaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="myt-closing">On the last few luxury catalogues we reviewed, most listings had no proper fit guidance. Adding it is usually free conversion and fewer returns.</p>
+          <p className="myt-closing">A dress returned for length was usually mis-described, not mis-made. Fit guidance is the cheapest conversion work in luxury.</p>
         </div>
       </section>
 
@@ -870,7 +870,7 @@ export default function MytheresaSellerManagementPage() {
               Organic
             </Pill>
             <h2>Mytheresa search &amp; organic visibility</h2>
-            <p className="lead">Mytheresa discovery mixes designer search, category browsing, curated edits and clienteling. Keywords alone address one of four.</p>
+            <p className="lead">Her client browses occasions and designer pages, guided by stylists. Visibility means being right for the edit, not shouting keywords.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="myt-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -885,7 +885,7 @@ export default function MytheresaSellerManagementPage() {
               Paid
             </Pill>
             <h2>Mytheresa advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Mytheresa centre on seasonal sale periods, private previews and sponsored visibility where eligible. Timing them to the fashion calendar matters more than spend.</p>
+            <p className="lead">There is no ad auction to win. Previews, exclusives and clienteling moments are the promotional currency here.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="myt-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -899,8 +899,8 @@ export default function MytheresaSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in luxury comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Mytheresa seller fees, terms and promotional moments</h2>
+            <p className="lead">Eight image types that carry a four-figure decision. Illustrative pool photography below; your collection is shot to house standard.</p>
           </div>
           <div className="myt-tiles-grid">
             {creativeTiles.map((t) => (
@@ -929,7 +929,7 @@ export default function MytheresaSellerManagementPage() {
               Conversion
             </Pill>
             <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Mytheresa, presentation, size availability and brand story do much of the selling.</p>
+            <p className="lead">Checkout, packaging and service are Mytheresa's. Yours is everything before it: the edit, the fit, the size run and the story a stylist retells.</p>
           </div>
           <div className="myt-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function MytheresaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="myt-closing myt-closing-navy">A brand that only trades in sale periods quietly trains clients to wait. Building full-price demand is often worth more than deeper discounts.</p>
+          <p className="myt-closing myt-closing-navy">A brand that only moves in sale teaches VIP clients to wait. Full-price desire is built in the buy, months earlier.</p>
         </div>
       </section>
 
@@ -965,7 +965,7 @@ export default function MytheresaSellerManagementPage() {
               Health
             </Pill>
             <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Sell-through, delivery performance and returns outcomes affect buyer confidence and the next seasonal buy directly.</p>
+            <p className="lead">Punctuality, defects and returns are your seller rating, even if no dashboard calls it that.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -979,7 +979,7 @@ export default function MytheresaSellerManagementPage() {
               Campaigns
             </Pill>
             <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The luxury calendar concentrates around new-season drops, seasonal sale periods, gifting peaks and exclusive capsules. Planning assortment and deliveries around them decides a large share of the year.</p>
+            <p className="lead">Resort before she travels, party before December, ski before snow — deliveries timed to a wealthy client's diary.</p>
           </div>
           <div className="myt-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function MytheresaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="myt-closing">Peak moments are won on assortment and catalogue preparation, not last-minute price cuts. Treating sale season as a normal month is the common mistake.</p>
+          <p className="myt-closing">Peak is won at the buying appointment. By November you are only protecting what was decided in March.</p>
         </div>
       </section>
 
@@ -1011,7 +1011,7 @@ export default function MytheresaSellerManagementPage() {
               How It Works
             </Pill>
             <h2>Our Mytheresa growth process</h2>
-            <p className="lead">Six steps. Buying-team fit, seasonal assortment and catalogue quality sit at the front, because nothing else can start until the brand is stocked and products are shoppable.</p>
+            <p className="lead">Six stages, with readiness first, because approaching a buyer before production can deliver burns the one first impression.</p>
           </div>
           <div className="myt-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function MytheresaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="myt-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="myt-closing">More marketing cannot fix a collection with no place in the edit. Position first.</p>
         </div>
       </section>
 
@@ -1034,7 +1034,7 @@ export default function MytheresaSellerManagementPage() {
               Fit
             </Pill>
             <h2>Mytheresa services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <p className="lead">First buy, exclusive, occasion dressing or fewer returns — start from the season's real objective.</p>
           </div>
           <div className="myt-compare-head">
             <h4>Business goal</h4>
@@ -1057,7 +1057,7 @@ export default function MytheresaSellerManagementPage() {
               Why Us
             </Pill>
             <h2>Why choose us for Mytheresa</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <p className="lead">Ask us which luxury door we would knock on first for your prices. It is not always this one.</p>
           </div>
           <div className="myt-why-grid">
             {whyUs.map((w) => (
@@ -1078,7 +1078,7 @@ export default function MytheresaSellerManagementPage() {
               Proof
             </Pill>
             <h2>Mytheresa results &amp; case studies</h2>
-            <p className="lead">Three luxury brands with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative patterns from designer womenswear, shoes and occasion dressing — directional only, never promised acceptance. Full write-ups on the case studies page.</p>
           </div>
           <div className="myt-case-grid">
             {cases.map((c) => (
@@ -1133,7 +1133,7 @@ export default function MytheresaSellerManagementPage() {
               FAQs
             </Pill>
             <h2>Mytheresa FAQs</h2>
-            <p className="lead">Eight questions that come up in most Mytheresa conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">Eligibility, terms, exclusives and fulfilment, without the folklore. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1143,7 +1143,7 @@ export default function MytheresaSellerManagementPage() {
       <section className="section myt-page final-cta-blue myt-cta">
         <div className="container">
           <h2>Find out what your brand could do on Mytheresa</h2>
-          <p className="lead">Book a Mytheresa audit. We will review partnership readiness, edit fit, catalogue quality, pricing, imagery, delivery capability and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <p className="lead">Book a Mytheresa readiness audit. We will judge edit fit, price architecture, imagery, delivery capability and returns risk, and tell you whether to approach now, next season, or through another door first — whether or not you hire us.</p>
           <div className="btn-row myt-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Mytheresa audit

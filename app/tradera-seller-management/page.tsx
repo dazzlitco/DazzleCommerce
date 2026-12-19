@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Tradera Seller Management | Swedish Auction Marketplace Agency",
-  description: "Tradera seller management for Sweden: auctions and fixed-price listings, Swedish copy, collectibles and used goods, condition grading, fees, VAT, DAC7, shipping and scam prevention.",
+  title: "Tradera Seller Management | Swedish Auctions Agency",
+  description: "Tradera seller management in Sweden: auction timing, Swedish lot text, condition evidence and fees modelled net. Book an audit of your stock first.",
   alternates: { canonical: "https://dazzlecommerce.com/tradera-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/tradera-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Tradera Seller Management | Swedish Auction Marketplace Agency",
-    description: "Tradera seller management for Sweden: auctions and fixed-price listings, Swedish copy, collectibles and used goods, condition grading, fees, VAT, DAC7, shipping and scam prevention.",
+    title: "Tradera Seller Management | Swedish Auctions Agency",
+    description: "Tradera seller management in Sweden: auction timing, Swedish lot text, condition evidence and fees modelled net. Book an audit of your stock first.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tradera Seller Management | Swedish Auction Marketplace Agency",
-    description: "Tradera seller management for Sweden: auctions and fixed-price listings, Swedish copy, collectibles and used goods, condition grading, fees, VAT, DAC7, shipping and scam prevention.",
+    title: "Tradera Seller Management | Swedish Auctions Agency",
+    description: "Tradera seller management in Sweden: auction timing, Swedish lot text, condition evidence and fees modelled net. Book an audit of your stock first.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Is Tradera right for a normal retail catalogue?",
-    "a": "Often not. Its strength is auctions, collectibles and used or unique goods for Swedish buyers. Identical new stock at full price may do better on a conventional marketplace or your own store; we will say so in the audit."
+    "q": "How to sell on Tradera, step by step?",
+    "a": "Register, verify identity, choose private or business status honestly, then list each object as an auction or fixed-price item with Swedish text, real photographs, postage and payment terms. After the hammer falls, confirm payment through the approved route, pack for the carrier you promised, and keep tracking until delivery is settled."
   },
   {
-    "q": "Can a business sell on Tradera?",
-    "a": "Business and private selling are treated differently, and account, identity, payout, consumer-law and category requirements must be verified for your setup before volume is planned. Never disguise regular trading as private selling."
+    "q": "What are Tradera seller fees?",
+    "a": "Tradera seller fees generally combine a sales commission with optional listing upgrades, payment costs and your postage and packing; amounts vary by category and seller type. Check the current rate card before pricing, and model relists and unpaid bids too — the hammer price is never the net."
   },
   {
-    "q": "How do fees generally work?",
-    "a": "Expect some mix of listing or sales commission, optional visibility upgrades, payment costs and postage, varying by category and seller type. Check current terms and model unpaid bids, packing and relists — not just the hammer price."
+    "q": "Who can sell on Tradera — what is the eligibility?",
+    "a": "Swedish private sellers and registered businesses can be eligible, but identity, payout, category and consumer-law requirements differ between them. Regular trading must be declared as business activity; a private account used as a shop invites removal and tax trouble."
   },
   {
-    "q": "Auction or fixed price?",
-    "a": "Auctions suit scarce items where two interested bidders create the price; fixed price suits known-value goods. Starting price, duration and end time are strategy, not defaults."
+    "q": "Auction, Buy Now, or both?",
+    "a": "Let scarce Gustavsberg, silver or vinyl find its price between bidders; put known-value, repeatable pieces at a fixed price. Opening bid, duration and Sunday-evening endings are levers we test by category, not defaults we accept."
   },
   {
-    "q": "Do we need Swedish?",
-    "a": "Yes, in practice. Titles, condition notes and messages should be in natural Swedish, including maker, material and era terms collectors actually search."
+    "q": "Will English listings reach Swedish collectors?",
+    "a": "Poorly. Searchers type Swedish maker, material and era words — allmoge, stengods, mässing, retro — and filter by category. We write titles the way collectors search, then explain condition in plain Swedish."
   },
   {
-    "q": "What about VAT and DAC7?",
-    "a": "Swedish VAT, EU distance-selling and DAC7 platform reporting can all apply depending on status and volume. Take tax advice; a platform payout is not a tax exemption."
+    "q": "What about moms (VAT) and DAC7 reporting?",
+    "a": "A business may owe Swedish VAT, EU distance-selling rules can bite on cross-border parcels, and DAC7 means platforms report qualifying seller income to Skatteverket. Take Swedish tax advice; a payout from Tradera is not a tax exemption."
   },
   {
-    "q": "How do we avoid scams and unpaid bids?",
-    "a": "Keep communication and payment on the platform's own routes where available, ignore external payment links, verify addresses, use tracked postage for value, and run a firm non-payment and relist routine."
+    "q": "Is there escrow protecting my auction?",
+    "a": "Do not assume a universal escrow. Use the payment and buyer-protection routes Tradera currently offers, refuse external payment links in messages, verify the address, and send valuable lots tracked and insured where sensible."
   },
   {
-    "q": "What must we not list?",
-    "a": "Counterfeits, stolen or unsafe goods and restricted categories are out, and authenticity claims need evidence. When provenance is unknown, say unknown."
+    "q": "Which lots will you refuse?",
+    "a": "Counterfeit watches, unmarked precious-metal claims, unsafe electrics, stolen-goods risks and restricted categories. If provenance is unknown we write unknown — an adjective is not authentication."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Tradera Account & Eligibility Management",
-    "body": "Private-versus-business status, identity, category rules and the daily rhythm once eligibility in Sweden is confirmed.",
+    "title": "Tradera Seller Account and Status",
+    "body": "Private-versus-business registration, BankID-era identity checks, payout details and category permissions settled before a single lot is photographed.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Ad Management",
-    "body": "Swedish titles, condition, dimensions, defects, location and terms for collectibles, jewellery, ceramics, watches, fashion, media, hobby items and quality used goods."
+    "title": "Lot Writing in Swedish",
+    "body": "Maker, period, material, hallmarks, measurements and defects for ceramics, silver, jewellery, watches, vinyl, stamps, coins and design objects."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Tradera Search & Discovery",
-    "body": "Research built on Swedish search words, place names, brands, materials and the filters buyers actually use.",
+    "title": "Auction Search Research",
+    "body": "Completed-price evidence and the Swedish synonyms collectors use for Rörstrand, Orrefors, Svenskt Tenn-style pieces and discontinued parts.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Boosts & Paid Visibility",
-    "body": "Optional boosts, renewals and featured placement only where the item value and local demand justify the fee.",
+    "title": "Upgrades and Featured Lots",
+    "body": "Paid visibility bought only for lots with enough bidder depth and margin — never sprayed across low-value relists.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Seasonal & Local Timing",
-    "body": "Stock timed to Christmas gifting, January clear-outs, spring hobby demand, summer holidays and autumn collecting, not to a warehouse clear-out alone."
+    "title": "Ending-Time Calendar",
+    "body": "Durations and closing hours matched to payday, weekends, julklapp hunting and the evenings Swedish hobbyists actually bid."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Actual-Item Photography",
-    "body": "The real item, every side, scale and flaws included — the trust currency of used and local trade.",
+    "title": "Condition Photography",
+    "body": "Hallmarks, chips, crazing, patina and repairs shot close, because a macro photograph settles arguments a paragraph cannot.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Pricing & Message Conversion",
-    "body": "Local price logic, fast replies and clear terms that turn views into viewings and sales.",
+    "title": "Bidder Conversion",
+    "body": "Opening prices low enough to start a contest, postage stated up front, and questions answered before the final hour.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Choice",
-    "body": "Cost per sold item, sell-through by town and category, and an honest route to marketplaces or your own store where they fit better.",
+    "title": "Sell-Through Review",
+    "body": "Hammer price versus estimate, unpaid-bid rate and net after fees, with eBay or Bukowskis suggested where a lot deserves a bigger room.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Valuation",
     "items": [
-      "Swedish keyword and category research by brand, material, era, size and place",
-      "Local price comparison across Stockholm, Gothenburg, Malmö and smaller Swedish towns",
-      "Rules mapping: eligibility, prohibited goods, consumer rights, tax and category fees"
+      "Completed Tradera and auction-house prices for comparable maker, condition and size",
+      "Bidder depth checked: one enthusiast is not an auction",
+      "Reserve, opening bid and fixed-price logic agreed per lot"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Ad Content",
+    "title": "The Lot Text",
     "items": [
-      "Titles in Swedish with item, brand or maker, size and place up front",
-      "Condition graded honestly, defects named and photographed",
-      "Dimensions, accessories, paperwork and what is not included",
-      "Collection, shipping, payment and return terms stated before messages begin"
+      "Swedish title leading with maker, object, material and era",
+      "Chips, hairlines, missing parts and restorations named, not softened",
+      "Height, weight, ring size or movement details measured properly",
+      "What is excluded — box, papers, chain, stand — stated plainly"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Stock Structure",
+    "title": "Lotting Strategy",
     "items": [
-      "Unique items listed singly; low-value goods bundled sensibly",
-      "Categories and filters matched to how buyers browse",
-      "Local, shippable and bulky stock separated by logistics",
-      "Sold items closed promptly, relists deliberate rather than spammy"
+      "Singles for anything collectors compete over",
+      "Themed bundles for stamps, postcards and low-value media",
+      "Collections split when one hero piece subsidises the rest",
+      "Relists re-photographed and re-priced, not endlessly repeated"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "After the Hammer",
     "items": [
-      "Views, messages, viewings and sales tracked per ad",
-      "Price drops and renewals timed, not panicked",
-      "Repeated questions fed back into the ad copy",
-      "Scam, no-show and dispute patterns reviewed weekly"
+      "Watchers, bids and questions reviewed lot by lot",
+      "Unpaid winners chased once, then relist or second-chance logic",
+      "Recurring questions turned into better standard text",
+      "Disputes traced back to the photograph that was missing"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — eligibility file and category rules in Sweden",
-    "Ad creation, refresh, relist and sold-item hygiene",
-    "Pricing in Swedish kronor (SEK) against local comparables"
+    "Seller dashboard checked daily during live auctions",
+    "Questions answered in Swedish before endings, not after",
+    "Kronor pricing with commission and postage already inside"
   ],
   [
-    "Swedish message handling with fast, plain replies",
-    "Viewing, collection and shipping scheduling",
-    "Payment verification and scam screening on every sale"
+    "Payment confirmed through approved routes before dispatch",
+    "Fragile ceramics and glass packed to carrier standards",
+    "PostNord or DHL tracking sent to the winning bidder"
   ],
   [
-    "Boost and renewal spend controlled per item",
-    "Reporting on cost per sold item and sell-through",
-    "Exceptions — no-shows, disputes, flagged ads — escalated weekly"
+    "Unpaid bids, relists and blocked bidders handled weekly",
+    "Upgrade spend reconciled against hammer prices achieved",
+    "Monthly net-proceeds note: fees, packing, postage, time"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Swedish search terms, synonyms and place names buyers use",
-    "Brand, maker, material and size in the title, not buried",
-    "Category and filter completeness"
+    "Swedish synonyms: allmoge, retro, design, samlarobjekt where true",
+    "Maker and model first, adjectives last",
+    "Correct category and filters so saved searches fire"
   ],
   [
-    "First photograph that earns the click honestly",
-    "Price positioned against the local feed",
-    "Freshness, renewal and timing by category"
+    "First image shows the whole object on a clean ground",
+    "Ending hour chosen for bidders, not office convenience",
+    "Duration long enough for weekend discovery"
   ],
   [
-    "Competitor ads tracked town by town",
-    "Seasonal words added before demand peaks",
-    "No keyword stuffing, duplicate ads or misleading attribution"
+    "Comparable live lots watched before you list",
+    "Seasonal words added for jul, påsk and summer hobbies",
+    "No keyword stuffing or borrowed designer names"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Boosts reserved for items whose margin can carry them",
-    "Renewals timed to payday, weekends and season",
-    "Featured placement tested by category, not bought by habit"
+    "Featured upgrades reserved for proven bidder categories",
+    "Extra images bought where hallmarks justify them",
+    "Bold or gallery options tested, then kept or dropped"
   ],
   [
-    "Campaigns around Christmas gifting, January clear-outs, spring hobby demand, summer holidays and autumn collecting",
-    "Local radius and category chosen before budget",
-    "Creative refreshed when an ad goes stale"
+    "Julklapp, January clear-outs and autumn collecting timed early",
+    "Payday weekends used for higher-value endings",
+    "Stale lots re-shot before another krona of promotion"
   ],
   [
-    "Fee, packing, travel and time in the margin model",
-    "Budget split between classifieds and proper checkout channels",
-    "Measured on sold items, never on views alone"
+    "Commission, upgrade and postage in one lot margin",
+    "Budget compared honestly with eBay international reach",
+    "Judged on net hammer price, never watcher counts"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Flagged, removed or duplicated ads monitored",
-    "Scam messages and fake payment attempts logged",
-    "Reply speed and no-show rate tracked"
+    "Removed lots and policy warnings logged with causes",
+    "Fake payment emails and off-platform links screened",
+    "Unpaid-bid and dispute rates tracked by category"
   ],
   [
-    "Disputes and returns by cause, with ad fixes",
-    "Payment verification before dispatch or handover",
-    "Prohibited-goods and authenticity checks before listing"
+    "Authenticity claims evidenced before listing",
+    "Precious-metal marks photographed, weights recorded",
+    "Address and payment verified on valuable lots"
   ],
   [
-    "Compliance: Swedish VAT, EU distance-selling and DAC7 platform reporting for qualifying sellers",
-    "Consumer rights for traders kept current",
-    "Operational reporting with an exception list, not a data dump"
+    "Swedish VAT, DAC7 reporting and Skatteverket records kept straight",
+    "Consumer rights honoured when you trade as a business",
+    "Feedback answered calmly; patterns fixed at source"
   ]
 ];
 
@@ -380,16 +380,16 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "The actual item from every side, in daylight",
-    "Flaws, wear and repairs photographed close",
-    "Scale, labels, marks and serial-safe detail",
-    "Accessories and everything included in one frame"
+    "Whole object, base, back and interior in daylight",
+    "Hallmarks, signatures and factory marks in macro",
+    "Chips and crazing shown at the size buyers fear",
+    "Ruler or coin for scale on small silver"
   ],
   [
-    "Measurements shown, not merely claimed",
-    "Colour kept honest across fabric, wood and finish",
-    "Short working-condition clips for electronics and machines",
-    "No stock photos passed off as the used item for sale"
+    "True colour for glaze, enamel and textiles",
+    "Movement or mechanism photographed where safe",
+    "Short clip of a clock or record player working",
+    "Never a museum photograph standing in for your piece"
   ]
 ];
 
@@ -404,35 +404,35 @@ type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Opening Price",
     "items": [
-      "Price in Swedish kronor (SEK) against the local feed, fees included",
-      "Bundles where single items cannot carry an ad",
-      "Price drops planned, not begged in messages"
+      "Low enough to invite the first bid",
+      "Fixed price where value is already known",
+      "Postage visible before anyone bids"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Evidence",
     "items": [
-      "Actual-item photographs with flaws visible",
-      "Dimensions, materials and accessories up front",
-      "Location and availability kept current"
+      "Defects photographed, not confessed later",
+      "Measurements a collector can trust",
+      "Provenance only where documents exist"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Timing",
     "items": [
-      "Honest grading and attribution",
-      "Trader status declared where it applies",
-      "Payment and handover rules stated plainly"
+      "Endings when Swedish bidders are awake",
+      "Weekend discovery built into duration",
+      "Questions cleared before the last hour"
     ]
   },
   {
-    "title": "Follow-through",
+    "title": "Follow-Through",
     "items": [
-      "Fast replies in Swedish",
-      "Appointments confirmed, no-shows managed",
-      "Sold ads closed and buyers thanked"
+      "Payment instructions that match platform rules",
+      "Packing worthy of glass and ceramics",
+      "Tracking sent without being asked"
     ]
   }
 ];
@@ -449,38 +449,38 @@ const campaignTimeline = [
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Sweden Calendar",
+    "title": "Swedish Collecting Year",
     "items": [
-      "Christmas gifting, January clear-outs, spring hobby demand, summer holidays and autumn collecting",
-      "Stock photographed and priced before demand arrives",
-      "Collection and carrier capacity planned for peak"
+      "Julklapp hunting, January clear-outs, spring garden and hobby demand",
+      "Summer loppis finds catalogued for autumn auctions",
+      "Photography done weeks before peak endings"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing Mechanics",
+    "title": "Price Mechanics",
     "items": [
-      "Asking prices with local evidence",
-      "Renewal and price-drop cadence by category",
-      "Boosts only where margin survives"
+      "Opening bids set from completed evidence",
+      "Fixed-price lots for gift buyers in December",
+      "Upgrades only where two bidders plausibly exist"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Local Traffic",
+    "title": "Bidder Reach",
     "items": [
-      "Visibility by town across Stockholm, Gothenburg, Malmö and smaller Swedish towns",
-      "Seasonal words and photographs refreshed",
-      "No duplicate-ad spam across regions"
+      "Saved-search words in every title",
+      "Categories chosen as collectors browse them",
+      "No duplicate lots flooding one category"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Post-Peak Ledger",
     "items": [
-      "Net proceeds after fees, packing, travel and time",
-      "Sell-through by category and place",
-      "Learnings fed into the next season"
+      "Net after commission, upgrades, packing and postage",
+      "Unpaid bids and disputes counted honestly",
+      "Next season lotting changed by the evidence"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Eligibility, stock fit, local demand, fees, tax and logistics in Sweden. You keep the document either way."
+    "title": "Stock Triage",
+    "body": "We sort the shelves: auction, fixed price, bundle, or not Tradera at all."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Local prices and sell-through, plus a margin model with ad fees, boosts, packing, travel and disputes in it."
+    "title": "Valuation",
+    "body": "Completed prices and a fee model per category, so expectations are kronor, not hope."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month local calendar, with channel choice — classifieds, auction, marketplace or store — decided per line."
+    "title": "Lotting Plan",
+    "body": "A season of endings mapped around payday, jul and hobby peaks."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Swedish ads, actual-item photography and safe-sale routines fixed before any boost is bought."
+    "title": "Photograph and Write",
+    "body": "Swedish lot text and condition evidence prepared in batches."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Seasonal timing and selective visibility, inside category rules."
+    "title": "Live Auctions",
+    "body": "Questions, endings and unpaid bids managed daily while lots run."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Scams, no-shows and sell-through monitored weekly, then more towns or categories where the model works."
+    "title": "Learn and Relist",
+    "body": "Hammer prices reviewed; the next tranche lotted differently where needed."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Find out if you may sell here",
-    "fit": "Eligibility review first: private-versus-business seller status, Swedish account, identity and payout requirements, and category rules must be verified before volume is planned."
+    "goal": "Empty an estate sensibly",
+    "fit": "Triage, valuation and staged auctions instead of one chaotic clear-out."
   },
   {
-    "goal": "Clear bulky or used stock",
-    "fit": "Local pricing, collection routines and ads that answer the doorway question."
+    "goal": "Sell Swedish design well",
+    "fit": "Maker-led Swedish titles and marks photographed for collectors."
   },
   {
-    "goal": "Stop time-wasting messages",
-    "fit": "Dimensions, defects, place and terms in the ad, in Swedish."
+    "goal": "Stop unpaid bids eating time",
+    "fit": "Firm payment routines, relist rules and bidder screening."
   },
   {
-    "goal": "Price like the local feed",
-    "fit": "Evidence from Stockholm, Gothenburg, Malmö and smaller Swedish towns, in Swedish kronor (SEK)."
+    "goal": "Price silver and jewellery",
+    "fit": "Weight, hallmarks and completed evidence before the opening bid."
   },
   {
-    "goal": "Win a season",
-    "fit": "Stock ready for Christmas gifting, January clear-outs, spring hobby demand, summer holidays and autumn collecting."
+    "goal": "Trade lawfully at volume",
+    "fit": "Business status, VAT, DAC7 records and consumer terms in order."
   },
   {
-    "goal": "Sell safely",
-    "fit": "Payment verification, scam screening and handover rules on every sale."
+    "goal": "Reach bidders abroad",
+    "fit": "Tradera for Swedish demand, eBay or auction houses where the room is bigger."
   },
   {
-    "goal": "Stay lawful as a trader",
-    "fit": "Swedish VAT, EU distance-selling and DAC7 platform reporting for qualifying sellers, consumer rights and prohibited-goods checks."
+    "goal": "Clear low-value collections",
+    "fit": "Themed bundles whose postage maths still works."
   },
   {
-    "goal": "Choose the right channel",
-    "fit": "Classifieds for local and unique, checkout marketplaces and your store for repeatable new goods."
+    "goal": "Know what you actually netted",
+    "fit": "Commission, upgrades, packing and time in every report."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Classifieds-First Thinking",
-    "body": "We run Tradera as a auction and fixed-price consumer-to-consumer marketplace, not as a pretend web shop."
+    "title": "Auction Logic, Not Shop Logic",
+    "body": "Two bidders make a price; everything we do serves that moment."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Limits",
-    "body": "No guaranteed checkout, escrow or acceptance where none exists; we say so first."
+    "title": "Limits Stated First",
+    "body": "No promised escrow, acceptance or hammer price — ever."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Ad Discipline",
-    "body": "Condition, dimensions and defects treated as the product, not admin."
+    "title": "Condition Is the Product",
+    "body": "Chips and hallmarks documented like a saleroom would."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Standing",
-    "body": "Scams, disputes, flagged ads and no-shows monitored weekly."
+    "title": "Feedback Protected",
+    "body": "Disputes prevented in the lot text, not argued afterwards."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Local seasons planned while stock can still be photographed."
+    "title": "Ending-Time Discipline",
+    "body": "Swedish evenings and payday weekends, planned ahead."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Messages, viewings and sold items drive decisions, not views."
+    "title": "Completed-Price Evidence",
+    "body": "Estimates from sold lots, not asking-price fantasy."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net proceeds after fees, packing and time — less flattering, more useful."
+    "title": "Net-Kronor Reporting",
+    "body": "Fees and packing deducted before we call anything a result."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Classifieds, auctions, marketplaces and your own store, each used for what it is good at."
+    "title": "Right Room Advice",
+    "body": "Blocket, eBay, Bukowskis or Tradera — chosen per object."
   }
 ];
 
@@ -784,7 +784,7 @@ export default function TraderaSellerManagementPage() {
               The Problem
             </Pill>
             <h2>Tradera seller challenges we solve</h2>
-            <p className="lead">Most stalled sellers here have a trust or logistics problem dressed up as a marketing one. Collectors and bargain hunters who search in Swedish, compare condition closely and bid late will forgive a plain ad; they will not forgive a hidden defect.</p>
+            <p className="lead">A Tradera lot fails for saleroom reasons: the wrong opening bid, an ending at lunchtime on a Tuesday, a chip discovered on delivery, or a title no Swedish collector would type. Traffic is rarely the real problem.</p>
           </div>
           <div className="tdr-prob-grid">
             {problems.map((pr) => (
@@ -810,7 +810,7 @@ export default function TraderaSellerManagementPage() {
               What We Do
             </Pill>
             <h2>Our Tradera services</h2>
-            <p className="lead">Eight services in the order this channel judges you: eligibility and rules, honest Swedish ads, then discovery, selective boosts and safe sales.</p>
+            <p className="lead">From valuation to the parcel leaving with PostNord — eight pieces of work, sequenced the way an auction actually runs.</p>
           </div>
           <div className="tdr-services-grid">
             {services.map((sv) => (
@@ -833,7 +833,7 @@ export default function TraderaSellerManagementPage() {
               Operations
             </Pill>
             <h2>Swedish auction account management</h2>
-            <p className="lead">Daily operations for a auction and fixed-price consumer-to-consumer marketplace — fast Swedish replies, appointments, payment verification and no improvising when a stranger sends a link.</p>
+            <p className="lead">Live auctions need daily attention: bidder questions in Swedish, endings watched, payments verified and fragile lots packed properly. This is that rhythm, run for you.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="tdr-closing">The same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, with a classifieds safety gate in front of it.</p>
@@ -847,8 +847,8 @@ export default function TraderaSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Listings, ads &amp; condition optimization</h2>
-            <p className="lead">Condition, dimensions, defects, location and terms are the listing. In used and local trade, missing detail is not a conversion leak; it is the dispute, scheduled.</p>
+            <h2>How to sell on Tradera, run daily</h2>
+            <p className="lead">How to sell on Tradera well comes down to the lot itself — maker, marks, measurements and defects. Tradera seller fees are the smaller cost; a returned ceramic is the bigger one.</p>
           </div>
           <div className="tdr-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function TraderaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="tdr-closing">On many ads we review, the defects and dimensions live only in the seller's head. Putting them in the Swedish ad is safer and better converting.</p>
+          <p className="tdr-closing">Most disputes we audit were visible in the object and absent from the listing. Photographing the flaw is cheaper than refunding the lot.</p>
         </div>
       </section>
 
@@ -870,7 +870,7 @@ export default function TraderaSellerManagementPage() {
               Organic
             </Pill>
             <h2>Tradera search &amp; local visibility</h2>
-            <p className="lead">Discovery is Swedish search, categories, filters and place. Words must match how buyers in Sweden actually look, not how a catalogue names things.</p>
+            <p className="lead">Collectors run saved searches for makers and Swedish material words. If your title misses their vocabulary, the auction happens without them.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="tdr-closing">Local classifieds search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -885,7 +885,7 @@ export default function TraderaSellerManagementPage() {
               Paid
             </Pill>
             <h2>Tradera boosts &amp; paid visibility</h2>
-            <p className="lead">Paid visibility here means boosts and renewals, not a media plan. Timing, price and the first photograph usually beat spend.</p>
+            <p className="lead">Upgrades can surface a lot, but they cannot create a second bidder for something nobody collects. We spend where bidder depth already exists.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="tdr-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; here, restraint is the skill.</p>
@@ -899,8 +899,8 @@ export default function TraderaSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Actual-item photography &amp; creative</h2>
-            <p className="lead">Photographs must show the actual item, flaws included. Eight asset types below — illustrative pool photography, not platform screenshots — in the order they usually matter.</p>
+            <h2>Tradera seller fees and paid upgrades, kept in proportion</h2>
+            <p className="lead">Eight kinds of evidence photograph, from hallmarks to scale. Illustrative pool photography below — your lots are always shot as themselves.</p>
           </div>
           <div className="tdr-tiles-grid">
             {creativeTiles.map((t) => (
@@ -929,7 +929,7 @@ export default function TraderaSellerManagementPage() {
               Conversion
             </Pill>
             <h2>Conversion from view to safe sale</h2>
-            <p className="lead">You do not control a universal checkout, so conversion is upstream: the right town, an honest price, complete detail and a reply while the buyer still cares.</p>
+            <p className="lead">Conversion here is a contest: enough of the right Swedes watching, trusting the condition, and free at the closing hour to bid against each other.</p>
           </div>
           <div className="tdr-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function TraderaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="tdr-closing tdr-closing-navy">A fairly priced item collected tomorrow is worth more than a proud price and forty messages. Honest detail and fast replies quietly out-earn boosts.</p>
+          <p className="tdr-closing tdr-closing-navy">One honest macro shot of a hairline does more for the final price than any upgrade. Bidders pay for certainty.</p>
         </div>
       </section>
 
@@ -965,7 +965,7 @@ export default function TraderaSellerManagementPage() {
               Trust &amp; Safety
             </Pill>
             <h2>Operations, scams &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Scams, no-shows, flagged ads and disputes affect proceeds far more than view counts.</p>
+            <p className="lead">Unpaid bids, fake payment messages and removed lots decide your net far more than watcher counts. We monitor all three.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -979,7 +979,7 @@ export default function TraderaSellerManagementPage() {
               Campaigns
             </Pill>
             <h2>Seasons, towns &amp; local peaks</h2>
-            <p className="lead">The calendar runs on Christmas gifting, January clear-outs, spring hobby demand, summer holidays and autumn collecting — planned with stock photographed and collection capacity ready.</p>
+            <p className="lead">Julklapp season, January clear-outs, spring hobbies and autumn collecting — with lots photographed long before the evenings that matter.</p>
           </div>
           <div className="tdr-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function TraderaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="tdr-closing">Local peaks are won on stock photographed and priced weeks earlier, not on ads written during the rush in Sweden.</p>
+          <p className="tdr-closing">December hammer prices are earned in October, when the lots were catalogued and the endings booked.</p>
         </div>
       </section>
 
@@ -1011,7 +1011,7 @@ export default function TraderaSellerManagementPage() {
               How It Works
             </Pill>
             <h2>Our Tradera growth process</h2>
-            <p className="lead">Six steps, with eligibility and channel fit deliberately first. Photographing stock you may not lawfully sell is money spent in the wrong order.</p>
+            <p className="lead">Six stages, beginning with triage — because deciding what should never be auctioned saves more money than any listing trick.</p>
           </div>
           <div className="tdr-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function TraderaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="tdr-closing">Boosting a vague or unlawful ad only gets it flagged faster. Eligibility and evidence come first.</p>
+          <p className="tdr-closing">Promoting a vague lot only shows the vagueness to more people. Evidence first, upgrades second.</p>
         </div>
       </section>
 
@@ -1034,7 +1034,7 @@ export default function TraderaSellerManagementPage() {
               Fit
             </Pill>
             <h2>Tradera services by business goal</h2>
-            <p className="lead">Start from the outcome: a lawful launch, cleared bulky stock, or fewer messages that go nowhere.</p>
+            <p className="lead">Estates, collections, silver, design or a trader going lawful — start from the job the auction must do.</p>
           </div>
           <div className="tdr-compare-head">
             <h4>Business goal</h4>
@@ -1057,7 +1057,7 @@ export default function TraderaSellerManagementPage() {
               Why Us
             </Pill>
             <h2>Why choose us for Tradera</h2>
-            <p className="lead">Eight reasons you can check. Ask us what we would refuse to list here, and why — that answer tells you more than a portfolio.</p>
+            <p className="lead">Ask us which of your objects we would send to Bukowskis or eBay instead. That answer shows how we think.</p>
           </div>
           <div className="tdr-why-grid">
             {whyUs.map((w) => (
@@ -1078,7 +1078,7 @@ export default function TraderaSellerManagementPage() {
               Proof
             </Pill>
             <h2>Tradera results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for collectibles, jewellery, ceramics, watches, fashion, media, hobby items and quality used goods in Sweden — directional outcomes only, never guaranteed sales, prices or acceptance. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative patterns from Swedish ceramics, mixed estates and hobby stock — directional only, never a promised hammer price. Full write-ups on the case studies page.</p>
           </div>
           <div className="tdr-case-grid">
             {cases.map((c) => (
@@ -1133,7 +1133,7 @@ export default function TraderaSellerManagementPage() {
               FAQs
             </Pill>
             <h2>Tradera FAQs</h2>
-            <p className="lead">Eight questions that come up in most Tradera conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">Fees, eligibility, DAC7 and unpaid bids — the questions Swedish sellers actually ask. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1143,7 +1143,7 @@ export default function TraderaSellerManagementPage() {
       <section className="section tdr-page final-cta-blue tdr-cta">
         <div className="container">
           <h2>Put the right lots in front of Swedish bidders</h2>
-          <p className="lead">Book a Tradera audit. We will review eligibility, stock fit, Swedish ads, local pricing, fees, tax, shipping and scam exposure, and tell you which lines belong here, which belong on a checkout marketplace and which two things to fix first — whether or not you hire us.</p>
+          <p className="lead">Book a Tradera audit. We will value a sample of your stock against completed lots, check seller status, fees, VAT and postage maths, and tell you what to auction, what to fix-price and what belongs in a different room — whether or not you hire us.</p>
           <div className="btn-row tdr-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Tradera audit

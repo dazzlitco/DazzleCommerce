@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "SSENSE Seller Management Agency | Designer Fashion Growth",
-  description: "SSENSE seller management for designer and streetwear brands: buying-team readiness, editorial presentation, seasonal drops, sale cadence and full-price sell-through.",
+  title: "SSENSE Seller Management | Designer Fashion Agency",
+  description: "SSENSE seller management for approved designer and streetwear brands: buyer case, drops and markdown discipline. Get an honest readiness audit.",
   alternates: { canonical: "https://dazzlecommerce.com/ssense-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ssense-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "SSENSE Seller Management Agency | Designer Fashion Growth",
-    description: "SSENSE seller management for designer and streetwear brands: buying-team readiness, editorial presentation, seasonal drops, sale cadence and full-price sell-through.",
+    title: "SSENSE Seller Management | Designer Fashion Agency",
+    description: "SSENSE seller management for approved designer and streetwear brands: buyer case, drops and markdown discipline. Get an honest readiness audit.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SSENSE Seller Management Agency | Designer Fashion Growth",
-    description: "SSENSE seller management for designer and streetwear brands: buying-team readiness, editorial presentation, seasonal drops, sale cadence and full-price sell-through.",
+    title: "SSENSE Seller Management | Designer Fashion Agency",
+    description: "SSENSE seller management for approved designer and streetwear brands: buyer case, drops and markdown discipline. Get an honest readiness audit.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on SSENSE?",
-    "a": "No. SSENSE is a curated designer retailer that buys through its own team, and brand acceptance, category access and seasonal assortment sit with SSENSE. We prepare the brand case, assortment and presentation file so you present credibly, but we cannot guarantee being stocked or a start date."
+    "q": "How to sell on SSENSE if there is no seller portal?",
+    "a": "Correct — there is no open marketplace to join. How to sell on SSENSE means being bought by its Montreal team: a point of view their audience recognises, credible distribution, sharp pricing and production that delivers drops on time. We build the case; SSENSE decides."
   },
   {
-    "q": "How do SSENSE fees and terms work?",
-    "a": "Terms depend on the wholesale partnership agreed, and margin, markdown arrangements, delivery and returns vary by brand and category. We model net margin per style on the actual terms offered before any seasonal buy is committed, rather than quoting generic rates."
+    "q": "What are SSENSE seller fees in practice?",
+    "a": "SSENSE seller fees are not a public commission table. Brands usually trade wholesale or on negotiated terms, so count wholesale margin, freight, samples, content, markdown and return arrangements in the signed agreement — and verify current buying and payment terms before committing production."
   },
   {
-    "q": "What brands fit SSENSE best?",
-    "a": "Designer and streetwear labels with a distinct point of view and seasonal depth — the pieces its audience cannot find identically everywhere else. If your range has no clear cultural edit, we will tell you before you spend on an approach."
+    "q": "Who can sell on SSENSE — what is the eligibility?",
+    "a": "Approved designer, streetwear and avant-garde brands the buyers select for menswear, womenswear and everything else their culture-led edit carries. Grey-market resellers and copycat labels are not eligible, and acceptance can never be promised."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually presentation and comparison: thin fit detail, imagery that clashes with the grid, missing sizes, or price architecture that loses against neighbouring labels. Designer shoppers compare quickly, and listings that withhold detail get skipped."
+    "q": "SSENSE, Farfetch, Dover Street or your own drop?",
+    "a": "SSENSE brings a young, fashion-literate global audience and editorial credibility; Farfetch brings breadth; your own site keeps margin and data. Sequence them so a sale event in one place does not torch full price everywhere."
   },
   {
-    "q": "Who handles fulfilment, returns and customer care?",
-    "a": "That depends on the partnership model agreed with SSENSE, but service standards are designer-retail grade either way. We coordinate deliveries, content supply, returns analysis and presentation monitoring so promises made on the listing are kept."
+    "q": "Why does the sale cadence matter so much?",
+    "a": "Their customer is trained to watch markdown. If your core styles drop early and deep, full-price demand evaporates next season. Buy depth, exclusives and markdown guardrails are negotiated before stock ships."
   },
   {
-    "q": "What do we need ready before approaching?",
-    "a": "Expect brand credentials, seasonal line sheets and pricing, imagery to standard, and accurate product and delivery data to be evidenced during discussions. We map them for your range before approaching rather than discovering gaps mid-process."
+    "q": "What content actually moves product here?",
+    "a": "Editorial context, styling that mixes you with the right neighbours, and honest fit information. A sterile packshot beside Rick Owens and Maison Margiela is invisible; a point of view is not."
   },
   {
-    "q": "Who owns the brand relationship and catalogue?",
-    "a": "You do, always. The brand, catalogue and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Who ships, and what about duties?",
+    "a": "SSENSE runs the customer order, shipping and returns under your agreement, with cross-border duties handled in their checkout model. Your exposure is inbound compliance, labelling and landing stock in Canada or their nominated hub on time."
   },
   {
-    "q": "Can you run SSENSE alongside other designer channels?",
-    "a": "Yes. One catalogue and stock pool can serve several designer channels, with pricing, exclusives and sale cadence planned so channels do not undercut each other. See our Grailed and platforms pages for the wider picture."
+    "q": "Is our brand too commercial or too strange?",
+    "a": "Both can work if the audience logic is clear. What fails is the middle: expensive basics with no cultural reason to exist. We will tell you which side of that line you sit on."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "SSENSE Account Management",
-    "body": "Brand case, seasonal assortment planning and the trading rhythm once stocked.",
+    "title": "Buyer Case and Positioning",
+    "body": "Distribution, sell-through elsewhere, cultural proof and price ladder packaged for a Montreal buying team.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, sizing and imagery completed to editorial standard."
+    "title": "Drop Architecture",
+    "body": "Core, statement and collaboration pieces separated so sale never eats the icons first."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "SSENSE SEO & Discovery",
-    "body": "Keyword and designer-search research for how shoppers browse categories and edits.",
+    "title": "Editorial Visibility",
+    "body": "Styling, features and category presence aimed at readers who arrive for culture and leave with sneakers.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Sale Cadence",
-    "body": "Sale-period planning where eligible, modelled against net margin and brand equity.",
+    "title": "Sale Cadence Planning",
+    "body": "Markdown windows, depth and exclusions agreed before the season, not discovered on the site.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Drop, Capsule & Exclusive Planning",
-    "body": "Seasonal drops, capsules and exclusive pieces timed to the buy."
+    "title": "Drop Calendar",
+    "body": "Fashion weeks, collaboration dates, back-to-school streetwear and holiday gifting mapped to production."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Grid-ready product imagery and editorial content that holds its own beside global labels.",
+    "title": "Content With a Point of View",
+    "body": "Lookbook, detail and on-body imagery that survives beside avant-garde neighbours.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Fit clarity, size availability and styling that complete designer baskets.",
+    "title": "Full-Price Defence",
+    "body": "Scarcity, exclusives and fit certainty for an audience that knows exactly when sale starts.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by style, size and season, plus a route across designer channels.",
+    "title": "Season Autopsy",
+    "body": "What sold full price, what waited for markdown, and what to stop making for this door.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Audience Fit",
     "items": [
-      "Designer and category search behaviour among SSENSE shoppers",
-      "Competitor label assortment and price analysis in the mix",
-      "Category, attribute and imagery requirement mapping"
+      "Neighbours your customer already wears",
+      "Price points the SSENSE reader accepts without sale",
+      "Menswear, womenswear or genuinely unisex demand"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Truth",
     "items": [
-      "Titles with designer, style and key fabric detail clear",
-      "Fit, sizing and model-worn guidance stated plainly",
-      "Provenance, care and composition information complete",
-      "Copy written for shoppers comparing across designer edits"
+      "Oversized, cropped or true-to-size — said plainly",
+      "Fabric weight and hardware described, not hyped",
+      "Model measurements and size worn",
+      "Care and origin complete for customs and clients"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Drop Shape",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, material",
-      "Category placement matched to SSENSE edit architecture",
-      "Imagery standards for white-grid comparison",
-      "Seasonal architecture, carryover icons versus seasonal pieces"
+      "Icons deep, experiments shallow, collabs ring-fenced",
+      "Colour exclusives where production allows",
+      "Footwear size curves by region",
+      "Carryovers protected from constant markdown"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "In-Season Moves",
     "items": [
-      "Sell-through tracking by style, size and season",
-      "Returns-reason analysis feeding listing fixes",
-      "Slow style re-presentation and next-buy planning",
-      "Continuous updates on a documented cycle"
+      "Broken sizes and heat styles flagged early",
+      "Reorder or transfer cases with data",
+      "Returns reasons turned into fit copy",
+      "Sale list checked style by style"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — brand file, presentation and seasonal assortment plan",
-    "Catalogue maintenance, sizing data and seasonal refreshes included",
-    "Pricing and competitor monitoring across designer platforms"
+    "Purchase orders and ship windows tracked weekly",
+    "Inbound compliance for Canada and nominated hubs",
+    "Barcodes, labelling and carton specs exact"
   ],
   [
-    "Delivery-window and shipment coordination to agreed standards",
-    "Operational monitoring — sell-through, returns and size availability",
-    "Content and imagery supply aligned to each seasonal drop"
+    "Samples and content delivered before drops",
+    "Collaboration embargoes honoured to the hour",
+    "Currency and duty assumptions checked per region"
   ],
   [
-    "Capsule, exclusive and sale-period maintenance",
-    "Performance reporting on sell-through, returns and net margin by season",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Quality claims answered with production evidence",
+    "Buyer updates short, numeric and on time",
+    "Season ledger: ordered, shipped, sold, marked down"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from designer shopper search behaviour",
-    "Title optimization with designer and style terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Designer page with an actual point of view",
+    "Category and filter data flawless",
+    "Styling neighbours chosen deliberately"
   ],
   [
-    "Category and edit placement done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Size availability as a standing visibility input"
+    "New-drop timing matched to stock reality",
+    "Search terms the culture uses, not internal codes",
+    "Editorial hooks pitched with product ready"
   ],
   [
-    "Price position against comparable designer platforms",
-    "Seasonal content refreshed ahead of new-season drops",
-    "Competitor tracking across designer marketplaces and retailers"
+    "Rival drops watched weekly",
+    "Footwear and denim fit words precise",
+    "No hype copy the garment cannot cash"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Sale-period offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Capsule and exclusive support separated from evergreen trading"
+    "Sponsored or co-op placements only as offered",
+    "Collaboration launches supported, not bannered",
+    "Private sale and public markdown kept distinct"
   ],
   [
-    "Campaign timing built around drops, sale and gifting peaks",
-    "Editorial-grade creative and copy for every event",
-    "Launch support for new labels entering the mix"
+    "Fashion week and holiday drops pre-built",
+    "Exclusives held back from early sale",
+    "Markdown depth modelled before shipping"
   ],
   [
-    "Discount depth modelled against returns rate and brand equity",
-    "Channel-level budget split across SSENSE and other designer channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Wholesale margin versus own-site drop compared",
+    "Spend weighed against Farfetch and direct hype",
+    "Judged on full-price units and cultural heat"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Sell-through and size-availability monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Delivery-window and shipment performance tracking"
+    "Ship-window punctuality by drop",
+    "Defects and sizing complaints by style",
+    "Returns watched on experimental fits"
   ],
   [
-    "Returns tracking with cause analysis by style and size",
-    "Stock and sell-through monitoring by season",
-    "Pricing monitoring across designer competitors"
+    "Price parity and grey-market leaks policed",
+    "Content rejections fixed at source",
+    "Payment and terms status verified each season"
   ],
   [
-    "Product-data and imagery standard maintenance",
-    "Sale-period and drop calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Customs, origin and labelling current",
+    "Embargo and exclusivity breaches prevented",
+    "Exceptions raised before buyers find them"
   ]
 ];
 
@@ -380,16 +380,16 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Grid-ready hero imagery, not just wholesale packshots",
-    "Fit, fabric and scale detail that prevents returns",
-    "On-model and flat-lay sets for every key style",
-    "Styling context for editorial and edit placement"
+    "On-body, styled with believable neighbours",
+    "Silhouette and drape in motion",
+    "Hardware, stitching and print in macro",
+    "Sneakers on foot, sole and profile"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Drop and sale-period campaign creative",
-    "Brand presentation maintained to editorial standard",
-    "Short styling clips for feature-led pieces"
+    "Denim wash under honest light",
+    "Oversized fits shown oversized",
+    "Lookbook frames editorial can actually use",
+    "No runway fantasy hiding production fabric"
   ]
 ];
 
@@ -404,35 +404,35 @@ type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Cultural Reason",
     "items": [
-      "Price against comparable designer platforms",
-      "Assortment architecture, icons beside seasonal heroes",
-      "Sale depth planned, not panicked"
+      "A silhouette or story nobody else owns",
+      "Neighbours that flatter, not swallow",
+      "Drops that feel like events"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Fit Honesty",
     "items": [
-      "Imagery that survives white-grid comparison",
-      "Fit, fabric and sizing clarity",
-      "Size availability kept honest in peak"
+      "Oversized means oversized, in centimetres",
+      "Model size on every look",
+      "Fabric weight before adjectives"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Scarcity",
     "items": [
-      "Delivery promises kept season after season",
-      "Returns process explained before purchase",
-      "Quality and provenance stated plainly"
+      "Depth matched to real heat",
+      "Exclusives worth queueing for",
+      "Carryovers kept off early sale"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Timing",
     "items": [
-      "Seasonal drops shoppers return for",
-      "Exclusives and capsules that reward loyal shoppers",
-      "Point of view that earns the second purchase"
+      "Drops landed before the moment",
+      "Markdown guardrails pre-agreed",
+      "Reorders while heat still exists"
     ]
   }
 ];
@@ -449,38 +449,38 @@ const campaignTimeline = [
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Designer Calendar",
+    "title": "Culture Calendar",
     "items": [
-      "Drops, sale and gifting peaks planned ahead",
-      "Assortments built around seasonal demand",
-      "Delivery planning against drop and peak demand"
+      "Fashion weeks, collabs, campus streetwear, holidays",
+      "Drops timed to conversation, not warehouse convenience",
+      "Sale seasons planned as controlled release"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Markdown Mechanics",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by style, not blanket cuts",
-      "Price monitoring across designer channels during sale"
+      "Exclusions and depth negotiated up front",
+      "Icons protected, experiments cleared",
+      "Own-site price parity defended"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Editorial Hooks",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-label support inside event traffic"
+      "Features pitched with stock behind them",
+      "Styling stories for new silhouettes",
+      "Community moments without cringe"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Season",
+    "title": "Autopsy",
     "items": [
-      "Net margin after wholesale terms and returns",
-      "Sell-through quality from sale-period buyers",
-      "Learnings fed into the next seasonal buy"
+      "Full-price versus sale units by style",
+      "Returns and fit lessons",
+      "Next drop cut accordingly"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Partnership readiness, edit fit, catalogue quality, pricing, imagery, delivery capability and returns. You keep the document either way."
+    "title": "Point-of-View Audit",
+    "body": "Would their reader care, and can production prove it?"
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Designer keyword research, competitor mix analysis, plus a margin model with wholesale terms and returns in it."
+    "title": "Neighbour Mapping",
+    "body": "Who you sit beside, at what price, with what gap to fill."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the fashion calendar, with named owners and target metrics."
+    "title": "Drop Case",
+    "body": "Assortment, exclusives, content and markdown guardrails for season one."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and fit detail before pushing promotions."
+    "title": "Approach",
+    "body": "Samples and story prepared; acceptance never promised."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Sale cadence, capsules and visibility timed to season, scaled into demand."
+    "title": "Land the Drop",
+    "body": "Compliance, content and stock on time, embargoes intact."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Sell-through, delivery and returns monitored weekly, then scaling — more categories, or adjacent designer channels."
+    "title": "Earn Season Two",
+    "body": "Full-price evidence reviewed before the next buy."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get stocked and launch",
-    "fit": "Partnership readiness — brand case, seasonal assortment and presentation file."
+    "goal": "Become buyable",
+    "fit": "Cultural proof, prices and delivery record in one case."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — fit guidance, imagery, titles and variants."
+    "goal": "Launch a collaboration",
+    "fit": "Embargo, depth and content planned like a drop."
   },
   {
-    "goal": "Improve platform discovery",
-    "fit": "SSENSE SEO plus category placement and attribute completeness."
+    "goal": "Stop sale training your customer",
+    "fit": "Exclusions, scarcity and parity negotiated early."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Sell experimental fits",
+    "fit": "Centimetres and honest styling instead of hype."
   },
   {
-    "goal": "Win sale season",
-    "fit": "Stock, content and offer planning for seasonal sale periods."
+    "goal": "Reach young global demand",
+    "fit": "Editorial and category presence where they browse."
   },
   {
-    "goal": "Protect the next buy",
-    "fit": "Sell-through discipline, delivery windows and presentation kept to standard."
+    "goal": "Protect your own site",
+    "fit": "Channel roles so SSENSE heat feeds direct margin."
   },
   {
-    "goal": "Clear slow styles",
-    "fit": "Markdown cadence, re-presentation and next-buy planning for aged stock."
+    "goal": "Fix footwear curves",
+    "fit": "Sizes by region, not one global guess."
   },
   {
-    "goal": "Expand across designer channels",
-    "fit": "Multi-channel strategy across SSENSE, Grailed and your own store on one catalogue plan."
+    "goal": "Decide if you belong here",
+    "fit": "Commercial, strange or the dangerous middle — told plainly."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-gem",
-    "title": "Editorial Grid Focus",
-    "body": "SSENSE shoppers compare on designer, point of view and presentation, and we build listings that win that comparison."
+    "title": "No Portal Fiction",
+    "body": "SSENSE buys brands; we prepare you to be bought."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Stocking decisions sit with the SSENSE buying team; we prepare you properly and say so before you spend anything."
+    "title": "Acceptance Never Promised",
+    "body": "The Montreal team decides, and we say so."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Seasonal Assortment Discipline",
-    "body": "The buy treated as conversion work, not admin."
+    "title": "Sale-Cadence Literacy",
+    "body": "Markdown is a design decision, made before shipping."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect the Next Buy",
-    "body": "Sell-through, delivery and returns monitored weekly, because buyers reorder what performs."
+    "title": "Culture Over Keywords",
+    "body": "Neighbours and editorial beat search tricks here."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Fashion Calendar Discipline",
-    "body": "Drops and sale periods planned well ahead rather than reactively."
+    "title": "Fit in Centimetres",
+    "body": "Avant-garde still has to fit a body."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Terms Verified",
+    "body": "Buying and payment conditions checked every season."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after wholesale terms and returns — less flattering, more useful."
+    "title": "Direct Channel Protected",
+    "body": "Heat here should not burn margin at home."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "SSENSE alongside Grailed and your own store, with catalogue and pricing kept in harmony."
+    "title": "Blunt Positioning",
+    "body": "If you are the expensive middle, you will hear it."
   }
 ];
 
@@ -784,7 +784,7 @@ export default function SsenseSellerManagementPage() {
               The Problem
             </Pill>
             <h2>SSENSE brand challenges we solve</h2>
-            <p className="lead">SSENSE rewards brands with a distinct point of view, clean seasonal delivery and product that reads instantly in an editorial grid. Most stalled approaches have a positioning or presentation problem long before product quality is the issue.</p>
+            <p className="lead">SSENSE rejects or quietly buries brands with no cultural reason to exist: expensive basics, timid fits, distribution everywhere, and core styles that hit sale before the audience learned the name.</p>
           </div>
           <div className="ssn-prob-grid">
             {problems.map((pr) => (
@@ -810,7 +810,7 @@ export default function SsenseSellerManagementPage() {
               What We Do
             </Pill>
             <h2>Our SSENSE services</h2>
-            <p className="lead">Eight services covering the whole designer wholesale partnership. With SSENSE, buying-team fit, point of view and grid presentation gate everything else, so that is where the work starts.</p>
+            <p className="lead">Eight jobs from buyer case to season autopsy, built around drops and markdown discipline.</p>
           </div>
           <div className="ssn-services-grid">
             {services.map((sv) => (
@@ -833,7 +833,7 @@ export default function SsenseSellerManagementPage() {
               Operations
             </Pill>
             <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Seasonal delivery discipline and grid presentation quality are the two things that most often hold a brand back.</p>
+            <p className="lead">Ship windows, Canadian inbound compliance, embargoes and content deadlines — the machinery behind a clean drop.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="ssn-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to SSENSE.</p>
@@ -847,8 +847,8 @@ export default function SsenseSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because buying-team judgement and grid comparison both assess the listing before the shopper does.</p>
+            <h2>How to sell on SSENSE: drops, not dashboards</h2>
+            <p className="lead">How to sell on SSENSE is a data and silhouette problem before it is marketing. SSENSE seller fees are negotiated terms; bad fit copy is a returns bill you choose.</p>
           </div>
           <div className="ssn-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function SsenseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssn-closing">On the last few designer catalogues we reviewed, most listings had no proper fit guidance. Adding it is usually free conversion and fewer returns.</p>
+          <p className="ssn-closing">Oversized without centimetres is just a surprise in a box. Precise fit language outsells adjectives.</p>
         </div>
       </section>
 
@@ -870,7 +870,7 @@ export default function SsenseSellerManagementPage() {
               Organic
             </Pill>
             <h2>SSENSE search &amp; organic visibility</h2>
-            <p className="lead">SSENSE discovery mixes designer search, category browsing, editorial features and sale events. Keywords alone address one of four.</p>
+            <p className="lead">Readers arrive through editorial, designers and categories. Being styled beside the right neighbours is the search strategy.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="ssn-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -885,7 +885,7 @@ export default function SsenseSellerManagementPage() {
               Paid
             </Pill>
             <h2>SSENSE advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around SSENSE centre on sale cadence, editorial features and sponsored visibility where eligible. Timing them to the fashion calendar matters more than spend.</p>
+            <p className="lead">Promotion here is drops, collaborations and controlled markdown. There is no keyword auction to hide in.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="ssn-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -899,8 +899,8 @@ export default function SsenseSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in designer comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>SSENSE seller fees, terms and the sale cadence</h2>
+            <p className="lead">Eight image types for a fashion-literate audience. Illustrative pool photography below; your drop is shot as itself.</p>
           </div>
           <div className="ssn-tiles-grid">
             {creativeTiles.map((t) => (
@@ -929,7 +929,7 @@ export default function SsenseSellerManagementPage() {
               Conversion
             </Pill>
             <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on SSENSE, grid presentation, size availability and point of view do much of the selling.</p>
+            <p className="lead">SSENSE owns checkout and shipping. You own the reason a twenty-something in Seoul or Toronto pays full price today instead of waiting.</p>
           </div>
           <div className="ssn-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function SsenseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssn-closing ssn-closing-navy">A brand that only trades deep in sale quietly trains shoppers to wait. Building full-price demand is often worth more than deeper discounts.</p>
+          <p className="ssn-closing ssn-closing-navy">Their customer can smell an early markdown coming. Scarcity and exclusions are what keep full price believable.</p>
         </div>
       </section>
 
@@ -965,7 +965,7 @@ export default function SsenseSellerManagementPage() {
               Health
             </Pill>
             <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Sell-through, delivery performance and returns outcomes affect buyer confidence and the next seasonal buy directly.</p>
+            <p className="lead">Punctuality, defects, parity leaks and terms status — monitored like the reorder depends on it, because it does.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -979,7 +979,7 @@ export default function SsenseSellerManagementPage() {
               Campaigns
             </Pill>
             <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The designer calendar concentrates around seasonal drops, sale cadence, gifting peaks and exclusive capsules. Planning assortment and deliveries around them decides a large share of the year.</p>
+            <p className="lead">Fashion weeks, collaborations, campus demand and holidays, with sale treated as a controlled release rather than weather.</p>
           </div>
           <div className="ssn-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function SsenseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssn-closing">Peak moments are won on assortment and catalogue preparation, not last-minute price cuts. Treating sale season as a normal month is the common mistake.</p>
+          <p className="ssn-closing">A drop that lands after the conversation is just stock. Timing is production planning, not social posting.</p>
         </div>
       </section>
 
@@ -1011,7 +1011,7 @@ export default function SsenseSellerManagementPage() {
               How It Works
             </Pill>
             <h2>Our SSENSE growth process</h2>
-            <p className="lead">Six steps. Buying-team fit, point of view and catalogue quality sit at the front, because nothing else can start until the brand is stocked and products are shoppable.</p>
+            <p className="lead">Six stages starting with point of view, because buyers forgive small brands many things except dullness.</p>
           </div>
           <div className="ssn-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function SsenseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssn-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="ssn-closing">Hype cannot rescue a rail with no gap to fill. Position, then promote.</p>
         </div>
       </section>
 
@@ -1034,7 +1034,7 @@ export default function SsenseSellerManagementPage() {
               Fit
             </Pill>
             <h2>SSENSE services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <p className="lead">First buy, collaboration, sale discipline or footwear curves — name the season's job.</p>
           </div>
           <div className="ssn-compare-head">
             <h4>Business goal</h4>
@@ -1057,7 +1057,7 @@ export default function SsenseSellerManagementPage() {
               Why Us
             </Pill>
             <h2>Why choose us for SSENSE</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <p className="lead">Ask us whether you are commercial, strange, or the dangerous middle. The answer decides everything.</p>
           </div>
           <div className="ssn-why-grid">
             {whyUs.map((w) => (
@@ -1078,7 +1078,7 @@ export default function SsenseSellerManagementPage() {
               Proof
             </Pill>
             <h2>SSENSE results &amp; case studies</h2>
-            <p className="lead">Three designer brands with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative patterns from streetwear, avant-garde womenswear and footwear — directional only, never promised acceptance. Full write-ups on the case studies page.</p>
           </div>
           <div className="ssn-case-grid">
             {cases.map((c) => (
@@ -1133,7 +1133,7 @@ export default function SsenseSellerManagementPage() {
               FAQs
             </Pill>
             <h2>SSENSE FAQs</h2>
-            <p className="lead">Eight questions that come up in most SSENSE conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">Eligibility, terms, markdown and duties, straight. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1143,7 +1143,7 @@ export default function SsenseSellerManagementPage() {
       <section className="section ssn-page final-cta-blue ssn-cta">
         <div className="container">
           <h2>Find out what your brand could do on SSENSE</h2>
-          <p className="lead">Book an SSENSE audit. We will review partnership readiness, edit fit, catalogue quality, pricing, imagery, delivery capability and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <p className="lead">Book an SSENSE readiness audit. We will map your neighbours, prices, drop shape and markdown exposure, verify what terms to check, and tell you whether to approach Montreal now or build heat elsewhere first — whether or not you hire us.</p>
           <div className="btn-row ssn-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a SSENSE audit

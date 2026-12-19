@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "MadeiraMadeira Seller Management Agency | Brazil Home & Furniture",
-  description: "MadeiraMadeira marketplace seller management in Brazil: Portuguese furniture catalogue, CNPJ and nota fiscal readiness, bulky logistics, assembly clarity and campaigns.",
+  title: "MadeiraMadeira Seller Management | Brazil Home Agency",
+  description: "MadeiraMadeira seller management: CNPJ onboarding, cubic freight, assembly clarity and damage control. See which states your furniture profits in.",
   alternates: { canonical: "https://dazzlecommerce.com/madeiramadeira-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/madeiramadeira-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "MadeiraMadeira Seller Management Agency | Brazil Home & Furniture",
-    description: "MadeiraMadeira marketplace seller management in Brazil: Portuguese furniture catalogue, CNPJ and nota fiscal readiness, bulky logistics, assembly clarity and campaigns.",
+    title: "MadeiraMadeira Seller Management | Brazil Home Agency",
+    description: "MadeiraMadeira seller management: CNPJ onboarding, cubic freight, assembly clarity and damage control. See which states your furniture profits in.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "MadeiraMadeira Seller Management Agency | Brazil Home & Furniture",
-    description: "MadeiraMadeira marketplace seller management in Brazil: Portuguese furniture catalogue, CNPJ and nota fiscal readiness, bulky logistics, assembly clarity and campaigns.",
+    title: "MadeiraMadeira Seller Management | Brazil Home Agency",
+    description: "MadeiraMadeira seller management: CNPJ onboarding, cubic freight, assembly clarity and damage control. See which states your furniture profits in.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Do we need a Brazilian company to sell on MadeiraMadeira?",
-    "a": "Plan on a local structure: CNPJ, tax registrations, nota fiscal capability, Brazilian banking and stock held or manufactured locally. Exact onboarding terms are MadeiraMadeira's to confirm; we would not build a furniture plan on an unconfirmed cross-border route."
+    "q": "How to sell on MadeiraMadeira?",
+    "a": "Register your Brazilian company, pass category and document review, integrate catalogue, stock and nota fiscal, then prove you can deliver bulky goods at the promised prazo. How to sell on MadeiraMadeira profitably is freight, assembly clarity and damage control."
   },
   {
-    "q": "Why is bulky logistics the central question?",
-    "a": "A wardrobe is not a parcel. Freight cost and lead time vary enormously across Brazil, damage rates follow packaging quality, and returns of assembled furniture are expensive. Delivery zones, packaging and damage process belong in pricing from day one."
+    "q": "What are MadeiraMadeira seller fees?",
+    "a": "MadeiraMadeira seller fees are generally category-based commission with possible campaign and logistics-related costs under your contract. Check the current rate card, then add cubic freight, avaria, returns of wardrobes and instalment costs — that total is the real fee."
   },
   {
-    "q": "What must a furniture listing state clearly?",
-    "a": "Exact dimensions in centimetres, materials and finish, weight, assembly requirements and whether assembly is included, what is in the box, warranty, and honest colour imagery. Most furniture disappointment is a measurement or expectation the listing could have prevented."
+    "q": "Who can sell on MadeiraMadeira — what is the eligibility?",
+    "a": "Brazilian businesses with CNPJ, tax regularity, nota fiscal issuance and home, furniture, decor or renovation ranges the marketplace approves. Individuals and sellers who cannot handle bulky delivery and consumer-law returns are not eligible in practice."
   },
   {
-    "q": "How do nota fiscal, ICMS and instalments affect margin?",
-    "a": "Correct invoicing is mandatory, ICMS can vary by origin, destination and classification, and Brazilian furniture shoppers commonly pay in instalments or by Pix. We model net received with local accounting input, not headline ticket price."
+    "q": "Who delivers a wardrobe to Recife?",
+    "a": "You, your carrier, or marketplace logistics options where your programme offers them. Cubic weight, remote CEPs and delivery attempts decide profit, so freight tables are built state by state, never as a national guess."
   },
   {
-    "q": "How do MadeiraMadeira fees work?",
-    "a": "Expect category-dependent commission under your seller terms, plus freight, returns, damage and campaign investment. There is no universal rate worth quoting; your actual terms and delivery footprint decide margin."
+    "q": "Is assembly included?",
+    "a": "Only if you say so, clearly, in Portuguese, on the product page. Montagem expectations cause more one-star reviews than wood quality; we state tools, time, service availability and cost before checkout."
   },
   {
-    "q": "Who handles assembly and damage?",
-    "a": "Whatever your agreement says, the listing must say it plainly. We set up photo-based damage triage, spare-parts routes and assembly guidance so a chipped panel does not become a full return."
+    "q": "MadeiraMadeira, Mobly, Tok&Stok or Mercado Livre?",
+    "a": "MadeiraMadeira is the home specialist with deep furniture intent; Mobly and Tok&Stok are retail-led; Mercado Livre is generalist volume. Considered furniture deserves the specialist; small decor can travel anywhere."
   },
   {
-    "q": "Who owns the account and catalogue?",
-    "a": "Your Brazilian business does — account, catalogue, ratings and history. We operate with granted access and document the operation for handover."
+    "q": "What about ICMS, nota fiscal and returns law?",
+    "a": "Interstate furniture brings ICMS and transport documents your contador must configure, and Brazilian consumer law gives distance buyers return rights. A returned sofa is a logistics budget, not a surprise."
   },
   {
-    "q": "Can you run MadeiraMadeira beside Mercado Livre?",
-    "a": "Yes, with one governed Portuguese catalogue, shared stock discipline and campaign pricing planned across channels so Black Friday does not cannibalise itself."
+    "q": "When does home sell in Brazil?",
+    "a": "January moves, Dia das Mães, winter comfort, Black Friday and Christmas, with production and carrier capacity booked months ahead because factories cannot improvise November."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "MadeiraMadeira Marketplace Account Management",
-    "body": "Readiness, range planning and the weekly trading rhythm once you are approved and live in Brazil.",
+    "title": "MadeiraMadeira Onboarding",
+    "body": "CNPJ, category approval, ERP, nota fiscal and freight tables ready before listings.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, imagery and delivery information completed for sofas, wardrobes, beds, kitchens, office furniture, décor and appliances."
+    "title": "Portuguese Furniture Catalogue",
+    "body": "Dimensions, materials, finish, weight and montagem stated like a tape measure, not a brochure."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "MadeiraMadeira SEO & Discovery",
-    "body": "Keyword research around Portuguese room, material, dimension and finish terms.",
+    "title": "Home Search Visibility",
+    "body": "Ambiente, material, cor and size filters completed for shoppers furnishing a real room.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaigns and sponsored visibility where eligible, modelled against net margin.",
+    "title": "Campaigns With Capacity",
+    "body": "Black Friday and Dia das Mães entered only where factory and carriers can deliver.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "January home refresh, dia das mães, winter, black friday and christmas planned with stock and capacity ready."
+    "title": "Production Calendar",
+    "body": "Moves, winter and November demand mapped to factory lead times."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery and content that survives comparison in front of Brazilian households furnishing room by room.",
+    "title": "Room-Scale Imagery",
+    "body": "Furniture in rooms, with people, doors and measurements for scale.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Delivery clarity, attachment and availability that complete the purchase.",
+    "title": "Damage and Return Reduction",
+    "body": "Packaging, assembly clarity and expectation-setting per SKU.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across Mercado Livre, Amazon Brazil, Magalu and your own Brazilian store.",
+    "title": "Margin by Cubic Metre",
+    "body": "Commission, frete, avaria and returns reported by state and product.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Room Fit",
     "items": [
-      "Keyword research from Portuguese room, material, dimension and finish terms",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance mapping: CNPJ, nota fiscal, ICMS and state tax treatment, Portuguese labelling, warranty and Brazilian consumer law"
+      "Sala, quarto, cozinha and home office gaps",
+      "Price bands Brazilian families finance in parcelas",
+      "Finishes and sizes that turn by region"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Truth",
     "items": [
-      "Titles with brand, product and key size or specification clear for Brazilian households furnishing room by room",
-      "Full dimensions, materials, compatibility and safety detail where relevant",
-      "Bulky freight lead time, delivery scope and assembly responsibility explained up front",
-      "Copy written for this platform's shoppers, not copied from a supplier feed"
+      "Height, width, depth and packaged dimensions",
+      "MDF, MDP, solid wood and fabric named honestly",
+      "Weight, boxes and lift requirements",
+      "Montagem: included, optional or yours"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range Shape",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, pack or finish",
-      "Category placement matched to MadeiraMadeira architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "Hero wardrobes and sofas deep, decor broad",
+      "Modular pieces explained as systems",
+      "Colourways disciplined by factory reality",
+      "Discontinued lines removed before campaigns"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "In-Season Care",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Avaria and return reasons by SKU",
+      "Prazo accuracy watched by state",
+      "Reviews answered and pages corrected",
+      "Stock between factory, ERP and marketplace reconciled"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — readiness file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across Brazil"
+    "Orders, nota fiscal and collection windows daily",
+    "Carrier pickups and bulky SLAs tracked",
+    "Prazo by CEP honest for North and Northeast"
   ],
   [
-    "Customer service coordination within MadeiraMadeira response standards",
-    "Operational monitoring — Brazilian bulky dispatch with scheduled, tracked delivery and a workable damage and returns process",
-    "Returns handling and root-cause tracking by product"
+    "Damage claims photographed and resolved fast",
+    "Assembly questions answered in Portuguese",
+    "Delivery attempts and remote areas managed"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Price, Pix and parcelas files checked",
+    "Seller metrics reviewed before penalties",
+    "Weekly ledger by ambiente, state and cubic metre"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Portuguese room, material, dimension and finish terms",
-    "Title optimization with product and size terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Portuguese room words shoppers type: guarda-roupa, rack, escrivaninha",
+    "Ambiente, material and colour filters complete",
+    "Dimensions in titles where they decide"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Reviews and customer photos encouraged",
+    "Season words for mudança and inverno",
+    "Rival prazos watched, not just prices"
   ],
   [
-    "Price position against comparable ranges in Brazil, delivery included",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Guides on measuring and assembly",
+    "Modular compatibility explained",
+    "No renders passed off as photographs"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "Campaign slots behind factory capacity only",
+    "Sponsored visibility where eligible, by ambiente",
+    "Black Friday freight pre-booked, not hoped for"
   ],
   [
-    "Campaign timing built around January home refresh, Dia das Mães, winter, Black Friday and Christmas",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Dia das Mães and January moves timed",
+    "Parcelas presented as the real price",
+    "Room bundles over single-item coupons"
   ],
   [
-    "Discount depth modelled against commission, tax, freight and returns",
-    "Budget split across MadeiraMadeira and adjacent channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Commission, cubic frete and avaria in margin",
+    "Spend compared with Mobly and Mercado Livre",
+    "Judged on delivered, undamaged, kept orders"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, tracking and delivery performance tracking"
+    "Delivery SLA and avaria by carrier lane",
+    "Returns by expectation, damage or delay",
+    "Assembly complaints traced to page copy"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across Brazil competitors"
+    "Nota fiscal and transport documents exact",
+    "Stock-outs on campaign heroes prevented",
+    "Ratings answered in Portuguese, with fixes"
   ],
   [
-    "Compliance maintenance: CNPJ, nota fiscal, ICMS and state tax treatment, Portuguese labelling, warranty and Brazilian consumer law",
-    "Peak and seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "ICMS configured with your contador",
+    "Warranty and spare-parts routines ready",
+    "Penalty risks raised early"
   ]
 ];
 
@@ -380,16 +380,16 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and size graphics that prevent returns",
-    "What's-in-the-box and pack-count visuals",
-    "Lifestyle context for sofas, wardrobes, beds, kitchens, office furniture, décor and appliances"
+    "Furniture in a real room, human scale",
+    "Dimensions drawn on the product",
+    "Wood grain, fabric and hardware close",
+    "Doors, drawers and mechanisms open"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Black friday and christmas campaign creative",
-    "Brand presentation maintained to MadeiraMadeira standard",
-    "Short product clips for feature-led lines"
+    "Packaging and box count shown",
+    "Assembly steps in pictures",
+    "Colour true in daylight",
+    "No render hiding a cheaper finish"
   ]
 ];
 
@@ -404,35 +404,35 @@ type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Fits the Room",
     "items": [
-      "Price against comparable ranges in Brazil, delivery included",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Measurements and door access",
+      "Modular options explained",
+      "Finish shown in daylight"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Fits the Budget",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, dimension and specification clarity",
-      "Stock availability kept honest in peak"
+      "Parcelas and Pix clear",
+      "Frete by CEP up front",
+      "Room bundles that save freight"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Arrives Intact",
     "items": [
-      "Ratings and responsive customer care",
-      "Bulky freight lead time, delivery scope and assembly responsibility explained before purchase",
-      "Returns process made simple and visible"
+      "Packaging worthy of the road",
+      "Prazo Brazil can keep",
+      "Damage process stated plainly"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Gets Assembled",
     "items": [
-      "Seasonal ranges customers return for",
-      "The next room, matching pieces, décor and replacement parts",
-      "Habit built on availability, not only discounts"
+      "Montagem terms unambiguous",
+      "Tools and time listed",
+      "Spare parts without a fight"
     ]
   }
 ];
@@ -449,38 +449,38 @@ const campaignTimeline = [
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Brazil Retail Calendar",
+    "title": "Home Year",
     "items": [
-      "January home refresh, dia das mães, winter, black friday and christmas planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and carrier capacity planned against peak demand"
+      "January moves, Dia das Mães, winter, Black Friday",
+      "Factory slots booked seasons ahead",
+      "Carrier capacity before campaign slots"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Capacity Mechanics",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Heroes deep, long tail honest on prazo",
+      "Production triggers by ambiente",
+      "End-of-line cleared locally where freight kills"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Traffic",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Specialist campaigns with stock behind them",
+      "Room content in Portuguese",
+      "Price parity defended across channels"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
     "title": "Post-Peak",
     "items": [
-      "Net margin after commission, tax, freight and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Delivered margin after avaria and returns",
+      "States that lost money, named",
+      "Next range and freight tables rebuilt"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns in Brazil. You keep the document either way."
+    "title": "Eligibility and Freight Audit",
+    "body": "CNPJ, factory, carriers and cubic maths before SKUs."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword research, competitor range analysis, plus a margin model with commission, tax, freight and returns in it."
+    "title": "Margin by State",
+    "body": "Commission, frete, damage and returns by CEP band."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around January home refresh, Dia das Mães, winter, Black Friday and Christmas, with named owners and target metrics."
+    "title": "Range and Production Plan",
+    "body": "Ambientes, heroes and lead times for two seasons."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and delivery information before pushing promotions."
+    "title": "Catalogue Build",
+    "body": "Measurements, montagem and room imagery in Portuguese."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to peak, scaled into demand."
+    "title": "Trade With Capacity",
+    "body": "Campaigns only where delivery promises survive."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels."
+    "title": "Fix the Damage",
+    "body": "Packaging, pages and lanes rewritten from claims."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get ready and launch",
-    "fit": "Readiness case, catalogue and compliance file: CNPJ, nota fiscal, ICMS and state tax treatment, Portuguese labelling, warranty and Brazilian consumer law."
+    "goal": "Launch bulky goods properly",
+    "fit": "Freight tables and nota fiscal before listings."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, imagery, variants and delivery clarity."
+    "goal": "Stop assembly complaints",
+    "fit": "Montagem terms on every page, unambiguously."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "MadeiraMadeira SEO plus category placement and attribute completeness."
+    "goal": "Sell beyond the Southeast",
+    "fit": "Prazo and cubic margin honest by state."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Win Black Friday without avaria",
+    "fit": "Factory, packaging and carriers booked early."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and offer planning for Black Friday and Christmas."
+    "goal": "Reduce wardrobe returns",
+    "fit": "Dimensions, lift and expectation-setting first."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Responsive customer care, dispatch discipline and delivery promises kept."
+    "goal": "Finance-friendly pricing",
+    "fit": "Parcelas and Pix presented as Brazilians buy."
   },
   {
-    "goal": "Clear end-of-season stock",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged lines."
+    "goal": "Know margin per cubic metre",
+    "fit": "Commission, frete and damage in one ledger."
   },
   {
-    "goal": "Expand across Brazil",
-    "fit": "Multi-channel strategy across MadeiraMadeira, Mercado Livre, Amazon Brazil, Magalu and your own Brazilian store on one catalogue plan."
+    "goal": "Choose specialist or generalist",
+    "fit": "MadeiraMadeira, Mobly or Mercado Livre by range."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Platform-Shopper Focus",
-    "body": "MadeiraMadeira customers arrive with a specific job in mind; we build listings for Brazilian households furnishing room by room, not generic marketplace traffic."
+    "title": "Bulky Realism",
+    "body": "A wardrobe is a logistics project with a price tag."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Bar",
-    "body": "Approval, local structure and standards are real gates on MadeiraMadeira Marketplace; we say so before you spend anything."
+    "title": "Cubic Maths",
+    "body": "Freight by volume and state, never national averages."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data and delivery information treated as conversion work, not admin."
+    "title": "Montagem Honesty",
+    "body": "Assembly stated before checkout, not in reviews."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, tracking and returns monitored weekly, because service standards decide standing."
+    "title": "Factory Calendar",
+    "body": "November capacity booked in winter."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "January home refresh, dia das mães, winter, black friday and christmas planned well ahead rather than reactively."
+    "title": "Damage as Data",
+    "body": "Avaria traced to packaging, lane or page."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Portuguese Measurements",
+    "body": "Written for a family with a tape measure."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after commission, tax, fulfilment and returns — less flattering, more useful."
+    "title": "Consumer Law Ready",
+    "body": "Returns budgeted, not resented."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "MadeiraMadeira alongside Mercado Livre, Amazon Brazil, Magalu and your own Brazilian store, with catalogue and pricing kept in harmony."
+    "title": "Channel Honesty",
+    "body": "Small decor sent where it travels cheapest."
   }
 ];
 
@@ -784,7 +784,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               The Problem
             </Pill>
             <h2>MadeiraMadeira Marketplace seller challenges we solve</h2>
-            <p className="lead">MadeiraMadeira rewards brands that fit its customers and can meet its service standards in Brazil. Most stalled sellers have a readiness, catalogue or fulfilment problem long before price is the issue.</p>
+            <p className="lead">Furniture sellers lose money after the sale: cubic freight to the Northeast, a wardrobe that fits no lift, montagem assumed included, and avaria on a road nobody priced.</p>
           </div>
           <div className="mad-prob-grid">
             {problems.map((pr) => (
@@ -810,7 +810,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               What We Do
             </Pill>
             <h2>Our MadeiraMadeira Marketplace services</h2>
-            <p className="lead">Eight services covering the whole MadeiraMadeira Marketplace operation. Readiness, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <p className="lead">Eight jobs from CNPJ onboarding to damage reduction — the bulky-goods operation end to end.</p>
           </div>
           <div className="mad-services-grid">
             {services.map((sv) => (
@@ -833,7 +833,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Operations
             </Pill>
             <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and delivery reliability are the two things that most often hold a seller back.</p>
+            <p className="lead">Collections, carrier SLAs, damage claims and assembly questions, run daily in Portuguese.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="mad-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to MadeiraMadeira Marketplace.</p>
@@ -847,8 +847,8 @@ export default function MadeiraMadeiraSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because MadeiraMadeira standards and comparison with established ranges both judge the listing before the shopper does.</p>
+            <h2>How to sell on MadeiraMadeira, run daily</h2>
+            <p className="lead">How to sell on MadeiraMadeira starts with measurements. MadeiraMadeira seller fees are visible; a returned sofa is the hidden commission.</p>
           </div>
           <div className="mad-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mad-closing">On many ranges we review, most listings never explain bulky freight lead time, delivery scope and assembly responsibility. Fixing that is usually free conversion and fewer complaints.</p>
+          <p className="mad-closing">If reviews mention assembly, the product page failed first. We rewrite the page before blaming the customer.</p>
         </div>
       </section>
 
@@ -870,7 +870,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Organic
             </Pill>
             <h2>MadeiraMadeira search &amp; organic visibility</h2>
-            <p className="lead">MadeiraMadeira discovery mixes site search, category browsing, campaigns and seasonal moments. Keywords alone address one of four.</p>
+            <p className="lead">Shoppers filter by ambiente, material, colour and size, then check prazo. Complete data and honest delivery rank together.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="mad-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -885,7 +885,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Paid
             </Pill>
             <h2>MadeiraMadeira advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers on MadeiraMadeira Marketplace centre on campaigns, seasonal events and sponsored visibility where eligible. Timing them to the Brazil calendar matters more than spend.</p>
+            <p className="lead">Campaign visibility without factory and carrier capacity manufactures late orders. We buy slots behind stock only.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="mad-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -899,8 +899,8 @@ export default function MadeiraMadeiraSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when your line sits beside established MadeiraMadeira ranges. Eight asset types below, in the order they usually matter.</p>
+            <h2>MadeiraMadeira seller fees, campaigns and capacity</h2>
+            <p className="lead">Eight image types for furniture bought with a tape measure. Illustrative pool photography below; your pieces are shot in rooms.</p>
           </div>
           <div className="mad-tiles-grid">
             {creativeTiles.map((t) => (
@@ -929,7 +929,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Conversion
             </Pill>
             <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on MadeiraMadeira, delivery clarity, price and trust do much of the selling.</p>
+            <p className="lead">Checkout is theirs. Yours is fit, freight, assembly and a sofa arriving undamaged in Recife.</p>
           </div>
           <div className="mad-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mad-closing mad-closing-navy">A brand that only trades on campaigns quietly trains shoppers to wait. Building full-price visibility with Brazilian households furnishing room by room is often worth more than deeper discounts.</p>
+          <p className="mad-closing mad-closing-navy">Parcelas sell furniture in Brazil, but trust closes it. Measurements beat another discount.</p>
         </div>
       </section>
 
@@ -965,7 +965,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Health
             </Pill>
             <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <p className="lead">Avaria, SLA, returns and ratings — monitored lane by lane.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -979,7 +979,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Campaigns
             </Pill>
             <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The calendar concentrates around January home refresh, Dia das Mães, winter, Black Friday and Christmas. Planning range, stock and carrier capacity around them decides a large share of the year.</p>
+            <p className="lead">January moves, Dia das Mães, winter and Black Friday, with factories booked seasons ahead.</p>
           </div>
           <div className="mad-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mad-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday and Christmas as a normal week is the common mistake.</p>
+          <p className="mad-closing">November furniture is produced in winter or apologised for in December.</p>
         </div>
       </section>
 
@@ -1011,7 +1011,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               How It Works
             </Pill>
             <h2>Our MadeiraMadeira Marketplace growth process</h2>
-            <p className="lead">Six steps. Readiness, category fit and catalogue quality sit at the front, because nothing else can start until products are approved, compliant and shoppable.</p>
+            <p className="lead">Six stages, freight audit before catalogue volume.</p>
           </div>
           <div className="mad-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mad-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="mad-closing">Promoting a wardrobe you cannot deliver to Belém is paid disappointment.</p>
         </div>
       </section>
 
@@ -1034,7 +1034,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Fit
             </Pill>
             <h2>MadeiraMadeira Marketplace services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <p className="lead">Launch, damage, assembly or Black Friday capacity — name the job.</p>
           </div>
           <div className="mad-compare-head">
             <h4>Business goal</h4>
@@ -1057,7 +1057,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Why Us
             </Pill>
             <h2>Why choose us for MadeiraMadeira Marketplace</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <p className="lead">Ask us which states we would not ship your sofa to. The map is the strategy.</p>
           </div>
           <div className="mad-why-grid">
             {whyUs.map((w) => (
@@ -1078,7 +1078,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               Proof
             </Pill>
             <h2>MadeiraMadeira Marketplace results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for sofas, wardrobes, beds, kitchens, office furniture, décor and appliances in Brazil — directional outcomes, not guaranteed results. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative patterns from Brazilian furniture, decor and renovation — directional only, never guaranteed results. Full write-ups on the case studies page.</p>
           </div>
           <div className="mad-case-grid">
             {cases.map((c) => (
@@ -1133,7 +1133,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
               FAQs
             </Pill>
             <h2>MadeiraMadeira Marketplace FAQs</h2>
-            <p className="lead">Eight questions that come up in most MadeiraMadeira Marketplace conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">CNPJ, commission, montagem and ICMS, answered. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1143,7 +1143,7 @@ export default function MadeiraMadeiraSellerManagementPage() {
       <section className="section mad-page final-cta-blue mad-cta">
         <div className="container">
           <h2>Find out what your brand could do on MadeiraMadeira Marketplace</h2>
-          <p className="lead">Book a MadeiraMadeira audit. We will review readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <p className="lead">Book a MadeiraMadeira audit. We will model cubic freight and damage by state, check catalogue measurements and assembly terms, and tell you what to sell nationally, regionally or not at all — whether or not you hire us.</p>
           <div className="btn-row mad-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a MadeiraMadeira audit

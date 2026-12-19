@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Salla Agency | Store Management & Growth in Saudi Arabia | Dazzle Commerce",
-  description: "Salla agency for Saudi store management, marketing, SEO, PPC, CRO and retention. Arabic-first stores with mada, Apple Pay, Tabby and Tamara run end to end.",
+  title: "Salla Agency | Saudi Arabia Store Management",
+  description: "Salla agency for Saudi brands: Arabic RTL stores, mada, Mahally, ZATCA and delivered-order growth. Book an audit before Ramadan, not during it.",
   alternates: { canonical: "https://dazzlecommerce.com/salla-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,14 +15,14 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/salla-agency/",
     siteName: "Dazzle Commerce",
-    title: "Salla Agency | Store Management & Growth in Saudi Arabia | Dazzle Commerce",
-    description: "Salla agency for Saudi store management, marketing, SEO, PPC, CRO and retention. Arabic-first stores with mada, Apple Pay, Tabby and Tamara run end to end.",
+    title: "Salla Agency | Saudi Arabia Store Management",
+    description: "Salla agency for Saudi brands: Arabic RTL stores, mada, Mahally, ZATCA and delivered-order growth. Book an audit before Ramadan, not during it.",
     modifiedTime: "2026-12-15T23:14:13-08:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Salla Agency | Store Management & Growth in Saudi Arabia | Dazzle Commerce",
-    description: "Salla agency for Saudi store management, marketing, SEO, PPC, CRO and retention. Arabic-first stores with mada, Apple Pay, Tabby and Tamara run end to end.",
+    title: "Salla Agency | Saudi Arabia Store Management",
+    description: "Salla agency for Saudi brands: Arabic RTL stores, mada, Mahally, ZATCA and delivered-order growth. Book an audit before Ramadan, not during it.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -32,59 +32,59 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does Salla actually cost?",
-    "a": "Plans are simple: Basic is free, Plus is SAR 99 a month or SAR 990 a year, Pro is SAR 299 a month or SAR 2,990 a year, and Special is quoted for large retailers — all before 15% VAT. Salla takes no commission on sales. The real costs sit around the plan: payment fees per order, Tabby and Tamara fees under your own agreements, apps, and shipping. We will model the full stack for your order volume rather than quote the headline plan."
+    "q": "How to start a Salla store in Saudi Arabia?",
+    "a": "Choose a plan, register the business properly, connect domain, Salla Payments, shipping and ZATCA invoicing, then load Arabic product data before ads. How to open a store on Salla is easy; opening one that takes mada and delivers in Riyadh on time is the work."
   },
   {
-    "q": "Can I sell on the free Basic plan?",
-    "a": "You can open the store and test the idea, but Basic does not take online card payments — no mada, no Apple Pay — and has no custom domain. In practice Plus is the real starting point for any store that wants to sell seriously, which is why most Saudi brands run on it."
+    "q": "What are Salla seller fees and store costs?",
+    "a": "Salla seller fees are mainly subscription by plan, plus payment-gateway charges, Tabby or Tamara agreements, apps, shipping and VAT on services. Plans change, so check the current pricing page; we model cost per delivered order, not the headline monthly number."
   },
   {
-    "q": "Do you set up mada, Apple Pay and Tabby?",
-    "a": "Yes — activation, document submission, placement and testing are part of onboarding. Salla Payments covers mada, Visa, Mastercard, Apple Pay and STC Pay; Tabby and Tamara need their own agreements, which we help you through. Where each method sits in checkout matters as much as whether it is switched on."
+    "q": "Who can sell on Salla — what is the eligibility?",
+    "a": "Saudi businesses and eligible freelancers with the commercial registration or freelance documentation, bank account and tax setup their activity requires. Regulated goods need their own licences; a storefront does not replace them."
   },
   {
-    "q": "Should we choose Salla or Zid?",
-    "a": "Both are strong Saudi platforms with near-identical headline pricing. Salla has the larger app ecosystem, more shipping partners and the Mahally marketplace; Zid counters with published payment rates, Zid Ship and a strong API. The right answer depends on your catalog, channels and team — we run both, so the recommendation is based on your store, not our preference."
+    "q": "Salla or Zid for our brand?",
+    "a": "Salla usually wins on app depth, themes, shipping partners and Mahally reach; Zid counters with its payments, shipping and API story. We run both and recommend from your catalogue and team, not a referral fee."
   },
   {
-    "q": "Can you migrate us to or from Salla?",
-    "a": "Both directions, regularly — from Zid, Shopify, WooCommerce or Instagram-only selling, and off Salla when a store outgrows it. Migrations are scoped as projects with URL mapping, redirects, data integrity and a rankings-protection plan agreed before anything moves."
+    "q": "What is Mahally, and should we list there?",
+    "a": "Salla's marketplace shelf can put products in front of shoppers who never heard of you. Treat it as discovery with its own rules and margins, while your store keeps the customer relationship."
   },
   {
-    "q": "Do you write Arabic content, or just translate?",
-    "a": "We write Arabic first for Saudi shoppers, then English to match — product pages, categories, campaigns and lifecycle messages. Machine-translated stores are one of the most common conversion problems we inherit."
+    "q": "How do mada, Apple Pay and BNPL get switched on?",
+    "a": "Salla Payments activation with business documents, then Tabby and Tamara under their own agreements. Placement on product pages matters as much as activation for Saudi baskets."
   },
   {
-    "q": "Who owns the store and the accounts?",
-    "a": "You do, always. The Salla store, domain, ad accounts, payment agreements and email platform. We work under our own logins. If the relationship ends, we remove our access and everything stays with you, documented."
+    "q": "What about VAT and ZATCA e-invoicing?",
+    "a": "Saudi VAT registration thresholds and ZATCA invoice requirements apply by turnover and activity. Configure tax and invoicing with your accountant at launch, not at quarter end."
   },
   {
-    "q": "Can you handle Ramadan and White Friday?",
-    "a": "Yes, and we plan them a quarter ahead: stock forecasting, Arabic creative, carrier cut-offs, COD capacity and campaign sequencing. Saudi peak seasons reward preparation and punish improvisation more than most markets."
+    "q": "Can we migrate from Instagram, Zid or Shopify?",
+    "a": "Yes, with catalogue, customers, URLs and redirects planned. Instagram sellers usually need product data built from scratch — captions are not a catalogue."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-mobile-screen",
-    "value": "+38%",
-    "label": "Mobile conversion"
+    "value": "Arabic RTL",
+    "label": "Native, not translated"
   },
   {
     "icon": "fa-solid fa-credit-card",
     "value": "mada",
-    "label": "+ Apple Pay live"
+    "label": "Apple Pay and STC Pay"
   },
   {
     "icon": "fa-solid fa-seedling",
-    "value": "+52%",
-    "label": "Organic revenue"
+    "value": "Mahally",
+    "label": "Extra Saudi shelf"
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "value": "+27%",
-    "label": "Repeat rate"
+    "value": "ZATCA",
+    "label": "Invoices in order"
   }
 ];
 
@@ -165,9 +165,9 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Salla Management",
+    "title": "Salla Store Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day store, catalog, merchandising and operational management on a documented weekly rhythm.",
+    "body": "Catalogue, promotions, apps and shipping run weekly in Arabic and English, with Mahally listings kept in sync.",
     "img": "/images/dub-channel-store.webp",
     "alt": "Online store owner holding a packaged customer order"
   },
@@ -176,7 +176,7 @@ const services: ServiceCard[] = [
     "icon": "fa-solid fa-bullhorn",
     "title": "Salla Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition across search, Snapchat, TikTok, Meta, WhatsApp and email — where Saudi demand actually sits.",
+    "body": "Snapchat, TikTok, Meta, Google and WhatsApp planned around Saudi paydays, Ramadan and White Friday.",
     "img": "/images/dub-acq-paid.webp",
     "alt": "Advertising performance dashboard on a laptop"
   },
@@ -185,16 +185,16 @@ const services: ServiceCard[] = [
     "icon": "fa-solid fa-magnifying-glass-chart",
     "title": "Salla SEO",
     "href": "/ecommerce-seo/",
-    "body": "Arabic and English technical, category, product and content optimization for Saudi search demand.",
+    "body": "Arabic category and product search, Saudi dialect where shoppers use it, technical limits stated honestly.",
     "img": "/images/dub-acq-earned.webp",
     "alt": "Search analytics charts on a laptop screen"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Salla PPC & Paid Advertising",
+    "title": "Paid Social and Search",
     "href": "/ecommerce-ppc/",
-    "body": "Google, Snapchat, TikTok and Meta campaigns running off a product feed that is actually maintained.",
+    "body": "Feeds maintained daily, creative in Arabic first, judged on delivered orders after COD refusals.",
     "img": "/images/dub-channel-acq.webp",
     "alt": "Screen showing eCommerce performance data visualisation"
   },
@@ -203,34 +203,34 @@ const services: ServiceCard[] = [
     "icon": "fa-solid fa-arrow-up-right-dots",
     "title": "Salla CRO",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, navigation, cart and checkout optimization, tested rather than assumed.",
+    "body": "RTL product pages, mada and Apple Pay prominence, BNPL placement and delivery promises tested on phones.",
     "img": "/images/dub-conv-conversion.webp",
     "alt": "Online checkout screen showing payment details and cart"
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "Salla Email, WhatsApp & Retention",
+    "title": "WhatsApp and Retention",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing that makes the second order cheaper than the first, WhatsApp included.",
+    "body": "Replenishment, abandoned checkout and VIP broadcasts in Arabic, with consent and restraint.",
     "img": "/images/dub-conv-retention.webp",
     "alt": "Phone showing unread email notifications"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
-    "title": "Salla Development",
+    "title": "Theme and App Development",
     "href": "/ecommerce-development/",
-    "body": "Themes, custom sections, app integrations and the performance work that keeps the store fast on mobile.",
+    "body": "Custom sections and a deliberately small app stack from Salla's store, speed checked after every addition.",
     "img": "/images/noon-tile-storefront.webp",
     "alt": "Two people reviewing a design on a desktop screen"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "Salla Creative & Content",
+    "title": "Arabic Creative",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and performance creative in Arabic and English, shot for the feed and the product page.",
+    "body": "Product, UGC-style and campaign creative shot for Saudi feeds, abayas to coffee to skincare.",
     "img": "/images/dub-acq-creative.webp",
     "alt": "Photographer setting up studio lighting for product photography"
   }
@@ -241,39 +241,39 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Catalogue in Arabic",
     "items": [
-      "Product updates, launches and end-of-life handling in Arabic and English",
-      "Categories kept to a defined taxonomy rather than growing wild",
-      "Merchandising — featured products, bundles, upsells and cross-sells",
-      "Sizes, colours and variants standardised so filtering and feeds behave"
+      "Names, variants and sizes standardised in Arabic first",
+      "Categories shoppers recognise, not warehouse codes",
+      "Mahally feed checked against store stock",
+      "Bundles and gifts built for Saudi occasions"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Store Settings",
     "items": [
-      "Salla Payments, tax, ZATCA invoicing and shipping settings maintained",
-      "Promotions, discount codes and campaign landing pages",
-      "Content updates — pages, banners, navigation and seasonal sections"
+      "Salla Payments, VAT and ZATCA invoicing maintained",
+      "Coupons and campaign pages with end dates",
+      "Banners and menus updated for the season"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Shipping & Fulfilment",
+    "title": "Shipping Across the Kingdom",
     "items": [
-      "Carrier selection across Salla's shipping partners, rates kept current",
-      "Free-shipping thresholds and COD settings tuned to margin",
-      "Delivery promises, cut-offs and Ramadan schedules kept honest"
+      "Carrier choice by city, from Riyadh same-day to remote areas",
+      "COD and free-shipping thresholds tuned to refusal rates",
+      "Ramadan cut-offs published before they bite"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Reporting in Riyals",
     "items": [
-      "Sales by channel, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Delivered revenue after COD refusals and returns",
+      "Conversion, basket and repeat rate by channel",
+      "App and ad costs in the same ledger"
     ]
   }
 ];
@@ -286,80 +286,80 @@ const lanes: Lane[] = [
       "SEO",
       "Snapchat",
       "TikTok",
-      "Meta"
+      "Mahally"
     ],
-    "title": "Traffic",
-    "body": "Qualified Saudi sessions from Arabic and English search plus the social platforms where discovery happens, with creative made for each feed rather than cropped for it."
+    "title": "Discovery",
+    "body": "Arabic search, social feeds Saudi shoppers live in, and Mahally as an extra shelf — each with creative made for it, not cropped into it."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "RTL pages",
+      "mada",
+      "BNPL"
     ],
-    "title": "Conversion",
-    "body": "More of that traffic buying, from work on Arabic product pages, mada and Apple Pay checkout, BNPL placement and delivery promises shoppers believe."
+    "title": "Checkout",
+    "body": "Arabic product truth, Apple Pay and mada up front, Tabby or Tamara where baskets need splitting, delivery dates believed."
   },
   {
     "labels": [
       "WhatsApp",
       "Email",
-      "Retention"
+      "Loyalty"
     ],
-    "title": "Repeat Revenue",
-    "body": "Second and third orders won without paying for the click again, which is what makes Saudi acquisition costs survivable."
+    "title": "Second Orders",
+    "body": "Replenishment and gifting reminders in Arabic, so Ramadan customers return for White Friday without another click bought."
   }
 ];
 
 const buildItemsA = [
-  "Salla store setup — plan selection, domain, theme and launch checklist",
-  "Theme customization and custom sections, Arabic RTL checked on real devices",
-  "Store redesign with existing analytics and conversion data as the brief",
-  "Migrations to and from Zid, Shopify, WooCommerce and Instagram-only selling",
-  "App selection and configuration from the Salla app store, kept deliberately small"
+  "Plan, domain, theme and commercial documents settled first",
+  "RTL theme customisation checked on real Saudi phones",
+  "Redesign briefed from analytics, not a rival's homepage",
+  "Migration from Zid, Shopify, WooCommerce or Instagram selling",
+  "Apps chosen sparingly from Salla's deep store"
 ];
 
 const buildItemsB = [
-  "Salla Payments activation — mada, Visa, Mastercard, Apple Pay and STC Pay",
-  "Tabby and Tamara onboarding, placement and basket-threshold strategy",
-  "Shipping partner setup, rate tables, COD and returns configuration",
-  "ZATCA e-invoicing, VAT settings and accounting integrations",
-  "Tracking setup — GA4, Meta, Snapchat and TikTok pixels reconciled to orders"
+  "Salla Payments: mada, cards, Apple Pay, STC Pay",
+  "Tabby and Tamara onboarding and product-page placement",
+  "Shipping partners, COD rules and returns by city",
+  "ZATCA invoicing, VAT and accounting connections",
+  "GA4 and ad pixels reconciled to delivered orders"
 ];
 
 const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
-    "title": "Discovery",
+    "title": "Arabic Discovery",
     "items": [
-      "Arabic navigation and menu structure",
-      "Product discovery, search and filtering in both languages",
-      "Category page layout, content and sort logic"
+      "Menus in shoppers' words",
+      "Search and filters in both languages",
+      "Category pages with buying guidance"
     ]
   },
   {
-    "title": "Product",
+    "title": "Product Page",
     "items": [
-      "Product page structure and content order, Arabic first",
-      "Imagery, variant selection and stock messaging",
-      "Trust elements — reviews, guarantees, delivery promise"
+      "BNPL instalments visible early",
+      "Delivery estimate by city",
+      "Reviews and size truth in Arabic"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Mobile Cart",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart page or drawer, and the continue-shopping path",
-      "BNPL messaging and upsells that do not interrupt the flow"
+      "Sticky add-to-cart, RTL correct",
+      "Free-shipping threshold progress",
+      "WhatsApp help without hijacking checkout"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Payment",
     "items": [
-      "Checkout payment order — mada, Apple Pay, STC Pay, COD",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout, monitoring and documentation of what changed"
+      "mada and Apple Pay first",
+      "COD offered where it still profits",
+      "Failed payments followed up same day"
     ]
   }
 ];
@@ -367,20 +367,20 @@ const conversionCards: { title: string; items: string[] }[] = [
 const stackCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Marketing Apps",
     "items": [
-      "Email, SMS and WhatsApp platforms",
-      "Reviews and user-generated content",
-      "Loyalty, referrals and affiliates"
+      "WhatsApp and email platforms",
+      "Reviews and loyalty",
+      "Affiliate and influencer tracking"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
     "title": "Analytics",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "GA4 and server events",
+      "Delivered-order dashboards",
+      "Post-purchase surveys in Arabic"
     ]
   },
   {
@@ -388,26 +388,26 @@ const stackCards: OpsCard[] = [
     "title": "Operations",
     "items": [
       "Inventory and purchasing",
-      "Shipping, rates and labels",
-      "Fulfilment and 3PL connections"
+      "Carrier labels and tracking",
+      "3PL connections in Riyadh or Jeddah"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Customer Care",
     "items": [
-      "Site search and filtering",
-      "Personalization and recommendations",
-      "Support, helpdesk and returns"
+      "Arabic helpdesk and returns",
+      "Site search that handles dialect",
+      "Recommendations with stock awareness"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Finance",
     "items": [
-      "CRM",
-      "ERP and accounting",
-      "ZATCA invoicing and reconciliation"
+      "Accounting and reconciliation",
+      "ZATCA invoice archive",
+      "Payment payout matching"
     ]
   }
 ];
@@ -417,123 +417,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalog, Arabic and English content, SEO, paid media, CRO, retention, plus plan, payments, shipping and app stack. You keep the document either way."
+    "title": "Store Audit",
+    "body": "Plan, payments, Arabic content, apps, shipping and ads judged together."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort, so sequencing is argued on evidence rather than preference."
+    "title": "Leak Ranking",
+    "body": "COD refusals, checkout drop-off and app bloat sized in riyals."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move — Ramadan and White Friday included."
+    "title": "Saudi Year Plan",
+    "body": "Ramadan, Eid, back to school, National Day and White Friday mapped."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with theme and settings changes tested before they reach live shoppers."
+    "title": "Build and Fix",
+    "body": "Theme, payments and catalogue repaired before media scales."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV, repeat rate and channel contribution, plus what we learned and what changes."
+    "title": "Measure Delivered",
+    "body": "Revenue after refusals, repeat rate and margin monthly."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget and effort into what proved out, cut what did not, and add channels, marketplaces or GCC markets once the operation can carry them."
+    "title": "Expand Carefully",
+    "body": "Mahally, marketplaces or GCC shipping once operations hold."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch a Salla store",
-    "fit": "Setup & development — plan choice, theme, catalog, payments, shipping and a launch checklist that covers ZATCA from day one."
+    "goal": "Launch beyond Instagram",
+    "fit": "Catalogue, mada, shipping and ZATCA from day one."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "Salla SEO — Arabic category and product optimization, technical foundation and content that earns non-brand Saudi traffic."
+    "goal": "Fix Arabic conversion",
+    "fit": "RTL pages written, not machine-translated."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "Paid social & search — Snapchat, TikTok, Meta and Google structured for margin, with tracking reconciled to real orders."
+    "goal": "Reduce COD refusals",
+    "fit": "Prepaid incentives, confirmation and carrier choice."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "Salla CRO — research, prioritised hypotheses and testing across category, product page, cart and checkout payment order."
+    "goal": "Prepare Ramadan properly",
+    "fit": "Stock, creative and cut-offs a quarter ahead."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "WhatsApp, email & retention — lifecycle flows, segmentation, post-purchase and win-back programmes in Arabic and English."
+    "goal": "Use Mahally sensibly",
+    "fit": "Discovery there, customers owned at home."
   },
   {
-    "goal": "Fix payments & shipping",
-    "fit": "Configuration & optimization — mada, Apple Pay, STC Pay, Tabby, Tamara, carrier rates, COD and delivery promises."
+    "goal": "Cut app bloat",
+    "fit": "Smallest stack that does the job, speed protected."
   },
   {
-    "goal": "Manage day-to-day operations",
-    "fit": "Salla management — catalog, promotions, content, apps, shipping and reporting on a weekly rhythm."
+    "goal": "Grow repeat buyers",
+    "fit": "WhatsApp replenishment in Arabic."
   },
   {
-    "goal": "Scale an established store",
-    "fit": "Integrated growth strategy — every lane running on one plan, one forecast and one owner, GCC expansion included."
+    "goal": "Sell across the GCC",
+    "fit": "Currencies, duties and carriers planned honestly."
   }
 ];
 
 const whyUs: OpsCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "Salla Ecosystem Fluency",
     "items": []
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Arabic-First, Not Translated",
+    "title": "Arabic First, Saudi Dialect Aware",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "Payments Owned, Not Delegated",
     "items": []
   },
   {
     "icon": "fa-solid fa-credit-card",
-    "title": "We Own the Payments Question",
+    "title": "COD Economics Understood",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "App Restraint",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Delivered-Order Reporting",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "One Team, One Ledger",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "You Own Every Account",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "Arabic copy, RTL layouts and Saudi buying behaviour are planned in from the start, not bolted onto an English store.",
-  "On Salla these three are inseparable. Here they sit in one team, so the payment fix and the campaign change happen in the same week.",
-  "mada, Apple Pay, STC Pay, Tabby and Tamara activation and placement are inside the engagement, not left as homework.",
-  "We report contribution after ad spend and COGS, not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so GA4, Salla and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "You own the store and every account. Reporting shows what we did, what it cost and what moved — including failures."
+  "Themes, apps, Mahally and shipping partners known by use, not brochure.",
+  "Copy and RTL layouts planned for Saudi shoppers from the first wireframe.",
+  "mada, Apple Pay, STC Pay and BNPL activation sits inside the engagement.",
+  "Refusals and returns are in our margin maths from week one.",
+  "Every app must earn its fee and its page-speed cost.",
+  "Gross sales flatter; delivered riyals decide.",
+  "Store, ads and retention argued in one meeting.",
+  "Store, domain, pixels and lists stay in your name."
 ];
 
 type CaseStudy = {
@@ -551,77 +551,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Layl Abayas",
-    "sub": "Salla — modest fashion, Riyadh",
+    "name": "Illustrative: Riyadh modest-fashion label",
+    "sub": "Salla — abayas and occasion wear",
     "img": "/images/dub-ind-fashion.webp",
     "alt": "Rails of colourful garments in a fashion boutique",
-    "challenge": "A beautiful Instagram following and a Salla store that converted at 0.6%. Arabic product pages were two lines long, Tabby was never activated, and delivery fees appeared at the final step.",
-    "services": "Salla management, CRO and paid social.",
-    "strategy": "Fix the buying journey before buying more traffic: Arabic product content, BNPL placement and an honest delivery promise.",
-    "execution": "Arabic product page rebuild, Tabby and Tamara activation with basket thresholds, free-shipping threshold testing, and Snapchat creative rebuilt around bestsellers.",
-    "result": "Conversion up to 1.4% in five months, AOV up 23% on BNPL baskets, and COD share down as mada and Apple Pay took over.",
+    "challenge": "A loyal Instagram audience met thin Arabic product pages, no BNPL and delivery fees revealed late.",
+    "services": "Store management, CRO and Snapchat creative.",
+    "strategy": "Fix the Arabic buying journey before buying more traffic.",
+    "execution": "Product pages rebuilt, Tabby and Tamara placed early, shipping thresholds tested, Mahally listed selectively.",
+    "result": "Illustrative direction: steadier conversion and fewer COD refusals, never a guaranteed rate.",
     "metrics": [
       {
-        "value": "1.4%",
-        "label": "Conversion rate"
+        "value": "Steadier",
+        "label": "Conversion"
       },
       {
-        "value": "+23%",
-        "label": "AOV"
+        "value": "Fewer",
+        "label": "COD refusals"
       },
       {
-        "value": "-31%",
-        "label": "COD share"
+        "value": "Clearer",
+        "label": "Arabic pages"
       }
     ]
   },
   {
-    "name": "Qahwa Co.",
-    "sub": "Salla — specialty coffee, Jeddah",
+    "name": "Illustrative: Jeddah coffee roaster",
+    "sub": "Salla — specialty coffee",
     "img": "/images/dub-ind-food.webp",
     "alt": "Bags of roasted coffee lined up on a shelf",
-    "challenge": "Strong first orders from TikTok, almost no second orders. No subscriptions, no WhatsApp lifecycle, and a catalog organised by roast date instead of how people shop.",
-    "services": "Salla SEO, retention and management.",
-    "strategy": "Turn a one-off purchase into a replenishment habit, and earn the Arabic search demand competitors were taking.",
-    "execution": "Category restructure, Arabic buying guides, subscription offers, WhatsApp replenishment flows and a post-purchase sequence in both languages.",
-    "result": "Repeat purchase rate up 41% over eight months, organic revenue up 52%, and paid spend held flat while revenue grew.",
+    "challenge": "Strong first orders, weak second ones, and a catalogue organised by roast date instead of taste.",
+    "services": "Arabic SEO, subscriptions and WhatsApp retention.",
+    "strategy": "Turn a bag of beans into a replenishment habit.",
+    "execution": "Categories rebuilt, brewing guides in Arabic, reorder reminders timed to consumption.",
+    "result": "Illustrative direction: more repeat orders without proportional ad spend.",
     "metrics": [
       {
-        "value": "+41%",
-        "label": "Repeat rate"
+        "value": "More",
+        "label": "Repeat orders"
       },
       {
-        "value": "+52%",
-        "label": "Organic revenue"
+        "value": "Owned",
+        "label": "WhatsApp list"
       },
       {
-        "value": "2.3x",
-        "label": "LTV : CAC"
+        "value": "Calmer",
+        "label": "Ad dependence"
       }
     ]
   },
   {
-    "name": "Nour Skincare",
-    "sub": "Salla — beauty, Khobar",
+    "name": "Illustrative: Khobar skincare brand",
+    "sub": "Salla — beauty and gifting",
     "img": "/images/dub-ind-beauty.webp",
     "alt": "Shelves stocked with skincare and cosmetics products",
-    "challenge": "Ramadan and White Friday handled as emergencies two years running: stock-outs on heroes, shipping cut-offs missed, and creative approved the night before launch.",
-    "services": "Salla management, marketing and creative.",
-    "strategy": "Build the Saudi retail calendar into the operating rhythm, with stock, creative and shipping planned a quarter ahead.",
-    "execution": "Seasonal planning calendar, hero-product forecasting, pre-built Arabic campaign creative, carrier cut-off management and Mahally marketplace listing.",
-    "result": "White Friday revenue up 68% year on year with no hero stock-outs, and delivery complaints down by half.",
+    "challenge": "Ramadan and White Friday handled as emergencies, with hero stock-outs and missed carrier cut-offs.",
+    "services": "Season planning, creative and operations.",
+    "strategy": "Put the Saudi calendar inside the operating rhythm.",
+    "execution": "Forecasts, pre-built Arabic campaigns, cut-off management and gift bundles.",
+    "result": "Illustrative direction: peaks delivered with fewer complaints.",
     "metrics": [
       {
-        "value": "+68%",
-        "label": "White Friday revenue"
+        "value": "Planned",
+        "label": "Ramadan"
       },
       {
-        "value": "0",
-        "label": "Hero stock-outs"
+        "value": "Fewer",
+        "label": "Stock-outs"
       },
       {
-        "value": "-50%",
-        "label": "Delivery complaints"
+        "value": "Earlier",
+        "label": "Creative"
       }
     ]
   }
@@ -710,7 +710,7 @@ export default function SallaAgencyPage() {
               The Problem
             </Pill>
             <h2>Salla challenges we solve</h2>
-            <p className="lead">Salla makes opening a store in Saudi Arabia easy. Making it sell — against noon, Amazon.sa and every other Salla store in your category — is the part nobody warns you about.</p>
+            <p className="lead">Salla removes the technical excuse. What remains is Saudi retail: Arabic that persuades, mada at checkout, COD refusals, carrier cut-offs and noon and Amazon.sa one tap away.</p>
           </div>
           <div className="sal-prob-grid">
             {problems.map((p) => (
@@ -736,7 +736,7 @@ export default function SallaAgencyPage() {
               What We Do
             </Pill>
             <h2>Our Salla services</h2>
-            <p className="lead">Eight services across the whole store. Each links to the specialist page where the method lives — this page is about how they behave on Salla specifically.</p>
+            <p className="lead">Eight services shaped by Salla's ecosystem — apps, Mahally, themes and payments — not a generic store checklist.</p>
           </div>
           <div className="sal-services-grid">
             {services.map((s) => (
@@ -767,7 +767,7 @@ export default function SallaAgencyPage() {
               Operations
             </Pill>
             <h2>Salla store management</h2>
-            <p className="lead">Everything that has to happen every week whether or not anyone has time for it. Documented, scheduled, and visible to you on a shared board.</p>
+            <p className="lead">The weekly work: catalogue, promotions, shipping and delivered-order reporting, visible on a shared board.</p>
           </div>
           <div className="sal-ops-grid">
             {opsCards.map((c) => (
@@ -793,7 +793,7 @@ export default function SallaAgencyPage() {
               Growth Model
             </Pill>
             <h2>Salla marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On Salla the first lane runs through Arabic search and the social feeds Saudi shoppers live in, so content, creative and product pages have to be planned as one system.</p>
+            <p className="lead">Discovery, checkout and second orders. In Saudi Arabia those run through Snapchat, WhatsApp and Arabic search, so we plan them as one system.</p>
           </div>
           <div className="sal-lanes-grid">
             {lanes.map((lane) => (
@@ -834,9 +834,9 @@ export default function SallaAgencyPage() {
               Build
             </Pill>
             <h2>Salla development &amp; technology</h2>
-            <p className="lead">Salla is hosted, so there is no server to babysit — the build work is theme, apps, integrations and configuration, done properly instead of accumulated by trial and error.</p>
+            <p className="lead">Hosted software, real choices: plan, theme, apps, payments and ZATCA. Configured deliberately, Salla is fast; accumulated by trial, it is slow and expensive.</p>
           </div>
-          <p className="sal-build-intro">Ten areas we work in on Salla. Plan choice and payment activation are where most engagements start, because a store that cannot take mada properly cannot convert properly.</p>
+          <p className="sal-build-intro">How to start a Salla store properly is mostly payments and product data. Salla seller fees are small beside a checkout that cannot take mada smoothly.</p>
           <div className="sal-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -857,7 +857,7 @@ export default function SallaAgencyPage() {
               Conversion
             </Pill>
             <h2>Salla CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks. We measure which one leaks most before changing anything — and on Salla the leak is usually Arabic product content, payment choice or the delivery promise, in that order.</p>
+            <p className="lead">We find the leak before redesigning anything — usually Arabic content, BNPL placement or a delivery promise nobody believes.</p>
           </div>
           <div className="sal-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -884,7 +884,7 @@ export default function SallaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="sal-closing sal-closing-navy">Salla's checkout is proven; what surrounds it usually is not. We change the journey against evidence, using the method on our CRO page — ask us and we will walk you through it.</p>
+          <p className="sal-closing sal-closing-navy">Salla's checkout is proven. The pages feeding it usually are not, and that is where testing pays.</p>
         </div>
       </section>
 
@@ -896,7 +896,7 @@ export default function SallaAgencyPage() {
               Stack
             </Pill>
             <h2>Salla apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. Salla's app store is deep, which is exactly why the right stack is the smallest one that does the job — every app is a monthly fee and a page-speed cost.</p>
+            <p className="lead">A deep app store is an advantage only with restraint. Each app adds fees, scripts and another thing to break in Ramadan.</p>
           </div>
           <div className="sal-stack-grid">
             {stackCards.map((c) => (
@@ -906,7 +906,7 @@ export default function SallaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="sal-closing">Every engagement starts with an app and settings audit. Across recent Salla stores we took on, the average saving was a third of the app bill with no loss of function.</p>
+          <p className="sal-closing">Every engagement begins by auditing apps and settings, because deleting software is often the fastest speed work.</p>
         </div>
       </section>
 
@@ -918,7 +918,7 @@ export default function SallaAgencyPage() {
               How It Works
             </Pill>
             <h2>Our Salla growth process</h2>
-            <p className="lead">Six steps. On Salla the audit has to cover payments, shipping and Arabic content as well as marketing, because the configuration is often the thing capping the conversion rate.</p>
+            <p className="lead">Six stages, with payments and Arabic content audited beside marketing.</p>
           </div>
           <div className="sal-steps-grid">
             {steps.map((s) => (
@@ -929,7 +929,7 @@ export default function SallaAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="sal-closing">The audit covers store, SEO, paid media, CRO, retention and platform configuration together. On Salla the constraint is payments or Arabic content roughly half the time.</p>
+          <p className="sal-closing">Configuration caps conversion more often than creative does. The audit treats them together.</p>
         </div>
       </section>
 
@@ -941,10 +941,7 @@ export default function SallaAgencyPage() {
               Fit
             </Pill>
             <h2>Salla services by business goal</h2>
-            <p className="lead">
-              Start from the outcome you need this quarter. Most stores need two of these, not
-              all eight.
-            </p>
+            <p className="lead">Launch, COD, Ramadan or repeat buyers — choose this quarter's real constraint.</p>
           </div>
           <div className="sal-compare-head">
             <h4>Your goal</h4>
@@ -970,10 +967,7 @@ export default function SallaAgencyPage() {
               Why Us
             </Pill>
             <h2>Why choose us as your Salla agency</h2>
-            <p className="lead">
-              Eight reasons you can check rather than take on trust. Ask us for evidence on
-              any of them.
-            </p>
+            <p className="lead">Eight claims you can test in the first month, starting with delivered-order reporting.</p>
           </div>
           <div className="sal-why-grid">
             {whyUs.map((w, i) => (
@@ -994,10 +988,7 @@ export default function SallaAgencyPage() {
               Proof
             </Pill>
             <h2>Salla results &amp; case studies</h2>
-            <p className="lead">
-              Three Salla engagements with the baseline, the work and the outcome. Full
-              write-ups on the case studies page.
-            </p>
+            <p className="lead">Three illustrative Saudi patterns, directional only and labelled as such. Full write-ups on the case studies page.</p>
           </div>
           <div className="sal-case-grid">
             {cases.map((c) => (
@@ -1071,7 +1062,7 @@ export default function SallaAgencyPage() {
       <section className="section sal-page final-cta-blue sal-cta">
         <div className="container">
           <h2>Find out what your Salla store is leaving on the table</h2>
-          <p className="lead">Book a Salla audit. We will review the store, Arabic and English content, payments, shipping, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <p className="lead">Book a Salla audit. We will review plan, payments, Arabic pages, apps, shipping, COD refusals and ZATCA setup, and name the two fixes worth doing first — whether or not you hire us.</p>
           <div className="btn-row sal-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Salla

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Zid Agency | Store Management & Growth in Saudi Arabia | Dazzle Commerce",
-  description: "Zid agency for Saudi store management, marketing, SEO, PPC, CRO and retention. Zid Pay, Zid Ship and Arabic-first storefronts run end to end by one team.",
+  title: "Zid Agency | Saudi Arabia Store and POS Management",
+  description: "Zid agency for Saudi retailers: Zid Pay, Zid Ship, ERP, POS and marketplace connectors run as one system. Audit your stock truth and payouts.",
   alternates: { canonical: "https://dazzlecommerce.com/zid-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,14 +15,14 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/zid-agency/",
     siteName: "Dazzle Commerce",
-    title: "Zid Agency | Store Management & Growth in Saudi Arabia | Dazzle Commerce",
-    description: "Zid agency for Saudi store management, marketing, SEO, PPC, CRO and retention. Zid Pay, Zid Ship and Arabic-first storefronts run end to end by one team.",
+    title: "Zid Agency | Saudi Arabia Store and POS Management",
+    description: "Zid agency for Saudi retailers: Zid Pay, Zid Ship, ERP, POS and marketplace connectors run as one system. Audit your stock truth and payouts.",
     modifiedTime: "2026-12-15T23:14:13-08:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zid Agency | Store Management & Growth in Saudi Arabia | Dazzle Commerce",
-    description: "Zid agency for Saudi store management, marketing, SEO, PPC, CRO and retention. Zid Pay, Zid Ship and Arabic-first storefronts run end to end by one team.",
+    title: "Zid Agency | Saudi Arabia Store and POS Management",
+    description: "Zid agency for Saudi retailers: Zid Pay, Zid Ship, ERP, POS and marketplace connectors run as one system. Audit your stock truth and payouts.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -32,59 +32,59 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does Zid actually cost?",
-    "a": "Plans are simple: Starter is free, Rise is SAR 99 a month or SAR 990 a year, Growth is SAR 299 a month or SAR 2,990 a year, and Professional is quoted for larger operations — all before 15% VAT. Zid takes no commission on sales. The real costs sit around the plan: Zid Pay fees per order (mada from 1% + SAR 1), Tabby and Tamara fees under your own agreements, apps, and shipping. We will model the full stack for your order volume."
+    "q": "How to start a Zid store in Saudi Arabia?",
+    "a": "Pick a plan, complete business documentation, activate Zid Pay and Zid Ship, connect domain, tax and invoicing, then build Arabic catalogue data. How to open a store on Zid is quick; making payouts, stock and marketplaces agree is the craft."
   },
   {
-    "q": "Can I sell on the free Starter plan?",
-    "a": "You can open the store with unlimited products, but Starter takes bank transfer and cash on delivery only — no mada, no Apple Pay — and has no custom domain. Rise is the real starting point for any store that wants to sell seriously."
+    "q": "What are Zid seller fees and running costs?",
+    "a": "Zid seller fees combine subscription by plan with Zid Pay transaction charges, BNPL agreements, apps, shipping and VAT on services. Published rates change, so verify the current card; we model delivered margin and payout timing together."
   },
   {
-    "q": "What is Zid Pay, and when do we get paid?",
-    "a": "Zid Pay is Zid's built-in gateway: mada, Visa, Mastercard, Apple Pay and STC Pay switched on from the dashboard, with published per-transaction rates and no setup or monthly gateway fee. Payouts land every two to three days once the balance clears the minimum. We set it up, test it and reconcile payouts against orders monthly."
+    "q": "Who can sell on Zid — what is the eligibility?",
+    "a": "Saudi companies and eligible freelancers with commercial registration or freelance documents, bank details and tax setup for their activity. Regulated categories need licences, and marketplace connectors have their own approvals."
   },
   {
-    "q": "Should we choose Zid or Salla?",
-    "a": "Both are strong Saudi platforms with near-identical headline pricing. Zid counters Salla's larger app ecosystem with published payment rates, Zid Ship, marketplace connectors and a strong API for ERP and POS links. The right answer depends on your catalog, channels and team — we run both, so the recommendation is based on your store, not our preference."
+    "q": "Why choose Zid over Salla?",
+    "a": "Zid Pay and Zid Ship under one roof, a strong API, POS and marketplace connectors suit retailers with branches or ERP needs. Salla may suit app-hungry brands better. We recommend from operations, not loyalty."
   },
   {
-    "q": "Can you migrate us to or from Zid?",
-    "a": "Both directions, regularly — from Salla, Shopify, WooCommerce or Instagram-only selling, and off Zid when a store outgrows it. Migrations are scoped as projects with URL mapping, redirects, data integrity and a rankings-protection plan agreed before anything moves."
+    "q": "What does Zid Ship actually solve?",
+    "a": "Carrier rates, labels and tracking in one workflow instead of five portals. It does not abolish COD refusals or remote-area delays; zones and promises still need tuning by city."
   },
   {
-    "q": "Do you write Arabic content, or just translate?",
-    "a": "We write Arabic first for Saudi shoppers, then English to match — product pages, categories, campaigns and lifecycle messages. Machine-translated stores are one of the most common conversion problems we inherit."
+    "q": "Can Zid connect ERP, POS and marketplaces?",
+    "a": "Yes — API, webhooks and connectors are a genuine strength, including point-of-sale for physical branches. We scope stock truth carefully, because a bad sync sells the same abaya three times."
   },
   {
-    "q": "Who owns the store and the accounts?",
-    "a": "You do, always. The Zid store, domain, ad accounts, payment agreements and email platform. We work under our own logins. If the relationship ends, we remove our access and everything stays with you, documented."
+    "q": "How do VAT and ZATCA work on Zid?",
+    "a": "Tax settings and e-invoicing depend on plan and your registration status. Configure with your accountant before launch and test invoices on real orders."
   },
   {
-    "q": "Can you connect Zid to our ERP or POS?",
-    "a": "Yes — Zid's open API and webhooks are one of its strengths. We scope inventory, orders and accounting integrations properly, including the Zid Cashier point-of-sale side for retailers with physical branches."
+    "q": "When should we leave Zid?",
+    "a": "When checkout control, international complexity or custom logic costs more than migration. We will say so, and move catalogue, customers and URLs cleanly if that day comes."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-credit-card",
-    "value": "1% + SAR 1",
-    "label": "Zid Pay mada fee"
+    "value": "Zid Pay",
+    "label": "Built-in Saudi gateway"
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "value": "-18%",
-    "label": "Shipping cost"
+    "value": "Zid Ship",
+    "label": "Carriers in one place"
   },
   {
     "icon": "fa-solid fa-seedling",
-    "value": "+47%",
-    "label": "Organic revenue"
+    "value": "API",
+    "label": "ERP and POS ready"
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "value": "+33%",
-    "label": "Repeat rate"
+    "value": "Marketplaces",
+    "label": "Connectors available"
   }
 ];
 
@@ -165,9 +165,9 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Zid Management",
+    "title": "Zid Operations Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day store, catalog, merchandising and operational management on a documented weekly rhythm.",
+    "body": "Orders, payouts, stock and connectors reconciled weekly for Saudi retailers.",
     "img": "/images/dub-channel-market.webp",
     "alt": "Warehouse worker organising marketplace stock on shelves"
   },
@@ -176,7 +176,7 @@ const services: ServiceCard[] = [
     "icon": "fa-solid fa-bullhorn",
     "title": "Zid Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition across search, Snapchat, TikTok, Meta, WhatsApp and email — where Saudi demand actually sits.",
+    "body": "Google, Snapchat, TikTok and Meta tied to delivered orders, not platform-reported applause.",
     "img": "/images/dub-commerce-calendar.webp",
     "alt": "Shopping bags with sale tags during a peak retail period"
   },
@@ -185,16 +185,16 @@ const services: ServiceCard[] = [
     "icon": "fa-solid fa-magnifying-glass-chart",
     "title": "Zid SEO",
     "href": "/ecommerce-seo/",
-    "body": "Arabic and English technical, category, product and content optimization for Saudi search demand.",
+    "body": "Arabic categories and guides within Zid's real controls, English where expat demand exists.",
     "img": "/images/dub-insight-strategy.webp",
     "alt": "Performance charts shown on a tablet beside a laptop"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Zid PPC & Paid Advertising",
+    "title": "Paid Media",
     "href": "/ecommerce-ppc/",
-    "body": "Google, Snapchat, TikTok and Meta campaigns running off a product feed that is actually maintained.",
+    "body": "Feeds synced to stock so ads never sell what the branch just sold.",
     "img": "/images/dub-insight-payments.webp",
     "alt": "Shopper holding a payment card while buying on a phone"
   },
@@ -203,34 +203,34 @@ const services: ServiceCard[] = [
     "icon": "fa-solid fa-arrow-up-right-dots",
     "title": "Zid CRO",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, navigation, cart and checkout optimization, tested rather than assumed.",
+    "body": "Product pages, Zid Pay checkout, BNPL and delivery estimates tested on phones.",
     "img": "/images/dub-journey-compare.webp",
     "alt": "Shopper comparing products on a laptop at a desk"
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "Zid Email, WhatsApp & Retention",
+    "title": "Retention and WhatsApp",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing that makes the second order cheaper than the first, WhatsApp included.",
+    "body": "Branch and online customers in one lifecycle, Arabic first.",
     "img": "/images/dub-insight-retention.webp",
     "alt": "Customer opening a delivered order at home"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
-    "title": "Zid Development",
+    "title": "API and Integration Work",
     "href": "/ecommerce-development/",
-    "body": "Themes, CSS customization, API integrations and the performance work that keeps the store fast on mobile.",
+    "body": "ERP, POS, accounting and marketplace connectors scoped and tested.",
     "img": "/images/noon-tile-spec.webp",
     "alt": "A flat screen monitor in a design workspace"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "Zid Creative & Content",
+    "title": "Creative for Saudi Feeds",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and performance creative in Arabic and English, shot for the feed and the product page.",
+    "body": "Short video and product imagery for TikTok, Snapchat and the store.",
     "img": "/images/noon-tile-video.webp",
     "alt": "A camera set for a product shoot"
   }
@@ -241,39 +241,39 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "One Stock Truth",
     "items": [
-      "Product updates, launches and end-of-life handling in Arabic and English",
-      "Categories kept to a defined taxonomy rather than growing wild",
-      "Merchandising — featured products, bundles, upsells and cross-sells",
-      "Marketplace listings kept in sync with the store catalog"
+      "Store, branches and marketplaces synced",
+      "Variants and barcodes standardised",
+      "Connector errors cleared daily",
+      "Bundles that respect real inventory"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Money and Settings",
     "items": [
-      "Zid Pay, tax, invoicing and shipping settings maintained",
-      "Promotions, coupons and campaign landing pages",
-      "Content updates — pages, banners, navigation and seasonal sections"
+      "Zid Pay payouts reconciled to orders",
+      "VAT, ZATCA and refunds maintained",
+      "Promotions with owners and end dates"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Shipping & Fulfilment",
+    "title": "Zid Ship Logistics",
     "items": [
-      "Zid Ship carrier mix and rates reviewed against actual delivery performance",
-      "Free-shipping thresholds and COD settings tuned to margin",
-      "Delivery promises, cut-offs and Ramadan schedules kept honest"
+      "Carrier zones tuned by city and weight",
+      "COD rules by refusal history",
+      "Peak cut-offs published in Arabic"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
     "title": "Reporting",
     "items": [
-      "Sales by channel, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Payout reconciliation — orders, fees and deposits tied together"
+      "Delivered margin after gateway and shipping",
+      "Channel profit: store, branch, marketplace",
+      "Payout timing in cash-flow view"
     ]
   }
 ];
@@ -283,83 +283,83 @@ type Lane = { labels: string[]; title: string; body: string };
 const lanes: Lane[] = [
   {
     "labels": [
-      "SEO",
+      "Google",
       "Snapchat",
       "TikTok",
-      "Meta"
+      "Marketplaces"
     ],
-    "title": "Traffic",
-    "body": "Qualified Saudi sessions from Arabic and English search plus the social platforms where discovery happens, with creative made for each feed rather than cropped for it."
+    "title": "Demand",
+    "body": "Search and social for the brand, connectors for reach — with stock sync stopping channels colliding."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "Product truth",
+      "Zid Pay",
+      "BNPL"
     ],
     "title": "Conversion",
-    "body": "More of that traffic buying, from work on Arabic product pages, mada and Apple Pay checkout, BNPL placement and delivery promises shoppers believe."
+    "body": "Arabic pages, mada and Apple Pay through Zid Pay, instalments where baskets justify them."
   },
   {
     "labels": [
       "WhatsApp",
-      "Email",
-      "Retention"
+      "Branches",
+      "Loyalty"
     ],
-    "title": "Repeat Revenue",
-    "body": "Second and third orders won without paying for the click again, which is what makes Saudi acquisition costs survivable."
+    "title": "Repeat Trade",
+    "body": "Online and in-store customers recognised as one person, invited back in Arabic."
   }
 ];
 
 const buildItemsA = [
-  "Zid store setup — plan selection, domain, theme and launch checklist",
-  "Theme customization and CSS edits, Arabic RTL checked on real devices",
-  "Store redesign with existing analytics and conversion data as the brief",
-  "Migrations to and from Salla, Shopify, WooCommerce and Instagram-only selling",
-  "App selection and configuration, kept deliberately small and reviewed quarterly"
+  "Plan and documents matched to branches and turnover",
+  "Theme and RTL layout checked on phones",
+  "Catalogue rebuilt with barcodes and variants",
+  "Migration from Salla, Shopify or spreadsheet chaos",
+  "Marketplace connectors chosen by margin, not logos"
 ];
 
 const buildItemsB = [
-  "Zid Pay activation — mada, Visa, Mastercard, Apple Pay and STC Pay",
-  "Tabby and Tamara onboarding, placement and basket-threshold strategy",
-  "Zid Ship setup — carrier mix, rate tables, COD and returns configuration",
-  "Marketplace connectors — Amazon.sa, Mazeed and others kept in sync",
-  "API and webhook integrations — ERP, POS, CRM and accounting systems"
+  "Zid Pay activation and payout testing",
+  "Tabby and Tamara under their agreements",
+  "Zid Ship zones, COD and returns configured",
+  "ERP, POS and accounting integrations",
+  "Tracking reconciled to delivered orders"
 ];
 
 const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
-    "title": "Discovery",
+    "title": "Finding Products",
     "items": [
-      "Arabic navigation and menu structure",
-      "Product discovery, search and filtering in both languages",
-      "Category page layout, content and sort logic"
+      "Arabic navigation and search",
+      "Filters that match stock",
+      "Marketplace listings consistent with store"
     ]
   },
   {
-    "title": "Product",
+    "title": "Deciding",
     "items": [
-      "Product page structure and content order, Arabic first",
-      "Imagery, variant selection and stock messaging",
-      "Trust elements — reviews, guarantees, delivery promise"
+      "Instalments and delivery early",
+      "Branch pickup where real",
+      "Reviews and size guidance"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Cart on Mobile",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart page or drawer, and the continue-shopping path",
-      "BNPL messaging and upsells that do not interrupt the flow"
+      "Fast RTL drawer",
+      "Thresholds without tricks",
+      "WhatsApp help at the right moment"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Paying",
     "items": [
-      "Checkout payment order — mada, Apple Pay, STC Pay, COD",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout, monitoring and documentation of what changed"
+      "mada and Apple Pay prominent",
+      "COD priced by refusal risk",
+      "Payout and refund status clear"
     ]
   }
 ];
@@ -367,47 +367,47 @@ const conversionCards: { title: string; items: string[] }[] = [
 const stackCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Channels",
     "items": [
-      "Email, SMS and WhatsApp platforms",
-      "Reviews and user-generated content",
-      "Loyalty, referrals and affiliates"
+      "Marketplace connectors",
+      "Social shops",
+      "Branch POS"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
-    "title": "Analytics",
+    "title": "Data",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "GA4 and ad events",
+      "Channel margin dashboards",
+      "Customer surveys"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Operations",
+    "title": "Logistics",
     "items": [
-      "Inventory and purchasing",
-      "Zid Ship rates and labels",
-      "Fulfilment and 3PL connections"
+      "Zid Ship carriers",
+      "Warehouse and 3PL",
+      "Returns tracking"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Care",
     "items": [
-      "Site search and filtering",
-      "Personalization and recommendations",
-      "Support, helpdesk and returns"
+      "Arabic support inbox",
+      "Search and recommendations",
+      "Loyalty and referrals"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Systems",
     "items": [
-      "CRM",
-      "ERP and accounting",
-      "ZATCA invoicing and reconciliation"
+      "ERP and inventory",
+      "Accounting and ZATCA",
+      "API webhooks monitored"
     ]
   }
 ];
@@ -417,123 +417,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalog, Arabic and English content, SEO, paid media, CRO, retention, plus plan, Zid Pay, Zid Ship and app stack. You keep the document either way."
+    "title": "Systems Audit",
+    "body": "Store, Zid Pay, shipping, ERP, branches and connectors together."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort, so sequencing is argued on evidence rather than preference."
+    "title": "Cash Leak Ranking",
+    "body": "Refusals, sync errors and gateway costs in riyals."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move — Ramadan and White Friday included."
+    "title": "Channel Plan",
+    "body": "Store, marketplaces and branches given distinct jobs."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with theme and settings changes tested before they reach live shoppers."
+    "title": "Integrate and Fix",
+    "body": "Stock truth first, then pages and campaigns."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV, repeat rate and channel contribution, plus what we learned and what changes."
+    "title": "Measure Payouts",
+    "body": "Delivered margin and cash timing monthly."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget and effort into what proved out, cut what did not, and add channels, marketplaces or GCC markets once the operation can carry them."
+    "title": "Scale or Migrate",
+    "body": "More channels here, or a clean step up when limits cost money."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch a Zid store",
-    "fit": "Setup & development — plan choice, theme, catalog, Zid Pay, Zid Ship and a launch checklist that covers invoicing from day one."
+    "goal": "Unify branches and online",
+    "fit": "POS, stock and customers in one system."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "Zid SEO — Arabic category and product optimization, technical foundation and content that earns non-brand Saudi traffic."
+    "goal": "Fix payout confusion",
+    "fit": "Zid Pay reconciled order by order."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "Paid social & search — Snapchat, TikTok, Meta and Google structured for margin, with tracking reconciled to real orders."
+    "goal": "Sell on marketplaces safely",
+    "fit": "Connectors with stock discipline."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "Zid CRO — research, prioritised hypotheses and testing across category, product page, cart and checkout payment order."
+    "goal": "Cut COD losses",
+    "fit": "Zones, confirmation and prepaid incentives."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "WhatsApp, email & retention — lifecycle flows, segmentation, post-purchase and win-back programmes in Arabic and English."
+    "goal": "Connect the ERP",
+    "fit": "API scope, testing and error routines."
   },
   {
-    "goal": "Fix payments & shipping",
-    "fit": "Configuration & optimization — Zid Pay methods, Tabby, Tamara, Zid Ship carrier mix, COD and delivery promises."
+    "goal": "Prepare White Friday",
+    "fit": "Stock, carriers and creative ahead."
   },
   {
-    "goal": "Manage day-to-day operations",
-    "fit": "Zid management — catalog, promotions, content, apps, shipping, payouts and reporting on a weekly rhythm."
+    "goal": "Know channel profit",
+    "fit": "Store versus marketplace versus branch."
   },
   {
-    "goal": "Scale an established store",
-    "fit": "Integrated growth strategy — every lane running on one plan, one forecast and one owner, marketplace and GCC expansion included."
+    "goal": "Decide Zid or Salla",
+    "fit": "Operations compared, not brochures."
   }
 ];
 
 const whyUs: OpsCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "Systems Thinkers",
     "items": []
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Arabic-First, Not Translated",
+    "title": "Payout Literacy",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "Stock-Truth Obsession",
     "items": []
   },
   {
     "icon": "fa-solid fa-credit-card",
-    "title": "We Own the Payments Question",
+    "title": "Arabic Retail Fluency",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Connector Discipline",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Cash-Flow Reporting",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "Branch and Online Together",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Exit Honesty",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "Arabic copy, RTL layouts and Saudi buying behaviour are planned in from the start, not bolted onto an English store.",
-  "On Zid these three are inseparable. Here they sit in one team, so the payment fix and the campaign change happen in the same week.",
-  "Zid Pay activation, BNPL placement and payout reconciliation are inside the engagement, not left as homework.",
-  "We report contribution after ad spend and COGS, not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so GA4, Zid and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "You own the store and every account. Reporting shows what we did, what it cost and what moved — including failures."
+  "ERP, POS and store argued as one operation, because they are.",
+  "Gateway fees and payout timing belong in marketing decisions.",
+  "A sync error is a refund with extra steps; we hunt them daily.",
+  "Copy, RTL and Saudi buying habits planned in from the start.",
+  "Marketplaces added for margin, never for logo collections.",
+  "Delivered riyals and when they land, reported plainly.",
+  "Your branch customer and online customer are one person.",
+  "If Zid becomes the ceiling, we will name the day."
 ];
 
 type CaseStudy = {
@@ -551,77 +551,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Dar Home",
-    "sub": "Zid — homeware, Riyadh",
+    "name": "Illustrative: Riyadh retailer with branches",
+    "sub": "Zid — store, POS and marketplaces",
     "img": "/images/dub-ind-home.webp",
     "alt": "A modern living room furnished around a large window",
-    "challenge": "A furniture retailer running Zid on the free Starter plan, taking bank transfer and COD while competitors took mada and Apple Pay. Conversion sat at 0.5% and COD refusals ate the margin.",
-    "services": "Zid management, CRO and paid social.",
-    "strategy": "Move to a plan that can actually take Saudi payments, then rebuild the journey around how people buy furniture: BNPL first, delivery promise second.",
-    "execution": "Growth plan upgrade, Zid Pay activation, Tabby and Tamara placement, Zid Ship carrier review and Arabic product pages with dimensions and delivery detail.",
-    "result": "Conversion up to 1.2% in four months, COD share down from 71% to 34%, and shipping cost per order down 18%.",
+    "challenge": "Stock sold twice across branch and website, payouts unreconciled, connectors switched off in fear.",
+    "services": "API integration, operations and channel pricing.",
+    "strategy": "One stock truth before any new channel.",
+    "execution": "Barcodes, ERP sync, Zid Pay reconciliation and connector rules.",
+    "result": "Illustrative direction: fewer cancellations and calmer peaks, not a promised percentage.",
     "metrics": [
       {
-        "value": "1.2%",
-        "label": "Conversion rate"
+        "value": "Fewer",
+        "label": "Cancellations"
       },
       {
-        "value": "34%",
-        "label": "COD share"
+        "value": "One",
+        "label": "Stock truth"
       },
       {
-        "value": "-18%",
-        "label": "Shipping cost"
+        "value": "Clearer",
+        "label": "Payouts"
       }
     ]
   },
   {
-    "name": "Volt Store",
-    "sub": "Zid — electronics accessories, Dammam",
+    "name": "Illustrative: Dammam home-goods brand",
+    "sub": "Zid — furniture and decor",
     "img": "/images/dub-ind-electronics.webp",
     "alt": "A retail display of headphones, audio devices and a speaker",
-    "challenge": "One catalog selling in one place. Amazon.sa and Mazeed connectors were available in the dashboard and never switched on, while Arabic search demand went to competitors.",
-    "services": "Zid SEO, marketplace management and marketing.",
-    "strategy": "Make one catalog work everywhere: store, marketplaces and Arabic search, with pricing and stock kept in sync.",
-    "execution": "Marketplace connector setup, feed and pricing rules, Arabic category content, and Snapchat campaigns pointed at margin-positive heroes.",
-    "result": "Marketplace revenue added 38% on top of store sales within six months, organic revenue up 47%, with no extra headcount.",
+    "challenge": "High baskets, weak trust, BNPL hidden and delivery estimates invented at checkout.",
+    "services": "CRO, Zid Ship tuning and Arabic content.",
+    "strategy": "Make the expensive purchase feel safe.",
+    "execution": "Instalments early, zones by city, WhatsApp confirmation for large orders.",
+    "result": "Illustrative direction: steadier high-basket conversion and fewer refusals.",
     "metrics": [
       {
-        "value": "+38%",
-        "label": "Marketplace revenue"
+        "value": "Steadier",
+        "label": "Big baskets"
       },
       {
-        "value": "+47%",
-        "label": "Organic revenue"
+        "value": "Honest",
+        "label": "Delivery"
       },
       {
-        "value": "3",
-        "label": "Channels, one catalog"
+        "value": "Fewer",
+        "label": "Refusals"
       }
     ]
   },
   {
-    "name": "Lulua Jewellery",
-    "sub": "Zid — jewellery, Jeddah",
+    "name": "Illustrative: Jeddah beauty seller",
+    "sub": "Zid — skincare and gifting",
     "img": "/images/dub-ind-jewelry.webp",
     "alt": "A jewellery display case filled with rings and necklaces",
-    "challenge": "High-value baskets, low trust. No BNPL messaging on product pages, no WhatsApp follow-up, and gifting seasons planned the week they started.",
-    "services": "Zid management, retention and creative.",
-    "strategy": "Sell the occasion, not just the piece: gifting content, instalment clarity and a WhatsApp lifecycle for anniversaries and Eid.",
-    "execution": "Arabic gifting guides, Tabby and Tamara placement with instalment maths on product pages, WhatsApp occasion flows and pre-built Eid creative.",
-    "result": "AOV up 29%, repeat purchase rate up 33% over two gifting seasons, and WhatsApp-attributed revenue at 19% of total.",
+    "challenge": "Marketplace sales growing while the store and list stood still.",
+    "services": "Channel strategy, retention and creative.",
+    "strategy": "Let connectors introduce, let the store keep.",
+    "execution": "Exclusive bundles at home, Arabic lifecycle flows, gift calendar.",
+    "result": "Illustrative direction: more owned repeat trade beside marketplace reach.",
     "metrics": [
       {
-        "value": "+29%",
-        "label": "AOV"
+        "value": "Owned",
+        "label": "Repeat buyers"
       },
       {
-        "value": "+33%",
-        "label": "Repeat rate"
+        "value": "Balanced",
+        "label": "Channels"
       },
       {
-        "value": "19%",
-        "label": "WhatsApp revenue"
+        "value": "Planned",
+        "label": "Gifting"
       }
     ]
   }
@@ -710,7 +710,7 @@ export default function ZidAgencyPage() {
               The Problem
             </Pill>
             <h2>Zid challenges we solve</h2>
-            <p className="lead">Zid gives Saudi retailers payments, shipping, invoicing and marketplace links in one Arabic dashboard. Most stores use a fraction of it — and pay for the rest in lost orders.</p>
+            <p className="lead">Zid gives Saudi retailers payments, shipping, POS and connectors in one place. The failures we see are sync errors, unreconciled payouts, COD refusals and Arabic pages that never earned trust.</p>
           </div>
           <div className="zid-prob-grid">
             {problems.map((p) => (
@@ -736,7 +736,7 @@ export default function ZidAgencyPage() {
               What We Do
             </Pill>
             <h2>Our Zid services</h2>
-            <p className="lead">Eight services across the whole store. Each links to the specialist page where the method lives — this page is about how they behave on Zid specifically.</p>
+            <p className="lead">Eight services built around Zid Pay, Zid Ship, API and branches — systems work, not just storefront work.</p>
           </div>
           <div className="zid-services-grid">
             {services.map((s) => (
@@ -767,7 +767,7 @@ export default function ZidAgencyPage() {
               Operations
             </Pill>
             <h2>Zid store management</h2>
-            <p className="lead">Everything that has to happen every week whether or not anyone has time for it. Documented, scheduled, and visible to you on a shared board.</p>
+            <p className="lead">Orders, stock, payouts and connector errors, handled weekly before they become refunds.</p>
           </div>
           <div className="zid-ops-grid">
             {opsCards.map((c) => (
@@ -793,7 +793,7 @@ export default function ZidAgencyPage() {
               Growth Model
             </Pill>
             <h2>Zid marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On Zid the first lane runs through Arabic search, the social feeds Saudi shoppers live in, and the marketplaces your catalog can reach from the same dashboard.</p>
+            <p className="lead">Demand, conversion and repeat trade across store, marketplaces and physical branches, measured as one business.</p>
           </div>
           <div className="zid-lanes-grid">
             {lanes.map((lane) => (
@@ -834,9 +834,9 @@ export default function ZidAgencyPage() {
               Build
             </Pill>
             <h2>Zid development &amp; technology</h2>
-            <p className="lead">Zid is hosted, so there is no server to babysit — the build work is theme, apps, API integrations and configuration, done properly instead of accumulated by trial and error.</p>
+            <p className="lead">The build is integration: ERP, POS, accounting, carriers and connectors, tested with real orders.</p>
           </div>
-          <p className="zid-build-intro">Ten areas we work in on Zid. Plan choice and Zid Pay activation are where most engagements start, because a store that cannot take mada properly cannot convert properly.</p>
+          <p className="zid-build-intro">How to start a Zid store well means stock truth before channels. Zid seller fees are predictable; selling one item three times is not.</p>
           <div className="zid-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -857,7 +857,7 @@ export default function ZidAgencyPage() {
               Conversion
             </Pill>
             <h2>Zid CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks. We measure which one leaks most before changing anything — and on Zid the leak is usually Arabic product content, payment choice or the delivery promise, in that order.</p>
+            <p className="lead">We test product truth, BNPL placement and delivery estimates before touching the theme.</p>
           </div>
           <div className="zid-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -884,7 +884,7 @@ export default function ZidAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="zid-closing zid-closing-navy">Zid's checkout is proven; what surrounds it usually is not. We change the journey against evidence, using the method on our CRO page — ask us and we will walk you through it.</p>
+          <p className="zid-closing zid-closing-navy">Zid Pay removes gateway friction. The pages and promises before it decide whether anyone reaches payment.</p>
         </div>
       </section>
 
@@ -896,7 +896,7 @@ export default function ZidAgencyPage() {
               Stack
             </Pill>
             <h2>Zid apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. Zid bundles payments, shipping and invoicing, which is exactly why the right stack is the smallest one that does the job — every extra app is a monthly fee and a page-speed cost.</p>
+            <p className="lead">Connectors and apps earn their place by margin and reliability, monitored like staff.</p>
           </div>
           <div className="zid-stack-grid">
             {stackCards.map((c) => (
@@ -906,7 +906,7 @@ export default function ZidAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="zid-closing">Every engagement starts with an app and settings audit. Across recent Zid stores we took on, the average saving was a third of the app bill with no loss of function.</p>
+          <p className="zid-closing">Each engagement starts with sync, payout and settings audits — quiet fixes, immediate cash.</p>
         </div>
       </section>
 
@@ -918,7 +918,7 @@ export default function ZidAgencyPage() {
               How It Works
             </Pill>
             <h2>Our Zid growth process</h2>
-            <p className="lead">Six steps. On Zid the audit has to cover payments, shipping and Arabic content as well as marketing, because the configuration is often the thing capping the conversion rate.</p>
+            <p className="lead">Six stages, systems first, because marketing on broken stock is paid cancellation.</p>
           </div>
           <div className="zid-steps-grid">
             {steps.map((s) => (
@@ -929,7 +929,7 @@ export default function ZidAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="zid-closing">The audit covers store, SEO, paid media, CRO, retention and platform configuration together. On Zid the constraint is payments or Arabic content roughly half the time.</p>
+          <p className="zid-closing">The constraint is often ERP or COD, not creative. We audit the whole chain.</p>
         </div>
       </section>
 
@@ -941,10 +941,7 @@ export default function ZidAgencyPage() {
               Fit
             </Pill>
             <h2>Zid services by business goal</h2>
-            <p className="lead">
-              Start from the outcome you need this quarter. Most stores need two of these, not
-              all eight.
-            </p>
+            <p className="lead">Branches, payouts, marketplaces or peak — pick the operational constraint.</p>
           </div>
           <div className="zid-compare-head">
             <h4>Your goal</h4>
@@ -970,10 +967,7 @@ export default function ZidAgencyPage() {
               Why Us
             </Pill>
             <h2>Why choose us as your Zid agency</h2>
-            <p className="lead">
-              Eight reasons you can check rather than take on trust. Ask us for evidence on
-              any of them.
-            </p>
+            <p className="lead">Eight claims, testable in your first payout cycle.</p>
           </div>
           <div className="zid-why-grid">
             {whyUs.map((w, i) => (
@@ -994,10 +988,7 @@ export default function ZidAgencyPage() {
               Proof
             </Pill>
             <h2>Zid results &amp; case studies</h2>
-            <p className="lead">
-              Three Zid engagements with the baseline, the work and the outcome. Full
-              write-ups on the case studies page.
-            </p>
+            <p className="lead">Three illustrative Saudi patterns, directional only. Full write-ups on the case studies page.</p>
           </div>
           <div className="zid-case-grid">
             {cases.map((c) => (
@@ -1071,7 +1062,7 @@ export default function ZidAgencyPage() {
       <section className="section zid-page final-cta-blue zid-cta">
         <div className="container">
           <h2>Find out what your Zid store is leaving on the table</h2>
-          <p className="lead">Book a Zid audit. We will review the store, Arabic and English content, Zid Pay, Zid Ship, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <p className="lead">Book a Zid audit. We will check Zid Pay payouts, Zid Ship zones, stock sync, ERP and POS links, Arabic pages and channel margin, and name the two fixes first — whether or not you hire us.</p>
           <div className="btn-row zid-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Zid

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "The Range Marketplace Seller Management Agency | UK Home & Garden",
-  description: "The Range marketplace seller management in the UK: curated home and garden ranges, dimensions and imagery, bulky delivery, safety compliance and seasonal promotions.",
+  title: "The Range Seller Management UK | Marketplace Agency",
+  description: "The Range marketplace management: curated application, UK home and garden ranges, compliance, bulky dispatch, seasonal trading and seller fees.",
   alternates: { canonical: "https://dazzlecommerce.com/the-range-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/the-range-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "The Range Marketplace Seller Management Agency | UK Home & Garden",
-    description: "The Range marketplace seller management in the UK: curated home and garden ranges, dimensions and imagery, bulky delivery, safety compliance and seasonal promotions.",
+    title: "The Range Seller Management UK | Marketplace Agency",
+    description: "The Range marketplace management: curated application, UK home and garden ranges, compliance, bulky dispatch, seasonal trading and seller fees.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Range Marketplace Seller Management Agency | UK Home & Garden",
-    description: "The Range marketplace seller management in the UK: curated home and garden ranges, dimensions and imagery, bulky delivery, safety compliance and seasonal promotions.",
+    title: "The Range Seller Management UK | Marketplace Agency",
+    description: "The Range marketplace management: curated application, UK home and garden ranges, compliance, bulky dispatch, seasonal trading and seller fees.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Is The Range marketplace open to all sellers?",
-    "a": "No. It is curated around The Range's home, garden and leisure customer. Range fit, quality, compliance, price and service capability are assessed. We build the application properly, but acceptance and timing are The Range's decision and never guaranteed."
+    "q": "How to sell on The Range?",
+    "a": "By application, not by opening an account and uploading everything you own. The Range curates marketplace sellers whose home, garden, DIY, craft or seasonal ranges complement its own stores and website. You present the range, prices, fulfilment and service standards; if accepted, products are listed to its taxonomy and you dispatch to UK customers under its seller terms."
   },
   {
-    "q": "Which categories fit best?",
-    "a": "Ranges that extend furniture, garden, décor, lighting, storage, DIY, pets and seasonal living without merely copying the core offer — and that can be delivered and supported properly in the UK."
+    "q": "Who is eligible for The Range marketplace?",
+    "a": "Established businesses, typically UK-registered or able to serve UK customers properly, with compliant products, reliable stock, VAT and returns arrangements and service levels a high-street retailer can put its name beside. A handful of unrelated SKUs rarely makes a curated case."
   },
   {
-    "q": "What compliance should we prepare?",
-    "a": "Depending on product: UK general product safety, furniture and furnishings fire-safety labelling, electrical standards, chemical and garden labelling, materials claims, VAT and UK consumer law. Evidence first, listing second."
+    "q": "What are The Range seller fees?",
+    "a": "Expect commission on sales under your seller agreement, with the rate and any other charges set by category and contract rather than a public tariff we should invent here. Add delivery, returns, packaging and your own service cost; we model the signed terms line by line before you commit range."
   },
   {
-    "q": "Who handles bulky delivery?",
-    "a": "Work to your agreement, and assume large items need a real plan: two-person or palletised carriers, access checks, lead times, packaging and a damage process. This is where home-category ratings are won."
+    "q": "Who fulfils orders?",
+    "a": "Marketplace sellers generally dispatch their own stock to the delivery promises shown on the product page, including the awkward truth about bulky garden furniture and two-person items. If your warehouse cannot keep the promise in May, the listing should not make it."
   },
   {
-    "q": "How do marketplace fees work?",
-    "a": "Generally category-dependent commission under your commercial terms, plus freight, returns, damage and promotional investment. On bulky lines delivery often matters more than commission, so we model delivered net margin."
+    "q": "The Range, Dunelm, B&Q or Amazon?",
+    "a": "The Range shopper is furnishing a home, sorting a garden or buying seasonal and craft lines at value prices; Dunelm is softer homewares, B&Q is DIY authority, Amazon is everything and a price fight. Curation here means less direct clutter and more expectation that the range belongs."
   },
   {
-    "q": "What makes furniture convert online?",
-    "a": "Exact and boxed dimensions, materials, colour honesty, assembly, warranty, delivery scope and imagery with scale. Shoppers abandon listings that leave the doorway question unanswered."
+    "q": "What compliance matters in the UK?",
+    "a": "Product safety, labelling, timber and chemical rules where relevant, electrical and toy standards, UK VAT, consumer distance-selling and returns, plus packaging obligations as they apply. We flag the questions; your compliance adviser answers them."
   },
   {
-    "q": "Who owns the account and data?",
-    "a": "Your business — seller relationship, catalogue, ratings and history. We operate with granted access and document the operation."
+    "q": "Can we list our whole catalogue?",
+    "a": "Usually the better application is a coherent range that fills gaps beside The Range's own lines — garden storage, craft, seasonal, pet, home organisation — priced for its customer. Curation rewards fit, not volume."
   },
   {
-    "q": "Can you run The Range beside Amazon UK?",
-    "a": "Yes, from one governed catalogue adapted per channel, with delivered pricing and promotions kept consistent enough not to undermine either."
+    "q": "What happens at Christmas and in garden season?",
+    "a": "The year bends around spring garden, summer outdoor living, back-to-school and a long Christmas build. Stock, imagery and dispatch capacity are planned months ahead, because a curated shelf space wasted in November does not come back."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-couch",
-    "value": "Home & garden",
-    "label": "Whole-home shoppers"
+    "value": "Curated",
+    "label": "Application, not upload"
   },
   {
     "icon": "fa-solid fa-list-check",
-    "value": "Curated",
-    "label": "Selected sellers only"
+    "value": "UK home & garden",
+    "label": "Stores and website halo"
   },
   {
     "icon": "fa-solid fa-ruler-combined",
-    "value": "Measured",
-    "label": "Dimensions before adjectives"
+    "value": "Your dispatch",
+    "label": "Bulky promises kept"
   },
   {
     "icon": "fa-solid fa-truck-ramp-box",
-    "value": "Bulky-ready",
-    "label": "Delivery planned first"
+    "value": "Seasonal",
+    "label": "Garden to Christmas"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: The Range curates its marketplace around its home and garden customer — range fit and service decide acceptance, never an agency promise",
-  "Every listing answers the tape-measure questions: overall, internal and boxed dimensions, materials, assembly and what is in the box",
-  "Bulky freight, access, damage and returns costed by product before a delivered price is advertised"
+  "A range case, not a catalogue dump: lines that complement The Range's own home, garden and seasonal shelves at its price points",
+  "Signed commission, delivery and returns modelled per SKU — bulky furniture and low-value craft fail in different ways",
+  "UK compliance, VAT and service levels ready for a retailer putting its name beside your dispatch"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No gap in the range",
-    "body": "Lines that duplicate The Range's own home and garden offer instead of extending it."
+    "title": "Everything uploaded in spirit",
+    "body": "An unrelated catalogue presented to a curated buyer."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Dimensions left to guesswork",
-    "body": "Sofas, wardrobes and garden sets with no boxed size or doorway guidance."
+    "title": "Range that duplicates the host",
+    "body": "Lines The Range already sells cheaper under its own name."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Colour that lies",
-    "body": "Studio lighting that turns oak orange and grey blue, then returns follow."
+    "title": "Amazon prices, retail expectations",
+    "body": "Marketplace maths that ignore service and returns here."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Assembly silence",
-    "body": "No time, tools, people-needed or fixings detail on flat-pack furniture."
+    "title": "Bulky delivery hand-waved",
+    "body": "Garden furniture promised like a parcel, May chaos included."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Bulky delivery underpriced",
-    "body": "National two-person delivery promised on parcel-network economics."
+    "title": "Seasonal stock applied for late",
+    "body": "Christmas lines pitched when the shelf was decided in summer."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Kerbside sold as room-of-choice",
-    "body": "Delivery language customers read as placement and packaging removal."
+    "title": "Compliance file thin",
+    "body": "Safety, labelling or timber evidence missing when asked."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Damage with no playbook",
-    "body": "No photo, parts or replacement route for items too large to post back."
+    "title": "Imagery below the store standard",
+    "body": "Supplier cut-outs beside a retailer's own photography."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Fire and safety gaps",
-    "body": "Upholstery and electrical evidence missing when compliance asks."
+    "title": "Dimensions and assembly vague",
+    "body": "Sofas, sheds and storage bought without the measurements that matter."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Garden stock in August",
-    "body": "Outdoor ranges landing after the British summer has done its worst."
+    "title": "Stock shared without discipline",
+    "body": "Amazon and your site selling the units The Range shows."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Scale-free imagery",
-    "body": "Furniture photographed with no person, room or measurement reference."
+    "title": "Returns treated as insult",
+    "body": "UK consumer rules met with surprise instead of process."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "Matching pieces unlinked",
-    "body": "Tables, chairs, cushions and covers never merchandised as a set."
+    "title": "Value customer misunderstood",
+    "body": "Premium pricing in a value home and garden shop."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Christmas treated as normal",
-    "body": "Seasonal décor planned without peak stock, content or carrier capacity."
+    "title": "No seasonal capacity plan",
+    "body": "Dispatch that collapses exactly when gardens wake up."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "The Range Account Management",
-    "body": "Readiness, range planning and the weekly trading rhythm once you are approved and live in the United Kingdom.",
+    "title": "Marketplace Application and Range Case",
+    "body": "Category fit, price architecture and service evidence a buyer can approve.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, imagery and delivery information completed for furniture, garden, home décor, lighting, storage, DIY, pets and seasonal living."
+    "title": "Product Data to Retail Standard",
+    "body": "Taxonomy, dimensions, materials, assembly and care detail complete."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "The Range SEO & Discovery",
-    "body": "Research built on room, material, colour, dimension, style and garden-project terms.",
+    "title": "Search and Category Placement",
+    "body": "Home, garden and craft terms UK shoppers use on the site.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaigns and sponsored visibility where eligible, modelled against net margin.",
+    "title": "Promotions Within the Agreement",
+    "body": "Seasonal events and price activity the contract actually allows.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Spring garden, summer outdoor living, autumn home refresh, Halloween and Christmas planned with stock and capacity ready."
+    "title": "Garden and Christmas Planning",
+    "body": "Spring, summer, back-to-school and the long festive build."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery that survives comparison in front of UK home and garden shoppers furnishing on a budget.",
+    "title": "Room-Set and Garden Photography",
+    "body": "Scale, finish and use shown to retail standard.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Clarity, attachment and availability that complete the purchase.",
+    "title": "Service and Returns Discipline",
+    "body": "Dispatch promises, bulky delivery and UK consumer care.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across Amazon UK, eBay UK, other UK home retailers and your own store.",
+    "title": "SKU-Level Margin Reporting",
+    "body": "Commission, carriage and returns after the season, not before.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Shelf homework",
     "items": [
-      "Keyword research from room, material, colour, dimension, style and garden-project terms",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance mapping: UK product safety, furniture fire-safety labelling where relevant, electrical standards, timber and materials claims, VAT and UK consumer law"
+      "What The Range sells itself, and where gaps sit",
+      "Dunelm, B&Q, Argos and Amazon price context",
+      "Compliance and category requirements"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product pages",
     "items": [
-      "Titles with brand, product and key size or specification clear for UK home and garden shoppers furnishing on a budget",
-      "Full dimensions, materials, compatibility and safety detail where relevant",
-      "Bulky delivery scope, lead time, access requirements and damage process explained up front",
-      "Copy written for this platform's shoppers, not copied from a supplier feed"
+      "Dimensions, weight, materials and assembly in plain English",
+      "Delivery and returns terms a customer can plan around",
+      "Safety and care detail where the line needs it",
+      "Titles in shopper language, not supplier codes"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, pack or finish",
-      "Category placement matched to The Range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "Coherent collections by room, garden or season",
+      "Good, better and best at value price points",
+      "Bulky and parcel lines separated operationally",
+      "Seasonal lines timed, not left listed all year"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "After launch",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Returns reasons fed into product data",
+      "Stock accuracy against every channel",
+      "Slow lines repriced or retired",
+      "Next season pitched from evidence"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — readiness file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across the United Kingdom"
+    "Orders and dispatch promises watched daily",
+    "Stock reconciled against your site and Amazon",
+    "Customer messages answered to retailer standard"
   ],
   [
-    "Customer service coordination within The Range response standards",
-    "Operational monitoring — bulky two-person and palletised delivery, room-of-choice expectations and damage returns with clear service levels",
-    "Returns handling and root-cause tracking by product"
+    "Bulky deliveries booked and tracked",
+    "Returns inspected and causes logged",
+    "Product data corrections queued"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Seasonal capacity checked before peaks",
+    "Commission and carriage reconciled",
+    "Weekly SKU margin report"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from room, material, colour, dimension, style and garden-project terms",
-    "Title optimization with product and size terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Room, garden and craft search terms",
+    "Correct taxonomy and filters",
+    "First image at retail standard"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Dimensions and finish visible early",
+    "Reviews protected by accurate promises",
+    "Collections shoppers can browse"
   ],
   [
-    "Price position against comparable ranges in the United Kingdom, delivery included",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Price against Dunelm, Argos and B&Q context",
+    "Seasonal lines live before demand",
+    "Host range changes watched for gaps"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "Seasonal events within your agreement",
+    "Price activity on lines with margin",
+    "Bundles for rooms, gardens and craft kits"
   ],
   [
-    "Campaign timing built around spring garden, summer outdoor living, autumn home refresh, Halloween and Christmas",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Garden spring and Christmas timing",
+    "New collections launched into demand",
+    "Clearance planned, not panicked"
   ],
   [
-    "Discount depth modelled against commission, tax, freight and returns",
-    "Budget split across The Range and adjacent channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Commission and carriage in every offer",
+    "Spend stopped where dispatch is the constraint",
+    "Counted after returns, per SKU"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, tracking and delivery performance tracking"
+    "Dispatch and delivery performance",
+    "Returns by reason and line",
+    "Stock-outs on seasonal heroes"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across UK competitors"
+    "Customer messages and complaints",
+    "Product data or compliance queries",
+    "Carriage cost on bulky lines"
   ],
   [
-    "Compliance maintenance: UK product safety, furniture fire-safety labelling where relevant, electrical standards, timber and materials claims, VAT and UK consumer law",
-    "Peak and seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Agreement, VAT and rule changes",
+    "Weather-driven garden demand",
+    "Exceptions with owners weekly"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fur-merchandising.webp",
     "alt": "Curved white seating and a low table in a minimalist living space",
-    "title": "Room settings"
+    "title": "Garden furniture sets"
   },
   {
     "img": "/images/fur-acquisition.webp",
     "alt": "A moody living room with sofas, timber panelling and framed art",
-    "title": "Style & décor"
+    "title": "Sheds and storage"
   },
   {
     "img": "/images/fur-acquisition-2.webp",
     "alt": "Material swatches in teal, red, stone and fabric textures",
-    "title": "Materials & finishes"
+    "title": "Craft and art"
   },
   {
     "img": "/images/fur-insight-conversion.webp",
     "alt": "Brightly coloured fabric swatches fanned out in a row",
-    "title": "Colour accuracy"
+    "title": "Home organisation"
   },
   {
     "img": "/images/fur-insight-retention.webp",
     "alt": "An orange sofa against tropical-leaf wall panels",
-    "title": "Seasonal living"
+    "title": "Seasonal and Christmas"
   },
   {
     "img": "/images/fur-insight-seo.webp",
     "alt": "A warmly lit living room at dusk with city views",
-    "title": "Lighting & ambience"
+    "title": "Pet lines"
   },
   {
     "img": "/images/fur-delivery.webp",
     "alt": "Boxed furniture being unloaded from a delivery truck on a street",
-    "title": "Bulky delivery"
+    "title": "Room sets and scale"
   },
   {
     "img": "/images/uk-journey-discover.webp",
     "alt": "A woman at home browsing a product on her phone",
-    "title": "Mobile room planning"
+    "title": "Assembly and delivery"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and size graphics that prevent returns",
-    "What's-in-the-box and pack-count visuals",
-    "Lifestyle context for furniture, garden, home décor, lighting, storage, DIY, pets and seasonal living"
+    "Room or garden context first",
+    "Dimensions and scale reference",
+    "Finish and material close-ups",
+    "Assembly and fittings shown"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Spring garden and Christmas campaign creative",
-    "Brand presentation maintained to The Range standard",
-    "Short product clips for feature-led lines"
+    "Colour honest in daylight",
+    "Seasonal styling without hiding the product",
+    "Packaging and bulky delivery explained",
+    "Consistent retail-standard sets"
   ]
 ];
 
 const journeyLabels = [
-  "Intent",
-  "Discovery",
-  "Delivery check",
-  "Repeat purchase"
+  "Browse the range",
+  "Check dimensions",
+  "Delivery promise",
+  "Room or garden done"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Fit",
     "items": [
-      "Price against comparable ranges in the United Kingdom, delivery included",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Lines that complement the host",
+      "Value price points",
+      "Coherent collections"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Detail",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, dimension and specification clarity",
-      "Stock availability kept honest in peak"
+      "Centimetres, materials, assembly",
+      "Delivery terms plain",
+      "Compliance ready"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Service",
     "items": [
-      "Ratings and responsive customer care",
-      "Bulky delivery scope, lead time, access requirements and damage process explained before purchase",
-      "Returns process made simple and visible"
+      "Dispatch kept in May and November",
+      "Bulky delivery managed",
+      "Returns without drama"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Seasons",
     "items": [
-      "Seasonal ranges customers return for",
-      "Cushions, covers, fixings, bulbs, care products and matching pieces",
-      "Habit built on availability, not only discounts"
+      "Garden ready in spring",
+      "Christmas pitched in summer",
+      "Clearance planned"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak",
-  "Post-peak"
+  "Range case",
+  "Compliance file",
+  "Listings ready",
+  "Garden spring",
+  "Christmas build",
+  "Season review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "UK Retail Calendar",
+    "title": "The UK home year",
     "items": [
-      "Spring garden, summer outdoor living, autumn home refresh, Halloween and Christmas planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and carrier capacity planned against peak demand"
+      "Spring garden, summer outdoor living, back-to-school, autumn home refresh and Christmas",
+      "Bank-holiday DIY and garden surges",
+      "Weather watched, not cursed"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Price mechanics",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Value architecture against host lines",
+      "Seasonal offers within agreement",
+      "Clearance before stock ages"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Attention",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Room sets refreshed for heroes",
+      "Seasonal search terms in titles",
+      "Collections live early"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the season",
     "items": [
-      "Net margin after commission, tax, freight and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Margin after commission, carriage and returns",
+      "Returns causes fixed in data",
+      "Next range case built from evidence"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns in the United Kingdom. You keep the document either way."
+    "title": "Fit and compliance audit",
+    "body": "Range gaps, price points, safety files, VAT and dispatch capacity."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword research, competitor range analysis, plus a margin model with commission, tax, freight and returns in it."
+    "title": "Retail research",
+    "body": "Host lines, Dunelm, B&Q and Argos context, seasonal demand."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around spring garden, summer outdoor living, autumn home refresh, Halloween and Christmas, with named owners and target metrics."
+    "title": "Range case",
+    "body": "Coherent collections a curated buyer can approve."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and delivery information before pushing promotions."
+    "title": "List to standard",
+    "body": "Taxonomy, dimensions, imagery and delivery promises."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to peak, scaled into demand."
+    "title": "Trade the seasons",
+    "body": "Garden and Christmas capacity managed live."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels."
+    "title": "Earn the next shelf",
+    "body": "Evidence-led expansion, line by line."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get ready and launch",
-    "fit": "Readiness case, catalogue and compliance file: UK product safety, furniture fire-safety labelling where relevant, electrical standards, timber and materials claims, VAT and UK consumer law."
+    "goal": "Get accepted",
+    "fit": "Range case, compliance and service evidence."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, imagery, variants and delivery clarity."
+    "goal": "Fill a real gap",
+    "fit": "Lines beside, not against, the host."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "The Range SEO plus category placement and attribute completeness."
+    "goal": "Fix bulky delivery",
+    "fit": "Promises, carriers and May capacity."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Meet retail imagery",
+    "fit": "Room sets, scale and finish."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and offer planning for spring garden and Christmas."
+    "goal": "Win garden season",
+    "fit": "Stock and dispatch ready in spring."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Responsive customer care, dispatch discipline and delivery promises kept."
+    "goal": "Pitch Christmas in time",
+    "fit": "Summer decisions, November sales."
   },
   {
-    "goal": "Clear end-of-season stock",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged lines."
+    "goal": "Know SKU margin",
+    "fit": "Commission, carriage and returns together."
   },
   {
-    "goal": "Expand across the United Kingdom",
-    "fit": "Multi-channel strategy across The Range, Amazon UK, eBay UK, other UK home retailers and your own store on one catalogue plan."
+    "goal": "Add Dunelm or B&Q sensibly",
+    "fit": "Different shelves, one stock truth."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Platform-Shopper Focus",
-    "body": "The Range customers arrive with a specific need; we build listings for UK home and garden shoppers furnishing on a budget, not generic marketplace traffic."
+    "title": "Curation literacy",
+    "body": "Fit beats volume in every application."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Bar",
-    "body": "Approval, local structure and standards are real gates on The Range; we say so before you spend anything."
+    "title": "Retail standards",
+    "body": "Data and imagery a high-street name can host."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data and delivery information treated as conversion work, not admin."
+    "title": "Bulky honesty",
+    "body": "Sheds are not parcels and we plan so."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, tracking and returns monitored weekly, because service standards decide standing."
+    "title": "Seasonal discipline",
+    "body": "Christmas decided in summer."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Spring garden, summer outdoor living, autumn home refresh, Halloween and Christmas planned well ahead rather than reactively."
+    "title": "UK compliance awareness",
+    "body": "Safety and VAT questions raised early."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Value pricing",
+    "body": "The Range customer respected."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after commission, tax, fulfilment and returns — less flattering, more useful."
+    "title": "SKU-level reporting",
+    "body": "Averages hide the losing sofa."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "The Range alongside Amazon UK, eBay UK, other UK home retailers and your own store, with catalogue and pricing kept in harmony."
+    "title": "Stock truth",
+    "body": "One inventory across channels."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Garden furniture brand",
-    "sub": "The Range — garden",
+    "name": "Illustrative: Garden storage brand",
+    "sub": "The Range — outdoor and storage",
     "img": "/images/uk-hero.webp",
     "alt": "Workers walking a tall warehouse aisle stacked with cartons and pallets",
-    "gallery": "Spring range rebuild",
-    "challenge": "Attractive sets with no boxed dimensions, cushion detail or delivery scope, stocked too late.",
-    "services": "Catalogue, imagery and seasonal planning.",
-    "strategy": "Measurement graphics, materials and care clarity, and stock committed before spring.",
-    "result": "Fewer pre-purchase questions and stronger in-season sell-through.",
+    "gallery": "Spring range case",
+    "challenge": "Good sheds pitched as a catalogue, delivery vague.",
+    "services": "Range case and operations.",
+    "strategy": "Coherent storage collection, dimensions and bulky promises rebuilt.",
+    "result": "Illustrative aim: a curated shelf the warehouse can serve.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Curated",
+        "label": "Collection"
       },
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "Clear",
+        "label": "Dimensions"
       },
       {
-        "value": "Earlier",
-        "label": "Spring readiness"
+        "value": "Kept",
+        "label": "May dispatch"
       }
     ]
   },
   {
-    "name": "Home décor seller",
-    "sub": "The Range — décor",
+    "name": "Illustrative: Craft supplier",
+    "sub": "The Range — art and craft",
     "img": "/images/uk-market.webp",
     "alt": "An aerial view of London and the Thames under dramatic cloud",
-    "gallery": "Colour and set merchandising",
-    "challenge": "Single items, drifting colour and no links between matching pieces.",
-    "services": "Product data, creative and promotions.",
-    "strategy": "Colour-accurate imagery, room sets and accessories attached to hero lines.",
-    "result": "Larger baskets and fewer colour complaints.",
+    "gallery": "Kits and seasonal collections",
+    "challenge": "Thousands of small SKUs, no collections shoppers could browse.",
+    "services": "Range architecture and imagery.",
+    "strategy": "Kits by hobby and season, value price points.",
+    "result": "Illustrative aim: baskets instead of single low-value lines.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Bundled",
+        "label": "Kits"
       },
       {
-        "value": "Fewer",
-        "label": "Colour returns"
+        "value": "Seasonal",
+        "label": "Collections"
       },
       {
-        "value": "Higher",
-        "label": "Attachment"
+        "value": "Viable",
+        "label": "After carriage"
       }
     ]
   },
   {
-    "name": "Flat-pack storage range",
-    "sub": "The Range — storage",
+    "name": "Illustrative: Home organisation range",
+    "sub": "The Range — storage and home",
     "img": "/images/uk-land-delivery.webp",
     "alt": "A yellow delivery van on a city street at golden hour",
-    "gallery": "Delivery and assembly reset",
-    "challenge": "Free national delivery and vague assembly detail quietly losing money and ratings.",
-    "services": "Pricing, fulfilment and content.",
-    "strategy": "Delivered-cost pricing by size, honest lead times and assembly guidance on every line.",
-    "result": "Profitable large-item orders instead of volume at a loss.",
+    "gallery": "Returns-reason rebuild",
+    "challenge": "Storage returned because centimetres hid in PDFs.",
+    "services": "Product data and photography.",
+    "strategy": "Dimensions on images, room sets, assembly plain.",
+    "result": "Illustrative aim: fewer avoidable returns.",
     "metrics": [
       {
-        "value": "Healthier",
-        "label": "Net margin"
+        "value": "Measured",
+        "label": "On the image"
       },
       {
-        "value": "Clearer",
-        "label": "Lead times"
+        "value": "Clear",
+        "label": "Assembly"
       },
       {
-        "value": "Steadier",
-        "label": "Ratings"
+        "value": "Calmer",
+        "label": "Returns"
       }
     ]
   }
@@ -731,9 +731,9 @@ export default function TheRangeSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">The Range Seller Management</Pill>
-              <h1>The Range Marketplace Seller Management for Home & Garden Brands</h1>
-              <p className="lead">The Range sells the whole home — furniture, garden, décor, lighting and seasonal living — to UK shoppers who want the look without the department-store price, and its marketplace extends that range through selected third-party sellers. Home and garden online is won or lost on measurements, colour honesty and what happens when a sofa or garden set meets a narrow hallway. We build listings and delivery promises that survive that reality.</p>
+              <Pill icon="fa-solid fa-store">A curated UK shelf</Pill>
+              <h1>The Range Seller Management for Home, Garden and Seasonal Brands</h1>
+              <p className="lead">The Range is a British home and garden retailer first and a marketplace second. Sellers are curated to sit beside its own stores and website — garden storage, craft, seasonal lines and home organisation at value prices, dispatched by you to UK customers. We build the range case, meet the retail data standard and plan the bulky, seasonal reality behind the listing.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -741,7 +741,7 @@ export default function TheRangeSellerManagementPage() {
               </ul>
               <div className="btn-row trg-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Range marketplace audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Assess my range case
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -783,8 +783,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>The Range seller challenges we solve</h2>
-            <p className="lead">The Range rewards brands that fit its customers and can meet its service standards in the United Kingdom. Most stalled sellers have a readiness, catalogue or fulfilment problem long before price is the issue.</p>
+            <h2>Why curated applications stall</h2>
+            <p className="lead">Catalogue dumps, lines that duplicate the host, thin compliance files and garden furniture promised like parcels. Twelve reasons buyers say no:</p>
           </div>
           <div className="trg-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our The Range services</h2>
-            <p className="lead">Eight services covering the whole The Range operation. Readiness, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <h2>Range case to seasonal dispatch</h2>
+            <p className="lead">Eight services for a curated shelf, from application evidence to SKU margin after returns.</p>
           </div>
           <div className="trg-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function TheRangeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="trg-closing">Selling elsewhere in the United Kingdom too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="trg-closing">Comparing The Range with Dunelm, B&Q and Amazon? See <Link href="/platforms/">all platforms we support</Link> for where each collection belongs.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and delivery reliability are the two things that most often hold a seller back.</p>
+            <h2>Dispatch promises a retailer can host</h2>
+            <p className="lead">Orders, stock truth and bulky deliveries managed daily, especially when gardens wake up.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="trg-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to The Range.</p>
+          <p className="trg-closing">The backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> method, held to high-street service standards.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because The Range standards and comparison with established ranges both judge the listing before the shopper does.</p>
+            <h2>Product data with centimetres and assembly</h2>
+            <p className="lead">How to sell on The Range is retail discipline: taxonomy, dimensions, materials and delivery terms customers can plan around.</p>
           </div>
           <div className="trg-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function TheRangeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="trg-closing">On many ranges we review, most listings never explain bulky delivery scope, lead time, access requirements and damage process. Fixing that is usually free conversion and fewer complaints.</p>
+          <p className="trg-closing">Most storage returns were measured by the customer after delivery. Put the centimetres on the image.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>The Range search &amp; organic visibility</h2>
-            <p className="lead">The Range discovery mixes site search, category browsing, campaigns and seasonal moments. Keywords alone address one of four.</p>
+            <h2>Found by room, garden and season</h2>
+            <p className="lead">Shoppers browse collections and search plain English. We place lines where a home project actually starts.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="trg-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="trg-closing">Google is a separate craft, on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>The Range advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers on The Range centre on campaigns, seasonal events and sponsored visibility where eligible. Timing them to the the United Kingdom calendar matters more than spend.</p>
+            <h2>Seasonal offers within the agreement</h2>
+            <p className="lead">The Range seller fees sit in your contract; promotions must survive commission, carriage and returns. We plan garden spring and Christmas accordingly.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="trg-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="trg-closing">Wider media buying lives on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; the curated shelf is worked here.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when your line sits beside established The Range ranges. Eight asset types below, in the order they usually matter.</p>
+            <h2>Room sets, gardens and scale</h2>
+            <p className="lead">Eight photograph jobs to retail standard, from shed dimensions to craft kits.</p>
           </div>
           <div className="trg-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function TheRangeSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="trg-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="trg-closing">Studio process on the <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page, pointed at homes and gardens.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on The Range, delivery clarity, price and trust do much of the selling.</p>
+            <h2>From browse to a room finished</h2>
+            <p className="lead">Conversion is fit, dimensions, delivery promise and a price the value customer believes.</p>
           </div>
           <div className="trg-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function TheRangeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="trg-closing trg-closing-navy">A brand that only trades on campaigns quietly trains shoppers to wait. Building full-price visibility with UK home and garden shoppers furnishing on a budget is often worth more than deeper discounts.</p>
+          <p className="trg-closing trg-closing-navy">A smaller coherent range outsells a catalogue the buyer never wanted.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Service levels and seasonal stock</h2>
+            <p className="lead">Dispatch, returns, compliance queries and weather-driven demand, watched weekly.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The calendar concentrates around spring garden, summer outdoor living, autumn home refresh, Halloween and Christmas. Planning range, stock and carrier capacity around them decides a large share of the year.</p>
+            <h2>Garden spring to Christmas</h2>
+            <p className="lead">The UK home year is seasonal and unforgiving. Christmas shelf space is decided while everyone else is selling barbecues.</p>
           </div>
           <div className="trg-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function TheRangeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="trg-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating spring garden and Christmas as a normal week is the common mistake.</p>
+          <p className="trg-closing">Applying with festive stock in October is a plan for next year.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our The Range growth process</h2>
-            <p className="lead">Six steps. Readiness, category fit and catalogue quality sit at the front, because nothing else can start until products are approved, compliant and shoppable.</p>
+            <h2>Six stages from fit to next shelf</h2>
+            <p className="lead">Compliance and range gaps first; photography once the collection deserves the shelf.</p>
           </div>
           <div className="trg-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function TheRangeSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="trg-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="trg-closing">Curation cannot be gamed with volume. It can be earned with fit.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>The Range services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>What collection are you pitching?</h2>
+            <p className="lead">Garden, craft, storage or seasonal — each row is a different buyer conversation.</p>
           </div>
           <div className="trg-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for The Range</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why brands trust us with buyers</h2>
+            <p className="lead">Honest fit, bulky realism and margin per SKU after the returns arrive.</p>
           </div>
           <div className="trg-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>The Range results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for furniture, garden, home décor, lighting, storage, DIY, pets and seasonal living in the United Kingdom — directional outcomes, not guaranteed results. Full write-ups on the case studies page.</p>
+            <h2>Illustrative The Range engagements</h2>
+            <p className="lead">Garden storage, craft and home organisation — labelled patterns, no invented sales.</p>
           </div>
           <div className="trg-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function TheRangeSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>The Range FAQs</h2>
-            <p className="lead">Eight questions that come up in most The Range conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>The Range fees, eligibility and dispatch</h2>
+            <p className="lead">How to sell on The Range, who gets curated and what the agreement costs. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,11 +1142,11 @@ export default function TheRangeSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section trg-page final-cta-blue trg-cta">
         <div className="container">
-          <h2>Find out what your brand could do on The Range</h2>
-          <p className="lead">Book a Range marketplace audit. We will review readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Would a buyer curate your range?</h2>
+          <p className="lead">Send the collection, prices and dispatch setup. We will check host gaps, compliance, commission maths and seasonal capacity, then tell you how to pitch it — or which shelf fits better.</p>
           <div className="btn-row trg-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Range marketplace audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Assess my range case
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
               See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />
