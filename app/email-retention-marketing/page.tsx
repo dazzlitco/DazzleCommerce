@@ -7,9 +7,9 @@ import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "eCommerce Email & Retention Agency | Dazzle Commerce",
+  title: "eCommerce Email Marketing Agency | Dazzle Commerce",
   description:
-    "eCommerce email marketing and retention: lifecycle flows, segmentation, SMS, cart recovery and loyalty built on Klaviyo, Omnisend and Shopify data.",
+    "eCommerce email marketing agency for lifecycle flows, segmentation, SMS, cart recovery and loyalty on Klaviyo, Omnisend and Shopify data.",
   alternates: { canonical: "https://dazzlecommerce.com/email-retention-marketing/" },
   openGraph: {
     images: ogDefaultImages,
@@ -17,16 +17,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/email-retention-marketing/",
     siteName: "Dazzle Commerce",
-    title: "eCommerce Email & Retention Agency | Dazzle Commerce",
+    title: "eCommerce Email Marketing Agency | Dazzle Commerce",
     description:
-      "eCommerce email marketing and retention: lifecycle flows, segmentation, SMS, cart recovery and loyalty built on Klaviyo, Omnisend and Shopify data.",
+      "eCommerce email marketing agency for lifecycle flows, segmentation, SMS, cart recovery and loyalty on Klaviyo, Omnisend and Shopify data.",
     modifiedTime: "2026-09-04T08:33:00-05:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "eCommerce Email & Retention Agency | Dazzle Commerce",
+    title: "eCommerce Email Marketing Agency | Dazzle Commerce",
     description:
-      "eCommerce email marketing and retention: lifecycle flows, segmentation, SMS, cart recovery and loyalty built on Klaviyo, Omnisend and Shopify data.",
+      "eCommerce email marketing agency for lifecycle flows, segmentation, SMS, cart recovery and loyalty on Klaviyo, Omnisend and Shopify data.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -567,9 +567,9 @@ export default function EmailRetentionMarketingPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-envelope-open-text">Email &amp; Retention</Pill>
-              <h1>Turn First-Time Buyers Into Repeat Revenue</h1>
+              <h1>An eCommerce Email Marketing Agency Built for Repeat Revenue</h1>
               <p className="lead">
-                Lifecycle email and SMS built on how your customers actually buy —
+                As an email marketing agency for ecommerce brands, we build lifecycle email and SMS around how your customers actually buy —
                 replenishment timing, browse behaviour and purchase history. Owned-channel
                 revenue that compounds instead of resetting every month with your ad budget.
               </p>
@@ -965,6 +965,37 @@ export default function EmailRetentionMarketingPage() {
       </section>
 
       {/* 12. CTA */}
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft erm-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Related Services
+          </Pill>
+          <h2>Retention works best on a store that converts</h2>
+          <p className="lead">Flows can only recover the shoppers your store and catalog give them to work with.</p>
+          <div className="card-grid">
+            <div className="card">
+              <h3>
+                <Link href="/shopify-plus-agency/">Shopify Plus agency</Link>
+              </h3>
+              <p>Checkout, accounts and storefront work for larger catalogs, where retention and store operations meet.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/shopify-development-services/">Shopify development services</Link>
+              </h3>
+              <p>The theme, app and data-layer fixes that make browse, cart and purchase events reliable enough to automate on.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/conversion-rate-optimization/">eCommerce CRO services</Link>
+              </h3>
+              <p>Product-page, cart and checkout testing, so the traffic your emails bring back has a better chance of buying.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section final-cta final-cta-blue erm-page erm-cta">
         <div className="container">
           <h2>Find out what your owned channels are leaving on the table</h2>

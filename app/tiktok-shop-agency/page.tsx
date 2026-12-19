@@ -8,9 +8,9 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "TikTok Shop Agency | Creator, Affiliate & Shop Growth",
+  title: "TikTok Shop Agency | Management Services | Dazzle",
   description:
-    "TikTok Shop agency for shop management, catalog, creator and affiliate programmes, LIVE commerce, shoppable video and Shop Ads. One team, one growth plan.",
+    "TikTok Shop agency and TikTok Shop management services: catalog, creators, affiliates, LIVE commerce, shoppable video and Shop Ads, run as one plan.",
   alternates: { canonical: "https://dazzlecommerce.com/tiktok-shop-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,16 +18,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/tiktok-shop-agency/",
     siteName: "Dazzle Commerce",
-    title: "TikTok Shop Agency | Creator, Affiliate & Shop Growth",
+    title: "TikTok Shop Agency | Management Services | Dazzle",
     description:
-      "TikTok Shop agency for shop management, catalog, creator and affiliate programmes, LIVE commerce, shoppable video and Shop Ads. One team, one growth plan.",
+      "TikTok Shop agency and TikTok Shop management services: catalog, creators, affiliates, LIVE commerce, shoppable video and Shop Ads, run as one plan.",
     modifiedTime: "2026-09-04T08:35:04-05:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "TikTok Shop Agency | Creator, Affiliate & Shop Growth",
+    title: "TikTok Shop Agency | Management Services | Dazzle",
     description:
-      "TikTok Shop agency for shop management, catalog, creator and affiliate programmes, LIVE commerce, shoppable video and Shop Ads. One team, one growth plan.",
+      "TikTok Shop agency and TikTok Shop management services: catalog, creators, affiliates, LIVE commerce, shoppable video and Shop Ads, run as one plan.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -1167,6 +1167,50 @@ export default function TiktokShopAgencyPage() {
               See the portfolio{" "}
               <i className="fa-solid fa-arrow-right" aria-hidden="true" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* TikTok Shop management services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft tks-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-gears" center>
+            Management Services
+          </Pill>
+          <h2>TikTok Shop management services, day to day</h2>
+          <p className="lead">
+            Agency strategy only matters if the shop is run properly between campaigns. Our
+            TikTok Shop management services cover the operating work sellers usually discover
+            only when a violation point, a suppressed product or a stock mismatch forces it.
+          </p>
+          <div className="card-grid">
+            <div className="card">
+              <h3>Shop and catalog operations</h3>
+              <p>
+                Product setup, category and attribute accuracy, pricing and promotion
+                calendars, and stock kept in step with your store — including catalog sync
+                work handled with our{" "}
+                <Link href="/shopify-development-services/">Shopify development services</Link>{" "}
+                team where Shopify is the source of truth.
+              </p>
+            </div>
+            <div className="card">
+              <h3>Creator and affiliate management</h3>
+              <p>
+                Affiliate recruitment, commission structure, sample requests, briefs and
+                follow-up, so creator output is a managed pipeline rather than a burst of
+                posts nobody tracks back to orders.
+              </p>
+            </div>
+            <div className="card">
+              <h3>Health, compliance and reporting</h3>
+              <p>
+                Shop health, violation points, dispatch and returns performance watched
+                weekly, reported alongside Shop Ads and LIVE results — and coordinated with{" "}
+                <Link href="/google-shopping-agency/">Google Shopping</Link> when the same
+                catalog is advertised off TikTok.
+              </p>
+            </div>
           </div>
         </div>
       </section>

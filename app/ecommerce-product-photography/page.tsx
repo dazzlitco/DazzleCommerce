@@ -8,9 +8,9 @@ import PlatformLogo, { type PlatformLogoKey } from "@/components/PlatformLogo";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "eCommerce Product Photography Services | Dazzle Commerce",
+  title: "Product Photography Services | Dazzle Commerce",
   description:
-    "Product photography for online retailers, shot to each channel specs, tested against conversion rate and priced per SKU. See scope, process and pricing.",
+    "Product photography services for online retailers and marketplaces, shot to each channel specs, tested against conversion rate and priced per SKU.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-product-photography/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,16 +18,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-product-photography/",
     siteName: "Dazzle Commerce",
-    title: "eCommerce Product Photography Services | Dazzle Commerce",
+    title: "Product Photography Services | Dazzle Commerce",
     description:
-      "Product photography for online retailers, shot to each channel specs, tested against conversion rate and priced per SKU. See scope, process and pricing.",
+      "Product photography services for online retailers and marketplaces, shot to each channel specs, tested against conversion rate and priced per SKU.",
     modifiedTime: "2026-10-06T07:17:12-05:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "eCommerce Product Photography Services | Dazzle Commerce",
+    title: "Product Photography Services | Dazzle Commerce",
     description:
-      "Product photography for online retailers, shot to each channel specs, tested against conversion rate and priced per SKU. See scope, process and pricing.",
+      "Product photography services for online retailers and marketplaces, shot to each channel specs, tested against conversion rate and priced per SKU.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -393,9 +393,9 @@ export default function EcommerceProductPhotographyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-users">eCommerce Management</Pill>
-              <h1>Product Photography That Sells the Product, Not the Studio</h1>
+              <h1>Product Photography Services That Sell the Product, Not the Studio</h1>
               <p className="lead">
-                eCommerce product photography produced at catalogue scale — hero frames,
+                Professional ecommerce product photography services, produced at catalogue scale — hero frames,
                 lifestyle sets, detail macros and 360 spins — shot to the exact specs each
                 channel enforces and tested against conversion rate rather than taste.
               </p>
@@ -734,6 +734,37 @@ export default function EcommerceProductPhotographyPage() {
             <Link href="/faqs/">our full FAQ page</Link> .
           </p>
           <FaqAccordion faqs={faqs} rotateIcon />
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft epp-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Related Services
+          </Pill>
+          <h2>Where the imagery has to perform</h2>
+          <p className="lead">A gallery is only finished when it is live in the listing, the feed and the product page it was shot for.</p>
+          <div className="card-grid">
+            <div className="card">
+              <h3>
+                <Link href="/amazon-listing-optimization/">Amazon listing optimization</Link>
+              </h3>
+              <p>Hero frames, infographics and A+ modules placed inside a listing built to convert.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/google-shopping-agency/">Google Shopping agency</Link>
+              </h3>
+              <p>Feed imagery that meets Shopping requirements and still earns the click.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/shopify-development-services/">Shopify development services</Link>
+              </h3>
+              <p>Product-page galleries, zoom, video and 360 views implemented without slowing the page down.</p>
+            </div>
+          </div>
         </div>
       </section>
 

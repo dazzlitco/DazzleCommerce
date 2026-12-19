@@ -80,6 +80,10 @@ const faqs: Faq[] = [
     q: "Do you do Shopify web design, or only development?",
     a: "Both, and they are not the same job. Design covers the storefront people actually see — layout, templates, product and collection pages, the mobile experience. Development covers what sits behind it. We take on Shopify web design agency work as part of a build or a theme rebuild, with the same rule as everywhere else: the design has to survive contact with the conversion data, so we test it rather than present it.",
   },
+  {
+    q: "How do you choose a Shopify agency in the USA or the UK?",
+    a: "There is no single best Shopify agency for every merchant. A Shopify agency USA brands can reach in their own working hours matters for day-to-day operations, but scope matters more: who owns SEO, development and retention after launch, and whether one team is accountable for the result. We work with US merchants from this hub and run a dedicated Shopify agency London page for UK brands.",
+  },
 ];
 
 const heroStats = [
@@ -627,7 +631,7 @@ export default function ShopifyAgencyPage() {
               <Pill icon="fa-brands fa-shopify">Shopify Agency</Pill>
               <h1>A Shopify Agency That Runs the Store, Not Just Builds It</h1>
               <p className="lead">
-                Management, marketing, development and creative for Shopify and Shopify Plus
+                Unlike Shopify agencies that hand the store over at launch, we run management, marketing, development and creative for Shopify and Shopify Plus
                 merchants — delivered by one team that owns the result rather than handing it
                 between three vendors.
               </p>
@@ -1088,11 +1092,48 @@ export default function ShopifyAgencyPage() {
             </Pill>
             <h2>Shopify FAQs</h2>
             <p className="lead">
-              Eight questions that come up in most Shopify conversations. More on{" "}
+              Ten questions that come up in most Shopify conversations. More on{" "}
               <Link href="/faqs/">our full FAQ page</Link>.
             </p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft shp-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Shopify Services
+          </Pill>
+          <h2>Go deeper on one part of the store</h2>
+          <p className="lead">This page is the hub. The specialist work inside it has its own pages, scope and process.</p>
+          <div className="card-grid card-grid-4">
+            <div className="card">
+              <h3>
+                <Link href="/shopify-seo-agency/">Shopify SEO agency</Link>
+              </h3>
+              <p>Collection architecture, technical SEO and product-page content for Shopify stores.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/shopify-development-services/">Shopify development services</Link>
+              </h3>
+              <p>Theme builds, custom functionality, app rationalisation and performance work.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/shopify-plus-agency/">Shopify Plus agency</Link>
+              </h3>
+              <p>Checkout extensibility, B2B, international stores and Plus-level operations.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/shopify-agency-london/">Shopify agency London</Link>
+              </h3>
+              <p>The same team and scope, framed for UK merchants selling from London and beyond.</p>
+            </div>
+          </div>
         </div>
       </section>
 

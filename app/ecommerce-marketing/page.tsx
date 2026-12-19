@@ -394,9 +394,9 @@ export default function EcommerceMarketingPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-globe">eCommerce Marketing</Pill>
-              <h1>eCommerce Marketing Built Around Revenue, Not Channel Reports</h1>
+              <h1>An eCommerce Marketing Agency Built Around Revenue, Not Channel Reports</h1>
               <p className="lead">
-                Search, paid media, shopping, social, email and conversion run as one plan
+                As an ecommerce digital marketing agency, we run search, paid media, shopping, social, email and conversion as one plan
                 against one number. We are the growth team for online retailers who are tired
                 of four vendors each claiming credit for the same order — part eCommerce ad
                 agency, part SEO team, part retention team, reporting as one.
@@ -725,6 +725,43 @@ export default function EcommerceMarketingPage() {
             is the eight-chapter version of how we think about this work, published in
             full.
           </p>
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft emk-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Related Services
+          </Pill>
+          <h2>Channels in depth</h2>
+          <p className="lead">Each channel in the plan has its own scope and process; the strategy above is what keeps them honest with each other.</p>
+          <div className="card-grid card-grid-4">
+            <div className="card">
+              <h3>
+                <Link href="/google-shopping-agency/">Google Shopping agency</Link>
+              </h3>
+              <p>Product feeds, Shopping and Performance Max structured around margin, not just ROAS.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/amazon-ppc-agency/">Amazon PPC agency</Link>
+              </h3>
+              <p>Marketplace advertising run against TACoS and the rest of the media plan.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/shopify-seo-agency/">Shopify SEO agency</Link>
+              </h3>
+              <p>Organic growth for Shopify stores, planned alongside paid rather than after it.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/ecommerce-agency-los-angeles/">eCommerce agency Los Angeles</Link>
+              </h3>
+              <p>The same growth team, framed for brands selling from Los Angeles.</p>
+            </div>
+          </div>
         </div>
       </section>
 

@@ -8,9 +8,9 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Amazon Agency | Account & Marketplace Management | Dazzle",
+  title: "Full Service Amazon Agency | Dazzle Commerce",
   description:
-    "Amazon agency for account management, catalog, listing optimization, Amazon SEO, advertising, A+ content and marketplace growth. One team, one number.",
+    "Full service Amazon agency for account management, catalog, listing optimization, Amazon SEO, advertising and A+ content. One team, one number.",
   alternates: { canonical: "https://dazzlecommerce.com/amazon-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,16 +18,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/amazon-agency/",
     siteName: "Dazzle Commerce",
-    title: "Amazon Agency | Account & Marketplace Management | Dazzle",
+    title: "Full Service Amazon Agency | Dazzle Commerce",
     description:
-      "Amazon agency for account management, catalog, listing optimization, Amazon SEO, advertising, A+ content and marketplace growth. One team, one number.",
+      "Full service Amazon agency for account management, catalog, listing optimization, Amazon SEO, advertising and A+ content. One team, one number.",
     modifiedTime: "2026-09-04T08:34:15-05:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Amazon Agency | Account & Marketplace Management | Dazzle",
+    title: "Full Service Amazon Agency | Dazzle Commerce",
     description:
-      "Amazon agency for account management, catalog, listing optimization, Amazon SEO, advertising, A+ content and marketplace growth. One team, one number.",
+      "Full service Amazon agency for account management, catalog, listing optimization, Amazon SEO, advertising and A+ content. One team, one number.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -619,9 +619,9 @@ export default function AmazonAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-brands fa-amazon">Amazon Agency</Pill>
-              <h1>An Amazon Agency That Manages the Account, Not Just the Ad Spend</h1>
+              <h1>A Full Service Amazon Agency That Manages the Account, Not Just the Ad Spend</h1>
               <p className="lead">
-                Account management, catalog, listing optimization, advertising, creative and
+                Full service means the whole account: management, catalog, listing optimization, advertising, creative and
                 analytics for Amazon sellers and brands — run by one team, against one
                 number.
               </p>
@@ -1099,6 +1099,43 @@ export default function AmazonAgencyPage() {
             </p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft amz-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Amazon Services
+          </Pill>
+          <h2>Go deeper on one part of the account</h2>
+          <p className="lead">This page is the hub. Each discipline inside the account has its own page, scope and process.</p>
+          <div className="card-grid card-grid-4">
+            <div className="card">
+              <h3>
+                <Link href="/amazon-seo-services/">Amazon SEO services</Link>
+              </h3>
+              <p>Keyword research, titles, bullets and backend search terms built for Amazon search.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/amazon-ppc-agency/">Amazon PPC agency</Link>
+              </h3>
+              <p>Sponsored Products, Brands and Display structured around margin and TACoS, not spend alone.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/amazon-listing-optimization/">Amazon listing optimization</Link>
+              </h3>
+              <p>Copy, imagery and A+ content that turn the traffic you already get into orders.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/amazon-virtual-assistant/">Amazon virtual assistant</Link>
+              </h3>
+              <p>Day-to-day Seller Central operations, catalog upkeep and case handling, managed and supervised.</p>
+            </div>
+          </div>
         </div>
       </section>
 

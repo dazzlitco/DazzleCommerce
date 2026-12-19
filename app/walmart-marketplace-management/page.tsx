@@ -8,9 +8,9 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Walmart Marketplace Management Agency | Dazzle Commerce",
+  title: "Walmart Marketplace Management Services | Dazzle Commerce",
   description:
-    "Walmart Marketplace management: seller account operations, catalog and listing quality, Walmart Connect advertising, content and marketplace growth.",
+    "Walmart marketplace management services and Walmart marketplace SEO: account operations, catalog, listing quality, Connect ads and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/walmart-marketplace-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,16 +18,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/walmart-marketplace-management/",
     siteName: "Dazzle Commerce",
-    title: "Walmart Marketplace Management Agency | Dazzle Commerce",
+    title: "Walmart Marketplace Management Services | Dazzle Commerce",
     description:
-      "Walmart Marketplace management: seller account operations, catalog and listing quality, Walmart Connect advertising, content and marketplace growth.",
+      "Walmart marketplace management services and Walmart marketplace SEO: account operations, catalog, listing quality, Connect ads and growth.",
     modifiedTime: "2026-09-04T08:34:24-05:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Walmart Marketplace Management Agency | Dazzle Commerce",
+    title: "Walmart Marketplace Management Services | Dazzle Commerce",
     description:
-      "Walmart Marketplace management: seller account operations, catalog and listing quality, Walmart Connect advertising, content and marketplace growth.",
+      "Walmart marketplace management services and Walmart marketplace SEO: account operations, catalog, listing quality, Connect ads and growth.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -74,6 +74,10 @@ const faqs: Faq[] = [
   {
     q: "Who owns the Seller Center and advertising accounts?",
     a: "You do, always. We work under our own user permissions inside your account. If the relationship ends, we remove our access and everything — listings, creative, campaigns, documentation — stays with you.",
+  },
+  {
+    q: "What does Walmart marketplace SEO involve?",
+    a: "Keyword research from Walmart search behaviour rather than Amazon terms, titles and attributes that match the category taxonomy, complete item specifics, and the listing quality signals Walmart scores — content completeness, imagery, price competitiveness and delivery speed. It sits inside our Walmart marketplace management services because visibility, offer and fulfilment move together.",
   },
 ];
 
@@ -174,7 +178,7 @@ const services: ServiceCard[] = [
   {
     num: "03",
     icon: "fa-solid fa-magnifying-glass-chart",
-    title: "Walmart SEO & Listing Optimization",
+    title: "Walmart Marketplace SEO",
     href: "/ecommerce-seo/",
     body: "Keyword research and organic visibility built around Walmart search behaviour and listing quality scoring.",
   },
@@ -825,7 +829,7 @@ export default function WalmartMarketplaceManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Walmart SEO &amp; organic visibility</h2>
+            <h2>Walmart marketplace SEO &amp; organic visibility</h2>
             <p className="lead">
               Organic placement on Walmart is driven by relevance, listing quality, price
               competitiveness and fulfillment speed together. Optimising only for
@@ -1123,11 +1127,42 @@ export default function WalmartMarketplaceManagementPage() {
             </Pill>
             <h2>Walmart Marketplace FAQs</h2>
             <p className="lead">
-              Eight questions that come up in most Walmart conversations. More on{" "}
+              Nine questions that come up in most Walmart conversations. More on{" "}
               <Link href="/faqs/">our full FAQ page</Link>.
             </p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft wlm-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Related Services
+          </Pill>
+          <h2>Selling on more than one marketplace?</h2>
+          <p className="lead">Most Walmart sellers run Amazon alongside it. The catalog work should be coordinated, even though each marketplace ranks listings differently.</p>
+          <div className="card-grid">
+            <div className="card">
+              <h3>
+                <Link href="/amazon-seo-services/">Amazon SEO services</Link>
+              </h3>
+              <p>Amazon keyword research and listing copy, kept separate from your Walmart content rather than copied across.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/amazon-listing-optimization/">Amazon listing optimization</Link>
+              </h3>
+              <p>Titles, bullets, imagery and A+ content for the Amazon side of the same catalog.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/marketplace-management-marketing/">Marketplace management services</Link>
+              </h3>
+              <p>One team running account operations, listings, SEO and advertising across the marketplaces you sell on.</p>
+            </div>
+          </div>
         </div>
       </section>
 

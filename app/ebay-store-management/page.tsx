@@ -8,9 +8,9 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "eBay Store Management Agency | Listings & Growth | Dazzle",
+  title: "eBay Store Management Services | Dazzle Commerce",
   description:
-    "eBay store management: listing optimization, item specifics, Promoted Listings, pricing strategy, seller performance and marketplace growth, run as one channel.",
+    "eBay store management services: listing optimization, item specifics, Promoted Listings, pricing strategy and seller performance, run as one channel.",
   alternates: { canonical: "https://dazzlecommerce.com/ebay-store-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,16 +18,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ebay-store-management/",
     siteName: "Dazzle Commerce",
-    title: "eBay Store Management Agency | Listings & Growth | Dazzle",
+    title: "eBay Store Management Services | Dazzle Commerce",
     description:
-      "eBay store management: listing optimization, item specifics, Promoted Listings, pricing strategy, seller performance and marketplace growth, run as one channel.",
+      "eBay store management services: listing optimization, item specifics, Promoted Listings, pricing strategy and seller performance, run as one channel.",
     modifiedTime: "2026-09-04T08:34:40-05:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "eBay Store Management Agency | Listings & Growth | Dazzle",
+    title: "eBay Store Management Services | Dazzle Commerce",
     description:
-      "eBay store management: listing optimization, item specifics, Promoted Listings, pricing strategy, seller performance and marketplace growth, run as one channel.",
+      "eBay store management services: listing optimization, item specifics, Promoted Listings, pricing strategy and seller performance, run as one channel.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -644,7 +644,7 @@ export default function EbayStoreManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">eBay Store Management</Pill>
               <h1>
-                eBay Store Management for Sellers Who Are Tired of Guessing at Best Match
+                eBay Store Management Services for Sellers Tired of Guessing at Best Match
               </h1>
               <p className="lead">
                 Listing management, item specifics, Promoted Listings, pricing strategy
@@ -1120,6 +1120,37 @@ export default function EbayStoreManagementPage() {
             </p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft eby-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Related Services
+          </Pill>
+          <h2>Running eBay alongside other channels?</h2>
+          <p className="lead">Catalog, pricing and stock decisions on eBay affect every other channel you sell through.</p>
+          <div className="card-grid">
+            <div className="card">
+              <h3>
+                <Link href="/marketplace-management-marketing/">Marketplace management services</Link>
+              </h3>
+              <p>One team coordinating accounts, listings, SEO and advertising across your marketplaces.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/google-shopping-agency/">Google Shopping agency</Link>
+              </h3>
+              <p>Product feeds and Shopping campaigns for the same catalog, outside the marketplace.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/amazon-virtual-assistant/">Amazon virtual assistant</Link>
+              </h3>
+              <p>Supervised day-to-day marketplace operations for sellers whose second channel is Amazon.</p>
+            </div>
+          </div>
         </div>
       </section>
 

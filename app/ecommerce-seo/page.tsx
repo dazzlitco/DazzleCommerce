@@ -8,9 +8,9 @@ import PlatformLogo, { type PlatformLogoKey } from "@/components/PlatformLogo";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "eCommerce SEO Services & Agency | Dazzle Commerce",
+  title: "eCommerce SEO Agency | SEO Services | Dazzle Commerce",
   description:
-    "eCommerce SEO services for Shopify, WooCommerce and marketplaces: technical SEO, category and product optimisation, content and schema.",
+    "eCommerce SEO agency for Shopify, WooCommerce and marketplaces: technical SEO, category and product optimisation, content and schema.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-seo/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,16 +18,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-seo/",
     siteName: "Dazzle Commerce",
-    title: "eCommerce SEO Services & Agency | Dazzle Commerce",
+    title: "eCommerce SEO Agency | SEO Services | Dazzle Commerce",
     description:
-      "eCommerce SEO services for Shopify, WooCommerce and marketplaces: technical SEO, category and product optimisation, content and schema.",
+      "eCommerce SEO agency for Shopify, WooCommerce and marketplaces: technical SEO, category and product optimisation, content and schema.",
     modifiedTime: "2026-09-03T12:03:20-05:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "eCommerce SEO Services & Agency | Dazzle Commerce",
+    title: "eCommerce SEO Agency | SEO Services | Dazzle Commerce",
     description:
-      "eCommerce SEO services for Shopify, WooCommerce and marketplaces: technical SEO, category and product optimisation, content and schema.",
+      "eCommerce SEO agency for Shopify, WooCommerce and marketplaces: technical SEO, category and product optimisation, content and schema.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -404,6 +404,10 @@ const faqs: Faq[] = [
     q: "Should you hire an eCommerce SEO agency, an eCommerce SEO expert, or build in-house?",
     a: "Three different things, and the right answer depends on what is already in place. An eCommerce SEO expert working solo is the cheapest way to get a diagnosis and a plan, and the slowest way to ship template changes across ten thousand URLs. An eCommerce SEO company with a production team behind it is the opposite. In-house works once someone owns the roadmap full-time and you have development capacity to feed. We take the agency side of that on the assumption your developers are already busy — the eCommerce SEO services we run include the implementation, not just the recommendation.",
   },
+  {
+    q: "How do you choose between ecommerce SEO agencies?",
+    a: "There is no single best ecommerce seo agency for every store — the right fit depends on your platform, catalog size and whether the agency implements or only recommends. Ask who does the technical work, how category architecture is decided, and whether reporting is tied to non-brand revenue rather than rankings alone.",
+  },
 ];
 
 export default function EcommerceSeoPage() {
@@ -415,9 +419,9 @@ export default function EcommerceSeoPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-magnifying-glass">eCommerce SEO</Pill>
-              <h1>eCommerce SEO That Grows Revenue, Not Just Rankings</h1>
+              <h1>An eCommerce SEO Agency That Grows Revenue, Not Just Rankings</h1>
               <p className="lead">
-                We build category, collection and product pages around what people actually
+                As an SEO agency for ecommerce brands, we build category, collection and product pages around what people actually
                 search, then fix the technical foundation that stops them ranking. Measured on
                 non-brand revenue, not on a keyword report.
               </p>
@@ -746,7 +750,7 @@ export default function EcommerceSeoPage() {
           </Pill>
           <h2>eCommerce SEO FAQs</h2>
           <p className="lead">
-            Eight questions that come up before most SEO engagements. More on{" "}
+            Ten questions that come up before most SEO engagements. More on{" "}
             <Link href="/faqs/">our full FAQ page</Link>.
           </p>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -755,6 +759,37 @@ export default function EcommerceSeoPage() {
             <Link href="/guides/ecommerce-seo/">The Complete Guide to eCommerce SEO</Link>{" "}
             is the eight-chapter version of how we think about this work, published in full.
           </p>
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft eseo-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Related Services
+          </Pill>
+          <h2>SEO for the platform you actually sell on</h2>
+          <p className="lead">Store and marketplace search reward different things, so the platform-specific work sits on its own pages.</p>
+          <div className="card-grid">
+            <div className="card">
+              <h3>
+                <Link href="/shopify-seo-agency/">Shopify SEO agency</Link>
+              </h3>
+              <p>Collection architecture, theme and app bloat, and product-page SEO built around how Shopify stores are crawled.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/amazon-seo-services/">Amazon SEO services</Link>
+              </h3>
+              <p>Keyword research, titles, bullets and backend terms written for Amazon search, not adapted from a web page.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/google-shopping-agency/">Google Shopping agency</Link>
+              </h3>
+              <p>Product feeds and Shopping campaigns that use the same catalog data your organic pages depend on.</p>
+            </div>
+          </div>
         </div>
       </section>
 

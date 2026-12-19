@@ -8,9 +8,9 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Marketplace Management & Marketing Agency | Dazzle",
+  title: "Marketplace Management Services | Dazzle Commerce",
   description:
-    "Marketplace management and marketing across Amazon, Walmart, eBay, Etsy, TikTok Shop and more: account operations, listings, SEO, advertising and expansion.",
+    "Marketplace management services across Amazon, Walmart, eBay, Etsy and TikTok Shop: account management, listings, SEO, advertising and expansion.",
   alternates: { canonical: "https://dazzlecommerce.com/marketplace-management-marketing/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,16 +18,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/marketplace-management-marketing/",
     siteName: "Dazzle Commerce",
-    title: "Marketplace Management & Marketing Agency | Dazzle",
+    title: "Marketplace Management Services | Dazzle Commerce",
     description:
-      "Marketplace management and marketing across Amazon, Walmart, eBay, Etsy, TikTok Shop and more: account operations, listings, SEO, advertising and expansion.",
+      "Marketplace management services across Amazon, Walmart, eBay, Etsy and TikTok Shop: account management, listings, SEO, advertising and expansion.",
     modifiedTime: "2026-09-04T08:33:19-05:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Marketplace Management & Marketing Agency | Dazzle",
+    title: "Marketplace Management Services | Dazzle Commerce",
     description:
-      "Marketplace management and marketing across Amazon, Walmart, eBay, Etsy, TikTok Shop and more: account operations, listings, SEO, advertising and expansion.",
+      "Marketplace management services across Amazon, Walmart, eBay, Etsy and TikTok Shop: account management, listings, SEO, advertising and expansion.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -702,14 +702,14 @@ export default function MarketplaceManagementMarketingPage() {
             <div>
               <Pill icon="fa-solid fa-store">Marketplace Management &amp; Marketing</Pill>
               <h1>
-                Marketplace Management &amp; Marketing Built to Grow Your Brand Across Leading
+                Marketplace Management Services Built to Grow Your Brand Across Leading
                 Marketplaces
               </h1>
               <p className="lead">
                 Account operations, catalog and listings, marketplace SEO, sponsored advertising,
                 product creative and international expansion — run by one integrated team across
                 twelve marketplaces on four continents, against one set of numbers. Marketplace
-                management services, not a listings contractor: the same team owns the catalog,
+                management services, not a listings contractor: ecommerce marketplace management in one place, from marketplace account management to advertising, where the same team owns the catalog,
                 the advertising and the margin behind both.
               </p>
               <ul className="check-list">
@@ -1199,6 +1199,37 @@ export default function MarketplaceManagementMarketingPage() {
             </Link>{" "}
             is the eight-chapter version of how we think about this work, published in full.
           </p>
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft mmm-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Related Services
+          </Pill>
+          <h2>Marketplace disciplines in depth</h2>
+          <p className="lead">Amazon and Google carry enough search and advertising complexity to need their own pages.</p>
+          <div className="card-grid">
+            <div className="card">
+              <h3>
+                <Link href="/amazon-seo-services/">Amazon SEO services</Link>
+              </h3>
+              <p>Keyword research and listing copy written for Amazon search behaviour.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/amazon-ppc-agency/">Amazon PPC agency</Link>
+              </h3>
+              <p>Sponsored advertising structured around margin, TACoS and catalog priorities.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/google-shopping-agency/">Google Shopping agency</Link>
+              </h3>
+              <p>Product feeds and Shopping campaigns for the demand that starts outside a marketplace.</p>
+            </div>
+          </div>
         </div>
       </section>
 

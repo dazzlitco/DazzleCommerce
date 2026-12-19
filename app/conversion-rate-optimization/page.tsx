@@ -7,9 +7,9 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "eCommerce CRO Agency | Conversion Optimization",
+  title: "eCommerce CRO Agency | CRO Services | Dazzle Commerce",
   description:
-    "Research-led eCommerce CRO across product pages, category pages, cart and checkout, with prioritised A/B testing and full implementation.",
+    "eCommerce CRO services from a research-led CRO agency: product pages, category pages, cart and checkout, prioritised A/B testing and implementation.",
   alternates: { canonical: "https://dazzlecommerce.com/conversion-rate-optimization/" },
   openGraph: {
     images: ogDefaultImages,
@@ -17,15 +17,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/conversion-rate-optimization/",
     siteName: "Dazzle Commerce",
-    title: "eCommerce CRO Agency | Conversion Optimization",
+    title: "eCommerce CRO Agency | CRO Services | Dazzle Commerce",
     description:
-      "Research-led eCommerce CRO across product pages, category pages, cart and checkout, with prioritised A/B testing and full implementation.",
+      "eCommerce CRO services from a research-led CRO agency: product pages, category pages, cart and checkout, prioritised A/B testing and implementation.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "eCommerce CRO Agency | Conversion Optimization",
+    title: "eCommerce CRO Agency | CRO Services | Dazzle Commerce",
     description:
-      "Research-led eCommerce CRO across product pages, category pages, cart and checkout, with prioritised A/B testing and full implementation.",
+      "eCommerce CRO services from a research-led CRO agency: product pages, category pages, cart and checkout, prioritised A/B testing and implementation.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -482,7 +482,7 @@ export default function ConversionRateOptimizationPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-arrow-trend-up">Conversion Rate Optimization</Pill>
-              <h1>Get More Revenue From the Traffic You Already Pay For</h1>
+              <h1>eCommerce CRO Services: More Revenue From the Traffic You Already Pay For</h1>
               <p className="lead">
                 Structured eCommerce CRO across product pages, category pages, cart and
                 checkout. Research first, prioritised testing second, and a documented
@@ -803,6 +803,37 @@ export default function ConversionRateOptimizationPage() {
             is the eight-chapter version of how we think about this work, published in
             full.
           </p>
+        </div>
+      </section>
+
+      {/* Related services (Phase 1 retarget, 2026-12-19) */}
+      <section className="section section-soft cro-page">
+        <div className="container">
+          <Pill icon="fa-solid fa-link" center>
+            Related Services
+          </Pill>
+          <h2>Testing needs a store you can change</h2>
+          <p className="lead">CRO findings turn into revenue only when development and search work move with them.</p>
+          <div className="card-grid">
+            <div className="card">
+              <h3>
+                <Link href="/shopify-development-services/">Shopify development services</Link>
+              </h3>
+              <p>Theme and checkout changes implemented and measured, not left in a recommendations deck.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/shopify-plus-agency/">Shopify Plus agency</Link>
+              </h3>
+              <p>Checkout extensibility and Plus features tested against conversion, not switched on by default.</p>
+            </div>
+            <div className="card">
+              <h3>
+                <Link href="/shopify-seo-agency/">Shopify SEO agency</Link>
+              </h3>
+              <p>Organic landing pages that match the query a shopper arrived with, so tests start from intent.</p>
+            </div>
+          </div>
         </div>
       </section>
 
