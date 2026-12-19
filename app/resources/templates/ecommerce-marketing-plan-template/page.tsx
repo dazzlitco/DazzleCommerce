@@ -313,7 +313,7 @@ const related = [
 
 export default function EcommerceMarketingPlanTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplmkt-page tplmkt-hero" id="tplmkt-hero">
         <div className="container">
@@ -670,6 +670,6 @@ export default function EcommerceMarketingPlanTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

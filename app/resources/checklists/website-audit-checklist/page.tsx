@@ -506,7 +506,7 @@ const related = [
 
 export default function WebsiteAuditChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkaud-page chkaud-hero" id="chkaud-hero">
         <div className="container">
@@ -832,6 +832,6 @@ export default function WebsiteAuditChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

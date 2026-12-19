@@ -607,7 +607,7 @@ const faqs = [
 
 export default function SportsFitnessEcommerceAgencyPage() {
   return (
-    <main>
+    <div>
         {/* §1 Hero */}
         <section className="section hero sft-page">
           <div className="container">
@@ -1239,6 +1239,6 @@ export default function SportsFitnessEcommerceAgencyPage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
   );
 }

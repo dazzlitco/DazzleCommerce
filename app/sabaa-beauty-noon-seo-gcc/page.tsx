@@ -327,7 +327,7 @@ const relatedCards = [
 
 export default function SabaaBeautyCaseStudyPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section hero csb-page" id="cs-sab-hero">
         <div className="container">
@@ -914,6 +914,6 @@ export default function SabaaBeautyCaseStudyPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

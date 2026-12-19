@@ -506,7 +506,7 @@ const related = [
 
 export default function EcommerceCroChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkcro-page chkcro-hero" id="chkcro-hero">
         <div className="container">
@@ -833,6 +833,6 @@ export default function EcommerceCroChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

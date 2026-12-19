@@ -509,7 +509,7 @@ const related = [
 
 export default function ShopifySeoChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkshop-page chkshop-hero" id="chkshop-hero">
         <div className="container">
@@ -836,6 +836,6 @@ export default function ShopifySeoChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

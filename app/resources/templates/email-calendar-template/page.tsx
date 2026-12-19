@@ -379,7 +379,7 @@ const related = [
 
 export default function EmailCalendarTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplem-page tplem-hero" id="tplem-hero">
         <div className="container">
@@ -734,6 +734,6 @@ export default function EmailCalendarTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

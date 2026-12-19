@@ -326,7 +326,7 @@ const related = [
 
 export default function CompetitorAnalysisTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplcm-page tplcm-hero" id="tplcm-hero">
         <div className="container">
@@ -634,6 +634,6 @@ export default function CompetitorAnalysisTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

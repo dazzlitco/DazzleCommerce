@@ -519,7 +519,7 @@ const related = [
 
 export default function ProductPageOptimizationChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkpdp-page chkpdp-hero" id="chkpdp-hero">
         <div className="container">
@@ -860,6 +860,6 @@ export default function ProductPageOptimizationChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

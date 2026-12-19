@@ -537,7 +537,7 @@ const faqs: Faq[] = [
 
 export default function ResourcesPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="resx-hero">
         <div className="container">
@@ -953,6 +953,6 @@ export default function ResourcesPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

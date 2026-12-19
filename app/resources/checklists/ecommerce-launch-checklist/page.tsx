@@ -512,7 +512,7 @@ const related = [
 
 export default function EcommerceLaunchChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chklaunch-page chklaunch-hero" id="chklaunch-hero">
         <div className="container">
@@ -840,6 +840,6 @@ export default function EcommerceLaunchChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

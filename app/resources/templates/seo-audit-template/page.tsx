@@ -313,7 +313,7 @@ const related = [
 
 export default function SeoAuditTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplsa-page tplsa-hero" id="tplsa-hero">
         <div className="container">
@@ -663,6 +663,6 @@ export default function SeoAuditTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

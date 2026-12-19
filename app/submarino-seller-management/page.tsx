@@ -7,7 +7,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Submarino Seller Management Agency | Brazil Marketplace Growth",
+  title: "Submarino to Americanas Migration | Seller Management",
   description: "Submarino closed into Americanas in July 2024. We migrate Submarino sellers to the Americanas marketplace: catalogue, CNPJ, Pix and frete.",
   alternates: { canonical: "https://dazzlecommerce.com/submarino-seller-management/" },
   openGraph: {
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/submarino-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Submarino Seller Management Agency | Brazil Marketplace Growth",
+    title: "Submarino to Americanas Migration | Seller Management",
     description: "Submarino closed into Americanas in July 2024. We migrate Submarino sellers to the Americanas marketplace: catalogue, CNPJ, Pix and frete.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Submarino Seller Management Agency | Brazil Marketplace Growth",
+    title: "Submarino to Americanas Migration | Seller Management",
     description: "Submarino closed into Americanas in July 2024. We migrate Submarino sellers to the Americanas marketplace: catalogue, CNPJ, Pix and frete.",
   },
   other: {
@@ -740,7 +740,7 @@ export default function SubmarinoSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">Submarino Seller Management</Pill>
+              <Pill icon="fa-solid fa-store">Submarino to Americanas Migration</Pill>
               <h1>Submarino Sellers: Your Route Into the Americanas Marketplace</h1>
               <p className="lead">Plainly first: you can no longer sell on Submarino. Americanas S.A. folded the Submarino brand and site into Americanas in July 2024, ending a pioneer of Brazilian eCommerce — books, games, electronics and the famous Submarino service culture included. Any agency still selling you Submarino onboarding is selling a closed shop. What we do instead is move former Submarino sellers, and brands that wanted that customer, into the Americanas marketplace properly: catalogue, tax, frete, Pix and reputation rebuilt rather than assumed.</p>
               <ul className="check-list">

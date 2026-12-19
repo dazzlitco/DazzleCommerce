@@ -274,7 +274,7 @@ const relatedCards = [
 
 export default function GlossaryRoasPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="glroas-page glroas-hero" id="glroas-hero">
         <div className="container">
@@ -582,6 +582,6 @@ export default function GlossaryRoasPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

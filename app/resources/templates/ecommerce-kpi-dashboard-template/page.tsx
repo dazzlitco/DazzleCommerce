@@ -296,7 +296,7 @@ const related = [
 
 export default function EcommerceKpiDashboardTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplkpi-page tplkpi-hero" id="tplkpi-hero">
         <div className="container">
@@ -606,6 +606,6 @@ export default function EcommerceKpiDashboardTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

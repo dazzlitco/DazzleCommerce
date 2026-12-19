@@ -522,7 +522,7 @@ const related = [
 
 export default function EcommercePpcChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkppc-page chkppc-hero" id="chkppc-hero">
         <div className="container">
@@ -863,6 +863,6 @@ export default function EcommercePpcChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

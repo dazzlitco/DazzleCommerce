@@ -491,7 +491,7 @@ const related = [
 
 export default function EcommerceMigrationChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkmig-page chkmig-hero" id="chkmig-hero">
         <div className="container">
@@ -820,6 +820,6 @@ export default function EcommerceMigrationChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

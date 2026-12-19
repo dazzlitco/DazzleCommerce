@@ -359,7 +359,7 @@ const related = [
 
 export default function CroTestingTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplcro-page tplcro-hero" id="tplcro-hero">
         <div className="container">
@@ -699,6 +699,6 @@ export default function CroTestingTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

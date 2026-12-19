@@ -317,7 +317,7 @@ const related = [
 
 export default function EcommerceContentCalendarPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplcal-page tplcal-hero" id="tplcal-hero">
         <div className="container">
@@ -623,6 +623,6 @@ export default function EcommerceContentCalendarPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

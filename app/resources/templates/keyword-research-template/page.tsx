@@ -294,7 +294,7 @@ const related = [
 
 export default function KeywordResearchTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplkw-page tplkw-hero" id="tplkw-hero">
         <div className="container">
@@ -559,6 +559,6 @@ export default function KeywordResearchTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

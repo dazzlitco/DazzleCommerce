@@ -498,7 +498,7 @@ const related = [
 
 export default function AmazonListingChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkamz-page chkamz-hero" id="chkamz-hero">
         <div className="container">
@@ -821,6 +821,6 @@ export default function AmazonListingChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

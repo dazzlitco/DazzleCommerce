@@ -284,7 +284,7 @@ const relatedCards = [
 
 export default function GlossaryAcosPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="glacos-page glacos-hero" id="glossary-acos-hero">
         <div className="container">
@@ -638,6 +638,6 @@ export default function GlossaryAcosPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

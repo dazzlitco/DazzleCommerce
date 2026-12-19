@@ -324,7 +324,7 @@ const related = [
 
 export default function GoogleShoppingCampaignTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplgsc-page tplgsc-hero" id="tplgsc-hero">
         <div className="container">
@@ -651,6 +651,6 @@ export default function GoogleShoppingCampaignTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

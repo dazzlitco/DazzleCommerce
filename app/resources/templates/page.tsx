@@ -465,7 +465,7 @@ const faqs: Faq[] = [
 
 export default function TemplatesIndexPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplx-page tplx-hero" id="tpl-hero">
         <div className="container">
@@ -707,6 +707,6 @@ export default function TemplatesIndexPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -160,13 +160,15 @@ const problems: ProblemCard[] = [
   },
 ];
 
-type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
+type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string; img: string; alt: string };
 
 const services: ServiceCard[] = [
   {
     num: "01",
     icon: "fa-solid fa-gears",
     title: "Shopify Management",
+    img: "/images/usa-region-fulfilment.webp",
+    alt: "Warehouse team member checking stock against a clipboard — the fulfilment side of Shopify store management",
     href: "/ecommerce-management/",
     body: "Day-to-day store, catalog, merchandising and operational management, run to a documented weekly rhythm.",
   },
@@ -174,6 +176,8 @@ const services: ServiceCard[] = [
     num: "02",
     icon: "fa-solid fa-bullhorn",
     title: "Shopify Marketing",
+    img: "/images/ecommerce-marketing-hero.webp",
+    alt: "Marketing team planning a campaign around a board of sticky notes for a Shopify store",
     href: "/ecommerce-marketing/",
     body: "Integrated acquisition and growth strategy across search, paid, social, email and content.",
   },
@@ -181,6 +185,8 @@ const services: ServiceCard[] = [
     num: "03",
     icon: "fa-solid fa-magnifying-glass-chart",
     title: "Shopify SEO",
+    img: "/images/ecommerce-seo-hero.webp",
+    alt: "Analytics charts on a laptop used to review Shopify SEO traffic and conversion",
     href: "/ecommerce-seo/",
     body: "Technical, collection, product and content optimization built around how Shopify actually generates URLs.",
   },
@@ -188,6 +194,8 @@ const services: ServiceCard[] = [
     num: "04",
     icon: "fa-solid fa-rectangle-ad",
     title: "Shopify PPC & Paid Advertising",
+    img: "/images/ecommerce-ppc-hero.webp",
+    alt: "Paid media performance charts on a laptop for Shopify advertising",
     href: "/ecommerce-ppc/",
     body: "Google Search, Shopping, Performance Max and Meta, wired to a clean product feed and clean conversion data.",
   },
@@ -195,6 +203,8 @@ const services: ServiceCard[] = [
     num: "05",
     icon: "fa-solid fa-arrow-up-right-dots",
     title: "Shopify CRO",
+    img: "/images/ecommerce-audit-conversion.webp",
+    alt: "Shopper with a payment card browsing an online store on a laptop — the journey Shopify CRO tests",
     href: "/conversion-rate-optimization/",
     body: "Product pages, navigation, cart and checkout optimization, tested rather than assumed.",
   },
@@ -202,6 +212,8 @@ const services: ServiceCard[] = [
     num: "06",
     icon: "fa-solid fa-envelope-open-text",
     title: "Shopify Email & Retention",
+    img: "/images/email-retention-marketing-hero.webp",
+    alt: "Email app icon with a notification badge on a phone, for Shopify retention email",
     href: "/email-retention-marketing/",
     body: "Lifecycle marketing, automation and the repeat-purchase work that makes acquisition affordable.",
   },
@@ -209,12 +221,16 @@ const services: ServiceCard[] = [
     num: "07",
     icon: "fa-solid fa-code",
     title: "Shopify Web Design Agency & Development",
+    img: "/images/ecommerce-web-design-product-template.webp",
+    alt: "Storefront product page for a canvas backpack open on a laptop beside a notebook, during Shopify web design work",
     body: "Themes, custom sections, app and API integrations, and the performance work that keeps it fast.",
   },
   {
     num: "08",
     icon: "fa-solid fa-camera",
     title: "Shopify Creative & Content",
+    img: "/images/usa-acq-creative.webp",
+    alt: "Photographer setting up studio lighting for a product shoot for Shopify creative",
     href: "/ecommerce-creative-content/",
     body: "Product, campaign and performance creative, produced against what the ad and PDP data says is working.",
   },
@@ -512,11 +528,15 @@ type CaseStudy = {
   execution: string;
   result: string;
   metrics: { value: string; label: string }[];
+  img: string;
+  alt: string;
 };
 
 const cases: CaseStudy[] = [
   {
     name: "Kitchenary",
+    img: "/images/case-kitchenary.webp",
+    alt: "Red cookware on a gas hob in a bright kitchen — Kitchenary kitchenware on Shopify",
     sub: "Shopify — kitchenware, UK & EU",
     challenge:
       "Strong brand search, almost no non-brand traffic. Collection pages had no content and PDP copy was manufacturer boilerplate across 1,900 SKUs.",
@@ -535,6 +555,8 @@ const cases: CaseStudy[] = [
   },
   {
     name: "Cadence Audio",
+    img: "/images/ecommerce-creative-content-cadence-audio.webp",
+    alt: "White wired earbuds on a plain background — consumer electronics sold on Shopify Plus",
     sub: "Shopify Plus — consumer electronics, US",
     challenge:
       "A theme carrying eleven apps and a 4.1s mobile LCP. Paid traffic was expensive and the landing experience was wasting it.",
@@ -553,6 +575,8 @@ const cases: CaseStudy[] = [
   },
   {
     name: "Nutriblend",
+    img: "/images/ecommerce-creative-content-nutriblend.webp",
+    alt: "Supplement tubs and a shaker bottle — subscription supplements sold on Shopify",
     sub: "Shopify — supplements & subscription, US",
     challenge:
       "Good first-purchase performance, weak second. One weekly campaign to the whole list and no lifecycle automation worth the name.",
@@ -697,6 +721,9 @@ export default function ShopifyAgencyPage() {
           <div className="shp-services-grid">
             {services.map((s) => (
               <article className="shp-service-card" key={s.num}>
+                <div className="shp-service-img">
+                  <Image src={s.img} alt={s.alt} width={960} height={640} />
+                </div>
                 <p className="shp-service-num">{s.num}</p>
                 <CardHead icon={s.icon} title={s.title} href={s.href} />
                 <p>{s.body}</p>
@@ -1004,6 +1031,9 @@ export default function ShopifyAgencyPage() {
           <div className="shp-case-grid">
             {cases.map((c) => (
               <article className="shp-case-card" key={c.name}>
+                <div className="shp-case-img">
+                  <Image src={c.img} alt={c.alt} width={960} height={640} />
+                </div>
                 <h3>{c.name}</h3>
                 <p className="shp-case-sub">{c.sub}</p>
                 <div>

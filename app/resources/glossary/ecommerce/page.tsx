@@ -311,7 +311,7 @@ const relatedCards = [
 
 export default function GlossaryEcommercePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="glec-page glec-hero" id="glec-hero">
         <div className="container">
@@ -621,6 +621,6 @@ export default function GlossaryEcommercePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

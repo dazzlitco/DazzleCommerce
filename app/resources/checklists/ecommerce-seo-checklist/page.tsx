@@ -522,7 +522,7 @@ const related = [
 
 export default function EcommerceSeoChecklistPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkseo-page chkseo-hero" id="chkseo-hero">
         <div className="container">
@@ -858,6 +858,6 @@ export default function EcommerceSeoChecklistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

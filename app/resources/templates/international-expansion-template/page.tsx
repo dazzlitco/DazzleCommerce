@@ -333,7 +333,7 @@ const related = [
 
 export default function InternationalExpansionTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplin-page tplin-hero" id="tplin-hero">
         <div className="container">
@@ -649,6 +649,6 @@ export default function InternationalExpansionTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

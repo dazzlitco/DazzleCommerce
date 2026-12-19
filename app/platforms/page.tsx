@@ -2064,8 +2064,8 @@ const regionalMarketplaces: PlatformCard[] = [
     icon: "fa-solid fa-cart-shopping",
     name: "Submarino",
     href: "/submarino-seller-management/",
-    body: "Brazil's Submarino marketplace — Portuguese catalogue, pricing and campaign trading.",
-    explore: "Submarino services →",
+    body: "Submarino closed into Americanas in 2024 — migration for former sellers: catalogue, CNPJ, Pix and frete.",
+    explore: "Submarino migration →",
   },
   {
     icon: "fa-solid fa-store",
@@ -2125,10 +2125,10 @@ const regionalMarketplaces: PlatformCard[] = [
   },
   {
     icon: "fa-solid fa-shirt",
-    name: "6thStreet",
+    name: "AIVI (6thStreet)",
     href: "/6thstreet-seller-management/",
-    body: "The Gulf's 6thStreet fashion — curated brand acceptance, Arabic/English listings and seasonal trading.",
-    explore: "6thStreet services →",
+    body: "The Gulf's AIVI, formerly 6thStreet — curated Apparel Group fashion, brand acceptance, Arabic/English listings and seasonal trading.",
+    explore: "AIVI services →",
   },
   {
     icon: "fa-solid fa-boxes-stacked",

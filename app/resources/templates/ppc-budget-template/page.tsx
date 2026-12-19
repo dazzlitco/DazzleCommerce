@@ -346,7 +346,7 @@ const related = [
 
 export default function PpcBudgetTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplppb-page tplppb-hero" id="tplppb-hero">
         <div className="container">
@@ -712,6 +712,6 @@ export default function PpcBudgetTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -270,7 +270,7 @@ const relatedCards = [
 
 export default function GlossaryAverageOrderValuePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="glaov-page glaov-hero" id="glossary-aov-hero">
         <div className="container">
@@ -599,6 +599,6 @@ export default function GlossaryAverageOrderValuePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

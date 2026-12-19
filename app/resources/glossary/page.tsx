@@ -440,7 +440,7 @@ const faqs: Faq[] = [
 
 export default function GlossaryIndexPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="gls-page gls-hero" id="glossary-hero">
         <div className="container">
@@ -722,6 +722,6 @@ export default function GlossaryIndexPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

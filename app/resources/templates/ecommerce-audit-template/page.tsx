@@ -351,7 +351,7 @@ const related = [
 
 export default function EcommerceAuditTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplaud-page tplaud-hero" id="tplaud-hero">
         <div className="container">
@@ -688,6 +688,6 @@ export default function EcommerceAuditTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

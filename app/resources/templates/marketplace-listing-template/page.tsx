@@ -354,7 +354,7 @@ const related = [
 
 export default function MarketplaceListingTemplatePage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tplml-page tplml-hero" id="tplml-hero">
         <div className="container">
@@ -707,6 +707,6 @@ export default function MarketplaceListingTemplatePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

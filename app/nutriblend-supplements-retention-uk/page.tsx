@@ -323,7 +323,7 @@ const relatedCards = [
 
 export default function NutriBlendCaseStudyPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section hero csn-page" id="cs-nutriblend-hero">
         <div className="container">
@@ -912,6 +912,6 @@ export default function NutriBlendCaseStudyPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -150,3 +150,5 @@
   .shp-page.section.shp-navy { padding: 56px 0; }
   .shp-page.section.shp-cta { padding: 56px 0; }
 }
+.shp-service-img, .shp-case-img { border-radius: 14px; overflow: hidden; aspect-ratio: 3 / 2; }
+.shp-service-img img, .shp-case-img img { width: 100%; height: 100%; object-fit: cover; display: block; }

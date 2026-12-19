@@ -353,7 +353,7 @@ const faqs: Faq[] = [
 
 export default function ChecklistsIndexPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="chkx-page chkx-hero" id="checklists-hero">
         <div className="container">
@@ -773,6 +773,6 @@ export default function ChecklistsIndexPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
