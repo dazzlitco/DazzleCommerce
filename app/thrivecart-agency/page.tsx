@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ThriveCart Agency | Checkout, Upsells & Subscription Growth",
   description: "ThriveCart agency for digital products, courses and subscriptions: cart and funnel optimization, bumps, upsells, affiliates, Learn setup, PPC, SEO and retention.",
   alternates: { canonical: "https://dazzlecommerce.com/thrivecart-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/thrivecart-agency/",

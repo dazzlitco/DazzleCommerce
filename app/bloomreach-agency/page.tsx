@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bloomreach Agency | Search, Personalization & Engagement",
   description: "Bloomreach agency for discovery and engagement: site search, merchandising, personalization, email and SEO, with honest advice on licensing and fit.",
   alternates: { canonical: "https://dazzlecommerce.com/bloomreach-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/bloomreach-agency/",

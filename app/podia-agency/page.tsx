@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Podia Agency | Course, Download & Community Growth",
   description: "Podia agency for creators: storefront, course and community setup, SEO, PPC, CRO and email retention, with honest advice on plans, transaction fees and platform fit.",
   alternates: { canonical: "https://dazzlecommerce.com/podia-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/podia-agency/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Jimdo Agency | Jimdo Store Management, SEO & Growth",
   description: "Jimdo agency for Jimdo online stores: management, SEO, PPC, CRO and retention, with honest advice on builder limits, legal texts, plans and migration.",
   alternates: { canonical: "https://dazzlecommerce.com/jimdo-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/jimdo-agency/",

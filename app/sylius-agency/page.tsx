@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sylius Agency | Sylius Development, SEO & Growth",
   description: "Sylius agency for open-source Symfony commerce: development, management, SEO, PPC, CRO and retention, with honest advice on Plus licensing and fit.",
   alternates: { canonical: "https://dazzlecommerce.com/sylius-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/sylius-agency/",

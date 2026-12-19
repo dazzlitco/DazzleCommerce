@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "GoHighLevel Agency | CRM, Funnels & Automation Growth",
   description: "GoHighLevel agency for CRM, pipelines, funnels, email and SMS automation, calendars and reviews \u2014 setup, migration, marketing and honest advice on fit and usage costs.",
   alternates: { canonical: "https://dazzlecommerce.com/gohighlevel-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/gohighlevel-agency/",

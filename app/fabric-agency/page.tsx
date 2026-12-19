@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fabric Agency | Fabric Commerce, Headless & AI Merchandising",
   description: "Fabric agency for headless commerce and AI-shopping merchandising: catalog enrichment, SEO, PPC, CRO and retention, with honest advice on licensing and fit.",
   alternates: { canonical: "https://dazzlecommerce.com/fabric-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/fabric-agency/",

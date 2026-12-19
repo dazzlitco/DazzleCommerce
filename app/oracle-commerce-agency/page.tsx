@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Oracle Commerce Agency | CX Commerce Management & Growth",
   description: "Oracle Commerce agency for Oracle CX Commerce: management, SEO, PPC, CRO and retention, with honest advice on subscription licensing and ATG legacy migration.",
   alternates: { canonical: "https://dazzlecommerce.com/oracle-commerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/oracle-commerce-agency/",

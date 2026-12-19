@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Microsoft Dynamics Commerce Agency | Dynamics 365 Growth",
   description: "Microsoft Dynamics 365 Commerce agency: unified POS and e-commerce management, SEO, PPC and CRO, with honest advice on licensing, add-ons and partner cost.",
   alternates: { canonical: "https://dazzlecommerce.com/microsoft-dynamics-commerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/microsoft-dynamics-commerce-agency/",

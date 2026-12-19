@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kajabi Agency | Course, Coaching & Funnel Growth",
   description: "Kajabi agency for course creators and coaches: site and funnel setup, SEO, PPC, CRO, email and community growth, with honest advice on plans, fees and platform fit.",
   alternates: { canonical: "https://dazzlecommerce.com/kajabi-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kajabi-agency/",

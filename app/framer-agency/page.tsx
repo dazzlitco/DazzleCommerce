@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Framer Agency | Framer Website, SEO & Commerce Growth",
   description: "Framer agency for design-led Framer sites with commerce: management, SEO, PPC, CRO and retention, with honest advice on Framer commerce limits and migration.",
   alternates: { canonical: "https://dazzlecommerce.com/framer-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/framer-agency/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ClickFunnels Agency | Funnel Builds, CRO & Growth Marketing",
   description: "ClickFunnels agency for funnels that convert: opt-in, sales and webinar funnels, order bumps and upsells, courses, email automation, PPC, SEO and retention.",
   alternates: { canonical: "https://dazzlecommerce.com/clickfunnels-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/clickfunnels-agency/",

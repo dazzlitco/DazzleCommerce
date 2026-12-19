@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kibo Agency | Kibo Commerce & Order Management Growth",
   description: "Kibo agency for composable B2B and B2C commerce: management, SEO, PPC, CRO, OMS optimisation and retention, with honest advice on licensing and fit.",
   alternates: { canonical: "https://dazzlecommerce.com/kibo-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kibo-agency/",

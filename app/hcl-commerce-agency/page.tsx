@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "HCL Commerce Agency | Management, SEO & Growth",
   description: "HCL Commerce agency for HCL Commerce+ and WebSphere heritage estates: management, SEO, PPC and CRO, with honest advice on licensing and legacy migration.",
   alternates: { canonical: "https://dazzlecommerce.com/hcl-commerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/hcl-commerce-agency/",

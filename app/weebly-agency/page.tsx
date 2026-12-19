@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Weebly Agency | Weebly Store Management, SEO & Growth",
   description: "Weebly agency for Square-powered Weebly stores: management, SEO, PPC, CRO and retention, with honest advice on builder limits, plans and when to migrate.",
   alternates: { canonical: "https://dazzlecommerce.com/weebly-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/weebly-agency/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Square Online Agency | Square Store Setup, SEO & Growth",
   description: "Square Online agency for retailers, restaurants and service businesses: store setup, item library and POS sync, SEO, PPC, CRO and retention, with honest advice on plans and processing fees.",
   alternates: { canonical: "https://dazzlecommerce.com/square-online-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/square-online-agency/",
