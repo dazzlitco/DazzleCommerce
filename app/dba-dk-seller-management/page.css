@@ -1,0 +1,162 @@
+/* Page-specific CSS for /dba-dk-seller-management/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Platform page: dba- (dba-dk-seller-management) */
+.dba-page.section { padding: 100px 0; }
+.dba-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.dba-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.dba-page.section-soft { background: #F7F9FC; }
+.dba-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.dba-head .eyebrow { margin-bottom: 0; }
+.dba-head h2 { margin-bottom: 0; }
+.dba-head .lead { margin-bottom: 0; }
+.dba-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.dba-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.dba-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.dba-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.dba-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.dba-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.dba-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.dba-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.dba-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.dba-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.dba-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.dba-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.dba-hero-btns { gap: 14px; margin-top: 8px; }
+.dba-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.dba-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.dba-tile-orange { background: #F97316; color: #FFF1E7; }
+.dba-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.dba-card-head { display: flex; align-items: center; gap: 13px; }
+.dba-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.dba-card-head h3 a { color: #091325; }
+.dba-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.dba-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.dba-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.dba-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.dba-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.dba-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.dba-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.dba-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.dba-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.dba-list-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; }
+.dba-list-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.dba-list-grid .check-list { margin: 0; }
+.dba-list-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.dba-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.dba-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.dba-ops-card .dba-card-head h3 { font-size: 19px; }
+.dba-ops-card .check-list { margin: 0; }
+.dba-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.dba-tiles-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.dba-tile-card { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.dba-tile-card img { width: 100%; height: auto; border-radius: 12px; }
+.dba-tile-card h4 { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.dba-bullets-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; margin-top: 26px; }
+.dba-bullets-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.dba-bullets-grid .check-list { margin: 0; }
+.dba-bullets-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.dba-page.section.dba-navy { background: #091325; padding: 84px 0 88px; }
+.dba-page.section.dba-navy h2 { color: #fff; }
+.dba-page.section.dba-navy .lead { color: #A9B5C8; }
+.dba-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.dba-journey-item { display: flex; align-items: center; gap: 12px; }
+.dba-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.dba-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.dba-timeline { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.dba-timeline-item { display: flex; align-items: center; gap: 12px; }
+.dba-timeline-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.dba-timeline-arrow { font-size: 15px; color: #0B5BF4; }
+.dba-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.dba-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.dba-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.dba-conv-card .check-list { margin: 0; }
+.dba-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.dba-check-navy li::before { background: #5D9BFF; }
+.dba-closing-navy { color: #A9B5C8; }
+.dba-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.dba-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.dba-step-card .dba-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.dba-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.dba-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.dba-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.dba-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.dba-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.dba-compare-row-alt { background: #F7F9FC; }
+.dba-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.dba-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.dba-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.dba-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.dba-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.dba-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.dba-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.dba-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.dba-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.dba-case-card h3 a { color: #091325; }
+.dba-case-card .dba-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.dba-case-img { width: 100%; height: auto; border-radius: 12px; }
+.dba-case-gallery { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; text-align: center; margin: 0; }
+.dba-case-card .dba-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.dba-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.dba-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.dba-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.dba-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.dba-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.dba-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.dba-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.dba-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.dba-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.dba-page .faq-q:hover { color: var(--blue); }
+.dba-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.dba-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.dba-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.dba-page .faq-a p { max-width: 70ch; }
+.dba-page.section.dba-cta { padding-top: 90px; }
+.dba-page.final-cta-blue h2 { color: #fff; }
+.dba-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.dba-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .dba-page.section { padding: 72px 0; }
+  .dba-page.hero { padding: 72px 0; }
+  .dba-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .dba-page.hero h1 { font-size: 40px; }
+  .dba-hero-stat strong { font-size: 21px; }
+  .dba-page.section h2 { font-size: 36px; }
+  .dba-prob-grid, .dba-services-grid, .dba-ops-grid, .dba-conv-grid, .dba-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .dba-steps-grid, .dba-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .dba-tiles-grid { grid-template-columns: repeat(2, 1fr); }
+  .dba-compare-head, .dba-compare-row { grid-template-columns: 1fr; }
+  .dba-page .faq-list { width: 88%; }
+  .dba-page.section.dba-navy { padding: 72px 0; }
+  .dba-page.section.dba-cta { padding: 72px 0; }
+  .dba-page.final-cta-blue .container { padding: 44px 24px; }
+  .dba-prob-card, .dba-service-card, .dba-list-card, .dba-ops-card, .dba-bullets-card, .dba-conv-card, .dba-step-card, .dba-why-card, .dba-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .dba-page.section { padding: 56px 0; }
+  .dba-page.hero { padding: 56px 0; }
+  .dba-page.hero h1 { font-size: 32px; }
+  .dba-page.hero .lead { font-size: 18px; }
+  .dba-hero-stats { margin-top: -30px; }
+  .dba-hero-stat strong { font-size: 20px; }
+  .dba-hero-stat strong + span { font-size: 15px; }
+  .dba-page.section h2 { font-size: 30px; }
+  .dba-page.section .lead { font-size: 16px; }
+  .dba-prob-grid, .dba-services-grid, .dba-ops-grid, .dba-tiles-grid, .dba-steps-grid, .dba-case-grid, .dba-why-grid { grid-template-columns: 1fr; }
+  .dba-conv-grid { grid-template-columns: 1fr; }
+  .dba-list-grid { grid-template-columns: 1fr; }
+  .dba-bullets-grid { grid-template-columns: 1fr; }
+  .dba-compare-head h4 { font-size: 13px; }
+  .dba-compare-row h4 { font-size: 15px; }
+  .dba-compare-row p { font-size: 15px; }
+  .dba-closing { font-size: 15px; }
+  .dba-journey { flex-direction: column; }
+  .dba-journey-item { flex-direction: column; gap: 12px; }
+  .dba-journey-arrow { transform: rotate(90deg); }
+  .dba-timeline { flex-direction: column; }
+  .dba-timeline-item { flex-direction: column; gap: 12px; }
+  .dba-timeline-arrow { transform: rotate(90deg); }
+  .dba-page .faq-list { width: 100%; }
+  .dba-page.section.dba-navy { padding: 56px 0; }
+  .dba-page.section.dba-cta { padding: 56px 0; }
+}
