@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "JOOR Agency | Wholesale Fashion Linesheets & Order Management",
-  description: "JOOR agency services: digital linesheets, showroom and buyer setup, order management and wholesale operations for fashion brands — subscription software, not guaranteed traffic.",
+  description: "JOOR agency services: digital linesheets, showroom and buyer setup, order management and wholesale operations for fashion brands — subscription software, not.",
   alternates: { canonical: "https://dazzlecommerce.com/joor-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/joor-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "JOOR Agency | Wholesale Fashion Linesheets & Order Management", description: "JOOR agency services: digital linesheets, showroom and buyer setup, order management and wholesale operations for fashion brands — subscription software, not guaranteed traffic.",
+    title: "JOOR Agency | Wholesale Fashion Linesheets & Order Management", description: "JOOR agency services: digital linesheets, showroom and buyer setup, order management and wholesale operations for fashion brands — subscription software, not.",
   },
   twitter: {
-    card: "summary_large_image", title: "JOOR Agency | Wholesale Fashion Linesheets & Order Management", description: "JOOR agency services: digital linesheets, showroom and buyer setup, order management and wholesale operations for fashion brands — subscription software, not guaranteed traffic.",
+    card: "summary_large_image", title: "JOOR Agency | Wholesale Fashion Linesheets & Order Management", description: "JOOR agency services: digital linesheets, showroom and buyer setup, order management and wholesale operations for fashion brands — subscription software, not.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

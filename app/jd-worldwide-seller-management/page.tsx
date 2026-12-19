@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "JD Worldwide Seller Management Agency | China Cross-Border",
-  description: "JD Worldwide seller management for China cross-border sales: flagship store operations, Chinese listings, bonded-warehouse and JD Logistics fulfilment, JD advertising, 618 and Double 11 campaigns.",
+  description: "JD Worldwide seller management for China cross-border sales: flagship store operations, Chinese listings, bonded-warehouse and JD Logistics fulfilment, JD.",
   alternates: { canonical: "https://dazzlecommerce.com/jd-worldwide-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/jd-worldwide-seller-management/",
     siteName: "Dazzle Commerce",
     title: "JD Worldwide Seller Management Agency | China Cross-Border",
-    description: "JD Worldwide seller management for China cross-border sales: flagship store operations, Chinese listings, bonded-warehouse and JD Logistics fulfilment, JD advertising, 618 and Double 11 campaigns.",
+    description: "JD Worldwide seller management for China cross-border sales: flagship store operations, Chinese listings, bonded-warehouse and JD Logistics fulfilment, JD.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "JD Worldwide Seller Management Agency | China Cross-Border",
-    description: "JD Worldwide seller management for China cross-border sales: flagship store operations, Chinese listings, bonded-warehouse and JD Logistics fulfilment, JD advertising, 618 and Double 11 campaigns.",
+    description: "JD Worldwide seller management for China cross-border sales: flagship store operations, Chinese listings, bonded-warehouse and JD Logistics fulfilment, JD.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "KaBuM! Seller Management | Brazil Tech & Gaming Marketplace",
-  description: "KaBuM! seller management for Brazil: curated tech and gaming marketplace, CNPJ, nota fiscal and ICMS, Portuguese product content, PC hardware specs, Black Friday peaks and local fulfilment.",
+  description: "KaBuM! seller management for Brazil: curated tech and gaming marketplace, CNPJ, nota fiscal and ICMS, Portuguese product content, PC hardware specs, Black.",
   alternates: { canonical: "https://dazzlecommerce.com/kabum-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/kabum-seller-management/",
     siteName: "Dazzle Commerce",
     title: "KaBuM! Seller Management | Brazil Tech & Gaming Marketplace",
-    description: "KaBuM! seller management for Brazil: curated tech and gaming marketplace, CNPJ, nota fiscal and ICMS, Portuguese product content, PC hardware specs, Black Friday peaks and local fulfilment.",
+    description: "KaBuM! seller management for Brazil: curated tech and gaming marketplace, CNPJ, nota fiscal and ICMS, Portuguese product content, PC hardware specs, Black.",
   },
   twitter: {
     card: "summary_large_image",
     title: "KaBuM! Seller Management | Brazil Tech & Gaming Marketplace",
-    description: "KaBuM! seller management for Brazil: curated tech and gaming marketplace, CNPJ, nota fiscal and ICMS, Portuguese product content, PC hardware specs, Black Friday peaks and local fulfilment.",
+    description: "KaBuM! seller management for Brazil: curated tech and gaming marketplace, CNPJ, nota fiscal and ICMS, Portuguese product content, PC hardware specs, Black.",
   },
   other: {
     "twitter:label1": "Time to read",

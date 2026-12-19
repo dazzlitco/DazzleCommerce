@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kaspi Seller Management Agency | Kazakhstan",
-  description: "Kaspi.kz seller management for Kazakhstan: Marketplace operations inside the Kaspi super-app, Russian and Kazakh listings, Kaspi Pay and instalment-led conversion, delivery and Kaspi Juma campaigns.",
+  description: "Kaspi.kz seller management for Kazakhstan: Marketplace operations inside the Kaspi super-app, Russian and Kazakh listings, Kaspi Pay and instalment-led.",
   alternates: { canonical: "https://dazzlecommerce.com/kaspi-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/kaspi-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Kaspi Seller Management Agency | Kazakhstan",
-    description: "Kaspi.kz seller management for Kazakhstan: Marketplace operations inside the Kaspi super-app, Russian and Kazakh listings, Kaspi Pay and instalment-led conversion, delivery and Kaspi Juma campaigns.",
+    description: "Kaspi.kz seller management for Kazakhstan: Marketplace operations inside the Kaspi super-app, Russian and Kazakh listings, Kaspi Pay and instalment-led.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Kaspi Seller Management Agency | Kazakhstan",
-    description: "Kaspi.kz seller management for Kazakhstan: Marketplace operations inside the Kaspi super-app, Russian and Kazakh listings, Kaspi Pay and instalment-led conversion, delivery and Kaspi Juma campaigns.",
+    description: "Kaspi.kz seller management for Kazakhstan: Marketplace operations inside the Kaspi super-app, Russian and Kazakh listings, Kaspi Pay and instalment-led.",
   },
   other: {
     "twitter:label1": "Time to read",

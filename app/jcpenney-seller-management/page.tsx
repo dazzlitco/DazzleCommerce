@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "JCPenney Seller Management | Curated US Retail Marketplace",
-  description: "JCPenney seller management for value-minded family brands: curated approval, US entity and tax, coupons and sale pricing, sizing, home and apparel ranges, fulfilment and returns.",
+  description: "JCPenney seller management for value-minded family brands: curated approval, US entity and tax, coupons and sale pricing, sizing, home and apparel ranges.",
   alternates: { canonical: "https://dazzlecommerce.com/jcpenney-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/jcpenney-seller-management/",
     siteName: "Dazzle Commerce",
     title: "JCPenney Seller Management | Curated US Retail Marketplace",
-    description: "JCPenney seller management for value-minded family brands: curated approval, US entity and tax, coupons and sale pricing, sizing, home and apparel ranges, fulfilment and returns.",
+    description: "JCPenney seller management for value-minded family brands: curated approval, US entity and tax, coupons and sale pricing, sizing, home and apparel ranges.",
   },
   twitter: {
     card: "summary_large_image",
     title: "JCPenney Seller Management | Curated US Retail Marketplace",
-    description: "JCPenney seller management for value-minded family brands: curated approval, US entity and tax, coupons and sale pricing, sizing, home and apparel ranges, fulfilment and returns.",
+    description: "JCPenney seller management for value-minded family brands: curated approval, US entity and tax, coupons and sale pricing, sizing, home and apparel ranges.",
   },
   other: {
     "twitter:label1": "Time to read",

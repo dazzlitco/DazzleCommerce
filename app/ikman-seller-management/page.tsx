@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "ikman Seller Management Agency | Sri Lanka Classifieds That Convert",
+  title: "ikman Seller Management Agency | Sri Lanka Classifieds",
   description: "Sell on ikman.lk in Sri Lanka: Sinhala, Tamil and English listings for vehicles, property and electronics, rupee pricing and safe local handovers.",
   alternates: { canonical: "https://dazzlecommerce.com/ikman-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ikman-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "ikman Seller Management Agency | Sri Lanka Classifieds That Convert",
+    title: "ikman Seller Management Agency | Sri Lanka Classifieds",
     description: "Sell on ikman.lk in Sri Lanka: Sinhala, Tamil and English listings for vehicles, property and electronics, rupee pricing and safe local handovers.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ikman Seller Management Agency | Sri Lanka Classifieds That Convert",
+    title: "ikman Seller Management Agency | Sri Lanka Classifieds",
     description: "Sell on ikman.lk in Sri Lanka: Sinhala, Tamil and English listings for vehicles, property and electronics, rupee pricing and safe local handovers.",
   },
   other: {

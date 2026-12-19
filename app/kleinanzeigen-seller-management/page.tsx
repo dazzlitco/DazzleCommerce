@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Kleinanzeigen Seller Management Agency | German Classifieds Growth",
-  description: "Kleinanzeigen seller management in Germany: German-language classified ads, business seller setup, local search visibility, safe payment, messaging and pickup or shipping operations.",
+  title: "Kleinanzeigen Seller Management Agency | German Classifieds",
+  description: "Kleinanzeigen seller management in Germany: German-language classified ads, business seller setup, local search visibility, safe payment, messaging and pickup.",
   alternates: { canonical: "https://dazzlecommerce.com/kleinanzeigen-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/kleinanzeigen-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Kleinanzeigen Seller Management Agency | German Classifieds Growth",
-    description: "Kleinanzeigen seller management in Germany: German-language classified ads, business seller setup, local search visibility, safe payment, messaging and pickup or shipping operations.",
+    title: "Kleinanzeigen Seller Management Agency | German Classifieds",
+    description: "Kleinanzeigen seller management in Germany: German-language classified ads, business seller setup, local search visibility, safe payment, messaging and pickup.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kleinanzeigen Seller Management Agency | German Classifieds Growth",
-    description: "Kleinanzeigen seller management in Germany: German-language classified ads, business seller setup, local search visibility, safe payment, messaging and pickup or shipping operations.",
+    title: "Kleinanzeigen Seller Management Agency | German Classifieds",
+    description: "Kleinanzeigen seller management in Germany: German-language classified ads, business seller setup, local search visibility, safe payment, messaging and pickup.",
   },
   other: {
     "twitter:label1": "Time to read",

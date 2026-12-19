@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "IndiaMART B2B Agency | Lead Generation & Seller Management",
-  description: "IndiaMART B2B agency for manufacturers, exporters and distributors: catalog and product listings, BuyLead strategy, subscription and visibility planning, enquiry handling and lead-quality reporting.",
+  description: "IndiaMART B2B agency for manufacturers, exporters and distributors: catalog and product listings, BuyLead strategy, subscription and visibility planning.",
   alternates: { canonical: "https://dazzlecommerce.com/indiamart-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/indiamart-b2b-agency/",
     siteName: "Dazzle Commerce",
     title: "IndiaMART B2B Agency | Lead Generation & Seller Management",
-    description: "IndiaMART B2B agency for manufacturers, exporters and distributors: catalog and product listings, BuyLead strategy, subscription and visibility planning, enquiry handling and lead-quality reporting.",
+    description: "IndiaMART B2B agency for manufacturers, exporters and distributors: catalog and product listings, BuyLead strategy, subscription and visibility planning.",
   },
   twitter: {
     card: "summary_large_image",
     title: "IndiaMART B2B Agency | Lead Generation & Seller Management",
-    description: "IndiaMART B2B agency for manufacturers, exporters and distributors: catalog and product listings, BuyLead strategy, subscription and visibility planning, enquiry handling and lead-quality reporting.",
+    description: "IndiaMART B2B agency for manufacturers, exporters and distributors: catalog and product listings, BuyLead strategy, subscription and visibility planning.",
   },
   other: {
     "twitter:label1": "Time to read",

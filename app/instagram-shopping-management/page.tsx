@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Instagram Shopping Management Agency | Shops & Product Tags",
   description:
-    "Instagram Shopping management: Meta Commerce Manager catalogs, product tags in posts, Reels and Stories, shop collections, creator content and Advantage+ catalog ads that turn discovery into sales.",
+    "Instagram Shopping management: Meta Commerce Manager catalogs, product tags in posts, Reels and Stories, shop collections, creator content and Advantage+.",
   alternates: { canonical: "https://dazzlecommerce.com/instagram-shopping-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Instagram Shopping Management Agency | Shops & Product Tags",
     description:
-      "Instagram Shopping management: Meta Commerce Manager catalogs, product tags in posts, Reels and Stories, shop collections, creator content and Advantage+ catalog ads that turn discovery into sales.",
+      "Instagram Shopping management: Meta Commerce Manager catalogs, product tags in posts, Reels and Stories, shop collections, creator content and Advantage+.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Instagram Shopping Management Agency | Shops & Product Tags",
     description:
-      "Instagram Shopping management: Meta Commerce Manager catalogs, product tags in posts, Reels and Stories, shop collections, creator content and Advantage+ catalog ads that turn discovery into sales.",
+      "Instagram Shopping management: Meta Commerce Manager catalogs, product tags in posts, Reels and Stories, shop collections, creator content and Advantage+.",
   },
   other: {
     "twitter:label1": "Time to read",

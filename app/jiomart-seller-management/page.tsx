@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "JioMart Seller Management Agency | India Grocery & General Retail",
-  description: "JioMart seller management in India: Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered sellers.",
+  description: "JioMart seller management in India: Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered.",
   alternates: { canonical: "https://dazzlecommerce.com/jiomart-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/jiomart-seller-management/", siteName: "Dazzle Commerce",
-    title: "JioMart Seller Management Agency | India Grocery & General Retail", description: "JioMart seller management in India: Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered sellers.",
+    title: "JioMart Seller Management Agency | India Grocery & General Retail", description: "JioMart seller management in India: Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered.",
   },
   twitter: {
-    card: "summary_large_image", title: "JioMart Seller Management Agency | India Grocery & General Retail", description: "JioMart seller management in India: Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered sellers.",
+    card: "summary_large_image", title: "JioMart Seller Management Agency | India Grocery & General Retail", description: "JioMart seller management in India: Reliance retail onboarding, grocery and general-merchandise catalog, pricing, fulfilment and compliance for GST-registered.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

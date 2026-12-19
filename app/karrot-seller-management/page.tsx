@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Karrot Seller Management Agency | Korea Hyperlocal Resale Growth",
-  description: "Karrot (Daangn) seller management for South Korea: hyperlocal neighbourhood listings, Korean copy, local meetup sales, manner ratings, pricing, safety and account health.",
+  description: "Karrot (Daangn) seller management for South Korea: hyperlocal neighbourhood listings, Korean copy, local meetup sales, manner ratings, pricing, safety.",
   alternates: { canonical: "https://dazzlecommerce.com/karrot-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/karrot-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Karrot Seller Management Agency | Korea Hyperlocal Resale Growth",
-    description: "Karrot (Daangn) seller management for South Korea: hyperlocal neighbourhood listings, Korean copy, local meetup sales, manner ratings, pricing, safety and account health.",
+    description: "Karrot (Daangn) seller management for South Korea: hyperlocal neighbourhood listings, Korean copy, local meetup sales, manner ratings, pricing, safety.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Karrot Seller Management Agency | Korea Hyperlocal Resale Growth",
-    description: "Karrot (Daangn) seller management for South Korea: hyperlocal neighbourhood listings, Korean copy, local meetup sales, manner ratings, pricing, safety and account health.",
+    description: "Karrot (Daangn) seller management for South Korea: hyperlocal neighbourhood listings, Korean copy, local meetup sales, manner ratings, pricing, safety.",
   },
   other: {
     "twitter:label1": "Time to read",

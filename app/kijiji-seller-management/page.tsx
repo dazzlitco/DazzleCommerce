@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kijiji Seller Management Agency | Canadian Classifieds Growth",
-  description: "Kijiji seller management for Canadian classifieds: local listings in English and French markets, autos, goods and services, paid visibility options and safe pickup routines.",
+  description: "Kijiji seller management for Canadian classifieds: local listings in English and French markets, autos, goods and services, paid visibility options and safe.",
   alternates: { canonical: "https://dazzlecommerce.com/kijiji-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/kijiji-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Kijiji Seller Management Agency | Canadian Classifieds Growth",
-    description: "Kijiji seller management for Canadian classifieds: local listings in English and French markets, autos, goods and services, paid visibility options and safe pickup routines.",
+    description: "Kijiji seller management for Canadian classifieds: local listings in English and French markets, autos, goods and services, paid visibility options and safe.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Kijiji Seller Management Agency | Canadian Classifieds Growth",
-    description: "Kijiji seller management for Canadian classifieds: local listings in English and French markets, autos, goods and services, paid visibility options and safe pickup routines.",
+    description: "Kijiji seller management for Canadian classifieds: local listings in English and French markets, autos, goods and services, paid visibility options and safe.",
   },
   other: {
     "twitter:label1": "Time to read",

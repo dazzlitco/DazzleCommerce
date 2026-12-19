@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Jiji Seller Management Agency | African Classifieds Growth",
-  description: "Jiji seller management for African dealers and brands: country classifieds listings in Nigeria, Kenya, Ghana and beyond, premium boosts, chat and call response, pay-on-delivery trust and safe local pickup.",
+  description: "Jiji seller management for African dealers and brands: country classifieds listings in Nigeria, Kenya, Ghana and beyond, premium boosts, chat and call.",
   alternates: { canonical: "https://dazzlecommerce.com/jiji-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/jiji-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Jiji Seller Management Agency | African Classifieds Growth",
-    description: "Jiji seller management for African dealers and brands: country classifieds listings in Nigeria, Kenya, Ghana and beyond, premium boosts, chat and call response, pay-on-delivery trust and safe local pickup.",
+    description: "Jiji seller management for African dealers and brands: country classifieds listings in Nigeria, Kenya, Ghana and beyond, premium boosts, chat and call.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Jiji Seller Management Agency | African Classifieds Growth",
-    description: "Jiji seller management for African dealers and brands: country classifieds listings in Nigeria, Kenya, Ghana and beyond, premium boosts, chat and call response, pay-on-delivery trust and safe local pickup.",
+    description: "Jiji seller management for African dealers and brands: country classifieds listings in Nigeria, Kenya, Ghana and beyond, premium boosts, chat and call.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "idus Seller Management Agency | Korea Handmade Marketplace Growth",
-  description: "idus seller management for Korean handmade and craft brands: maker shop setup, Korean listings, made-to-order operations, gifting campaigns and honest local-market advice.",
+  description: "idus seller management for Korean handmade and craft brands: maker shop setup, Korean listings, made-to-order operations, gifting campaigns and honest.",
   alternates: { canonical: "https://dazzlecommerce.com/idus-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/idus-seller-management/",
     siteName: "Dazzle Commerce",
     title: "idus Seller Management Agency | Korea Handmade Marketplace Growth",
-    description: "idus seller management for Korean handmade and craft brands: maker shop setup, Korean listings, made-to-order operations, gifting campaigns and honest local-market advice.",
+    description: "idus seller management for Korean handmade and craft brands: maker shop setup, Korean listings, made-to-order operations, gifting campaigns and honest.",
   },
   twitter: {
     card: "summary_large_image",
     title: "idus Seller Management Agency | Korea Handmade Marketplace Growth",
-    description: "idus seller management for Korean handmade and craft brands: maker shop setup, Korean listings, made-to-order operations, gifting campaigns and honest local-market advice.",
+    description: "idus seller management for Korean handmade and craft brands: maker shop setup, Korean listings, made-to-order operations, gifting campaigns and honest.",
   },
   other: {
     "twitter:label1": "Time to read",

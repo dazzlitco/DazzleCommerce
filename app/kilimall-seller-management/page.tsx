@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Kilimall Seller Management Agency | Kenya & Africa Marketplace Growth",
-  description: "Kilimall seller management for brands selling in Kenya and East Africa: seller onboarding, catalogue content, campaign promotions, M-Pesa-era pricing, fulfilment and returns operations.",
+  title: "Kilimall Seller Management Agency | Kenya & Africa Marketplace",
+  description: "Kilimall seller management for brands selling in Kenya and East Africa: seller onboarding, catalogue content, campaign promotions, M-Pesa-era pricing.",
   alternates: { canonical: "https://dazzlecommerce.com/kilimall-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/kilimall-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Kilimall Seller Management Agency | Kenya & Africa Marketplace Growth",
-    description: "Kilimall seller management for brands selling in Kenya and East Africa: seller onboarding, catalogue content, campaign promotions, M-Pesa-era pricing, fulfilment and returns operations.",
+    title: "Kilimall Seller Management Agency | Kenya & Africa Marketplace",
+    description: "Kilimall seller management for brands selling in Kenya and East Africa: seller onboarding, catalogue content, campaign promotions, M-Pesa-era pricing.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kilimall Seller Management Agency | Kenya & Africa Marketplace Growth",
-    description: "Kilimall seller management for brands selling in Kenya and East Africa: seller onboarding, catalogue content, campaign promotions, M-Pesa-era pricing, fulfilment and returns operations.",
+    title: "Kilimall Seller Management Agency | Kenya & Africa Marketplace",
+    description: "Kilimall seller management for brands selling in Kenya and East Africa: seller onboarding, catalogue content, campaign promotions, M-Pesa-era pricing.",
   },
   other: {
     "twitter:label1": "Time to read",

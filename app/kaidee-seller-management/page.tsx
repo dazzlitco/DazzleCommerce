@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Kaidee Seller Management Agency | Thailand Classifieds That Convert",
+  title: "Kaidee Seller Management Agency | Thailand Classifieds",
   description: "Sell on Kaidee in Thailand: Thai-language classifieds for cars, motorbikes, property and machinery, baht pricing, LINE enquiries and safe handovers.",
   alternates: { canonical: "https://dazzlecommerce.com/kaidee-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/kaidee-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Kaidee Seller Management Agency | Thailand Classifieds That Convert",
+    title: "Kaidee Seller Management Agency | Thailand Classifieds",
     description: "Sell on Kaidee in Thailand: Thai-language classifieds for cars, motorbikes, property and machinery, baht pricing, LINE enquiries and safe handovers.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kaidee Seller Management Agency | Thailand Classifieds That Convert",
+    title: "Kaidee Seller Management Agency | Thailand Classifieds",
     description: "Sell on Kaidee in Thailand: Thai-language classifieds for cars, motorbikes, property and machinery, baht pricing, LINE enquiries and safe handovers.",
   },
   other: {

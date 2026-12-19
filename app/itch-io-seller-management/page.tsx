@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "itch.io Seller Management | Indie Games & Assets",
-  description: "itch.io seller management for indie games and assets: open publishing, creator-set revenue share, jams, bundles, devlogs, payouts, taxes and traffic you bring yourself.",
+  description: "itch.io seller management for indie games and assets: open publishing, creator-set revenue share, jams, bundles, devlogs, payouts, taxes and traffic you bring.",
   alternates: { canonical: "https://dazzlecommerce.com/itch-io-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/itch-io-seller-management/",
     siteName: "Dazzle Commerce",
     title: "itch.io Seller Management | Indie Games & Assets",
-    description: "itch.io seller management for indie games and assets: open publishing, creator-set revenue share, jams, bundles, devlogs, payouts, taxes and traffic you bring yourself.",
+    description: "itch.io seller management for indie games and assets: open publishing, creator-set revenue share, jams, bundles, devlogs, payouts, taxes and traffic you bring.",
   },
   twitter: {
     card: "summary_large_image",
     title: "itch.io Seller Management | Indie Games & Assets",
-    description: "itch.io seller management for indie games and assets: open publishing, creator-set revenue share, jams, bundles, devlogs, payouts, taxes and traffic you bring yourself.",
+    description: "itch.io seller management for indie games and assets: open publishing, creator-set revenue share, jams, bundles, devlogs, payouts, taxes and traffic you bring.",
   },
   other: {
     "twitter:label1": "Time to read",

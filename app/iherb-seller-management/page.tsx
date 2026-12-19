@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "iHerb Seller Management Agency | Wellness Retail Growth",
-  description: "iHerb seller management for supplement, beauty and wellness brands: curated retail onboarding readiness, catalogue and content compliance, global shipping, reviews and repeat-purchase growth.",
+  description: "iHerb seller management for supplement, beauty and wellness brands: curated retail onboarding readiness, catalogue and content compliance, global shipping.",
   alternates: { canonical: "https://dazzlecommerce.com/iherb-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/iherb-seller-management/",
     siteName: "Dazzle Commerce",
     title: "iHerb Seller Management Agency | Wellness Retail Growth",
-    description: "iHerb seller management for supplement, beauty and wellness brands: curated retail onboarding readiness, catalogue and content compliance, global shipping, reviews and repeat-purchase growth.",
+    description: "iHerb seller management for supplement, beauty and wellness brands: curated retail onboarding readiness, catalogue and content compliance, global shipping.",
   },
   twitter: {
     card: "summary_large_image",
     title: "iHerb Seller Management Agency | Wellness Retail Growth",
-    description: "iHerb seller management for supplement, beauty and wellness brands: curated retail onboarding readiness, catalogue and content compliance, global shipping, reviews and repeat-purchase growth.",
+    description: "iHerb seller management for supplement, beauty and wellness brands: curated retail onboarding readiness, catalogue and content compliance, global shipping.",
   },
   other: {
     "twitter:label1": "Time to read",

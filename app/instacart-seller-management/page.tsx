@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Instacart Seller Management Agency | Grocery Brand Growth",
-  description: "Instacart seller management for grocery retailers and CPG brands: retailer and brand onboarding support, catalog and product content, Instacart Ads, promotions and retail media operations.",
+  description: "Instacart seller management for grocery retailers and CPG brands: retailer and brand onboarding support, catalog and product content, Instacart Ads, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/instacart-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/instacart-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Instacart Seller Management Agency | Grocery Brand Growth",
-    description: "Instacart seller management for grocery retailers and CPG brands: retailer and brand onboarding support, catalog and product content, Instacart Ads, promotions and retail media operations.",
+    description: "Instacart seller management for grocery retailers and CPG brands: retailer and brand onboarding support, catalog and product content, Instacart Ads, promotions.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Instacart Seller Management Agency | Grocery Brand Growth",
-    description: "Instacart seller management for grocery retailers and CPG brands: retailer and brand onboarding support, catalog and product content, Instacart Ads, promotions and retail media operations.",
+    description: "Instacart seller management for grocery retailers and CPG brands: retailer and brand onboarding support, catalog and product content, Instacart Ads, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

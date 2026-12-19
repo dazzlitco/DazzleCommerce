@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kasta Seller Management | Ukrainian Fashion",
-  description: "Kasta seller management for Ukrainian fashion on Kasta.ua / Kasta+: Ukrainian listings in hryvnia, curated range and seller-route checks, COD, fitting and returns, and sober wartime logistics planning.",
+  description: "Kasta seller management for Ukrainian fashion on Kasta.ua / Kasta+: Ukrainian listings in hryvnia, curated range and seller-route checks, COD, fitting.",
   alternates: { canonical: "https://dazzlecommerce.com/kasta-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/kasta-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Kasta Seller Management | Ukrainian Fashion",
-    description: "Kasta seller management for Ukrainian fashion on Kasta.ua / Kasta+: Ukrainian listings in hryvnia, curated range and seller-route checks, COD, fitting and returns, and sober wartime logistics planning.",
+    description: "Kasta seller management for Ukrainian fashion on Kasta.ua / Kasta+: Ukrainian listings in hryvnia, curated range and seller-route checks, COD, fitting.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Kasta Seller Management | Ukrainian Fashion",
-    description: "Kasta seller management for Ukrainian fashion on Kasta.ua / Kasta+: Ukrainian listings in hryvnia, curated range and seller-route checks, COD, fitting and returns, and sober wartime logistics planning.",
+    description: "Kasta seller management for Ukrainian fashion on Kasta.ua / Kasta+: Ukrainian listings in hryvnia, curated range and seller-route checks, COD, fitting.",
   },
   other: {
     "twitter:label1": "Time to read",
