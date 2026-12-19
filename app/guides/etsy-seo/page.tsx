@@ -1,3 +1,4 @@
+import "./page.css";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Image from "next/image";
