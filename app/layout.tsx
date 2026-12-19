@@ -4,6 +4,7 @@ import "@fortawesome/fontawesome-free/css/all.min.css";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import RegisterModal from "../components/RegisterModal";
+import OfficialLinks from "../components/OfficialLinks";
 
 export const viewport: Viewport = {
   themeColor: "#091325",
@@ -56,7 +57,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <Header />
-        <main id="content">{children}</main>
+        <main id="content">
+          {children}
+          {/* Official external links for platform pages; renders nothing
+              on routes with no entry in components/officialLinksData.ts. */}
+          <OfficialLinks />
+        </main>
         <Footer />
         <RegisterModal />
       </body>
