@@ -1,0 +1,161 @@
+/* Page-specific CSS for /oracle-commerce-agency/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+
+/* Platform page: orc- Oracle Commerce (shopware template) */
+.orc-page.section { padding: 100px 0; }
+.orc-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.orc-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.orc-page.section-soft { background: #F7F9FC; }
+.orc-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.orc-head .eyebrow { margin-bottom: 0; }
+.orc-head h2 { margin-bottom: 0; }
+.orc-head .lead { margin-bottom: 0; }
+.orc-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.orc-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.orc-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.orc-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.orc-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.orc-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.orc-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.orc-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.orc-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.orc-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.orc-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.orc-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.orc-hero-btns { gap: 14px; margin-top: 8px; }
+.orc-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.orc-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.orc-tile-orange { background: #F97316; color: #FFF1E7; }
+.orc-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.orc-card-head { display: flex; align-items: center; gap: 13px; }
+.orc-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.orc-card-head h3 a { color: #091325; }
+.orc-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.orc-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.orc-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.orc-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.orc-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.orc-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.orc-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.orc-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.orc-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.orc-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.orc-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.orc-ops-card .orc-card-head h3 { font-size: 19px; }
+.orc-ops-card .check-list { margin: 0; }
+.orc-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.orc-lanes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.orc-lane-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 28px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.orc-lane-labels { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.orc-lane-label-item { display: flex; align-items: center; gap: 12px; }
+.orc-lane-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.orc-lane-arrow { font-size: 15px; color: #0B5BF4; }
+.orc-lane-down { font-size: 16px; color: #0B5BF4; }
+.orc-lane-card h3 { font-size: 26px; font-weight: 800; line-height: 1.2; letter-spacing: -.7px; color: #0D9668; margin-bottom: 0; }
+.orc-lane-card p:last-child { font-size: 16px; line-height: 1.6; color: #5D6675; margin-bottom: 0; margin-top: 8px; }
+.orc-build-intro { text-align: center; font-size: 17px; line-height: 1.7; color: #5D6675; margin: 0 0 32px; }
+.orc-build-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.orc-build-grid .check-list { margin: 0; }
+.orc-build-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.orc-page.section.orc-navy { background: #091325; padding: 84px 0 88px; }
+.orc-page.section.orc-navy h2 { color: #fff; }
+.orc-page.section.orc-navy .lead { color: #A9B5C8; }
+.orc-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.orc-journey-item { display: flex; align-items: center; gap: 12px; }
+.orc-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.orc-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.orc-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.orc-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.orc-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.orc-conv-card .check-list { margin: 0; }
+.orc-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.orc-check-navy li::before { background: #5D9BFF; }
+.orc-closing-navy { color: #A9B5C8; }
+.orc-stack-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 26px; }
+.orc-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.orc-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.orc-step-card .orc-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.orc-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.orc-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.orc-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.orc-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.orc-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.orc-compare-row-alt { background: #F7F9FC; }
+.orc-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.orc-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.orc-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.orc-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.orc-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.orc-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.orc-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.orc-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.orc-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.orc-case-card .orc-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.orc-case-card .orc-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.orc-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.orc-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.orc-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.orc-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.orc-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.orc-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.orc-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.orc-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.orc-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.orc-page .faq-q:hover { color: var(--blue); }
+.orc-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.orc-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.orc-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.orc-page .faq-a p { max-width: 70ch; }
+.orc-page.section.orc-cta { padding-top: 90px; }
+.orc-page.final-cta-blue h2 { color: #fff; }
+.orc-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.orc-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .orc-page.section { padding: 72px 0; }
+  .orc-page.hero { padding: 72px 0; }
+  .orc-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .orc-page.hero h1 { font-size: 40px; }
+  .orc-hero-stat strong { font-size: 21px; }
+  .orc-page.section h2 { font-size: 36px; }
+  .orc-prob-grid, .orc-services-grid, .orc-ops-grid, .orc-lanes-grid, .orc-conv-grid, .orc-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .orc-stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .orc-steps-grid, .orc-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .orc-compare-head, .orc-compare-row { grid-template-columns: 1fr; }
+  .orc-page .faq-list { width: 88%; }
+  .orc-page.section.orc-navy { padding: 72px 0; }
+  .orc-page.section.orc-cta { padding: 72px 0; }
+  .orc-page.final-cta-blue .container { padding: 44px 24px; }
+  .orc-prob-card, .orc-service-card, .orc-ops-card, .orc-lane-card, .orc-conv-card, .orc-step-card, .orc-why-card, .orc-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .orc-page.section { padding: 56px 0; }
+  .orc-page.hero { padding: 56px 0; }
+  .orc-page.hero h1 { font-size: 32px; }
+  .orc-page.hero .lead { font-size: 18px; }
+  .orc-hero-stats { margin-top: -30px; }
+  .orc-hero-stat strong { font-size: 20px; }
+  .orc-hero-stat strong + span { font-size: 15px; }
+  .orc-page.section h2 { font-size: 30px; }
+  .orc-page.section .lead { font-size: 16px; }
+  .orc-prob-grid, .orc-services-grid, .orc-ops-grid, .orc-lanes-grid, .orc-stack-grid, .orc-steps-grid, .orc-case-grid, .orc-why-grid { grid-template-columns: 1fr; }
+  .orc-conv-grid { grid-template-columns: 1fr; }
+  .orc-build-grid { grid-template-columns: 1fr; }
+  .orc-compare-head h4 { font-size: 13px; }
+  .orc-compare-row h4 { font-size: 15px; }
+  .orc-compare-row p { font-size: 15px; }
+  .orc-closing { font-size: 15px; }
+  .orc-journey { flex-direction: column; }
+  .orc-journey-item { flex-direction: column; gap: 12px; }
+  .orc-journey-arrow { transform: rotate(90deg); }
+  .orc-page .faq-list { width: 100%; }
+  .orc-page.section.orc-navy { padding: 56px 0; }
+  .orc-page.section.orc-cta { padding: 56px 0; }
+}
+.orc-card-img { width: 100%; height: 150px; object-fit: cover; border-radius: 14px; display: block; }
+.orc-lane-img { width: 100%; height: 160px; object-fit: cover; border-radius: 14px; display: block; margin-bottom: 10px; }
+.orc-build-img { width: 100%; height: 320px; object-fit: cover; border-radius: 22px; display: block; margin: 0 0 32px; }
+.orc-case-img { width: 100%; height: 180px; object-fit: cover; border-radius: 14px; display: block; }
+@media (max-width: 767px) {
+  .orc-build-img { height: 200px; }
+}
