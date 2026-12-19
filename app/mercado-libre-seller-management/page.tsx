@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Mercado Libre Seller Management Agency | Latin America",
   description:
-    "Mercado Libre seller management across Latin America: account operations, listings in Spanish and Portuguese, Mercado Envíos and Full fulfilment, Mercado Ads, campaign planning and growth.",
+    "Mercado Libre seller management across Latin America: account operations, listings in Spanish and Portuguese, Mercado Envíos and Full fulfilment, Mercado Ads.",
   alternates: { canonical: "https://dazzlecommerce.com/mercado-libre-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Mercado Libre Seller Management Agency | Latin America",
     description:
-      "Mercado Libre seller management across Latin America: account operations, listings in Spanish and Portuguese, Mercado Envíos and Full fulfilment, Mercado Ads, campaign planning and growth.",
+      "Mercado Libre seller management across Latin America: account operations, listings in Spanish and Portuguese, Mercado Envíos and Full fulfilment, Mercado Ads.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Mercado Libre Seller Management Agency | Latin America",
     description:
-      "Mercado Libre seller management across Latin America: account operations, listings in Spanish and Portuguese, Mercado Envíos and Full fulfilment, Mercado Ads, campaign planning and growth.",
+      "Mercado Libre seller management across Latin America: account operations, listings in Spanish and Portuguese, Mercado Envíos and Full fulfilment, Mercado Ads.",
   },
   other: {
     "twitter:label1": "Time to read",

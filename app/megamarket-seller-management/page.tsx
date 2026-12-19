@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "MegaMarket Seller Management Agency | Sber Marketplace Growth",
-  description: "MegaMarket (Sber) seller management for brands selling in Russia: seller eligibility, Russian-language product cards, bonus-driven promotions, fulfilment options and pickup-point delivery.",
+  description: "MegaMarket (Sber) seller management for brands selling in Russia: seller eligibility, Russian-language product cards, bonus-driven promotions, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/megamarket-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/megamarket-seller-management/",
     siteName: "Dazzle Commerce",
     title: "MegaMarket Seller Management Agency | Sber Marketplace Growth",
-    description: "MegaMarket (Sber) seller management for brands selling in Russia: seller eligibility, Russian-language product cards, bonus-driven promotions, fulfilment options and pickup-point delivery.",
+    description: "MegaMarket (Sber) seller management for brands selling in Russia: seller eligibility, Russian-language product cards, bonus-driven promotions, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "MegaMarket Seller Management Agency | Sber Marketplace Growth",
-    description: "MegaMarket (Sber) seller management for brands selling in Russia: seller eligibility, Russian-language product cards, bonus-driven promotions, fulfilment options and pickup-point delivery.",
+    description: "MegaMarket (Sber) seller management for brands selling in Russia: seller eligibility, Russian-language product cards, bonus-driven promotions, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

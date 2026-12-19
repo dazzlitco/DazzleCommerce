@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "minne Seller Management Agency | Japan Handmade Marketplace Growth",
-  description: "minne seller management for handmade makers in Japan: Japanese listings, maker storytelling, seasonal features, domestic shipping, pricing after commission and repeat buyers.",
+  title: "minne Seller Management Agency | Japan Handmade Marketplace",
+  description: "minne seller management for handmade makers in Japan: Japanese listings, maker storytelling, seasonal features, domestic shipping, pricing after commission.",
   alternates: { canonical: "https://dazzlecommerce.com/minne-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/minne-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "minne Seller Management Agency | Japan Handmade Marketplace Growth",
-    description: "minne seller management for handmade makers in Japan: Japanese listings, maker storytelling, seasonal features, domestic shipping, pricing after commission and repeat buyers.",
+    title: "minne Seller Management Agency | Japan Handmade Marketplace",
+    description: "minne seller management for handmade makers in Japan: Japanese listings, maker storytelling, seasonal features, domestic shipping, pricing after commission.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "minne Seller Management Agency | Japan Handmade Marketplace Growth",
-    description: "minne seller management for handmade makers in Japan: Japanese listings, maker storytelling, seasonal features, domestic shipping, pricing after commission and repeat buyers.",
+    title: "minne Seller Management Agency | Japan Handmade Marketplace",
+    description: "minne seller management for handmade makers in Japan: Japanese listings, maker storytelling, seasonal features, domestic shipping, pricing after commission.",
   },
   other: {
     "twitter:label1": "Time to read",

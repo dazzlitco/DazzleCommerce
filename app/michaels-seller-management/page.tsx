@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Michaels Marketplace and MakerPlace Seller Management | Crafts Growth",
-  description: "Michaels Marketplace and MakerPlace seller management for craft and maker brands: application support, project-led catalog content, seasonal crafting peaks, US fulfilment, promotions and compliance.",
+  title: "Michaels Marketplace and MakerPlace Seller Management | Crafts",
+  description: "Michaels Marketplace and MakerPlace seller management for craft and maker brands: application support, project-led catalog content, seasonal crafting peaks, US.",
   alternates: { canonical: "https://dazzlecommerce.com/michaels-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/michaels-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Michaels Marketplace and MakerPlace Seller Management | Crafts Growth",
-    description: "Michaels Marketplace and MakerPlace seller management for craft and maker brands: application support, project-led catalog content, seasonal crafting peaks, US fulfilment, promotions and compliance.",
+    title: "Michaels Marketplace and MakerPlace Seller Management | Crafts",
+    description: "Michaels Marketplace and MakerPlace seller management for craft and maker brands: application support, project-led catalog content, seasonal crafting peaks, US.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Michaels Marketplace and MakerPlace Seller Management | Crafts Growth",
-    description: "Michaels Marketplace and MakerPlace seller management for craft and maker brands: application support, project-led catalog content, seasonal crafting peaks, US fulfilment, promotions and compliance.",
+    title: "Michaels Marketplace and MakerPlace Seller Management | Crafts",
+    description: "Michaels Marketplace and MakerPlace seller management for craft and maker brands: application support, project-led catalog content, seasonal crafting peaks, US.",
   },
   other: {
     "twitter:label1": "Time to read",

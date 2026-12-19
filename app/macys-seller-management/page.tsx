@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Macy's Marketplace Seller Management Agency | US Department Store Growth",
-  description: "Macy's Marketplace seller management for US fashion, beauty and home brands: curated onboarding readiness, department-store catalogue content, fulfilment and returns standards, promotions and retail media.",
+  title: "Macy's Marketplace Seller Management Agency | US Department Store",
+  description: "Macy's Marketplace seller management for US fashion, beauty and home brands: curated onboarding readiness, department-store catalogue content, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/macys-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/macys-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Macy's Marketplace Seller Management Agency | US Department Store Growth",
-    description: "Macy's Marketplace seller management for US fashion, beauty and home brands: curated onboarding readiness, department-store catalogue content, fulfilment and returns standards, promotions and retail media.",
+    title: "Macy's Marketplace Seller Management Agency | US Department Store",
+    description: "Macy's Marketplace seller management for US fashion, beauty and home brands: curated onboarding readiness, department-store catalogue content, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Macy's Marketplace Seller Management Agency | US Department Store Growth",
-    description: "Macy's Marketplace seller management for US fashion, beauty and home brands: curated onboarding readiness, department-store catalogue content, fulfilment and returns standards, promotions and retail media.",
+    title: "Macy's Marketplace Seller Management Agency | US Department Store",
+    description: "Macy's Marketplace seller management for US fashion, beauty and home brands: curated onboarding readiness, department-store catalogue content, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

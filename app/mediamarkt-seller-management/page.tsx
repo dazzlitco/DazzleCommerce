@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "MediaMarkt Seller Management Agency | EU Electronics Marketplace",
-  description: "MediaMarkt seller management for electronics and appliance brands selling across Europe: marketplace listings, local-language content, price and availability discipline, retail media where eligible, and EU fulfilment operations.",
+  description: "MediaMarkt seller management for electronics and appliance brands selling across Europe: marketplace listings, local-language content, price and availability.",
   alternates: { canonical: "https://dazzlecommerce.com/mediamarkt-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/mediamarkt-seller-management/",
     siteName: "Dazzle Commerce",
     title: "MediaMarkt Seller Management Agency | EU Electronics Marketplace",
-    description: "MediaMarkt seller management for electronics and appliance brands selling across Europe: marketplace listings, local-language content, price and availability discipline, retail media where eligible, and EU fulfilment operations.",
+    description: "MediaMarkt seller management for electronics and appliance brands selling across Europe: marketplace listings, local-language content, price and availability.",
   },
   twitter: {
     card: "summary_large_image",
     title: "MediaMarkt Seller Management Agency | EU Electronics Marketplace",
-    description: "MediaMarkt seller management for electronics and appliance brands selling across Europe: marketplace listings, local-language content, price and availability discipline, retail media where eligible, and EU fulfilment operations.",
+    description: "MediaMarkt seller management for electronics and appliance brands selling across Europe: marketplace listings, local-language content, price and availability.",
   },
   other: {
     "twitter:label1": "Time to read",

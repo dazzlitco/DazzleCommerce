@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Mercari Seller Management Agency | Resale & Secondhand",
-  description: "Mercari seller management for resale and secondhand brands: listing volume and quality, pricing and offers, shipping economics, ratings, promotions and honest guidance on peer-to-peer limits.",
+  description: "Mercari seller management for resale and secondhand brands: listing volume and quality, pricing and offers, shipping economics, ratings, promotions and honest.",
   alternates: { canonical: "https://dazzlecommerce.com/mercari-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/mercari-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Mercari Seller Management Agency | Resale & Secondhand",
-    description: "Mercari seller management for resale and secondhand brands: listing volume and quality, pricing and offers, shipping economics, ratings, promotions and honest guidance on peer-to-peer limits.",
+    description: "Mercari seller management for resale and secondhand brands: listing volume and quality, pricing and offers, shipping economics, ratings, promotions and honest.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Mercari Seller Management Agency | Resale & Secondhand",
-    description: "Mercari seller management for resale and secondhand brands: listing volume and quality, pricing and offers, shipping economics, ratings, promotions and honest guidance on peer-to-peer limits.",
+    description: "Mercari seller management for resale and secondhand brands: listing volume and quality, pricing and offers, shipping economics, ratings, promotions and honest.",
   },
   other: {
     "twitter:label1": "Time to read",

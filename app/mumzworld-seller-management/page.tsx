@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Mumzworld Seller Management Agency | Gulf Mother & Baby Growth",
-  description: "Mumzworld seller management for mother, baby and kids brands in the Gulf: curated onboarding, Arabic and English catalogue content, local fulfilment, promotions and compliance.",
+  description: "Mumzworld seller management for mother, baby and kids brands in the Gulf: curated onboarding, Arabic and English catalogue content, local fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/mumzworld-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/mumzworld-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Mumzworld Seller Management Agency | Gulf Mother & Baby Growth",
-    description: "Mumzworld seller management for mother, baby and kids brands in the Gulf: curated onboarding, Arabic and English catalogue content, local fulfilment, promotions and compliance.",
+    description: "Mumzworld seller management for mother, baby and kids brands in the Gulf: curated onboarding, Arabic and English catalogue content, local fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Mumzworld Seller Management Agency | Gulf Mother & Baby Growth",
-    description: "Mumzworld seller management for mother, baby and kids brands in the Gulf: curated onboarding, Arabic and English catalogue content, local fulfilment, promotions and compliance.",
+    description: "Mumzworld seller management for mother, baby and kids brands in the Gulf: curated onboarding, Arabic and English catalogue content, local fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

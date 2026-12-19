@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Musinsa Seller Management Agency | Korea Fashion Marketplace Growth",
-  description: "Musinsa seller management for fashion, beauty and lifestyle brands in Korea: curated brand onboarding readiness, Korean listing content, styling-led creative, drops and seasonal campaigns.",
+  title: "Musinsa Seller Management Agency | Korea Fashion Marketplace",
+  description: "Musinsa seller management for fashion, beauty and lifestyle brands in Korea: curated brand onboarding readiness, Korean listing content, styling-led creative.",
   alternates: { canonical: "https://dazzlecommerce.com/musinsa-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/musinsa-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Musinsa Seller Management Agency | Korea Fashion Marketplace Growth",
-    description: "Musinsa seller management for fashion, beauty and lifestyle brands in Korea: curated brand onboarding readiness, Korean listing content, styling-led creative, drops and seasonal campaigns.",
+    title: "Musinsa Seller Management Agency | Korea Fashion Marketplace",
+    description: "Musinsa seller management for fashion, beauty and lifestyle brands in Korea: curated brand onboarding readiness, Korean listing content, styling-led creative.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Musinsa Seller Management Agency | Korea Fashion Marketplace Growth",
-    description: "Musinsa seller management for fashion, beauty and lifestyle brands in Korea: curated brand onboarding readiness, Korean listing content, styling-led creative, drops and seasonal campaigns.",
+    title: "Musinsa Seller Management Agency | Korea Fashion Marketplace",
+    description: "Musinsa seller management for fashion, beauty and lifestyle brands in Korea: curated brand onboarding readiness, Korean listing content, styling-led creative.",
   },
   other: {
     "twitter:label1": "Time to read",

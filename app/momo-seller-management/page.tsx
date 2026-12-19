@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "momo Seller Management Agency | Taiwan Marketplace & TV Shopping Growth",
-  description: "momo seller management for Taiwan brands: supplier onboarding readiness, Traditional Chinese catalogue content across beauty, home and health, campaign and TV-shopping synergy, promotions and fulfilment.",
+  title: "momo Seller Management Agency | Taiwan Marketplace & TV Shopping",
+  description: "momo seller management for Taiwan brands: supplier onboarding readiness, Traditional Chinese catalogue content across beauty, home and health, campaign.",
   alternates: { canonical: "https://dazzlecommerce.com/momo-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/momo-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "momo Seller Management Agency | Taiwan Marketplace & TV Shopping Growth",
-    description: "momo seller management for Taiwan brands: supplier onboarding readiness, Traditional Chinese catalogue content across beauty, home and health, campaign and TV-shopping synergy, promotions and fulfilment.",
+    title: "momo Seller Management Agency | Taiwan Marketplace & TV Shopping",
+    description: "momo seller management for Taiwan brands: supplier onboarding readiness, Traditional Chinese catalogue content across beauty, home and health, campaign.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "momo Seller Management Agency | Taiwan Marketplace & TV Shopping Growth",
-    description: "momo seller management for Taiwan brands: supplier onboarding readiness, Traditional Chinese catalogue content across beauty, home and health, campaign and TV-shopping synergy, promotions and fulfilment.",
+    title: "momo Seller Management Agency | Taiwan Marketplace & TV Shopping",
+    description: "momo seller management for Taiwan brands: supplier onboarding readiness, Traditional Chinese catalogue content across beauty, home and health, campaign.",
   },
   other: {
     "twitter:label1": "Time to read",

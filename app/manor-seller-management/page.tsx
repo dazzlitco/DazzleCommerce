@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Manor Seller Management Agency | Swiss Department Store Marketplace",
+  title: "Manor Seller Management Agency | Swiss Department Store",
   description: "Manor marketplace seller management in Switzerland: curated fashion, beauty and home ranges, CHF pricing, Swiss VAT and customs, German, French and Italian content.",
   alternates: { canonical: "https://dazzlecommerce.com/manor-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/manor-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Manor Seller Management Agency | Swiss Department Store Marketplace",
+    title: "Manor Seller Management Agency | Swiss Department Store",
     description: "Manor marketplace seller management in Switzerland: curated fashion, beauty and home ranges, CHF pricing, Swiss VAT and customs, German, French and Italian content.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manor Seller Management Agency | Swiss Department Store Marketplace",
+    title: "Manor Seller Management Agency | Swiss Department Store",
     description: "Manor marketplace seller management in Switzerland: curated fashion, beauty and home ranges, CHF pricing, Swiss VAT and customs, German, French and Italian content.",
   },
   other: {

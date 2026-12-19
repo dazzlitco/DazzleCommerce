@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "M.Video Seller Management Agency | Electronics Retail & Marketplace Growth in Russia",
-  description: "M.Video seller management for electronics and appliance brands in Russia: curated marketplace onboarding readiness, Russian-language specifications, EAC compliance, promotions and service standards.",
+  title: "M.Video Seller Management Agency | Electronics Retail & Growth",
+  description: "M.Video seller management for electronics and appliance brands in Russia: curated marketplace onboarding readiness, Russian-language specifications, EAC.",
   alternates: { canonical: "https://dazzlecommerce.com/mvideo-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/mvideo-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "M.Video Seller Management Agency | Electronics Retail & Marketplace Growth in Russia",
-    description: "M.Video seller management for electronics and appliance brands in Russia: curated marketplace onboarding readiness, Russian-language specifications, EAC compliance, promotions and service standards.",
+    title: "M.Video Seller Management Agency | Electronics Retail & Growth",
+    description: "M.Video seller management for electronics and appliance brands in Russia: curated marketplace onboarding readiness, Russian-language specifications, EAC.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "M.Video Seller Management Agency | Electronics Retail & Marketplace Growth in Russia",
-    description: "M.Video seller management for electronics and appliance brands in Russia: curated marketplace onboarding readiness, Russian-language specifications, EAC compliance, promotions and service standards.",
+    title: "M.Video Seller Management Agency | Electronics Retail & Growth",
+    description: "M.Video seller management for electronics and appliance brands in Russia: curated marketplace onboarding readiness, Russian-language specifications, EAC.",
   },
   other: {
     "twitter:label1": "Time to read",

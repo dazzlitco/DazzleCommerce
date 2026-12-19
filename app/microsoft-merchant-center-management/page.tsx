@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Microsoft Merchant Center Management | Bing Shopping Product Feeds",
+  title: "Microsoft Merchant Center Management | Bing Shopping",
   description: "Microsoft Merchant Center management: Bing Shopping product feeds, Microsoft Advertising Shopping campaigns, eligibility, disapprovals and feed quality.",
   alternates: { canonical: "https://dazzlecommerce.com/microsoft-merchant-center-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/microsoft-merchant-center-management/",
     siteName: "Dazzle Commerce",
-    title: "Microsoft Merchant Center Management | Bing Shopping Product Feeds",
+    title: "Microsoft Merchant Center Management | Bing Shopping",
     description: "Microsoft Merchant Center management: Bing Shopping product feeds, Microsoft Advertising Shopping campaigns, eligibility, disapprovals and feed quality.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Microsoft Merchant Center Management | Bing Shopping Product Feeds",
+    title: "Microsoft Merchant Center Management | Bing Shopping",
     description: "Microsoft Merchant Center management: Bing Shopping product feeds, Microsoft Advertising Shopping campaigns, eligibility, disapprovals and feed quality.",
   },
   other: {

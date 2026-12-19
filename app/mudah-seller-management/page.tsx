@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Mudah Seller Management Agency | Malaysia Marketplace & Classifieds Growth",
-  description: "Mudah seller management for Malaysian businesses: listing quality, search visibility, category strategy across cars, property, electronics and jobs, and lead handling that converts.",
+  title: "Mudah Seller Management Agency | Malaysia Classifieds",
+  description: "Mudah seller management for Malaysian businesses: listing quality, search visibility, category strategy across cars, property, electronics and jobs, and lead.",
   alternates: { canonical: "https://dazzlecommerce.com/mudah-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/mudah-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Mudah Seller Management Agency | Malaysia Marketplace & Classifieds Growth",
-    description: "Mudah seller management for Malaysian businesses: listing quality, search visibility, category strategy across cars, property, electronics and jobs, and lead handling that converts.",
+    title: "Mudah Seller Management Agency | Malaysia Classifieds",
+    description: "Mudah seller management for Malaysian businesses: listing quality, search visibility, category strategy across cars, property, electronics and jobs, and lead.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mudah Seller Management Agency | Malaysia Marketplace & Classifieds Growth",
-    description: "Mudah seller management for Malaysian businesses: listing quality, search visibility, category strategy across cars, property, electronics and jobs, and lead handling that converts.",
+    title: "Mudah Seller Management Agency | Malaysia Classifieds",
+    description: "Mudah seller management for Malaysian businesses: listing quality, search visibility, category strategy across cars, property, electronics and jobs, and lead.",
   },
   other: {
     "twitter:label1": "Time to read",

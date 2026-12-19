@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Marktplaats Seller Management Agency | Dutch Classifieds Growth",
-  description: "Marktplaats seller management in the Netherlands: Dutch-language classified ads, business seller setup, local search, Gelijk Oversteken safe payment, messaging and pickup operations.",
+  description: "Marktplaats seller management in the Netherlands: Dutch-language classified ads, business seller setup, local search, Gelijk Oversteken safe payment, messaging.",
   alternates: { canonical: "https://dazzlecommerce.com/marktplaats-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/marktplaats-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Marktplaats Seller Management Agency | Dutch Classifieds Growth",
-    description: "Marktplaats seller management in the Netherlands: Dutch-language classified ads, business seller setup, local search, Gelijk Oversteken safe payment, messaging and pickup operations.",
+    description: "Marktplaats seller management in the Netherlands: Dutch-language classified ads, business seller setup, local search, Gelijk Oversteken safe payment, messaging.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Marktplaats Seller Management Agency | Dutch Classifieds Growth",
-    description: "Marktplaats seller management in the Netherlands: Dutch-language classified ads, business seller setup, local search, Gelijk Oversteken safe payment, messaging and pickup operations.",
+    description: "Marktplaats seller management in the Netherlands: Dutch-language classified ads, business seller setup, local search, Gelijk Oversteken safe payment, messaging.",
   },
   other: {
     "twitter:label1": "Time to read",

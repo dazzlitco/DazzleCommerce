@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Meesho Seller Management Agency | India Value Commerce",
-  description: "Meesho seller management for India value commerce: catalog and pricing for price-sensitive shoppers, dispatch and RTO control, Meesho ads, sale-event planning and growth.",
+  description: "Meesho seller management for India value commerce: catalog and pricing for price-sensitive shoppers, dispatch and RTO control, Meesho ads, sale-event planning.",
   alternates: { canonical: "https://dazzlecommerce.com/meesho-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/meesho-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Meesho Seller Management Agency | India Value Commerce",
-    description: "Meesho seller management for India value commerce: catalog and pricing for price-sensitive shoppers, dispatch and RTO control, Meesho ads, sale-event planning and growth.",
+    description: "Meesho seller management for India value commerce: catalog and pricing for price-sensitive shoppers, dispatch and RTO control, Meesho ads, sale-event planning.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Meesho Seller Management Agency | India Value Commerce",
-    description: "Meesho seller management for India value commerce: catalog and pricing for price-sensitive shoppers, dispatch and RTO control, Meesho ads, sale-event planning and growth.",
+    description: "Meesho seller management for India value commerce: catalog and pricing for price-sensitive shoppers, dispatch and RTO control, Meesho ads, sale-event planning.",
   },
   other: {
     "twitter:label1": "Time to read",

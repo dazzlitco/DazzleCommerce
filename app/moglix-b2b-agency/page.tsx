@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Moglix B2B Agency | Industrial MRO Procurement Growth in India",
-  description: "Moglix agency services for Indian industrial suppliers: MRO catalogue and specification listings, GST-ready onboarding, OEM authorisation, bulk and enterprise procurement, SLAs and collections discipline.",
+  description: "Moglix agency services for Indian industrial suppliers: MRO catalogue and specification listings, GST-ready onboarding, OEM authorisation, bulk and enterprise.",
   alternates: { canonical: "https://dazzlecommerce.com/moglix-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/moglix-b2b-agency/",
     siteName: "Dazzle Commerce",
     title: "Moglix B2B Agency | Industrial MRO Procurement Growth in India",
-    description: "Moglix agency services for Indian industrial suppliers: MRO catalogue and specification listings, GST-ready onboarding, OEM authorisation, bulk and enterprise procurement, SLAs and collections discipline.",
+    description: "Moglix agency services for Indian industrial suppliers: MRO catalogue and specification listings, GST-ready onboarding, OEM authorisation, bulk and enterprise.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Moglix B2B Agency | Industrial MRO Procurement Growth in India",
-    description: "Moglix agency services for Indian industrial suppliers: MRO catalogue and specification listings, GST-ready onboarding, OEM authorisation, bulk and enterprise procurement, SLAs and collections discipline.",
+    description: "Moglix agency services for Indian industrial suppliers: MRO catalogue and specification listings, GST-ready onboarding, OEM authorisation, bulk and enterprise.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Maisons du Monde Seller Management Agency | Furniture & Home Europe",
-  description: "Maisons du Monde marketplace seller management for furniture and home brands: French catalogue, bulky delivery, returns, EPR, VAT, GPSR and European seasonal trading.",
+  title: "Maisons du Monde Seller Management Agency | Furniture & Home",
+  description: "Maisons du Monde marketplace seller management for furniture and home brands: French catalogue, bulky delivery, returns, EPR, VAT, GPSR and European seasonal.",
   alternates: { canonical: "https://dazzlecommerce.com/maisons-du-monde-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/maisons-du-monde-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Maisons du Monde Seller Management Agency | Furniture & Home Europe",
-    description: "Maisons du Monde marketplace seller management for furniture and home brands: French catalogue, bulky delivery, returns, EPR, VAT, GPSR and European seasonal trading.",
+    title: "Maisons du Monde Seller Management Agency | Furniture & Home",
+    description: "Maisons du Monde marketplace seller management for furniture and home brands: French catalogue, bulky delivery, returns, EPR, VAT, GPSR and European seasonal.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maisons du Monde Seller Management Agency | Furniture & Home Europe",
-    description: "Maisons du Monde marketplace seller management for furniture and home brands: French catalogue, bulky delivery, returns, EPR, VAT, GPSR and European seasonal trading.",
+    title: "Maisons du Monde Seller Management Agency | Furniture & Home",
+    description: "Maisons du Monde marketplace seller management for furniture and home brands: French catalogue, bulky delivery, returns, EPR, VAT, GPSR and European seasonal.",
   },
   other: {
     "twitter:label1": "Time to read",

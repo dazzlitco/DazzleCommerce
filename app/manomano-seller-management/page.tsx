@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ManoMano Seller Management Agency | DIY & Home Marketplace Growth",
-  description: "ManoMano seller management for DIY, home and garden brands in Europe: catalogue and technical content, multilingual search visibility, advertising, delivery performance and cross-border operations.",
+  description: "ManoMano seller management for DIY, home and garden brands in Europe: catalogue and technical content, multilingual search visibility, advertising, delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/manomano-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/manomano-seller-management/",
     siteName: "Dazzle Commerce",
     title: "ManoMano Seller Management Agency | DIY & Home Marketplace Growth",
-    description: "ManoMano seller management for DIY, home and garden brands in Europe: catalogue and technical content, multilingual search visibility, advertising, delivery performance and cross-border operations.",
+    description: "ManoMano seller management for DIY, home and garden brands in Europe: catalogue and technical content, multilingual search visibility, advertising, delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "ManoMano Seller Management Agency | DIY & Home Marketplace Growth",
-    description: "ManoMano seller management for DIY, home and garden brands in Europe: catalogue and technical content, multilingual search visibility, advertising, delivery performance and cross-border operations.",
+    description: "ManoMano seller management for DIY, home and garden brands in Europe: catalogue and technical content, multilingual search visibility, advertising, delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

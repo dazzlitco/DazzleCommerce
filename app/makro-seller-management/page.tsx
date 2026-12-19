@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Makro Seller Management Agency | South Africa Wholesale & Retail Growth",
-  description: "Makro seller management for brands in South Africa: wholesale and retail marketplace onboarding, local-entity and VAT readiness, bulk-pack catalogue content, promotions and fulfilment.",
+  title: "Makro Seller Management Agency | South Africa Wholesale & Retail",
+  description: "Makro seller management for brands in South Africa: wholesale and retail marketplace onboarding, local-entity and VAT readiness, bulk-pack catalogue content.",
   alternates: { canonical: "https://dazzlecommerce.com/makro-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/makro-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Makro Seller Management Agency | South Africa Wholesale & Retail Growth",
-    description: "Makro seller management for brands in South Africa: wholesale and retail marketplace onboarding, local-entity and VAT readiness, bulk-pack catalogue content, promotions and fulfilment.",
+    title: "Makro Seller Management Agency | South Africa Wholesale & Retail",
+    description: "Makro seller management for brands in South Africa: wholesale and retail marketplace onboarding, local-entity and VAT readiness, bulk-pack catalogue content.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Makro Seller Management Agency | South Africa Wholesale & Retail Growth",
-    description: "Makro seller management for brands in South Africa: wholesale and retail marketplace onboarding, local-entity and VAT readiness, bulk-pack catalogue content, promotions and fulfilment.",
+    title: "Makro Seller Management Agency | South Africa Wholesale & Retail",
+    description: "Makro seller management for brands in South Africa: wholesale and retail marketplace onboarding, local-entity and VAT readiness, bulk-pack catalogue content.",
   },
   other: {
     "twitter:label1": "Time to read",
