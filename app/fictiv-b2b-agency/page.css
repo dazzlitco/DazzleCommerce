@@ -1,0 +1,170 @@
+/* Page-specific CSS for /fictiv-b2b-agency/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+
+/* Platform page: fic- (Fictiv) */
+.fic-page.section { padding: 100px 0; }
+.fic-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.fic-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.fic-page.section-soft { background: #F7F9FC; }
+.fic-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.fic-head .eyebrow { margin-bottom: 0; }
+.fic-head h2 { margin-bottom: 0; }
+.fic-head .lead { margin-bottom: 0; }
+.fic-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.fic-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.fic-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.fic-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.fic-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.fic-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fic-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.fic-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.fic-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.fic-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.fic-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.fic-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.fic-hero-btns { gap: 14px; margin-top: 8px; }
+.fic-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.fic-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.fic-tile-orange { background: #F97316; color: #FFF1E7; }
+.fic-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.fic-card-head { display: flex; align-items: center; gap: 13px; }
+.fic-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.fic-card-head h3 a { color: #091325; }
+.fic-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.fic-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.fic-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.fic-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.fic-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.fic-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.fic-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.fic-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.fic-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fic-list-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; }
+.fic-list-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fic-list-grid .check-list { margin: 0; }
+.fic-list-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fic-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.fic-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.fic-ops-card .fic-card-head h3 { font-size: 19px; }
+.fic-ops-card .check-list { margin: 0; }
+.fic-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fic-tiles-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.fic-tile-card { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.fic-tile-card img { width: 100%; height: auto; border-radius: 12px; }
+.fic-tile-card h4 { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.fic-bullets-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; margin-top: 26px; }
+.fic-bullets-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.fic-bullets-grid .check-list { margin: 0; }
+.fic-bullets-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.fic-page.section.fic-navy { background: #091325; padding: 84px 0 88px; }
+.fic-page.section.fic-navy h2 { color: #fff; }
+.fic-page.section.fic-navy .lead { color: #A9B5C8; }
+.fic-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.fic-journey-item { display: flex; align-items: center; gap: 12px; }
+.fic-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.fic-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.fic-timeline { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.fic-timeline-item { display: flex; align-items: center; gap: 12px; }
+.fic-timeline-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.fic-timeline-arrow { font-size: 15px; color: #0B5BF4; }
+.fic-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.fic-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.fic-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.fic-conv-card .check-list { margin: 0; }
+.fic-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.fic-check-navy li::before { background: #5D9BFF; }
+.fic-closing-navy { color: #A9B5C8; }
+.fic-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fic-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.fic-step-card .fic-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.fic-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.fic-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.fic-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.fic-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.fic-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.fic-compare-row-alt { background: #F7F9FC; }
+.fic-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.fic-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.fic-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.fic-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.fic-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.fic-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fic-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.fic-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.fic-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.fic-case-card h3 a { color: #091325; }
+.fic-case-card .fic-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.fic-case-img { width: 100%; height: auto; border-radius: 12px; }
+.fic-case-gallery { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; text-align: center; margin: 0; }
+.fic-case-card .fic-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.fic-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.fic-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.fic-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.fic-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.fic-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.fic-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.fic-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.fic-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.fic-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.fic-page .faq-q:hover { color: var(--blue); }
+.fic-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.fic-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.fic-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.fic-page .faq-a p { max-width: 70ch; }
+.fic-page.section.fic-cta { padding-top: 90px; }
+.fic-page.final-cta-blue h2 { color: #fff; }
+.fic-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.fic-cta-btns { gap: 16px; margin-top: 16px; }
+/* Responsive rules added at integration: thm template had no media queries (4-col grids clipped at 390px) */
+@media (max-width: 1024px) {
+  .fic-page.section { padding: 72px 0; }
+  .fic-page.hero { padding: 72px 0; }
+  .fic-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .fic-page.hero h1 { font-size: 40px; }
+  .fic-hero-stat strong { font-size: 21px; }
+  .fic-page.section h2 { font-size: 36px; }
+  .fic-prob-grid, .fic-services-grid, .fic-ops-grid, .fic-conv-grid, .fic-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .fic-steps-grid, .fic-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .fic-tiles-grid { grid-template-columns: repeat(2, 1fr); }
+  .fic-compare-head, .fic-compare-row { grid-template-columns: 1fr; }
+  .fic-page .faq-list { width: 88%; }
+  .fic-page.section.fic-navy { padding: 72px 0; }
+  .fic-page.section.fic-cta { padding: 72px 0; }
+  .fic-page.final-cta-blue .container { padding: 44px 24px; }
+  .fic-prob-card, .fic-service-card, .fic-list-card, .fic-ops-card, .fic-bullets-card, .fic-conv-card, .fic-step-card, .fic-why-card, .fic-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .fic-page.section { padding: 56px 0; }
+  .fic-page.hero { padding: 56px 0; }
+  .fic-page.hero h1 { font-size: 32px; }
+  .fic-page.hero .lead { font-size: 18px; }
+  .fic-hero-stats { margin-top: -30px; }
+  .fic-hero-stat strong { font-size: 20px; }
+  .fic-hero-stat strong + span { font-size: 15px; }
+  .fic-page.section h2 { font-size: 30px; }
+  .fic-page.section .lead { font-size: 16px; }
+  .fic-prob-grid, .fic-services-grid, .fic-ops-grid, .fic-tiles-grid, .fic-steps-grid, .fic-case-grid, .fic-why-grid { grid-template-columns: 1fr; }
+  .fic-conv-grid { grid-template-columns: 1fr; }
+  .fic-list-grid { grid-template-columns: 1fr; }
+  .fic-bullets-grid { grid-template-columns: 1fr; }
+  .fic-compare-head h4 { font-size: 13px; }
+  .fic-compare-row h4 { font-size: 15px; }
+  .fic-compare-row p { font-size: 15px; }
+  .fic-closing { font-size: 15px; }
+  .fic-journey { flex-direction: column; }
+  .fic-journey-item { flex-direction: column; gap: 12px; }
+  .fic-journey-arrow { transform: rotate(90deg); }
+  .fic-timeline { flex-direction: column; }
+  .fic-timeline-item { flex-direction: column; gap: 12px; }
+  .fic-timeline-arrow { transform: rotate(90deg); }
+  .fic-page .faq-list { width: 100%; }
+  .fic-page.section.fic-navy { padding: 56px 0; }
+  .fic-page.section.fic-cta { padding: 56px 0; }
+}
+@media (max-width: 767px) {
+  .fic-case-grid { grid-template-columns: minmax(0, 1fr); }
+  .fic-case-card { min-width: 0; }
+  .fic-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fic-case-metrics > * { min-width: 0; overflow-wrap: anywhere; }
+}
