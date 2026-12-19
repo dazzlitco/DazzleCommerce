@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Rakuten Ichiba Seller Management Agency | Japan",
   description: "Rakuten Ichiba seller management for Japan: shop-page customisation, Japanese product content, Rakuten Points promotions, RSL logistics, advertising and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/rakuten-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/rakuten-seller-management/",

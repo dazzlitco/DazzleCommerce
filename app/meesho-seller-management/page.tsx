@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Meesho Seller Management Agency | India Value Commerce",
   description: "Meesho seller management for India value commerce: catalog and pricing for price-sensitive shoppers, dispatch and RTO control, Meesho ads, sale-event planning and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/meesho-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/meesho-seller-management/",

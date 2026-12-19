@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kaspi Seller Management Agency | Kazakhstan",
   description: "Kaspi.kz seller management for Kazakhstan: Marketplace operations inside the Kaspi super-app, Russian and Kazakh listings, Kaspi Pay and instalment-led conversion, delivery and Kaspi Juma campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/kaspi-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kaspi-seller-management/",

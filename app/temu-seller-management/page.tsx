@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Temu Seller Management Agency | US, Europe & Global",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Temu seller management for fully-managed, semi-managed and local-to-local selling: product selection, pricing, listings, fulfilment operations, promotions and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/temu-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/temu-seller-management/",

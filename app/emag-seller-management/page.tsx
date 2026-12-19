@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eMAG Seller Management Agency | Romania, Hungary & Bulgaria",
   description: "eMAG seller management across Romania, Hungary and Bulgaria: marketplace account operations, listings in Romanian, Hungarian and Bulgarian, Fulfilment by eMAG, easybox delivery, eMAG advertising, Black Friday planning and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/emag-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/emag-seller-management/",

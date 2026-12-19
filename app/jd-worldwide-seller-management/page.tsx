@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "JD Worldwide Seller Management Agency | China Cross-Border",
   description: "JD Worldwide seller management for China cross-border sales: flagship store operations, Chinese listings, bonded-warehouse and JD Logistics fulfilment, JD advertising, 618 and Double 11 campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/jd-worldwide-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/jd-worldwide-seller-management/",

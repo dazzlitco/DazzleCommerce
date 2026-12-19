@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Allegro Seller Management Agency | Poland & CEE",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Allegro seller management for Poland and Central Europe: account operations, Polish listings, Allegro One Fulfillment, Smart delivery, Allegro Ads, campaigns and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/allegro-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/allegro-seller-management/",

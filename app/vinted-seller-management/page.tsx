@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Vinted Seller Management Agency | EU & UK Fashion Resale",
   description: "Vinted seller management for fashion resale across the EU and UK: wardrobe and listing operations, honest condition grading, pricing, paid visibility, bundles, shipping and returns-stock programmes run within Vinted rules.",
   alternates: { canonical: "https://dazzlecommerce.com/vinted-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/vinted-seller-management/",

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "SHEIN Marketplace Seller Management Agency | Fashion & Beauty",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "SHEIN Marketplace seller management: account operations, fashion and beauty listings, sizing and returns control, on-platform promotion, campaign planning and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/shein-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/shein-seller-management/",

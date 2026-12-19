@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Zalando Seller Management Agency | Pan-European Fashion",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Zalando Partner Programme management for fashion brands across Europe: assortment and article data, ZFS fulfilment, size and returns management, localised content and sponsored product advertising.",
   alternates: { canonical: "https://dazzlecommerce.com/zalando-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/zalando-seller-management/",
