@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Liverpool Seller Management Agency | Mexico Department Store Growth",
-  description: "Liverpool seller management for brands in Mexico: curated marketplace onboarding, Spanish catalogue content, department-store merchandising, promotions and fulfilment.",
+  description: "Liverpool seller management in Mexico: sell on Liverpool — premium department-store marketplace, Venta Nocturna, brand presentation and service.",
   alternates: { canonical: "https://dazzlecommerce.com/liverpool-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/liverpool-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Liverpool Seller Management Agency | Mexico Department Store Growth",
-    description: "Liverpool seller management for brands in Mexico: curated marketplace onboarding, Spanish catalogue content, department-store merchandising, promotions and fulfilment.",
+    description: "Liverpool seller management in Mexico: sell on Liverpool — premium department-store marketplace, Venta Nocturna, brand presentation and service.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Liverpool Seller Management Agency | Mexico Department Store Growth",
-    description: "Liverpool seller management for brands in Mexico: curated marketplace onboarding, Spanish catalogue content, department-store merchandising, promotions and fulfilment.",
+    description: "Liverpool seller management in Mexico: sell on Liverpool — premium department-store marketplace, Venta Nocturna, brand presentation and service.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,74 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Liverpool?",
-    "a": "No. Liverpool is a curated Mexican retailer, not an open marketplace: acceptance, category access and range fit sit with Liverpool, and some categories are invite-led. We prepare the range case, Spanish catalogue and compliance file so you present credibly, but acceptance is not guaranteed and neither is a start date."
+    "q": "How to sell on Liverpool in Mexico?",
+    "a": "Through its marketplace and brand routes, subject to curation, category fit and Mexican documentation. Liverpool protects a premium assortment, so the brand case and service capability matter as much as the products. Approval is the store’s decision."
   },
   {
-    "q": "How do Liverpool fees work?",
-    "a": "Expect category-dependent commission and possible fulfilment, returns or promotional costs under the terms offered to you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product in pesos on the actual terms before any range is committed."
+    "q": "What are Liverpool seller fees?",
+    "a": "Commissions and any logistics or promotional charges vary by category and agreement, and events or meses sin intereses have their own economics. We model margin on actual offered terms, never on invented percentages."
   },
   {
-    "q": "What do we need for Mexico specifically?",
-    "a": "Plan for a Mexican entity with an RFC tax registration, Spanish-language listings and customer care, local invoicing and consumer-law compliance, and fulfilment into Liverpool’s delivery and click-and-collect expectations, whether stock sits with you or moves through an agreed route. We map the requirements for your range before applying, including labelling and import rules where they apply."
+    "q": "Who is eligible to sell on Liverpool?",
+    "a": "Brands and businesses that can invoice in Mexico, meet labelling rules, and deliver premium service reliably. Value ranges may fit Suburbia better, and we will say so early."
   },
   {
-    "q": "What categories fit Liverpool best?",
-    "a": "Fashion, beauty, home, furniture and consumer technology with clear sizing, specification or shade information and imagery that survives comparison. Lines outside that architecture rarely fit; we will say so before you spend on onboarding."
+    "q": "What is Venta Nocturna and why does it matter?",
+    "a": "Liverpool’s famous late-night sale events, held through the year, when cardholders and loyal customers concentrate big purchases. Stock, offers and service must be ready long before the night itself."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually presentation and trust clarity: missing size, specification or material detail, weak imagery, or delivery and returns terms that lose against established brands. Liverpool shoppers are department-store shoppers comparing brands, sizes and seasonal edits, and thin listings lose that comparison quietly."
+    "q": "How do the Liverpool card and meses sin intereses affect sellers?",
+    "a": "They shape how customers finance considered purchases and when they buy. Pricing and event offers should be planned with interest-free instalments and card benefits in mind."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Liverpool, but the promise on the listing has to match the experience at the door. We coordinate fulfilment into Liverpool’s delivery and click-and-collect expectations, whether stock sits with you or moves through an agreed route, and track returns by reason so listing fixes follow."
+    "q": "Can marketplace products join mesas de regalos?",
+    "a": "Registry mechanics depend on Liverpool’s current programme and category, but home, baby and gifting ranges should always be presented registry-ready, with dimensions and gift packaging sorted."
   },
   {
-    "q": "Who owns the Liverpool account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "What service standard does Liverpool expect?",
+    "a": "Fast dispatch, elegant packaging, graceful returns and Spanish care that matches the store. Marketplace sellers are judged against the shop floor, not against other marketplaces."
   },
   {
-    "q": "Can you run Liverpool alongside other Mexico channels?",
-    "a": "Yes. One catalogue and stock pool can serve several channels — Liverpool, Palacio de Hierro, Amazon Mexico and Mercado Libre — with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Can Liverpool sit beside Mercado Libre and our own boutique?",
+    "a": "Yes, if price and event discipline hold. Liverpool should be the premium, full-price expression of the brand, not the discount outlet."
+  },
+  {
+    "q": "Does click and collect matter for Liverpool marketplace sellers?",
+    "a": "Where available for your category, very much. Liverpool customers blend store and online habits, and collection suits gifting deadlines and considered fashion purchases. Stock accuracy and elegant packaging decide whether that convenience feels like Liverpool or like an ordinary marketplace."
+  },
+  {
+    "q": "How should a brand price between Liverpool and Suburbia?",
+    "a": "Deliberately, and usually not with the same range in both. Liverpool carries the premium, full-price expression; Suburbia serves a value-conscious customer. We map collections and price architecture across the group so the fascias stop competing with each other."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Seller onboarding"
+    "value": "Premium",
+    "label": "Department-store bar"
   },
   {
     "icon": "fa-solid fa-shirt",
-    "value": "Brand-led",
-    "label": "Department-store range"
+    "value": "Venta Nocturna",
+    "label": "Event-led demand"
   },
   {
     "icon": "fa-solid fa-language",
-    "value": "Spanish",
-    "label": "Catalogue & care"
+    "value": "Card",
+    "label": "Loyal Liverpool shoppers"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Steadier",
-    "label": "Season sell-through"
+    "value": "Gifting",
+    "label": "Registries & occasions"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Liverpool access is curated — category fit and presentation decide acceptance, Liverpool makes that call, and it is not guaranteed",
-  "Catalogue written in Spanish for department-store shoppers comparing brands, sizes and seasonal edits, with delivery and returns promises kept honest",
-  "Pricing modelled after commission, fulfilment and returns — and with the reality that department-store credit and months-without-interest offers (meses sin intereses) shape how big-ticket items are bought"
+  "A brand case judged against the labels already on Liverpool’s floor, including where Suburbia or Fábricas de Francia might fit better",
+  "Editorial Spanish catalogue: fit, fabric, shade, ingredients, dimensions and care on every line",
+  "Venta Nocturna, meses sin intereses and Liverpool-card moments planned without cheapening the label"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +106,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Liverpool with a generic deck and no category-fit case, then hearing nothing back."
+    "title": "Bazaar copy in a department store",
+    "body": "Shouted discounts and keyword stuffing beside composed brand pages."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Entity & compliance gaps",
-    "body": "No a Mexican entity ready, or labelling and invoicing gaps stalling seller setup."
+    "title": "Photography below the floor’s standard",
+    "body": "Flat packshots where Liverpool customers expect editorial imagery."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Brand jargon instead of the product terms Mexico shoppers type in Spanish."
+    "title": "Fit and fabric left to guesswork",
+    "body": "Fashion returns caused by missing measurements and composition."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich department content, quietly losing every comparison."
+    "title": "Beauty shades that lie",
+    "body": "Colour-inaccurate images and no ingredient or skin-type guidance."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during El Buen Fin and sale events because full-price listings never earned visibility."
+    "title": "Slow dispatch, premium promise",
+    "body": "Marketplace fulfilment embarrassing the store’s service reputation."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Dispatch and delivery times that do not match what the listing promised."
+    "title": "Venta Nocturna treated as a normal weekend",
+    "body": "Hero lines gone in the first hours of the event customers waited for."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "Venta nocturna, hot sale, el buen fin and christmas arriving with no stock, content or promotion plan."
+    "title": "Meses sin intereses ignored",
+    "body": "Big-ticket pricing with no thought for interest-free instalment behaviour."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Size, fit and change-of-mind returns unplanned in pricing and content."
+    "title": "Registries overlooked",
+    "body": "Home and baby ranges never presented for mesas de regalos."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Size, delivery and warranty questions answered late or not in Spanish."
+    "title": "Packaging that ruins the gift",
+    "body": "Premium products arriving in battered, anonymous boxes."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines and core sizes out of stock in peak while slow variants tie up cash."
+    "title": "Returns argued, not absorbed",
+    "body": "Service friction a Liverpool customer simply does not expect."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-season lines never marked down or re-presented, cash stuck in old stock."
+    "title": "Wrong group fascia",
+    "body": "A value range pitched to Liverpool when Suburbia was the honest home."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Add-ons unattached",
-    "body": "Accessories, care products and complementary lines never merchandised with the main product."
+    "title": "Seasonal drops arriving late",
+    "body": "Fashion and home collections missing the department’s calendar."
   }
 ];
 
@@ -162,55 +172,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Liverpool Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "Liverpool Brand & Marketplace Onboarding",
+    "body": "Brand case, documentation and category placement inside the store.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Spanish titles, attributes, sizing and imagery completed to retail standard."
+    "title": "Editorial Catalogue Management",
+    "body": "Fit, fabric, shade, ingredients, dimensions and care in elegant Spanish."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Liverpool SEO & Discovery",
-    "body": "Keyword research for how Mexico shoppers search your category in Spanish.",
+    "title": "Liverpool Department & Search Visibility",
+    "body": "Correct architecture for brand browsers and searchers alike.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "El Buen Fin and seasonal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Venta Nocturna & Card-Aware Promotion",
+    "body": "Events and meses sin intereses without discount damage.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Venta nocturna, hot sale, el buen fin and christmas planned with stock and content ready."
+    "title": "Seasonal & Registry Trading",
+    "body": "Madres, weddings, babies, Buen Fin and Navidad prepared early."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and detail graphics that survive comparison.",
+    "title": "Photography & Brand Content",
+    "body": "Editorial imagery, colour truth and gift-ready presentation.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Presentation clarity, add-on attachment and availability that complete baskets.",
+    "title": "Considered-Purchase Conversion",
+    "body": "Confidence detail, delivery certainty and registry readiness.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across Mexico retail channels.",
+    "title": "Brand Analytics & Mexico Advice",
+    "body": "Sell-through by department and event, plus fascia and channel guidance.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +230,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Department Research",
     "items": [
-      "Keyword research from Mexico shopper search behaviour in Spanish",
-      "Competitor range and price analysis in your category",
-      "Category and attribute requirement mapping"
+      "Labels and price architecture already on the floor",
+      "Seasonal collection calendar by department",
+      "Registry and gifting demand in your category"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Pages with Manners",
     "items": [
-      "Spanish titles with brand, product and key detail clear",
-      "Full size, material, specification and compatibility detail",
-      "Delivery, returns and warranty information up front",
-      "Copy written for department-store shoppers comparing brands, sizes and seasonal edits"
+      "Fit, measurements, fabric and care for fashion",
+      "Shade, finish and ingredients for beauty",
+      "Dimensions, materials and assembly for home",
+      "Spanish that sounds like Liverpool, not a translation"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity",
-      "Category placement matched to Liverpool’s range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "Brand, department and collection placement correct",
+      "Variants by talla, colour and shade as shoppers choose",
+      "Complete-the-look and room-set relationships",
+      "Registry-friendly lines easy to find and gift"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Collection Care",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Returns traced to fit, shade or dimension gaps",
+      "Seasonal drops loaded before the department turns",
+      "Slow lines handled through events, not permanent markdown",
+      "Imagery refreshed as collections change"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across Mexico retail"
+    "Stock accuracy worthy of click-and-collect expectations",
+    "Dispatch speed matched to premium service",
+    "Gift-ready packaging standards checked"
   ],
   [
-    "Customer service coordination in Spanish within retail response standards",
-    "Operational monitoring — dispatch, delivery, returns and ratings",
-    "Returns handling and root-cause tracking by product"
+    "Spanish customer care with department-store manners",
+    "Returns and exchanges absorbed gracefully",
+    "Registry and gift orders watched closely"
   ],
   [
-    "Promotion and event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Event calendars, staffing and stock on one page",
+    "Reporting by department, event and full-price mix",
+    "Weekly fixes ranked by brand risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Mexico shopper search behaviour",
-    "Title optimization with Spanish product terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Brand and department placement before keyword tactics",
+    "Mexican Spanish terms shoppers actually use",
+    "Attributes completed for talla, shade and material filters"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Editorial first images that hold a premium grid",
+    "Ratings protected by fit and colour honesty",
+    "Collection and occasion terms refreshed in season"
   ],
   [
-    "Price position against comparable Mexico ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Liverpool, Palacio de Hierro, Amazon Mexico and Mercado Libre"
+    "Mesa de regalos and gifting discovery considered",
+    "Price architecture legible beside incumbent labels",
+    "Past-season lines tidied with dignity"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and complementary lines"
+    "Venta Nocturna offers that feel like an event, not a fire sale",
+    "Liverpool-card and meses sin intereses moments planned in",
+    "Sponsored visibility where offered, in the store’s tone"
   ],
   [
-    "Campaign timing built around Venta Nocturna, Hot Sale, El Buen Fin and Christmas",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Madres, Hot Sale, Buen Fin and Navidad separated by manners",
+    "New collections launched at full price first",
+    "Registry seasons supported without discounting gifts"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Liverpool and other Mexico channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Margin tested after returns and premium packaging",
+    "Spend weighed across Mexican channels by brand fit",
+    "Judged on full-price mix as well as revenue"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and returns performance tracking"
+    "Reviews and complaints read as brand risk weekly",
+    "Listing and documentation flags cleared fast",
+    "Dispatch, delivery and collection performance tracked"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across Mexico competitors"
+    "Returns coded by fit, shade, damage and occasion",
+    "Stock age by collection, not just by SKU",
+    "Incumbent label price and event movement watched"
   ],
   [
-    "Entity, tax and product-data maintenance",
-    "El Buen Fin and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Mexican labelling and product documents current",
+    "Venta Nocturna and wedding-season awareness",
+    "Exceptions with owners and deadlines"
   ]
 ];
 
@@ -378,107 +388,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Size, fit and detail graphics that prevent returns",
-    "Material, shade and what’s-included visuals",
-    "Lifestyle context for seasonal lines"
+    "Editorial fashion imagery with true fit and movement",
+    "Colour-accurate beauty shades on real skin",
+    "Room sets for home, with dimensions available",
+    "Fabric, stitching and material close-ups"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "El Buen Fin and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "Gift and registry presentation where it matters",
+    "Seasonal collection stories in Spanish",
+    "Size and fit graphics customers can trust",
+    "Packaging photographed when it is part of the gift"
   ]
 ];
 
 const journeyLabels = [
-  "Browse & search",
-  "Compare & check",
-  "Buy with confidence",
-  "Come back next season"
+  "Browse the department",
+  "Compare labels",
+  "Choose with confidence",
+  "Gift or keep"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Belonging",
     "items": [
-      "Price against comparable Mexico ranges",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "A label that looks at home on the floor",
+      "Price architecture beside incumbents",
+      "Events without cheapness"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Confidence",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, specification and material clarity",
-      "Stock availability kept honest in peak"
+      "Fit, shade and dimension certainty",
+      "Care, ingredients and materials stated",
+      "Reviews from shoppers like them"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Service",
     "items": [
-      "Ratings and responsive Spanish customer care",
-      "Delivery and returns promises kept",
-      "Payment and credit terms explained before purchase"
+      "Fast, elegant delivery or collection",
+      "Returns without argument",
+      "Meses sin intereses where they help"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Occasions",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Replenishment and complementary lines",
-      "Quality that earns the second purchase"
+      "Registries, weddings and babies",
+      "Madres and Navidad gifting",
+      "Collections worth returning for"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "El Buen Fin peak",
-  "Post-peak"
+  "Brand case",
+  "Catalogue & creative",
+  "Service proof",
+  "Collection launch",
+  "Venta Nocturna",
+  "Season review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Mexico Retail Calendar",
+    "title": "Liverpool’s Year",
     "items": [
-      "Venta nocturna, hot sale, el buen fin and christmas planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Venta Nocturna events customers plan around",
+      "Día de las Madres and wedding season",
+      "Buen Fin, Navidad and January rebajas"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Event Manners",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across Mexico channels during events"
+      "Card and instalment benefits foregrounded",
+      "Limited, credible offers rather than blanket cuts",
+      "Price integrity across your Mexican channels"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Peak Service",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Stock depth for event hero lines",
+      "Packaging and dispatch staffed for gifting",
+      "Spanish care ready for occasion deadlines"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Event",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Full-price mix and returns, not revenue alone",
+      "Which collections earned more space",
+      "Lessons for the next Venta Nocturna"
     ]
   }
 ];
@@ -488,111 +498,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Brand Verdict",
+    "body": "Fit against Liverpool’s floor — or an honest Suburbia conversation."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Spanish keyword research, competitor range analysis, plus a margin model with fees, delivery and returns in it."
+    "title": "Documentation",
+    "body": "Mexican paperwork, labelling and marketplace requirements."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the Mexico retail calendar, with named owners and target metrics."
+    "title": "Editorial Build",
+    "body": "Catalogue, imagery and Spanish brand voice line by line."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and detail before pushing promotions."
+    "title": "Service Proof",
+    "body": "Dispatch, packaging and returns tested on real orders."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Events and visibility timed to peak, scaled into demand."
+    "title": "Event Trading",
+    "body": "Venta Nocturna and seasonal occasions layered in."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent Mexico channels."
+    "title": "Earn More Floor",
+    "body": "Collections widened where sell-through justifies it."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file."
+    "goal": "Launch a label at Liverpool",
+    "fit": "Brand case, editorial catalogue and service proof."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, sizing, imagery and variants."
+    "goal": "Cut fashion or beauty returns",
+    "fit": "Fit, fabric, shade and ingredient honesty."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Liverpool SEO plus category placement and attribute completeness."
+    "goal": "Be discovered in the department",
+    "fit": "Architecture, attributes and collection placement."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Win a Venta Nocturna",
+    "fit": "Hero stock, card moments and event staffing."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for El Buen Fin and seasonal events."
+    "goal": "Sell registries and gifts",
+    "fit": "Mesa de regalos readiness and gift packaging."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Spanish customer care, delivery discipline and promises kept."
+    "goal": "Protect full-price sales",
+    "fit": "Event discipline instead of permanent markdown."
   },
   {
-    "goal": "Clear end-of-season lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Raise service to store standard",
+    "fit": "Dispatch, returns and Spanish care."
   },
   {
-    "goal": "Expand across Mexico",
-    "fit": "Multi-channel strategy across Liverpool, Palacio de Hierro, Amazon Mexico and Mercado Libre on one catalogue plan."
+    "goal": "Place the brand in the right fascia",
+    "fit": "Liverpool, Fábricas de Francia or Suburbia advice."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Mexico Retail Focus",
-    "body": "Liverpool shoppers are department-store shoppers comparing brands, sizes and seasonal edits, and we build listings that win that comparison."
+    "title": "Department-Store Manners",
+    "body": "Copy, service and promotion in Liverpool’s accent."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Liverpool; we prepare you properly and say so before you spend anything."
+    "title": "Honest Fascia Advice",
+    "body": "We will say when Suburbia fits better than Liverpool."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Editorial Standards",
+    "body": "Imagery and Spanish that belong on a premium floor."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Event Fluency",
+    "body": "Venta Nocturna and card behaviour planned, not improvised."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Venta nocturna, hot sale, el buen fin and christmas planned well ahead rather than reactively."
+    "title": "Gifting Intelligence",
+    "body": "Registries and occasions built into the range."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Returns Read by Cause",
+    "body": "Fit, shade and dimension gaps fixed at source."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery and returns — less flattering, more useful."
+    "title": "Full-Price Reporting",
+    "body": "Mix and margin, not just event revenue."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Liverpool alongside other Mexico channels, with catalogue and pricing kept in harmony."
+    "title": "Brand Protection",
+    "body": "No discount tactic that cheapens the label."
   }
 ];
 
@@ -612,77 +622,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Casa Serena",
-    "sub": "Liverpool — home & living",
+    "name": "Illustrative: fashion label",
+    "sub": "Liverpool — womenswear scenario",
     "img": "/images/case-kitchenary.webp",
     "alt": "Red enamel pots on a gas hob in a bright kitchen",
-    "gallery": "Casa Serena seasonal home edit",
-    "challenge": "Strong product, thin content: missing detail and imagery that lost every comparison.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rebuild listings in Spanish with full detail and retail-grade imagery, then plan El Buen Fin stock a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core lines.",
+    "gallery": "Fit and editorial rebuild",
+    "challenge": "Strong collection photographed flatly, with no measurements, fabric or care detail.",
+    "services": "Editorial creative, catalogue and seasonal trading.",
+    "strategy": "True-fit imagery, talla guidance, collection drops timed to the department calendar.",
+    "result": "The intended direction: a label that looks at home and returns for fit falling away.",
     "metrics": [
-      {
-        "value": "Higher",
-        "label": "Conversion"
-      },
       {
         "value": "Fewer",
-        "label": "Returns"
+        "label": "Fit returns"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price sales"
-      }
-    ]
-  },
-  {
-    "name": "Atelier Norte",
-    "sub": "Liverpool — womenswear",
-    "img": "/images/case-studies-lumen-atelier.webp",
-    "alt": "Fashion studio with a clothing rack and styled garments",
-    "gallery": "Atelier Norte size-and-fit rebuild",
-    "challenge": "Slow variants tying up cash and seasonal moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
-    "metrics": [
-      {
-        "value": "Lower",
-        "label": "Stock age"
-      },
-      {
-        "value": "Higher",
-        "label": "Margin/season"
-      },
-      {
-        "value": "More",
-        "label": "Repeat buyers"
-      }
-    ]
-  },
-  {
-    "name": "Piel Clara",
-    "sub": "Liverpool — beauty",
-    "img": "/images/case-studies-sabaa-beauty.webp",
-    "alt": "Skincare oil bottles and a cream jar among dried leaves",
-    "gallery": "Piel Clara beauty routine content",
-    "challenge": "Sales only on deal events, with add-ons unattached and hero lines unavailable in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Add-on attachment, peak availability planning, and promotion timing matched to the retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
-    "metrics": [
-      {
-        "value": "Larger",
-        "label": "Basket size"
-      },
-      {
-        "value": "Steadier",
+        "value": "Stronger",
         "label": "Full-price mix"
       },
       {
+        "value": "Earlier",
+        "label": "Collection drops"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: beauty brand",
+    "sub": "Liverpool — beauty counter scenario",
+    "img": "/images/case-studies-lumen-atelier.webp",
+    "alt": "Fashion studio with a clothing rack and styled garments",
+    "gallery": "Shade truth and guidance",
+    "challenge": "Shades rendered inaccurately, ingredients missing, customers buying safer incumbent labels.",
+    "services": "Colour-true creative and product content.",
+    "strategy": "Shades on real skin, finish and skin-type guidance, Madres gifting sets.",
+    "result": "The intended direction: beauty bought with counter-level confidence online.",
+    "metrics": [
+      {
+        "value": "Clearer",
+        "label": "Shades"
+      },
+      {
         "value": "Higher",
-        "label": "Peak availability"
+        "label": "Gift baskets"
+      },
+      {
+        "value": "Steadier",
+        "label": "Ratings"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: home collection",
+    "sub": "Liverpool — registry scenario",
+    "img": "/images/case-studies-sabaa-beauty.webp",
+    "alt": "Skincare oil bottles and a cream jar among dried leaves",
+    "gallery": "Mesa de regalos readiness",
+    "challenge": "Wedding-worthy home lines invisible to registries and shipped in anonymous packaging.",
+    "services": "Architecture, gifting and service.",
+    "strategy": "Registry-friendly placement, room sets with dimensions, gift-ready packaging.",
+    "result": "The intended direction: occasions and registries carrying the range between events.",
+    "metrics": [
+      {
+        "value": "More",
+        "label": "Registry orders"
+      },
+      {
+        "value": "Better",
+        "label": "Presentation"
+      },
+      {
+        "value": "Calmer",
+        "label": "Peaks"
       }
     ]
   }
@@ -731,7 +741,7 @@ export default function LiverpoolSellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">Liverpool Seller Management</Pill>
               <h1>Liverpool Seller Management for Brands in Mexico</h1>
-              <p className="lead">Liverpool is one of Mexico’s best-known department store groups, and its online marketplace extends that curated, brand-led assortment rather than opening the doors to every seller. Fashion, beauty, home and technology brands are judged on range fit, presentation and service before price enters the conversation. We prepare brands for that department-store bar and run the catalogue in Spanish, season by season.</p>
+              <p className="lead">El Puerto de Liverpool is Mexico’s department-store benchmark: flagship stores from Polanco outward, Fábricas de Francia and Suburbia in the same group, the Liverpool card in affluent wallets, mesas de regalos for weddings and babies, and Venta Nocturna events customers plan their year around. Its marketplace extends that shop floor, it does not replace its standards. Brands that sell on Liverpool are judged beside the labels already in the store — we manage them to that bar.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +791,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Liverpool seller challenges we solve</h2>
-            <p className="lead">Liverpool rewards brands that fit its curated range architecture and can match its service expectations in Mexico. Most stalled sellers have an onboarding, catalogue or fulfilment problem long before price is the issue.</p>
+            <h2>Liverpool shoppers expect a department store, online too</h2>
+            <p className="lead">Liverpool customers pay for assortment, service and confidence. A marketplace seller with slow dispatch, thin photography or discount-bazaar copy does not just lose sales; it looks out of place.</p>
           </div>
           <div className="liv-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +817,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Liverpool services</h2>
-            <p className="lead">Eight services covering the whole Mexico retail operation. On Liverpool, acceptance, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <h2>Brand-grade Liverpool marketplace services</h2>
+            <p className="lead">Fashion, beauty, home, electronics and gifting, handled as a digital concession inside a premium store rather than as anonymous marketplace listings.</p>
           </div>
           <div className="liv-services-grid">
             {services.map((sv) => (
@@ -819,7 +829,7 @@ export default function LiverpoolSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="liv-closing">Selling in Mexico elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider Mexico picture.</p>
+          <p className="liv-closing">Liverpool is the premium leg of a Mexican mix — see <Link href="/platforms/">all platforms we support</Link> for the rest.</p>
         </div>
       </section>
 
@@ -830,11 +840,11 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery and returns reliability are the two things that most often hold a seller back.</p>
+            <h2>Managing a Liverpool concession, digitally</h2>
+            <p className="lead">Concession discipline online: immaculate stock data, elegant Spanish, fast dispatch, click-and-collect awareness and returns handled without argument.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="liv-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Liverpool.</p>
+          <p className="liv-closing">The backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> service, dressed for a department store.</p>
         </div>
       </section>
 
@@ -845,8 +855,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and comparison-led shopping both judge the listing before the shopper does.</p>
+            <h2>Liverpool catalogue: fashion, beauty and home done properly</h2>
+            <p className="lead">Sizes, fabrics, shades, ingredients, dimensions and care — the detail a Liverpool sales associate would give in person, written into every product page.</p>
           </div>
           <div className="liv-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +866,7 @@ export default function LiverpoolSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="liv-closing">On the last few Mexico brands we took on, most listings had no size, material or delivery detail worth the name. Adding it is usually free conversion and fewer returns.</p>
+          <p className="liv-closing">A beauty listing without shade accuracy or a dress without fabric and fit detail asks Liverpool customers to guess. They will choose a label that does not.</p>
         </div>
       </section>
 
@@ -867,11 +877,11 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Liverpool search &amp; organic visibility</h2>
-            <p className="lead">Liverpool discovery mixes site search, category browsing, seasonal edits and promotional events. Keywords alone address one of four.</p>
+            <h2>Being discovered among Liverpool’s brands</h2>
+            <p className="lead">Shoppers browse brands, departments and events as much as they search. Discovery means sitting correctly in Liverpool’s architecture, not shouting keywords.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="liv-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="liv-closing">Department-store discovery and Google Mexico are separate crafts; our web method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +892,11 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Liverpool advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Liverpool centre on Venta Nocturna, Hot Sale, El Buen Fin and Christmas and sponsored visibility where eligible. Timing them to the Mexico retail calendar matters more than spend.</p>
+            <h2>Venta Nocturna, Liverpool card and paid visibility</h2>
+            <p className="lead">Venta Nocturna, Liverpool-card benefits, meses sin intereses and seasonal sales are the promotional grammar here. Paid visibility should sound like the store, not a clearance warehouse.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="liv-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="liv-closing">Event media belongs in a considered plan — see <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -897,8 +907,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when department-store shoppers comparing brands, sizes and seasonal edits compare. Eight asset types below, in the order they usually matter.</p>
+            <h2>Editorial imagery for the Liverpool customer</h2>
+            <p className="lead">Editorial, colour-true and generous: the imagery has to carry the fitting room, the beauty counter and the home department at once.</p>
           </div>
           <div className="liv-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +925,7 @@ export default function LiverpoolSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="liv-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="liv-closing">Editorial photography and Spanish brand content come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -926,8 +936,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Liverpool, presentation clarity, price and service do much of the selling.</p>
+            <h2>From Liverpool browsing to a gift-wrapped basket</h2>
+            <p className="lead">Liverpool baskets are often gifts, registry purchases or considered wardrobe and home decisions. Confidence, presentation and delivery certainty close them.</p>
           </div>
           <div className="liv-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +961,7 @@ export default function LiverpoolSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="liv-closing liv-closing-navy">A brand that only trades during El Buen Fin quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="liv-closing liv-closing-navy">Permanent discounting cheapens a label inside Liverpool faster than anywhere else in Mexico. Events should feel like events.</p>
         </div>
       </section>
 
@@ -962,8 +972,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Service levels a premium store will not forgive</h2>
+            <p className="lead">A premium retailer protects its name first. Dispatch, packaging, returns and complaint handling are monitored as brand risk, and we monitor them the same way.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +986,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Mexico retail calendar concentrates around Venta Nocturna, Hot Sale, El Buen Fin and Christmas. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>Venta Nocturna to Navidad: Liverpool’s calendar</h2>
+            <p className="lead">Venta Nocturna several times a year, Día de las Madres, Hot Sale, Buen Fin, Navidad and wedding season underneath. Each asks for different stock and different manners.</p>
           </div>
           <div className="liv-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +1007,7 @@ export default function LiverpoolSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="liv-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating El Buen Fin as a normal week is the common mistake.</p>
+          <p className="liv-closing">Venta Nocturna stock and staffing are decided long before the doors stay open late.</p>
         </div>
       </section>
 
@@ -1008,8 +1018,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Liverpool growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable — and approval is never ours to promise.</p>
+            <h2>Earning and keeping a place at Liverpool</h2>
+            <p className="lead">Brand case, catalogue, service proof, then events. Six stages, in the order a department store respects.</p>
           </div>
           <div className="liv-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1030,7 @@ export default function LiverpoolSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="liv-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="liv-closing">Brand, service and presentation first; promotion in the store’s own accent afterwards.</p>
         </div>
       </section>
 
@@ -1031,8 +1041,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Liverpool services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Liverpool help by brand objective</h2>
+            <p className="lead">Launch a label, rescue conversion, or prepare a Venta Nocturna — the objective decides the work.</p>
           </div>
           <div className="liv-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1064,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Liverpool</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why premium brands work with us on Liverpool</h2>
+            <p className="lead">We will not run Liverpool like a discount marketplace, and we will tell you if your brand belongs in Suburbia’s world or elsewhere instead.</p>
           </div>
           <div className="liv-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1085,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Liverpool results &amp; case studies</h2>
-            <p className="lead">Three brands in Mexico with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Liverpool scenarios, not invented case studies</h2>
+            <p className="lead">Illustrative scenarios only: typical Liverpool situations and the work they require. No fabricated clients and no precise results claimed.</p>
           </div>
           <div className="liv-case-grid">
             {cases.map((c) => (
@@ -1130,8 +1140,8 @@ export default function LiverpoolSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Liverpool FAQs</h2>
-            <p className="lead">Eight questions that come up in most Liverpool conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Liverpool seller questions, answered plainly</h2>
+            <p className="lead">Curation, card benefits and registries raise the questions below. General agency matters are on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1140,8 +1150,8 @@ export default function LiverpoolSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section liv-page final-cta-blue liv-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Liverpool</h2>
-          <p className="lead">Book a Liverpool audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Would your brand sit comfortably at Liverpool?</h2>
+          <p className="lead">If you hope to sell on Liverpool, send the lookbook, Mexican prices and service capability. We will judge the brand the way the store would, and say so honestly.</p>
           <div className="btn-row liv-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Liverpool audit

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ripley Seller Management Agency | Chile & Peru Marketplace Growth",
   description: "Ripley seller management for brands in Chile and Peru: Spanish catalogue content, local entity and tax readiness, department-store presentation, Cyber events and operations.",
   alternates: { canonical: "https://dazzlecommerce.com/ripley-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ripley-seller-management/",

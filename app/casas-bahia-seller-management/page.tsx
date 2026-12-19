@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Casas Bahia Seller Management Agency | Brazil Marketplace Growth",
-  description: "Casas Bahia seller management for brands selling in Brazil: Portuguese catalogue content, CNPJ and tax readiness, instalment-aware pricing, promotions and marketplace operations.",
+  description: "Casas Bahia seller management in Brazil: sell on Casas Bahia — carnê and Pix buyers, Portuguese listings, CNPJ, frete and Black Friday.",
   alternates: { canonical: "https://dazzlecommerce.com/casas-bahia-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/casas-bahia-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Casas Bahia Seller Management Agency | Brazil Marketplace Growth",
-    description: "Casas Bahia seller management for brands selling in Brazil: Portuguese catalogue content, CNPJ and tax readiness, instalment-aware pricing, promotions and marketplace operations.",
+    description: "Casas Bahia seller management in Brazil: sell on Casas Bahia — carnê and Pix buyers, Portuguese listings, CNPJ, frete and Black Friday.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Casas Bahia Seller Management Agency | Brazil Marketplace Growth",
-    description: "Casas Bahia seller management for brands selling in Brazil: Portuguese catalogue content, CNPJ and tax readiness, instalment-aware pricing, promotions and marketplace operations.",
+    description: "Casas Bahia seller management in Brazil: sell on Casas Bahia — carnê and Pix buyers, Portuguese listings, CNPJ, frete and Black Friday.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,74 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Casas Bahia?",
-    "a": "No. Marketplace acceptance, category access and range fit sit with Casas Bahia, and sellers generally need a Brazilian entity with a CNPJ and the tax registrations to issue nota fiscal invoices; cross-border routes into Brazil are limited and heavily taxed. We prepare the range case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on Casas Bahia in Brazil?",
+    "a": "Through the Grupo Casas Bahia marketplace and supplier routes, with CNPJ, tax and invoicing readiness, category approval and a Portuguese catalogue. We prepare the dossier; Casas Bahia decides on acceptance."
   },
   {
-    "q": "How do Casas Bahia fees work?",
-    "a": "Expect category-dependent commission and possible fulfilment, delivery or campaign costs under the terms offered to you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product — after commission, delivery, returns and taxes — on the actual terms before any range is committed."
+    "q": "What are Casas Bahia seller fees?",
+    "a": "Commissions and any logistics or promotional charges vary by category and agreement, with tax, frete and instalment economics on top. We model actual offered terms, never invented percentages."
   },
   {
-    "q": "What do we need for Brazil specifically?",
-    "a": "Plan for a Brazilian entity with a CNPJ and the tax registrations to issue nota fiscal invoices; cross-border routes into Brazil are limited and heavily taxed, Portuguese-language listings and customer care, Brazil's layered taxes — ICMS by state plus federal taxes — and nota fiscal invoicing, and INMETRO certification where your category requires it, and voltage clarity, since Brazil runs both 110V and 220V regions. Pricing is a modelling exercise, not a currency conversion. We map the requirements for your range before applying."
+    "q": "Who is eligible to sell on Casas Bahia?",
+    "a": "Businesses that can invoice in Brazil with nota fiscal, meet product rules and deliver reliably. Foreign brands generally need a Brazilian entity or local partner, which we flag early."
   },
   {
-    "q": "What categories fit Casas Bahia best?",
-    "a": "Appliances, furniture, electronics and home goods with clear specifications and competitive total cost. Lines outside that fit rarely perform; we will say so before you spend on onboarding, and point you to a better-fitting channel if one exists."
+    "q": "Why do carnê, parcelas and Pix all matter?",
+    "a": "Casas Bahia households include crediário families paying monthly, cartão shoppers using interest-free instalments and Pix buyers chasing instant discounts. Offers must speak to each separately."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually total-cost and trust clarity: Brazilian shoppers weigh instalment terms, freight cost and delivery time to their state as much as the product itself. Missing specification detail, thin imagery or unclear delivery and returns terms quietly lose every comparison."
+    "q": "How important is frete outside the Sudeste?",
+    "a": "Decisive. Delivery cost and time to Norte and Nordeste can erase margin or lose the sale, so regional stock, packaging and honest promises are planned state by state."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Casas Bahia, but delivery coverage and returns handling set the bar shoppers judge you by, region by region. We coordinate operations so the promise on the listing is the service delivered, and returns are costed into pricing from the start."
+    "q": "What must Brazilian listings never leave vague?",
+    "a": "Medidas, voltagem, material, garantia, assembly and delivery expectations — in Brazilian Portuguese. Ambiguity becomes returns travelling very long distances."
   },
   {
-    "q": "Who owns the Casas Bahia account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "When are Casas Bahia’s peaks?",
+    "a": "Dia do Consumidor, Dia das Mães, Black Friday brasileira and Natal, with freight and stock decided months before November."
   },
   {
-    "q": "Can you run Casas Bahia alongside Mercado Livre, Amazon.com.br and Magazine Luiza?",
-    "a": "Yes. One Portuguese catalogue and stock pool can serve several channels in Brazil, with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Can Casas Bahia sit beside Mercado Livre and Amazon.com.br?",
+    "a": "Yes. Casas Bahia reaches instalment-led home shoppers the others serve differently, provided parcelas, Pix prices and frete offers stay coherent."
+  },
+  {
+    "q": "Does retira em loja matter on Casas Bahia?",
+    "a": "Where the category and stock allow, yes. Store collection can beat slow or expensive frete, particularly for phones, small eletro and urgent purchases. Availability must be exact, because a wasted trip across a Brazilian city is remembered longer than a delivery delay."
+  },
+  {
+    "q": "How do Casas Bahia and Ponto fit together for sellers?",
+    "a": "Both sit in Grupo Casas Bahia, with different histories and customer habits. We plan range, parcelas and promotions across the group deliberately, rather than letting two fascias discount against each other with the same products."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Brazil",
-    "label": "National retail reach"
+    "value": "Carnê",
+    "label": "Instalment heritage"
   },
   {
     "icon": "fa-solid fa-credit-card",
-    "value": "Parcelado",
-    "label": "Instalment-led buying"
+    "value": "Pix",
+    "label": "Instant-payment discounts"
   },
   {
     "icon": "fa-solid fa-truck",
-    "value": "State by state",
-    "label": "Freight & delivery"
+    "value": "Nationwide",
+    "label": "Norte to Sul"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Steadier",
-    "label": "Peak sell-through"
+    "value": "Home",
+    "label": "Móveis & eletro"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: selling on Casas Bahia generally needs a Brazilian entity with a CNPJ and local tax registration — cross-border routes are limited, and acceptance and category access sit with Casas Bahia",
-  "Catalogue written in Portuguese for shoppers comparing specification, instalment price and freight, with delivery estimates kept honest by region",
-  "Pricing modelled after commission, freight, returns and Brazilian taxes, so a busy Black Friday is also a profitable one"
+  "Prices tested as parcelas — carnê, cartão sem juros and Pix discount — not only as ticket prices",
+  "Brazilian Portuguese listings with medidas, voltagem, material, garantia and assembly explicit",
+  "CNPJ, nota fiscal, ICMS-aware pricing and frete by region planned before onboarding"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +106,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Casas Bahia with a generic deck and no category-fit, entity or tax case, then hearing nothing back."
+    "title": "São Paulo assumptions",
+    "body": "Delivery and frete written for the Sudeste, broken in Norte and Nordeste."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Entity & tax gaps",
-    "body": "Missing local entity, tax registration or invoicing setup stalling seller approval in Brazil."
+    "title": "Voltagem left ambiguous",
+    "body": "127V and 220V confusion sending appliances straight back."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Listings not in Portuguese",
-    "body": "Machine-translated titles instead of the product terms Brazilian shoppers actually type."
+    "title": "Parcela nobody can carry",
+    "body": "Ticket price defended while the monthly payment loses the family."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich retail content, quietly losing every comparison."
+    "title": "Frete surprise at checkout",
+    "body": "Furniture economics destroyed by delivery cost discovered late."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during Black Friday and deal events because full-price listings never earned visibility."
+    "title": "Medidas missing on móveis",
+    "body": "Sofas and wardrobes that do not fit homes, lifts or doorways."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Delivery times and costs that do not match what the listing promised, region by region."
+    "title": "Nota fiscal and tax gaps",
+    "body": "CNPJ, ICMS and invoicing problems stalling the seller account."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "Black Friday and the rest of the calendar arriving with no stock, content or promo plan."
+    "title": "Black Friday without trucks",
+    "body": "November demand advertised against unbooked freight."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Returns and failed deliveries unplanned in pricing, discovered after the season."
+    "title": "Assembly never explained",
+    "body": "Wardrobes and kitchens arriving as intimidating flat packs."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Product and delivery questions answered late, or not in Portuguese at all."
+    "title": "Pix and carnê confused",
+    "body": "One offer for cash discount hunters and instalment families alike."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero products out of stock in peak while slow variants tie up the warehouse."
+    "title": "Damage on long roads",
+    "body": "Furniture packaging designed for short, gentle journeys."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-line products never marked down or re-presented, cash stuck in old stock."
+    "title": "Garantia with no local route",
+    "body": "Warranty promised where no assistência técnica exists."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Accessories unattached",
-    "body": "Accessories, consumables and add-ons never merchandised with the main product."
+    "title": "Ponto and Casas Bahia unplanned",
+    "body": "Group fascias priced incoherently against each other."
   }
 ];
 
@@ -162,55 +172,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Casas Bahia Account Management",
-    "body": "Onboarding case, entity and tax readiness, range planning and the weekly trading rhythm once you are live.",
+    "title": "Casas Bahia Marketplace Onboarding",
+    "body": "CNPJ, tax, documentation and category approval in sequence.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Portuguese titles, specifications and imagery completed to retail standard."
+    "title": "Portuguese Catalogue Management",
+    "body": "Medidas, voltagem, materials and garantia verified per line."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Casas Bahia SEO & Discovery",
-    "body": "Keyword research for how Brazilian shoppers search products and specifications.",
+    "title": "Categories, Filters & Discovery",
+    "body": "Placement matched to parcela and frete-led browsing.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Black Friday and deal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Parcela, Pix & Cupom Design",
+    "body": "Instalment and instant-payment offers modelled properly.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Black Friday, Dia das Mães, Dia dos Pais, Natal and back-to-school planned with stock ready."
+    "title": "Regional Logistics Coordination",
+    "body": "Frete, packaging, assembly and retira em loja awareness."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery, dimension graphics and content that survives comparison.",
+    "title": "Brazilian Home Creative",
+    "body": "Real rooms, scale diagrams and material detail.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, accessory attachment and availability that complete baskets.",
+    "title": "Household Conversion",
+    "body": "Monthly payment, delivery and warranty certainty.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by product and season, plus a route across Brazilian retail channels.",
+    "title": "Regional Analytics",
+    "body": "Sell-through and damage by state, plus channel advice.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +230,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Household Research",
     "items": [
-      "Keyword research from Brazilian shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance requirement mapping"
+      "Parcelas families accept by category",
+      "Regional demand, voltage and freight realities",
+      "Incumbent and own-range price points"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Listings in Brazilian Portuguese",
     "items": [
-      "Portuguese titles with brand, model and key specification clear",
-      "Full dimensions, capacity, materials and compatibility detail",
-      "Warranty, delivery and what's-in-the-box information",
-      "Copy written for shoppers comparing across Brazilian retail"
+      "Medidas, material, capacidade and voltagem",
+      "Garantia and assistência técnica routes",
+      "Assembly, tools and time stated honestly",
+      "Delivery expectations by region, not promises"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity",
-      "Category placement matched to Casas Bahia's range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core products versus promotional heroes"
+      "Móveis by room and size as families shop",
+      "Eletro by capacity and household",
+      "First-home sets: bed, mattress, wardrobe",
+      "Retira em loja lines kept visible"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Continental Care",
     "items": [
-      "Sell-through tracking by product, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Damage and returns traced by route and cause",
+      "Tax and document changes applied promptly",
+      "Slow lines repriced through the parcela",
+      "Seasonal ranges ready for Mães and Black Friday"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, entity and tax readiness, range presentation",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across Brazilian retail"
+    "Stock and dispatch accuracy across regions",
+    "Frete and delivery exceptions chased daily",
+    "Nota fiscal issued correctly, every order"
   ],
   [
-    "Customer service coordination in Portuguese within retail response standards",
-    "Operational monitoring — dispatch, delivery and ratings",
-    "Returns handling and root-cause tracking by product"
+    "Portuguese atendimento that respects the instalment relationship",
+    "Damage, assembly and garantia cases tracked",
+    "Returns handled without blaming the customer"
   ],
   [
-    "Promotion and deal-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Consumer Day, Mães and Black Friday calendars aligned",
+    "Reporting by state, category and payment type",
+    "Weekly fixes ranked by orders at risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Brazilian shopper search behaviour",
-    "Title optimization with product and specification terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Brazilian product terms, not translated catalogue jargon",
+    "Category and filter attributes complete",
+    "Parcela and frete legible wherever displayed"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Mobile-first titles for phone-led shopping",
+    "Ratings protected by honest medidas and voltagem",
+    "Mães, winter and Black Friday terms in season"
   ],
   [
-    "Price position against comparable Brazilian ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Brazil marketplaces and retailers"
+    "Sets and accessories surfaced with main products",
+    "Regional availability kept truthful",
+    "Dead lines tidied so trust is not wasted"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Deal-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "Offers built from the parcela and the Pix price separately",
+    "Cupons and sponsored visibility where available, tested",
+    "First-home and room bundles financed sensibly"
   ],
   [
-    "Campaign timing built around Black Friday, Dia das Mães, Dia dos Pais, Natal and back-to-school",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Dia do Consumidor, Mães and Black Friday separated by intent",
+    "Frete incentives where geography allows them",
+    "Cartão sem juros moments planned, not assumed"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Casas Bahia and other Brazilian channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Margin after tax, frete, damage and returns",
+    "Spend weighed across Brazilian marketplaces",
+    "Judged on kept orders by region"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch and delivery performance tracking"
+    "Complaint themes read in Portuguese weekly",
+    "Listing, tax and document flags cleared fast",
+    "Delivery performance by state and carrier"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by product and season",
-    "Pricing monitoring across Brazilian competitors"
+    "Damage rate by route and product",
+    "Garantia and assembly case ageing",
+    "Stock age before Black Friday clears rivals"
   ],
   [
-    "Tax, invoicing and product-data maintenance",
-    "Black Friday and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "CNPJ, nota fiscal and ICMS obligations current",
+    "Holiday, payday and freight calendar awareness",
+    "Exceptions with owners and dates"
   ]
 ];
 
@@ -378,107 +388,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and capacity graphics that prevent returns",
-    "Specification and what's-in-the-box visuals",
-    "Lifestyle context for home and lifestyle lines"
+    "Furniture at scale in believable Brazilian homes",
+    "Fabric, wood and finish close-ups",
+    "Refrigerator and washer capacity with family loads",
+    "Medidas and doorway diagrams"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Black Friday and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led products"
+    "Assembly steps photographed honestly",
+    "Voltagem and connection detail in Portuguese",
+    "First-home room sets",
+    "Mães and Natal campaign versions"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Specification check",
-  "Delivery check",
-  "Repeat purchase"
+  "Browse the room",
+  "Compare the parcela",
+  "Check frete",
+  "Delivered or collected"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "The Monthly Payment",
     "items": [
-      "Price against comparable Brazilian ranges",
-      "Range architecture, core products beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Parcela a family can sustain",
+      "Pix price for cash buyers",
+      "Bundles financed sensibly"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "The Home Fit",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, dimension and compatibility clarity",
-      "Stock availability kept honest in peak"
+      "Medidas, voltagem and material certain",
+      "Assembly explained before purchase",
+      "Reviews from households like theirs"
     ]
   },
   {
-    "title": "Trust",
+    "title": "The Arrival",
     "items": [
-      "Ratings and responsive local-language customer care",
-      "Delivery promises kept, region by region",
-      "Warranty and returns process explained before purchase"
+      "Frete and timing honest by state",
+      "Packaging for Brazilian roads",
+      "Retira em loja where it helps"
     ]
   },
   {
-    "title": "Retention",
+    "title": "The Relationship",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Accessory and consumable replenishment",
-      "Quality that earns the second purchase"
+      "Carnê trust earned over months",
+      "Garantia honoured locally",
+      "Next room furnished in the same place"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Entity & catalogue",
-  "Catalogue ready",
-  "Season launch",
-  "Black Friday peak",
-  "Post-peak"
+  "CNPJ & tax",
+  "Portuguese catalogue",
+  "Freight proof",
+  "Launch",
+  "Mães / Black Friday",
+  "Regional review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Brazilian Retail Calendar",
+    "title": "Brazil’s Retail Year",
     "items": [
-      "Black Friday, Dia das Mães, Dia dos Pais, Natal and back-to-school planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Dia do Consumidor in March",
+      "Dia das Mães home and eletro gifting",
+      "Black Friday brasileira and Natal"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Payment Mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by product, not blanket cuts",
-      "Price monitoring across Brazilian channels during events"
+      "Parcela, Pix and cupom levers chosen deliberately",
+      "Frete offers by region, not blanket promises",
+      "Price integrity across Brazilian channels"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Peak Logistics",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-product support inside event traffic"
+      "Trucks and warehouses booked months ahead",
+      "Regional stock beyond the Sudeste",
+      "Portuguese atendimento staffed for delivery questions"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After November",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Kept orders once damage and returns settle",
+      "Which parcelas families accepted",
+      "State-by-state lessons for next year"
     ]
   }
 ];
@@ -488,111 +498,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, entity and tax setup, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Parcela Test",
+    "body": "Prices converted to monthly payments and Pix prices, judged by category."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Portuguese keyword research, competitor range analysis, plus a margin model with fees, delivery and taxes in it."
+    "title": "Tax & Setup",
+    "body": "CNPJ, nota fiscal, ICMS and marketplace documents."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the Brazilian retail calendar, with named owners and target metrics."
+    "title": "Portuguese Build",
+    "body": "Medidas, voltagem, garantia and creative line by line."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before pushing promotions."
+    "title": "Freight Proof",
+    "body": "Packaging and delivery tested on real Brazilian routes."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Deal events and visibility timed to peak, scaled into demand."
+    "title": "Seasonal Trading",
+    "body": "Consumidor, Mães, Black Friday and Natal."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent Brazilian channels."
+    "title": "Widen by Region",
+    "body": "States added where frete and service can follow."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — entity, tax, range-fit case, catalogue and compliance file."
+    "goal": "Enter the Casas Bahia marketplace",
+    "fit": "Tax readiness, catalogue and freight proof."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, imagery and variants."
+    "goal": "Make parcelas sell",
+    "fit": "Instalment, Pix and cupom engineering."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Casas Bahia SEO plus category placement and attribute completeness."
+    "goal": "Cut furniture damage and returns",
+    "fit": "Medidas, packaging and assembly clarity."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Reach Norte and Nordeste",
+    "fit": "Regional stock and honest frete."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for Black Friday and the wider calendar."
+    "goal": "Win Black Friday brasileira",
+    "fit": "Trucks, stock and offers planned months out."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Portuguese customer care, delivery discipline and service promises kept."
+    "goal": "Fix voltagem returns",
+    "fit": "Electrical data verified per model and region."
   },
   {
-    "goal": "Clear end-of-line products",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Protect family trust",
+    "fit": "Garantia, atendimento and nota fiscal discipline."
   },
   {
-    "goal": "Expand across Brazil",
-    "fit": "Multi-channel strategy across Casas Bahia, Mercado Livre, Amazon.com.br and Magazine Luiza on one catalogue plan."
+    "goal": "Balance Brazilian channels",
+    "fit": "Casas Bahia, Ponto and rivals kept coherent."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Brazilian Retail Focus",
-    "body": "Casas Bahia shoppers weigh instalment terms, freight cost and delivery time to their state, and we build listings that win that comparison."
+    "title": "Carnê Fluency",
+    "body": "Monthly payments first, ticket prices second."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Acceptance",
-    "body": "Acceptance sits with Casas Bahia and local entity and tax setup comes first; we prepare you properly and say so before you spend anything."
+    "title": "Continental Realism",
+    "body": "Frete, voltage and service planned state by state."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Brazilian Portuguese Properly",
+    "body": "Terms families use, not translations."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Tax Without Drama",
+    "body": "CNPJ, nota fiscal and ICMS in the plan from day one."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Black Friday, Dia das Mães, Dia dos Pais, Natal and back-to-school planned well ahead rather than reactively."
+    "title": "Furniture and Eletro Craft",
+    "body": "Medidas, assembly and damage taken seriously."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Payday and Peak Timing",
+    "body": "Consumidor to Black Friday prepared early."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery, returns and taxes — less flattering, more useful."
+    "title": "Kept-Order Reporting",
+    "body": "Damage, frete and tax inside the result."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Casas Bahia alongside Mercado Livre, Amazon.com.br and Magazine Luiza, with catalogue and pricing kept in harmony."
+    "title": "Respect for the Household",
+    "body": "Instalment customers treated with dignity."
   }
 ];
 
@@ -612,77 +622,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Casa Prática",
-    "sub": "Casas Bahia — small kitchen appliances",
+    "name": "Illustrative: furniture maker",
+    "sub": "Casas Bahia — móveis scenario",
     "img": "/images/lon-case-kitchenary.webp",
     "alt": "A bright kitchen with red cookware on a gas hob",
-    "gallery": "Casa Prática Portuguese catalogue rebuild",
-    "challenge": "Listings translated word-for-word from English, with no voltage, capacity or instalment context Brazilian shoppers check first.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rewrite listings in Portuguese with full specifications, 110V/220V clarity and freight-aware pricing by region, then plan Black Friday stock a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core products.",
+    "gallery": "Medidas and first-home sets",
+    "challenge": "Sofas and wardrobes without usable measurements, sold singly, damaged on long routes.",
+    "services": "Portuguese catalogue, bundles and packaging.",
+    "strategy": "Medidas diagrams, room sets priced by parcela and road-worthy packaging.",
+    "result": "The intended direction: fewer fit returns and homes furnished room by room.",
+    "metrics": [
+      {
+        "value": "Fewer",
+        "label": "Fit returns"
+      },
+      {
+        "value": "Larger",
+        "label": "Room baskets"
+      },
+      {
+        "value": "Lower",
+        "label": "Damage"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: appliance brand",
+    "sub": "Casas Bahia — eletro scenario",
+    "img": "/images/elc-acquisition-2.webp",
+    "alt": "Wireless headphones beside a closed laptop",
+    "gallery": "Voltagem and garantia fix",
+    "challenge": "Refrigerators with ambiguous voltage and warranty routes absent in the Nordeste.",
+    "services": "Technical data, service mapping and offers.",
+    "strategy": "Voltagem explicit, assistência técnica stated, Pix and parcela offers separated.",
+    "result": "The intended direction: appliances families can commit to confidently.",
+    "metrics": [
+      {
+        "value": "Fewer",
+        "label": "Voltage returns"
+      },
+      {
+        "value": "Clearer",
+        "label": "Garantia"
+      },
+      {
+        "value": "Steadier",
+        "label": "Kept orders"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: phone accessories range",
+    "sub": "Casas Bahia — mobile scenario",
+    "img": "/images/fur-acquisition.webp",
+    "alt": "A furnished living room with artwork on the wall",
+    "gallery": "Compatibility and Black Friday",
+    "challenge": "Cases and chargers unattached to handsets, November stock improvised.",
+    "services": "Catalogue structure, bundles and freight planning.",
+    "strategy": "Model fitment, financed bundles and freight booked months ahead.",
+    "result": "The intended direction: accessories riding handset demand through Black Friday.",
     "metrics": [
       {
         "value": "Higher",
-        "label": "Conversion"
+        "label": "Attachment"
+      },
+      {
+        "value": "Earlier",
+        "label": "Freight"
       },
       {
         "value": "Fewer",
-        "label": "Returns"
-      },
-      {
-        "value": "Steadier",
-        "label": "Full-price sales"
-      }
-    ]
-  },
-  {
-    "name": "Som Livre Audio",
-    "sub": "Casas Bahia — headphones & audio",
-    "img": "/images/elc-acquisition-2.webp",
-    "alt": "Wireless headphones beside a closed laptop",
-    "gallery": "Som Livre Audio seasonal range edit",
-    "challenge": "Slow variants tying up cash and Dia das Mães and Natal moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
-    "metrics": [
-      {
-        "value": "Lower",
-        "label": "Stock age"
-      },
-      {
-        "value": "Higher",
-        "label": "Margin/season"
-      },
-      {
-        "value": "More",
-        "label": "Repeat buyers"
-      }
-    ]
-  },
-  {
-    "name": "Lar Conectado",
-    "sub": "Casas Bahia — smart home & living",
-    "img": "/images/fur-acquisition.webp",
-    "alt": "A furnished living room with artwork on the wall",
-    "gallery": "Lar Conectado campaign creative",
-    "challenge": "Sales only on deal events, accessories unattached and hero models unavailable in peak weeks.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Accessory attachment, peak availability planning, and promotion timing matched to the Brazilian retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
-    "metrics": [
-      {
-        "value": "Larger",
-        "label": "Basket size"
-      },
-      {
-        "value": "Steadier",
-        "label": "Full-price mix"
-      },
-      {
-        "value": "Higher",
-        "label": "Peak availability"
+        "label": "Wrong-fit returns"
       }
     ]
   }
@@ -731,7 +741,7 @@ export default function CasasBahiaSellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">Casas Bahia Seller Management</Pill>
               <h1>Casas Bahia Seller Management for Brands Selling in Brazil</h1>
-              <p className="lead">Casas Bahia is one of Brazil's best-known retail names for appliances, furniture and electronics, and its marketplace puts third-party sellers in front of shoppers who often buy on instalments and compare total cost, not just headline price. Winning there takes Portuguese listings written for Brazilian search habits, pricing that survives tax and freight across a continental country, and operations that keep delivery promises state by state. That is the work we do.</p>
+              <p className="lead">Casas Bahia, founded by Samuel Klein and now the flagship of Grupo Casas Bahia alongside Ponto, taught generations of Brazilian families to furnish a home on the carnê — the instalment booklet — long before Pix existed. Today the same customer compares the parcela on a phone, pays by Pix when there is a discount, checks frete to the Nordeste and collects in store when delivery is slow. To sell on Casas Bahia is to sell móveis, eletrodomésticos and phones to households budgeting month by month. We manage brands with that maths in front of us.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +791,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Casas Bahia seller challenges we solve</h2>
-            <p className="lead">Casas Bahia rewards brands that fit its appliances, furniture, electronics and home goods architecture and can match local service expectations in Brazil. Most stalled sellers have an entity, tax, catalogue or delivery problem long before price is the issue.</p>
+            <h2>Casas Bahia customers buy furniture on the carnê</h2>
+            <p className="lead">A sofa or refrigerator here is a family commitment, often paid over many months. Vague dimensions, surprise frete or a missing nota fiscal destroy trust faster than a rival’s discount.</p>
           </div>
           <div className="cbh-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +817,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Casas Bahia services</h2>
-            <p className="lead">Eight services covering the whole Brazilian operation. On Casas Bahia, acceptance, local setup, specification depth and delivery capability gate everything else, so that is where the work starts.</p>
+            <h2>Marketplace services for Grupo Casas Bahia</h2>
+            <p className="lead">Marketplace onboarding, Portuguese catalogue, instalment-aware pricing, regional logistics and Brazil’s promotional calendar, in that order.</p>
           </div>
           <div className="cbh-services-grid">
             {services.map((sv) => (
@@ -819,7 +829,7 @@ export default function CasasBahiaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cbh-closing">Selling in Brazil elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider Brazilian picture.</p>
+          <p className="cbh-closing">Casas Bahia is one leg of a Brazilian mix — see <Link href="/platforms/">all platforms we support</Link> for the rest.</p>
         </div>
       </section>
 
@@ -830,11 +840,11 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery reliability, region by region, are the two things that most often hold a seller back.</p>
+            <h2>Operating a Casas Bahia seller account</h2>
+            <p className="lead">Brazil is a continent with tax rules. Dispatch, frete by region, nota fiscal, returns and Portuguese atendimento are the daily work.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="cbh-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Casas Bahia.</p>
+          <p className="cbh-closing">The backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to Brazilian tax and freight.</p>
         </div>
       </section>
 
@@ -845,8 +855,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because acceptance and specification-led comparison in Portuguese both judge the listing before the shopper does.</p>
+            <h2>Portuguese listings for móveis, eletro and phones</h2>
+            <p className="lead">Medidas, material, voltagem, garantia and assembly — in Brazilian Portuguese, with 127V and 220V never left ambiguous.</p>
           </div>
           <div className="cbh-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +866,7 @@ export default function CasasBahiaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cbh-closing">On the last few Brazilian brands we took on, most listings had no delivery, warranty or full specification information. Adding it is usually free conversion and fewer returns.</p>
+          <p className="cbh-closing">A refrigerator listing without voltagem or medidas is a return travelling across a continent.</p>
         </div>
       </section>
 
@@ -867,11 +877,11 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Casas Bahia search &amp; organic visibility</h2>
-            <p className="lead">Casas Bahia discovery mixes site search, category browsing, deal events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Discovery on Casas Bahia: categories, frete, parcelas</h2>
+            <p className="lead">Shoppers filter by category, parcela, frete and delivery time as much as they search. Complete attributes and honest logistics are visibility.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="cbh-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="cbh-closing">Casas Bahia filters and Google Brasil reward different work; our web method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +892,11 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Casas Bahia advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Casas Bahia centre on Black Friday, deal events and sponsored visibility where eligible. Timing them to the Brazilian retail calendar matters more than spend.</p>
+            <h2>Carnê, Pix, cartão and promotional maths</h2>
+            <p className="lead">Carnê and crediário habits, cartão parcelado sem juros, Pix discounts and cupons all coexist. Promotion means choosing which lever moves the monthly payment.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="cbh-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="cbh-closing">Cupons and Black Friday media need discipline — see <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -897,8 +907,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in Brazilian retail comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography for Brazilian homes and real rooms</h2>
+            <p className="lead">Real Brazilian rooms, true scale, fabric and finish close up. A family paying monthly wants certainty, not showroom fantasy.</p>
           </div>
           <div className="cbh-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +925,7 @@ export default function CasasBahiaSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="cbh-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="cbh-closing">Room sets and Portuguese graphics come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -926,8 +936,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Casas Bahia, specification clarity, total cost and delivery do much of the selling.</p>
+            <h2>Converting shoppers who compare the parcela</h2>
+            <p className="lead">The decisive questions are the parcela, the frete, whether it fits the home and whether the garantia is real. We answer all four on the page.</p>
           </div>
           <div className="cbh-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +961,7 @@ export default function CasasBahiaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cbh-closing cbh-closing-navy">A brand that only trades during Black Friday quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="cbh-closing cbh-closing-navy">A Pix discount and a longer parcela persuade different households. Know which customer you are talking to.</p>
         </div>
       </section>
 
@@ -962,8 +972,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance, tax and invoicing accuracy and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Frete, nota fiscal and seller health in Brazil</h2>
+            <p className="lead">Delivery performance by region, damage, nota fiscal accuracy and complaint themes are monitored because marketplaces and customers both remember.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +986,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Brazilian retail calendar concentrates around Black Friday, Dia das Mães, Dia dos Pais, Natal and back-to-school. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>Dia do Consumidor to Black Friday brasileira</h2>
+            <p className="lead">Dia do Consumidor in March, Dia das Mães, winter home lines, Black Friday brasileira in November and Natal. Freight capacity decides who wins.</p>
           </div>
           <div className="cbh-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +1007,7 @@ export default function CasasBahiaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cbh-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday as a normal week is the common mistake.</p>
+          <p className="cbh-closing">Black Friday freight in Brazil is booked months ahead, or it is apologised for in November.</p>
         </div>
       </section>
 
@@ -1008,8 +1018,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Casas Bahia growth process</h2>
-            <p className="lead">Six steps. Entity and tax setup, acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>From CNPJ to first Casas Bahia order</h2>
+            <p className="lead">CNPJ and tax readiness first, catalogue second, campaigns third. Six stages for Brazilian reality.</p>
           </div>
           <div className="cbh-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1030,7 @@ export default function CasasBahiaSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cbh-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="cbh-closing">Tax, frete and honest medidas first; promotion once the order can actually arrive.</p>
         </div>
       </section>
 
@@ -1031,8 +1041,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Casas Bahia services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Casas Bahia help by commercial goal</h2>
+            <p className="lead">Entry, frete rescue, regional growth or Black Friday — the goal shapes the work.</p>
           </div>
           <div className="cbh-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1064,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Casas Bahia</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Mass-market Brazil, managed without illusions</h2>
+            <p className="lead">We do not run Casas Bahia like a premium boutique or a São Paulo-only store. It is mass-market Brazil, region by region.</p>
           </div>
           <div className="cbh-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1085,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Casas Bahia results &amp; case studies</h2>
-            <p className="lead">Three brands in Brazil with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Casas Bahia scenarios, clearly illustrative</h2>
+            <p className="lead">Illustrative scenarios only: typical Casas Bahia situations and the work they need. No invented clients, no precise statistics.</p>
           </div>
           <div className="cbh-case-grid">
             {cases.map((c) => (
@@ -1130,8 +1140,8 @@ export default function CasasBahiaSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Casas Bahia FAQs</h2>
-            <p className="lead">Eight questions that come up in most Casas Bahia conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Casas Bahia seller questions, answered straight</h2>
+            <p className="lead">CNPJ, fees, carnê and frete raise the questions below. General matters are on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1140,8 +1150,8 @@ export default function CasasBahiaSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section cbh-page final-cta-blue cbh-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Casas Bahia</h2>
-          <p className="lead">Book a Casas Bahia audit. We will review entity and tax readiness, onboarding, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Reach the households Casas Bahia has served for decades</h2>
+          <p className="lead">To sell on Casas Bahia, send your range, Brazilian prices and where your stock sits. We will test the parcela, the frete map and the tax paperwork before onboarding.</p>
           <div className="btn-row cbh-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Casas Bahia audit

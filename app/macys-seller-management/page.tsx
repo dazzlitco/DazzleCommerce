@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Macy's Marketplace Seller Management Agency | US Department Store Growth",
   description: "Macy's Marketplace seller management for US fashion, beauty and home brands: curated onboarding readiness, department-store catalogue content, fulfilment and returns standards, promotions and retail media.",
   alternates: { canonical: "https://dazzlecommerce.com/macys-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/macys-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Pepperfry Seller Management Agency | Furniture & Home India",
   description: "Pepperfry seller management for furniture and home brands in India: curated onboarding readiness, room-led catalogues, dimension and material content, delivery planning and festive growth.",
   alternates: { canonical: "https://dazzlecommerce.com/pepperfry-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/pepperfry-seller-management/",

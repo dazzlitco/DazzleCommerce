@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Check24 Seller Management Agency | German Marketplace Growth",
   description: "Check24 seller management for brands selling into Germany: category-fit and merchant onboarding readiness, German catalogue content, pricing, delivery and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/check24-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/check24-seller-management/",

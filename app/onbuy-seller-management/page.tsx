@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OnBuy Seller Management Agency | UK Marketplace Growth",
   description: "OnBuy seller management for UK businesses: verification readiness, barcode catalogue matching, offer pricing after fees, sponsored visibility, dispatch and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/onbuy-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/onbuy-seller-management/",

@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Coppel Seller Management Agency | Mexico Retail Marketplace Growth",
-  description: "Coppel seller management for brands in Mexico: curated marketplace onboarding, Spanish listings, credit-aware pricing, promotions and fulfilment operations.",
+  description: "Coppel seller management in Mexico: sell on Coppel with abonos-aware pricing, Spanish listings, marketplace onboarding and Buen Fin operations.",
   alternates: { canonical: "https://dazzlecommerce.com/coppel-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/coppel-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Coppel Seller Management Agency | Mexico Retail Marketplace Growth",
-    description: "Coppel seller management for brands in Mexico: curated marketplace onboarding, Spanish listings, credit-aware pricing, promotions and fulfilment operations.",
+    description: "Coppel seller management in Mexico: sell on Coppel with abonos-aware pricing, Spanish listings, marketplace onboarding and Buen Fin operations.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Coppel Seller Management Agency | Mexico Retail Marketplace Growth",
-    description: "Coppel seller management for brands in Mexico: curated marketplace onboarding, Spanish listings, credit-aware pricing, promotions and fulfilment operations.",
+    description: "Coppel seller management in Mexico: sell on Coppel with abonos-aware pricing, Spanish listings, marketplace onboarding and Buen Fin operations.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,74 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Coppel?",
-    "a": "No. Coppel is a curated Mexican retailer, not an open marketplace: acceptance, category access and range fit sit with Coppel, and some categories are invite-led. We prepare the range case, Spanish catalogue and compliance file so you present credibly, but acceptance is not guaranteed and neither is a start date."
+    "q": "How to sell on Coppel in Mexico?",
+    "a": "Through Coppel’s marketplace and supplier routes, subject to category fit and Mexican business documentation such as RFC and invoicing readiness. We prepare the paperwork, Spanish catalogue and pricing, while approval remains Coppel’s decision."
   },
   {
-    "q": "How do Coppel fees work?",
-    "a": "Expect category-dependent commission and possible fulfilment, returns or promotional costs under the terms offered to you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product in pesos on the actual terms before any range is committed."
+    "q": "What are Coppel seller fees?",
+    "a": "Commissions and any service or logistics charges vary by category and agreement, and credit-led promotion has its own economics. We never invent a rate card; we model your margin on the terms Coppel actually offers, including freight and returns."
   },
   {
-    "q": "What do we need for Mexico specifically?",
-    "a": "Plan for a Mexican entity with an RFC tax registration, Spanish-language listings and customer care, local invoicing and consumer-law compliance, and fulfilment that reaches beyond the big cities, with delivery promises kept across a very wide national footprint. We map the requirements for your range before applying, including labelling and import rules where they apply."
+    "q": "Who is eligible to sell on Coppel?",
+    "a": "Generally businesses that can invoice in Mexico, meet product and labelling requirements, and service nationwide delivery reliably. Foreign brands usually need a Mexican entity or a local partner structure, which we flag early."
   },
   {
-    "q": "What categories fit Coppel best?",
-    "a": "Clothing, footwear, furniture, appliances, electronics and home essentials with clear sizing, specification or shade information and imagery that survives comparison. Lines outside that architecture rarely fit; we will say so before you spend on onboarding."
+    "q": "Why does the abono matter more than the price on Coppel?",
+    "a": "Because many Coppel families buy through Crédito Coppel instalments. A product is judged on the regular payment it adds to the household budget, so pricing and offers must be built from that number."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually presentation and trust clarity: missing size, specification or material detail, weak imagery, or delivery and returns terms that lose against established brands. Coppel shoppers are value-conscious families comparing price, credit terms and delivery reliability, and thin listings lose that comparison quietly."
+    "q": "What sells well to Coppel customers?",
+    "a": "Practical clothing, furniture, línea blanca, electronics and home lines with clear durability and garantía — products a family is comfortable paying for over time."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Coppel, but the promise on the listing has to match the experience at the door. We coordinate fulfilment that reaches beyond the big cities, with delivery promises kept across a very wide national footprint, and track returns by reason so listing fixes follow."
+    "q": "How important is El Buen Fin on Coppel?",
+    "a": "It is the November peak Mexican retail plans around, but quincena, Día de las Madres, regreso a clases and Navidad matter too. Stock and freight decisions belong months before banners."
   },
   {
-    "q": "Who owns the Coppel account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Do listings really need Mexican Spanish?",
+    "a": "Yes. Medidas, talla, garantía and local product terms are how shoppers decide and search. Translated generic Spanish quietly loses both."
   },
   {
-    "q": "Can you run Coppel alongside other Mexico channels?",
-    "a": "Yes. One catalogue and stock pool can serve several channels — Coppel, Elektra, Walmart Mexico and Mercado Libre — with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Can Coppel run alongside Mercado Libre and our own store?",
+    "a": "Yes, with care. Coppel reaches credit-led households the other channels may not, provided prices and instalment offers are planned so channels stay coherent."
+  },
+  {
+    "q": "Should Coppel sellers plan for store pickup as well as delivery?",
+    "a": "Where the programme and category allow it, yes. Coppel's store network is part of why families trust the name, and collection can rescue orders in towns where home delivery is slow or expensive. Availability data must be truthful, though: sending a customer to a store for stock that is not there damages the credit relationship more than a longer delivery promise would have."
+  },
+  {
+    "q": "What language and size systems should Coppel listings use?",
+    "a": "Mexican Spanish and the tallas, medidas and units Mexican households use at home. Imported size charts, inches and translated generic Spanish are quiet return generators, especially in clothing, school lines and furniture."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Seller onboarding"
+    "value": "Abonos",
+    "label": "Instalment-led buying"
   },
   {
     "icon": "fa-solid fa-credit-card",
-    "value": "Credit-led",
-    "label": "Shopper decisions"
+    "value": "Nationwide",
+    "label": "Towns, not just capitals"
   },
   {
     "icon": "fa-solid fa-language",
-    "value": "Spanish",
-    "label": "Catalogue & care"
+    "value": "Quincena",
+    "label": "Payday-timed demand"
   },
   {
     "icon": "fa-solid fa-truck",
-    "value": "National",
-    "label": "Delivery reach"
+    "value": "Trusted",
+    "label": "Crédito Coppel families"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Coppel access is curated — category fit and presentation decide acceptance, Coppel makes that call, and it is not guaranteed",
-  "Catalogue written in Spanish for value-conscious families comparing price, credit terms and delivery reliability, with delivery and returns promises kept honest",
-  "Pricing modelled after commission, fulfilment and returns — and with the reality that store credit and instalment pricing are central to how Coppel shoppers decide, so headline price alone rarely tells the story"
+  "Prices translated into the weekly abono a family actually judges, with Crédito Coppel and Coppel Pay behaviour in mind",
+  "Mexican Spanish listings — medidas, materiales, garantía — written for phones and practical decisions",
+  "RFC, invoicing and NOM-related product requirements checked before onboarding, not discovered during it"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +106,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Coppel with a generic deck and no category-fit case, then hearing nothing back."
+    "title": "Pricing for cash, not abonos",
+    "body": "A ticket price that looks fine and a weekly payment no household will carry."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Entity & compliance gaps",
-    "body": "No a Mexican entity ready, or labelling and invoicing gaps stalling seller setup."
+    "title": "Premium tone, mass-market shelf",
+    "body": "Imported storytelling beside practical ranges families compare on durability."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Brand jargon instead of the product terms Mexico shoppers type in Spanish."
+    "title": "Mexico City assumptions",
+    "body": "Delivery promises written for the capital, broken in smaller cities and towns."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich department content, quietly losing every comparison."
+    "title": "Spanish that is not Mexican",
+    "body": "Translated listings using terms Coppel shoppers never type or say."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during El Buen Fin and sale events because full-price listings never earned visibility."
+    "title": "Sizes without medidas",
+    "body": "Furniture and clothing sold without the measurements that prevent returns."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Dispatch and delivery times that do not match what the listing promised."
+    "title": "Quincena ignored",
+    "body": "Campaigns launched the week before payday, then blamed on the platform."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "Hot sale, el buen fin, back-to-school and christmas arriving with no stock, content or promotion plan."
+    "title": "Buen Fin stock too late",
+    "body": "November demand met with October purchase orders and empty listings."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Size, fit and change-of-mind returns unplanned in pricing and content."
+    "title": "Guarantee left vague",
+    "body": "No clear garantía on appliances and electronics families pay for over months."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Size, delivery and warranty questions answered late or not in Spanish."
+    "title": "RFC and invoicing gaps",
+    "body": "Tax registration and factura readiness stalling marketplace onboarding."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines and core sizes out of stock in peak while slow variants tie up cash."
+    "title": "Fragile packaging, long roads",
+    "body": "Furniture and línea blanca damaged on the way to distant customers."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-season lines never marked down or re-presented, cash stuck in old stock."
+    "title": "Children’s sizes guessed",
+    "body": "School and clothing ranges with no usable Mexican size guidance."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Add-ons unattached",
-    "body": "Accessories, care products and complementary lines never merchandised with the main product."
+    "title": "Credit customers treated as cash buyers",
+    "body": "Service and returns handled as if no lending relationship existed."
   }
 ];
 
@@ -162,55 +172,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Coppel Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "Coppel Marketplace Onboarding",
+    "body": "RFC, documentation, category fit and seller setup handled in order.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Spanish titles, attributes, sizing and imagery completed to retail standard."
+    "title": "Spanish Catalogue Management",
+    "body": "Mexican Spanish titles, medidas, materiales and garantía on every line."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Coppel SEO & Discovery",
-    "body": "Keyword research for how Mexico shoppers search your category in Spanish.",
+    "title": "Coppel Category & Search Visibility",
+    "body": "Placement and terms matched to how families browse Coppel.com.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "El Buen Fin and seasonal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Abonos-Aware Pricing & Offers",
+    "body": "Instalment maths, quincena timing and credit-led promotion design.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Hot sale, el buen fin, back-to-school and christmas planned with stock and content ready."
+    "title": "Buen Fin & Seasonal Trading",
+    "body": "Madres, regreso a clases, Buen Fin and Navidad stocked in time."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and detail graphics that survive comparison.",
+    "title": "Practical Photography",
+    "body": "Real homes, real scale, durability shown rather than claimed.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Presentation clarity, add-on attachment and availability that complete baskets.",
+    "title": "Household Conversion Work",
+    "body": "Trust, delivery clarity and bundles for first-home baskets.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across Mexico retail channels.",
+    "title": "Mexican Channel Analytics",
+    "body": "Sell-through by region and payday cycle, plus next-channel advice.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +230,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Household Research",
     "items": [
-      "Keyword research from Mexico shopper search behaviour in Spanish",
-      "Competitor range and price analysis in your category",
-      "Category and attribute requirement mapping"
+      "What families in your category can carry weekly",
+      "Regional demand beyond the big metros",
+      "Own-brand and incumbent price points at Coppel"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Listing Content in Mexican Spanish",
     "items": [
-      "Spanish titles with brand, product and key detail clear",
-      "Full size, material, specification and compatibility detail",
-      "Delivery, returns and warranty information up front",
-      "Copy written for value-conscious families comparing price, credit terms and delivery reliability"
+      "Medidas, material, capacidad and consumo stated",
+      "Garantía and service terms in plain language",
+      "What is included, what is assembled, what is not",
+      "Delivery expectations honest by region"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
     "title": "Catalogue Structure",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity",
-      "Category placement matched to Coppel’s range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "Clothing by talla and age as parents shop",
+      "Furniture and línea blanca by size and capacity",
+      "First-home bundles: bed, mattress, bedding",
+      "School-season lines separated from core range"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Ongoing Correction",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Returns traced to missing medidas or vague materials",
+      "Regional sell-through reviewed, not just national totals",
+      "Slow lines repriced through the abono, not only the ticket",
+      "Seasonal refresh before each Mexican peak"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across Mexico retail"
+    "Stock accuracy across Coppel.com and your warehouse",
+    "Dispatch times realistic for distant deliveries",
+    "Packaging standards for furniture and appliances"
   ],
   [
-    "Customer service coordination in Spanish within retail response standards",
-    "Operational monitoring — dispatch, delivery, returns and ratings",
-    "Returns handling and root-cause tracking by product"
+    "Spanish customer care that respects the credit relationship",
+    "Delivery exceptions chased before customers complain",
+    "Returns and garantía cases tracked to closure"
   ],
   [
-    "Promotion and event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Quincena and campaign calendars on one operating page",
+    "Reporting by region, category and instalment uptake",
+    "Weekly fixes ranked by household orders at risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Mexico shopper search behaviour",
-    "Title optimization with Spanish product terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Mexican product terms, not translated catalogue jargon",
+    "Category placement where families actually browse",
+    "Attributes completed so filters can find the line"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Mobile-first titles that survive small screens and slow data",
+    "Ratings protected through honest medidas and materials",
+    "First image showing scale, not just style"
   ],
   [
-    "Price position against comparable Mexico ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Coppel, Elektra, Walmart Mexico and Mercado Libre"
+    "Regreso a clases and Madres terms refreshed in season",
+    "Price and abono legible against Coppel own ranges",
+    "Out-of-stock lines tidied so trust is not wasted"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and complementary lines"
+    "Offers designed around the weekly payment, then the discount",
+    "Sponsored visibility where Coppel makes it available",
+    "Bundles for first homes and school lists"
   ],
   [
-    "Campaign timing built around Hot Sale, El Buen Fin, back-to-school and Christmas",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Quincena timing built into every campaign flight",
+    "Buen Fin mechanics separated from everyday credit offers",
+    "Coppel Pay and card moments considered, not assumed"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Coppel and other Mexico channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Discount depth tested against returns and freight to distant towns",
+    "Budget split across Mexican channels by household fit",
+    "Campaigns judged on kept orders, not clicks"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and returns performance tracking"
+    "Ratings and complaint themes read in Spanish weekly",
+    "Listing flags and documentation requests cleared fast",
+    "Dispatch and delivery performance by region"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across Mexico competitors"
+    "Damage and returns coded by cause and route",
+    "Stock age watched before Buen Fin clears rivals",
+    "Instalment uptake and price movement monitored"
   ],
   [
-    "Entity, tax and product-data maintenance",
-    "El Buen Fin and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "RFC, invoicing and product documents kept current",
+    "Payday, school and holiday calendar awareness",
+    "Exceptions with owners, not a data dump"
   ]
 ];
 
@@ -378,107 +388,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Size, fit and detail graphics that prevent returns",
-    "Material, shade and what’s-included visuals",
-    "Lifestyle context for seasonal lines"
+    "Products photographed in believable Mexican homes",
+    "Medidas graphics for furniture and línea blanca",
+    "Fabric, stitching and material close-ups for clothing",
+    "Capacity shown with real family loads"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "El Buen Fin and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "Size guidance parents can use for children",
+    "Madres, school and Navidad campaign versions",
+    "Assembly and installation steps where needed",
+    "Durability detail instead of lifestyle gloss"
   ]
 ];
 
 const journeyLabels = [
-  "Browse & search",
-  "Compare & check",
-  "Buy with confidence",
-  "Come back next season"
+  "Browse categories",
+  "Check the abono",
+  "Trust the garantía",
+  "Delivery home"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "The Weekly Payment",
     "items": [
-      "Price against comparable Mexico ranges",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Abono a household can carry",
+      "Quincena timing respected",
+      "Bundles that spread sensibly"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Practical Trust",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, specification and material clarity",
-      "Stock availability kept honest in peak"
+      "Medidas, material and garantía clear",
+      "Reviews from families like theirs",
+      "Coppel name behind the purchase"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Arrival Certainty",
     "items": [
-      "Ratings and responsive Spanish customer care",
-      "Delivery and returns promises kept",
-      "Payment and credit terms explained before purchase"
+      "Delivery times honest by town",
+      "Packaging that survives the road",
+      "Assembly expectations stated"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Family Loyalty",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Replenishment and complementary lines",
-      "Quality that earns the second purchase"
+      "School, home and appliance needs across years",
+      "Credit relationship bringing shoppers back",
+      "Quality that survives the instalments"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "El Buen Fin peak",
-  "Post-peak"
+  "RFC & setup",
+  "Catalogue in Spanish",
+  "Stock positioned",
+  "Quincena launch",
+  "Buen Fin",
+  "Review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Mexico Retail Calendar",
+    "title": "The Mexican Household Year",
     "items": [
-      "Hot sale, el buen fin, back-to-school and christmas planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Día de las Madres and family gifting",
+      "Regreso a clases for clothing and school lines",
+      "Navidad planned with Buen Fin, not after it"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Credit Mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across Mexico channels during events"
+      "Instalment offers modelled before discounts",
+      "Quincena flights for big-ticket lines",
+      "Price integrity across Mexican channels"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Peak Operations",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Freight and packaging ready for November volume",
+      "Regional stock, not only capital-city stock",
+      "Customer care staffed in Spanish for peak"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After Buen Fin",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Kept orders once returns and damage settle",
+      "Which abonos families actually accepted",
+      "Range lessons for the next season"
     ]
   }
 ];
@@ -488,111 +498,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Household Maths",
+    "body": "Your prices translated into abonos and tested against Coppel categories."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Spanish keyword research, competitor range analysis, plus a margin model with fees, delivery and returns in it."
+    "title": "Mexican Paperwork",
+    "body": "RFC, invoicing, product documents and seller requirements assembled."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the Mexico retail calendar, with named owners and target metrics."
+    "title": "Catalogue in Spanish",
+    "body": "Medidas, garantía and practical photography line by line."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and detail before pushing promotions."
+    "title": "Soft Launch",
+    "body": "Core range live, delivery and care proven on real orders."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Events and visibility timed to peak, scaled into demand."
+    "title": "Payday Trading",
+    "body": "Quincena offers and seasonal campaigns layered in."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent Mexico channels."
+    "title": "Regional Growth",
+    "body": "Regions and categories widened where kept orders justify it."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file."
+    "goal": "Enter the Coppel marketplace",
+    "fit": "Documentation, category fit and Spanish catalogue."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, sizing, imagery and variants."
+    "goal": "Make instalments sell",
+    "fit": "Abono-led pricing and quincena campaign timing."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Coppel SEO plus category placement and attribute completeness."
+    "goal": "Reduce furniture returns",
+    "fit": "Medidas, scale photography and packaging standards."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Reach beyond the metros",
+    "fit": "Regional stock and honest delivery promises."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for El Buen Fin and seasonal events."
+    "goal": "Win El Buen Fin",
+    "fit": "Stock, freight and credit offers planned months out."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Spanish customer care, delivery discipline and promises kept."
+    "goal": "Sell school season properly",
+    "fit": "Tallas, bundles and regreso a clases timing."
   },
   {
-    "goal": "Clear end-of-season lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Protect family trust",
+    "fit": "Garantía clarity and Spanish customer care."
   },
   {
-    "goal": "Expand across Mexico",
-    "fit": "Multi-channel strategy across Coppel, Elektra, Walmart Mexico and Mercado Libre on one catalogue plan."
+    "goal": "Build a Mexico channel mix",
+    "fit": "Coppel beside other platforms, prices kept coherent."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Mexico Retail Focus",
-    "body": "Coppel shoppers are value-conscious families comparing price, credit terms and delivery reliability, and we build listings that win that comparison."
+    "title": "We Price the Abono",
+    "body": "Household weekly payments first, ticket price second."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Coppel; we prepare you properly and say so before you spend anything."
+    "title": "Mexican Spanish, Properly",
+    "body": "Terms families use, not translated catalogue copy."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Towns Count Too",
+    "body": "Regional delivery and demand beyond Mexico City and Guadalajara."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Credit Relationship Respected",
+    "body": "A disappointed Coppel customer is also a borrower; service reflects that."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Hot sale, el buen fin, back-to-school and christmas planned well ahead rather than reactively."
+    "title": "Payday-Aware Trading",
+    "body": "Quincena rhythm built into campaigns and stock."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Practical Creative",
+    "body": "Scale, material and durability over gloss."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery and returns — less flattering, more useful."
+    "title": "Kept-Order Reporting",
+    "body": "Damage, returns and freight included in the result."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Coppel alongside other Mexico channels, with catalogue and pricing kept in harmony."
+    "title": "Honest Category Advice",
+    "body": "If the household maths fails, we say so before onboarding."
   }
 ];
 
@@ -612,77 +622,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Hogar Práctico",
-    "sub": "Coppel — furniture & home",
+    "name": "Illustrative: furniture maker",
+    "sub": "Coppel — first-home scenario",
     "img": "/images/fur-acquisition.webp",
     "alt": "A furnished living room with artwork on the wall",
-    "gallery": "Hogar Práctico room-set merchandising",
-    "challenge": "Strong product, thin content: missing detail and imagery that lost every comparison.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rebuild listings in Spanish with full detail and retail-grade imagery, then plan El Buen Fin stock a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core lines.",
+    "gallery": "Medidas and bundle rebuild",
+    "challenge": "Beds and wardrobes listed without usable measurements, sold singly to families furnishing whole rooms.",
+    "services": "Spanish catalogue, bundles and packaging.",
+    "strategy": "Medidas graphics, first-home bundles priced through the abono, and road-worthy packaging.",
+    "result": "The intended direction: fewer size returns and baskets that match how homes are actually furnished.",
     "metrics": [
-      {
-        "value": "Higher",
-        "label": "Conversion"
-      },
       {
         "value": "Fewer",
-        "label": "Returns"
+        "label": "Size returns"
       },
-      {
-        "value": "Steadier",
-        "label": "Full-price sales"
-      }
-    ]
-  },
-  {
-    "name": "Moda Diaria",
-    "sub": "Coppel — family clothing",
-    "img": "/images/daraz-case-aurelia.webp",
-    "alt": "Womenswear styled for marketplace campaign photography",
-    "gallery": "Moda Diaria seasonal range edit",
-    "challenge": "Slow variants tying up cash and seasonal moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
-    "metrics": [
-      {
-        "value": "Lower",
-        "label": "Stock age"
-      },
-      {
-        "value": "Higher",
-        "label": "Margin/season"
-      },
-      {
-        "value": "More",
-        "label": "Repeat buyers"
-      }
-    ]
-  },
-  {
-    "name": "Cocina Lista",
-    "sub": "Coppel — kitchen & appliances",
-    "img": "/images/uk-case-kitchenary.webp",
-    "alt": "Red cookware on a hob in a bright kitchen with wooden shelves",
-    "gallery": "Cocina Lista specification rebuild",
-    "challenge": "Sales only on deal events, with add-ons unattached and hero lines unavailable in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Add-on attachment, peak availability planning, and promotion timing matched to the retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
-    "metrics": [
       {
         "value": "Larger",
-        "label": "Basket size"
+        "label": "Room baskets"
+      },
+      {
+        "value": "Clearer",
+        "label": "Weekly payment"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: appliance brand",
+    "sub": "Coppel — línea blanca scenario",
+    "img": "/images/daraz-case-aurelia.webp",
+    "alt": "Womenswear styled for marketplace campaign photography",
+    "gallery": "Garantía and quincena offers",
+    "challenge": "Refrigerators with vague warranty terms and campaigns launched just before payday.",
+    "services": "Pricing, trust content and campaign timing.",
+    "strategy": "Garantía stated plainly, capacity shown with family loads, offers timed to quincena and Buen Fin.",
+    "result": "The intended direction: big-ticket lines families can commit to with confidence.",
+    "metrics": [
+      {
+        "value": "Stronger",
+        "label": "Trust"
+      },
+      {
+        "value": "Better",
+        "label": "Payday timing"
       },
       {
         "value": "Steadier",
-        "label": "Full-price mix"
+        "label": "Kept orders"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: children’s clothing range",
+    "sub": "Coppel — regreso a clases scenario",
+    "img": "/images/uk-case-kitchenary.webp",
+    "alt": "Red cookware on a hob in a bright kitchen with wooden shelves",
+    "gallery": "Talla guidance and school bundles",
+    "challenge": "Parents guessing sizes from imported charts, school lines arriving after term began.",
+    "services": "Size content, seasonal stock and creative.",
+    "strategy": "Mexican talla guidance, school-list bundles and stock positioned before regreso a clases.",
+    "result": "The intended direction: school season met ready, with fewer exchanges.",
+    "metrics": [
+      {
+        "value": "Fewer",
+        "label": "Exchanges"
       },
       {
-        "value": "Higher",
-        "label": "Peak availability"
+        "value": "Earlier",
+        "label": "Season readiness"
+      },
+      {
+        "value": "Happier",
+        "label": "Parents"
       }
     ]
   }
@@ -731,7 +741,7 @@ export default function CoppelSellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">Coppel Seller Management</Pill>
               <h1>Coppel Seller Management for Brands in Mexico</h1>
-              <p className="lead">Coppel reaches Mexican households at a scale few retailers match, built on value ranges and accessible credit, and its marketplace follows the same logic: curated categories, practical products and prices families can plan around. Sellers are judged on reliability and value clarity as much as range. We prepare brands for that test and run the Spanish catalogue around Mexico’s promotional calendar.</p>
+              <p className="lead">Coppel was built from Culiacán outward on a simple promise to Mexican families: decent clothing, furniture, appliances and electronics they can take home today and pay for in abonos, small regular instalments, through Crédito Coppel and now Coppel Pay and BanCoppel. Its stores reach towns premium retail never bothered with. To sell on Coppel well, a brand must price for the weekly payment, not just the ticket — and that is how we run it.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +791,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Coppel seller challenges we solve</h2>
-            <p className="lead">Coppel rewards brands that fit its curated range architecture and can match its service expectations in Mexico. Most stalled sellers have an onboarding, catalogue or fulfilment problem long before price is the issue.</p>
+            <h2>Where brands misread the Coppel customer</h2>
+            <p className="lead">A Coppel shopper is often furnishing a first home, dressing children for school or replacing a refrigerator that finally died. Imported-brand assumptions about cash payment, fast delivery and premium storytelling break quickly here.</p>
           </div>
           <div className="cop-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +817,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Coppel services</h2>
-            <p className="lead">Eight services covering the whole Mexico retail operation. On Coppel, acceptance, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <h2>Coppel marketplace services, built around credit</h2>
+            <p className="lead">Everything below starts from the household budget: what the abono looks like, when the quincena lands, and whether the product survives real family use.</p>
           </div>
           <div className="cop-services-grid">
             {services.map((sv) => (
@@ -819,7 +829,7 @@ export default function CoppelSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cop-closing">Selling in Mexico elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider Mexico picture.</p>
+          <p className="cop-closing">Coppel is one leg of a Mexican channel mix — see <Link href="/platforms/">all platforms we support</Link> before deciding where it sits.</p>
         </div>
       </section>
 
@@ -830,11 +840,11 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery and returns reliability are the two things that most often hold a seller back.</p>
+            <h2>Trading on Coppel.com week by week</h2>
+            <p className="lead">Coppel.com orders sit on top of a huge store and credit operation. Dispatch discipline, accurate stock and Spanish customer care matter more than campaign cleverness.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="cop-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Coppel.</p>
+          <p className="cop-closing">Underneath is our <Link href="/ecommerce-management/">eCommerce management</Link> discipline, adapted to credit-led retail.</p>
         </div>
       </section>
 
@@ -845,8 +855,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and comparison-led shopping both judge the listing before the shopper does.</p>
+            <h2>Spanish listings a Coppel family can decide from</h2>
+            <p className="lead">Listings must answer practical questions in Mexican Spanish: medidas, material, garantía, what arrives, and how long delivery to a smaller city realistically takes.</p>
           </div>
           <div className="cop-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +866,7 @@ export default function CoppelSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cop-closing">On the last few Mexico brands we took on, most listings had no size, material or delivery detail worth the name. Adding it is usually free conversion and fewer returns.</p>
+          <p className="cop-closing">A listing without medidas and garantía in plain Spanish asks a family to commit to months of abonos blind. Most will not.</p>
         </div>
       </section>
 
@@ -867,11 +877,11 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Coppel search &amp; organic visibility</h2>
-            <p className="lead">Coppel discovery mixes site search, category browsing, seasonal edits and promotional events. Keywords alone address one of four.</p>
+            <h2>Discovery inside Coppel: categories before keywords</h2>
+            <p className="lead">Many Coppel customers browse categories and offers rather than typing precise searches, and many start on a phone with limited data. Structure and clarity beat keyword stuffing.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="cop-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="cop-closing">Search inside Coppel and search on Google Mexico reward different things; our web method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +892,11 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Coppel advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Coppel centre on Hot Sale, El Buen Fin, back-to-school and Christmas and sponsored visibility where eligible. Timing them to the Mexico retail calendar matters more than spend.</p>
+            <h2>Abonos, quincena and Coppel promotional mechanics</h2>
+            <p className="lead">Promotion at Coppel is inseparable from credit. A discount that barely moves the weekly abono may do nothing; a well-built instalment offer in quincena week can move a warehouse.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="cop-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="cop-closing">Instalment offers belong in a wider media plan — see <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -897,8 +907,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when value-conscious families comparing price, credit terms and delivery reliability compare. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography for practical Coppel ranges</h2>
+            <p className="lead">Show the product in a real Mexican home, at real scale, doing its job. Aspirational studio imagery that hides size and material creates returns and distrust.</p>
           </div>
           <div className="cop-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +925,7 @@ export default function CoppelSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="cop-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="cop-closing">Home-set photography and Spanish graphics come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -926,8 +936,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Coppel, presentation clarity, price and service do much of the selling.</p>
+            <h2>Converting a Coppel shopper who pays in instalments</h2>
+            <p className="lead">The decision is rarely “can I afford this price?” It is “can I carry this abono, do I trust the quality, and will it actually arrive?” We optimise for those three questions.</p>
           </div>
           <div className="cop-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +961,7 @@ export default function CoppelSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cop-closing cop-closing-navy">A brand that only trades during El Buen Fin quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="cop-closing cop-closing-navy">Cutting the ticket price while the weekly abono barely moves is theatre. Build the offer the customer actually feels.</p>
         </div>
       </section>
 
@@ -962,8 +972,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Reliability: the currency Coppel trades in</h2>
+            <p className="lead">Coppel lends to its customers, so a seller who disappoints them damages a credit relationship, not just an order. Reliability monitoring is therefore strict, and so is ours.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +986,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Mexico retail calendar concentrates around Hot Sale, El Buen Fin, back-to-school and Christmas. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>El Buen Fin and the rest of the Coppel year</h2>
+            <p className="lead">El Buen Fin in November, Día de las Madres, regreso a clases, Navidad and the quincena rhythm underneath everything. We plan stock and credit-led offers around how Mexican households actually get paid.</p>
           </div>
           <div className="cop-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +1007,7 @@ export default function CoppelSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cop-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating El Buen Fin as a normal week is the common mistake.</p>
+          <p className="cop-closing">El Buen Fin stock decided in October is already late. Mexican peak planning starts with factories and freight, not banners.</p>
         </div>
       </section>
 
@@ -1008,8 +1018,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Coppel growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable — and approval is never ours to promise.</p>
+            <h2>From RFC to first Coppel order</h2>
+            <p className="lead">Mexican tax and identity paperwork first, catalogue second, promotion last. Six stages with no shortcuts around the RFC.</p>
           </div>
           <div className="cop-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1030,7 @@ export default function CoppelSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="cop-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="cop-closing">Paperwork, household maths and reliable dispatch first. Coppel rewards sellers families can depend on.</p>
         </div>
       </section>
 
@@ -1031,8 +1041,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Coppel services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>What do you need from Coppel this quarter?</h2>
+            <p className="lead">Tell us whether the job is entry, conversion or peak volume. The Coppel work differs sharply by goal.</p>
           </div>
           <div className="cop-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1064,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Coppel</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>A mass-market lens on Coppel, not a luxury one</h2>
+            <p className="lead">We do not dress Coppel up as a premium department store or an open bazaar. It is mass-market, credit-led Mexican retail, and we manage it that way.</p>
           </div>
           <div className="cop-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1085,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Coppel results &amp; case studies</h2>
-            <p className="lead">Three brands in Mexico with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Coppel scenarios, honestly labelled</h2>
+            <p className="lead">Illustrative scenarios only — typical Coppel situations and the work they call for. No invented clients, no precise statistics dressed up as proof.</p>
           </div>
           <div className="cop-case-grid">
             {cases.map((c) => (
@@ -1130,8 +1140,8 @@ export default function CoppelSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Coppel FAQs</h2>
-            <p className="lead">Eight questions that come up in most Coppel conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Coppel seller questions, answered straight</h2>
+            <p className="lead">Credit, abonos and marketplace eligibility prompt the questions below. General agency questions are on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1140,8 +1150,8 @@ export default function CoppelSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section cop-page final-cta-blue cop-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Coppel</h2>
-          <p className="lead">Book a Coppel audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Reach the Mexican households Coppel already serves</h2>
+          <p className="lead">If you want to sell on Coppel, send us your range and Mexican price points. We will translate them into abonos, check category fit and tell you whether the household maths works.</p>
           <div className="btn-row cop-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Coppel audit

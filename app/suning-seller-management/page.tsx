@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Suning Seller Management Agency | China Electronics & Appliance Growth",
   description: "Suning seller management for electronics and appliance brands in China: curated onboarding readiness, specification-led catalogues, Chinese content, installation, service and mega-sale growth.",
   alternates: { canonical: "https://dazzlecommerce.com/suning-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/suning-seller-management/",

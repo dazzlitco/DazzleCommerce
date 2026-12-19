@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Vipshop Seller Management Agency | China Brand Flash-Sale Growth",
   description: "Vipshop (VIP.com) seller management for fashion and lifestyle brands in China: invite-led brand onboarding readiness, flash-sale merchandising, Chinese content, authenticity and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/vipshop-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/vipshop-seller-management/",

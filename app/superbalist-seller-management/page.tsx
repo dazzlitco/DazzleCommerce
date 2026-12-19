@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Superbalist Seller Management Agency | South Africa Fashion Growth",
   description: "Superbalist seller management for fashion brands in South Africa: curated onboarding, editorial catalogue content, seasonal drops, promotions and local fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/superbalist-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/superbalist-seller-management/",

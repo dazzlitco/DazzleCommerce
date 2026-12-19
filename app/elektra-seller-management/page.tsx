@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Elektra Seller Management Agency | Mexico Electronics & Home Growth",
-  description: "Elektra seller management for brands in Mexico: curated marketplace onboarding, Spanish listings, credit-aware pricing, big-ticket operations and fulfilment.",
+  description: "Elektra seller management: sell on Elektra in Mexico — Banco Azteca credit buyers, appliances and electronics listings, delivery and installation.",
   alternates: { canonical: "https://dazzlecommerce.com/elektra-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/elektra-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Elektra Seller Management Agency | Mexico Electronics & Home Growth",
-    description: "Elektra seller management for brands in Mexico: curated marketplace onboarding, Spanish listings, credit-aware pricing, big-ticket operations and fulfilment.",
+    description: "Elektra seller management: sell on Elektra in Mexico — Banco Azteca credit buyers, appliances and electronics listings, delivery and installation.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Elektra Seller Management Agency | Mexico Electronics & Home Growth",
-    description: "Elektra seller management for brands in Mexico: curated marketplace onboarding, Spanish listings, credit-aware pricing, big-ticket operations and fulfilment.",
+    description: "Elektra seller management: sell on Elektra in Mexico — Banco Azteca credit buyers, appliances and electronics listings, delivery and installation.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,74 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Elektra?",
-    "a": "No. Elektra is a curated Mexican retailer, not an open marketplace: acceptance, category access and range fit sit with Elektra, and some categories are invite-led. We prepare the range case, Spanish catalogue and compliance file so you present credibly, but acceptance is not guaranteed and neither is a start date."
+    "q": "How to sell on Elektra in Mexico?",
+    "a": "Through Elektra’s seller and supplier routes, with Mexican business documentation, category approval and a catalogue that meets its technical and labelling standards. We prepare the file; Elektra decides on acceptance."
   },
   {
-    "q": "How do Elektra fees work?",
-    "a": "Expect category-dependent commission and possible fulfilment, returns or promotional costs under the terms offered to you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product in pesos on the actual terms before any range is committed."
+    "q": "What are Elektra seller fees?",
+    "a": "Commissions and any logistics, service or promotional charges depend on category and agreement, and financed offers change the economics again. We model margin on the actual terms offered rather than quoting invented percentages."
   },
   {
-    "q": "What do we need for Mexico specifically?",
-    "a": "Plan for a Mexican entity with an RFC tax registration, Spanish-language listings and customer care, local invoicing and consumer-law compliance, and fulfilment for bulky, big-ticket orders, including delivery scheduling and returns that do not strand the customer. We map the requirements for your range before applying, including labelling and import rules where they apply."
+    "q": "Who is eligible to sell on Elektra?",
+    "a": "Businesses able to invoice in Mexico, meet NOM and labelling requirements where they apply, and deliver and service products nationwide. Foreign brands typically need a Mexican entity or local partner."
+  },
+  {
+    "q": "How does Banco Azteca credit affect Elektra sellers?",
+    "a": "Many customers buy on weekly credit payments through the Grupo Salinas ecosystem, so the payment amount, product reliability and after-sales service matter as much as the sticker price."
   },
   {
     "q": "What categories fit Elektra best?",
-    "a": "Tv and audio, appliances, phones, computing, furniture and home essentials with clear sizing, specification or shade information and imagery that survives comparison. Lines outside that architecture rarely fit; we will say so before you spend on onboarding."
+    "a": "Televisions, línea blanca, phones, electronics, furniture and moto-adjacent lines — financed, practical products households plan around, with Italika traffic in stores."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually presentation and trust clarity: missing size, specification or material detail, weak imagery, or delivery and returns terms that lose against established brands. Elektra shoppers are households comparing specifications, weekly payment terms and delivery options, and thin listings lose that comparison quietly."
+    "q": "Who handles installation and garantía on Elektra orders?",
+    "a": "It depends on category and agreement, but somebody must, visibly. We make installation terms and service coverage explicit on listings and track cases to closure."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Elektra, but the promise on the listing has to match the experience at the door. We coordinate fulfilment for bulky, big-ticket orders, including delivery scheduling and returns that do not strand the customer, and track returns by reason so listing fixes follow."
+    "q": "When are Elektra’s biggest peaks?",
+    "a": "Hot Sale, El Buen Fin, Mother’s Day, Navidad and television demand around major football. Heavy-goods stock for those windows is decided months ahead."
   },
   {
-    "q": "Who owns the Elektra account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Can Elektra sit alongside Coppel and Mercado Libre?",
+    "a": "Yes. Elektra’s bank-led, big-ticket customer differs from both, provided weekly-payment offers and cash prices are planned so channels do not contradict each other."
   },
   {
-    "q": "Can you run Elektra alongside other Mexico channels?",
-    "a": "Yes. One catalogue and stock pool can serve several channels — Elektra, Coppel, Liverpool and Mercado Libre — with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Can moto accessories sell through Elektra's Italika traffic?",
+    "a": "Helmets, security, covers and rider accessories are a natural adjacency where category rules allow, because Italika brings motorcycle households into Elektra stores and onto its site. Fitment, safety standards and garantia must be explicit; safety equipment sold vaguely is a liability, not a listing."
+  },
+  {
+    "q": "How should Elektra sellers handle air-conditioning season?",
+    "a": "Stock, installers and regional demand are planned before the heat arrives, with capacity explained by room size and installation terms on the page. In much of Mexico air conditioning is a financed necessity, and the brand that can deliver and install in the hot week wins the household for years."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Seller onboarding"
+    "value": "Weekly",
+    "label": "Credit payments"
   },
   {
     "icon": "fa-solid fa-tv",
     "value": "Big-ticket",
-    "label": "Electronics & home"
+    "label": "Appliances & tech"
   },
   {
     "icon": "fa-solid fa-language",
-    "value": "Spanish",
-    "label": "Catalogue & care"
+    "value": "In-store",
+    "label": "Banco Azteca network"
   },
   {
     "icon": "fa-solid fa-credit-card",
-    "value": "Credit-aware",
-    "label": "Pricing strategy"
+    "value": "Nationwide",
+    "label": "Cities and towns"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Elektra access is curated — category fit and presentation decide acceptance, Elektra makes that call, and it is not guaranteed",
-  "Catalogue written in Spanish for households comparing specifications, weekly payment terms and delivery options, with delivery and returns promises kept honest",
-  "Pricing modelled after commission, fulfilment and returns — and with the reality that credit and instalment terms sit beside the cash price in the shopper’s mind, so pricing has to work on both views"
+  "Weekly-payment modelling for Crédito Elektra and Banco Azteca customers, not just sticker-price discounts",
+  "Technical Spanish listings: capacity, dimensions, energy use, connections, warranty and installation terms",
+  "Heavy-goods delivery, damage and service-network planning across Mexican cities and towns"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +106,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Elektra with a generic deck and no category-fit case, then hearing nothing back."
+    "title": "Treating Elektra as a normal marketplace",
+    "body": "Ignoring the bank, the weekly payment and the store relationship behind every order."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Entity & compliance gaps",
-    "body": "No a Mexican entity ready, or labelling and invoicing gaps stalling seller setup."
+    "title": "Television specs left fuzzy",
+    "body": "Panel, resolution, refresh and apps unclear while rivals state them precisely."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Brand jargon instead of the product terms Mexico shoppers type in Spanish."
+    "title": "Refrigerators that do not fit",
+    "body": "Doorway, depth and ventilation dimensions missing until the truck arrives."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich department content, quietly losing every comparison."
+    "title": "No installation answer",
+    "body": "Air conditioning and línea blanca sold with nobody explaining who installs what."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during El Buen Fin and sale events because full-price listings never earned visibility."
+    "title": "Warranty nobody can claim",
+    "body": "Garantía promised online, service centres absent where customers live."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Dispatch and delivery times that do not match what the listing promised."
+    "title": "Phones with wrong details",
+    "body": "Storage, bands or dual-SIM information copied from another market."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "Hot sale, el buen fin, back-to-school and christmas arriving with no stock, content or promotion plan."
+    "title": "Damage on long routes",
+    "body": "Appliance packaging designed for a warehouse, not Mexican roads and handling."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Size, fit and change-of-mind returns unplanned in pricing and content."
+    "title": "Hot Sale without stock",
+    "body": "Late-spring demand advertised against inventory still on the water."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Size, delivery and warranty questions answered late or not in Spanish."
+    "title": "Weekly payment unmoved",
+    "body": "Promotions that cut margin and barely change what the family pays."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines and core sizes out of stock in peak while slow variants tie up cash."
+    "title": "Italika-adjacent ranges ignored",
+    "body": "Helmets, accessories and moto-adjacent lines never merchandised to that traffic."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-season lines never marked down or re-presented, cash stuck in old stock."
+    "title": "TV Azteca promises unmatched online",
+    "body": "Offer heard on television, different terms found on the listing."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Add-ons unattached",
-    "body": "Accessories, care products and complementary lines never merchandised with the main product."
+    "title": "Unbanked customers patronised",
+    "body": "Copy and service that forget who Elektra was built to serve."
   }
 ];
 
@@ -162,55 +172,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Elektra Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "Elektra Seller Onboarding",
+    "body": "Mexican documentation, category approval and seller setup in sequence.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Spanish titles, attributes, sizing and imagery completed to retail standard."
+    "title": "Technical Catalogue Management",
+    "body": "Specifications, dimensions, energy and warranty data verified per model."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Elektra SEO & Discovery",
-    "body": "Keyword research for how Mexico shoppers search your category in Spanish.",
+    "title": "Elektra Discovery & Categories",
+    "body": "Placement for store-led, television-led and search-led shoppers alike.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "El Buen Fin and seasonal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Credit-Led Promotion Design",
+    "body": "Weekly-payment offers for Hot Sale, Buen Fin and everyday trading.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Hot sale, el buen fin, back-to-school and christmas planned with stock and content ready."
+    "title": "Heavy-Goods Logistics Coordination",
+    "body": "Packaging, delivery, installation and damage reduction."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and detail graphics that survive comparison.",
+    "title": "Specification Creative",
+    "body": "Dimension, capacity, connection and installation graphics in Spanish.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Presentation clarity, add-on attachment and availability that complete baskets.",
+    "title": "Big-Ticket Conversion",
+    "body": "Payment clarity, guarantee proof and service-network reassurance.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across Mexico retail channels.",
+    "title": "Performance & Channel Advice",
+    "body": "Damage, returns and regional sell-through, plus where Elektra fits next.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +230,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Model-Level Research",
     "items": [
-      "Keyword research from Mexico shopper search behaviour in Spanish",
-      "Competitor range and price analysis in your category",
-      "Category and attribute requirement mapping"
+      "Rival televisions, appliances and phones compared spec by spec",
+      "Weekly payments households accept in each category",
+      "Service coverage mapped against where demand lives"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Technical Listing Content",
     "items": [
-      "Spanish titles with brand, product and key detail clear",
-      "Full size, material, specification and compatibility detail",
-      "Delivery, returns and warranty information up front",
-      "Copy written for households comparing specifications, weekly payment terms and delivery options"
+      "Capacity, dimensions, power and energy consumption",
+      "Connections, compatibility and what is in the box",
+      "Garantía length, service route and installation terms",
+      "Mexican Spanish, with units customers actually use"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Range Structure",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity",
-      "Category placement matched to Elektra’s range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "Televisions by size and panel as shoppers choose",
+      "Línea blanca by capacity and household size",
+      "Phones by storage and payment level",
+      "Accessories attached: mounts, regulators, cases"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Data Maintenance",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Model changes updated before they cause returns",
+      "Damage and complaint themes traced to listings",
+      "Discontinued models removed, successors linked",
+      "Seasonal lines prepared for Hot Sale and Buen Fin"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across Mexico retail"
+    "Stock and dispatch accuracy for heavy, financed goods",
+    "Delivery appointments and exceptions chased daily",
+    "Installation partners coordinated where the category needs them"
   ],
   [
-    "Customer service coordination in Spanish within retail response standards",
-    "Operational monitoring — dispatch, delivery, returns and ratings",
-    "Returns handling and root-cause tracking by product"
+    "Spanish after-sales that protects the credit relationship",
+    "Damage claims and replacements tracked to closure",
+    "Warranty cases routed to real service centres"
   ],
   [
-    "Promotion and event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Campaign stock locked before Hot Sale and Buen Fin",
+    "Reporting on damage, returns and kept orders",
+    "Weekly fixes ranked by truck journeys saved"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Mexico shopper search behaviour",
-    "Title optimization with Spanish product terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Model numbers and Mexican product terms both covered",
+    "Category placement for browsers coming from stores and TV",
+    "Filters fed with size, capacity and brand attributes"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "First image showing true scale of screens and appliances",
+    "Ratings defended through accurate specifications",
+    "Weekly payment legible wherever Elektra displays it"
   ],
   [
-    "Price position against comparable Mexico ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Elektra, Coppel, Liverpool and Mercado Libre"
+    "Tournament, Hot Sale and Buen Fin terms refreshed in season",
+    "Accessories surfaced beside the machines they fit",
+    "Dead models tidied so shoppers land on live stock"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and complementary lines"
+    "Offers engineered from the weekly payment backwards",
+    "Sponsored placements where Elektra offers them, tested by category",
+    "Bundles: television and mount, washer and installation"
   ],
   [
-    "Campaign timing built around Hot Sale, El Buen Fin, back-to-school and Christmas",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Hot Sale and Buen Fin separated from everyday credit trading",
+    "Television-event demand planned around football calendars",
+    "Mother’s Day appliance offers built early"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Elektra and other Mexico channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Margin tested after damage, freight and installation",
+    "Spend weighed against Coppel, Mercado Libre and direct",
+    "Judged on kept, installed orders — not clicks"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and returns performance tracking"
+    "Complaint and rating themes read in Spanish weekly",
+    "Listing flags and document requests cleared quickly",
+    "Delivery and installation completion tracked"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across Mexico competitors"
+    "Damage rate by route, carrier and model",
+    "Warranty case ageing watched closely",
+    "Stock age before model years turn over"
   ],
   [
-    "Entity, tax and product-data maintenance",
-    "El Buen Fin and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Mexican labelling, NOM and energy documents current",
+    "Football, Hot Sale and holiday calendar awareness",
+    "Exceptions owned by named people"
   ]
 ];
 
@@ -378,107 +388,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Size, fit and detail graphics that prevent returns",
-    "Material, shade and what’s-included visuals",
-    "Lifestyle context for seasonal lines"
+    "Screen-size graphics against sofas and walls",
+    "Refrigerator and washer dimension diagrams",
+    "Connection panels and controls photographed clearly",
+    "Capacity shown with real family shopping and laundry"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "El Buen Fin and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led lines"
+    "Installation steps for air conditioning and línea blanca",
+    "Phone detail: cameras, ports, in-the-box contents",
+    "Moto accessory fitment imagery where relevant",
+    "Spanish text on graphics, never English leftovers"
   ]
 ];
 
 const journeyLabels = [
-  "Browse & search",
-  "Compare & check",
-  "Buy with confidence",
-  "Come back next season"
+  "See the offer",
+  "Check weekly payment",
+  "Confirm installation",
+  "Delivered home"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "The Payment",
     "items": [
-      "Price against comparable Mexico ranges",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Weekly amount a household can sustain",
+      "Term and total explained honestly",
+      "Bundles that finance sensibly"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "The Product",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, specification and material clarity",
-      "Stock availability kept honest in peak"
+      "Exact model, exact specifications",
+      "New, guaranteed and serviceable",
+      "Dimensions that fit the home"
     ]
   },
   {
-    "title": "Trust",
+    "title": "The Arrival",
     "items": [
-      "Ratings and responsive Spanish customer care",
-      "Delivery and returns promises kept",
-      "Payment and credit terms explained before purchase"
+      "Delivery window customers can plan around",
+      "Installation answered before checkout",
+      "Packaging that survives the route"
     ]
   },
   {
-    "title": "Retention",
+    "title": "The Relationship",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Replenishment and complementary lines",
-      "Quality that earns the second purchase"
+      "Weekly store visits reinforcing trust",
+      "Service that honours the garantía",
+      "Next appliance bought in the same place"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "El Buen Fin peak",
-  "Post-peak"
+  "Documents",
+  "Technical catalogue",
+  "Logistics proof",
+  "Launch",
+  "Hot Sale / Buen Fin",
+  "Service review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Mexico Retail Calendar",
+    "title": "Elektra’s Demand Calendar",
     "items": [
-      "Hot sale, el buen fin, back-to-school and christmas planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Hot Sale in late spring",
+      "Mother’s Day appliances and phones",
+      "Buen Fin and Navidad big-ticket volume"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Financed Mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across Mexico channels during events"
+      "Weekly-payment offers modelled first",
+      "Bundle and installation incentives",
+      "Price integrity across Mexican channels"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Event Operations",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Trucks, installers and service ready for volume",
+      "Regional stock beyond the largest metros",
+      "Spanish care staffed for delivery questions"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Event",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Kept and installed orders, damage included",
+      "Which payments households accepted",
+      "Model lessons for the next peak"
     ]
   }
 ];
@@ -488,111 +498,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Payment Test",
+    "body": "Prices converted to weekly payments and judged against Elektra categories."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Spanish keyword research, competitor range analysis, plus a margin model with fees, delivery and returns in it."
+    "title": "Paperwork & Service Map",
+    "body": "Mexican documents plus warranty and installation coverage."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the Mexico retail calendar, with named owners and target metrics."
+    "title": "Technical Build",
+    "body": "Specifications, dimensions and Spanish graphics per model."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and detail before pushing promotions."
+    "title": "Logistics Proof",
+    "body": "Packaging and delivery tested on real routes."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Events and visibility timed to peak, scaled into demand."
+    "title": "Peak Trading",
+    "body": "Hot Sale, Buen Fin and football demand stocked early."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent Mexico channels."
+    "title": "Widen Carefully",
+    "body": "Categories and regions added where service can follow."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file."
+    "goal": "Start selling appliances or tech",
+    "fit": "Documentation, technical catalogue and logistics proof."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, sizing, imagery and variants."
+    "goal": "Cut damaged deliveries",
+    "fit": "Packaging, route analysis and dimension accuracy."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Elektra SEO plus category placement and attribute completeness."
+    "goal": "Make credit offers convert",
+    "fit": "Weekly-payment engineering and bundle design."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Win Hot Sale or Buen Fin",
+    "fit": "Stock, trucks and installers planned months ahead."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for El Buen Fin and seasonal events."
+    "goal": "Sell televisions in tournament years",
+    "fit": "Size ladder, mounts and football-timed stock."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Spanish customer care, delivery discipline and promises kept."
+    "goal": "Fix warranty complaints",
+    "fit": "Service-network clarity and case tracking."
   },
   {
-    "goal": "Clear end-of-season lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Reach underbanked Mexico",
+    "fit": "Respectful Spanish content and nationwide delivery."
   },
   {
-    "goal": "Expand across Mexico",
-    "fit": "Multi-channel strategy across Elektra, Coppel, Liverpool and Mercado Libre on one catalogue plan."
+    "goal": "Balance Elektra with other channels",
+    "fit": "Prices and financed offers kept coherent."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Mexico Retail Focus",
-    "body": "Elektra shoppers are households comparing specifications, weekly payment terms and delivery options, and we build listings that win that comparison."
+    "title": "Bank-Aware Retail",
+    "body": "We remember a Banco Azteca relationship sits behind the order."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Elektra; we prepare you properly and say so before you spend anything."
+    "title": "Weekly-Payment Fluency",
+    "body": "Offers built from the payment, not the discount headline."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Technical Accuracy",
+    "body": "Model-level specifications verified, never copied between markets."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Heavy-Goods Realism",
+    "body": "Trucks, doorways, installation and damage in every plan."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Hot sale, el buen fin, back-to-school and christmas planned well ahead rather than reactively."
+    "title": "Service Before Scale",
+    "body": "No region widened faster than garantía coverage."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Spanish After-Sales",
+    "body": "Customers answered in their language, quickly."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery and returns — less flattering, more useful."
+    "title": "Kept-Order Economics",
+    "body": "Damage, freight and installation inside the result."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Elektra alongside other Mexico channels, with catalogue and pricing kept in harmony."
+    "title": "Respect for the Customer",
+    "body": "Elektra shoppers treated as households, not a segment label."
   }
 ];
 
@@ -612,77 +622,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Sonido Claro",
-    "sub": "Elektra — audio & TV accessories",
+    "name": "Illustrative: television brand",
+    "sub": "Elektra — screens scenario",
     "img": "/images/elc-acquisition-2.webp",
     "alt": "Wireless headphones beside a closed laptop and phone",
-    "gallery": "Sonido Claro specification rebuild",
-    "challenge": "Strong product, thin content: missing detail and imagery that lost every comparison.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rebuild listings in Spanish with full detail and retail-grade imagery, then plan El Buen Fin stock a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core lines.",
+    "gallery": "Size ladder and spec rebuild",
+    "challenge": "Panels listed with fuzzy resolution and app detail, mounts never attached, tournament demand unplanned.",
+    "services": "Technical catalogue, bundles and peak stock.",
+    "strategy": "Exact specifications, screen-scale graphics, mount bundles and football-timed inventory.",
+    "result": "The intended direction: televisions chosen confidently and delivered before the matches.",
+    "metrics": [
+      {
+        "value": "Clearer",
+        "label": "Specifications"
+      },
+      {
+        "value": "Larger",
+        "label": "Baskets"
+      },
+      {
+        "value": "Earlier",
+        "label": "Peak stock"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: línea blanca maker",
+    "sub": "Elektra — appliances scenario",
+    "img": "/images/lon-case-kitchenary.webp",
+    "alt": "A bright kitchen with red cookware on a gas hob and open shelves",
+    "gallery": "Dimensions and installation fix",
+    "challenge": "Refrigerators returned for doorway fit and washers sold with no installation answer.",
+    "services": "Listing data, logistics and service mapping.",
+    "strategy": "Dimension diagrams, installation terms on the page, packaging upgraded by route.",
+    "result": "The intended direction: fewer failed deliveries and warranty complaints.",
+    "metrics": [
+      {
+        "value": "Fewer",
+        "label": "Failed deliveries"
+      },
+      {
+        "value": "Lower",
+        "label": "Damage"
+      },
+      {
+        "value": "Stronger",
+        "label": "Trust"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: phone accessories range",
+    "sub": "Elektra — mobile scenario",
+    "img": "/images/fur-merchandising.webp",
+    "alt": "A styled living room with a white sofa and armchairs",
+    "gallery": "Compatibility and payment bundles",
+    "challenge": "Cases and chargers listed without model fit, invisible beside the phones they belonged with.",
+    "services": "Catalogue structure and promotion.",
+    "strategy": "Model-level compatibility, bundles financed with handsets, Spanish graphics.",
+    "result": "The intended direction: accessories riding the phone sale instead of trailing it.",
     "metrics": [
       {
         "value": "Higher",
-        "label": "Conversion"
+        "label": "Attachment"
       },
       {
         "value": "Fewer",
-        "label": "Returns"
+        "label": "Wrong-fit returns"
       },
       {
         "value": "Steadier",
-        "label": "Full-price sales"
-      }
-    ]
-  },
-  {
-    "name": "Casa Equipada",
-    "sub": "Elektra — appliances & kitchen",
-    "img": "/images/lon-case-kitchenary.webp",
-    "alt": "A bright kitchen with red cookware on a gas hob and open shelves",
-    "gallery": "Casa Equipada bundle merchandising",
-    "challenge": "Slow variants tying up cash and seasonal moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
-    "metrics": [
-      {
-        "value": "Lower",
-        "label": "Stock age"
-      },
-      {
-        "value": "Higher",
-        "label": "Margin/season"
-      },
-      {
-        "value": "More",
-        "label": "Repeat buyers"
-      }
-    ]
-  },
-  {
-    "name": "Mueble Firme",
-    "sub": "Elektra — furniture",
-    "img": "/images/fur-merchandising.webp",
-    "alt": "A styled living room with a white sofa and armchairs",
-    "gallery": "Mueble Firme room-set imagery",
-    "challenge": "Sales only on deal events, with add-ons unattached and hero lines unavailable in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Add-on attachment, peak availability planning, and promotion timing matched to the retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
-    "metrics": [
-      {
-        "value": "Larger",
-        "label": "Basket size"
-      },
-      {
-        "value": "Steadier",
-        "label": "Full-price mix"
-      },
-      {
-        "value": "Higher",
-        "label": "Peak availability"
+        "label": "Margin"
       }
     ]
   }
@@ -731,7 +741,7 @@ export default function ElektraSellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">Elektra Seller Management</Pill>
               <h1>Elektra Seller Management for Brands in Mexico</h1>
-              <p className="lead">Elektra is a Mexican retail name built on electronics, appliances, furniture and accessible credit, with stores and online shopping serving households well beyond the capital. Its marketplace is curated around those practical, big-ticket categories, where specification clarity and payment terms decide the sale. We prepare brands for that scrutiny and run the Spanish catalogue through Mexico’s peak trading moments.</p>
+              <p className="lead">Elektra belongs to Grupo Salinas, and that explains everything: Banco Azteca branches inside the stores, TV Azteca advertising the offers, Italika motorcycles by the door, and millions of Mexican customers — many of them outside traditional banking — buying televisions, refrigerators, phones and furniture on weekly credit payments. To sell on Elektra is to sell a financed appliance to a household that will visit that store every week. We manage brands with that reality in the foreground.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +791,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Elektra seller challenges we solve</h2>
-            <p className="lead">Elektra rewards brands that fit its curated range architecture and can match its service expectations in Mexico. Most stalled sellers have an onboarding, catalogue or fulfilment problem long before price is the issue.</p>
+            <h2>Elektra is a bank with a shop attached — act accordingly</h2>
+            <p className="lead">Elektra customers commit to a payment schedule, so a vague specification or a failed delivery is not a minor eCommerce hiccup. It is a family paying weekly for something that disappointed them.</p>
           </div>
           <div className="ele-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +817,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Elektra services</h2>
-            <p className="lead">Eight services covering the whole Mexico retail operation. On Elektra, acceptance, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <h2>Our Elektra work: big tickets, weekly payments</h2>
+            <p className="lead">Appliances, electronics, phones, motorcycles and home goods dominate, so our services are weighted toward specification accuracy, installation and after-sales rather than fashion merchandising.</p>
           </div>
           <div className="ele-services-grid">
             {services.map((sv) => (
@@ -819,7 +829,7 @@ export default function ElektraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ele-closing">Selling in Mexico elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider Mexico picture.</p>
+          <p className="ele-closing">Elektra usually complements rather than replaces other Mexican routes — see <Link href="/platforms/">all platforms we support</Link>.</p>
         </div>
       </section>
 
@@ -830,11 +840,11 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery and returns reliability are the two things that most often hold a seller back.</p>
+            <h2>Day-to-day Elektra seller operations</h2>
+            <p className="lead">Seller operations here mean heavy, fragile, financed products arriving intact in cities and towns across Mexico — and somebody answering in Spanish when they do not.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="ele-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Elektra.</p>
+          <p className="ele-closing">The operating backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> service, hardened for heavy goods.</p>
         </div>
       </section>
 
@@ -845,8 +855,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and comparison-led shopping both judge the listing before the shopper does.</p>
+            <h2>Elektra listings for televisions, refrigerators and phones</h2>
+            <p className="lead">A television listing must settle screen size, resolution and apps; a refrigerator, capacity and whether it fits the doorway; a phone, bands, storage and warranty. Elektra content is technical content.</p>
           </div>
           <div className="ele-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +866,7 @@ export default function ElektraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ele-closing">On the last few Mexico brands we took on, most listings had no size, material or delivery detail worth the name. Adding it is usually free conversion and fewer returns.</p>
+          <p className="ele-closing">One wrong dimension on a refrigerator listing can cost a truck journey, a return and a credit customer’s trust.</p>
         </div>
       </section>
 
@@ -867,11 +877,11 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Elektra search &amp; organic visibility</h2>
-            <p className="lead">Elektra discovery mixes site search, category browsing, seasonal edits and promotional events. Keywords alone address one of four.</p>
+            <h2>How Elektra shoppers actually find products</h2>
+            <p className="lead">Shoppers arrive from television offers, store visits and category browsing as much as from search boxes. We make sure the online listing matches the promise they already heard.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="ele-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="ele-closing">Elektra discovery and Google Mexico are different jobs; our web approach lives on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +892,11 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Elektra advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Elektra centre on Hot Sale, El Buen Fin, back-to-school and Christmas and sponsored visibility where eligible. Timing them to the Mexico retail calendar matters more than spend.</p>
+            <h2>Crédito Elektra, Hot Sale and promotional spend</h2>
+            <p className="lead">Crédito Elektra and Banco Azteca financing do the heavy lifting in promotion. Discounts, Hot Sale and Buen Fin mechanics only work when the weekly payment moves enough to notice.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="ele-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="ele-closing">Financed offers still need media discipline — see <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -897,8 +907,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when households comparing specifications, weekly payment terms and delivery options compare. Eight asset types below, in the order they usually matter.</p>
+            <h2>Showing size, power and installation on Elektra</h2>
+            <p className="lead">Nobody should guess whether a washing machine fits a laundry patio. Dimensions, connections, capacity and installation imagery prevent the most expensive returns in Mexican retail.</p>
           </div>
           <div className="ele-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +925,7 @@ export default function ElektraSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="ele-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="ele-closing">Dimension graphics and installation visuals come from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -926,8 +936,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Elektra, presentation clarity, price and service do much of the selling.</p>
+            <h2>Why Elektra baskets stall, and how we unstall them</h2>
+            <p className="lead">Elektra conversion turns on three anxieties: the weekly payment, whether the product is genuinely new and guaranteed, and who installs or services it. We answer all three on the listing.</p>
           </div>
           <div className="ele-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +961,7 @@ export default function ElektraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ele-closing ele-closing-navy">A brand that only trades during El Buen Fin quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="ele-closing ele-closing-navy">A deeper discount that leaves the weekly payment almost unchanged persuades nobody. Engineer the payment.</p>
         </div>
       </section>
 
@@ -962,8 +972,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Delivery, installation and service after the sale</h2>
+            <p className="lead">A bank notices default and complaint patterns. Seller performance at Elektra is read through delivery, installation and service outcomes, so we monitor them like credit risk.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +986,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Mexico retail calendar concentrates around Hot Sale, El Buen Fin, back-to-school and Christmas. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>Elektra peaks: Hot Sale, Buen Fin, World Cup televisions</h2>
+            <p className="lead">Hot Sale in late spring, El Buen Fin in November, Mother’s Day appliances, and television demand whenever Mexico plays. Big-ticket stock cannot be improvised for any of them.</p>
           </div>
           <div className="ele-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +1007,7 @@ export default function ElektraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ele-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating El Buen Fin as a normal week is the common mistake.</p>
+          <p className="ele-closing">Television stock for a tournament summer is decided long before the first match. Elektra peaks reward early freight.</p>
         </div>
       </section>
 
@@ -1008,8 +1018,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Elektra growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable — and approval is never ours to promise.</p>
+            <h2>Launching on Elektra without the usual stalls</h2>
+            <p className="lead">Documentation, technical catalogue, logistics proof, then promotion. Six stages sequenced for financed goods.</p>
           </div>
           <div className="ele-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1030,7 @@ export default function ElektraSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ele-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="ele-closing">Specification, service network and delivery proof first. Promotion amplifies whatever is already true.</p>
         </div>
       </section>
 
@@ -1031,8 +1041,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Elektra services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Elektra support by commercial objective</h2>
+            <p className="lead">Entry, fewer damaged deliveries, or a Hot Sale that actually converts — pick the objective and the work follows.</p>
           </div>
           <div className="ele-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1064,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Elektra</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>What we understand about Grupo Salinas retail</h2>
+            <p className="lead">Grupo Salinas built Elektra for customers other retailers and banks overlooked. We treat that customer with respect and price, write and deliver accordingly.</p>
           </div>
           <div className="ele-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1085,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Elektra results &amp; case studies</h2>
-            <p className="lead">Three brands in Mexico with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Elektra scenarios, labelled as scenarios</h2>
+            <p className="lead">Illustrative scenarios, not client results: typical Elektra problems, the intervention each needs, and what improvement should look like. No invented statistics.</p>
           </div>
           <div className="ele-case-grid">
             {cases.map((c) => (
@@ -1130,8 +1140,8 @@ export default function ElektraSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Elektra FAQs</h2>
-            <p className="lead">Eight questions that come up in most Elektra conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Elektra questions from appliance and electronics brands</h2>
+            <p className="lead">Banco Azteca credit, installation and eligibility raise specific questions. General ones sit on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1140,8 +1150,8 @@ export default function ElektraSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section ele-page final-cta-blue ele-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Elektra</h2>
-          <p className="lead">Book a Elektra audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Put your big-ticket range in front of Elektra buyers</h2>
+          <p className="lead">Want to sell on Elektra? Send the range, Mexican prices and service network you have. We will test the weekly payment, the delivery map and the warranty story before onboarding begins.</p>
           <div className="btn-row ele-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Elektra audit

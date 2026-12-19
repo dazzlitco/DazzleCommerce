@@ -3,23 +3,25 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Submarino Seller Management Agency | Brazil Marketplace Growth",
-  description: "Submarino seller management for brands selling in Brazil: Portuguese listings, CNPJ and tax readiness, campaign and coupon mechanics, catalogue quality and marketplace operations.",
+  description: "Submarino closed into Americanas in July 2024. We migrate Submarino sellers to the Americanas marketplace: catalogue, CNPJ, Pix and frete.",
   alternates: { canonical: "https://dazzlecommerce.com/submarino-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/submarino-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Submarino Seller Management Agency | Brazil Marketplace Growth",
-    description: "Submarino seller management for brands selling in Brazil: Portuguese listings, CNPJ and tax readiness, campaign and coupon mechanics, catalogue quality and marketplace operations.",
+    description: "Submarino closed into Americanas in July 2024. We migrate Submarino sellers to the Americanas marketplace: catalogue, CNPJ, Pix and frete.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Submarino Seller Management Agency | Brazil Marketplace Growth",
-    description: "Submarino seller management for brands selling in Brazil: Portuguese listings, CNPJ and tax readiness, campaign and coupon mechanics, catalogue quality and marketplace operations.",
+    description: "Submarino closed into Americanas in July 2024. We migrate Submarino sellers to the Americanas marketplace: catalogue, CNPJ, Pix and frete.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -29,66 +31,74 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Submarino?",
-    "a": "No. Marketplace acceptance, category access and range fit sit with Submarino, and sellers generally need a Brazilian entity with a CNPJ and the tax registrations to issue nota fiscal invoices; cross-border routes into Brazil are limited and heavily taxed. We prepare the range case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on Submarino today?",
+    "a": "You cannot. Americanas S.A. folded Submarino into Americanas in July 2024 and the Submarino site no longer trades as a separate marketplace. The honest route is the Americanas marketplace, and that is what we set up."
   },
   {
-    "q": "How do Submarino fees work?",
-    "a": "Expect category-dependent commission and possible fulfilment, delivery or campaign costs under the terms offered to you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product — after commission, delivery, returns and taxes — on the actual terms before any range is committed."
+    "q": "What happened to Submarino sellers and listings?",
+    "a": "The brand and operation were consolidated into Americanas. Catalogue data, reviews and reputation should never be assumed to have transferred cleanly; we audit what survives and rebuild the rest."
   },
   {
-    "q": "What do we need for Brazil specifically?",
-    "a": "Plan for a Brazilian entity with a CNPJ and the tax registrations to issue nota fiscal invoices; cross-border routes into Brazil are limited and heavily taxed, Portuguese-language listings and customer care, Brazil's layered taxes — ICMS by state plus federal taxes — and nota fiscal invoicing, and category requirements such as INMETRO or ANVISA rules where they apply. Pricing is a modelling exercise, not a currency conversion. We map the requirements for your range before applying."
+    "q": "What are Americanas seller fees for former Submarino sellers?",
+    "a": "Commissions and any logistics or promotional charges vary by category and agreement, with Brazilian tax and frete on top. There is no Submarino rate card to quote; we model the actual Americanas terms offered."
   },
   {
-    "q": "What categories fit Submarino best?",
-    "a": "Books, media, games, electronics and general merchandise with clear specifications and competitive total cost. Lines outside that fit rarely perform; we will say so before you spend on onboarding, and point you to a better-fitting channel if one exists."
+    "q": "Who is eligible to sell on Americanas?",
+    "a": "Businesses that can invoice in Brazil with CNPJ and nota fiscal, meet product rules and deliver reliably. Foreign brands generally need a Brazilian entity or local partner."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually total-cost and trust clarity: Brazilian shoppers weigh coupon and instalment terms, freight cost and delivery time as much as the product itself. Missing specification detail, thin imagery or unclear delivery and returns terms quietly lose every comparison."
+    "q": "Will my Submarino customers find me on Americanas?",
+    "a": "Only if the brand is present, correctly categorised and searchable there. Relaunch visibility, current imagery and flawless early orders do the work redirects cannot."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Submarino, but delivery coverage and returns handling set the bar shoppers judge you by, region by region. We coordinate operations so the promise on the listing is the service delivered, and returns are costed into pricing from the start."
+    "q": "Do Submarino reviews transfer to Americanas?",
+    "a": "Do not count on it. Plan as if reputation is re-earned, and treat early Americanas orders and atendimento as brand capital."
   },
   {
-    "q": "Who owns the Submarino account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "What replaces Submarino promotions?",
+    "a": "Americanas app campaigns, cupons, Pix discounts, cartão parcelado and the big Brazilian peaks — Dia do Consumidor, Mães, Namorados, Black Friday and Natal."
   },
   {
-    "q": "Can you run Submarino alongside Americanas, Mercado Livre and Amazon.com.br?",
-    "a": "Yes. One Portuguese catalogue and stock pool can serve several channels in Brazil, with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Should former Submarino sellers also consider Mercado Livre or Amazon.com.br?",
+    "a": "Often yes. Americanas inherits much of the old audience, but the right Brazilian mix depends on category, frete and margin, and we will say so plainly."
+  },
+  {
+    "q": "Can Americanas stores help former Submarino sellers?",
+    "a": "Where marketplace and category rules allow, store collection and the physical network are advantages Submarino never really offered. They can shorten delivery in many cities, provided stock data and packaging are accurate enough for a customer journey to a real counter."
+  },
+  {
+    "q": "What should we do with old Submarino content and imagery?",
+    "a": "Audit it, do not worship it. Bestseller data and good photography may travel; dated packshots, old taxonomy and promotional copy from a closed site should be rebuilt for Americanas categories, app browsing and current Brazilian Portuguese."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Brazil",
-    "label": "National e-commerce reach"
+    "value": "July 2024",
+    "label": "Submarino folded in"
   },
   {
     "icon": "fa-solid fa-ticket",
-    "value": "Coupon-led",
-    "label": "Promotion-savvy shoppers"
+    "value": "Americanas",
+    "label": "The surviving marketplace"
   },
   {
     "icon": "fa-solid fa-truck",
-    "value": "State by state",
-    "label": "Freight & delivery"
+    "value": "Rebuilt",
+    "label": "Catalogue & reputation"
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "value": "Steadier",
-    "label": "Peak sell-through"
+    "value": "Brazil-wide",
+    "label": "Stores and delivery"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: selling on Submarino generally needs a Brazilian entity with a CNPJ and local tax registration — cross-border routes are limited, and acceptance and category access sit with the marketplace",
-  "Catalogue written in Portuguese for shoppers comparing price, coupon terms, instalments and freight, with delivery estimates kept honest by region",
-  "Pricing modelled after commission, freight, returns and Brazilian taxes, so a busy Black Friday is also a profitable one"
+  "Honest starting point: Submarino closed into Americanas in July 2024, so we migrate sellers rather than pretend otherwise",
+  "Catalogue, images and product data salvaged where possible, rebuilt for Americanas categories where not",
+  "CNPJ, nota fiscal, frete, Pix and parcela economics set up for the marketplace that actually trades"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -96,63 +106,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Submarino with a generic deck and no category-fit, entity or tax case, then hearing nothing back."
+    "title": "Paying for a closed platform",
+    "body": "Agencies and old contracts still promising Submarino growth after July 2024."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Entity & tax gaps",
-    "body": "Missing local entity, tax registration or invoicing setup stalling seller approval in Brazil."
+    "title": "Listings that redirect nowhere useful",
+    "body": "Customers and search traffic landing in a store where your range is absent."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Listings not in Portuguese",
-    "body": "Machine-translated titles instead of the product terms Brazilian shoppers actually type."
+    "title": "Reviews left behind",
+    "body": "Years of Submarino reputation not automatically present on Americanas."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Thin image sets beside rich retail content, quietly losing every comparison."
+    "title": "Catalogue in the wrong taxonomy",
+    "body": "Book-and-tech era data forced into a generalist store’s aisles."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during Black Friday and deal events because full-price listings never earned visibility."
+    "title": "Old promotional habits",
+    "body": "Submarino coupon instincts applied to Americanas app and Pix mechanics."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery promises broken",
-    "body": "Delivery times and costs that do not match what the listing promised, region by region."
+    "title": "Tax and account loose ends",
+    "body": "CNPJ, nota fiscal and seller records tangled between old and new operations."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Peak season missed",
-    "body": "Black Friday and the rest of the calendar arriving with no stock, content or promo plan."
+    "title": "Frete promises from another era",
+    "body": "Delivery terms that no longer match Americanas logistics or regions."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Returns and failed deliveries unplanned in pricing, discovered after the season."
+    "title": "Images dated by a decade",
+    "body": "Submarino-era packshots beside current Americanas brands."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Product and delivery questions answered late, or not in Portuguese at all."
+    "title": "Customers never told",
+    "body": "Loyal buyers searching the old name and finding rivals instead."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero products out of stock in peak while slow variants tie up the warehouse."
+    "title": "Range built for narrower shelves",
+    "body": "Categories that thrived on Submarino needing repositioning in a bigger store."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-line products never marked down or re-presented, cash stuck in old stock."
+    "title": "First orders treated casually",
+    "body": "New reputation damaged before it has a chance to form."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Accessories unattached",
-    "body": "Accessories, consumables and add-ons never merchandised with the main product."
+    "title": "Migration delayed every quarter",
+    "body": "Competitors taking the Americanas shelf your range should occupy."
   }
 ];
 
@@ -162,55 +172,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Submarino Account Management",
-    "body": "Onboarding case, entity and tax readiness, range planning and the weekly trading rhythm once you are live.",
+    "title": "Submarino Exit & Asset Audit",
+    "body": "What catalogue, data, images and customer equity can be salvaged.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Portuguese titles, specifications and imagery completed to retail standard."
+    "title": "Americanas Marketplace Onboarding",
+    "body": "CNPJ, tax, documentation and category approval."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Submarino SEO & Discovery",
-    "body": "Keyword research for how Brazilian shoppers search products and specifications.",
+    "title": "Catalogue Rebuild in Portuguese",
+    "body": "Taxonomy, attributes, medidas, voltagem and garantia redone.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Black Friday and deal events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Americanas Discovery",
+    "body": "Categories, app browsing and search matched to the bigger store.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Black Friday, Dia do Consumidor, Dia das Mães, Natal and back-to-school planned with stock ready."
+    "title": "Pix, Parcela & Cupom Promotion",
+    "body": "Current Americanas mechanics, modelled by margin."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery, dimension graphics and content that survives comparison.",
+    "title": "Creative Refresh",
+    "body": "Current imagery and Portuguese graphics for a new shopfront.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, accessory attachment and availability that complete baskets.",
+    "title": "Reputation Rebuilding",
+    "body": "Flawless early orders, review care and atendimento.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by product and season, plus a route across Brazilian retail channels.",
+    "title": "Brazilian Channel Advice",
+    "body": "Where Americanas sits beside Mercado Livre and others.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -220,114 +230,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Salvage Audit",
     "items": [
-      "Keyword research from Brazilian shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance requirement mapping"
+      "Product data, images and bestsellers worth carrying over",
+      "Dead lines and dated content left behind deliberately",
+      "Customer and category equity assessed honestly"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Rebuilt Listings",
     "items": [
-      "Portuguese titles with brand, model and key specification clear",
-      "Full dimensions, capacity, materials and compatibility detail",
-      "Warranty, delivery and what's-in-the-box information",
-      "Copy written for shoppers comparing across Brazilian retail"
+      "Brazilian Portuguese titles for Americanas taxonomy",
+      "Medidas, voltagem, material and garantia complete",
+      "Delivery and retira em loja expectations current",
+      "Gift and occasion detail where the store rewards it"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "New Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity",
-      "Category placement matched to Submarino's range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core products versus promotional heroes"
+      "Generalist categories chosen, not inherited",
+      "Tech, home, beauty and gifting placed correctly",
+      "Sets and accessories for app-led baskets",
+      "Seasonal lines separated from the core"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Reputation Care",
     "items": [
-      "Sell-through tracking by product, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Early reviews read and answered daily",
+      "Returns traced to migration data errors",
+      "Slow lines repriced through Pix and parcela",
+      "Catalogue refreshed for each Americanas peak"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, entity and tax readiness, range presentation",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across Brazilian retail"
+    "Dispatch and stock accuracy from the first Americanas order",
+    "Nota fiscal correct, old account loose ends closed",
+    "Regional delivery and store collection watched"
   ],
   [
-    "Customer service coordination in Portuguese within retail response standards",
-    "Operational monitoring — dispatch, delivery and ratings",
-    "Returns handling and root-cause tracking by product"
+    "Portuguese atendimento worthy of Submarino’s old reputation",
+    "Damage, returns and garantia cases tracked",
+    "App campaign orders staffed properly"
   ],
   [
-    "Promotion and deal-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Consumidor, Mães, Namorados and Black Friday calendars aligned",
+    "Reporting on kept orders and new reputation",
+    "Weekly fixes ranked by trust at risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Brazilian shopper search behaviour",
-    "Title optimization with product and specification terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Americanas categories and filters before old Submarino keywords",
+    "Brazilian terms current shoppers actually type",
+    "Attributes complete for a generalist store"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Mobile and app-first titles and first images",
+    "New reviews earned through flawless fulfilment",
+    "Gift and seasonal terms refreshed in season"
   ],
   [
-    "Price position against comparable Brazilian ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Brazil marketplaces and retailers"
+    "Brand searches landing on live Americanas listings",
+    "Sets surfaced for occasion baskets",
+    "Redirect-era dead ends tidied where possible"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Deal-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "Pix discounts and parcelas modelled as separate levers",
+    "App cupons and sponsored visibility where available",
+    "Relaunch offers that reintroduce the brand"
   ],
   [
-    "Campaign timing built around Black Friday, Dia do Consumidor, Dia das Mães, Natal and back-to-school",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Dia do Consumidor, Namorados and Black Friday by intent",
+    "Frete incentives only where geography allows",
+    "Gift-season bundles with delivery certainty"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Submarino and other Brazilian channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Margin after tax, frete, damage and returns",
+    "Spend weighed across Brazilian marketplaces",
+    "Judged on kept orders and repeat buyers"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch and delivery performance tracking"
+    "New-account ratings and complaints read daily at first",
+    "Tax, listing and document flags cleared fast",
+    "Delivery performance by state and carrier"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by product and season",
-    "Pricing monitoring across Brazilian competitors"
+    "Damage and returns by migration-era cause",
+    "Garantia case ageing watched closely",
+    "Stock age before Black Friday"
   ],
   [
-    "Tax, invoicing and product-data maintenance",
-    "Black Friday and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "CNPJ and nota fiscal obligations current",
+    "Americanas campaign and holiday awareness",
+    "Exceptions with owners, not nostalgia"
   ]
 ];
 
@@ -378,107 +388,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and capacity graphics that prevent returns",
-    "Specification and what's-in-the-box visuals",
-    "Lifestyle context for home and lifestyle lines"
+    "Current packshots replacing Submarino-era imagery",
+    "Scale and material detail in Portuguese",
+    "Tech connections, compatibility and in-the-box shots",
+    "Home and beauty presentation for a generalist store"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Black Friday and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led products"
+    "Gift-ready images for Mães, Namorados and Natal",
+    "Medidas and voltagem graphics where needed",
+    "App-thumbnail clarity tested on phones",
+    "Brand story reintroduced without pretending nothing changed"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Specification check",
-  "Delivery check",
-  "Repeat purchase"
+  "Old customer searches",
+  "Finds you on Americanas",
+  "Pays by Pix or parcela",
+  "Trust rebuilt"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Recognition",
     "items": [
-      "Price against comparable Brazilian ranges",
-      "Range architecture, core products beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Brand findable in the new store",
+      "Range familiar, presentation current",
+      "Relaunch offers with a reason"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Confidence",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, dimension and compatibility clarity",
-      "Stock availability kept honest in peak"
+      "Complete Portuguese product data",
+      "Garantia and delivery honest",
+      "Early reviews earned properly"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Payment Choice",
     "items": [
-      "Ratings and responsive local-language customer care",
-      "Delivery promises kept, region by region",
-      "Warranty and returns process explained before purchase"
+      "Pix discount for cash buyers",
+      "Parcelas for considered purchases",
+      "Cupons without margin panic"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Return Visits",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Accessory and consumable replenishment",
-      "Quality that earns the second purchase"
+      "Americanas app habits and occasions",
+      "Service worthy of the old name",
+      "Seasonal ranges worth coming back for"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Entity & catalogue",
-  "Catalogue ready",
-  "Season launch",
-  "Black Friday peak",
-  "Post-peak"
+  "Closure audit",
+  "Salvage assets",
+  "Americanas rebuild",
+  "Relaunch",
+  "Black Friday",
+  "Reputation review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Brazilian Retail Calendar",
+    "title": "The Calendar You Inherit",
     "items": [
-      "Black Friday, Dia do Consumidor, Dia das Mães, Natal and back-to-school planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Dia do Consumidor and app campaigns",
+      "Mães, Namorados and gifting seasons",
+      "Black Friday brasileira and Natal"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Current Mechanics",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by product, not blanket cuts",
-      "Price monitoring across Brazilian channels during events"
+      "Pix, parcela and cupom levers chosen deliberately",
+      "Relaunch visibility separated from everyday trading",
+      "Price integrity across Brazilian channels"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Peak Operations",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-product support inside event traffic"
+      "Freight and stock booked months ahead",
+      "Regional delivery beyond the Sudeste",
+      "Atendimento staffed for app surges"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Peak",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Kept orders and new reviews together",
+      "Which old customers found you again",
+      "Range lessons for the bigger store"
     ]
   }
 ];
@@ -488,111 +498,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, entity and tax setup, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Closure Audit",
+    "body": "Confirm accounts, assets, tax loose ends and what survives."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Portuguese keyword research, competitor range analysis, plus a margin model with fees, delivery and taxes in it."
+    "title": "Americanas Setup",
+    "body": "CNPJ, nota fiscal, documents and category approval."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the Brazilian retail calendar, with named owners and target metrics."
+    "title": "Catalogue Rebuild",
+    "body": "Taxonomy, Portuguese data and creative redone."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before pushing promotions."
+    "title": "Careful Relaunch",
+    "body": "Core range live, early orders made flawless."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Deal events and visibility timed to peak, scaled into demand."
+    "title": "Seasonal Trading",
+    "body": "Consumidor, gifting, Black Friday and Natal."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent Brazilian channels."
+    "title": "Grow in the Bigger Store",
+    "body": "Categories widened where reputation allows."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — entity, tax, range-fit case, catalogue and compliance file."
+    "goal": "You sold on Submarino and stalled",
+    "fit": "Asset audit and Americanas migration."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, imagery and variants."
+    "goal": "You planned Submarino, then it closed",
+    "fit": "Honest Americanas entry instead."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Submarino SEO plus category placement and attribute completeness."
+    "goal": "Reviews and traffic were lost",
+    "fit": "Reputation rebuilding and brand discovery."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Catalogue does not fit Americanas",
+    "fit": "Taxonomy and Portuguese data rebuild."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for Black Friday and the wider calendar."
+    "goal": "Win Black Friday in the new store",
+    "fit": "Freight, stock and Pix offers early."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Portuguese customer care, delivery discipline and service promises kept."
+    "goal": "Reach beyond the Sudeste",
+    "fit": "Regional delivery and store collection."
   },
   {
-    "goal": "Clear end-of-line products",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Keep old customers",
+    "fit": "Relaunch communication and flawless service."
   },
   {
-    "goal": "Expand across Brazil",
-    "fit": "Multi-channel strategy across Submarino, Americanas, Mercado Livre and Amazon.com.br on one catalogue plan."
+    "goal": "Choose the right Brazilian mix",
+    "fit": "Americanas beside rivals, coherently priced."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Brazilian Retail Focus",
-    "body": "Submarino shoppers weigh coupon and instalment terms, freight cost and delivery time, and we build listings that win that comparison."
+    "title": "We Tell You It Closed",
+    "body": "No retainer built on a platform that stopped trading in 2024."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Acceptance",
-    "body": "Acceptance sits with Submarino and local entity and tax setup comes first; we prepare you properly and say so before you spend anything."
+    "title": "Migration Craft",
+    "body": "Assets salvaged, taxonomy rebuilt, reputation re-earned."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Brazilian Tax Realism",
+    "body": "CNPJ, nota fiscal and ICMS handled from day one."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Portuguese Properly",
+    "body": "Current listings for current Americanas shoppers."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Black Friday, Dia do Consumidor, Dia das Mães, Natal and back-to-school planned well ahead rather than reactively."
+    "title": "Pix and Parcela Fluency",
+    "body": "Payment levers modelled separately."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Regional Logistics",
+    "body": "Frete and delivery planned state by state."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery, returns and taxes — less flattering, more useful."
+    "title": "Reputation Protection",
+    "body": "Early orders treated as brand capital."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Submarino alongside Americanas, Mercado Livre and Amazon.com.br, with catalogue and pricing kept in harmony."
+    "title": "Channel Honesty",
+    "body": "Americanas recommended only where it fits."
   }
 ];
 
@@ -612,77 +622,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Página Viva",
-    "sub": "Submarino — books & media accessories",
+    "name": "Illustrative: former Submarino tech seller",
+    "sub": "Americanas — migration scenario",
     "img": "/images/case-vac-vacuums.webp",
     "alt": "Black over-ear headphones on a bright yellow background",
-    "gallery": "Página Viva catalogue rebuild",
-    "challenge": "Thin listings with no edition, format or compatibility detail, invisible beside established Brazilian sellers.",
-    "services": "Catalogue, imagery and peak planning.",
-    "strategy": "Rebuild listings in Portuguese with complete attributes and retail-grade imagery, then plan Dia do Consumidor and Black Friday stock ahead.",
-    "result": "Conversion and peak sell-through up, with returns down on core products.",
+    "gallery": "Catalogue and taxonomy rebuild",
+    "challenge": "Strong electronics range stranded when Submarino folded in, data built for narrower shelves.",
+    "services": "Asset audit, Americanas onboarding and creative.",
+    "strategy": "Rebuilt categories, compatibility data, Pix and parcela offers, careful relaunch.",
+    "result": "The intended direction: old customers finding the brand again in the bigger store.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Live",
+        "label": "On Americanas"
       },
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "Clearer",
+        "label": "Categories"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price sales"
+        "value": "Rebuilt",
+        "label": "Reviews"
       }
     ]
   },
   {
-    "name": "Beleza Pura",
-    "sub": "Submarino — beauty & personal care",
+    "name": "Illustrative: books and gifts range",
+    "sub": "Americanas — gifting scenario",
     "img": "/images/bty-conversion.webp",
     "alt": "Three skincare products arranged on a white table",
-    "gallery": "Beleza Pura coupon strategy",
-    "challenge": "Sales only when coupons ran, because full-price listings never earned search visibility.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Portuguese keyword rebuild, attribute completion and coupon depth modelled against net margin instead of headline revenue.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
+    "gallery": "Occasion repositioning",
+    "challenge": "Submarino-era gift lines with dated imagery and no app-season planning.",
+    "services": "Creative refresh, seasonal trading and operations.",
+    "strategy": "Gift-ready presentation, Mães and Namorados calendars, delivery certainty.",
+    "result": "The intended direction: occasions carrying a range nostalgia cannot.",
     "metrics": [
       {
-        "value": "Lower",
-        "label": "Stock age"
+        "value": "Stronger",
+        "label": "Gifting"
       },
       {
-        "value": "Higher",
-        "label": "Margin/season"
+        "value": "Current",
+        "label": "Imagery"
       },
       {
-        "value": "More",
-        "label": "Repeat buyers"
+        "value": "Steadier",
+        "label": "Peaks"
       }
     ]
   },
   {
-    "name": "Moda Sul",
-    "sub": "Submarino — fashion basics",
+    "name": "Illustrative: home brand that missed Submarino",
+    "sub": "Americanas — new entry scenario",
     "img": "/images/fsh-hero.webp",
     "alt": "Rails of colourful garments in a fashion boutique",
-    "gallery": "Moda Sul seasonal range edit",
-    "challenge": "Size and colour variants poorly structured, returns climbing and seasonal drops arriving late.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Variant architecture rebuilt the way Brazilian shoppers filter, size guidance in Portuguese, and seasonal ranges planned a quarter out.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
+    "gallery": "Honest first marketplace",
+    "challenge": "A brand budgeted for Submarino after closure, unsure where its customer went.",
+    "services": "Channel advice, tax setup and catalogue.",
+    "strategy": "Americanas entry with medidas, frete mapping and first-home sets.",
+    "result": "The intended direction: money spent on a trading marketplace, not a memory.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Honest",
+        "label": "Channel choice"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Ready",
+        "label": "Tax & frete"
       },
       {
-        "value": "Higher",
-        "label": "Peak availability"
+        "value": "Calmer",
+        "label": "Launch"
       }
     ]
   }
@@ -730,8 +740,8 @@ export default function SubmarinoSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Submarino Seller Management</Pill>
-              <h1>Submarino Seller Management for Brands Selling in Brazil</h1>
-              <p className="lead">Submarino is a long-standing Brazilian e-commerce name — books, media, games, electronics and a broad general range — trading within the Americanas group. Its shoppers are promotion-savvy, coupon-aware and quick to compare against every other Brazilian marketplace. Standing out takes Portuguese catalogue content built for Brazilian search, pricing that holds up after tax and freight, and campaign timing that matches how Brazil actually shops. That is the work we do.</p>
+              <h1>Submarino Sellers: Your Route Into the Americanas Marketplace</h1>
+              <p className="lead">Plainly first: you can no longer sell on Submarino. Americanas S.A. folded the Submarino brand and site into Americanas in July 2024, ending a pioneer of Brazilian eCommerce — books, games, electronics and the famous Submarino service culture included. Any agency still selling you Submarino onboarding is selling a closed shop. What we do instead is move former Submarino sellers, and brands that wanted that customer, into the Americanas marketplace properly: catalogue, tax, frete, Pix and reputation rebuilt rather than assumed.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -781,8 +791,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Submarino seller challenges we solve</h2>
-            <p className="lead">Submarino rewards brands that fit its books, media, games, electronics and general merchandise architecture and can match local service expectations in Brazil. Most stalled sellers have an entity, tax, catalogue or delivery problem long before price is the issue.</p>
+            <h2>Submarino is gone — here is what sellers do now</h2>
+            <p className="lead">The problems now are migration problems: dead listings, lost reviews, customers searching a brand that redirects, and ranges built for Submarino’s book-and-tech shopper landing in a broader Americanas store.</p>
           </div>
           <div className="sub-prob-grid">
             {problems.map((pr) => (
@@ -807,8 +817,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Submarino services</h2>
-            <p className="lead">Eight services covering the whole Brazilian operation. On Submarino, acceptance, local setup, specification depth and delivery capability gate everything else, so that is where the work starts.</p>
+            <h2>Migration services for former Submarino sellers</h2>
+            <p className="lead">Audit what survives, rebuild for Americanas categories, and trade the new account with Brazilian tax, freight and payment reality in the plan.</p>
           </div>
           <div className="sub-services-grid">
             {services.map((sv) => (
@@ -819,7 +829,7 @@ export default function SubmarinoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sub-closing">Selling in Brazil elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider Brazilian picture.</p>
+          <p className="sub-closing">Americanas may not be the only Brazilian home for the range — see <Link href="/platforms/">all platforms we support</Link> before deciding.</p>
         </div>
       </section>
 
@@ -830,11 +840,11 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and delivery reliability, region by region, are the two things that most often hold a seller back.</p>
+            <h2>Running the Americanas account that replaced Submarino</h2>
+            <p className="lead">Americanas combines a huge physical store network with its marketplace, so retira em loja, regional delivery and Portuguese atendimento shape daily operations.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="sub-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Submarino.</p>
+          <p className="sub-closing">The operating backbone is our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to a migration.</p>
         </div>
       </section>
 
@@ -845,8 +855,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because acceptance and specification-led comparison in Portuguese both judge the listing before the shopper does.</p>
+            <h2>Rebuilding a Submarino catalogue for Americanas</h2>
+            <p className="lead">Submarino product data rarely transfers cleanly. Titles, categories, attributes, images and garantia terms are rebuilt for Americanas taxonomy in Brazilian Portuguese.</p>
           </div>
           <div className="sub-ops-grid">
             {catalogCards.map((c) => (
@@ -856,7 +866,7 @@ export default function SubmarinoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sub-closing">On the last few Brazilian brands we took on, most listings had no delivery, warranty or full specification information. Adding it is usually free conversion and fewer returns.</p>
+          <p className="sub-closing">Copying Submarino titles into Americanas taxonomy buries products in the wrong aisles of a much bigger store.</p>
         </div>
       </section>
 
@@ -867,11 +877,11 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Submarino search &amp; organic visibility</h2>
-            <p className="lead">Submarino discovery mixes site search, category browsing, deal events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Discovery on Americanas after the consolidation</h2>
+            <p className="lead">Americanas shoppers browse a general store — home, tech, beauty, groceries-adjacent lines and gifts — not Submarino’s narrower shelves. Placement must be rethought, not copied.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="sub-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="sub-closing">Americanas search and Google Brasil reward different work; our web method is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -882,11 +892,11 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Submarino advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Submarino centre on Black Friday, deal events and sponsored visibility where eligible. Timing them to the Brazilian retail calendar matters more than spend.</p>
+            <h2>Americanas promotions, Pix and cupons</h2>
+            <p className="lead">Pix discounts, cartão parcelado, cupons, app-led offers and Black Friday mechanics replace the old Submarino promotional habits.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="sub-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="sub-closing">App cupons and Black Friday media need a plan — see <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -897,8 +907,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in Brazilian retail comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Creative refreshed for a new shopfront</h2>
+            <p className="lead">A new shopfront deserves current imagery: true scale, Portuguese graphics and gift-ready presentation for Americanas occasions.</p>
           </div>
           <div className="sub-tiles-grid">
             {creativeTiles.map((t) => (
@@ -915,7 +925,7 @@ export default function SubmarinoSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="sub-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="sub-closing">Refreshed Portuguese creative comes from our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> team.</p>
         </div>
       </section>
 
@@ -926,8 +936,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Submarino, specification clarity, total cost and delivery do much of the selling.</p>
+            <h2>Keeping Submarino customers through the move</h2>
+            <p className="lead">Former Submarino customers were loyal to service. Keeping them means flawless first orders, honest delivery and reviews earned again from zero where necessary.</p>
           </div>
           <div className="sub-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -951,7 +961,7 @@ export default function SubmarinoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sub-closing sub-closing-navy">A brand that only trades during Black Friday quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="sub-closing sub-closing-navy">Reviews do not always travel with a brand. Early Americanas orders must be boringly perfect.</p>
         </div>
       </section>
 
@@ -962,8 +972,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance, tax and invoicing accuracy and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Seller health on Americanas, from day one</h2>
+            <p className="lead">New seller reputation is fragile. Dispatch, nota fiscal, damage and complaint handling are watched closely from the first order.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -976,8 +986,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Brazilian retail calendar concentrates around Black Friday, Dia do Consumidor, Dia das Mães, Natal and back-to-school. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>The Americanas calendar former Submarino sellers inherit</h2>
+            <p className="lead">Dia do Consumidor, Dia das Mães, Dia dos Namorados, Black Friday and Natal, plus Americanas app campaigns through the year.</p>
           </div>
           <div className="sub-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -997,7 +1007,7 @@ export default function SubmarinoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sub-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday as a normal week is the common mistake.</p>
+          <p className="sub-closing">Black Friday freight and stock are booked months ahead, migration or no migration.</p>
         </div>
       </section>
 
@@ -1008,8 +1018,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Submarino growth process</h2>
-            <p className="lead">Six steps. Entity and tax setup, acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>Migration in six honest stages</h2>
+            <p className="lead">Confirm what closed, salvage the assets, rebuild, launch, then grow. Six stages with no nostalgia tax.</p>
           </div>
           <div className="sub-steps-grid">
             {steps.map((st) => (
@@ -1020,7 +1030,7 @@ export default function SubmarinoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sub-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="sub-closing">Close the old chapter cleanly, then build the Americanas account as if reputation starts today. It largely does.</p>
         </div>
       </section>
 
@@ -1031,8 +1041,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Submarino services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Help by where your Submarino business stands</h2>
+            <p className="lead">Stranded seller, delayed migrant or new brand wanting that audience — the starting point decides the work.</p>
           </div>
           <div className="sub-compare-head">
             <h4>Business goal</h4>
@@ -1054,8 +1064,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Submarino</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why we will not pretend Submarino still trades</h2>
+            <p className="lead">Honesty about a closed platform is the first service. The rest is Brazilian marketplace craft: tax, frete, Portuguese and reputation.</p>
           </div>
           <div className="sub-why-grid">
             {whyUs.map((w) => (
@@ -1075,8 +1085,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Submarino results &amp; case studies</h2>
-            <p className="lead">Three brands in Brazil with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Migration scenarios, clearly illustrative</h2>
+            <p className="lead">Illustrative migration scenarios only. No invented clients, no precise recovery statistics, and certainly no Submarino results from a site that no longer trades.</p>
           </div>
           <div className="sub-case-grid">
             {cases.map((c) => (
@@ -1130,8 +1140,8 @@ export default function SubmarinoSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Submarino FAQs</h2>
-            <p className="lead">Eight questions that come up in most Submarino conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Submarino and Americanas questions, answered straight</h2>
+            <p className="lead">Closure, eligibility and Americanas fees raise the questions below. General matters are on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1140,8 +1150,8 @@ export default function SubmarinoSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section sub-page final-cta-blue sub-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Submarino</h2>
-          <p className="lead">Book a Submarino audit. We will review entity and tax readiness, onboarding, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Move the business, keep the customers</h2>
+          <p className="lead">If you used to sell on Submarino — or planned to — send your old range and Brazilian paperwork. We will map the honest route into Americanas and what can be salvaged.</p>
           <div className="btn-row sub-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Submarino audit
