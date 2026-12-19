@@ -1,0 +1,3 @@
+/* Page-specific CSS for /how-we-work/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+.striped-table tbody tr:nth-child(even) { background: var(--bg-softer); }

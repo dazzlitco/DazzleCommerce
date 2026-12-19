@@ -1,0 +1,19 @@
+/* Page-specific CSS for // — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+.trust-badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
+.trust-badge { display: flex; gap: 14px; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.tb-icon { flex-shrink: 0; width: 40px; height: 40px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.05rem; }
+.trust-badge h3 { font-size: 1rem; margin-bottom: 0.25rem; }
+.trust-badge p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.brand-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 40px; margin-top: 20px; }
+.brand-word { font-size: 1.35rem; font-weight: 800; color: #111827; letter-spacing: 0.01em; }
+.brand-word:hover { color: var(--navy); text-decoration: none; }
+.service-card { position: relative; display: block; text-decoration: none; }
+.service-card:hover { border-color: var(--blue); }
+.card-arrow { position: absolute; right: 18px; bottom: 16px; color: var(--blue); font-weight: 800; font-size: 1.1rem; }
+.stat-grid-2 { grid-template-columns: repeat(2, 1fr); margin-top: 20px; }
+.stat-dark { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.18); }
+.stat-dark span { color: #c6d2e4; }
+@media (max-width: 600px) {
+  .trust-badges { grid-template-columns: 1fr; }
+}

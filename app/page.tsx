@@ -1,3 +1,4 @@
+import "./page.css";
 import Image from "next/image";
 import { Pill } from "@/components/Pill";
 import Link from "next/link";

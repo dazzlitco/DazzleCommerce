@@ -1,0 +1,8 @@
+/* Page-specific CSS for /case-studies/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Case Studies: industry cards are a row — tinted icon tile left, text left. */
+.industry-card { display: flex; align-items: center; justify-content: center; gap: 16px; text-align: left; }
+.industry-icon { display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 12px; font-size: 1.75rem; flex-shrink: 0; }
+.industry-card h3 { font-size: 1.25rem; font-weight: 800; color: var(--navy); margin: 0 0 0.25rem; }
+.industry-card p { margin: 0; }
