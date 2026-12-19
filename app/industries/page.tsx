@@ -4,6 +4,7 @@ import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
 import PlatformLogo, { type PlatformLogoKey } from "../../components/PlatformLogo";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Industries We Serve | eCommerce Agency by Category",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "eCommerce agency work by industry: fashion, beauty, wellness, home, electronics, food, sports, jewelry, automotive and B2B. Ten categories, ten playbooks.",
   alternates: { canonical: "https://dazzlecommerce.com/industries/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/industries/",

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Website Design Melbourne | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "eCommerce website design, build and SEO for Melbourne and Victorian brands. Shopify and BigCommerce builds, same-day metro delivery, marketplace growth.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-agency-melbourne/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-agency-melbourne/",

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 /*
  * Beauty & Cosmetics — /beauty-ecommerce-agency/
@@ -69,6 +70,7 @@ export const metadata: Metadata = {
     "Beauty and cosmetics eCommerce agency for routine-led merchandising, education content, UGC, paid media, conversion and replenishment across every channel.",
   alternates: { canonical: "https://dazzlecommerce.com/beauty-ecommerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/beauty-ecommerce-agency/",

@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 /*
  * Food & Beverage — /food-beverage-ecommerce-agency/
@@ -79,6 +80,7 @@ export const metadata: Metadata = {
     "Food and beverage eCommerce agency for subscription and replenishment, consumption-led merchandising, paid media, conversion and freshness-aware delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/food-beverage-ecommerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/food-beverage-ecommerce-agency/",

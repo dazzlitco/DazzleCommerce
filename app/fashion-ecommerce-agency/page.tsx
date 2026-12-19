@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 /*
  * Fashion & Apparel — /fashion-ecommerce-agency/
@@ -50,6 +51,7 @@ export const metadata: Metadata = {
     "Fashion and apparel eCommerce agency for collection merchandising, SEO, paid media, fit-led conversion and retention across your store and marketplaces.",
   alternates: { canonical: "https://dazzlecommerce.com/fashion-ecommerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/fashion-ecommerce-agency/",

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Agency Canada | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Canadian eCommerce agency running store management, marketplace growth, SEO, PPC, CRO and retention, plus cross-border US selling. Book a growth call.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-agency-canada/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-agency-canada/",

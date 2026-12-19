@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Agency Australia | Dazzle Commerce",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "eCommerce agency for Australian brands - the national picture on marketplaces, freight and demand. City-level work starts with our Sydney page.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-agency-australia/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-agency-australia/",

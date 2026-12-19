@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Web Design Agency in Dubai | Dazzle Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "eCommerce web design, development and growth for Dubai and UAE brands - storefront builds, Amazon.ae and Noon, Arabic and English, COD done right.",
   alternates: { canonical: "https://dazzlecommerce.com/ecommerce-agency-dubai/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ecommerce-agency-dubai/",

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Pill } from "@/components/Pill";
 import FaqAccordion from "@/components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "B2B & Wholesale eCommerce Agency | Growth",
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     canonical: "https://dazzlecommerce.com/b2b-wholesale-ecommerce-agency/",
   },
   openGraph: {
+    images: ogDefaultImages,
     locale: "en_US",
     siteName: "Dazzle Commerce",
     title: "B2B & Wholesale eCommerce Agency | Growth",

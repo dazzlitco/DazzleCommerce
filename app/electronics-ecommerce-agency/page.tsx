@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 /*
  * Electronics & Technology — /electronics-ecommerce-agency/
@@ -72,6 +73,7 @@ export const metadata: Metadata = {
     "Electronics & technology eCommerce agency for tech brands and retailers: specification data, comparison experience, acquisition, conversion and accessory lifecycle built for buyers who compare before they commit.",
   alternates: { canonical: "https://dazzlecommerce.com/electronics-ecommerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/electronics-ecommerce-agency/",
