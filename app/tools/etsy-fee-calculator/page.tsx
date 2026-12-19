@@ -158,7 +158,7 @@ const faqs: Faq[] = [
 
 export default function EtsyFeeCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tef-page tef-hero" id="tef-hero">
         <div className="container">
@@ -391,6 +391,6 @@ export default function EtsyFeeCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

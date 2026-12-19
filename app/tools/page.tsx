@@ -452,7 +452,7 @@ const whyChecks = [
 
 export default function ToolsIndexPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tli-page tli-hero" id="tli-hero">
         <div className="container">
@@ -734,6 +734,6 @@ export default function ToolsIndexPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

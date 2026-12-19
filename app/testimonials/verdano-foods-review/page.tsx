@@ -123,7 +123,7 @@ const storyCards: {
 
 export default function VerdanoFoodsReviewPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section tvd-page tvd-hero" id="tvd-hero">
         <div className="container">
@@ -575,6 +575,6 @@ export default function VerdanoFoodsReviewPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -148,13 +148,15 @@ const problems: ProblemCard[] = [
   },
 ];
 
-type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
+type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string; img: string; alt: string };
 
 const services: ServiceCard[] = [
   {
     num: "01",
     icon: "fa-solid fa-gears",
     title: "WooCommerce Management",
+    img: "/images/uk-channel-market.webp",
+    alt: "Warehouse worker reaching for boxed stock on racking — operations behind WooCommerce store management",
     href: "/ecommerce-management/",
     body: "Day-to-day store, catalog, merchandising and operational management on a documented weekly rhythm.",
   },
@@ -162,6 +164,8 @@ const services: ServiceCard[] = [
     num: "02",
     icon: "fa-solid fa-bullhorn",
     title: "WooCommerce Marketing",
+    img: "/images/usa-insight-strategy.webp",
+    alt: "Team reviewing charts on a screen in a glass meeting room, planning WooCommerce marketing",
     href: "/ecommerce-marketing/",
     body: "Integrated acquisition and growth across search, paid, social, email and content.",
   },
@@ -169,6 +173,8 @@ const services: ServiceCard[] = [
     num: "03",
     icon: "fa-solid fa-magnifying-glass-chart",
     title: "WooCommerce SEO",
+    img: "/images/ecommerce-audit-seo.webp",
+    alt: "Search engine results page open on a laptop, checked during WooCommerce SEO work",
     href: "/ecommerce-seo/",
     body: "Technical, category, product and content optimization — the one place WordPress gives you a genuine structural advantage.",
   },
@@ -176,6 +182,8 @@ const services: ServiceCard[] = [
     num: "04",
     icon: "fa-solid fa-rectangle-ad",
     title: "WooCommerce PPC & Paid Advertising",
+    img: "/images/usa-acq-paid.webp",
+    alt: "Campaign performance charts on a laptop in an office, for WooCommerce paid advertising",
     href: "/ecommerce-ppc/",
     body: "Google Search, Shopping, Performance Max and Meta, running off a product feed that is actually maintained.",
   },
@@ -183,6 +191,8 @@ const services: ServiceCard[] = [
     num: "05",
     icon: "fa-solid fa-arrow-up-right-dots",
     title: "WooCommerce CRO",
+    img: "/images/uk-conv-conversion.webp",
+    alt: "Checkout, shopping cart and card payment screens — the steps WooCommerce CRO improves",
     href: "/conversion-rate-optimization/",
     body: "Product pages, navigation, cart and checkout optimization, tested rather than assumed.",
   },
@@ -190,6 +200,8 @@ const services: ServiceCard[] = [
     num: "06",
     icon: "fa-solid fa-envelope-open-text",
     title: "WooCommerce Email & Retention",
+    img: "/images/usa-conv-retention.webp",
+    alt: "Hand holding a phone showing an email notification, for WooCommerce retention email",
     href: "/email-retention-marketing/",
     body: "Lifecycle marketing and automation that makes the second order cheaper than the first.",
   },
@@ -197,6 +209,8 @@ const services: ServiceCard[] = [
     num: "07",
     icon: "fa-solid fa-code",
     title: "WooCommerce Development",
+    img: "/images/ecommerce-development-hero.webp",
+    alt: "Code open in an editor on a laptop during WooCommerce development",
     href: "/ecommerce-development/",
     body: "Themes, custom functionality, hosting, integrations and the performance work that keeps it fast.",
   },
@@ -204,6 +218,8 @@ const services: ServiceCard[] = [
     num: "08",
     icon: "fa-solid fa-camera",
     title: "WooCommerce Creative & Content",
+    img: "/images/uk-acq-creative.webp",
+    alt: "Studio lighting rig being set up for product photography for a WooCommerce store",
     href: "/ecommerce-creative-content/",
     body: "Product, campaign and performance creative, plus the editorial content WordPress is built to carry.",
   },
@@ -485,11 +501,15 @@ type CaseStudy = {
   execution: string;
   result: string;
   metrics: { value: string; label: string }[];
+  img: string;
+  alt: string;
 };
 
 const cases: CaseStudy[] = [
   {
     name: "Harvest Table",
+    img: "/images/uk-ind-food.webp",
+    alt: "Rows of illustrated food pouches — food and subscription products sold on WooCommerce",
     sub: "WooCommerce — food & subscription boxes, UK",
     challenge:
       "A page-builder store on shared hosting with 41 active plugins. Mobile LCP of 6.8s and checkout timing out whenever a campaign landed.",
@@ -508,6 +528,8 @@ const cases: CaseStudy[] = [
   },
   {
     name: "Aurelia Studio",
+    img: "/images/ecommerce-creative-content-aurelia-studio.webp",
+    alt: "Model in striped trousers against a teal wall — apparel photography for a WooCommerce store",
     sub: "WooCommerce — apparel, EU",
     challenge:
       "A blog that ranked well and product pages that did not. Editorial and commerce had been run as two unconnected projects for three years.",
@@ -526,6 +548,8 @@ const cases: CaseStudy[] = [
   },
   {
     name: "Luxury Comforts",
+    img: "/images/portfolio-luxury-comforts.webp",
+    alt: "Living room with a green sectional sofa and tall windows — home products sold on WooCommerce",
     sub: "WooCommerce — home & bedding, US",
     challenge:
       "Growing order volume on infrastructure that was never load tested, and a plugin stack costing more per month than the hosting.",
@@ -668,6 +692,9 @@ export default function WooCommerceAgencyPage() {
           <div className="woo-services-grid">
             {services.map((s) => (
               <article className="woo-service-card" key={s.num}>
+                <div className="woo-service-img">
+                  <Image src={s.img} alt={s.alt} width={960} height={640} />
+                </div>
                 <p className="woo-service-num">{s.num}</p>
                 <CardHead icon={s.icon} title={s.title} href={s.href} />
                 <p>{s.body}</p>
@@ -960,6 +987,9 @@ export default function WooCommerceAgencyPage() {
           <div className="woo-case-grid">
             {cases.map((c) => (
               <article className="woo-case-card" key={c.name}>
+                <div className="woo-case-img">
+                  <Image src={c.img} alt={c.alt} width={960} height={640} />
+                </div>
                 <h3>{c.name}</h3>
                 <p className="woo-case-sub">{c.sub}</p>
                 <div>

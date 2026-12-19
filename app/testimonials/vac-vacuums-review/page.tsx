@@ -123,7 +123,7 @@ const storyCards: {
 
 export default function VacVacuumsReviewPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section tvv-page tvv-hero" id="tvv-hero">
         <div className="container">
@@ -570,6 +570,6 @@ export default function VacVacuumsReviewPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

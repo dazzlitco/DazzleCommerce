@@ -147,7 +147,7 @@ const nextCards = [
 
 export default function CartAbandonmentCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tcb-hero">
         <div className="container">
@@ -391,6 +391,6 @@ export default function CartAbandonmentCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

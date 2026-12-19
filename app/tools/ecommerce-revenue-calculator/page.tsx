@@ -130,7 +130,7 @@ const nextCards = [
 
 export default function EcommerceRevenueCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="trv-hero">
         <div className="container">
@@ -374,6 +374,6 @@ export default function EcommerceRevenueCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

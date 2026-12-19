@@ -140,7 +140,7 @@ const nextCards = [
 
 export default function DiscountProfitCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tdp-hero">
         <div className="container">
@@ -385,6 +385,6 @@ export default function DiscountProfitCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

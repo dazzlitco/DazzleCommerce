@@ -3132,7 +3132,7 @@ export const officialLinksData: Record<string, OfficialLinksEntry> = {
     ],
   },
   "submarino-seller-management": {
-    name: "Submarino",
+    name: "Submarino (now Americanas)",
     links: [
       { label: "Americanas — Submarino was folded into Americanas in 2024", url: "https://www.americanas.com.br", group: "Official site" },
       { label: "Americanas Marketplace", url: "https://marketplace.americanas.com.br", group: "Seller centre" },
@@ -3217,7 +3217,7 @@ export const officialLinksData: Record<string, OfficialLinksEntry> = {
     ],
   },
   "6thstreet-seller-management": {
-    name: "6thStreet",
+    name: "AIVI (formerly 6thStreet)",
     links: [
       { label: "AIVI — 6thStreet rebranded to AIVI in 2026", url: "https://www.aivi.com", group: "Official site" },
       { label: "6thStreet.com (redirects to AIVI)", url: "https://www.6thstreet.com", group: "Official site" },

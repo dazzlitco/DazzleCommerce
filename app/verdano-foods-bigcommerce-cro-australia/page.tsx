@@ -315,7 +315,7 @@ const relatedCards = [
 
 export default function VerdanoFoodsCaseStudyPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section hero csvd-page" id="cs-ver-hero">
         <div className="container">
@@ -902,6 +902,6 @@ export default function VerdanoFoodsCaseStudyPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

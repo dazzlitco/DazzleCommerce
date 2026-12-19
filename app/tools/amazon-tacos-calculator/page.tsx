@@ -130,7 +130,7 @@ const nextCards = [
 
 export default function AmazonTacosCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tta-hero">
         <div className="container">
@@ -378,6 +378,6 @@ export default function AmazonTacosCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

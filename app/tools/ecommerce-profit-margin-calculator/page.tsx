@@ -141,7 +141,7 @@ const nextCards = [
 
 export default function EcommerceProfitMarginCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tpm-hero">
         <div className="container">
@@ -393,6 +393,6 @@ export default function EcommerceProfitMarginCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

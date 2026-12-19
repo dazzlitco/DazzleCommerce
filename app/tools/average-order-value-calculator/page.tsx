@@ -152,7 +152,7 @@ const nextCards = [
 
 export default function AverageOrderValueCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tav-hero">
         <div className="container">
@@ -401,6 +401,6 @@ export default function AverageOrderValueCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

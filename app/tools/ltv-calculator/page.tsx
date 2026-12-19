@@ -155,7 +155,7 @@ const nextCards = [
 
 export default function LtvCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tlv-hero">
         <div className="container">
@@ -397,6 +397,6 @@ export default function LtvCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

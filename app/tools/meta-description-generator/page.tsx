@@ -147,7 +147,7 @@ const faqs: Faq[] = [
 
 export default function MetaDescriptionGeneratorPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tmd-page tmd-hero" id="tmd-hero">
         <div className="container">
@@ -381,6 +381,6 @@ export default function MetaDescriptionGeneratorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

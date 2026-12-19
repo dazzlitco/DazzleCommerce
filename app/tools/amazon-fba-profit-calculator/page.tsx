@@ -140,7 +140,7 @@ const nextCards = [
 
 export default function AmazonFbaProfitCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tfb-hero">
         <div className="container">
@@ -392,6 +392,6 @@ export default function AmazonFbaProfitCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

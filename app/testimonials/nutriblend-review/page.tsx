@@ -123,7 +123,7 @@ const storyCards: {
 
 export default function NutriBlendReviewPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section tnr-page tnr-hero" id="tnr-hero">
         <div className="container">
@@ -575,6 +575,6 @@ export default function NutriBlendReviewPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -123,7 +123,7 @@ const storyCards: {
 
 export default function SabaaBeautyReviewPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section tsb-page tsb-hero" id="tsb-hero">
         <div className="container">
@@ -574,6 +574,6 @@ export default function SabaaBeautyReviewPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

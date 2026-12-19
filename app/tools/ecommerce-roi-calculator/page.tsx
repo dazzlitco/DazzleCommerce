@@ -140,7 +140,7 @@ const nextCards = [
 
 export default function EcommerceRoiCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tri-hero">
         <div className="container">
@@ -379,6 +379,6 @@ export default function EcommerceRoiCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

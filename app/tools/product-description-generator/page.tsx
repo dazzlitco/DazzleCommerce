@@ -147,7 +147,7 @@ const faqs: Faq[] = [
 
 export default function ProductDescriptionGeneratorPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="tpd-page tpd-hero" id="tpd-hero">
         <div className="container">
@@ -373,6 +373,6 @@ export default function ProductDescriptionGeneratorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

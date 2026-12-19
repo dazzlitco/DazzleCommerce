@@ -154,7 +154,7 @@ const nextCards = [
 
 export default function BreakEvenRoasCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tbr-hero">
         <div className="container">
@@ -401,6 +401,6 @@ export default function BreakEvenRoasCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

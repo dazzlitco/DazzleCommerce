@@ -123,7 +123,7 @@ const storyCards: {
 
 export default function KitchenaryReviewPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section trk-page trk-hero" id="trk-hero">
         <div className="container">
@@ -574,6 +574,6 @@ export default function KitchenaryReviewPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -140,7 +140,7 @@ const nextCards = [
 
 export default function CustomerAcquisitionCostCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tca-hero">
         <div className="container">
@@ -375,6 +375,6 @@ export default function CustomerAcquisitionCostCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

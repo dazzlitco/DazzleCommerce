@@ -130,7 +130,7 @@ const nextCards = [
 
 export default function ConversionRateCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tcn-hero">
         <div className="container">
@@ -379,6 +379,6 @@ export default function ConversionRateCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

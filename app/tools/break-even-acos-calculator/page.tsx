@@ -139,7 +139,7 @@ const nextCards = [
 
 export default function BreakEvenAcosCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tba-hero">
         <div className="container">
@@ -383,6 +383,6 @@ export default function BreakEvenAcosCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

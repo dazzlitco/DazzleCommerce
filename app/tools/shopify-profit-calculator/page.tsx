@@ -151,7 +151,7 @@ const nextCards = [
 
 export default function ShopifyProfitCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tsp-hero">
         <div className="container">
@@ -395,6 +395,6 @@ export default function ShopifyProfitCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

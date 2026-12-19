@@ -140,7 +140,7 @@ const nextCards = [
 
 export default function CustomerLifetimeValueCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tcl-hero">
         <div className="container">
@@ -377,6 +377,6 @@ export default function CustomerLifetimeValueCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

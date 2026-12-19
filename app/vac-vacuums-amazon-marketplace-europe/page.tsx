@@ -324,7 +324,7 @@ const relatedCards = [
 
 export default function VacVacuumsCaseStudyPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section hero csv-page" id="cs-vac-hero">
         <div className="container">
@@ -909,6 +909,6 @@ export default function VacVacuumsCaseStudyPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

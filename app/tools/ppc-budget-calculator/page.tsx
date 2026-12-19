@@ -151,7 +151,7 @@ const nextCards = [
 
 export default function PpcBudgetCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tpb-hero">
         <div className="container">
@@ -400,6 +400,6 @@ export default function PpcBudgetCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

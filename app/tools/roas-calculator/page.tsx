@@ -166,7 +166,7 @@ const nextCards = [
 
 export default function RoasCalculatorPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="tro-hero">
         <div className="container">
@@ -404,6 +404,6 @@ export default function RoasCalculatorPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

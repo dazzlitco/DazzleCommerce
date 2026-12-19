@@ -123,7 +123,7 @@ const storyCards: {
 
 export default function LumenAtelierReviewPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section tlm-page tlm-hero" id="tlm-hero">
         <div className="container">
@@ -573,6 +573,6 @@ export default function LumenAtelierReviewPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
