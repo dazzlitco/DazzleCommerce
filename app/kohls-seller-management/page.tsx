@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Kohl's Marketplace Seller Management Agency | US Family Retail Growth",
-  description: "Kohl's Marketplace seller management for US brands: curated application support, catalog content for family shoppers, value and promotion planning, seller fulfilment, peak seasons and compliance.",
+  title: "Kohl's Marketplace Seller Management Agency | US Family Retail",
+  description: "Kohl's Marketplace seller management for US brands: curated application support, catalog content for family shoppers, value and promotion planning, seller.",
   alternates: { canonical: "https://dazzlecommerce.com/kohls-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/kohls-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Kohl's Marketplace Seller Management Agency | US Family Retail Growth",
-    description: "Kohl's Marketplace seller management for US brands: curated application support, catalog content for family shoppers, value and promotion planning, seller fulfilment, peak seasons and compliance.",
+    title: "Kohl's Marketplace Seller Management Agency | US Family Retail",
+    description: "Kohl's Marketplace seller management for US brands: curated application support, catalog content for family shoppers, value and promotion planning, seller.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kohl's Marketplace Seller Management Agency | US Family Retail Growth",
-    description: "Kohl's Marketplace seller management for US brands: curated application support, catalog content for family shoppers, value and promotion planning, seller fulfilment, peak seasons and compliance.",
+    title: "Kohl's Marketplace Seller Management Agency | US Family Retail",
+    description: "Kohl's Marketplace seller management for US brands: curated application support, catalog content for family shoppers, value and promotion planning, seller.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kroger Marketplace Seller Management Agency | US Grocery Growth",
-  description: "Kroger Marketplace seller management for grocery and household brands: curated onboarding readiness, US catalogue content, pricing, fulfilment, promotions and compliance.",
+  description: "Kroger Marketplace seller management for grocery and household brands: curated onboarding readiness, US catalogue content, pricing, fulfilment, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/kroger-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/kroger-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Kroger Marketplace Seller Management Agency | US Grocery Growth",
-    description: "Kroger Marketplace seller management for grocery and household brands: curated onboarding readiness, US catalogue content, pricing, fulfilment, promotions and compliance.",
+    description: "Kroger Marketplace seller management for grocery and household brands: curated onboarding readiness, US catalogue content, pricing, fulfilment, promotions.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Kroger Marketplace Seller Management Agency | US Grocery Growth",
-    description: "Kroger Marketplace seller management for grocery and household brands: curated onboarding readiness, US catalogue content, pricing, fulfilment, promotions and compliance.",
+    description: "Kroger Marketplace seller management for grocery and household brands: curated onboarding readiness, US catalogue content, pricing, fulfilment, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

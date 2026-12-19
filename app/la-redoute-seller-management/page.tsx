@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "La Redoute Seller Management Agency | French Fashion & Home Growth",
-  description: "La Redoute seller management for fashion and home brands: curated marketplace onboarding, French catalogue localisation, EU compliance readiness, listing SEO, promotions and returns operations.",
+  title: "La Redoute Seller Management Agency | French Fashion & Home",
+  description: "La Redoute seller management for fashion and home brands: curated marketplace onboarding, French catalogue localisation, EU compliance readiness, listing SEO.",
   alternates: { canonical: "https://dazzlecommerce.com/la-redoute-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/la-redoute-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "La Redoute Seller Management Agency | French Fashion & Home Growth",
-    description: "La Redoute seller management for fashion and home brands: curated marketplace onboarding, French catalogue localisation, EU compliance readiness, listing SEO, promotions and returns operations.",
+    title: "La Redoute Seller Management Agency | French Fashion & Home",
+    description: "La Redoute seller management for fashion and home brands: curated marketplace onboarding, French catalogue localisation, EU compliance readiness, listing SEO.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "La Redoute Seller Management Agency | French Fashion & Home Growth",
-    description: "La Redoute seller management for fashion and home brands: curated marketplace onboarding, French catalogue localisation, EU compliance readiness, listing SEO, promotions and returns operations.",
+    title: "La Redoute Seller Management Agency | French Fashion & Home",
+    description: "La Redoute seller management for fashion and home brands: curated marketplace onboarding, French catalogue localisation, EU compliance readiness, listing SEO.",
   },
   other: {
     "twitter:label1": "Time to read",

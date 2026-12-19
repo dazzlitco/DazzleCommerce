@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Letgo Turkey Seller Management | Classifieds & Secondhand",
-  description: "Letgo Turkey seller management for local classifieds and secondhand goods: Turkish listings, condition honesty, safe meetups and cargo, scam prevention, C2C limits and commercial rules to verify.",
+  description: "Letgo Turkey seller management for local classifieds and secondhand goods: Turkish listings, condition honesty, safe meetups and cargo, scam prevention, C2C.",
   alternates: { canonical: "https://dazzlecommerce.com/letgo-turkey-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/letgo-turkey-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Letgo Turkey Seller Management | Classifieds & Secondhand",
-    description: "Letgo Turkey seller management for local classifieds and secondhand goods: Turkish listings, condition honesty, safe meetups and cargo, scam prevention, C2C limits and commercial rules to verify.",
+    description: "Letgo Turkey seller management for local classifieds and secondhand goods: Turkish listings, condition honesty, safe meetups and cargo, scam prevention, C2C.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Letgo Turkey Seller Management | Classifieds & Secondhand",
-    description: "Letgo Turkey seller management for local classifieds and secondhand goods: Turkish listings, condition honesty, safe meetups and cargo, scam prevention, C2C limits and commercial rules to verify.",
+    description: "Letgo Turkey seller management for local classifieds and secondhand goods: Turkish listings, condition honesty, safe meetups and cargo, scam prevention, C2C.",
   },
   other: {
     "twitter:label1": "Time to read",

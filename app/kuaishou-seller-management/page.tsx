@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kuaishou Seller Management Agency | China Live Commerce Growth",
-  description: "Kuaishou seller management for brands entering China live and social commerce: Kuaishou Shop setup, short-video and livestream selling, creator partnerships, Mandarin content and fulfilment.",
+  description: "Kuaishou seller management for brands entering China live and social commerce: Kuaishou Shop setup, short-video and livestream selling, creator partnerships.",
   alternates: { canonical: "https://dazzlecommerce.com/kuaishou-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/kuaishou-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Kuaishou Seller Management Agency | China Live Commerce Growth",
-    description: "Kuaishou seller management for brands entering China live and social commerce: Kuaishou Shop setup, short-video and livestream selling, creator partnerships, Mandarin content and fulfilment.",
+    description: "Kuaishou seller management for brands entering China live and social commerce: Kuaishou Shop setup, short-video and livestream selling, creator partnerships.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Kuaishou Seller Management Agency | China Live Commerce Growth",
-    description: "Kuaishou seller management for brands entering China live and social commerce: Kuaishou Shop setup, short-video and livestream selling, creator partnerships, Mandarin content and fulfilment.",
+    description: "Kuaishou seller management for brands entering China live and social commerce: Kuaishou Shop setup, short-video and livestream selling, creator partnerships.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Lowe's Marketplace Seller Management Agency | US Home Improvement Growth",
-  description: "Lowe's Marketplace seller management for US home improvement brands: curated onboarding readiness, project-led catalogue content, fulfilment and returns standards, seasonal promotions and retail media.",
+  title: "Lowe's Marketplace Seller Management Agency | US Home Improvement",
+  description: "Lowe's Marketplace seller management for US home improvement brands: curated onboarding readiness, project-led catalogue content, fulfilment and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/lowes-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/lowes-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Lowe's Marketplace Seller Management Agency | US Home Improvement Growth",
-    description: "Lowe's Marketplace seller management for US home improvement brands: curated onboarding readiness, project-led catalogue content, fulfilment and returns standards, seasonal promotions and retail media.",
+    title: "Lowe's Marketplace Seller Management Agency | US Home Improvement",
+    description: "Lowe's Marketplace seller management for US home improvement brands: curated onboarding readiness, project-led catalogue content, fulfilment and returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lowe's Marketplace Seller Management Agency | US Home Improvement Growth",
-    description: "Lowe's Marketplace seller management for US home improvement brands: curated onboarding readiness, project-led catalogue content, fulfilment and returns standards, seasonal promotions and retail media.",
+    title: "Lowe's Marketplace Seller Management Agency | US Home Improvement",
+    description: "Lowe's Marketplace seller management for US home improvement brands: curated onboarding readiness, project-led catalogue content, fulfilment and returns.",
   },
   other: {
     "twitter:label1": "Time to read",

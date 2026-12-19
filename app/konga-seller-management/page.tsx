@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Konga Seller Management Agency | Nigeria Marketplace Growth",
-  description: "Konga seller management for brands and retailers selling in Nigeria: marketplace listings, pricing in naira, Konga logistics and fulfilment readiness, promotions where eligible, and seller operations.",
+  description: "Konga seller management for brands and retailers selling in Nigeria: marketplace listings, pricing in naira, Konga logistics and fulfilment readiness.",
   alternates: { canonical: "https://dazzlecommerce.com/konga-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/konga-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Konga Seller Management Agency | Nigeria Marketplace Growth",
-    description: "Konga seller management for brands and retailers selling in Nigeria: marketplace listings, pricing in naira, Konga logistics and fulfilment readiness, promotions where eligible, and seller operations.",
+    description: "Konga seller management for brands and retailers selling in Nigeria: marketplace listings, pricing in naira, Konga logistics and fulfilment readiness.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Konga Seller Management Agency | Nigeria Marketplace Growth",
-    description: "Konga seller management for brands and retailers selling in Nigeria: marketplace listings, pricing in naira, Konga logistics and fulfilment readiness, promotions where eligible, and seller operations.",
+    description: "Konga seller management for brands and retailers selling in Nigeria: marketplace listings, pricing in naira, Konga logistics and fulfilment readiness.",
   },
   other: {
     "twitter:label1": "Time to read",

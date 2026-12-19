@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Livemaster Seller Management | Russia Handmade Marketplace",
-  description: "Livemaster seller management for handmade in Russia: Russian listings, maker capacity, local entity and ruble realities, sanctions, payment and shipping restrictions, and lawful planning only.",
+  description: "Livemaster seller management for handmade in Russia: Russian listings, maker capacity, local entity and ruble realities, sanctions, payment and shipping.",
   alternates: { canonical: "https://dazzlecommerce.com/livemaster-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/livemaster-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Livemaster Seller Management | Russia Handmade Marketplace",
-    description: "Livemaster seller management for handmade in Russia: Russian listings, maker capacity, local entity and ruble realities, sanctions, payment and shipping restrictions, and lawful planning only.",
+    description: "Livemaster seller management for handmade in Russia: Russian listings, maker capacity, local entity and ruble realities, sanctions, payment and shipping.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Livemaster Seller Management | Russia Handmade Marketplace",
-    description: "Livemaster seller management for handmade in Russia: Russian listings, maker capacity, local entity and ruble realities, sanctions, payment and shipping restrictions, and lawful planning only.",
+    description: "Livemaster seller management for handmade in Russia: Russian listings, maker capacity, local entity and ruble realities, sanctions, payment and shipping.",
   },
   other: {
     "twitter:label1": "Time to read",

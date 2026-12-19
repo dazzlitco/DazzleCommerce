@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Lalafo Seller Management | Kyrgyzstan Classifieds",
-  description: "Lalafo seller management for Kyrgyzstan and CIS classifieds: Russian and Kyrgyz listings in som, scam prevention, safe meetups and an honest C2C ceiling — no escrow assumed.",
+  description: "Lalafo seller management for Kyrgyzstan and CIS classifieds: Russian and Kyrgyz listings in som, scam prevention, safe meetups and an honest C2C ceiling — no.",
   alternates: { canonical: "https://dazzlecommerce.com/lalafo-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/lalafo-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Lalafo Seller Management | Kyrgyzstan Classifieds",
-    description: "Lalafo seller management for Kyrgyzstan and CIS classifieds: Russian and Kyrgyz listings in som, scam prevention, safe meetups and an honest C2C ceiling — no escrow assumed.",
+    description: "Lalafo seller management for Kyrgyzstan and CIS classifieds: Russian and Kyrgyz listings in som, scam prevention, safe meetups and an honest C2C ceiling — no.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Lalafo Seller Management | Kyrgyzstan Classifieds",
-    description: "Lalafo seller management for Kyrgyzstan and CIS classifieds: Russian and Kyrgyz listings in som, scam prevention, safe meetups and an honest C2C ceiling — no escrow assumed.",
+    description: "Lalafo seller management for Kyrgyzstan and CIS classifieds: Russian and Kyrgyz listings in som, scam prevention, safe meetups and an honest C2C ceiling — no.",
   },
   other: {
     "twitter:label1": "Time to read",

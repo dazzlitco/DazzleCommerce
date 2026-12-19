@@ -6,16 +6,16 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Mable Agency | Wholesale Grocery & Distributor Marketplace Services",
-  description: "Mable agency services for CPG brands: independent grocery and distributor marketplaces, dropship catalog, case pricing and order operations — no guaranteed distribution.",
+  title: "Mable Agency | Wholesale Grocery & Distributor Services",
+  description: "Mable agency services for CPG brands: independent grocery and distributor marketplaces, dropship catalog, case pricing and order operations — no guaranteed.",
   alternates: { canonical: "https://dazzlecommerce.com/mable-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/mable-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "Mable Agency | Wholesale Grocery & Distributor Marketplace Services", description: "Mable agency services for CPG brands: independent grocery and distributor marketplaces, dropship catalog, case pricing and order operations — no guaranteed distribution.",
+    title: "Mable Agency | Wholesale Grocery & Distributor Services", description: "Mable agency services for CPG brands: independent grocery and distributor marketplaces, dropship catalog, case pricing and order operations — no guaranteed.",
   },
   twitter: {
-    card: "summary_large_image", title: "Mable Agency | Wholesale Grocery & Distributor Marketplace Services", description: "Mable agency services for CPG brands: independent grocery and distributor marketplaces, dropship catalog, case pricing and order operations — no guaranteed distribution.",
+    card: "summary_large_image", title: "Mable Agency | Wholesale Grocery & Distributor Services", description: "Mable agency services for CPG brands: independent grocery and distributor marketplaces, dropship catalog, case pricing and order operations — no guaranteed.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

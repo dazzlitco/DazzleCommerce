@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "KREAM Seller Management Agency | Korean Sneaker & Luxury Resale",
-  description: "KREAM seller management in Korea: authenticated sneaker, streetwear and luxury resale, bid and ask pricing, inspection readiness, Korean operations and local-entity guidance.",
+  description: "KREAM seller management in Korea: authenticated sneaker, streetwear and luxury resale, bid and ask pricing, inspection readiness, Korean operations.",
   alternates: { canonical: "https://dazzlecommerce.com/kream-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/kream-seller-management/",
     siteName: "Dazzle Commerce",
     title: "KREAM Seller Management Agency | Korean Sneaker & Luxury Resale",
-    description: "KREAM seller management in Korea: authenticated sneaker, streetwear and luxury resale, bid and ask pricing, inspection readiness, Korean operations and local-entity guidance.",
+    description: "KREAM seller management in Korea: authenticated sneaker, streetwear and luxury resale, bid and ask pricing, inspection readiness, Korean operations.",
   },
   twitter: {
     card: "summary_large_image",
     title: "KREAM Seller Management Agency | Korean Sneaker & Luxury Resale",
-    description: "KREAM seller management in Korea: authenticated sneaker, streetwear and luxury resale, bid and ask pricing, inspection readiness, Korean operations and local-entity guidance.",
+    description: "KREAM seller management in Korea: authenticated sneaker, streetwear and luxury resale, bid and ask pricing, inspection readiness, Korean operations.",
   },
   other: {
     "twitter:label1": "Time to read",

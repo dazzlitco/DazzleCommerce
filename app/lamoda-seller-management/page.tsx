@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Lamoda Seller Management Agency | Fashion Marketplace Growth in Russia & the CIS",
-  description: "Lamoda seller management for fashion and beauty brands: curated onboarding readiness, Russian-language catalogue content, sizing and fit clarity, seasonal campaigns and returns control across Russia and the CIS.",
+  title: "Lamoda Seller Management Agency | Russia & CIS Fashion",
+  description: "Lamoda seller management for fashion and beauty brands: curated onboarding readiness, Russian-language catalogue content, sizing and fit clarity, seasonal.",
   alternates: { canonical: "https://dazzlecommerce.com/lamoda-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/lamoda-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Lamoda Seller Management Agency | Fashion Marketplace Growth in Russia & the CIS",
-    description: "Lamoda seller management for fashion and beauty brands: curated onboarding readiness, Russian-language catalogue content, sizing and fit clarity, seasonal campaigns and returns control across Russia and the CIS.",
+    title: "Lamoda Seller Management Agency | Russia & CIS Fashion",
+    description: "Lamoda seller management for fashion and beauty brands: curated onboarding readiness, Russian-language catalogue content, sizing and fit clarity, seasonal.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lamoda Seller Management Agency | Fashion Marketplace Growth in Russia & the CIS",
-    description: "Lamoda seller management for fashion and beauty brands: curated onboarding readiness, Russian-language catalogue content, sizing and fit clarity, seasonal campaigns and returns control across Russia and the CIS.",
+    title: "Lamoda Seller Management Agency | Russia & CIS Fashion",
+    description: "Lamoda seller management for fashion and beauty brands: curated onboarding readiness, Russian-language catalogue content, sizing and fit clarity, seasonal.",
   },
   other: {
     "twitter:label1": "Time to read",

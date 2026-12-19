@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Linio Seller Management Agency | Latin America Marketplace Growth",
-  description: "Linio seller management for brands in Latin America: Spanish catalogue content, multi-country onboarding, Cyber Day and Hot Sale campaigns, delivery and returns performance.",
+  description: "Linio seller management for brands in Latin America: Spanish catalogue content, multi-country onboarding, Cyber Day and Hot Sale campaigns, delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/linio-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/linio-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Linio Seller Management Agency | Latin America Marketplace Growth",
-    description: "Linio seller management for brands in Latin America: Spanish catalogue content, multi-country onboarding, Cyber Day and Hot Sale campaigns, delivery and returns performance.",
+    description: "Linio seller management for brands in Latin America: Spanish catalogue content, multi-country onboarding, Cyber Day and Hot Sale campaigns, delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Linio Seller Management Agency | Latin America Marketplace Growth",
-    description: "Linio seller management for brands in Latin America: Spanish catalogue content, multi-country onboarding, Cyber Day and Hot Sale campaigns, delivery and returns performance.",
+    description: "Linio seller management for brands in Latin America: Spanish catalogue content, multi-country onboarding, Cyber Day and Hot Sale campaigns, delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

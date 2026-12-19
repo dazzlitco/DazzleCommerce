@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Kurly Seller Management Agency | Korea Premium Grocery & Cold Chain",
-  description: "Kurly seller management for premium food and grocery brands in Korea: MD approval readiness, cold-chain operations, Korean product content, freshness and campaign trading.",
+  title: "Kurly Seller Management Agency | Korea Premium Grocery",
+  description: "Kurly seller management for premium food and grocery brands in Korea: MD approval readiness, cold-chain operations, Korean product content, freshness.",
   alternates: { canonical: "https://dazzlecommerce.com/kurly-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/kurly-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Kurly Seller Management Agency | Korea Premium Grocery & Cold Chain",
-    description: "Kurly seller management for premium food and grocery brands in Korea: MD approval readiness, cold-chain operations, Korean product content, freshness and campaign trading.",
+    title: "Kurly Seller Management Agency | Korea Premium Grocery",
+    description: "Kurly seller management for premium food and grocery brands in Korea: MD approval readiness, cold-chain operations, Korean product content, freshness.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kurly Seller Management Agency | Korea Premium Grocery & Cold Chain",
-    description: "Kurly seller management for premium food and grocery brands in Korea: MD approval readiness, cold-chain operations, Korean product content, freshness and campaign trading.",
+    title: "Kurly Seller Management Agency | Korea Premium Grocery",
+    description: "Kurly seller management for premium food and grocery brands in Korea: MD approval readiness, cold-chain operations, Korean product content, freshness.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Liverpool Seller Management Agency | Mexico Department Store Growth",
+  title: "Liverpool Seller Management Agency | Mexico Department Store",
   description: "Liverpool seller management in Mexico: sell on Liverpool — premium department-store marketplace, Venta Nocturna, brand presentation and service.",
   alternates: { canonical: "https://dazzlecommerce.com/liverpool-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/liverpool-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Liverpool Seller Management Agency | Mexico Department Store Growth",
+    title: "Liverpool Seller Management Agency | Mexico Department Store",
     description: "Liverpool seller management in Mexico: sell on Liverpool — premium department-store marketplace, Venta Nocturna, brand presentation and service.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Liverpool Seller Management Agency | Mexico Department Store Growth",
+    title: "Liverpool Seller Management Agency | Mexico Department Store",
     description: "Liverpool seller management in Mexico: sell on Liverpool — premium department-store marketplace, Venta Nocturna, brand presentation and service.",
   },
   other: {

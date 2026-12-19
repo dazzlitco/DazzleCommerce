@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "LotteON Seller Management Agency | Lotte Korea Marketplace Growth",
-  description: "LotteON seller management in Korea: Lotte department-store, mart and homeshopping audiences plus open-market sellers, Korean listing content, L.POINT-aware promotions and seasonal campaigns.",
+  description: "LotteON seller management in Korea: Lotte department-store, mart and homeshopping audiences plus open-market sellers, Korean listing content, L.POINT-aware.",
   alternates: { canonical: "https://dazzlecommerce.com/lotteon-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/lotteon-seller-management/",
     siteName: "Dazzle Commerce",
     title: "LotteON Seller Management Agency | Lotte Korea Marketplace Growth",
-    description: "LotteON seller management in Korea: Lotte department-store, mart and homeshopping audiences plus open-market sellers, Korean listing content, L.POINT-aware promotions and seasonal campaigns.",
+    description: "LotteON seller management in Korea: Lotte department-store, mart and homeshopping audiences plus open-market sellers, Korean listing content, L.POINT-aware.",
   },
   twitter: {
     card: "summary_large_image",
     title: "LotteON Seller Management Agency | Lotte Korea Marketplace Growth",
-    description: "LotteON seller management in Korea: Lotte department-store, mart and homeshopping audiences plus open-market sellers, Korean listing content, L.POINT-aware promotions and seasonal campaigns.",
+    description: "LotteON seller management in Korea: Lotte department-store, mart and homeshopping audiences plus open-market sellers, Korean listing content, L.POINT-aware.",
   },
   other: {
     "twitter:label1": "Time to read",

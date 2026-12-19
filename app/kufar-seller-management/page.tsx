@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kufar Seller Management | Belarus Classifieds",
-  description: "Kufar seller management for Belarus classifieds: Russian and Belarusian listings, local C2C realities, sanctions and payment restrictions, scam prevention, no escrow assumed, and lawful planning.",
+  description: "Kufar seller management for Belarus classifieds: Russian and Belarusian listings, local C2C realities, sanctions and payment restrictions, scam prevention, no.",
   alternates: { canonical: "https://dazzlecommerce.com/kufar-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/kufar-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Kufar Seller Management | Belarus Classifieds",
-    description: "Kufar seller management for Belarus classifieds: Russian and Belarusian listings, local C2C realities, sanctions and payment restrictions, scam prevention, no escrow assumed, and lawful planning.",
+    description: "Kufar seller management for Belarus classifieds: Russian and Belarusian listings, local C2C realities, sanctions and payment restrictions, scam prevention, no.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Kufar Seller Management | Belarus Classifieds",
-    description: "Kufar seller management for Belarus classifieds: Russian and Belarusian listings, local C2C realities, sanctions and payment restrictions, scam prevention, no escrow assumed, and lawful planning.",
+    description: "Kufar seller management for Belarus classifieds: Russian and Belarusian listings, local C2C realities, sanctions and payment restrictions, scam prevention, no.",
   },
   other: {
     "twitter:label1": "Time to read",

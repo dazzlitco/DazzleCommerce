@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "List.am Seller Management | Armenia Classifieds",
-  description: "List.am seller management for Armenia: Armenian and Russian listings, Yerevan-first classifieds, honest condition, dram pricing, safe handover, scam prevention, and small-market economics.",
+  description: "List.am seller management for Armenia: Armenian and Russian listings, Yerevan-first classifieds, honest condition, dram pricing, safe handover, scam.",
   alternates: { canonical: "https://dazzlecommerce.com/list-am-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/list-am-seller-management/",
     siteName: "Dazzle Commerce",
     title: "List.am Seller Management | Armenia Classifieds",
-    description: "List.am seller management for Armenia: Armenian and Russian listings, Yerevan-first classifieds, honest condition, dram pricing, safe handover, scam prevention, and small-market economics.",
+    description: "List.am seller management for Armenia: Armenian and Russian listings, Yerevan-first classifieds, honest condition, dram pricing, safe handover, scam.",
   },
   twitter: {
     card: "summary_large_image",
     title: "List.am Seller Management | Armenia Classifieds",
-    description: "List.am seller management for Armenia: Armenian and Russian listings, Yerevan-first classifieds, honest condition, dram pricing, safe handover, scam prevention, and small-market economics.",
+    description: "List.am seller management for Armenia: Armenian and Russian listings, Yerevan-first classifieds, honest condition, dram pricing, safe handover, scam.",
   },
   other: {
     "twitter:label1": "Time to read",

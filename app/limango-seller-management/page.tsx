@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "limango Seller Management Agency | OTTO Group Off-Price Germany",
-  description: "limango seller management in Germany: OTTO Group off-price and family flash sales, campaign stock planning, brand authorisation, German catalogue data, sizing, returns and VAT.",
+  description: "limango seller management in Germany: OTTO Group off-price and family flash sales, campaign stock planning, brand authorisation, German catalogue data, sizing.",
   alternates: { canonical: "https://dazzlecommerce.com/limango-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/limango-seller-management/",
     siteName: "Dazzle Commerce",
     title: "limango Seller Management Agency | OTTO Group Off-Price Germany",
-    description: "limango seller management in Germany: OTTO Group off-price and family flash sales, campaign stock planning, brand authorisation, German catalogue data, sizing, returns and VAT.",
+    description: "limango seller management in Germany: OTTO Group off-price and family flash sales, campaign stock planning, brand authorisation, German catalogue data, sizing.",
   },
   twitter: {
     card: "summary_large_image",
     title: "limango Seller Management Agency | OTTO Group Off-Price Germany",
-    description: "limango seller management in Germany: OTTO Group off-price and family flash sales, campaign stock planning, brand authorisation, German catalogue data, sizing, returns and VAT.",
+    description: "limango seller management in Germany: OTTO Group off-price and family flash sales, campaign stock planning, brand authorisation, German catalogue data, sizing.",
   },
   other: {
     "twitter:label1": "Time to read",
