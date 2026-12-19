@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Satu.kz Seller Management Agency | Kazakhstan Marketplace Growth",
-  description: "Satu.kz seller management for brands in Kazakhstan: Kazakh and Russian listings, B2B and B2C catalogue, local entity and tax readiness, logistics across a vast country, and a clear-eyed view of Kaspi competition.",
+  description: "Satu.kz seller management for brands in Kazakhstan: Kazakh and Russian listings, B2B and B2C catalogue, local entity and tax readiness, logistics across a vast.",
   alternates: { canonical: "https://dazzlecommerce.com/satu-kz-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/satu-kz-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Satu.kz Seller Management Agency | Kazakhstan Marketplace Growth",
-    description: "Satu.kz seller management for brands in Kazakhstan: Kazakh and Russian listings, B2B and B2C catalogue, local entity and tax readiness, logistics across a vast country, and a clear-eyed view of Kaspi competition.",
+    description: "Satu.kz seller management for brands in Kazakhstan: Kazakh and Russian listings, B2B and B2C catalogue, local entity and tax readiness, logistics across a vast.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Satu.kz Seller Management Agency | Kazakhstan Marketplace Growth",
-    description: "Satu.kz seller management for brands in Kazakhstan: Kazakh and Russian listings, B2B and B2C catalogue, local entity and tax readiness, logistics across a vast country, and a clear-eyed view of Kaspi competition.",
+    description: "Satu.kz seller management for brands in Kazakhstan: Kazakh and Russian listings, B2B and B2C catalogue, local entity and tax readiness, logistics across a vast.",
   },
   other: {
     "twitter:label1": "Time to read",

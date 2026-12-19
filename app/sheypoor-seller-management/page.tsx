@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sheypoor Seller Management | Iran Classifieds, Honest Limits",
-  description: "Sheypoor seller management for local Iranian entities only: Persian classifieds, smaller reach than Divar, scam prevention — with sanctions, payment and banking restrictions stated first.",
+  description: "Sheypoor seller management for local Iranian entities only: Persian classifieds, smaller reach than Divar, scam prevention — with sanctions, payment.",
   alternates: { canonical: "https://dazzlecommerce.com/sheypoor-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/sheypoor-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Sheypoor Seller Management | Iran Classifieds, Honest Limits",
-    description: "Sheypoor seller management for local Iranian entities only: Persian classifieds, smaller reach than Divar, scam prevention — with sanctions, payment and banking restrictions stated first.",
+    description: "Sheypoor seller management for local Iranian entities only: Persian classifieds, smaller reach than Divar, scam prevention — with sanctions, payment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Sheypoor Seller Management | Iran Classifieds, Honest Limits",
-    description: "Sheypoor seller management for local Iranian entities only: Persian classifieds, smaller reach than Divar, scam prevention — with sanctions, payment and banking restrictions stated first.",
+    description: "Sheypoor seller management for local Iranian entities only: Persian classifieds, smaller reach than Divar, scam prevention — with sanctions, payment.",
   },
   other: {
     "twitter:label1": "Time to read",

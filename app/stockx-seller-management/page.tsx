@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "StockX Seller Management Agency | Resale Market Growth",
-  description: "StockX seller management for sneaker, streetwear and collectibles resellers: ask and bid strategy, authentication readiness, pricing against the live market, inventory and payout operations.",
+  description: "StockX seller management for sneaker, streetwear and collectibles resellers: ask and bid strategy, authentication readiness, pricing against the live market.",
   alternates: { canonical: "https://dazzlecommerce.com/stockx-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/stockx-seller-management/",
     siteName: "Dazzle Commerce",
     title: "StockX Seller Management Agency | Resale Market Growth",
-    description: "StockX seller management for sneaker, streetwear and collectibles resellers: ask and bid strategy, authentication readiness, pricing against the live market, inventory and payout operations.",
+    description: "StockX seller management for sneaker, streetwear and collectibles resellers: ask and bid strategy, authentication readiness, pricing against the live market.",
   },
   twitter: {
     card: "summary_large_image",
     title: "StockX Seller Management Agency | Resale Market Growth",
-    description: "StockX seller management for sneaker, streetwear and collectibles resellers: ask and bid strategy, authentication readiness, pricing against the live market, inventory and payout operations.",
+    description: "StockX seller management for sneaker, streetwear and collectibles resellers: ask and bid strategy, authentication readiness, pricing against the live market.",
   },
   other: {
     "twitter:label1": "Time to read",

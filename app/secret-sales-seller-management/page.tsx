@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Secret Sales Seller Management Agency | UK Off-Price Outlet",
-  description: "Secret Sales seller management for UK brands and retailers: off-price and outlet stock, brand authorisation, pricing, availability, dispatch and returns discipline.",
+  title: "Secret Sales Seller Management | UK Off-Price Outlet",
+  description: "Secret Sales seller management for excess branded stock: authorisation, dropship listings, outlet pricing, live availability and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/secret-sales-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://dazzlecommerce.com/secret-sales-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Secret Sales Seller Management Agency | UK Off-Price Outlet",
-    description: "Secret Sales seller management for UK brands and retailers: off-price and outlet stock, brand authorisation, pricing, availability, dispatch and returns discipline.",
+    title: "Secret Sales Seller Management | UK Off-Price Outlet",
+    description: "Secret Sales seller management for excess branded stock: authorisation, dropship listings, outlet pricing, live availability and returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Secret Sales Seller Management Agency | UK Off-Price Outlet",
-    description: "Secret Sales seller management for UK brands and retailers: off-price and outlet stock, brand authorisation, pricing, availability, dispatch and returns discipline.",
+    title: "Secret Sales Seller Management | UK Off-Price Outlet",
+    description: "Secret Sales seller management for excess branded stock: authorisation, dropship listings, outlet pricing, live availability and returns.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone sell branded stock on Secret Sales?",
-    "a": "No. Expect checks on brand authorisation, stock quality and service capability. We prepare the evidence and range properly, but acceptance is the platform's decision and never guaranteed."
+    "q": "How do I sell on Secret Sales?",
+    "a": "Apply as a brand, retailer or authorised supplier rather than opening a public self-service shop. The usual route is an assortment and commercial review, agreement on terms and fulfilment, product-feed or catalogue onboarding, then live listings you keep replenished and accurate. We prepare that application and run the feed afterwards; approval rests with Secret Sales."
   },
   {
-    "q": "What stock works best off-price?",
-    "a": "Recognised brands with genuine reductions: end-of-season fashion and footwear, sport, beauty and home lines with enough depth or size coverage to satisfy demand. Single broken units rarely justify the effort."
+    "q": "What are the Secret Sales seller fees?",
+    "a": "There is no single published rate card to quote responsibly. Commercial terms are generally negotiated and may involve commission or margin arrangements, alongside your own picking, carriage, packaging and returns costs. We cost each SKU from the signed terms before it goes live, because a cheap trainer can lose money on postage alone."
   },
   {
-    "q": "How do Secret Sales fees work?",
-    "a": "Expect commission and commercial terms under your agreement, plus fulfilment, postage and returns. On clearance lines returns often matter more than commission, so we model net recovery per line."
+    "q": "What are the Secret Sales eligibility and requirements for sellers?",
+    "a": "Expect a registered business, provable rights to the brands offered, genuine new stock, usable product data and imagery, reliable availability, tracked UK dispatch and a workable returns process. VAT, labelling and product-safety duties remain yours. Requirements vary by category, so we confirm the current checklist before applying."
   },
   {
-    "q": "How must discounts be presented?",
-    "a": "Reference prices and savings claims need a defensible basis under UK consumer protection rules. We keep the basis documented and condition and season stated clearly."
+    "q": "Does Secret Sales use a dropship or marketplace model?",
+    "a": "Much of the assortment is partner-supplied: stock commonly stays with the brand or retailer until an order arrives, rather than Secret Sales buying every line outright. The exact arrangement, dispatch promise and who is seller of record sit in your agreement, and we build operations around that document, not an assumption."
   },
   {
-    "q": "Will it damage our full-price business?",
-    "a": "It can if current lines, timing and pricing are careless. Governed assortment, channel exclusives and calendar discipline are how clearance protects rather than undermines the main range."
+    "q": "Which surplus lines suit Secret Sales best?",
+    "a": "Recognisable labels with a real saving and enough units to survive being found: past-season clothing and trainers with a usable size run, sportswear, beauty, accessories and homeware. One-off oddments and unknown labels at a modest reduction seldom earn their onboarding cost."
   },
   {
-    "q": "Who handles dispatch and returns?",
-    "a": "Plan on seller-led fulfilment unless your terms say otherwise, with tracked dispatch and a returns process that grades, relists or writes off quickly."
+    "q": "How should reference prices work on Secret Sales?",
+    "a": "A was-price needs evidence that it was genuinely charged or is a legitimate recommended price, presented so UK shoppers are not misled. We keep the source and date against each SKU and say plainly if a line is past season, ex-display or otherwise not standard retail stock."
   },
   {
-    "q": "Who owns the account and catalogue?",
-    "a": "Your business does — seller relationship, product data and history. We operate with granted access and document everything for handover."
+    "q": "Who dispatches Secret Sales orders and handles returns?",
+    "a": "Under partner-fulfilled arrangements, usually you or your warehouse. That means cut-off times, tracking uploads, size returns, inspection and fast relisting are part of the channel economics, not back-office detail. We monitor late dispatch and cancellation causes weekly."
   },
   {
-    "q": "Can you run it beside eBay, Amazon and our outlet?",
-    "a": "Yes, with one stock pool governed carefully so the same unit is never promised twice, and pricing set per channel on purpose."
+    "q": "Can Secret Sales sit beside our own outlet and eBay shop?",
+    "a": "Yes, if one inventory pool feeds them all. We ring-fence or synchronise available-to-promise quantities, stagger price ladders so channels do not undercut each other by accident, and keep current-season lines out of the outlet feed altogether."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-tags",
-    "value": "Off-price",
-    "label": "Recognised brands, reduced"
+    "value": "Always-on",
+    "label": "Outlet, not a one-off event"
   },
   {
     "icon": "fa-solid fa-certificate",
     "value": "Authorised",
-    "label": "Rights checked first"
+    "label": "Brand rights evidenced"
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "value": "Live stock",
-    "label": "Availability is the product"
+    "value": "Live feed",
+    "label": "Stock synced to the unit"
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "value": "Returns",
-    "label": "Modelled, not feared"
+    "value": "Dropship",
+    "label": "You pick, pack and post"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Secret Sales trades on genuine brands at a reduction — authorisation, stock quality and service decide acceptance, never guaranteed",
-  "Reference pricing and discount claims kept defensible under UK consumer law, with condition and availability stated plainly",
-  "Returns, size curves and clearance margin modelled before a line is priced to move"
+  "Built for overstock that still has a name on the label — end-of-line, cancelled orders and past seasons, cleared continuously rather than in a single burst",
+  "Authorisation letters, invoices and RRP evidence assembled before we approach the buying team",
+  "Feed accuracy treated as the headline KPI: no unit promised to Secret Sales, eBay and your outlet at once"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "Authorisation assumed",
-    "body": "Branded stock listed without documented rights to sell it in this channel."
+    "title": "Rights you cannot paper",
+    "body": "Grey or undocumented branded units that stall onboarding the moment compliance asks for proof."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Reference prices invented",
-    "body": "Was-prices nobody ever charged, inviting complaints and regulatory attention."
+    "title": "A feed updated weekly",
+    "body": "Marketplace listings still selling sizes the warehouse shipped out on Tuesday."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Stock that does not exist",
-    "body": "Outlet inventory shared with three channels and oversold by lunchtime."
+    "title": "Discounts with no ladder",
+    "body": "Everything at one blanket reduction, so strong lines give away margin and weak ones still sit."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Broken size curves",
-    "body": "Hero imagery for a line left in one size, wasting the click and the campaign."
+    "title": "One size left, full hero shot",
+    "body": "Broken curves drawing clicks that cannot convert and teaching shoppers to skip you."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Condition silence",
-    "body": "Ex-display, seconds or older seasons sold in language that implies current full-price stock."
+    "title": "Season quietly hidden",
+    "body": "Two-year-old stock described as though it dropped this spring."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Discount without margin",
-    "body": "Commission, postage and returns ignored until clearance costs more than storage."
+    "title": "Postage eating the recovery",
+    "body": "Low-ticket accessories where carriage and a return wipe out what the unit fetched."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Returns unplanned",
-    "body": "Fashion size returns arriving with no grading, relisting or write-off process."
+    "title": "Returns in a cage",
+    "body": "Size swaps back in the building for a fortnight while the listing reads sold out."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Full-price cannibalisation",
-    "body": "Current lines reduced beside the main business, training customers to wait."
+    "title": "Current lines leaking in",
+    "body": "This season's bestseller discounted a click away from your full-price site."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Seasonal stock late",
-    "body": "Winter coats cleared in March at a fraction of their January value."
+    "title": "Coats listed in March",
+    "body": "Weather-dependent surplus reaching the outlet after its moment has passed."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Catalogue thinness",
-    "body": "Brand and price only, with no fit, fabric or model detail to close the sale."
+    "title": "Supplier spreadsheet copy",
+    "body": "Abbreviated titles with no fit, fabric, model year or sizing guidance."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "Imagery mismatch",
-    "body": "Supplier shots in a colourway you no longer hold."
+    "title": "Wrong colourway imagery",
+    "body": "Photography inherited from a distributor for a variant you no longer hold."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "No exit plan",
-    "body": "Residual units drifting for months instead of a dated markdown and exit route."
+    "title": "Residue with no date",
+    "body": "The last eleven units drifting indefinitely instead of a planned final markdown."
   }
 ];
 
@@ -165,54 +165,54 @@ const services: ServiceCard[] = [
     "num": "01",
     "icon": "fa-solid fa-gears",
     "title": "Secret Sales Account Management",
-    "body": "Readiness, range planning and the trading rhythm once you are accepted and live, built around bargain-led shoppers hunting recognised brands.",
+    "body": "Application, commercial terms and day-to-day trading of an always-on partner account, from first assortment review to steady replenishment.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, imagery and delivery information completed for branded fashion, footwear, sportswear, beauty, accessories and home lines."
+    "title": "Feed & Catalogue Management",
+    "body": "SKU onboarding, attribute mapping and inventory synchronisation for fashion, footwear, sport, beauty and home surplus."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
     "title": "Secret Sales SEO & Discovery",
-    "body": "Research around brand, size, category and discount terms shoppers use when they already know what they want cheaper.",
+    "body": "Brand-plus-size and brand-plus-category search behaviour: these shoppers arrive knowing the label and hunting the price.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaigns and featured visibility where eligible, modelled against net margin rather than headline revenue.",
+    "title": "Outlet Promotions",
+    "body": "Extra-off codes, featured placements and sale participation where offered, tested line by line against recovery.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "January and summer sales, Black Friday, payday weekends, back to school and Christmas planned with stock, content and capacity ready."
+    "title": "Sale-Season Planning",
+    "body": "Stock positioned ahead of January, summer sale, Black Friday and payday surges instead of dumped afterwards."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery and content that survives comparison in front of bargain-led shoppers hunting recognised brands.",
+    "title": "Outlet Photography & Content",
+    "body": "Honest, colour-true imagery that shows the actual past-season article, not this year's campaign shot.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Clarity, availability and basket building that complete the purchase.",
+    "title": "Conversion & Basket Work",
+    "body": "Size guidance, delivery clarity and multi-buy logic that stop a bargain basket being abandoned.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across your own outlet, eBay, Amazon and other UK clearance routes.",
+    "title": "Recovery Analytics & Expansion",
+    "body": "Cash recovered per unit by age of stock, then sequencing into eBay, Amazon Outlet-style routes and your own clearance site.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Assortment Audit",
     "items": [
-      "Keyword and browse research from brand, size, category and discount terms shoppers use when they already know what they want cheaper",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance mapping: UK VAT and consumer law, honest reference pricing and discount claims, brand authorisation and trademark rights, and product safety and labelling"
+      "Age, depth and size-curve analysis of every surplus line before anything is submitted",
+      "Checking what the same brands already fetch across UK off-price and resale routes",
+      "Compliance sweep: brand rights, UK VAT, fibre and safety labelling, cosmetics and electrical duties where relevant"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Listing Copy",
     "items": [
-      "Titles written for bargain-led shoppers hunting recognised brands, with the deciding detail up front",
-      "Full detail on exact model, size and colour availability, condition, reference price basis and delivery and returns terms",
-      "Delivery, returns and timing explained before purchase",
-      "Copy written for this platform's shoppers, not copied from a supplier feed"
+      "Brand, model, season and key size in the title, because that is how outlet shoppers search",
+      "Fit notes, fabric, fastening, heel height or ingredients — the details that prevent a return",
+      "Condition and provenance stated without euphemism",
+      "Dispatch cut-off and returns route spelled out on the page"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Feed Structure",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, finish or set",
-      "Category placement matched to Secret Sales architecture",
-      "Imagery and content standards for direct comparison",
-      "Seasonal architecture, core lines versus event heroes"
+      "Size and colour variants grouped so filters never show a sold-out combination",
+      "Categories mapped to Secret Sales taxonomy, not your warehouse codes",
+      "Barcodes and SKUs reconciled against the stock system",
+      "Core replenishable lines separated from true one-off parcels"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Continuous Tuning",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "Seasonal refresh and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Weekly markdown ladder reviews by weeks of cover",
+      "Return reasons turned into sizing or imagery fixes",
+      "Dead lines re-photographed, re-priced or withdrawn",
+      "Sold-out heroes replaced so category pages stay shoppable"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — readiness file, range and brand presentation for Secret Sales",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across UK channels"
+    "Partner account administration and buyer communication",
+    "Inventory feed checks, error queues and rejected SKU fixes",
+    "Price checks against other UK outlet routes"
   ],
   [
-    "Customer service coordination within Secret Sales response standards",
-    "Operational monitoring — accurate available-to-promise stock, fast tracked dispatch and a returns process built for size exchanges",
-    "Returns handling and root-cause tracking by product"
+    "Order flow into your warehouse with cut-offs respected",
+    "Tracking uploads and late-dispatch alerts",
+    "Returns inspection, grading and same-week relisting"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Extra-off and sale participation set up and checked",
+    "Recovery reporting by stock age, brand and size",
+    "A weekly fix list ordered by cash at risk"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Research from brand, size, category and discount terms shoppers use when they already know what they want cheaper",
-    "Title optimization with the deciding terms up front",
-    "Attribute completeness, which feeds search and filtering"
+    "Brand, model and size terms shoppers type when hunting a reduction",
+    "Titles front-loaded with the label, not adjectives",
+    "Complete attributes so size and colour filters include you"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Correct category placement for browsers who never search",
+    "First images that read clearly in a dense discount grid",
+    "In-stock depth, because unavailable lines earn nothing"
   ],
   [
-    "Price position against other UK outlet and clearance routes, delivery and returns cost included",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Delivered price compared with rival outlets, postage included",
+    "Past-season lines resurfaced when weather turns",
+    "Competitor reductions watched before they strand your stock"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Offer construction by margin and stock position",
-    "Featured and campaign placements where eligible, tested by category",
-    "Bundles and sets that lift basket value"
+    "Featured and campaign slots where the platform offers them",
+    "Extra-off mechanics reserved for lines with cover to spare",
+    "Bundles that move a slow accessory with a strong shoe"
   ],
   [
-    "Timing built around January and summer sales, Black Friday, payday weekends, back to school and Christmas",
-    "Creative and copy prepared for every event window",
-    "Launch support separated from evergreen trading"
+    "Weight behind January, summer sale and Black Friday windows",
+    "Payday-weekend price checks rather than permanent cuts",
+    "New surplus parcels launched while sizes are still intact"
   ],
   [
-    "Discount depth modelled against fees, VAT, fulfilment and returns",
-    "Budget split across Secret Sales and adjacent channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Every promotion costed after commission, carriage and likely returns",
+    "Spend split between Secret Sales and your other clearance routes",
+    "Judged on cash recovered, never gross sales alone"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, tracking and delivery performance tracking"
+    "Cancellation and late-dispatch rates watched daily in peak",
+    "Rejected or suppressed SKUs cleared from the error queue",
+    "Tracking validity and delivery scan checks"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across UK competitors"
+    "Returns by reason, size and brand",
+    "Weeks of cover and ageing stock by parcel",
+    "Undercutting alerts from rival UK outlets"
   ],
   [
-    "Compliance maintenance: UK VAT and consumer law, honest reference pricing and discount claims, brand authorisation and trademark rights, and product safety and labelling",
-    "Peak and seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Authorisation, RRP evidence and labelling files kept current",
+    "Cut-off and carrier capacity checked before sale weeks",
+    "Exceptions reported plainly, with an owner and a date"
   ]
 ];
 
@@ -380,107 +380,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Hero imagery that earns the click from bargain-led shoppers hunting recognised brands",
-    "Scale, size and detail graphics that prevent returns",
-    "What's included, set contents and packaging visuals",
-    "Context imagery for branded fashion, footwear, sportswear, beauty, accessories and home lines"
+    "Grid-first hero shots where the brand and silhouette read at thumbnail size",
+    "Size charts and on-body scale to cut fit returns",
+    "Sole, lining, fastening and label close-ups for footwear and bags",
+    "Flat lays for beauty and home lines showing exactly what ships"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Campaign creative for Black Friday and the January sale",
-    "Brand presentation maintained to Secret Sales standard",
-    "Short product clips where movement or finish sells the piece"
+    "True colour across every remaining variant",
+    "Sale banners that do not overstate the saving",
+    "Brand assets used only within the rights you hold",
+    "Short clips for drape, stretch or finish where stills mislead"
   ]
 ];
 
 const journeyLabels = [
-  "Intent",
-  "Discovery",
-  "Delivery check",
-  "Repeat purchase"
+  "Knows the brand",
+  "Filters by size",
+  "Checks delivered price",
+  "Returns for new drops"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Price Ladder",
     "items": [
-      "Price against other UK outlet and clearance routes, delivery and returns cost included",
-      "Range architecture, core lines beside event heroes",
-      "Promotion depth planned, not panicked"
+      "Reductions set by age and cover, not one flat percentage",
+      "Delivered cost benchmarked against rival outlets",
+      "Final markdown dates agreed when stock arrives"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Availability",
     "items": [
-      "Imagery that survives grid comparison",
-      "Clarity on exact model, size and colour availability, condition, reference price basis and delivery and returns terms",
-      "Availability kept honest in peak"
+      "Only sizes actually in the building are shown",
+      "Returned units back on sale within days",
+      "Hero lines withdrawn once the curve breaks"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Candour",
     "items": [
-      "Genuine brands, honest reductions and stock that actually exists",
-      "Delivery and returns explained before purchase",
-      "Responsive, human customer care"
+      "Past season said out loud",
+      "RRP basis held on file for every claim",
+      "Realistic dispatch and returns information"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Habit",
     "items": [
-      "Repeat bargain hunting, new-drop alerts and adjacent categories",
-      "Seasonal ranges customers return for",
-      "Habit built on reliability, not only discounts"
+      "Fresh parcels landing regularly, not twice a year",
+      "Adjacent brands for shoppers who came for one label",
+      "Reliability that makes the outlet a first stop"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak",
-  "Post-peak"
+  "Stock audit",
+  "Rights & feed",
+  "Listings live",
+  "Sale windows",
+  "Peak trading",
+  "Residue exit"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "The UK Trading Calendar",
+    "title": "The Outlet Year",
     "items": [
-      "January and summer sales, Black Friday, payday weekends, back to school and Christmas planned well ahead",
-      "Ranges built around seasonal demand",
-      "Stock and capacity planned against peak demand"
+      "January and summer sales, Black Friday, back to school and Christmas stocked in advance",
+      "Weather-led lines timed to when Britain actually needs them",
+      "Warehouse capacity booked before the surge, not during it"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Markdown Mechanics",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Stepped reductions by weeks of cover",
+      "Extra-off codes aimed at heavy parcels only",
+      "Rival prices checked through each event"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Visibility",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New lines supported inside event traffic"
+      "Featured placements chased while size runs are whole",
+      "Titles and images refreshed ahead of peak traffic",
+      "New parcels introduced into existing demand"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Sale",
     "items": [
-      "Net margin after fees, VAT, fulfilment and returns",
-      "Sell-through quality, not just quantity",
-      "Learnings fed into the next peak plan"
+      "Cash recovered per unit after fees, carriage and returns",
+      "What is left, how old it is and where it goes next",
+      "Buying lessons fed back so less stock strands next season"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns for Secret Sales. You keep the document either way."
+    "title": "Stock & Rights Audit",
+    "body": "We age your surplus, test size depth and check the paper trail behind each brand. You keep the findings either way."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword and competitor research, plus a margin model with fees, VAT, fulfilment and returns in it."
+    "title": "Recovery Model",
+    "body": "Likely selling prices set against negotiated terms, postage and return rates, SKU by SKU."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around January and summer sales, Black Friday, payday weekends, back to school and Christmas, with named owners and target metrics."
+    "title": "Application & Terms",
+    "body": "Assortment presentation to Secret Sales, commercial terms reviewed, fulfilment promises you can actually keep."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and delivery information before pushing promotions."
+    "title": "Feed & Listings",
+    "body": "Catalogue onboarded, inventory synced, imagery and sizing fixed before launch."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to peak, scaled into demand."
+    "title": "Trade the Ladder",
+    "body": "Weekly markdown and promotion decisions driven by cover and weather, not panic."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels."
+    "title": "Exit & Expand",
+    "body": "Residue cleared to a date, fresh parcels in, and adjacent routes added where they pay."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get ready and launch",
-    "fit": "Readiness case, catalogue and compliance file: UK VAT and consumer law, honest reference pricing and discount claims, brand authorisation and trademark rights, and product safety and labelling."
+    "goal": "Shift a warehouse of overstock",
+    "fit": "Parcel-by-parcel plan: what Secret Sales can take, what goes elsewhere, and what is not worth listing at all."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, imagery, variants and delivery clarity."
+    "goal": "Get approved as a partner",
+    "fit": "Authorisation file, assortment case and operational evidence prepared for the buying team."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Secret Sales SEO plus category placement and attribute completeness."
+    "goal": "Stop overselling sizes",
+    "fit": "One synced inventory pool across outlet, eBay and your own site, with buffers on fast lines."
   },
   {
-    "goal": "Increase profitable sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Recover more per unit",
+    "fit": "Stepped markdowns and timing, replacing the single desperate cut."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and offer planning for Black Friday and the January sale."
+    "goal": "Cut fit returns",
+    "fit": "Size guidance, model detail and honest imagery on the lines that keep coming back."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Responsive customer care, dispatch discipline and promises kept."
+    "goal": "Protect full-price trade",
+    "fit": "Season rules and exclusion lists so current lines never enter the feed."
   },
   {
-    "goal": "Clear end-of-season stock",
-    "fit": "Markdown cadence, re-presentation and bundles for aged lines, with guardrails."
+    "goal": "Clear to a deadline",
+    "fit": "Dated exit plan for aged parcels, with a final route agreed up front."
   },
   {
-    "goal": "Expand across the UK",
-    "fit": "Multi-channel strategy across Secret Sales, your own outlet, eBay, Amazon and other UK clearance routes on one catalogue plan."
+    "goal": "Add other clearance routes",
+    "fit": "Secret Sales sequenced with eBay, Amazon and your own outlet on shared stock."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Platform-Shopper Focus",
-    "body": "Secret Sales customers are bargain-led shoppers hunting recognised brands; we build for them, not generic marketplace traffic."
+    "title": "Outlet Shoppers, Understood",
+    "body": "They search by label and size and compare delivered prices. Listings are built for that behaviour."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Bar",
-    "body": "This is a brand-led off-price assortment, so authorisation, stock quality and service decide whether lines are accepted. We say so before you spend anything."
+    "title": "Straight About Approval",
+    "body": "Secret Sales curates its partners. If your brands or depth will not pass, we say so before invoicing you."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data and delivery information treated as conversion work, not admin."
+    "title": "Feed Discipline",
+    "body": "Inventory accuracy is the channel. We treat error queues as lost cash, not admin."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, tracking and returns monitored weekly, because service decides standing."
+    "title": "Dispatch Watched",
+    "body": "Partner fulfilment means your warehouse is the brand experience; cut-offs and tracking get monitored."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "January and summer sales, Black Friday, payday weekends, back to school and Christmas planned well ahead rather than reactively."
+    "title": "Seasons Respected",
+    "body": "Coats in October, swimwear in May — surplus timed to demand rather than discovered late."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Age-Based Decisions",
+    "body": "Weeks of cover and stock age set the markdown, not whoever shouts loudest."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, VAT, fulfilment and returns — less flattering, more useful."
+    "title": "Recovery Reporting",
+    "body": "Cash back per unit after every cost. Less flattering than revenue, far more useful."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Secret Sales alongside your own outlet, eBay, Amazon and other UK clearance routes, with catalogue and pricing kept in harmony."
+    "title": "One Stock Pool",
+    "body": "Secret Sales, eBay and your outlet drawing on synced quantities, so nothing sells twice."
   }
 ];
 
@@ -619,10 +619,10 @@ const cases: CaseStudy[] = [
     "img": "/images/sft-community.webp",
     "alt": "Five women lifting small dumbbells in a bright studio",
     "gallery": "Size-curve clearance",
-    "challenge": "End-of-season trainers listed with broken sizes and stock shared across channels.",
-    "services": "Stock governance, catalogue and pricing.",
-    "strategy": "Available-to-promise discipline, size-led merchandising and dated markdowns.",
-    "result": "Cleaner sell-through and far fewer cancellations.",
+    "challenge": "Past-season trainers shared across three channels, with cancellations whenever a size sold twice.",
+    "services": "Inventory sync, feed rebuild and price ladder.",
+    "strategy": "Available-to-promise buffers, size-led titles and dated markdown steps.",
+    "result": "Steadier trading with far fewer cancelled orders.",
     "metrics": [
       {
         "value": "Fewer",
@@ -630,11 +630,11 @@ const cases: CaseStudy[] = [
       },
       {
         "value": "Cleaner",
-        "label": "Sell-through"
+        "label": "Size availability"
       },
       {
         "value": "Healthier",
-        "label": "Recovery"
+        "label": "Unit recovery"
       }
     ]
   },
@@ -643,15 +643,15 @@ const cases: CaseStudy[] = [
     "sub": "Secret Sales — fashion",
     "img": "/images/fsh-returns.webp",
     "alt": "Folded shirts packed neatly in an open cardboard box",
-    "gallery": "Returns and relisting loop",
-    "challenge": "Returns piling up ungraded while the same sizes showed as sold out.",
-    "services": "Operations, returns and range planning.",
-    "strategy": "Grade-and-relist cycle, fit detail on listings and seasonal exit dates.",
-    "result": "Recovered stock value instead of warehouse drift.",
+    "gallery": "Returns back on sale",
+    "challenge": "Returned sizes sat ungraded while listings showed sold out in the very sizes in the cage.",
+    "services": "Returns loop, fit content and range rules.",
+    "strategy": "Inspection within days, sizing notes on repeat offenders, season exclusions.",
+    "result": "Stock earning again instead of ageing in a corner.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Stock recovery"
+        "value": "Faster",
+        "label": "Relisting"
       },
       {
         "value": "Fewer",
@@ -668,23 +668,23 @@ const cases: CaseStudy[] = [
     "sub": "Secret Sales — sport",
     "img": "/images/uk-ind-sports.webp",
     "alt": "A group training with resistance bands under purple gym lights",
-    "gallery": "Calendar-led clearance",
-    "challenge": "Winter lines cleared in spring at whatever price remained.",
+    "gallery": "Weather-timed surplus",
+    "challenge": "Winter kit reached clearance in spring, at whatever price was left.",
     "services": "Calendar, pricing and promotions.",
-    "strategy": "Sale-window planning with margin floors and bundle offers.",
-    "result": "Better recovery per unit across the season.",
+    "strategy": "Parcels positioned before cold snaps, margin floors and bundle offers.",
+    "result": "Better recovery simply from listing earlier.",
     "metrics": [
       {
-        "value": "Better",
-        "label": "Unit recovery"
+        "value": "Earlier",
+        "label": "Listing"
       },
       {
-        "value": "Earlier",
-        "label": "Exit"
+        "value": "Better",
+        "label": "Recovery"
       },
       {
         "value": "Clearer",
-        "label": "Margin floors"
+        "label": "Price floors"
       }
     ]
   }
@@ -732,8 +732,8 @@ export default function SecretSalesSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Secret Sales Seller Management</Pill>
-              <h1>Secret Sales Seller Management for Brands Clearing Stock Well</h1>
-              <p className="lead">Secret Sales is a UK off-price and outlet marketplace where shoppers come for recognised brands at a genuine reduction — fashion, footwear, sport, beauty, accessories and home. That makes it a useful stock-clearance channel and a demanding one: brand authorisation must be real, availability must be accurate, reference pricing must stand up, and returns will test your margin. We run it as a governed clearance route that protects the brand and the full-price business, rather than a place stock is dumped and forgotten.</p>
+              <h1>Turn Excess Branded Stock Into an Always-On Secret Sales Outlet</h1>
+              <p className="lead">Secret Sales is a UK off-price marketplace where brands, retailers and authorised suppliers sell excess stock direct to shoppers hunting recognised labels for less — clothing, trainers, sportswear, beauty, accessories and homeware. Because partners commonly hold and dispatch the stock themselves, success is an operations discipline: documented brand rights, a feed that matches the warehouse to the unit, reference prices you can evidence, and returns turned around fast. We run it as a permanent, governed outlet that recovers cash without training your full-price customers to wait.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Secret Sales seller challenges we solve</h2>
-            <p className="lead">Secret Sales rewards brands that fit its customers and can meet its service standards. Most stalled sellers have a readiness, catalogue or fulfilment problem long before price is the issue.</p>
+            <h2>Where Secret Sales partners usually come unstuck</h2>
+            <p className="lead">Few partners fail here on price alone. They fail on paperwork, stale inventory or a warehouse that cannot meet the dispatch promise.</p>
           </div>
           <div className="ssc-prob-grid">
             {problems.map((pr) => (
@@ -810,7 +810,7 @@ export default function SecretSalesSellerManagementPage() {
               What We Do
             </Pill>
             <h2>Our Secret Sales services</h2>
-            <p className="lead">Eight services covering the whole Secret Sales operation. Readiness, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <p className="lead">Eight services covering application to residue exit. Rights, feed accuracy and fulfilment gate everything, so they come first.</p>
           </div>
           <div className="ssc-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function SecretSalesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssc-closing">Selling elsewhere in the UK too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="ssc-closing">Clearing through other UK routes as well? See <Link href="/platforms/">all platforms we support</Link> before parcels are split up.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and delivery reliability are the two things that most often hold a seller back.</p>
+            <h2>Running the partner account day to day</h2>
+            <p className="lead">The unglamorous daily work — error queues, cut-offs, tracking and returns — that decides whether an outlet account keeps its standing.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="ssc-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Secret Sales.</p>
+          <p className="ssc-closing">The same operating discipline as our <Link href="/ecommerce-management/">eCommerce management</Link> service, pointed at surplus stock.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because Secret Sales standards and comparison with established ranges both judge the listing before the shopper does.</p>
+            <h2>Feed, listings &amp; catalogue accuracy</h2>
+            <p className="lead">Your catalogue is judged twice: by Secret Sales onboarding, then by shoppers comparing you with every other discounted label.</p>
           </div>
           <div className="ssc-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function SecretSalesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssc-closing">On many ranges we review, most listings never properly explain exact model, size and colour availability, condition, reference price basis and delivery and returns terms. Fixing that is usually free conversion and fewer complaints.</p>
+          <p className="ssc-closing">Most feeds we inherit never mention fit, season or dispatch cut-off. Adding those three things is usually free conversion.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Secret Sales search &amp; organic visibility</h2>
-            <p className="lead">Secret Sales discovery mixes site search, category browsing, campaigns and seasonal moments. Keywords alone address one of four.</p>
+            <h2>Being found by brand-and-size shoppers</h2>
+            <p className="lead">Discovery is mostly brand search, size filters and category browsing. Attribute completeness matters more than clever copy.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="ssc-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="ssc-closing">Outlet search is not Google. Our web methodology lives on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Secret Sales advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers on Secret Sales centre on campaigns, seasonal events and featured visibility where eligible. Timing them to the UK calendar matters more than spend.</p>
+            <h2>Promotions inside an always-on outlet</h2>
+            <p className="lead">There is no auction to win; visibility comes from sale participation, featured slots and price mechanics timed to the UK calendar.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="ssc-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="ssc-closing">For paid media beyond the outlet, see our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when your line sits beside established Secret Sales ranges. Eight asset types below, in the order they usually matter.</p>
+            <h2>Imagery for past-season stock</h2>
+            <p className="lead">A past-season line must look like itself, clearly. Eight asset types, in the order they usually pay.</p>
           </div>
           <div className="ssc-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function SecretSalesSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="ssc-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="ssc-closing">Process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Secret Sales, clarity, price and trust do much of the selling.</p>
+            <h2>Converting bargain hunters without deeper cuts</h2>
+            <p className="lead">Checkout is not yours to redesign. Availability, candour and delivered price do the persuading upstream.</p>
           </div>
           <div className="ssc-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function SecretSalesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssc-closing ssc-closing-navy">Trust here is specific: genuine brands, honest reductions and stock that actually exists. Building that into every listing is often worth more than deeper discounts.</p>
+          <p className="ssc-closing ssc-closing-navy">Trust here is concrete: genuine labels, sizes that exist and savings you can evidence. That outsells another five per cent off.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Seller performance &amp; dispatch health</h2>
+            <p className="lead">Cancellations, late dispatch and return rates — the numbers that quietly decide how much trade a partner is trusted with.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; seasonal peaks</h2>
-            <p className="lead">The calendar concentrates around January and summer sales, Black Friday, payday weekends, back to school and Christmas. Planning range, stock and capacity around them decides a large share of the year.</p>
+            <h2>Sale seasons and the markdown ladder</h2>
+            <p className="lead">January, summer sale, Black Friday and payday weekends reward stock positioned early and punish parcels discovered late.</p>
           </div>
           <div className="ssc-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function SecretSalesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssc-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday and the January sale as a normal week is the common mistake.</p>
+          <p className="ssc-closing">Sale weeks are won in the warehouse and the feed, weeks earlier — not by cutting prices on the day.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Secret Sales growth process</h2>
-            <p className="lead">Six steps. Readiness, category fit and catalogue quality sit at the front, because nothing else can start until products are accepted, compliant and shoppable.</p>
+            <h2>How we onboard and trade Secret Sales</h2>
+            <p className="lead">Six steps, starting with the stock and the paperwork, because no promotion fixes an unapproved brand or a broken feed.</p>
           </div>
           <div className="ssc-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function SecretSalesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="ssc-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="ssc-closing">Promoting a stale feed harder only produces cancellations faster. Accuracy first, visibility second.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Secret Sales services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Secret Sales help by business goal</h2>
+            <p className="lead">Start with the problem in the warehouse this quarter. Most partners need two of these, not eight.</p>
           </div>
           <div className="ssc-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Secret Sales</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why brands hand us their surplus</h2>
+            <p className="lead">Eight claims you can test in a first call. Ask us to evidence any of them.</p>
           </div>
           <div className="ssc-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function SecretSalesSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Secret Sales results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for branded fashion, footwear, sportswear, beauty, accessories and home lines in the UK — directional outcomes, not guaranteed results. Full write-ups on the case studies page.</p>
+            <h2>Secret Sales engagement patterns</h2>
+            <p className="lead">Three illustrative patterns from branded footwear, fashion and sport surplus in the UK — directional, never a promise of identical results.</p>
           </div>
           <div className="ssc-case-grid">
             {cases.map((c) => (
@@ -1133,7 +1133,7 @@ export default function SecretSalesSellerManagementPage() {
               FAQs
             </Pill>
             <h2>Secret Sales FAQs</h2>
-            <p className="lead">Eight questions that come up in most Secret Sales conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">How to sell on Secret Sales, what it costs and who qualifies — the questions brands ask us first. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,8 +1142,8 @@ export default function SecretSalesSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section ssc-page final-cta-blue ssc-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Secret Sales</h2>
-          <p className="lead">Book a Secret Sales audit. We will review readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>What could your overstock recover on Secret Sales?</h2>
+          <p className="lead">Book a Secret Sales audit and we will age your surplus, check brand rights and size depth, model recovery after fees and returns, and name the first two fixes — hired or not.</p>
           <div className="btn-row ssc-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Secret Sales audit

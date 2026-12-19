@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Square Online Agency | Square Store Setup, SEO & Growth",
-  description: "Square Online agency for retailers, restaurants and service businesses: store setup, item library and POS sync, SEO, PPC, CRO and retention, with honest advice on plans and processing fees.",
+  description: "Square Online agency for retailers, restaurants and service businesses: store setup, item library and POS sync, SEO, PPC, CRO and retention, with honest advice.",
   alternates: { canonical: "https://dazzlecommerce.com/square-online-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/square-online-agency/",
     siteName: "Dazzle Commerce",
     title: "Square Online Agency | Square Store Setup, SEO & Growth",
-    description: "Square Online agency for retailers, restaurants and service businesses: store setup, item library and POS sync, SEO, PPC, CRO and retention, with honest advice on plans and processing fees.",
+    description: "Square Online agency for retailers, restaurants and service businesses: store setup, item library and POS sync, SEO, PPC, CRO and retention, with honest advice.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Square Online Agency | Square Store Setup, SEO & Growth",
-    description: "Square Online agency for retailers, restaurants and service businesses: store setup, item library and POS sync, SEO, PPC, CRO and retention, with honest advice on plans and processing fees.",
+    description: "Square Online agency for retailers, restaurants and service businesses: store setup, item library and POS sync, SEO, PPC, CRO and retention, with honest advice.",
   },
   other: {
     "twitter:label1": "Time to read",

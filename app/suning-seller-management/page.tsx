@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Suning Seller Management Agency | China Electronics & Appliance Growth",
-  description: "Suning seller management for electronics and appliance brands in China: curated onboarding readiness, specification-led catalogues, Chinese content, installation, service and mega-sale growth.",
+  title: "Suning Seller Management Agency | China Electronics & Appliance",
+  description: "Suning seller management for electronics and appliance brands in China: curated onboarding readiness, specification-led catalogues, Chinese content.",
   alternates: { canonical: "https://dazzlecommerce.com/suning-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/suning-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Suning Seller Management Agency | China Electronics & Appliance Growth",
-    description: "Suning seller management for electronics and appliance brands in China: curated onboarding readiness, specification-led catalogues, Chinese content, installation, service and mega-sale growth.",
+    title: "Suning Seller Management Agency | China Electronics & Appliance",
+    description: "Suning seller management for electronics and appliance brands in China: curated onboarding readiness, specification-led catalogues, Chinese content.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Suning Seller Management Agency | China Electronics & Appliance Growth",
-    description: "Suning seller management for electronics and appliance brands in China: curated onboarding readiness, specification-led catalogues, Chinese content, installation, service and mega-sale growth.",
+    title: "Suning Seller Management Agency | China Electronics & Appliance",
+    description: "Suning seller management for electronics and appliance brands in China: curated onboarding readiness, specification-led catalogues, Chinese content.",
   },
   other: {
     "twitter:label1": "Time to read",

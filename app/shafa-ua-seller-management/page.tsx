@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Shafa.ua Seller Management | Ukraine Fashion Resale",
-  description: "Shafa.ua seller management for Ukrainian fashion resale: Ukrainian listings in hryvnia, sizing and condition discipline, parcel and COD routines, and honest wartime limits.",
+  description: "Shafa.ua seller management for Ukrainian fashion resale: Ukrainian listings in hryvnia, sizing and condition discipline, parcel and COD routines, and honest.",
   alternates: { canonical: "https://dazzlecommerce.com/shafa-ua-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/shafa-ua-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Shafa.ua Seller Management | Ukraine Fashion Resale",
-    description: "Shafa.ua seller management for Ukrainian fashion resale: Ukrainian listings in hryvnia, sizing and condition discipline, parcel and COD routines, and honest wartime limits.",
+    description: "Shafa.ua seller management for Ukrainian fashion resale: Ukrainian listings in hryvnia, sizing and condition discipline, parcel and COD routines, and honest.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Shafa.ua Seller Management | Ukraine Fashion Resale",
-    description: "Shafa.ua seller management for Ukrainian fashion resale: Ukrainian listings in hryvnia, sizing and condition discipline, parcel and COD routines, and honest wartime limits.",
+    description: "Shafa.ua seller management for Ukrainian fashion resale: Ukrainian listings in hryvnia, sizing and condition discipline, parcel and COD routines, and honest.",
   },
   other: {
     "twitter:label1": "Time to read",

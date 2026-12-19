@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Spree Agency | Spree Commerce Development, SEO & Growth",
-  description: "Spree agency for Spree Commerce stores: headless development, management, SEO, PPC and CRO, with honest advice on self-hosting, Rails talent and total cost.",
+  title: "Spree Agency | Headless Rails Commerce, SEO & Growth",
+  description: "Spree agency for open-source Rails stores: headless builds, extensions, hosting costs, SEO and growth, with honest TCO advice vs Shopify and Magento.",
   alternates: { canonical: "https://dazzlecommerce.com/spree-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/spree-agency/",
     siteName: "Dazzle Commerce",
-    title: "Spree Agency | Spree Commerce Development, SEO & Growth",
-    description: "Spree agency for Spree Commerce stores: headless development, management, SEO, PPC and CRO, with honest advice on self-hosting, Rails talent and total cost.",
+    title: "Spree Agency | Headless Rails Commerce, SEO & Growth",
+    description: "Spree agency for open-source Rails stores: headless builds, extensions, hosting costs, SEO and growth, with honest TCO advice vs Shopify and Magento.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Spree Agency | Spree Commerce Development, SEO & Growth",
-    description: "Spree agency for Spree Commerce stores: headless development, management, SEO, PPC and CRO, with honest advice on self-hosting, Rails talent and total cost.",
+    title: "Spree Agency | Headless Rails Commerce, SEO & Growth",
+    description: "Spree agency for open-source Rails stores: headless builds, extensions, hosting costs, SEO and growth, with honest TCO advice vs Shopify and Magento.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does Spree Commerce cost?",
-    "a": "The core is open source under a BSD-3 licence, so there is no platform licence fee — but that is the smallest part of the bill. Hosting, implementation, Rails development, integrations and ongoing upgrades usually cost far more than a SaaS subscription would. There is no honest headline number for your case. What we can do is scope the total cost of ownership against the revenue the store has to carry, and tell you plainly if a hosted platform would serve you better."
+    "q": "How do you build on Spree and how to sell with Spree?",
+    "a": "You do not open a Spree account and start listing. To build on Spree you host the Ruby on Rails application yourself (or through a managed host), choose a storefront — Spree's own or a headless frontend calling its APIs — then configure products, tax zones, shipping, payments and promotions before trading. How to sell with Spree is therefore an engineering project first and a merchandising job second, and we scope both together so launch is not a working codebase with nothing ready to sell."
   },
   {
-    "q": "Is Spree right for a small team?",
-    "a": "Only with eyes open. Spree rewards teams that can run, or retain, Ruby on Rails development: you own hosting, deploys, security patching and upgrades. If nobody on your side wants that responsibility, a hosted platform will usually be cheaper and calmer. If you need multi-store, marketplace or unusual pricing logic that hosted platforms fight against, Spree earns its keep."
+    "q": "What are Spree costs — are there Spree seller fees?",
+    "a": "There are no Spree seller fees or transaction percentages charged by the platform, and the core is BSD-3 open source. The real Spree costs are hosting, Rails development, storefront work, integrations, payment processing, monitoring, security patching and version upgrades. Fees vary enormously by scope, so we model total cost of ownership over several years rather than quoting the licence as if it were the bill."
   },
   {
-    "q": "Spree or Shopify Plus or Adobe Commerce?",
-    "a": "Usually the decision turns on control versus convenience. Spree gives you an open core, headless APIs and no transaction-fee model, in exchange for owning the engineering. Shopify Plus trades control for speed and simplicity; Adobe Commerce is the heavier enterprise option with a larger extension ecosystem. We recommend based on your catalog, markets and internal capability — not on which generates more billable development."
+    "q": "What are the Spree requirements and eligibility considerations?",
+    "a": "Nobody vets your eligibility for Spree — anyone can download it. The practical Spree requirements are access to Ruby on Rails skills, a hosting and deployment setup, staging, backups, and someone accountable for patches and upgrades. If that capability cannot be hired or retained, the honest answer is usually a hosted platform, however attractive the freedom looks."
   },
   {
-    "q": "How long does a Spree implementation take?",
-    "a": "Weeks to months depending on scope — discovery, storefront build, catalog and pricing configuration, ERP and payment integrations, testing and training. Timelines compress when scope is disciplined and expand when every legacy process must be replicated. We scope in phases so trading starts on a solid core rather than waiting for everything at once."
+    "q": "Spree vs Shopify vs Magento — which fits us?",
+    "a": "Shopify removes infrastructure and constrains unusual logic; Magento / Adobe Commerce offers a vast PHP extension market and a heavier footprint; Spree gives a Rails team a comparatively lean, API-first core they can read and reshape. Choose Spree for multi-vendor, B2B pricing, subscriptions or checkout rules that SaaS fights, not simply to avoid a subscription."
   },
   {
-    "q": "Can you take over a Spree store another agency built?",
-    "a": "Yes. Onboarding starts with a documented audit: custom-code and extension inventory, version and upgrade position, hosting and deploy pipeline, integrations, performance, and tracking reconciliation. You keep that document whether or not we continue together, and it tells us both what we actually inherited."
+    "q": "Can Spree run headless, multi-store or as a marketplace?",
+    "a": "Yes — those are common reasons teams pick it. Storefront and platform APIs support separate web, app or in-store frontends, and multi-store and multi-vendor setups are established patterns, though commissions, vendor onboarding, payouts and moderation still need designing and often extending. We test those workflows with real operators before calling them done."
   },
   {
-    "q": "Do we need a headless Spree storefront?",
-    "a": "Spree is API-first, so some form of separate storefront is the normal shape — the question is how bespoke it should be. A proven storefront starter, properly optimised, serves most stores well. A fully custom frontend earns its cost when you have multiple frontends, an app, or a team that genuinely wants to run that stack. We assess it against your roadmap rather than selling it as a default."
+    "q": "How do Spree extensions and upgrades work in practice?",
+    "a": "Extensions and gems add payments, search, subscriptions and more, but every one becomes code you must keep compatible. We prefer core configuration first, maintained extensions second and bespoke code last, keep an inventory of overrides, and upgrade in small, tested steps on staging instead of letting versions accumulate into a rescue project."
   },
   {
-    "q": "Can you migrate us to or from Spree?",
-    "a": "Both directions, including major-version upgrades within Spree. Migrations are scoped as projects with URL mapping and redirects per store and language, catalog and pricing data checks, customer and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves."
+    "q": "Can you migrate our store to or away from Spree?",
+    "a": "Both ways. We map products, variants, customers, orders, pricing rules and URLs, protect redirects and search visibility, re-point ERP, warehouse and payment integrations, and rehearse cutover. Leaving Spree is also a legitimate outcome if Rails cover has become the constraint — ownership should make exit easier, not trap you."
   },
   {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the code, the store, the data, the domain, the ad accounts and the email platform. That is the point of open source. We work under our own logins. If we part ways, our access is removed and everything stays with you, documented."
+    "q": "Who owns a Spree store, its code and its data?",
+    "a": "You do: repository, database, domain, hosting, analytics and ad accounts. We work through named logins, document architecture decisions and runbooks, and hand over cleanly. That developer control is the central promise of open-source Spree, so our contracts and access model should never dilute it."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-code",
-    "value": "BSD-3",
-    "label": "Open-source licence"
+    "value": "Rails",
+    "label": "Ruby on Rails core"
   },
   {
     "icon": "fa-solid fa-plug",
     "value": "API-first",
-    "label": "Headless storefronts"
+    "label": "Headless by design"
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "value": "+27%",
-    "label": "Organic revenue"
+    "value": "BSD-3",
+    "label": "No licence or seller fees"
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "value": "1.9s",
-    "label": "Mobile LCP"
+    "value": "Yours",
+    "label": "Code, data and hosting"
   }
 ];
 
 const heroChecks = [
-  "Self-hosting scoped honestly — servers, deploys, security patching and Rails upgrades budgeted before you commit, not discovered after",
-  "Storefront, admin and integrations built as one system, so the headless frontend never drifts from what the backend can actually do",
-  "Reporting by store, vendor and margin, so multi-store and marketplace decisions rest on numbers rather than enthusiasm"
+  "TCO before enthusiasm: hosting, Rails cover, patching and upgrade time priced alongside the build, so no licence fee is never mistaken for no cost",
+  "Core before custom: taxonomies, promotions, price rules and maintained extensions exhausted before anyone writes an override you must maintain",
+  "One accountable team for storefront, API, catalogue and campaigns — a slow endpoint and a weak landing page get fixed in the same conversation"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Free licence, real running cost",
-    "body": "No platform fee, then surprise bills for hosting, Rails developers and upgrade work nobody budgeted."
+    "title": "The free-software illusion",
+    "body": "Budget approved on a zero licence, then hosting, deploys and Rails day rates arrive unplanned."
   },
   {
     "icon": "fa-solid fa-user-slash",
-    "title": "Rails talent is scarce",
-    "body": "Fewer Spree and Ruby specialists than PHP or JavaScript platforms, so hiring and cover are harder."
+    "title": "A bus factor of one",
+    "body": "One Ruby developer knows the overrides; holidays and departures become trading risks."
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Custom code everywhere",
-    "body": "Years of bespoke extensions that make every Spree upgrade a negotiation with the past."
+    "title": "Decorators on decorators",
+    "body": "Behaviour patched in layers until nobody can say where a price or promotion is decided."
   },
   {
     "icon": "fa-solid fa-arrow-up-from-bracket",
-    "title": "Upgrades deferred",
-    "body": "Major-version upgrades postponed because customisations were never documented or tested."
+    "title": "Versions left behind",
+    "body": "Upgrades skipped because extensions lag, turning routine maintenance into a replatform debate."
   },
   {
     "icon": "fa-solid fa-plug",
-    "title": "Headless drift",
-    "body": "A fast frontend quietly diverging from promotions, pricing and stock rules in the backend."
+    "title": "Frontend promising too much",
+    "body": "A polished headless shop displaying stock, discounts or delivery dates the API cannot honour."
   },
   {
     "icon": "fa-solid fa-store",
-    "title": "Multi-store sprawl",
-    "body": "Stores, locales and currencies added faster than the team can merchandise or report on them."
+    "title": "Stores multiplying",
+    "body": "New locales and currencies launched before tax, content and fulfilment for the last one settled."
   },
   {
     "icon": "fa-solid fa-users",
-    "title": "Vendor operations by hand",
-    "body": "Marketplace sellers onboarded, paid and moderated through spreadsheets instead of workflows."
+    "title": "Marketplace by spreadsheet",
+    "body": "Vendors approved, moderated and paid manually while the software was bought to automate it."
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "title": "Slow API responses",
-    "body": "Uncached endpoints and heavy queries turning a headless build into a slow shop window."
+    "title": "N+1 queries in production",
+    "body": "Catalogue pages slowing as variants grow, because caching and query shape were never profiled."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "SEO as an afterthought",
-    "body": "Headless routing, canonicals and structured data left to the frontend team to improvise."
+    "title": "Invisible to search",
+    "body": "Client-rendered category pages, missing canonicals and faceted URLs multiplying without a plan."
   },
   {
     "icon": "fa-solid fa-cart-arrow-down",
-    "title": "Checkout friction",
-    "body": "Payment, tax and shipping rules that ignore how each market actually buys."
+    "title": "Checkout edge cases",
+    "body": "Split shipments, trade accounts and local payment methods colliding at the final step."
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Stock that disagrees",
-    "body": "ERP, warehouse and Spree inventory drifting apart, so overselling and cancellations follow."
+    "title": "Inventory disagreements",
+    "body": "Spree stock locations, the warehouse and the ERP each telling a different story."
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "title": "One-and-done customers",
-    "body": "Strong acquisition, weak repeat. No lifecycle automation by store or customer group."
+    "title": "No second order",
+    "body": "Acquisition funded while lifecycle email, subscriptions and reordering sit unbuilt."
   }
 ];
 
@@ -166,56 +166,56 @@ const services: ServiceCard[] = [
     "icon": "fa-solid fa-gears",
     "title": "Spree Management",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day store, catalog, merchandising and channel management on a documented weekly rhythm."
+    "body": "Catalogue, promotions, vendors and store settings run weekly by operators who know what belongs in admin and what needs a developer."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
     "title": "Spree Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition and growth across search, paid, social, email and content, planned per channel and market."
+    "body": "Search, paid, email and content planned around your margins and markets, not around whichever channel shouted last."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
     "title": "Spree SEO",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization in every language and channel you sell in."
+    "body": "Server-rendered taxons, canonical and hreflang discipline, structured data and faceted-navigation rules engineered into the storefront."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
     "title": "Spree PPC & Paid Advertising",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds that are actually maintained."
+    "body": "Product feeds generated from clean Spree data, with availability and price changes reaching Google and Meta before they waste spend."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
     "title": "Spree CRO",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, search, cart and checkout optimization, tested rather than assumed."
+    "body": "Research on search, product pages and checkout states, tested where traffic allows and reasoned honestly where it does not."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
     "title": "Spree Email & Retention",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing and automation by segment and market, so the second order is cheaper than the first."
+    "body": "Lifecycle flows fed by order and customer events from Spree, segmented by store, trade status and what people actually bought."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
     "title": "Spree Development",
     "href": "/ecommerce-development/",
-    "body": "Theme and extension development, API integrations, upgrades and the performance work self-hosted commerce demands."
+    "body": "Rails development, headless frontends, extensions, API integrations, upgrades and performance profiling with staging and review as standard."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
     "title": "Spree Creative & Content",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and category content, localized properly rather than translated at the last minute."
+    "body": "Category, product and editorial content your merchandisers can publish without filing a development ticket."
   }
 ];
 
@@ -228,10 +228,10 @@ const opsCards: OpsCard[] = [
     "img": "/images/fsh-merchandising.webp",
     "alt": "Folded shirt, wallet, glasses and accessories arranged as a flat lay",
     "items": [
-      "Product, variant and pricing updates across stores and locales",
-      "Taxonomies, properties and option types kept to a defined structure",
-      "Merchandising — promotions, cross-sells and curated collections",
-      "Media management and image quality checks"
+      "Products, variants, option types and properties kept to a documented data model",
+      "Taxons and classifications pruned so navigation mirrors how buyers shop",
+      "Price books, sale prices and trade pricing checked before campaigns",
+      "Imagery and documents complete across every storefront"
     ]
   },
   {
@@ -240,9 +240,9 @@ const opsCards: OpsCard[] = [
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare tubes, jars and a perfume bottle arranged on striped linen",
     "items": [
-      "Promotion, tax and shipping rules per store and country",
-      "Vendor onboarding, commission and payout configuration",
-      "Storefront content, pages and navigation in each language"
+      "Promotion rules and actions tested for stacking and exclusions",
+      "Tax categories, zones and shipping methods per destination",
+      "Vendor terms, commission and payout settings where you run a marketplace"
     ]
   },
   {
@@ -251,9 +251,9 @@ const opsCards: OpsCard[] = [
     "img": "/images/ecommerce-web-design-category-template.webp",
     "alt": "Laptop showing an online store category page with product cards",
     "items": [
-      "Order states, shipments and payment status monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Returns, cancellations and exception handling reviewed daily"
+      "Order, payment and shipment states watched for stuck exceptions",
+      "Split shipments, backorders and stock-location rules reviewed",
+      "Returns and refunds reconciled with the warehouse and accounts"
     ]
   },
   {
@@ -262,9 +262,9 @@ const opsCards: OpsCard[] = [
     "img": "/images/ret-unbox.webp",
     "alt": "Hands opening a cardboard delivery box lined with tissue paper",
     "items": [
-      "Sales by store, vendor, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Revenue and margin by store, taxon, vendor and customer group",
+      "Conversion, search and checkout drop-off with API performance alongside",
+      "A short list of fixes ranked by effort and likely trading value"
     ]
   }
 ];
@@ -282,7 +282,7 @@ const lanes: Lane[] = [
     "title": "Traffic",
     "img": "/images/ecommerce-creative-content-buying-guides.webp",
     "alt": "Desktop monitor showing mobile content layouts in a bright office",
-    "body": "Qualified sessions in each market and language you sell in, with category and editorial content rendered server-side so search engines see what shoppers see."
+    "body": "Buyers arriving on category and guide pages that render fast, index cleanly and reflect live ranges — the dividend of doing headless SEO properly rather than hoping JavaScript is crawled."
   },
   {
     "labels": [
@@ -293,7 +293,7 @@ const lanes: Lane[] = [
     "title": "Conversion",
     "img": "/images/ecommerce-development-luxury-comforts-desktop.webp",
     "alt": "Desktop monitor showing a furniture store product page with fabric options",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, search and a checkout that shows local payment and delivery options early."
+    "body": "Fewer dead ends between taxon, product and checkout: honest stock, delivery and trade-price messaging pulled from the same APIs that take the order."
   },
   {
     "labels": [
@@ -304,24 +304,24 @@ const lanes: Lane[] = [
     "title": "Repeat Revenue",
     "img": "/images/ecommerce-audit-seo.webp",
     "alt": "Laptop showing search results for a gardening guide on a wooden desk",
-    "body": "Second and third orders won by store and customer group, without paying for the click again — which is what makes the self-hosting maths work."
+    "body": "Reorder, subscription and lifecycle programmes built on order history you own outright, so growth is not rented click by click."
   }
 ];
 
 const buildItemsA = [
-  "Spree implementation support — hosting, deployment pipeline and phased launch planning",
-  "Headless storefront development with performance budgets and server-side rendering",
-  "Multi-store, multi-currency and multi-language configuration",
-  "Migrations from Magento, WooCommerce, Shopify and custom platforms",
-  "Marketplace and B2B configuration — vendors, commissions, approvals and quotes"
+  "Greenfield Spree builds — architecture, hosting, CI/CD, staging and a phased launch",
+  "Headless storefronts on the Storefront API, with rendering and caching chosen per page type",
+  "Multi-store, multi-currency and multi-language configuration without duplicated catalogues",
+  "Migrations from Shopify, Magento, WooCommerce or a bespoke Rails shop",
+  "Marketplace and B2B builds — vendors, approvals, quotes, credit and customer-specific pricing"
 ];
 
 const buildItemsB = [
-  "API and system integrations — ERP, PIM, WMS, POS, CRM and payments",
-  "Custom extensions where the core genuinely cannot do the job",
-  "Performance optimization — caching, query tuning and Core Web Vitals",
-  "Version upgrades, security patching, staging workflow and monitoring",
-  "Admin customisation so merchandisers stop needing a developer for daily work"
+  "Integrations with ERP, PIM, WMS, POS, CRM, tax and payment providers",
+  "Extension selection, and bespoke gems only where core genuinely falls short",
+  "Profiling, query and cache work, image delivery and Core Web Vitals",
+  "Spree and Rails upgrades, security patches, backups, monitoring and runbooks",
+  "Admin improvements so merchandisers stop queuing behind developers"
 ];
 
 const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
@@ -330,33 +330,33 @@ const conversionCards: { title: string; items: string[] }[] = [
   {
     "title": "Discovery",
     "items": [
-      "Navigation and taxonomy structure per store",
-      "Search and filtering that stays fast at catalog scale",
-      "Category page layout, content and sort logic"
+      "Taxonomy and navigation tested against real search terms",
+      "Facets and sorting that stay quick on large variant counts",
+      "Category content that helps buyers choose, not filler for crawlers"
     ]
   },
   {
     "title": "Product",
     "items": [
-      "Product page structure and content order",
-      "Variant, stock and delivery messaging from live API data",
-      "Trust elements — reviews, guarantees, returns promise"
+      "Variant, stock-location and lead-time truth from the API",
+      "Trade, subscription and retail prices shown without ambiguity",
+      "Reviews, documents, compatibility and returns where doubt arises"
     ]
   },
   {
     "title": "Mobile & Cart",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across B2C, B2B and vendor price rules",
-      "Cross-sells that do not interrupt the flow"
+      "Thumb-reachable actions and a cart that survives poor connections",
+      "Promotion adjustments explained line by line",
+      "Cross-sells drawn from relations you control, not noise"
     ]
   },
   {
     "title": "Checkout & Testing",
     "items": [
-      "Checkout fields, local payment options and delivery clarity per market",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per store, monitoring and documentation"
+      "Address, delivery and payment states shortened per market",
+      "Wallet and local payment options where they genuinely help",
+      "Experiments with a hypothesis, a guardrail and a stop rule"
     ]
   }
 ];
@@ -368,45 +368,45 @@ const stackCards: StackCard[] = [
     "icon": "fa-solid fa-bullhorn",
     "title": "Marketing",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "Email and SMS fed by Spree events",
+      "Reviews, loyalty and referrals",
+      "Feeds for search and social channels"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
     "title": "Analytics",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "Server-side tracking from order events",
+      "Dashboards joining store and ad data",
+      "Error, uptime and API monitoring"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
     "title": "Operations",
     "items": [
-      "Inventory and order management",
-      "Carriers, rates and labels",
-      "Fulfilment and 3PL connections"
+      "OMS, WMS and stock-location sync",
+      "Carriers, labels and tracking",
+      "3PL and returns portals"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
     "title": "Customer Experience",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "Search and recommendations",
+      "Helpdesk with order context",
+      "CMS or editorial tooling for headless pages"
     ]
   },
   {
     "icon": "fa-solid fa-database",
     "title": "Business Systems",
     "items": [
-      "CRM",
-      "ERP and PIM",
-      "Accounting and reconciliation"
+      "CRM and trade-account records",
+      "ERP, PIM and accounting",
+      "Tax, fraud and payment reconciliation"
     ]
   }
 ];
@@ -417,67 +417,67 @@ const steps: Step[] = [
   {
     "num": "01",
     "title": "Audit",
-    "body": "Store, catalog, SEO, paid media, CRO and retention, plus custom code, upgrade position and hosting. You keep the document either way."
+    "body": "Codebase, extensions, Spree and Rails versions, hosting, catalogue, search visibility and trading data. The written findings are yours either way."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per channel and market, so sequencing is argued on evidence."
+    "title": "Decide What Matters",
+    "body": "We separate revenue leaks from engineering tidiness and sequence both, because an elegant refactor that changes nothing for buyers can wait."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "Plan the Quarter",
+    "body": "A costed roadmap with owners, release rhythm and the commercial measures each piece of work is meant to move."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with all development and upgrades going through staging before they touch the live store."
+    "title": "Ship in Small Releases",
+    "body": "Reviewed code through staging, catalogue and campaign work in parallel, and no big-bang launch hiding ten risks at once."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by channel and market, plus what we learned and what changes."
+    "title": "Measure Honestly",
+    "body": "Trading, performance and reliability reported together, including releases that did not help and what we changed next."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add channels, markets or segments once the operation can carry them."
+    "title": "Earn the Right to Scale",
+    "body": "New stores, vendors or markets added once fulfilment, support and upgrade discipline can carry them."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on Spree",
-    "fit": "Implementation support — hosting and architecture choice, storefront, catalog and integration setup, launch checklist and post-launch monitoring."
+    "goal": "Decide if Spree fits",
+    "fit": "A requirements and TCO assessment against Shopify and Magento, including Rails hiring, hosting and upgrade obligations."
+  },
+  {
+    "goal": "Build on Spree",
+    "fit": "Architecture, storefront, catalogue model, integrations and launch — how to sell with Spree, planned end to end."
   },
   {
     "goal": "Open a marketplace",
-    "fit": "Multi-vendor setup — seller onboarding, commissions, payouts, moderation and the reporting vendors actually need."
+    "fit": "Vendor onboarding, catalogue approval, commissions, payouts, moderation and seller reporting."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "Spree SEO — server-side rendering, canonicals, structured data and category optimization in every store."
+    "goal": "Fix headless SEO",
+    "fit": "Rendering, canonicals, hreflang, structured data, sitemaps and facet rules across every store."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Speed up the store",
+    "fit": "Query profiling, caching, API payloads, images and frontend budgets, measured before and after."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "Spree CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Escape upgrade debt",
+    "fit": "Extension and override inventory, then staged Spree and Rails upgrades with test coverage where it counts."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by store and customer group."
+    "goal": "Grow repeat revenue",
+    "fit": "Lifecycle email, reordering and subscriptions using order data you own."
   },
   {
-    "goal": "Fix upgrades and custom code",
-    "fit": "Technical clean-up — extension consolidation, staged version upgrades and performance work."
-  },
-  {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane, store and vendor running on one plan, one forecast and one owner."
+    "goal": "Scale without sprawl",
+    "fit": "Stores, markets and channels on one catalogue, one release process and one set of numbers."
   }
 ];
 
@@ -525,14 +525,14 @@ const whyUs: StackCard[] = [
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On Spree these three are inseparable. Here they sit in one team, so the API fix and the campaign change happen in the same week.",
-  "If Spree is the wrong fit for your team or hiring market, we will say so and recommend the simpler platform instead of selling the bigger programme.",
-  "We report contribution after ad spend and COGS, by channel and market — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, Spree and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging, version control, code review and rollback. No upgrades applied live on a Friday afternoon.",
-  "You own the store and the data. Reporting shows what we did, what it cost and what moved — including failures."
+  "Commerce is the whole practice here, so a pricing-rule argument and a paid-search argument are recognisably the same argument.",
+  "Operators, marketers and Rails developers share a board; catalogue fixes do not wait a month for a separate agency.",
+  "We will recommend Shopify when convenience wins and Magento when its ecosystem wins. Spree has to earn the brief.",
+  "Reporting follows contribution after media, fulfilment and platform running costs — the TCO belongs in the growth story.",
+  "Analytics, Spree orders and ad platforms reconciled before anyone claims a win.",
+  "Named specialists and one lead who can explain both a deploy and a margin report.",
+  "Version control, review, staging, backups and rollback. Production is not a test environment.",
+  "Your repository, your data, documented decisions, and reporting that includes the misses."
 ];
 
 type CaseStudy = {
@@ -550,77 +550,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Northgate Provisions",
-    "sub": "Spree — multi-store food retail",
+    "name": "Multi-store retailer",
+    "sub": "Spree — multi-store pattern",
     "img": "/images/aus-ind-home.webp",
     "alt": "Bright living room with a grey sofa and floor-to-ceiling windows",
-    "challenge": "A second store launched by copying the first, with pricing, tax and content drifting between the two and no clean view of either.",
-    "services": "Spree management, SEO and development.",
-    "strategy": "Rebuild the store configuration properly — shared catalog, per-store pricing and content — and report by store and margin.",
-    "execution": "Store and locale reconfiguration, canonical and hreflang fixes, feed reconciliation per store.",
-    "result": "Organic revenue up 27% in six months, with both stores finally reporting from one definition of truth.",
+    "challenge": "A copied second store whose prices, tax and content drifted daily, with reporting nobody trusted.",
+    "services": "Store configuration, SEO and catalogue operations.",
+    "strategy": "One catalogue with deliberate per-store pricing and content, and definitions agreed before dashboards were rebuilt.",
+    "execution": "Store and locale reconfiguration, canonical and hreflang repair, feed checks per store.",
+    "result": "Illustrative pattern: cleaner reporting and steadier organic trading, with far less manual reconciliation. Directional, not a promised figure.",
     "metrics": [
       {
-        "value": "+27%",
-        "label": "Organic revenue"
+        "value": "Cleaner",
+        "label": "Reporting"
       },
       {
-        "value": "2",
-        "label": "Stores unified"
+        "value": "Shared",
+        "label": "Catalogue"
       },
       {
-        "value": "1.9s",
-        "label": "Mobile LCP"
+        "value": "Faster",
+        "label": "Storefront"
       }
     ]
   },
   {
-    "name": "Forge Industrial",
-    "sub": "Spree — B2B wholesale",
+    "name": "B2B wholesaler",
+    "sub": "Spree — B2B pattern",
     "img": "/images/b2b-capabilities.webp",
     "alt": "Stacked cardboard boxes and packaging rolls on wooden pallets",
-    "challenge": "Trade pricing maintained in spreadsheets, quotes handled by email, and a B2B setup nobody had finished configuring.",
-    "services": "B2B configuration, integrations and management.",
-    "strategy": "Configure customer-specific pricing, approvals and quote flows in Spree, and connect the ERP so prices stop drifting.",
-    "execution": "Pricing-rule build, ERP integration, customer-group migration and approval workflow training.",
-    "result": "Manual quote handling fell sharply and B2B repeat ordering moved online within one quarter.",
+    "challenge": "Customer prices in spreadsheets, quotes by email, and an ERP that disagreed with the shop.",
+    "services": "B2B configuration and ERP integration.",
+    "strategy": "Price rules and approvals in Spree, the ERP as source of truth, and reordering made easier than phoning.",
+    "execution": "Pricing build, integration, customer-group migration and staff training.",
+    "result": "Illustrative pattern: less manual quoting and more repeat trade orders placed online. Outcomes depend on range and adoption.",
     "metrics": [
       {
-        "value": "-38%",
-        "label": "Manual quotes"
+        "value": "Less",
+        "label": "Manual quoting"
       },
       {
-        "value": "+24%",
-        "label": "B2B repeat rate"
+        "value": "Synced",
+        "label": "ERP prices"
       },
       {
-        "value": "ERP",
-        "label": "Prices synced"
+        "value": "Easier",
+        "label": "Reordering"
       }
     ]
   },
   {
-    "name": "Maison Verre",
-    "sub": "Spree — fashion, upgrade rescue",
+    "name": "Fashion label",
+    "sub": "Spree — upgrade pattern",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Rail of neutral-toned garments in a bright clothing studio",
-    "challenge": "Three major versions behind, bespoke extensions undocumented, and a headless storefront slow enough to hurt rankings.",
-    "services": "Development, CRO and email & retention.",
-    "strategy": "Consolidate custom code, upgrade in stages on staging, then fix the product-page experience the speed work exposed.",
-    "execution": "Extension audit and removal, staged upgrade programme, API caching and nine lifecycle flows by segment.",
-    "result": "Mobile load time nearly halved, a sustainable upgrade cycle restored, repeat rate up within two quarters.",
+    "challenge": "Several versions behind, undocumented overrides, and a headless frontend slowing every campaign.",
+    "services": "Development, performance and retention.",
+    "strategy": "Remove extensions the core now covers, upgrade in stages, then improve the product pages speed had been masking.",
+    "execution": "Override audit, staged upgrades, API caching and lifecycle flows.",
+    "result": "Illustrative pattern: a maintainable release cycle restored and a noticeably quicker shop. No precise result is claimed here.",
     "metrics": [
       {
-        "value": "-46%",
-        "label": "Mobile load time"
+        "value": "Current",
+        "label": "Versions"
       },
       {
-        "value": "14",
-        "label": "Extensions removed"
+        "value": "Leaner",
+        "label": "Extensions"
       },
       {
-        "value": "+21%",
-        "label": "Repeat rate"
+        "value": "Quicker",
+        "label": "Mobile pages"
       }
     ]
   }
@@ -656,8 +656,8 @@ export default function SpreeAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Spree Agency</Pill>
-              <h1>A Spree Agency for Headless Stores That Want Full Ownership</h1>
-              <p className="lead">Management, marketing, development and creative for Spree Commerce — the open-source, API-first platform built on Ruby on Rails — for brands that want multi-store, multi-vendor or B2B flexibility without a licence fee, run by a team that owns the trading as well as the code.</p>
+              <h1>A Spree Agency for Teams Who Want to Own Their Commerce Code</h1>
+              <p className="lead">Spree Commerce is open-source commerce on Ruby on Rails: an API-first core you can read, extend and host where you like, with no licence and no seller fees — and no one else to blame for uptime. We build and run Spree stores for teams who want that developer control for a reason, and we say plainly when Shopify or Magento would be the wiser buy.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -708,7 +708,7 @@ export default function SpreeAgencyPage() {
               The Problem
             </Pill>
             <h2>Spree challenges we solve</h2>
-            <p className="lead">Spree gives you an unusually open core — taxonomies, promotions, multi-store and vendor tooling you can reshape in code. That freedom is the point, and also the risk: most Spree problems are architecture decisions nobody revisited.</p>
+            <p className="lead">Taxonomies, promotions, stock locations, price rules and vendors can all be reshaped in code. That is Spree at its best, and also how stores accumulate overrides nobody dares touch. These are the patterns we are usually called into.</p>
           </div>
           <div className="spx-prob-grid">
             {problems.map((p) => (
@@ -734,7 +734,7 @@ export default function SpreeAgencyPage() {
               What We Do
             </Pill>
             <h2>Our Spree services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on Spree specifically.</p>
+            <p className="lead">Development alone does not trade, and marketing cannot outrun a slow API. Eight services, one team, each linked to its specialist page; here the focus is how they behave on a Rails store you own.</p>
           </div>
           <div className="spx-services-grid">
             {services.map((s) => (
@@ -761,7 +761,7 @@ export default function SpreeAgencyPage() {
               Operations
             </Pill>
             <h2>Spree store management</h2>
-            <p className="lead">Everything that has to happen every week, in every channel and market, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <p className="lead">The unglamorous weekly work — catalogue, promotions, orders and reporting — done in Spree admin where it belongs, with developers reserved for things that truly need code.</p>
           </div>
           <div className="spx-ops-grid">
             {opsCards.map((c) => (
@@ -793,7 +793,7 @@ export default function SpreeAgencyPage() {
               Growth Model
             </Pill>
             <h2>Spree marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On Spree the first lane has a head start many brands waste: a headless storefront that can publish content as fast as marketing can write it — if SEO is engineered in, not bolted on.</p>
+            <p className="lead">Traffic, conversion and repeat revenue, in that order of dependency. A headless storefront can be a publishing advantage, provided rendering and indexation were designed rather than discovered.</p>
           </div>
           <div className="spx-lanes-grid">
             {lanes.map((lane) => (
@@ -841,7 +841,7 @@ export default function SpreeAgencyPage() {
               Build
             </Pill>
             <h2>Spree development &amp; technology</h2>
-            <p className="lead">Spree is open source under a permissive licence, so the work is Rails development, APIs and upgrades rather than fighting a closed platform — planned around the operation the business has to run commercially.</p>
+            <p className="lead">Rails development with a commercial brief: core configuration first, maintained extensions second, bespoke code only when the business rule is genuinely yours.</p>
           </div>
           <Image
             className="spx-build-img"
@@ -850,7 +850,7 @@ export default function SpreeAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="spx-build-intro">Ten areas we work in on Spree. The custom-code inventory and upgrade position are where most engagements start, because they are usually where cost and risk quietly accumulate.</p>
+          <p className="spx-build-intro">Ten areas, one rule: document every deviation from core, because the person upgrading Spree in two years deserves to know why it exists.</p>
           <div className="spx-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -871,7 +871,7 @@ export default function SpreeAgencyPage() {
               Conversion
             </Pill>
             <h2>Spree CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and on a headless store it can leak in the frontend, the API or both. We measure which step and which store leaks most before changing anything.</p>
+            <p className="lead">A headless journey can leak in the browser, the API or the warehouse promise behind it. We locate the leak by store and step before redesigning anything.</p>
           </div>
           <div className="spx-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -913,7 +913,7 @@ export default function SpreeAgencyPage() {
               Stack
             </Pill>
             <h2>Spree apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every extension is code to update and a contract to renew.</p>
+            <p className="lead">Vendor-neutral and extension-sceptical. Every gem and SaaS tool is a compatibility obligation at upgrade time, so the stack should be as small as the job allows.</p>
           </div>
           <div className="spx-stack-grid">
             {stackCards.map((c) => (
@@ -923,7 +923,7 @@ export default function SpreeAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="spx-closing">Every engagement starts with an extension and integration audit. Across recent Spree stores we have taken on, consolidation typically removes bespoke code that duplicates what the core now does natively.</p>
+          <p className="spx-closing">We begin by inventorying gems, overrides and integrations. Core Spree absorbs features over time, and deleting yesterday's custom code is often the cheapest upgrade you will ever do.</p>
         </div>
       </section>
 
@@ -935,7 +935,7 @@ export default function SpreeAgencyPage() {
               How It Works
             </Pill>
             <h2>Our Spree growth process</h2>
-            <p className="lead">Six steps. On Spree the audit has to cover custom code, upgrade position and hosting as well as marketing, because a slow endpoint or a fragile extension can cap a whole store's conversion rate.</p>
+            <p className="lead">Six steps that put codebase and hosting health beside marketing, because on Spree a fragile extension can cap conversion as surely as weak advertising.</p>
           </div>
           <div className="spx-steps-grid">
             {steps.map((s) => (
@@ -946,7 +946,7 @@ export default function SpreeAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="spx-closing">The audit covers store, SEO, paid media, CRO, retention and technology together. On Spree the constraint is as often configuration as it is traffic.</p>
+          <p className="spx-closing">If the constraint is Rails cover rather than demand, the plan says so — including what a move to a hosted platform would cost and save.</p>
         </div>
       </section>
 
@@ -958,7 +958,7 @@ export default function SpreeAgencyPage() {
               Fit
             </Pill>
             <h2>Spree services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most stores need two of these, not all eight.</p>
+            <p className="lead">Start with the constraint in front of you this quarter. Most Spree teams need two of these, sequenced well, not all eight at once.</p>
           </div>
           <div className="spx-compare-head">
             <h4>Your goal</h4>
@@ -984,7 +984,7 @@ export default function SpreeAgencyPage() {
               Why Us
             </Pill>
             <h2>Why choose us as your Spree agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <p className="lead">Checkable reasons, not platform evangelism. Ask how we would handle your overrides, your upgrade path and your exit if Spree stops fitting.</p>
           </div>
           <div className="spx-why-grid">
             {whyUs.map((w, i) => (
@@ -1005,7 +1005,7 @@ export default function SpreeAgencyPage() {
               Proof
             </Pill>
             <h2>Spree results &amp; case studies</h2>
-            <p className="lead">Three Spree engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <p className="lead">Three illustrative Spree patterns with directional outcomes only. We do not invent precise results; your audit establishes your own baseline.</p>
           </div>
           <div className="spx-case-grid">
             {cases.map((c) => (
@@ -1082,8 +1082,8 @@ export default function SpreeAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section spx-page final-cta-blue spx-cta">
         <div className="container">
-          <h2>Find out what your Spree store is costing you</h2>
-          <p className="lead">Book a Spree audit. We will review the store, custom code, upgrade position, hosting, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Know your Spree TCO before the next build</h2>
+          <p className="lead">Book a Spree audit covering code, extensions, versions, hosting, catalogue, SEO and trading. You will get the two fixes that matter first and an honest view on whether Spree still fits — whether or not you hire us.</p>
           <div className="btn-row spx-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Spree audit

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Snapdeal Seller Management Agency | India Value Marketplace Growth",
-  description: "Snapdeal seller management for value-led brands in India: seller onboarding readiness, price-and-spec listing content, regional demand, COD and returns discipline, and festival campaigns.",
+  title: "Snapdeal Seller Management Agency | India Value Marketplace",
+  description: "Snapdeal seller management for value-led brands in India: seller onboarding readiness, price-and-spec listing content, regional demand, COD and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/snapdeal-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/snapdeal-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Snapdeal Seller Management Agency | India Value Marketplace Growth",
-    description: "Snapdeal seller management for value-led brands in India: seller onboarding readiness, price-and-spec listing content, regional demand, COD and returns discipline, and festival campaigns.",
+    title: "Snapdeal Seller Management Agency | India Value Marketplace",
+    description: "Snapdeal seller management for value-led brands in India: seller onboarding readiness, price-and-spec listing content, regional demand, COD and returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Snapdeal Seller Management Agency | India Value Marketplace Growth",
-    description: "Snapdeal seller management for value-led brands in India: seller onboarding readiness, price-and-spec listing content, regional demand, COD and returns discipline, and festival campaigns.",
+    title: "Snapdeal Seller Management Agency | India Value Marketplace",
+    description: "Snapdeal seller management for value-led brands in India: seller onboarding readiness, price-and-spec listing content, regional demand, COD and returns.",
   },
   other: {
     "twitter:label1": "Time to read",

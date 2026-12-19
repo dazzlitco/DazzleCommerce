@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Skroutz Seller Management Agency | Greece Marketplace Growth",
-  description: "Skroutz seller management for brands and merchants in Greece: Greek product feeds, price-comparison positioning, marketplace operations, delivery, ratings and promotions.",
+  description: "Skroutz seller management for brands and merchants in Greece: Greek product feeds, price-comparison positioning, marketplace operations, delivery, ratings.",
   alternates: { canonical: "https://dazzlecommerce.com/skroutz-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/skroutz-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Skroutz Seller Management Agency | Greece Marketplace Growth",
-    description: "Skroutz seller management for brands and merchants in Greece: Greek product feeds, price-comparison positioning, marketplace operations, delivery, ratings and promotions.",
+    description: "Skroutz seller management for brands and merchants in Greece: Greek product feeds, price-comparison positioning, marketplace operations, delivery, ratings.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Skroutz Seller Management Agency | Greece Marketplace Growth",
-    description: "Skroutz seller management for brands and merchants in Greece: Greek product feeds, price-comparison positioning, marketplace operations, delivery, ratings and promotions.",
+    description: "Skroutz seller management for brands and merchants in Greece: Greek product feeds, price-comparison positioning, marketplace operations, delivery, ratings.",
   },
   other: {
     "twitter:label1": "Time to read",

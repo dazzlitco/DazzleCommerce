@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "SNKRDUNK Seller Management Agency | Japan Sneaker Resale Growth",
-  description: "SNKRDUNK seller management for Japan sneaker and streetwear resale: authentication readiness, condition grading, market pricing, size liquidity, shipping and account health.",
+  description: "SNKRDUNK seller management for Japan sneaker and streetwear resale: authentication readiness, condition grading, market pricing, size liquidity, shipping.",
   alternates: { canonical: "https://dazzlecommerce.com/snkrdunk-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/snkrdunk-seller-management/",
     siteName: "Dazzle Commerce",
     title: "SNKRDUNK Seller Management Agency | Japan Sneaker Resale Growth",
-    description: "SNKRDUNK seller management for Japan sneaker and streetwear resale: authentication readiness, condition grading, market pricing, size liquidity, shipping and account health.",
+    description: "SNKRDUNK seller management for Japan sneaker and streetwear resale: authentication readiness, condition grading, market pricing, size liquidity, shipping.",
   },
   twitter: {
     card: "summary_large_image",
     title: "SNKRDUNK Seller Management Agency | Japan Sneaker Resale Growth",
-    description: "SNKRDUNK seller management for Japan sneaker and streetwear resale: authentication readiness, condition grading, market pricing, size liquidity, shipping and account health.",
+    description: "SNKRDUNK seller management for Japan sneaker and streetwear resale: authentication readiness, condition grading, market pricing, size liquidity, shipping.",
   },
   other: {
     "twitter:label1": "Time to read",

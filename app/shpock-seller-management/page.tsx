@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Shpock Seller Management Agency | Austria, Germany & UK Flea Market App",
-  description: "Shpock seller management: secondhand and clearance listings, local app visibility, offer handling, scam prevention, ratings and safe pickup in Austria, Germany and the UK.",
+  title: "Shpock Seller Management Agency | Austria & Germany",
+  description: "Shpock seller management: secondhand and clearance listings, local app visibility, offer handling, scam prevention, ratings and safe pickup in Austria, Germany.",
   alternates: { canonical: "https://dazzlecommerce.com/shpock-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/shpock-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Shpock Seller Management Agency | Austria, Germany & UK Flea Market App",
-    description: "Shpock seller management: secondhand and clearance listings, local app visibility, offer handling, scam prevention, ratings and safe pickup in Austria, Germany and the UK.",
+    title: "Shpock Seller Management Agency | Austria & Germany",
+    description: "Shpock seller management: secondhand and clearance listings, local app visibility, offer handling, scam prevention, ratings and safe pickup in Austria, Germany.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shpock Seller Management Agency | Austria, Germany & UK Flea Market App",
-    description: "Shpock seller management: secondhand and clearance listings, local app visibility, offer handling, scam prevention, ratings and safe pickup in Austria, Germany and the UK.",
+    title: "Shpock Seller Management Agency | Austria & Germany",
+    description: "Shpock seller management: secondhand and clearance listings, local app visibility, offer handling, scam prevention, ratings and safe pickup in Austria, Germany.",
   },
   other: {
     "twitter:label1": "Time to read",

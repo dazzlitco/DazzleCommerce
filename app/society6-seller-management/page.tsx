@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Society6 Seller Management Agency | Artist Shop & Print-on-Demand Growth",
-  description: "Society6 seller management for artists and illustrators: shop curation, artwork tagging and discovery, product mockup quality, royalty pricing and seasonal collections.",
+  title: "Society6 Seller Management Agency | Artist Shop & Print-on-Demand",
+  description: "Society6 seller management for artists and illustrators: shop curation, artwork tagging and discovery, product mockup quality, royalty pricing and seasonal.",
   alternates: { canonical: "https://dazzlecommerce.com/society6-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/society6-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Society6 Seller Management Agency | Artist Shop & Print-on-Demand Growth",
-    description: "Society6 seller management for artists and illustrators: shop curation, artwork tagging and discovery, product mockup quality, royalty pricing and seasonal collections.",
+    title: "Society6 Seller Management Agency | Artist Shop & Print-on-Demand",
+    description: "Society6 seller management for artists and illustrators: shop curation, artwork tagging and discovery, product mockup quality, royalty pricing and seasonal.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Society6 Seller Management Agency | Artist Shop & Print-on-Demand Growth",
-    description: "Society6 seller management for artists and illustrators: shop curation, artwork tagging and discovery, product mockup quality, royalty pricing and seasonal collections.",
+    title: "Society6 Seller Management Agency | Artist Shop & Print-on-Demand",
+    description: "Society6 seller management for artists and illustrators: shop curation, artwork tagging and discovery, product mockup quality, royalty pricing and seasonal.",
   },
   other: {
     "twitter:label1": "Time to read",

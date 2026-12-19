@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "SHEIN Marketplace Seller Management Agency | Fashion & Beauty",
   description:
-    "SHEIN Marketplace seller management: account operations, fashion and beauty listings, sizing and returns control, on-platform promotion, campaign planning and growth.",
+    "SHEIN Marketplace seller management: account operations, fashion and beauty listings, sizing and returns control, on-platform promotion, campaign planning.",
   alternates: { canonical: "https://dazzlecommerce.com/shein-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "SHEIN Marketplace Seller Management Agency | Fashion & Beauty",
     description:
-      "SHEIN Marketplace seller management: account operations, fashion and beauty listings, sizing and returns control, on-platform promotion, campaign planning and growth.",
+      "SHEIN Marketplace seller management: account operations, fashion and beauty listings, sizing and returns control, on-platform promotion, campaign planning.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "SHEIN Marketplace Seller Management Agency | Fashion & Beauty",
     description:
-      "SHEIN Marketplace seller management: account operations, fashion and beauty listings, sizing and returns control, on-platform promotion, campaign planning and growth.",
+      "SHEIN Marketplace seller management: account operations, fashion and beauty listings, sizing and returns control, on-platform promotion, campaign planning.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "SSG.com Seller Management Agency | Shinsegae & E-mart Korea Growth",
-  description: "SSG.com seller management in Korea: Shinsegae department-store and E-mart grocery audiences, Korean vendor onboarding readiness, premium listing content, delivery promises and seasonal campaigns.",
+  title: "SSG.com Seller Management Agency | Shinsegae & E-mart Korea",
+  description: "SSG.com seller management in Korea: Shinsegae department-store and E-mart grocery audiences, Korean vendor onboarding readiness, premium listing content.",
   alternates: { canonical: "https://dazzlecommerce.com/ssg-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/ssg-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "SSG.com Seller Management Agency | Shinsegae & E-mart Korea Growth",
-    description: "SSG.com seller management in Korea: Shinsegae department-store and E-mart grocery audiences, Korean vendor onboarding readiness, premium listing content, delivery promises and seasonal campaigns.",
+    title: "SSG.com Seller Management Agency | Shinsegae & E-mart Korea",
+    description: "SSG.com seller management in Korea: Shinsegae department-store and E-mart grocery audiences, Korean vendor onboarding readiness, premium listing content.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SSG.com Seller Management Agency | Shinsegae & E-mart Korea Growth",
-    description: "SSG.com seller management in Korea: Shinsegae department-store and E-mart grocery audiences, Korean vendor onboarding readiness, premium listing content, delivery promises and seasonal campaigns.",
+    title: "SSG.com Seller Management Agency | Shinsegae & E-mart Korea",
+    description: "SSG.com seller management in Korea: Shinsegae department-store and E-mart grocery audiences, Korean vendor onboarding readiness, premium listing content.",
   },
   other: {
     "twitter:label1": "Time to read",

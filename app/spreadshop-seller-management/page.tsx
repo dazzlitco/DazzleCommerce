@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Spreadshop Seller Management | Print-on-Demand Merch",
-  description: "Spreadshop seller management for Spreadshirt print-on-demand merch shops and marketplace designs: IP-safe artwork, thin margins, design discovery, your own traffic and returns under current terms.",
+  description: "Spreadshop seller management for Spreadshirt print-on-demand merch shops and marketplace designs: IP-safe artwork, thin margins, design discovery, your own.",
   alternates: { canonical: "https://dazzlecommerce.com/spreadshop-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/spreadshop-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Spreadshop Seller Management | Print-on-Demand Merch",
-    description: "Spreadshop seller management for Spreadshirt print-on-demand merch shops and marketplace designs: IP-safe artwork, thin margins, design discovery, your own traffic and returns under current terms.",
+    description: "Spreadshop seller management for Spreadshirt print-on-demand merch shops and marketplace designs: IP-safe artwork, thin margins, design discovery, your own.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Spreadshop Seller Management | Print-on-Demand Merch",
-    description: "Spreadshop seller management for Spreadshirt print-on-demand merch shops and marketplace designs: IP-safe artwork, thin margins, design discovery, your own traffic and returns under current terms.",
+    description: "Spreadshop seller management for Spreadshirt print-on-demand merch shops and marketplace designs: IP-safe artwork, thin margins, design discovery, your own.",
   },
   other: {
     "twitter:label1": "Time to read",

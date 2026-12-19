@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sellfy Agency | Sellfy Creator Store Management & Growth",
-  description: "Sellfy agency for creators selling digital and physical products: store setup, print-on-demand and downloads, email, ads and CRO — with honest Shopify ceiling advice.",
+  description: "Sellfy agency for creators selling digital and physical products: store setup, print-on-demand and downloads, email, ads and CRO — with honest Shopify ceiling.",
   alternates: { canonical: "https://dazzlecommerce.com/sellfy-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/sellfy-agency/", siteName: "Dazzle Commerce",
-    title: "Sellfy Agency | Sellfy Creator Store Management & Growth", description: "Sellfy agency for creators selling digital and physical products: store setup, print-on-demand and downloads, email, ads and CRO — with honest Shopify ceiling advice.",
+    title: "Sellfy Agency | Sellfy Creator Store Management & Growth", description: "Sellfy agency for creators selling digital and physical products: store setup, print-on-demand and downloads, email, ads and CRO — with honest Shopify ceiling.",
   },
   twitter: {
-    card: "summary_large_image", title: "Sellfy Agency | Sellfy Creator Store Management & Growth", description: "Sellfy agency for creators selling digital and physical products: store setup, print-on-demand and downloads, email, ads and CRO — with honest Shopify ceiling advice.",
+    card: "summary_large_image", title: "Sellfy Agency | Sellfy Creator Store Management & Growth", description: "Sellfy agency for creators selling digital and physical products: store setup, print-on-demand and downloads, email, ads and CRO — with honest Shopify ceiling.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

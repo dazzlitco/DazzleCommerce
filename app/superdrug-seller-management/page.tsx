@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Superdrug Seller Management Agency | UK Beauty Marketplace",
-  description: "Superdrug Marketplace seller management for UK health and beauty brands: curated onboarding readiness, cosmetics compliance, catalogue content, fulfilment and returns.",
+  description: "Superdrug Marketplace seller management for UK health and beauty brands: curated onboarding readiness, cosmetics compliance, catalogue content, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/superdrug-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/superdrug-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Superdrug Seller Management Agency | UK Beauty Marketplace",
-    description: "Superdrug Marketplace seller management for UK health and beauty brands: curated onboarding readiness, cosmetics compliance, catalogue content, fulfilment and returns.",
+    description: "Superdrug Marketplace seller management for UK health and beauty brands: curated onboarding readiness, cosmetics compliance, catalogue content, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Superdrug Seller Management Agency | UK Beauty Marketplace",
-    description: "Superdrug Marketplace seller management for UK health and beauty brands: curated onboarding readiness, cosmetics compliance, catalogue content, fulfilment and returns.",
+    description: "Superdrug Marketplace seller management for UK health and beauty brands: curated onboarding readiness, cosmetics compliance, catalogue content, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

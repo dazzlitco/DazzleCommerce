@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Steam Seller Management | PC Games & Steam Direct",
-  description: "Steam seller management for PC game studios: Steam Direct onboarding, store pages, wishlists, festivals, regional pricing, refunds, reviews and launch planning under current Valve terms.",
+  description: "Steam seller management for PC game studios: Steam Direct onboarding, store pages, wishlists, festivals, regional pricing, refunds, reviews and launch planning.",
   alternates: { canonical: "https://dazzlecommerce.com/steam-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/steam-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Steam Seller Management | PC Games & Steam Direct",
-    description: "Steam seller management for PC game studios: Steam Direct onboarding, store pages, wishlists, festivals, regional pricing, refunds, reviews and launch planning under current Valve terms.",
+    description: "Steam seller management for PC game studios: Steam Direct onboarding, store pages, wishlists, festivals, regional pricing, refunds, reviews and launch planning.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Steam Seller Management | PC Games & Steam Direct",
-    description: "Steam seller management for PC game studios: Steam Direct onboarding, store pages, wishlists, festivals, regional pricing, refunds, reviews and launch planning under current Valve terms.",
+    description: "Steam seller management for PC game studios: Steam Direct onboarding, store pages, wishlists, festivals, regional pricing, refunds, reviews and launch planning.",
   },
   other: {
     "twitter:label1": "Time to read",
