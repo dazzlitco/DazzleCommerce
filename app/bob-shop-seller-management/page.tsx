@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Bob Shop Seller Management Agency | South Africa Marketplace Growth",
-  description: "Bob Shop seller management for South African sellers: auction and Buy Now listings, ratings, courier-ready fulfilment, promotions and trust on the former bidorbuy marketplace.",
+  title: "Bob Shop Seller Management Agency | South Africa Marketplace",
+  description: "Bob Shop seller management for South African sellers: auction and Buy Now listings, ratings, courier-ready fulfilment, promotions and trust on the former.",
   alternates: { canonical: "https://dazzlecommerce.com/bob-shop-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/bob-shop-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Bob Shop Seller Management Agency | South Africa Marketplace Growth",
-    description: "Bob Shop seller management for South African sellers: auction and Buy Now listings, ratings, courier-ready fulfilment, promotions and trust on the former bidorbuy marketplace.",
+    title: "Bob Shop Seller Management Agency | South Africa Marketplace",
+    description: "Bob Shop seller management for South African sellers: auction and Buy Now listings, ratings, courier-ready fulfilment, promotions and trust on the former.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bob Shop Seller Management Agency | South Africa Marketplace Growth",
-    description: "Bob Shop seller management for South African sellers: auction and Buy Now listings, ratings, courier-ready fulfilment, promotions and trust on the former bidorbuy marketplace.",
+    title: "Bob Shop Seller Management Agency | South Africa Marketplace",
+    description: "Bob Shop seller management for South African sellers: auction and Buy Now listings, ratings, courier-ready fulfilment, promotions and trust on the former.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bloomingdale's Seller Management | Curated Luxury Marketplace US",
-  description: "Bloomingdale's seller management for approved luxury and premium brands: curation and brand approval, editorial presentation, pricing integrity, fulfilment and returns in the United States.",
+  description: "Bloomingdale's seller management for approved luxury and premium brands: curation and brand approval, editorial presentation, pricing integrity, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/bloomingdales-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/bloomingdales-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Bloomingdale's Seller Management | Curated Luxury Marketplace US",
-    description: "Bloomingdale's seller management for approved luxury and premium brands: curation and brand approval, editorial presentation, pricing integrity, fulfilment and returns in the United States.",
+    description: "Bloomingdale's seller management for approved luxury and premium brands: curation and brand approval, editorial presentation, pricing integrity, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Bloomingdale's Seller Management | Curated Luxury Marketplace US",
-    description: "Bloomingdale's seller management for approved luxury and premium brands: curation and brand approval, editorial presentation, pricing integrity, fulfilment and returns in the United States.",
+    description: "Bloomingdale's seller management for approved luxury and premium brands: curation and brand approval, editorial presentation, pricing integrity, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

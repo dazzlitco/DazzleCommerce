@@ -8,7 +8,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "bol.com Seller Management Agency | Netherlands & Belgium",
   description:
-    "bol.com seller management for the Netherlands and Belgium: partner account operations, Dutch product content, Logistics via bol, buy-block positioning, sponsored products and campaign planning.",
+    "bol.com seller management for the Netherlands and Belgium: partner account operations, Dutch product content, Logistics via bol, buy-block positioning.",
   alternates: { canonical: "https://dazzlecommerce.com/bol-com-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "bol.com Seller Management Agency | Netherlands & Belgium",
     description:
-      "bol.com seller management for the Netherlands and Belgium: partner account operations, Dutch product content, Logistics via bol, buy-block positioning, sponsored products and campaign planning.",
+      "bol.com seller management for the Netherlands and Belgium: partner account operations, Dutch product content, Logistics via bol, buy-block positioning.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "bol.com Seller Management Agency | Netherlands & Belgium",
     description:
-      "bol.com seller management for the Netherlands and Belgium: partner account operations, Dutch product content, Logistics via bol, buy-block positioning, sponsored products and campaign planning.",
+      "bol.com seller management for the Netherlands and Belgium: partner account operations, Dutch product content, Logistics via bol, buy-block positioning.",
   },
   other: {
     "twitter:label1": "Time to read",

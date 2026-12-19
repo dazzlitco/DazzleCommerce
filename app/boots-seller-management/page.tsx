@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Boots Seller Management Agency | UK Health & Beauty Marketplace Growth",
+  title: "Boots Seller Management Agency | UK Health & Beauty Marketplace",
   description: "Boots marketplace and supplier management: health and beauty onboarding readiness, compliant claims, Advantage Card shoppers and promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/boots-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/boots-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Boots Seller Management Agency | UK Health & Beauty Marketplace Growth",
+    title: "Boots Seller Management Agency | UK Health & Beauty Marketplace",
     description: "Boots marketplace and supplier management: health and beauty onboarding readiness, compliant claims, Advantage Card shoppers and promotions.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Boots Seller Management Agency | UK Health & Beauty Marketplace Growth",
+    title: "Boots Seller Management Agency | UK Health & Beauty Marketplace",
     description: "Boots marketplace and supplier management: health and beauty onboarding readiness, compliant claims, Advantage Card shoppers and promotions.",
   },
   other: {

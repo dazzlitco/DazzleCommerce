@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "B.TECH Seller Management | Egypt Electronics & Appliances",
-  description: "B.TECH seller management for Egypt electronics and appliances: curated seller approval, Arabic listings, EGP pricing, tax and import compliance, warranty, cash on delivery and bulky delivery.",
+  description: "B.TECH seller management for Egypt electronics and appliances: curated seller approval, Arabic listings, EGP pricing, tax and import compliance, warranty, cash.",
   alternates: { canonical: "https://dazzlecommerce.com/btech-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/btech-seller-management/",
     siteName: "Dazzle Commerce",
     title: "B.TECH Seller Management | Egypt Electronics & Appliances",
-    description: "B.TECH seller management for Egypt electronics and appliances: curated seller approval, Arabic listings, EGP pricing, tax and import compliance, warranty, cash on delivery and bulky delivery.",
+    description: "B.TECH seller management for Egypt electronics and appliances: curated seller approval, Arabic listings, EGP pricing, tax and import compliance, warranty, cash.",
   },
   twitter: {
     card: "summary_large_image",
     title: "B.TECH Seller Management | Egypt Electronics & Appliances",
-    description: "B.TECH seller management for Egypt electronics and appliances: curated seller approval, Arabic listings, EGP pricing, tax and import compliance, warranty, cash on delivery and bulky delivery.",
+    description: "B.TECH seller management for Egypt electronics and appliances: curated seller approval, Arabic listings, EGP pricing, tax and import compliance, warranty, cash.",
   },
   other: {
     "twitter:label1": "Time to read",

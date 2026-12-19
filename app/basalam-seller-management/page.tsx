@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Basalam Seller Management | Iran Local Products Marketplace",
-  description: "Basalam seller management for local Iranian producers only: Persian listings for regional food and handmade goods, local logistics — with sanctions and payment restrictions stated first.",
+  description: "Basalam seller management for local Iranian producers only: Persian listings for regional food and handmade goods, local logistics — with sanctions and payment.",
   alternates: { canonical: "https://dazzlecommerce.com/basalam-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/basalam-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Basalam Seller Management | Iran Local Products Marketplace",
-    description: "Basalam seller management for local Iranian producers only: Persian listings for regional food and handmade goods, local logistics — with sanctions and payment restrictions stated first.",
+    description: "Basalam seller management for local Iranian producers only: Persian listings for regional food and handmade goods, local logistics — with sanctions and payment.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Basalam Seller Management | Iran Local Products Marketplace",
-    description: "Basalam seller management for local Iranian producers only: Persian listings for regional food and handmade goods, local logistics — with sanctions and payment restrictions stated first.",
+    description: "Basalam seller management for local Iranian producers only: Persian listings for regional food and handmade goods, local logistics — with sanctions and payment.",
   },
   other: {
     "twitter:label1": "Time to read",

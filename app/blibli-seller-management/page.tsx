@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Blibli Seller Management Agency | Indonesia Marketplace Growth",
-  description: "Blibli seller management for brands entering Indonesia: official store setup, local entity and logistics readiness, catalogue localisation, campaign and flash-sale operations, ratings and growth.",
+  description: "Blibli seller management for brands entering Indonesia: official store setup, local entity and logistics readiness, catalogue localisation, campaign.",
   alternates: { canonical: "https://dazzlecommerce.com/blibli-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/blibli-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Blibli Seller Management Agency | Indonesia Marketplace Growth",
-    description: "Blibli seller management for brands entering Indonesia: official store setup, local entity and logistics readiness, catalogue localisation, campaign and flash-sale operations, ratings and growth.",
+    description: "Blibli seller management for brands entering Indonesia: official store setup, local entity and logistics readiness, catalogue localisation, campaign.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Blibli Seller Management Agency | Indonesia Marketplace Growth",
-    description: "Blibli seller management for brands entering Indonesia: official store setup, local entity and logistics readiness, catalogue localisation, campaign and flash-sale operations, ratings and growth.",
+    description: "Blibli seller management for brands entering Indonesia: official store setup, local entity and logistics readiness, catalogue localisation, campaign.",
   },
   other: {
     "twitter:label1": "Time to read",

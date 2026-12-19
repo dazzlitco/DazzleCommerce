@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Bunjang Seller Management Agency | Korean Secondhand & Resale Growth",
-  description: "Bunjang (Bunjangteo) seller management in Korea: professional secondhand and resale shops, Korean listings, condition grading, safe payment, pricing and local-entity guidance.",
+  title: "Bunjang Seller Management Agency | Korean Secondhand & Resale",
+  description: "Bunjang (Bunjangteo) seller management in Korea: professional secondhand and resale shops, Korean listings, condition grading, safe payment, pricing.",
   alternates: { canonical: "https://dazzlecommerce.com/bunjang-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/bunjang-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Bunjang Seller Management Agency | Korean Secondhand & Resale Growth",
-    description: "Bunjang (Bunjangteo) seller management in Korea: professional secondhand and resale shops, Korean listings, condition grading, safe payment, pricing and local-entity guidance.",
+    title: "Bunjang Seller Management Agency | Korean Secondhand & Resale",
+    description: "Bunjang (Bunjangteo) seller management in Korea: professional secondhand and resale shops, Korean listings, condition grading, safe payment, pricing.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bunjang Seller Management Agency | Korean Secondhand & Resale Growth",
-    description: "Bunjang (Bunjangteo) seller management in Korea: professional secondhand and resale shops, Korean listings, condition grading, safe payment, pricing and local-entity guidance.",
+    title: "Bunjang Seller Management Agency | Korean Secondhand & Resale",
+    description: "Bunjang (Bunjangteo) seller management in Korea: professional secondhand and resale shops, Korean listings, condition grading, safe payment, pricing.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bunnings Marketplace Seller Management Agency | Australia & NZ",
-  description: "Bunnings marketplace seller management for Australia and New Zealand: curated range applications, DIY catalogue data, safety compliance, bulky delivery and promotions.",
+  description: "Bunnings marketplace seller management for Australia and New Zealand: curated range applications, DIY catalogue data, safety compliance, bulky delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/bunnings-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/bunnings-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Bunnings Marketplace Seller Management Agency | Australia & NZ",
-    description: "Bunnings marketplace seller management for Australia and New Zealand: curated range applications, DIY catalogue data, safety compliance, bulky delivery and promotions.",
+    description: "Bunnings marketplace seller management for Australia and New Zealand: curated range applications, DIY catalogue data, safety compliance, bulky delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Bunnings Marketplace Seller Management Agency | Australia & NZ",
-    description: "Bunnings marketplace seller management for Australia and New Zealand: curated range applications, DIY catalogue data, safety compliance, bulky delivery and promotions.",
+    description: "Bunnings marketplace seller management for Australia and New Zealand: curated range applications, DIY catalogue data, safety compliance, bulky delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Breuninger Seller Management Agency | Germany Premium Fashion Growth",
-  description: "Breuninger seller management for premium fashion and lifestyle brands in Germany: curated brand onboarding readiness, German catalogue content, sizing, returns and seasonal trading.",
+  title: "Breuninger Seller Management Agency | Germany Premium Fashion",
+  description: "Breuninger seller management for premium fashion and lifestyle brands in Germany: curated brand onboarding readiness, German catalogue content, sizing, returns.",
   alternates: { canonical: "https://dazzlecommerce.com/breuninger-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/breuninger-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Breuninger Seller Management Agency | Germany Premium Fashion Growth",
-    description: "Breuninger seller management for premium fashion and lifestyle brands in Germany: curated brand onboarding readiness, German catalogue content, sizing, returns and seasonal trading.",
+    title: "Breuninger Seller Management Agency | Germany Premium Fashion",
+    description: "Breuninger seller management for premium fashion and lifestyle brands in Germany: curated brand onboarding readiness, German catalogue content, sizing, returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Breuninger Seller Management Agency | Germany Premium Fashion Growth",
-    description: "Breuninger seller management for premium fashion and lifestyle brands in Germany: curated brand onboarding readiness, German catalogue content, sizing, returns and seasonal trading.",
+    title: "Breuninger Seller Management Agency | Germany Premium Fashion",
+    description: "Breuninger seller management for premium fashion and lifestyle brands in Germany: curated brand onboarding readiness, German catalogue content, sizing, returns.",
   },
   other: {
     "twitter:label1": "Time to read",

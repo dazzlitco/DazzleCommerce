@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "BAUHAUS Seller Management Agency | DIY Germany & Europe",
-  description: "BAUHAUS seller management for DIY and home-improvement brands in Germany and Europe: curated partner readiness, German catalogue data, safety standards, bulky delivery and seasonal campaigns.",
+  description: "BAUHAUS seller management for DIY and home-improvement brands in Germany and Europe: curated partner readiness, German catalogue data, safety standards, bulky.",
   alternates: { canonical: "https://dazzlecommerce.com/bauhaus-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/bauhaus-seller-management/",
     siteName: "Dazzle Commerce",
     title: "BAUHAUS Seller Management Agency | DIY Germany & Europe",
-    description: "BAUHAUS seller management for DIY and home-improvement brands in Germany and Europe: curated partner readiness, German catalogue data, safety standards, bulky delivery and seasonal campaigns.",
+    description: "BAUHAUS seller management for DIY and home-improvement brands in Germany and Europe: curated partner readiness, German catalogue data, safety standards, bulky.",
   },
   twitter: {
     card: "summary_large_image",
     title: "BAUHAUS Seller Management Agency | DIY Germany & Europe",
-    description: "BAUHAUS seller management for DIY and home-improvement brands in Germany and Europe: curated partner readiness, German catalogue data, safety standards, bulky delivery and seasonal campaigns.",
+    description: "BAUHAUS seller management for DIY and home-improvement brands in Germany and Europe: curated partner readiness, German catalogue data, safety standards, bulky.",
   },
   other: {
     "twitter:label1": "Time to read",

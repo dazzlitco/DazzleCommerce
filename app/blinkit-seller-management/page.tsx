@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Blinkit Seller Management Agency | Quick Commerce Growth in India",
-  description: "Blinkit seller management for brands in India: retailer onboarding support, dark-store assortment and availability, listing content, in-app advertising, promotions and repeat-purchase operations.",
+  description: "Blinkit seller management for brands in India: retailer onboarding support, dark-store assortment and availability, listing content, in-app advertising.",
   alternates: { canonical: "https://dazzlecommerce.com/blinkit-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/blinkit-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Blinkit Seller Management Agency | Quick Commerce Growth in India",
-    description: "Blinkit seller management for brands in India: retailer onboarding support, dark-store assortment and availability, listing content, in-app advertising, promotions and repeat-purchase operations.",
+    description: "Blinkit seller management for brands in India: retailer onboarding support, dark-store assortment and availability, listing content, in-app advertising.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Blinkit Seller Management Agency | Quick Commerce Growth in India",
-    description: "Blinkit seller management for brands in India: retailer onboarding support, dark-store assortment and availability, listing content, in-app advertising, promotions and repeat-purchase operations.",
+    description: "Blinkit seller management for brands in India: retailer onboarding support, dark-store assortment and availability, listing content, in-app advertising.",
   },
   other: {
     "twitter:label1": "Time to read",

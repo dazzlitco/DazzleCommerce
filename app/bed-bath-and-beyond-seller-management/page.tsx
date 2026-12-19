@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Bed Bath & Beyond Seller Management | Supplier & Drop-Ship Home Retail",
+  title: "Bed Bath & Beyond Seller Management | Supplier & Drop-Ship Home",
   description: "Bed Bath & Beyond seller and supplier management: the Overstock-era online brand, supplier-first routes, home catalogue, freight, returns and margin.",
   alternates: { canonical: "https://dazzlecommerce.com/bed-bath-and-beyond-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/bed-bath-and-beyond-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Bed Bath & Beyond Seller Management | Supplier & Drop-Ship Home Retail",
+    title: "Bed Bath & Beyond Seller Management | Supplier & Drop-Ship Home",
     description: "Bed Bath & Beyond seller and supplier management: the Overstock-era online brand, supplier-first routes, home catalogue, freight, returns and margin.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bed Bath & Beyond Seller Management | Supplier & Drop-Ship Home Retail",
+    title: "Bed Bath & Beyond Seller Management | Supplier & Drop-Ship Home",
     description: "Bed Bath & Beyond seller and supplier management: the Overstock-era online brand, supplier-first routes, home catalogue, freight, returns and margin.",
   },
   other: {

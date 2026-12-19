@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Boulanger Seller Management Agency | France Appliance & Electronics Growth",
+  title: "Boulanger Seller Management Agency | France Appliance",
   description: "Boulanger seller management in France: sell on Boulanger — marketplace onboarding, French appliance listings, energy labels and soldes trading.",
   alternates: { canonical: "https://dazzlecommerce.com/boulanger-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/boulanger-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Boulanger Seller Management Agency | France Appliance & Electronics Growth",
+    title: "Boulanger Seller Management Agency | France Appliance",
     description: "Boulanger seller management in France: sell on Boulanger — marketplace onboarding, French appliance listings, energy labels and soldes trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Boulanger Seller Management Agency | France Appliance & Electronics Growth",
+    title: "Boulanger Seller Management Agency | France Appliance",
     description: "Boulanger seller management in France: sell on Boulanger — marketplace onboarding, French appliance listings, energy labels and soldes trading.",
   },
   other: {

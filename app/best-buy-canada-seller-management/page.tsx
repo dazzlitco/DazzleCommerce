@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Best Buy Canada Marketplace Seller Management Agency",
-  description: "Best Buy Canada Marketplace seller management: curated approved sellers, CAD pricing, GST/HST and PST, English and French labelling, electronics compliance and Canadian logistics.",
+  description: "Best Buy Canada Marketplace seller management: curated approved sellers, CAD pricing, GST/HST and PST, English and French labelling, electronics compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/best-buy-canada-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/best-buy-canada-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Best Buy Canada Marketplace Seller Management Agency",
-    description: "Best Buy Canada Marketplace seller management: curated approved sellers, CAD pricing, GST/HST and PST, English and French labelling, electronics compliance and Canadian logistics.",
+    description: "Best Buy Canada Marketplace seller management: curated approved sellers, CAD pricing, GST/HST and PST, English and French labelling, electronics compliance.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Buy Canada Marketplace Seller Management Agency",
-    description: "Best Buy Canada Marketplace seller management: curated approved sellers, CAD pricing, GST/HST and PST, English and French labelling, electronics compliance and Canadian logistics.",
+    description: "Best Buy Canada Marketplace seller management: curated approved sellers, CAD pricing, GST/HST and PST, English and French labelling, electronics compliance.",
   },
   other: {
     "twitter:label1": "Time to read",

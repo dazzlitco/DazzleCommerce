@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "BrandAlley Seller Management Agency | UK Flash Sales",
-  description: "BrandAlley management for UK brands and suppliers: flash and private sale planning, supplier terms, stock commitment, pricing, delivery windows and brand equity.",
+  title: "BrandAlley Seller Management | UK Designer Flash Sales",
+  description: "BrandAlley flash sale management: curated designer events, committed stock, reference pricing, delivery windows and post-sale recovery.",
   alternates: { canonical: "https://dazzlecommerce.com/brandalley-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://dazzlecommerce.com/brandalley-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "BrandAlley Seller Management Agency | UK Flash Sales",
-    description: "BrandAlley management for UK brands and suppliers: flash and private sale planning, supplier terms, stock commitment, pricing, delivery windows and brand equity.",
+    title: "BrandAlley Seller Management | UK Designer Flash Sales",
+    description: "BrandAlley flash sale management: curated designer events, committed stock, reference pricing, delivery windows and post-sale recovery.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BrandAlley Seller Management Agency | UK Flash Sales",
-    description: "BrandAlley management for UK brands and suppliers: flash and private sale planning, supplier terms, stock commitment, pricing, delivery windows and brand equity.",
+    title: "BrandAlley Seller Management | UK Designer Flash Sales",
+    description: "BrandAlley flash sale management: curated designer events, committed stock, reference pricing, delivery windows and post-sale recovery.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Is BrandAlley a normal marketplace?",
-    "a": "Not really. It centres on time-limited flash and private sales of recognised brands, so assortment, stock and terms are agreed for an event rather than listed indefinitely. We verify the current model and terms for your category before planning anything."
+    "q": "How do I sell on BrandAlley?",
+    "a": "You pitch a sale, not a shop. A buyer reviews the label, the proposed assortment, depths and reductions, then agrees an event slot and terms if it fits the calendar. Stock and content are prepared to a deadline, the sale runs for a limited window to BrandAlley's audience, and orders are fulfilled to the agreed model. We build the pitch and run the countdown; the slot is BrandAlley's to give."
   },
   {
-    "q": "Can any brand run a sale there?",
-    "a": "No. The calendar is curated around brand strength, stock depth, price and service. We prepare the case and the numbers, but an event is BrandAlley's decision and never guaranteed."
+    "q": "What are the BrandAlley seller fees?",
+    "a": "There is no public tariff we could honestly quote. Flash-sale economics are negotiated per supplier and may be structured as commission, margin or wholesale-style terms, with freight, handling and returns allocated in the agreement. We model the event from the written deal — including unsold units — before you commit a single carton."
   },
   {
-    "q": "How do BrandAlley commercial terms work?",
-    "a": "Expect negotiated supplier terms covering margin or commission, payment, delivery, returns and unsold stock. Those details decide whether a sale is worthwhile, so we model from the written terms, not a headline."
+    "q": "What are the BrandAlley eligibility and requirements for brands?",
+    "a": "A label shoppers already recognise, genuine stock you have rights to sell, enough depth in hero lines to survive an email send, reductions worth opening for, compliant UK labelling and the ability to hit content, stock and delivery deadlines. Exact requirements shift by category and season, so we verify them with the buyer before planning."
   },
   {
-    "q": "Why are delivery times longer?",
-    "a": "Flash-sale models often consolidate stock after the event, so lead times can exceed ordinary eCommerce. Stating the window clearly, and keeping it, matters more than promising speed."
+    "q": "How long does a BrandAlley sale run?",
+    "a": "Events are deliberately short and dated, which is the point: urgency does the marketing. Duration and any extension or repeat are agreed with BrandAlley, so assortment depth should be planned for the window you actually have, not hoped for."
   },
   {
-    "q": "Will deep discounts hurt our brand?",
-    "a": "They can. Season, assortment, depth, frequency and visibility all need guardrails, and current lines should rarely be the clearance offer. Protecting equity is part of the plan, not an afterthought."
+    "q": "Why can BrandAlley delivery take longer than normal eCommerce?",
+    "a": "Flash-sale models often consolidate or call off stock once orders are known, rather than holding everything ready to ship. Shoppers accept a wait they were told about; they do not forgive a silent one. We set the window honestly and then police it."
   },
   {
-    "q": "What about UK pricing and consumer law?",
-    "a": "UK VAT, consumer contracts, returns rights and defensible reference pricing all apply. Discount claims need a documented basis and condition and season should be clear."
+    "q": "How are BrandAlley reference prices and discounts policed?",
+    "a": "RRPs and was-prices need a documented, non-misleading basis under UK consumer law, and season or condition should never be disguised. We keep evidence per line and would rather show a smaller true saving than a spectacular invented one."
   },
   {
-    "q": "Who owns the relationship and data?",
-    "a": "Your business does — supplier relationship, product data and sales history. We work with granted access and document everything for handover."
+    "q": "What happens to unsold BrandAlley stock?",
+    "a": "Whatever the agreement says — return, a later event, another off-price route or a negotiated exit. The mistake is leaving it undecided until cartons are in the wrong warehouse. We agree the residual route before the sale opens."
   },
   {
-    "q": "Can you coordinate it with other clearance routes?",
-    "a": "Yes, sequencing BrandAlley, your own outlet and other off-price channels so stock, price and timing do not fight each other."
+    "q": "Will a BrandAlley event damage our full-price business?",
+    "a": "It can if current lines appear cheaply and often. Dated events, past-season rules, depth limits and spacing from your own launches are precisely how designer labels use flash sales without teaching customers to wait."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-bolt",
-    "value": "Flash sales",
-    "label": "Time-limited events"
+    "value": "Dated events",
+    "label": "A window, not a listing"
   },
   {
     "icon": "fa-solid fa-file-signature",
-    "value": "Terms first",
-    "label": "Supplier deal verified"
+    "value": "Buyer-led",
+    "label": "Slots are curated"
   },
   {
     "icon": "fa-solid fa-tags",
-    "value": "Sharp prices",
-    "label": "Reductions that stand up"
+    "value": "True RRPs",
+    "label": "Savings with evidence"
   },
   {
     "icon": "fa-solid fa-shield-halved",
-    "value": "Brand equity",
-    "label": "Discount with limits"
+    "value": "Equity first",
+    "label": "Depth and frequency capped"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: BrandAlley is a curated flash-sale calendar, not open listing — brand, stock depth and terms decide an event, and none is guaranteed",
-  "Supplier terms, stock commitment, delivery windows and returns verified in writing before a sale is built",
-  "Discount depth weighed against brand equity and the full-price business, with reference pricing kept defensible"
+  "Curated designer and premium labels, sold in short bursts to shoppers who wait for the email — not an open marketplace anyone can join",
+  "Units locked for the event, so the hero line is not quietly sold elsewhere the week before",
+  "Delivery windows, returns and unsold cartons settled in writing before the countdown starts"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "Terms taken on trust",
-    "body": "Commission, payment, returns and unsold-stock terms assumed instead of verified in writing."
+    "title": "Pitching a catalogue, not a sale",
+    "body": "Four hundred shallow SKUs sent to a buyer who needs a dozen heroes with depth."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Stock not really committed",
-    "body": "Units promised to a sale while still selling through other channels."
+    "title": "Stock promised twice",
+    "body": "Cartons committed to the event while wholesale is still offering them around."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Brand equity spent cheaply",
-    "body": "Current-season lines at clearance depth, in public, with no guardrails."
+    "title": "This season, half price",
+    "body": "Current collection in a public flash sale, and full-price stockists on the phone."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Reference pricing shaky",
-    "body": "Was-prices with no documented basis under UK consumer rules."
+    "title": "RRPs nobody can evidence",
+    "body": "Recommended prices remembered rather than documented."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Delivery windows vague",
-    "body": "Shoppers expecting next-day service from a sale model built on a wait."
+    "title": "A wait nobody mentioned",
+    "body": "Consolidated fulfilment sold in language that implies next-day delivery."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Thin size depth",
-    "body": "A headline brand with a handful of units, sold out before the email lands."
+    "title": "Sold out by breakfast",
+    "body": "A headline label with nine units behind the banner."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Content rushed",
-    "body": "Supplier data uploaded as-is, with wrong colourways and missing sizes."
+    "title": "Content at the deadline",
+    "body": "Imagery and size data assembled the night before the slot."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns unagreed",
-    "body": "Who pays, who grades and where stock goes decided after the event."
+    "title": "Returns argued afterwards",
+    "body": "Carriage, grading and ownership of returned units left vague."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Calendar collisions",
-    "body": "A flash sale landing on top of your own full-price launch or promotion."
+    "title": "Clashing with your own launch",
+    "body": "The flash event landing in the same week as new-season full price."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "No margin floor",
-    "body": "Discount set by the room, with commission, freight and returns counted later."
+    "title": "Discount set in the room",
+    "body": "Reduction agreed before freight, terms and returns were costed."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "Residual stock drift",
-    "body": "Unsold units with no agreed exit, relisting or return route."
+    "title": "Orphaned residue",
+    "body": "Unsold cartons with no return, repeat or exit route."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "No post-sale reckoning",
-    "body": "Revenue celebrated while net recovery per unit goes unmeasured."
+    "title": "No post-mortem",
+    "body": "Gross sales celebrated; recovery per unit and brand cost never counted."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "BrandAlley Account Management",
-    "body": "Readiness, range planning and the trading rhythm once you are accepted and live, built around members and shoppers waiting for the next branded sale.",
+    "title": "BrandAlley Event Management",
+    "body": "Buyer pitch, slot planning and the full countdown from assortment sign-off to post-sale reckoning.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, imagery and delivery information completed for designer and recognised fashion, footwear, accessories, beauty and homeware."
+    "title": "Assortment & Content Preparation",
+    "body": "Hero lines, depths, imagery and product data delivered to the event deadline, not after it."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "BrandAlley SEO & Discovery",
-    "body": "Research around brand names, sale categories and size and price filters inside a time-limited event.",
+    "title": "BrandAlley Discovery & Merchandising",
+    "body": "How members browse a live sale — label, size and price filters inside a closing window.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaigns and featured visibility where eligible, modelled against net margin rather than headline revenue.",
+    "title": "Event Visibility",
+    "body": "Email, homepage and featured positioning where available, argued for with depth and price.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Seasonal sale events, Black Friday, Christmas gifting, January clearance and brand-specific sale windows planned with stock, content and capacity ready."
+    "title": "Seasonal Sale Calendar",
+    "body": "Gifting, January and brand-specific windows chosen around your launches, not on top of them."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery and content that survives comparison in front of members and shoppers waiting for the next branded sale.",
+    "title": "Designer Photography & Creative",
+    "body": "Editorial-standard imagery that keeps a premium label looking premium at a reduced price.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Clarity, availability and basket building that complete the purchase.",
+    "title": "Basket & Urgency Optimization",
+    "body": "Sets, complete-the-look logic and clear closing times that turn browsing into orders.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across your own outlet, Secret Sales and other off-price routes, and wholesale clearance.",
+    "title": "Post-Sale Analytics & Next Route",
+    "body": "Recovery per unit, residue plan and sequencing into your outlet or wholesale clearance.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Event Research",
     "items": [
-      "Keyword and browse research from brand names, sale categories and size and price filters inside a time-limited event",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance mapping: UK VAT and consumer law, defensible reference pricing, brand authorisation, product labelling and clear delivery-window information"
+      "What comparable labels achieved in recent UK flash and private sales",
+      "Price points members expect by category, and where depth ran out",
+      "Compliance mapping: UK VAT, consumer contracts, labelling, brand rights and RRP evidence"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Sale Copy",
     "items": [
-      "Titles written for members and shoppers waiting for the next branded sale, with the deciding detail up front",
-      "Full detail on exact model and size, condition and season, reference price basis, sale end and realistic delivery window",
-      "Delivery, returns and timing explained before purchase",
-      "Copy written for this platform's shoppers, not copied from a supplier feed"
+      "Label, style and material up front; members skim fast",
+      "Season, sizing and condition stated without disguise",
+      "Closing date and realistic delivery window impossible to miss",
+      "Copy in the label's voice, not a distributor's spreadsheet"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Assortment Shape",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, finish or set",
-      "Category placement matched to BrandAlley architecture",
-      "Imagery and content standards for direct comparison",
-      "Seasonal architecture, core lines versus event heroes"
+      "Heroes with depth, supporting lines, and nothing tokenistic",
+      "Sizes and colours grouped as filters present them",
+      "Sets and gifting bundles where the calendar suits",
+      "A reserve plan if a hero sells through early"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Between Events",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "Seasonal refresh and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Sell-through by line, size and price point reviewed",
+      "Return reasons fixed before any repeat slot",
+      "Imagery upgraded on lines that drew clicks but not orders",
+      "Depth lessons carried into the next pitch"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — readiness file, range and brand presentation for BrandAlley",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across UK channels"
+    "Buyer liaison, slot dates and sign-off deadlines",
+    "Stock lock-up and carton-level commitment checks",
+    "Content delivery and pre-launch proofing"
   ],
   [
-    "Customer service coordination within BrandAlley response standards",
-    "Operational monitoring — stock committed to a sale window, honest delivery lead times and a returns route agreed before launch",
-    "Returns handling and root-cause tracking by product"
+    "Order and call-off coordination to the agreed model",
+    "Delivery-window monitoring and shopper updates",
+    "Returns route operated as contracted, not improvised"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Live-sale checks on depth, pricing and broken sizes",
+    "Recovery reporting once returns settle",
+    "Residue moved to its agreed next route"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Research from brand names, sale categories and size and price filters inside a time-limited event",
-    "Title optimization with the deciding terms up front",
-    "Attribute completeness, which feeds search and filtering"
+    "Label and category terms members use inside a live event",
+    "Titles that survive being skimmed on a phone",
+    "Complete size, colour and material attributes for filters"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Placement within the sale, not just presence in it",
+    "First images with editorial pull in a crowded grid",
+    "Depth behind the banner, so clicks are not wasted"
   ],
   [
-    "Price position against other UK flash-sale and outlet routes, delivery and returns included",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Price judged against rival flash sales and outlets",
+    "Gifting and seasonal angles prepared per window",
+    "Repeat-slot timing watched so familiarity does not breed waiting"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Offer construction by margin and stock position",
-    "Featured and campaign placements where eligible, tested by category",
-    "Bundles and sets that lift basket value"
+    "Featured and email positioning negotiated where offered",
+    "Hero lines chosen for the banner, not leftovers",
+    "Sets that lift basket size without deeper cuts"
   ],
   [
-    "Timing built around seasonal sale events, Black Friday, Christmas gifting, January clearance and brand-specific sale windows",
-    "Creative and copy prepared for every event window",
-    "Launch support separated from evergreen trading"
+    "Windows picked around gifting, January and payday",
+    "Creative ready before the slot, in every required format",
+    "No spend propping up lines with no depth"
   ],
   [
-    "Discount depth modelled against fees, VAT, fulfilment and returns",
-    "Budget split across BrandAlley and adjacent channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Reduction costed after terms, freight and returns",
+    "Budget weighed against your own outlet and wholesale options",
+    "Success measured in recovery and residue, not applause"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, tracking and delivery performance tracking"
+    "Deadline compliance: content, stock and paperwork",
+    "Live depth and broken-size monitoring during the window",
+    "Dispatch against the promised delivery window"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across UK competitors"
+    "Returns volume and reasons by line",
+    "Unsold units tracked to their agreed exit",
+    "Full-price price conflicts checked before and after"
   ],
   [
-    "Compliance maintenance: UK VAT and consumer law, defensible reference pricing, brand authorisation, product labelling and clear delivery-window information",
-    "Peak and seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "RRP evidence, labelling and consumer-law files current",
+    "Buyer feedback logged for the next pitch",
+    "A short exception list, not a dashboard dump"
   ]
 ];
 
@@ -380,107 +380,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Hero imagery that earns the click from members and shoppers waiting for the next branded sale",
-    "Scale, size and detail graphics that prevent returns",
-    "What's included, set contents and packaging visuals",
-    "Context imagery for designer and recognised fashion, footwear, accessories, beauty and homeware"
+    "Editorial hero imagery worthy of the label on the banner",
+    "Fabric, finish and hardware close-ups for premium goods",
+    "Scale and dimensions for homeware and accessories",
+    "Gift-ready set photography where the season calls for it"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Campaign creative for Black Friday and January clearance",
-    "Brand presentation maintained to BrandAlley standard",
-    "Short product clips where movement or finish sells the piece"
+    "Consistent colour across the whole event",
+    "Sale creative that states the saving accurately",
+    "Brand guidelines respected even at clearance depth",
+    "Short clips where movement or drape justifies the price"
   ]
 ];
 
 const journeyLabels = [
-  "Intent",
-  "Discovery",
-  "Delivery check",
-  "Repeat purchase"
+  "Sale email lands",
+  "Label recognised",
+  "Size still there",
+  "Orders before close"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Assortment",
     "items": [
-      "Price against other UK flash-sale and outlet routes, delivery and returns included",
-      "Range architecture, core lines beside event heroes",
-      "Promotion depth planned, not panicked"
+      "Few heroes, real depth, no token units",
+      "Reductions worth opening an email for",
+      "Sets where single items look thin"
     ]
   },
   {
     "title": "Presentation",
     "items": [
-      "Imagery that survives grid comparison",
-      "Clarity on exact model and size, condition and season, reference price basis, sale end and realistic delivery window",
-      "Availability kept honest in peak"
+      "Premium imagery, not clearance-bin snapshots",
+      "Season and sizing clear at a glance",
+      "Closing time and delivery wait stated plainly"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Confidence",
     "items": [
-      "Genuine brands, real reductions and delivery dates that are kept",
-      "Delivery and returns explained before purchase",
-      "Responsive, human customer care"
+      "Genuine labels with evidenced RRPs",
+      "Returns terms shoppers can actually find",
+      "Windows kept, or shoppers told early"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Scarcity, Honestly",
     "items": [
-      "The next brand sale, adjacent labels and gifting events",
-      "Seasonal ranges customers return for",
-      "Habit built on reliability, not only discounts"
+      "Real deadlines, real depths",
+      "No invented was-prices or fake countdowns",
+      "Spacing so the next event still feels like one"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak",
-  "Post-peak"
+  "Pitch",
+  "Slot & terms",
+  "Stock locked",
+  "Sale live",
+  "Fulfilment",
+  "Post-mortem"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "The UK Trading Calendar",
+    "title": "Choosing the Window",
     "items": [
-      "Seasonal sale events, Black Friday, Christmas gifting, January clearance and brand-specific sale windows planned well ahead",
-      "Ranges built around seasonal demand",
-      "Stock and capacity planned against peak demand"
+      "Gifting, January clearance and brand moments weighed against your launches",
+      "Stock depth matched to the audience the slot brings",
+      "Warehouse and carrier capacity checked for the call-off"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Price Architecture",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Hero reductions, supporting lines and a floor you will not cross",
+      "Sets instead of ever-deeper percentages",
+      "Full-price conflicts cleared before launch"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "During the Sale",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New lines supported inside event traffic"
+      "Depth and broken sizes watched while it runs",
+      "Featured lines swapped if a hero sells through",
+      "Shopper questions answered inside the window"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "The Reckoning",
     "items": [
-      "Net margin after fees, VAT, fulfilment and returns",
-      "Sell-through quality, not just quantity",
-      "Learnings fed into the next peak plan"
+      "Recovery per unit after terms, freight and returns",
+      "Residue and where it goes next",
+      "Whether a repeat slot helps or cheapens the label"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns for BrandAlley. You keep the document either way."
+    "title": "Label & Stock Review",
+    "body": "Recognition, depth, season and rights assessed honestly. Some ranges should not flash-sale at all, and we will say so."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword and competitor research, plus a margin model with fees, VAT, fulfilment and returns in it."
+    "title": "Event Economics",
+    "body": "Proposed reductions modelled against likely terms, freight, returns and residue."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around seasonal sale events, Black Friday, Christmas gifting, January clearance and brand-specific sale windows, with named owners and target metrics."
+    "title": "Pitch & Slot",
+    "body": "Assortment presented to the BrandAlley buyer, dates and written terms agreed."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and delivery information before pushing promotions."
+    "title": "Lock & Prepare",
+    "body": "Units ring-fenced, content and RRP evidence delivered to deadline."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to peak, scaled into demand."
+    "title": "Run the Window",
+    "body": "Live monitoring of depth, pricing and shopper questions until close."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels."
+    "title": "Settle & Decide",
+    "body": "Fulfilment, returns and residue closed out, then a clear view on repeating."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get ready and launch",
-    "fit": "Readiness case, catalogue and compliance file: UK VAT and consumer law, defensible reference pricing, brand authorisation, product labelling and clear delivery-window information."
+    "goal": "Win a sale slot",
+    "fit": "A buyer-ready pitch: heroes, depths, reductions and evidence, not a stock dump."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, imagery, variants and delivery clarity."
+    "goal": "Clear a season in one burst",
+    "fit": "Dated event planning with locked units and a residue route."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "BrandAlley SEO plus category placement and attribute completeness."
+    "goal": "Protect stockists and full price",
+    "fit": "Season rules, spacing and depth caps agreed before the pitch."
   },
   {
-    "goal": "Increase profitable sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Fix a weak previous event",
+    "fit": "Post-mortem on depth, price and imagery, then a sharper assortment."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and offer planning for Black Friday and January clearance."
+    "goal": "Sell gifting sets",
+    "fit": "Bundles and presentation built for the Christmas and occasion windows."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Responsive customer care, dispatch discipline and promises kept."
+    "goal": "Avoid delivery complaints",
+    "fit": "Honest windows, call-off planning and proactive updates."
   },
   {
-    "goal": "Clear end-of-season stock",
-    "fit": "Markdown cadence, re-presentation and bundles for aged lines, with guardrails."
+    "goal": "Decide if flash suits you",
+    "fit": "Economics modelled from written terms before cartons move."
   },
   {
-    "goal": "Expand across the UK",
-    "fit": "Multi-channel strategy across BrandAlley, your own outlet, Secret Sales and other off-price routes, and wholesale clearance on one catalogue plan."
+    "goal": "Sequence other routes",
+    "fit": "BrandAlley timed against your outlet, off-price partners and wholesale."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Platform-Shopper Focus",
-    "body": "BrandAlley customers are members and shoppers waiting for the next branded sale; we build for them, not generic marketplace traffic."
+    "title": "Members, Not Traffic",
+    "body": "These shoppers arrive for a label and a deadline. Assortments are shaped for that moment."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Bar",
-    "body": "This is a curated calendar of brand sales, so brand strength, stock depth and terms decide whether an event happens. We say so before you spend anything."
+    "title": "Honest About Curation",
+    "body": "Slots are earned. If the label or depth will not carry an event, you hear it from us first."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data and delivery information treated as conversion work, not admin."
+    "title": "Deadline Discipline",
+    "body": "Content, cartons and paperwork ready before the slot, because the window will not wait."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, tracking and returns monitored weekly, because service decides standing."
+    "title": "Windows Kept",
+    "body": "Delivery promises monitored through consolidation, not forgotten at close."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Seasonal sale events, Black Friday, Christmas gifting, January clearance and brand-specific sale windows planned well ahead rather than reactively."
+    "title": "Calendar Judgement",
+    "body": "Events spaced around launches and stockists, never dropped on top of them."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Evidence Over Theatre",
+    "body": "True RRPs and real depths; urgency needs no invention."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, VAT, fulfilment and returns — less flattering, more useful."
+    "title": "Full Reckoning",
+    "body": "Recovery after terms, freight, returns and residue — the whole bill."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "BrandAlley alongside your own outlet, Secret Sales and other off-price routes, and wholesale clearance, with catalogue and pricing kept in harmony."
+    "title": "Routes Sequenced",
+    "body": "Flash, outlet and wholesale timed so they stop competing with each other."
   }
 ];
 
@@ -618,11 +618,11 @@ const cases: CaseStudy[] = [
     "sub": "BrandAlley — homeware sale",
     "img": "/images/fur-insight-retention.webp",
     "alt": "Orange sofa in a living room with tropical wall panels",
-    "gallery": "Event assortment rebuild",
-    "challenge": "A broad, shallow range with no hero lines and delivery promises nobody had checked.",
+    "gallery": "Fewer lines, real depth",
+    "challenge": "A broad, shallow range with no heroes and a delivery promise nobody had tested.",
     "services": "Assortment, terms and content.",
-    "strategy": "Fewer, deeper lines, verified stock and an honest delivery window.",
-    "result": "A sale that sold through without a service hangover.",
+    "strategy": "A dozen deep lines, locked cartons and an honest wait stated up front.",
+    "result": "An event that sold through without a complaints hangover.",
     "metrics": [
       {
         "value": "Cleaner",
@@ -633,8 +633,8 @@ const cases: CaseStudy[] = [
         "label": "Complaints"
       },
       {
-        "value": "Healthier",
-        "label": "Recovery"
+        "value": "Clearer",
+        "label": "Residue"
       }
     ]
   },
@@ -643,23 +643,23 @@ const cases: CaseStudy[] = [
     "sub": "BrandAlley — beauty event",
     "img": "/images/bty-acquisition.webp",
     "alt": "Hands holding an open powder compact with a mirror",
-    "gallery": "Sets and margin floors",
-    "challenge": "Single items discounted hard, with commission and returns counted afterwards.",
-    "services": "Pricing, sets and calendar.",
-    "strategy": "Gift sets, margin floors and timing kept clear of full-price launches.",
-    "result": "Better net recovery with less brand damage.",
+    "gallery": "Sets over deeper cuts",
+    "challenge": "Single items discounted hard, with terms and returns counted afterwards.",
+    "services": "Pricing, gifting sets and timing.",
+    "strategy": "Sets with a price floor, spaced well clear of the full-price launch.",
+    "result": "Better recovery with far less brand bruising.",
     "metrics": [
       {
         "value": "Better",
-        "label": "Net recovery"
+        "label": "Recovery"
       },
       {
         "value": "Larger",
-        "label": "Basket size"
+        "label": "Baskets"
       },
       {
         "value": "Steadier",
-        "label": "Brand equity"
+        "label": "Equity"
       }
     ]
   },
@@ -668,23 +668,23 @@ const cases: CaseStudy[] = [
     "sub": "BrandAlley — accessories",
     "img": "/images/jwl-acquisition-2.webp",
     "alt": "A large gemstone ring on a dark display cone",
-    "gallery": "Guardrailed clearance",
-    "challenge": "Current lines reduced in public whenever stock felt heavy.",
+    "gallery": "Guardrails that held",
+    "challenge": "Current lines reduced publicly whenever stock felt heavy, angering stockists.",
     "services": "Clearance policy and event planning.",
-    "strategy": "Season and depth guardrails, dated events and a residual-stock exit.",
-    "result": "Predictable clearance the full-price business could live with.",
+    "strategy": "Past-season rules, dated windows and an agreed exit for residue.",
+    "result": "Predictable bursts the wholesale business could live with.",
     "metrics": [
       {
         "value": "Clearer",
         "label": "Guardrails"
       },
       {
-        "value": "Earlier",
-        "label": "Exit"
+        "value": "Fewer",
+        "label": "Conflicts"
       },
       {
-        "value": "Fewer",
-        "label": "Price conflicts"
+        "value": "Dated",
+        "label": "Exits"
       }
     ]
   }
@@ -732,8 +732,8 @@ export default function BrandAlleySellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">BrandAlley Seller Management</Pill>
-              <h1>BrandAlley Flash Sale Management for UK Brands and Suppliers</h1>
-              <p className="lead">BrandAlley runs time-limited flash and private sales for UK shoppers who expect designer and recognised brands at a sharp reduction, and who accept a sale window and a delivery wait in exchange. That model is not ordinary marketplace listing: ranges are committed for an event, supplier terms and stock positions must be verified before anything is promised, and discount depth has to be weighed against brand equity. We plan the event end to end — assortment, pricing, content, stock and the post-sale reckoning — so clearance is a decision, not an accident.</p>
+              <h1>BrandAlley Flash Sales, Planned Like an Event — Not a Clearance Panic</h1>
+              <p className="lead">BrandAlley is a UK flash-sale destination: curated designer and premium brands offered for a few days at a sharp reduction, to shoppers who expect a closing date and will accept a delivery wait if you are straight about it. Nothing here is always-on listing. A buyer grants the slot, units are committed and locked, reference prices must be evidenced, and the whole result is decided in one short window. We plan that window like a launch — pitch, depths, price architecture, fulfilment and the residue afterwards.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>BrandAlley seller challenges we solve</h2>
-            <p className="lead">BrandAlley rewards brands that fit its customers and can meet its service standards. Most stalled sellers have a readiness, catalogue or fulfilment problem long before price is the issue.</p>
+            <h2>How BrandAlley events go wrong</h2>
+            <p className="lead">Events rarely fail for lack of discount. They fail on shallow heroes, double-promised cartons or terms nobody costed.</p>
           </div>
           <div className="bra-prob-grid">
             {problems.map((pr) => (
@@ -810,7 +810,7 @@ export default function BrandAlleySellerManagementPage() {
               What We Do
             </Pill>
             <h2>Our BrandAlley services</h2>
-            <p className="lead">Eight services covering the whole BrandAlley operation. Readiness, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <p className="lead">Eight services from buyer pitch to post-mortem. Curation means the assortment argument comes before everything else.</p>
           </div>
           <div className="bra-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function BrandAlleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bra-closing">Selling elsewhere in the UK too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="bra-closing">Weighing flash against an always-on outlet? See <Link href="/platforms/">all platforms we support</Link> for the alternatives.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and delivery reliability are the two things that most often hold a seller back.</p>
+            <h2>Managing the countdown, slot to settlement</h2>
+            <p className="lead">Slot dates, stock lock-up, call-offs and delivery windows — the choreography behind a sale that looks effortless.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="bra-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to BrandAlley.</p>
+          <p className="bra-closing">Event choreography drawn from our <Link href="/ecommerce-management/">eCommerce management</Link> practice, compressed into a window.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because BrandAlley standards and comparison with established ranges both judge the listing before the shopper does.</p>
+            <h2>Assortment, content &amp; RRP evidence</h2>
+            <p className="lead">Content is delivered to a deadline and judged beside other designer labels, so there is no fixing it mid-event.</p>
           </div>
           <div className="bra-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function BrandAlleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bra-closing">On many ranges we review, most listings never properly explain exact model and size, condition and season, reference price basis, sale end and realistic delivery window. Fixing that is usually free conversion and fewer complaints.</p>
+          <p className="bra-closing">Most rejected pitches we see are stock lists. Buyers approve sales: heroes, depth and a reason to email.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>BrandAlley search &amp; organic visibility</h2>
-            <p className="lead">BrandAlley discovery mixes site search, category browsing, campaigns and seasonal moments. Keywords alone address one of four.</p>
+            <h2>Being chosen inside a closing sale</h2>
+            <p className="lead">Members browse a live sale quickly, by label, size and price. Depth behind the banner matters as much as keywords.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="bra-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="bra-closing">In-sale discovery differs from web search; our <Link href="/ecommerce-seo/">eCommerce SEO page</Link> covers the latter.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>BrandAlley advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers on BrandAlley centre on campaigns, seasonal events and featured visibility where eligible. Timing them to the UK calendar matters more than spend.</p>
+            <h2>Visibility when the email lands</h2>
+            <p className="lead">Email and homepage positioning are argued for with price and depth, not simply bought. Timing beats volume.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="bra-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="bra-closing">Paid support beyond the event sits on our <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when your line sits beside established BrandAlley ranges. Eight asset types below, in the order they usually matter.</p>
+            <h2>Premium creative at a reduced price</h2>
+            <p className="lead">Reduced should never look cheap. Eight asset types that keep a premium label premium.</p>
           </div>
           <div className="bra-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function BrandAlleySellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="bra-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="bra-closing">See the process on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on BrandAlley, clarity, price and trust do much of the selling.</p>
+            <h2>Urgency that does not cheapen the label</h2>
+            <p className="lead">The countdown does the urgency; your job is depth, clarity and a saving that is actually true.</p>
           </div>
           <div className="bra-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function BrandAlleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bra-closing bra-closing-navy">Trust here is specific: genuine brands, real reductions and delivery dates that are kept. Building that into every listing is often worth more than deeper discounts.</p>
+          <p className="bra-closing bra-closing-navy">Real deadlines and evidenced RRPs convert perfectly well. Invented urgency only buys complaints.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Deadlines, delivery &amp; event health</h2>
+            <p className="lead">Missed deadlines and silent delivery delays are what buyers remember. Both are monitored, not hoped about.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; seasonal peaks</h2>
-            <p className="lead">The calendar concentrates around seasonal sale events, Black Friday, Christmas gifting, January clearance and brand-specific sale windows. Planning range, stock and capacity around them decides a large share of the year.</p>
+            <h2>Windows, gifting and the post-mortem</h2>
+            <p className="lead">Gifting, January and brand moments, chosen around your own launches and stockists rather than against them.</p>
           </div>
           <div className="bra-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function BrandAlleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bra-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday and January clearance as a normal week is the common mistake.</p>
+          <p className="bra-closing">A flash sale is won when the slot is booked and the cartons locked — the live days merely reveal it.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our BrandAlley growth process</h2>
-            <p className="lead">Six steps. Readiness, category fit and catalogue quality sit at the front, because nothing else can start until products are accepted, compliant and shoppable.</p>
+            <h2>From pitch to post-sale reckoning</h2>
+            <p className="lead">Six steps, because a flash sale is a project with a date — not a listing you can tidy up later.</p>
           </div>
           <div className="bra-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function BrandAlleySellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bra-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="bra-closing">Deeper discounts cannot rescue shallow depth. Assortment first, reduction second.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>BrandAlley services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>BrandAlley help by business goal</h2>
+            <p className="lead">Tell us the season you need cleared and what must be protected. Usually two of these do the job.</p>
           </div>
           <div className="bra-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for BrandAlley</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why labels trust us with a sale</h2>
+            <p className="lead">Eight reasons, each checkable in a first conversation before any cartons move.</p>
           </div>
           <div className="bra-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function BrandAlleySellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>BrandAlley results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for designer and recognised fashion, footwear, accessories, beauty and homeware in the UK — directional outcomes, not guaranteed results. Full write-ups on the case studies page.</p>
+            <h2>BrandAlley engagement patterns</h2>
+            <p className="lead">Three illustrative patterns from designer homeware, beauty and accessories events — directional outcomes, not guaranteed repeats.</p>
           </div>
           <div className="bra-case-grid">
             {cases.map((c) => (
@@ -1133,7 +1133,7 @@ export default function BrandAlleySellerManagementPage() {
               FAQs
             </Pill>
             <h2>BrandAlley FAQs</h2>
-            <p className="lead">Eight questions that come up in most BrandAlley conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <p className="lead">How to sell on BrandAlley, what the terms look like and who qualifies. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,8 +1142,8 @@ export default function BrandAlleySellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section bra-page final-cta-blue bra-cta">
         <div className="container">
-          <h2>Find out what your brand could do on BrandAlley</h2>
-          <p className="lead">Book a BrandAlley audit. We will review readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Should your label run a BrandAlley event?</h2>
+          <p className="lead">Book a BrandAlley audit: we will test label fit, depth and reductions, model the event from realistic terms, and tell you plainly whether a slot is worth chasing.</p>
           <div className="btn-row bra-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a BrandAlley audit

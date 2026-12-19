@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Bricomarché Marketplace Seller Management Agency | DIY & Garden France",
-  description: "Bricomarché seller management in France: curated DIY and garden ranges, project and compatibility data, bulky and hazardous delivery, French content, VAT, EPR and GPSR.",
+  title: "Bricomarché Seller Management Agency | DIY & Garden France",
+  description: "Bricomarché seller management in France: curated DIY and garden ranges, project and compatibility data, bulky and hazardous delivery, French content, VAT, EPR.",
   alternates: { canonical: "https://dazzlecommerce.com/bricomarche-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/bricomarche-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Bricomarché Marketplace Seller Management Agency | DIY & Garden France",
-    description: "Bricomarché seller management in France: curated DIY and garden ranges, project and compatibility data, bulky and hazardous delivery, French content, VAT, EPR and GPSR.",
+    title: "Bricomarché Seller Management Agency | DIY & Garden France",
+    description: "Bricomarché seller management in France: curated DIY and garden ranges, project and compatibility data, bulky and hazardous delivery, French content, VAT, EPR.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bricomarché Marketplace Seller Management Agency | DIY & Garden France",
-    description: "Bricomarché seller management in France: curated DIY and garden ranges, project and compatibility data, bulky and hazardous delivery, French content, VAT, EPR and GPSR.",
+    title: "Bricomarché Seller Management Agency | DIY & Garden France",
+    description: "Bricomarché seller management in France: curated DIY and garden ranges, project and compatibility data, bulky and hazardous delivery, French content, VAT, EPR.",
   },
   other: {
     "twitter:label1": "Time to read",

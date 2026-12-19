@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Best Buy Marketplace Seller Management Agency | US Electronics Growth",
-  description: "Best Buy Marketplace seller management for US electronics and appliance brands: invite-only onboarding readiness, specification-led catalog content, fulfilment and returns standards, promotions and retail media.",
+  title: "Best Buy Marketplace Seller Management Agency | US Electronics",
+  description: "Best Buy Marketplace seller management for US electronics and appliance brands: invite-only onboarding readiness, specification-led catalog content, fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/best-buy-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/best-buy-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Best Buy Marketplace Seller Management Agency | US Electronics Growth",
-    description: "Best Buy Marketplace seller management for US electronics and appliance brands: invite-only onboarding readiness, specification-led catalog content, fulfilment and returns standards, promotions and retail media.",
+    title: "Best Buy Marketplace Seller Management Agency | US Electronics",
+    description: "Best Buy Marketplace seller management for US electronics and appliance brands: invite-only onboarding readiness, specification-led catalog content, fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Buy Marketplace Seller Management Agency | US Electronics Growth",
-    description: "Best Buy Marketplace seller management for US electronics and appliance brands: invite-only onboarding readiness, specification-led catalog content, fulfilment and returns standards, promotions and retail media.",
+    title: "Best Buy Marketplace Seller Management Agency | US Electronics",
+    description: "Best Buy Marketplace seller management for US electronics and appliance brands: invite-only onboarding readiness, specification-led catalog content, fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "BestSecret Seller Management Agency | Closed Luxury Off-Price Europe",
-  description: "BestSecret seller management for authorised designer brands: closed members-only off-price trading in Europe, authenticity, stock commitment, sizing, VAT and returns.",
+  title: "BestSecret Seller Management Agency | Luxury Off-Price",
+  description: "BestSecret seller management for authorised designer brands: closed members-only off-price trading in Europe, authenticity, stock commitment, sizing, VAT.",
   alternates: { canonical: "https://dazzlecommerce.com/bestsecret-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/bestsecret-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "BestSecret Seller Management Agency | Closed Luxury Off-Price Europe",
-    description: "BestSecret seller management for authorised designer brands: closed members-only off-price trading in Europe, authenticity, stock commitment, sizing, VAT and returns.",
+    title: "BestSecret Seller Management Agency | Luxury Off-Price",
+    description: "BestSecret seller management for authorised designer brands: closed members-only off-price trading in Europe, authenticity, stock commitment, sizing, VAT.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BestSecret Seller Management Agency | Closed Luxury Off-Price Europe",
-    description: "BestSecret seller management for authorised designer brands: closed members-only off-price trading in Europe, authenticity, stock commitment, sizing, VAT and returns.",
+    title: "BestSecret Seller Management Agency | Luxury Off-Price",
+    description: "BestSecret seller management for authorised designer brands: closed members-only off-price trading in Europe, authenticity, stock commitment, sizing, VAT.",
   },
   other: {
     "twitter:label1": "Time to read",

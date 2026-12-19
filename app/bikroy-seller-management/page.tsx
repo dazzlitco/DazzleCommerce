@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bikroy Seller Management Agency | Bangladesh Classifieds Growth",
-  description: "Bikroy seller management for Bangladesh businesses: Bangla and English listings, local buyer trust, promoted visibility, shop presentation and safe handover from Dhaka to Chattogram.",
+  description: "Bikroy seller management for Bangladesh businesses: Bangla and English listings, local buyer trust, promoted visibility, shop presentation and safe handover.",
   alternates: { canonical: "https://dazzlecommerce.com/bikroy-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/bikroy-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Bikroy Seller Management Agency | Bangladesh Classifieds Growth",
-    description: "Bikroy seller management for Bangladesh businesses: Bangla and English listings, local buyer trust, promoted visibility, shop presentation and safe handover from Dhaka to Chattogram.",
+    description: "Bikroy seller management for Bangladesh businesses: Bangla and English listings, local buyer trust, promoted visibility, shop presentation and safe handover.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Bikroy Seller Management Agency | Bangladesh Classifieds Growth",
-    description: "Bikroy seller management for Bangladesh businesses: Bangla and English listings, local buyer trust, promoted visibility, shop presentation and safe handover from Dhaka to Chattogram.",
+    description: "Bikroy seller management for Bangladesh businesses: Bangla and English listings, local buyer trust, promoted visibility, shop presentation and safe handover.",
   },
   other: {
     "twitter:label1": "Time to read",
