@@ -5,6 +5,7 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import RegisterModal from "../components/RegisterModal";
 import OfficialLinks from "../components/OfficialLinks";
+import RelatedPlatforms from "../components/RelatedPlatforms";
 import StructuredData from "../components/StructuredData";
 import { ogDefaultImages } from "../components/ogImage";
 
@@ -68,6 +69,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="content">
           {children}
+          {/* Contextual internal links (related platforms + services) on
+              the 484 platform pages; nothing on other routes. Internal
+              next steps come before the external official links. */}
+          <RelatedPlatforms />
           {/* Official external links for platform pages; renders nothing
               on routes with no entry in components/officialLinksData.ts. */}
           <OfficialLinks />
