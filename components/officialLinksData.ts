@@ -1,4 +1,4 @@
-// Official outgoing links for platform pages — Batches 1-3 (300 platforms).
+// Official outgoing links for platform pages — Batches 1-4 (400 platforms).
 // Curated official domains only (no affiliate links). Keys are bare app/ slugs.
 // URLs checked 2026-12-18 (curl, one request each + one GET retry for failures);
 // bot-walled/timeout domains that resolve in DNS are kept, confirmed 404/dead links removed.
@@ -1492,7 +1492,6 @@ export const officialLinksData: Record<string, OfficialLinksEntry> = {
     links: [
       { label: "Americanas", url: "https://www.americanas.com.br", group: "Official site" },
       { label: "Americanas S.A.", url: "https://ri.americanas.io", group: "Official site" },
-      { label: "Submarino", url: "https://www.submarino.com.br", group: "Official site" },
       { label: "Americanas Marketplace", url: "https://marketplace.americanas.com.br", group: "Seller centre" },
     ],
   },
@@ -3335,6 +3334,1011 @@ export const officialLinksData: Record<string, OfficialLinksEntry> = {
       { label: "Ably mobile web", url: "https://m.a-bly.com", group: "Official site" },
       { label: "Japan — amood (Ably's Japanese service)", url: "https://www.amood.jp", group: "Country domains" },
       { label: "Ably company / team", url: "https://ably.team", group: "Help & resources" },
+    ],
+  },
+  "cafe24-agency": {
+    name: "Cafe24",
+    links: [
+      { label: "Cafe24 (Korea)", url: "https://www.cafe24.com/", group: "Official site" },
+      { label: "Create a Cafe24 store", url: "https://www.cafe24.com/join/", group: "Seller centre" },
+      { label: "Cafe24 Global", url: "https://global.cafe24.com/", group: "Country domains" },
+      { label: "Cafe24 Japan", url: "https://www.cafe24.co.jp/", group: "Country domains" },
+      { label: "Cafe24 Corporation", url: "https://www.cafe24corp.com/", group: "Official site" },
+      { label: "Cafe24 Help Centre", url: "https://help.cafe24.com/", group: "Help & resources" },
+      { label: "Cafe24 Developers", url: "https://developers.cafe24.com/", group: "Help & resources" },
+    ],
+  },
+  "shopline-agency": {
+    name: "SHOPLINE",
+    links: [
+      { label: "SHOPLINE Global", url: "https://www.shopline.com/", group: "Official site" },
+      { label: "SHOPLINE Taiwan", url: "https://shopline.tw/", group: "Country domains" },
+      { label: "SHOPLINE Hong Kong", url: "https://shopline.hk/", group: "Country domains" },
+      { label: "SHOPLINE Singapore", url: "https://shopline.sg/", group: "Country domains" },
+      { label: "SHOPLINE Malaysia", url: "https://www.shopline.my/", group: "Country domains" },
+      { label: "SHOPLINE Thailand", url: "https://shopline.co.th/", group: "Country domains" },
+      { label: "SHOPLINE Indonesia", url: "https://shopline.id/", group: "Country domains" },
+      { label: "SHOPLINE Help Center", url: "https://help.shopline.com/", group: "Help & resources" },
+    ],
+  },
+  "ondc-seller-management": {
+    name: "ONDC",
+    links: [
+      { label: "ONDC (India)", url: "https://ondc.org/", group: "Official site" },
+      { label: "ONDC Participant Portal", url: "https://portal.ondc.org/", group: "Seller centre" },
+      { label: "Seller Network Participants", url: "https://www.ondc.org/pages/seller-network-participants.html", group: "Seller centre" },
+    ],
+  },
+  "jiomart-seller-management": {
+    name: "JioMart",
+    links: [
+      { label: "JioMart (India)", url: "https://www.jiomart.com/", group: "Official site" },
+      { label: "JioMart Seller Portal", url: "https://seller.jiomart.com/", group: "Seller centre" },
+      { label: "JioMart Seller Registration", url: "https://identity.seller.jiomart.com/seller_registration", group: "Seller centre" },
+      { label: "JioMart Customer Service", url: "https://www.jiomart.com/cms/customer-service", group: "Help & resources" },
+    ],
+  },
+  "woolworths-marketplus-seller-management": {
+    name: "Woolworths MarketPlus",
+    links: [
+      { label: "Woolworths MarketPlus", url: "https://www.woolworthsmarketplus.com.au/", group: "Seller centre" },
+      { label: "Woolworths Australia", url: "https://www.woolworths.com.au/", group: "Official site" },
+      { label: "Everyday Market", url: "https://www.woolworths.com.au/shop/discover/everyday-market", group: "Official site" },
+      { label: "BIG W Australia", url: "https://www.bigw.com.au/", group: "Official site" },
+      { label: "Everyday Rewards", url: "https://www.everyday.com.au/", group: "Official site" },
+      { label: "MarketPlus Seller Help", url: "https://sellerhelp.woolworthsmarketplus.com.au/", group: "Help & resources" },
+    ],
+  },
+  "bunnings-seller-management": {
+    name: "Bunnings",
+    links: [
+      { label: "Bunnings Australia", url: "https://www.bunnings.com.au/", group: "Official site" },
+      { label: "Bunnings New Zealand", url: "https://www.bunnings.co.nz/", group: "Country domains" },
+      { label: "Marketplace Seller Interest (AU)", url: "https://www.bunnings.com.au/marketplace-seller-interest", group: "Seller centre" },
+      { label: "Marketplace Seller Interest Form (NZ)", url: "https://www.bunnings.co.nz/marketplace-seller-interest-form", group: "Seller centre" },
+      { label: "Bunnings Marketplace Portal", url: "https://marketplace.bunnings.com.au/", group: "Seller centre" },
+    ],
+  },
+  "netshoes-seller-management": {
+    name: "Netshoes",
+    links: [
+      { label: "Netshoes Brazil", url: "https://www.netshoes.com.br/", group: "Official site" },
+      { label: "Netshoes Marketplace", url: "https://marketplace.netshoes.com.br/", group: "Seller centre" },
+      { label: "Zattini (Grupo Netshoes)", url: "https://www.zattini.com.br/", group: "Official site" },
+    ],
+  },
+  "madeiramadeira-seller-management": {
+    name: "MadeiraMadeira",
+    links: [
+      { label: "MadeiraMadeira Brazil", url: "https://www.madeiramadeira.com.br/", group: "Official site" },
+      { label: "MadeiraMadeira Help Centre", url: "https://ajuda.madeiramadeira.com.br/", group: "Help & resources" },
+    ],
+  },
+  "ciceksepeti-seller-management": {
+    name: "ÇiçekSepeti",
+    links: [
+      { label: "ÇiçekSepeti (Türkiye)", url: "https://www.ciceksepeti.com/", group: "Official site" },
+      { label: "ÇiçekSepeti Seller Panel", url: "https://seller.ciceksepeti.com/", group: "Seller centre" },
+      { label: "Florist Dealer Registration", url: "https://www.ciceksepeti.com/cicekciler-kayit", group: "Seller centre" },
+      { label: "ÇiçekSepeti Academy", url: "https://akademi.ciceksepeti.com/", group: "Help & resources" },
+    ],
+  },
+  "pazarama-seller-management": {
+    name: "Pazarama",
+    links: [
+      { label: "Pazarama (Türkiye)", url: "https://www.pazarama.com/", group: "Official site" },
+      { label: "Pazarama İş Ortağım (Seller Panel)", url: "https://isortagim.pazarama.com/", group: "Seller centre" },
+    ],
+  },
+  "opensooq-seller-management": {
+    name: "OpenSooq",
+    links: [
+      { label: "OpenSooq", url: "https://www.opensooq.com/", group: "Official site" },
+      { label: "OpenSooq Jordan", url: "https://jo.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Saudi Arabia", url: "https://sa.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Egypt", url: "https://eg.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Kuwait", url: "https://kw.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq UAE", url: "https://ae.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Iraq", url: "https://iq.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Oman", url: "https://om.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Libya", url: "https://ly.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Yemen", url: "https://ye.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Palestine", url: "https://ps.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Bahrain", url: "https://bh.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Qatar", url: "https://qa.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Lebanon", url: "https://lb.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Morocco", url: "https://ma.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Algeria", url: "https://dz.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Tunisia", url: "https://tn.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Sudan", url: "https://sd.opensooq.com/", group: "Country domains" },
+      { label: "OpenSooq Syria", url: "https://sy.opensooq.com/", group: "Country domains" },
+    ],
+  },
+  "dangdang-seller-management": {
+    name: "Dangdang",
+    links: [
+      { label: "Dangdang (China)", url: "https://www.dangdang.com/", group: "Official site" },
+      { label: "Dangdang Merchant Recruitment", url: "https://zhaoshang.dangdang.com/", group: "Seller centre" },
+      { label: "Dangdang Shops", url: "https://shop.dangdang.com/", group: "Official site" },
+      { label: "Dangdang e-Books", url: "https://e.dangdang.com/", group: "Official site" },
+      { label: "Dangdang Help Centre", url: "https://help.dangdang.com/", group: "Help & resources" },
+    ],
+  },
+  "zhuanzhuan-seller-management": {
+    name: "Zhuanzhuan",
+    links: [
+      { label: "Zhuanzhuan (China)", url: "https://www.zhuanzhuan.com/", group: "Official site" },
+      { label: "Zhuanzhuan Tong (Business)", url: "https://b.zhuanzhuan.com/", group: "Seller centre" },
+      { label: "Zhuanzhuan App", url: "https://app.zhuanzhuan.com/", group: "Official site" },
+    ],
+  },
+  "rakuma-seller-management": {
+    name: "Rakuten Rakuma",
+    links: [
+      { label: "Rakuten Rakuma", url: "https://rakuma.rakuten.co.jp/", group: "Official site" },
+      { label: "Rakuma (fril.jp)", url: "https://fril.jp/", group: "Official site" },
+      { label: "Rakuma Official Shop Opening", url: "https://fril.jp/ts/official/shopopen/", group: "Seller centre" },
+      { label: "Rakuma FAQ", url: "https://faq.fril.jp/", group: "Help & resources" },
+      { label: "Rakuten Japan", url: "https://www.rakuten.co.jp/", group: "Official site" },
+    ],
+  },
+  "yahoo-fleamarket-japan-seller-management": {
+    name: "Yahoo! Fleamarket Japan",
+    links: [
+      { label: "Yahoo! Fleamarket (PayPay Fleamarket)", url: "https://paypayfleamarket.yahoo.co.jp/", group: "Official site" },
+      { label: "Sell on Yahoo! Fleamarket", url: "https://paypayfleamarket.yahoo.co.jp/sell", group: "Seller centre" },
+      { label: "Yahoo! Japan", url: "https://www.yahoo.co.jp/", group: "Official site" },
+      { label: "Yahoo! Japan Support", url: "https://support.yahoo-net.jp/", group: "Help & resources" },
+    ],
+  },
+  "yahoo-auctions-japan-seller-management": {
+    name: "Yahoo! Auctions Japan",
+    links: [
+      { label: "Yahoo! Auctions Japan", url: "https://auctions.yahoo.co.jp/", group: "Official site" },
+      { label: "Yahoo! Auctions Store / Business", url: "https://auctions.yahoo.co.jp/store/business/index.html", group: "Seller centre" },
+      { label: "Yahoo! Auctions Guide", url: "https://auctions.yahoo.co.jp/guide/guide/", group: "Help & resources" },
+      { label: "Yahoo! Auctions Support", url: "https://support.yahoo-net.jp/PccAuctions/s/", group: "Help & resources" },
+    ],
+  },
+  "minne-seller-management": {
+    name: "minne",
+    links: [
+      { label: "minne (Japan)", url: "https://minne.com/", group: "Official site" },
+      { label: "Sell on minne", url: "https://minne.com/service/sell", group: "Seller centre" },
+      { label: "minne Getting Started", url: "https://minne.com/lp/getting-started", group: "Help & resources" },
+      { label: "minne Help Centre", url: "https://help.minne.com/", group: "Help & resources" },
+      { label: "About minne", url: "https://minne.com/about", group: "Official site" },
+    ],
+  },
+  "creema-seller-management": {
+    name: "Creema",
+    links: [
+      { label: "Creema Japan", url: "https://www.creema.jp/", group: "Official site" },
+      { label: "Creema Taiwan", url: "https://tw.creema.net/", group: "Country domains" },
+      { label: "Creema Creator Introduction", url: "https://www.creema.jp/page/creator/introduction", group: "Seller centre" },
+      { label: "Creema Help", url: "https://help.creema.jp/", group: "Help & resources" },
+      { label: "Creema Company", url: "https://www.creema.co.jp/company/", group: "Official site" },
+    ],
+  },
+  "buyma-seller-management": {
+    name: "BUYMA",
+    links: [
+      { label: "BUYMA Japan", url: "https://www.buyma.com/", group: "Official site" },
+      { label: "BUYMA English", url: "https://en.buyma.com/", group: "Country domains" },
+      { label: "BUYMA Guide", url: "https://www.buyma.com/contents/guide/", group: "Help & resources" },
+      { label: "BUYMA Safety", url: "https://www.buyma.com/contents/safety/", group: "Help & resources" },
+      { label: "Enigmo (Operator)", url: "https://enigmo.co.jp/", group: "Official site" },
+    ],
+  },
+  "snkrdunk-seller-management": {
+    name: "SNKRDUNK",
+    links: [
+      { label: "SNKRDUNK Japan", url: "https://snkrdunk.com/", group: "Official site" },
+      { label: "SNKRDUNK English", url: "https://snkrdunk.com/en/", group: "Country domains" },
+      { label: "SNKRDUNK Guide", url: "https://snkrdunk.com/guide/order", group: "Help & resources" },
+      { label: "SNKRDUNK Help", url: "https://help.snkrdunk-guide.com/ja", group: "Help & resources" },
+      { label: "About SNKRDUNK", url: "https://snkrdunk.com/about", group: "Official site" },
+    ],
+  },
+  "youzan-agency": {
+    name: "Youzan",
+    links: [
+      { label: "Youzan (China)", url: "https://www.youzan.com/", group: "Official site" },
+      { label: "Youzan Account Login", url: "https://account.youzan.com/login", group: "Seller centre" },
+      { label: "Youzan Help Centre", url: "https://help.youzan.com/", group: "Help & resources" },
+      { label: "Youzanyun (Cloud / Developers)", url: "https://www.youzanyun.com/", group: "Help & resources" },
+      { label: "About Youzan", url: "https://www.youzan.com/intro/about", group: "Official site" },
+    ],
+  },
+  "weimob-agency": {
+    name: "Weimob",
+    links: [
+      { label: "Weimob (China)", url: "https://www.weimob.com/", group: "Official site" },
+      { label: "Weimob Account Login", url: "https://account.weimob.com/", group: "Seller centre" },
+      { label: "Weimob Help Centre", url: "https://help.weimob.com/", group: "Help & resources" },
+      { label: "Weimob Cloud", url: "https://cloud.weimob.com/", group: "Help & resources" },
+      { label: "Weimob Group", url: "https://group.weimob.com/", group: "Official site" },
+    ],
+  },
+  "shoplazza-agency": {
+    name: "SHOPLAZZA",
+    links: [
+      { label: "SHOPLAZZA Global", url: "https://www.shoplazza.com/", group: "Official site" },
+      { label: "SHOPLAZZA China", url: "https://www.shoplazza.cn/", group: "Country domains" },
+      { label: "SHOPLAZZA Register", url: "https://sso.shoplazza.com/register", group: "Seller centre" },
+      { label: "SHOPLAZZA Login", url: "https://sso.shoplazza.com/login", group: "Seller centre" },
+      { label: "SHOPLAZZA App Store", url: "https://appstore.shoplazza.com/", group: "Help & resources" },
+      { label: "SHOPLAZZA Help Center", url: "https://helpcenter.shoplazza.com/hc/en-us", group: "Help & resources" },
+    ],
+  },
+  "base-japan-agency": {
+    name: "BASE Japan",
+    links: [
+      { label: "BASE (Japan)", url: "https://thebase.com/", group: "Official site" },
+      { label: "BASE Shop Admin Login", url: "https://admin.thebase.com/users/login", group: "Seller centre" },
+      { label: "BASE Help Centre", url: "https://help.thebase.in/", group: "Help & resources" },
+      { label: "BASE Partners", url: "https://partners.thebase.com/", group: "Help & resources" },
+    ],
+  },
+  "zigzag-seller-management": {
+    name: "Zigzag",
+    links: [
+      { label: "Zigzag (Korea)", url: "https://zigzag.kr/", group: "Official site" },
+      { label: "Zigzag Notices", url: "https://zigzag.kr/notice", group: "Help & resources" },
+      { label: "Kakao Style (Operator)", url: "https://kakaostyle.com/", group: "Official site" },
+    ],
+  },
+  "ohouse-seller-management": {
+    name: "Ohouse",
+    links: [
+      { label: "Ohouse (오늘의집)", url: "https://ohou.se", group: "Official site" },
+      { label: "Ohouse Store", url: "https://ohou.se/store", group: "Official site" },
+      { label: "Ohouse Partner Centre", url: "https://partner.ohou.se", group: "Seller centre" },
+      { label: "Bucketplace (company)", url: "https://www.bucketplace.com", group: "Official site" },
+      { label: "Ohouse customer centre", url: "https://ohou.se/customer_center", group: "Help & resources" },
+    ],
+  },
+  "bunjang-seller-management": {
+    name: "Bunjang",
+    links: [
+      { label: "Bunjang (번개장터)", url: "https://www.bunjang.co.kr", group: "Official site" },
+      { label: "Sell / list an item on Bunjang", url: "https://www.bunjang.co.kr/products/new", group: "Seller centre" },
+      { label: "Bunjang Help Centre", url: "https://help.bunjang.co.kr", group: "Help & resources" },
+      { label: "Bunjang (company)", url: "https://bgzt.co.kr", group: "Official site" },
+    ],
+  },
+  "kream-seller-management": {
+    name: "KREAM",
+    links: [
+      { label: "KREAM", url: "https://kream.co.kr", group: "Official site" },
+      { label: "KREAM shop / search", url: "https://kream.co.kr/search", group: "Official site" },
+      { label: "KREAM Corp.", url: "https://www.kreamcorp.com", group: "Official site" },
+    ],
+  },
+  "idus-seller-management": {
+    name: "idus",
+    links: [
+      { label: "idus (아이디어스)", url: "https://www.idus.com", group: "Official site" },
+      { label: "idus Artist / seller centre", url: "https://artist.idus.com", group: "Seller centre" },
+      { label: "idus FAQ", url: "https://www.idus.com/w/board/faq", group: "Help & resources" },
+      { label: "Backpackr (company)", url: "https://www.backpac.kr", group: "Official site" },
+    ],
+  },
+  "kurly-seller-management": {
+    name: "Kurly",
+    links: [
+      { label: "Kurly (컬리)", url: "https://www.kurly.com", group: "Official site" },
+      { label: "Kurly Beauty", url: "https://www.kurly.com/beauty", group: "Official site" },
+      { label: "Kurly Partner", url: "https://partner.kurly.com", group: "Seller centre" },
+      { label: "Kurly FAQ", url: "https://www.kurly.com/shop/board/faq.php", group: "Help & resources" },
+      { label: "Kurly Pay", url: "https://www.kurlypay.co.kr", group: "Official site" },
+    ],
+  },
+  "pinkoi-seller-management": {
+    name: "Pinkoi",
+    links: [
+      { label: "Pinkoi Taiwan", url: "https://www.pinkoi.com", group: "Country domains" },
+      { label: "Pinkoi Hong Kong", url: "https://hk.pinkoi.com", group: "Country domains" },
+      { label: "Pinkoi Japan", url: "https://jp.pinkoi.com", group: "Country domains" },
+      { label: "Pinkoi Thailand", url: "https://th.pinkoi.com", group: "Country domains" },
+      { label: "Pinkoi China", url: "https://cn.pinkoi.com", group: "Country domains" },
+      { label: "Pinkoi Global (English)", url: "https://en.pinkoi.com", group: "Country domains" },
+      { label: "Open a Pinkoi shop", url: "https://en.pinkoi.com/page/store-intro", group: "Seller centre" },
+      { label: "Pinkoi Help Center", url: "https://pinkoi.zendesk.com", group: "Help & resources" },
+    ],
+  },
+  "ruten-seller-management": {
+    name: "Ruten",
+    links: [
+      { label: "Ruten (露天市集)", url: "https://www.ruten.com.tw", group: "Official site" },
+      { label: "Ruten categories", url: "https://www.ruten.com.tw/category/all", group: "Official site" },
+      { label: "Ruten help / system", url: "https://www.ruten.com.tw/system/", group: "Help & resources" },
+      { label: "Ruten at PChome Online", url: "https://corp.pchome.tw/en/business-units/ruten/", group: "Official site" },
+    ],
+  },
+  "zalora-seller-management": {
+    name: "Zalora",
+    links: [
+      { label: "Zalora Singapore", url: "https://www.zalora.sg", group: "Country domains" },
+      { label: "Zalora Malaysia", url: "https://www.zalora.com.my", group: "Country domains" },
+      { label: "Zalora Philippines", url: "https://www.zalora.com.ph", group: "Country domains" },
+      { label: "Zalora Indonesia", url: "https://www.zalora.co.id", group: "Country domains" },
+      { label: "Zalora Hong Kong", url: "https://www.zalora.com.hk", group: "Country domains" },
+      { label: "Sell on ZALORA", url: "https://corporate.zalora.com/sell-on-zalora", group: "Seller centre" },
+      { label: "Zalora corporate", url: "https://corporate.zalora.com", group: "Official site" },
+    ],
+  },
+  "cho-tot-seller-management": {
+    name: "Cho Tot",
+    links: [
+      { label: "Chợ Tốt", url: "https://www.chotot.com", group: "Official site" },
+      { label: "Post an ad on Chợ Tốt", url: "https://www.chotot.com/dang-tin", group: "Seller centre" },
+      { label: "Chợ Tốt Xe (vehicles)", url: "https://xe.chotot.com", group: "Official site" },
+      { label: "Nhà Tốt (property)", url: "https://www.nhatot.com", group: "Official site" },
+      { label: "Chợ Tốt help", url: "https://trogiup.chotot.com", group: "Help & resources" },
+    ],
+  },
+  "kaidee-seller-management": {
+    name: "Kaidee",
+    links: [
+      { label: "Kaidee", url: "https://www.kaidee.com", group: "Official site" },
+      { label: "Post an ad on Kaidee", url: "https://www.kaidee.com/post", group: "Seller centre" },
+      { label: "Kaidee help", url: "https://www.kaidee.com/help", group: "Help & resources" },
+    ],
+  },
+  "ikman-seller-management": {
+    name: "ikman",
+    links: [
+      { label: "ikman.lk", url: "https://ikman.lk", group: "Official site" },
+      { label: "Post an ad on ikman", url: "https://ikman.lk/en/post-ad", group: "Seller centre" },
+      { label: "ikman Sell Fast", url: "https://ikman.lk/en/sell-fast", group: "Seller centre" },
+      { label: "ikman Jobs", url: "https://ikman.lk/en/jobs", group: "Official site" },
+      { label: "About / help — ikman", url: "https://ikman.lk/en/help/about", group: "Help & resources" },
+    ],
+  },
+  "hamrobazar-seller-management": {
+    name: "Hamrobazar",
+    links: [
+      { label: "Hamrobazar", url: "https://hamrobazaar.com", group: "Official site" },
+      { label: "Hamrobazar verified sellers", url: "https://hamrobazaar.com/verified-sellers", group: "Seller centre" },
+      { label: "Hamrobazar subscription plans", url: "https://hamrobazaar.com/subscription-plans", group: "Seller centre" },
+      { label: "Hamrobazar posting rules", url: "https://hamrobazaar.com/posting-rules", group: "Help & resources" },
+      { label: "Hamrobazar FAQ", url: "https://hamrobazaar.com/FAQ", group: "Help & resources" },
+      { label: "Contact Hamrobazar", url: "https://hamrobazaar.com/contact", group: "Help & resources" },
+    ],
+  },
+  "pickaboo-seller-management": {
+    name: "Pickaboo",
+    links: [
+      { label: "Pickaboo", url: "https://www.pickaboo.com", group: "Official site" },
+      { label: "About Pickaboo", url: "https://www.pickaboo.com/details/about-us", group: "Official site" },
+      { label: "Pickaboo FAQ", url: "https://www.pickaboo.com/faq", group: "Help & resources" },
+    ],
+  },
+  "udaan-b2b-agency": {
+    name: "Udaan",
+    links: [
+      { label: "Udaan", url: "https://udaan.com", group: "Official site" },
+      { label: "Sell on Udaan", url: "https://udaan.com/sell-on-udaan", group: "Seller centre" },
+      { label: "Udaan logistics", url: "https://udaan.com/logistics", group: "Official site" },
+      { label: "About Udaan", url: "https://udaan.com/about-us", group: "Official site" },
+    ],
+  },
+  "moglix-b2b-agency": {
+    name: "Moglix",
+    links: [
+      { label: "Moglix", url: "https://www.moglix.com", group: "Official site" },
+      { label: "Moglix RFQ / bulk enquiries", url: "https://www.moglix.com/rfq", group: "Official site" },
+      { label: "Moglix corporate", url: "https://corporate.moglix.com", group: "Official site" },
+    ],
+  },
+  "gem-india-b2b-agency": {
+    name: "GeM India",
+    links: [
+      { label: "Government e Marketplace (GeM)", url: "https://gem.gov.in", group: "Official site" },
+      { label: "GeM seller / buyer login (SSO)", url: "https://sso.gem.gov.in", group: "Seller centre" },
+      { label: "GeM marketplace catalogue", url: "https://mkp.gem.gov.in", group: "Official site" },
+      { label: "GeM BidPlus", url: "https://bidplus.gem.gov.in", group: "Seller centre" },
+    ],
+  },
+  "stores-japan-agency": {
+    name: "STORES.jp",
+    links: [
+      { label: "STORES (stores.jp)", url: "https://stores.jp", group: "Official site" },
+      { label: "STORES pricing", url: "https://stores.fun/pricing", group: "Official site" },
+      { label: "STORES Help Centre", url: "https://help.stores.jp", group: "Help & resources" },
+      { label: "STORES, Inc.", url: "https://st.inc", group: "Official site" },
+    ],
+  },
+  "makeshop-agency": {
+    name: "MakeShop",
+    links: [
+      { label: "MakeShop Japan", url: "https://www.makeshop.jp", group: "Official site" },
+      { label: "MakeShop plans", url: "https://www.makeshop.jp/main/plan/", group: "Official site" },
+      { label: "MakeShop Help Centre", url: "https://help.makeshop.jp", group: "Help & resources" },
+      { label: "MakeShop Korea", url: "https://www.makeshop.co.kr", group: "Country domains" },
+    ],
+  },
+  "dukaan-agency": {
+    name: "Dukaan",
+    links: [
+      { label: "Dukaan", url: "https://mydukaan.io", group: "Official site" },
+      { label: "Dukaan pricing", url: "https://mydukaan.io/pricing", group: "Official site" },
+      { label: "Dukaan help", url: "https://mydukaan.io/help", group: "Help & resources" },
+      { label: "About Dukaan", url: "https://mydukaan.io/about", group: "Official site" },
+      { label: "Dukaan blog", url: "https://mydukaan.io/blog", group: "Help & resources" },
+    ],
+  },
+  "kmart-australia-seller-management": {
+    name: "Kmart Australia",
+    links: [
+      { label: "Kmart Australia", url: "https://www.kmart.com.au", group: "Country domains" },
+      { label: "Kmart New Zealand", url: "https://www.kmart.co.nz", group: "Country domains" },
+      { label: "Kmart Marketplace", url: "https://www.kmart.com.au/marketplace", group: "Seller centre" },
+      { label: "Kmart Help Centre", url: "https://www.kmart.com.au/help-centre", group: "Help & resources" },
+      { label: "Kmart store locator", url: "https://www.kmart.com.au/store-locator", group: "Official site" },
+    ],
+  },
+  "myer-seller-management": {
+    name: "Myer",
+    links: [
+      { label: "Myer", url: "https://www.myer.com.au", group: "Official site" },
+      { label: "Myer Marketplace seller login (Mirakl)", url: "https://myerau-prod.mirakl.net/login", group: "Seller centre" },
+      { label: "Myer PEP Supplier Toolbox", url: "https://doc.pep.myer.com.au/", group: "Help & resources" },
+      { label: "Myer help", url: "https://www.myer.com.au/content/help", group: "Help & resources" },
+      { label: "Myer stores", url: "https://www.myer.com.au/content/stores", group: "Official site" },
+      { label: "Myer investor centre", url: "https://investor.myer.com.au", group: "Official site" },
+    ],
+  },
+  "the-iconic-seller-management": {
+    name: "THE ICONIC",
+    links: [
+      { label: "THE ICONIC Australia", url: "https://www.theiconic.com.au", group: "Country domains" },
+      { label: "THE ICONIC New Zealand", url: "https://www.theiconic.co.nz", group: "Country domains" },
+      { label: "THE ICONIC terms & conditions", url: "https://www.theiconic.com.au/terms-conditions/", group: "Help & resources" },
+    ],
+  },
+  "mighty-ape-seller-management": {
+    name: "Mighty Ape",
+    links: [
+      { label: "Mighty Ape New Zealand", url: "https://www.mightyape.co.nz", group: "Country domains" },
+      { label: "Mighty Ape Australia", url: "https://www.mightyape.com.au", group: "Country domains" },
+      { label: "Mighty Ape Help Centre (NZ)", url: "https://help.mightyape.co.nz", group: "Help & resources" },
+      { label: "Mighty Ape Help Centre (AU)", url: "https://help.mightyape.com.au", group: "Help & resources" },
+    ],
+  },
+  "the-warehouse-nz-seller-management": {
+    name: "The Warehouse NZ",
+    links: [
+      { label: "The Warehouse", url: "https://www.thewarehouse.co.nz", group: "Official site" },
+      { label: "The Warehouse Marketplace", url: "https://www.thewarehouse.co.nz/marketplace", group: "Seller centre" },
+      { label: "The Warehouse Help Centre", url: "https://help.thewarehouse.co.nz/Help/s/", group: "Help & resources" },
+      { label: "The Warehouse Group", url: "https://www.thewarehousegroup.co.nz", group: "Official site" },
+    ],
+  },
+  "the-range-seller-management": {
+    name: "The Range",
+    links: [
+      { label: "The Range", url: "https://www.therange.co.uk", group: "Official site" },
+      { label: "The Range Marketplace — sell with us", url: "https://marketplace.therange.co.uk", group: "Seller centre" },
+      { label: "The Range Help Centre", url: "https://help.therange.co.uk", group: "Help & resources" },
+    ],
+  },
+  "mountain-warehouse-seller-management": {
+    name: "Mountain Warehouse",
+    links: [
+      { label: "Mountain Warehouse official site (UK)", url: "https://www.mountainwarehouse.com/", group: "Official site" },
+      { label: "United States", url: "https://www.mountainwarehouse.com/us/", group: "Country domains" },
+      { label: "Canada", url: "https://www.mountainwarehouse.ca/", group: "Country domains" },
+      { label: "Australia", url: "https://www.mountainwarehouse.com.au/", group: "Country domains" },
+      { label: "Germany", url: "https://www.mountainwarehouse.de/", group: "Country domains" },
+      { label: "France", url: "https://www.mountainwarehouse.fr/", group: "Country domains" },
+      { label: "Spain", url: "https://www.mountainwarehouse.es/", group: "Country domains" },
+    ],
+  },
+  "halfords-seller-management": {
+    name: "Halfords",
+    links: [
+      { label: "Halfords official site (UK)", url: "https://www.halfords.com/", group: "Official site" },
+      { label: "Ireland", url: "https://www.halfords.ie/", group: "Country domains" },
+      { label: "Halfords Group corporate site", url: "https://www.halfordscompany.com/", group: "Help & resources" },
+    ],
+  },
+  "not-on-the-high-street-seller-management": {
+    name: "Not On The High Street",
+    links: [
+      { label: "Not On The High Street official site", url: "https://www.notonthehighstreet.com/", group: "Official site" },
+      { label: "Apply to sell", url: "https://www.notonthehighstreet.com/join/signup", group: "Seller centre" },
+      { label: "Seller FAQs", url: "https://www.notonthehighstreet.com/join/faqs", group: "Seller centre" },
+      { label: "Help centre", url: "https://info.notonthehighstreet.com/", group: "Help & resources" },
+    ],
+  },
+  "wolf-and-badger-seller-management": {
+    name: "Wolf & Badger",
+    links: [
+      { label: "Wolf & Badger official site", url: "https://www.wolfandbadger.com/", group: "Official site" },
+      { label: "Apply to sell", url: "https://pages.wolfandbadger.com/en/wb-apply-invited", group: "Seller centre" },
+      { label: "Seller terms", url: "https://www.wolfandbadger.com/eu/pages/sellerterms", group: "Seller centre" },
+      { label: "United States", url: "https://www.wolfandbadger.com/us/", group: "Country domains" },
+      { label: "Brand knowledge base", url: "https://kb.wolfandbadger.com/", group: "Help & resources" },
+    ],
+  },
+  "secret-sales-seller-management": {
+    name: "Secret Sales",
+    links: [
+      { label: "Secret Sales official site (UK)", url: "https://www.secretsales.com/", group: "Official site" },
+      { label: "Netherlands", url: "https://www.secretsales.nl/", group: "Country domains" },
+      { label: "Ireland", url: "https://www.secretsales.ie/", group: "Country domains" },
+      { label: "Contact us", url: "https://www.secretsales.com/contact-us/", group: "Help & resources" },
+    ],
+  },
+  "brandalley-seller-management": {
+    name: "BrandAlley",
+    links: [
+      { label: "BrandAlley official site (UK)", url: "https://www.brandalley.co.uk/", group: "Official site" },
+      { label: "Seller portal (Mirakl)", url: "https://brandalley.mirakl.net/", group: "Seller centre" },
+    ],
+  },
+  "folksy-seller-management": {
+    name: "Folksy",
+    links: [
+      { label: "Folksy official site", url: "https://folksy.com/", group: "Official site" },
+      { label: "Selling on Folksy", url: "https://folksy.com/selling", group: "Seller centre" },
+      { label: "Folksy community forum", url: "https://talk.folksy.com/", group: "Help & resources" },
+    ],
+  },
+  "harvey-nichols-seller-management": {
+    name: "Harvey Nichols",
+    links: [
+      { label: "Harvey Nichols official site", url: "https://www.harveynichols.com/", group: "Official site" },
+      { label: "Store finder", url: "https://www.harveynichols.com/stores", group: "Official site" },
+      { label: "Help centre", url: "https://help.harveynichols.com/", group: "Help & resources" },
+    ],
+  },
+  "galeria-seller-management": {
+    name: "GALERIA",
+    links: [
+      { label: "GALERIA official site (Germany)", url: "https://www.galeria.de/", group: "Official site" },
+    ],
+  },
+  "obi-seller-management": {
+    name: "OBI",
+    links: [
+      { label: "OBI official site (Germany)", url: "https://www.obi.de/", group: "Official site" },
+      { label: "Austria", url: "https://www.obi.at/", group: "Country domains" },
+      { label: "Italy", url: "https://www.obi.it/", group: "Country domains" },
+      { label: "Poland", url: "https://www.obi.pl/", group: "Country domains" },
+      { label: "Czechia", url: "https://www.obi.cz/", group: "Country domains" },
+      { label: "Slovakia", url: "https://www.obi.sk/", group: "Country domains" },
+      { label: "Hungary", url: "https://www.obi.hu/", group: "Country domains" },
+      { label: "Slovenia", url: "https://www.obi.si/", group: "Country domains" },
+      { label: "Croatia", url: "https://www.obi.hr/", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.obi.ch/", group: "Country domains" },
+    ],
+  },
+  "bauhaus-seller-management": {
+    name: "BAUHAUS",
+    links: [
+      { label: "BAUHAUS official site (Germany)", url: "https://www.bauhaus.de/", group: "Official site" },
+      { label: "BAUHAUS international", url: "https://www.bauhaus.info/", group: "Official site" },
+      { label: "Austria", url: "https://www.bauhaus.at/", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.bauhaus.ch/", group: "Country domains" },
+      { label: "Denmark", url: "https://www.bauhaus.dk/", group: "Country domains" },
+      { label: "Sweden", url: "https://www.bauhaus.se/", group: "Country domains" },
+      { label: "Norway", url: "https://www.bauhaus.no/", group: "Country domains" },
+      { label: "Spain", url: "https://www.bauhaus.es/", group: "Country domains" },
+      { label: "Czechia", url: "https://www.bauhaus.cz/", group: "Country domains" },
+      { label: "Hungary", url: "https://www.bauhaus.hu/", group: "Country domains" },
+      { label: "Croatia", url: "https://www.bauhaus.hr/", group: "Country domains" },
+      { label: "Slovenia", url: "https://www.bauhaus.si/", group: "Country domains" },
+      { label: "Estonia", url: "https://www.bauhaus.ee/", group: "Country domains" },
+    ],
+  },
+  "home24-seller-management": {
+    name: "home24",
+    links: [
+      { label: "home24 official site (Germany)", url: "https://www.home24.de/", group: "Official site" },
+      { label: "Austria", url: "https://www.home24.at/", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.home24.ch/", group: "Country domains" },
+      { label: "France", url: "https://www.home24.fr/", group: "Country domains" },
+      { label: "Netherlands", url: "https://www.home24.nl/", group: "Country domains" },
+      { label: "Belgium", url: "https://www.home24.be/", group: "Country domains" },
+      { label: "Italy", url: "https://www.home24.it/", group: "Country domains" },
+    ],
+  },
+  "xxxlutz-seller-management": {
+    name: "XXXLutz",
+    links: [
+      { label: "XXXLutz official site (Austria)", url: "https://www.xxxlutz.at/", group: "Official site" },
+      { label: "Germany", url: "https://www.xxxlutz.de/", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.xxxlutz.ch/", group: "Country domains" },
+      { label: "Czechia", url: "https://www.xxxlutz.cz/", group: "Country domains" },
+      { label: "Slovakia", url: "https://www.xxxlutz.sk/", group: "Country domains" },
+      { label: "Hungary", url: "https://www.xxxlutz.hu/", group: "Country domains" },
+      { label: "Croatia", url: "https://www.xxxlutz.hr/", group: "Country domains" },
+      { label: "Slovenia", url: "https://www.xxxlutz.si/", group: "Country domains" },
+      { label: "Sweden", url: "https://www.xxxlutz.se/", group: "Country domains" },
+      { label: "Romania", url: "https://www.xxxlutz.ro/", group: "Country domains" },
+    ],
+  },
+  "limango-seller-management": {
+    name: "limango",
+    links: [
+      { label: "limango official site (Germany)", url: "https://www.limango.de/", group: "Official site" },
+      { label: "Austria", url: "https://www.limango.at/", group: "Country domains" },
+      { label: "Poland", url: "https://www.limango.pl/", group: "Country domains" },
+    ],
+  },
+  "bestsecret-seller-management": {
+    name: "BestSecret",
+    links: [
+      { label: "BestSecret official site", url: "https://www.bestsecret.com/", group: "Official site" },
+      { label: "Germany", url: "https://www.bestsecret.de/", group: "Country domains" },
+      { label: "Austria", url: "https://www.bestsecret.at/", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.bestsecret.ch/", group: "Country domains" },
+      { label: "Netherlands", url: "https://www.bestsecret.nl/", group: "Country domains" },
+      { label: "France", url: "https://www.bestsecret.fr/", group: "Country domains" },
+      { label: "Italy", url: "https://www.bestsecret.it/", group: "Country domains" },
+      { label: "Spain", url: "https://www.bestsecret.es/", group: "Country domains" },
+      { label: "Poland", url: "https://www.bestsecret.pl/", group: "Country domains" },
+      { label: "Sweden", url: "https://www.bestsecret.se/", group: "Country domains" },
+    ],
+  },
+  "redcare-seller-management": {
+    name: "Redcare Pharmacy",
+    links: [
+      { label: "Redcare Pharmacy corporate site", url: "https://www.redcare-pharmacy.com/", group: "Official site" },
+      { label: "Germany (Shop Apotheke)", url: "https://www.shop-apotheke.com/", group: "Country domains" },
+      { label: "Austria (Shop Apotheke)", url: "https://www.shop-apotheke.at/", group: "Country domains" },
+      { label: "France", url: "https://www.redcare-pharmacie.fr/", group: "Country domains" },
+      { label: "Italy", url: "https://www.redcare.it/", group: "Country domains" },
+      { label: "Belgium", url: "https://www.redcare.be/", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.redcare-apotheke.ch/", group: "Country domains" },
+    ],
+  },
+  "fressnapf-seller-management": {
+    name: "Fressnapf",
+    links: [
+      { label: "Fressnapf official site (Germany)", url: "https://www.fressnapf.de/", group: "Official site" },
+      { label: "Austria", url: "https://www.fressnapf.at/", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.fressnapf.ch/", group: "Country domains" },
+      { label: "Poland", url: "https://www.fressnapf.pl/", group: "Country domains" },
+      { label: "Hungary", url: "https://www.fressnapf.hu/", group: "Country domains" },
+      { label: "Luxembourg", url: "https://www.fressnapf.lu/", group: "Country domains" },
+      { label: "France (Maxi Zoo)", url: "https://www.maxizoo.fr/", group: "Country domains" },
+    ],
+  },
+  "zooplus-seller-management": {
+    name: "zooplus",
+    links: [
+      { label: "zooplus official site (Germany)", url: "https://www.zooplus.de/", group: "Official site" },
+      { label: "United Kingdom", url: "https://www.zooplus.co.uk/", group: "Country domains" },
+      { label: "France", url: "https://www.zooplus.fr/", group: "Country domains" },
+      { label: "Spain", url: "https://www.zooplus.es/", group: "Country domains" },
+      { label: "Italy", url: "https://www.zooplus.it/", group: "Country domains" },
+      { label: "Netherlands", url: "https://www.zooplus.nl/", group: "Country domains" },
+      { label: "Poland", url: "https://www.zooplus.pl/", group: "Country domains" },
+      { label: "Belgium", url: "https://www.zooplus.be/", group: "Country domains" },
+      { label: "Austria", url: "https://www.zooplus.at/", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.zooplus.ch/", group: "Country domains" },
+      { label: "Sweden", url: "https://www.zooplus.se/", group: "Country domains" },
+      { label: "Denmark", url: "https://www.zooplus.dk/", group: "Country domains" },
+      { label: "Ireland", url: "https://www.zooplus.ie/", group: "Country domains" },
+    ],
+  },
+  "autodoc-seller-management": {
+    name: "AUTODOC",
+    links: [
+      { label: "AUTODOC official site (Germany)", url: "https://www.autodoc.de/", group: "Official site" },
+      { label: "United Kingdom", url: "https://www.autodoc.co.uk/", group: "Country domains" },
+      { label: "France", url: "https://www.autodoc.fr/", group: "Country domains" },
+      { label: "Spain", url: "https://www.autodoc.es/", group: "Country domains" },
+      { label: "Italy", url: "https://www.autodoc.it/", group: "Country domains" },
+      { label: "Poland", url: "https://www.autodoc.pl/", group: "Country domains" },
+      { label: "Netherlands", url: "https://www.autodoc.nl/", group: "Country domains" },
+      { label: "Austria", url: "https://www.autodoc.at/", group: "Country domains" },
+      { label: "Belgium", url: "https://www.autodoc.be/", group: "Country domains" },
+      { label: "Sweden", url: "https://www.autodoc.se/", group: "Country domains" },
+    ],
+  },
+  "refurbed-seller-management": {
+    name: "refurbed",
+    links: [
+      { label: "refurbed official site", url: "https://www.refurbed.com/", group: "Official site" },
+      { label: "Seller help centre", url: "https://seller-help.refurbed.com/", group: "Seller centre" },
+      { label: "Germany", url: "https://www.refurbed.de/", group: "Country domains" },
+      { label: "Austria", url: "https://www.refurbed.at/", group: "Country domains" },
+      { label: "France", url: "https://www.refurbed.fr/", group: "Country domains" },
+      { label: "Italy", url: "https://www.refurbed.it/", group: "Country domains" },
+      { label: "Poland", url: "https://www.refurbed.pl/", group: "Country domains" },
+      { label: "Netherlands", url: "https://www.refurbed.nl/", group: "Country domains" },
+      { label: "Sweden", url: "https://www.refurbed.se/", group: "Country domains" },
+      { label: "Denmark", url: "https://www.refurbed.dk/", group: "Country domains" },
+      { label: "Ireland", url: "https://www.refurbed.ie/", group: "Country domains" },
+      { label: "Help centre", url: "https://help.refurbed.com/", group: "Help & resources" },
+    ],
+  },
+  "manor-seller-management": {
+    name: "Manor",
+    links: [
+      { label: "Manor official site (Switzerland)", url: "https://www.manor.ch/", group: "Official site" },
+      { label: "Seller portal (Mirakl)", url: "https://manor-prod.mirakl.net/", group: "Seller centre" },
+      { label: "German", url: "https://www.manor.ch/de", group: "Country domains" },
+      { label: "French", url: "https://www.manor.ch/fr", group: "Country domains" },
+      { label: "Italian", url: "https://www.manor.ch/it", group: "Country domains" },
+    ],
+  },
+  "ricardo-ch-seller-management": {
+    name: "ricardo.ch",
+    links: [
+      { label: "ricardo.ch official site", url: "https://www.ricardo.ch/", group: "Official site" },
+      { label: "German", url: "https://www.ricardo.ch/de/", group: "Country domains" },
+      { label: "French", url: "https://www.ricardo.ch/fr/", group: "Country domains" },
+      { label: "Help centre", url: "https://help.ricardo.ch/", group: "Help & resources" },
+    ],
+  },
+  "willhaben-seller-management": {
+    name: "willhaben",
+    links: [
+      { label: "willhaben official site (Austria)", url: "https://www.willhaben.at/", group: "Official site" },
+      { label: "Buy and sell marketplace", url: "https://www.willhaben.at/iad/kaufen-und-verkaufen", group: "Seller centre" },
+      { label: "Help centre", url: "https://hilfe.willhaben.at/", group: "Help & resources" },
+    ],
+  },
+  "shpock-seller-management": {
+    name: "Shpock",
+    links: [
+      { label: "Shpock official site", url: "https://www.shpock.com/", group: "Official site" },
+      { label: "United Kingdom", url: "https://www.shpock.com/en-gb", group: "Country domains" },
+      { label: "Austria", url: "https://www.shpock.com/de-at", group: "Country domains" },
+      { label: "Germany", url: "https://www.shpock.com/de-de", group: "Country domains" },
+    ],
+  },
+  "veepee-seller-management": {
+    name: "Veepee",
+    links: [
+      { label: "Veepee official site (France)", url: "https://www.veepee.fr/", group: "Official site" },
+      { label: "Italy", url: "https://www.veepee.it/", group: "Country domains" },
+      { label: "Spain", url: "https://www.veepee.es/", group: "Country domains" },
+      { label: "Belgium", url: "https://www.veepee.be/", group: "Country domains" },
+      { label: "Germany", url: "https://www.veepee.de/", group: "Country domains" },
+      { label: "Netherlands", url: "https://www.veepee.nl/", group: "Country domains" },
+      { label: "Austria", url: "https://www.veepee.at/", group: "Country domains" },
+    ],
+  },
+  "showroomprive-seller-management": {
+    name: "Showroomprivé",
+    links: [
+      { label: "France — showroomprive.com", url: "https://www.showroomprive.com", group: "Official site" },
+      { label: "Showroomprivé marketplace seller login (Mirakl)", url: "https://showroomprive.mirakl.net/mmp/shop", group: "Seller centre" },
+      { label: "Revendre — resale", url: "https://www.showroomprive.com/revendre", group: "Seller centre" },
+      { label: "Spain — showroomprive.es", url: "https://www.showroomprive.es", group: "Country domains" },
+      { label: "Portugal — showroomprive.pt", url: "https://www.showroomprive.pt", group: "Country domains" },
+      { label: "Belgium — showroomprive.be", url: "https://www.showroomprive.be", group: "Country domains" },
+      { label: "Italy — Saldi Privati", url: "https://www.saldiprivati.com", group: "Country domains" },
+    ],
+  },
+  "galeries-lafayette-seller-management": {
+    name: "Galeries Lafayette",
+    links: [
+      { label: "Galeries Lafayette", url: "https://www.galerieslafayette.com", group: "Official site" },
+      { label: "Galeries Lafayette Haussmann", url: "https://haussmann.galerieslafayette.com", group: "Official site" },
+      { label: "Marketplace seller portal", url: "https://marketplace.galerieslafayette.com", group: "Seller centre" },
+      { label: "Groupe Galeries Lafayette", url: "https://www.groupegalerieslafayette.com", group: "Help & resources" },
+    ],
+  },
+  "printemps-seller-management": {
+    name: "Printemps",
+    links: [
+      { label: "Printemps", url: "https://www.printemps.com", group: "Official site" },
+      { label: "Groupe Printemps", url: "https://www.groupe-printemps.com", group: "Official site" },
+      { label: "Citadium (Printemps Group)", url: "https://www.citadium.com", group: "Help & resources" },
+      { label: "Place des Tendances (Printemps Group)", url: "https://www.placedestendances.com", group: "Help & resources" },
+    ],
+  },
+  "maisons-du-monde-seller-management": {
+    name: "Maisons du Monde",
+    links: [
+      { label: "Maisons du Monde", url: "https://www.maisonsdumonde.com", group: "Official site" },
+      { label: "Maisons du Monde Business", url: "https://business.maisonsdumonde.com", group: "Seller centre" },
+      { label: "France", url: "https://www.maisonsdumonde.com/FR/fr", group: "Country domains" },
+      { label: "Spain", url: "https://www.maisonsdumonde.com/ES/es", group: "Country domains" },
+      { label: "Italy", url: "https://www.maisonsdumonde.com/IT/it", group: "Country domains" },
+      { label: "Germany", url: "https://www.maisonsdumonde.com/DE/de", group: "Country domains" },
+      { label: "Belgium", url: "https://www.maisonsdumonde.com/BE/fr", group: "Country domains" },
+      { label: "Switzerland", url: "https://www.maisonsdumonde.com/CH/fr", group: "Country domains" },
+      { label: "Maisons du Monde corporate", url: "https://corporate.maisonsdumonde.com", group: "Help & resources" },
+    ],
+  },
+  "cultura-seller-management": {
+    name: "Cultura",
+    links: [
+      { label: "Cultura", url: "https://www.cultura.com", group: "Official site" },
+      { label: "Cultura recrutement", url: "https://recrutement.cultura.com", group: "Help & resources" },
+    ],
+  },
+  "alltricks-seller-management": {
+    name: "Alltricks",
+    links: [
+      { label: "France — alltricks.fr", url: "https://www.alltricks.fr", group: "Official site" },
+      { label: "Alltricks.com", url: "https://www.alltricks.com", group: "Official site" },
+      { label: "Spain — alltricks.es", url: "https://www.alltricks.es", group: "Country domains" },
+      { label: "Italy — alltricks.it", url: "https://www.alltricks.it", group: "Country domains" },
+      { label: "Germany — alltricks.de", url: "https://www.alltricks.de", group: "Country domains" },
+      { label: "United Kingdom — alltricks.co.uk", url: "https://www.alltricks.co.uk", group: "Country domains" },
+      { label: "Netherlands — alltricks.nl", url: "https://www.alltricks.nl", group: "Country domains" },
+      { label: "Portugal — alltricks.pt", url: "https://www.alltricks.pt", group: "Country domains" },
+    ],
+  },
+  "conforama-seller-management": {
+    name: "Conforama",
+    links: [
+      { label: "France — conforama.fr", url: "https://www.conforama.fr", group: "Official site" },
+      { label: "Spain — conforama.es", url: "https://www.conforama.es", group: "Country domains" },
+      { label: "Portugal — conforama.pt", url: "https://www.conforama.pt", group: "Country domains" },
+      { label: "Switzerland — conforama.ch", url: "https://www.conforama.ch", group: "Country domains" },
+      { label: "Luxembourg — conforama.lu", url: "https://www.conforama.lu", group: "Country domains" },
+    ],
+  },
+  "e-leclerc-seller-management": {
+    name: "E.Leclerc",
+    links: [
+      { label: "E.Leclerc — e.leclerc", url: "https://www.e.leclerc", group: "Official site" },
+      { label: "Leclerc Drive", url: "https://www.leclercdrive.fr", group: "Official site" },
+      { label: "E.Leclerc marketplace", url: "https://www.e.leclerc/e/marketplace-eleclerc", group: "Seller centre" },
+      { label: "Portugal — e-leclerc.pt", url: "https://www.e-leclerc.pt", group: "Country domains" },
+      { label: "Leclerc corporate", url: "https://www.leclerc.com", group: "Help & resources" },
+      { label: "E.Leclerc FAQ", url: "https://faq.e.leclerc/hc/fr", group: "Help & resources" },
+    ],
+  },
+  "bricomarche-seller-management": {
+    name: "Bricomarché",
+    links: [
+      { label: "France — bricomarche.com", url: "https://www.bricomarche.com", group: "Official site" },
+      { label: "Poland — bricomarche.pl", url: "https://www.bricomarche.pl", group: "Country domains" },
+      { label: "Portugal — bricomarche.pt", url: "https://www.bricomarche.pt", group: "Country domains" },
+      { label: "Groupement Mousquetaires", url: "https://www.mousquetaires.com", group: "Help & resources" },
+    ],
+  },
+  "tradera-seller-management": {
+    name: "Tradera",
+    links: [
+      { label: "Tradera", url: "https://www.tradera.com", group: "Official site" },
+      { label: "Tradera support", url: "https://www.tradera.com/support/se/", group: "Help & resources" },
+    ],
+  },
+  "blocket-seller-management": {
+    name: "Blocket",
+    links: [
+      { label: "Blocket", url: "https://www.blocket.se", group: "Official site" },
+      { label: "Create a listing", url: "https://www.blocket.se/create-item/start", group: "Seller centre" },
+      { label: "Blocket for business", url: "https://www.blocket.se/for-foretag", group: "Seller centre" },
+      { label: "Blocket help centre", url: "https://blocket.zendesk.com/hc/sv", group: "Help & resources" },
+      { label: "About Blocket", url: "https://www.blocket.se/om-blocket", group: "Help & resources" },
+    ],
+  },
+  "finn-no-seller-management": {
+    name: "FINN.no",
+    links: [
+      { label: "FINN.no", url: "https://www.finn.no", group: "Official site" },
+      { label: "FINN torget", url: "https://www.finn.no/torget", group: "Official site" },
+      { label: "FINN for business", url: "https://www.finn.no/business", group: "Seller centre" },
+      { label: "Become a FINN business customer", url: "https://www.finn.no/bli-bedriftskunde", group: "Seller centre" },
+      { label: "FINN help centre", url: "https://hjelpesenter.finn.no/hc/no", group: "Help & resources" },
+    ],
+  },
+  "dba-dk-seller-management": {
+    name: "DBA",
+    links: [
+      { label: "DBA — dba.dk", url: "https://www.dba.dk", group: "Official site" },
+      { label: "Create a listing", url: "https://www.dba.dk/create-item/start", group: "Seller centre" },
+      { label: "DBA support", url: "https://support.dba.dk/hc/da", group: "Help & resources" },
+    ],
+  },
+  "tori-seller-management": {
+    name: "Tori",
+    links: [
+      { label: "Tori — tori.fi", url: "https://www.tori.fi", group: "Official site" },
+      { label: "Create a listing", url: "https://www.tori.fi/create-item/start", group: "Seller centre" },
+      { label: "Tori for business", url: "https://www.tori.fi/yrityksille", group: "Seller centre" },
+      { label: "Tori support", url: "https://tuki.tori.fi/hc/fi", group: "Help & resources" },
+    ],
+  },
+  "fyndiq-seller-management": {
+    name: "Fyndiq",
+    links: [
+      { label: "Sweden — fyndiq.se", url: "https://fyndiq.se", group: "Official site" },
+      { label: "Denmark — fyndiq.dk", url: "https://fyndiq.dk", group: "Country domains" },
+      { label: "Finland — fyndiq.fi", url: "https://fyndiq.fi", group: "Country domains" },
+      { label: "Norway — fyndiq.no", url: "https://fyndiq.no", group: "Country domains" },
+    ],
+  },
+  "modivo-seller-management": {
+    name: "MODIVO",
+    links: [
+      { label: "Poland — modivo.pl", url: "https://modivo.pl", group: "Official site" },
+      { label: "MODIVO partner / marketplace", url: "https://partner.modivo.com", group: "Seller centre" },
+      { label: "Czechia — modivo.cz", url: "https://modivo.cz", group: "Country domains" },
+      { label: "Slovakia — modivo.sk", url: "https://modivo.sk", group: "Country domains" },
+      { label: "Romania — modivo.ro", url: "https://modivo.ro", group: "Country domains" },
+      { label: "Hungary — modivo.hu", url: "https://modivo.hu", group: "Country domains" },
+      { label: "Croatia — modivo.hr", url: "https://modivo.hr", group: "Country domains" },
+      { label: "Bulgaria — modivo.bg", url: "https://modivo.bg", group: "Country domains" },
+      { label: "Germany — modivo.de", url: "https://modivo.de", group: "Country domains" },
+      { label: "Italy — modivo.it", url: "https://modivo.it", group: "Country domains" },
+      { label: "Greece — modivo.gr", url: "https://modivo.gr", group: "Country domains" },
+      { label: "Slovenia — modivo.si", url: "https://modivo.si", group: "Country domains" },
+      { label: "Ukraine — modivo.ua", url: "https://modivo.ua", group: "Country domains" },
+    ],
+  },
+  "erli-seller-management": {
+    name: "Erli",
+    links: [
+      { label: "Erli — erli.pl", url: "https://erli.pl", group: "Official site" },
+      { label: "Sell on Erli", url: "https://erli.pl/sprzedawcy", group: "Seller centre" },
+      { label: "Erli help", url: "https://pomoc.erli.pl", group: "Help & resources" },
+    ],
+  },
+  "cel-ro-seller-management": {
+    name: "CEL.ro",
+    links: [
+      { label: "CEL.ro", url: "https://www.cel.ro", group: "Official site" },
+    ],
+  },
+  "altex-seller-management": {
+    name: "Altex",
+    links: [
+      { label: "Altex — altex.ro", url: "https://www.altex.ro", group: "Official site" },
+    ],
+  },
+  "subito-seller-management": {
+    name: "Subito",
+    links: [
+      { label: "Subito — subito.it", url: "https://www.subito.it", group: "Official site" },
+      { label: "Sell on Subito", url: "https://www.subito.it/vendere/", group: "Seller centre" },
+      { label: "About Subito", url: "https://info.subito.it/about.htm", group: "Help & resources" },
+    ],
+  },
+  "eprice-seller-management": {
+    name: "ePRICE",
+    links: [
+      { label: "ePRICE — eprice.it", url: "https://www.eprice.it", group: "Official site" },
+      { label: "ePRICE marketplace seller login", url: "https://marketplace.eprice.it", group: "Seller centre" },
+    ],
+  },
+  "privalia-seller-management": {
+    name: "Privalia",
+    links: [
+      { label: "Spain — es.privalia.com", url: "https://es.privalia.com", group: "Official site" },
+      { label: "Italy — it.privalia.com", url: "https://it.privalia.com", group: "Country domains" },
+      { label: "Brazil — privalia.com.br", url: "https://www.privalia.com.br", group: "Country domains" },
+      { label: "Mexico — privalia.com.mx", url: "https://www.privalia.com.mx", group: "Country domains" },
+      { label: "Veepee", url: "https://www.veepee.fr", group: "Help & resources" },
+    ],
+  },
+  "bloomingdales-seller-management": {
+    name: "Bloomingdale's",
+    links: [
+      { label: "Bloomingdale's", url: "https://www.bloomingdales.com", group: "Official site" },
+      { label: "Partner with Macy's and Bloomingdale's — marketplace", url: "https://marketplace.macys.com", group: "Seller centre" },
+      { label: "Macy's, Inc.", url: "https://www.macysinc.com", group: "Help & resources" },
+    ],
+  },
+  "jcpenney-seller-management": {
+    name: "JCPenney",
+    links: [
+      { label: "JCPenney", url: "https://www.jcpenney.com", group: "Official site" },
+      { label: "JCPenney corporate", url: "https://corporate.jcpenney.com", group: "Help & resources" },
+      { label: "JCPenney company information", url: "https://corporate.jcpenney.com/about/company-info/", group: "Help & resources" },
+    ],
+  },
+  "uo-mrkt-seller-management": {
+    name: "UO MRKT",
+    links: [
+      { label: "Urban Outfitters", url: "https://www.urbanoutfitters.com", group: "Official site" },
+      { label: "UO MRKT — all products", url: "https://www.urbanoutfitters.com/uo-mrkt-all-products", group: "Official site" },
+      { label: "UO MRKT FAQs (incl. seller application)", url: "https://www.urbanoutfitters.com/help/uo-mrkt-faqs", group: "Seller centre" },
+      { label: "URBN", url: "https://www.urbn.com", group: "Help & resources" },
     ],
   },
 };
