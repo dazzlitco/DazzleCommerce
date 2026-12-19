@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-12T21:45:10-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/ecommerce-development-hero.jpg",
-        width: 1600,
-        height: 1100,
+        url: "/images/ecommerce-development-hero.webp",
+        width: 1920,
+        height: 1280,
         alt: "Developer editing code on a laptop screen",
       },
     ],
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     description:
       "A technical site health checklist for eCommerce: crawlability, indexation, speed, redirects, structured data, accessibility and analytics integrity.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/ecommerce-development-hero.jpg",
+      "/images/ecommerce-development-hero.webp",
     ],
   },
   other: {

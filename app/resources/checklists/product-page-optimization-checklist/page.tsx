@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Product Page Optimization Checklist: 42 Checks",
@@ -20,14 +21,7 @@ export const metadata: Metadata = {
     description:
       "A 42-check product page optimization checklist covering the buying decision, imagery, copy, variants, reviews and search visibility. Action and reason for each.",
     modifiedTime: "2026-09-13T07:28:15-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/pdp-hero.jpg",
-        width: 1600,
-        height: 1000,
-        alt: "Shopper comparing product details on a laptop while browsing an online store",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
@@ -35,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "A 42-check product page optimization checklist covering the buying decision, imagery, copy, variants, reviews and search visibility. Action and reason for each.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/pdp-hero.jpg",
+      "/images/og-default.png",
     ],
   },
   other: {

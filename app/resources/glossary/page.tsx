@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Glossary: A to Z of Terms | Dazzle Commerce",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "An A to Z eCommerce glossary written by practitioners: 104 terms defined plainly, with full pages on the metrics that decide decisions.",
   alternates: { canonical: "https://dazzlecommerce.com/resources/glossary/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/glossary/",

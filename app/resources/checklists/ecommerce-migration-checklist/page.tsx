@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Migration Checklist: Replatform Safely",
@@ -20,14 +21,7 @@ export const metadata: Metadata = {
     description:
       "A replatforming checklist built around the one thing that goes wrong: redirects. Forty-two checks across mapping, data, launch and the ninety days after.",
     modifiedTime: "2026-09-12T21:42:56-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/b2b-insight-cro.jpg",
-        width: 1400,
-        height: 933,
-        alt: "Rows of open cardboard boxes ready for packing",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
@@ -35,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "A replatforming checklist built around the one thing that goes wrong: redirects. Forty-two checks across mapping, data, launch and the ninety days after.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/b2b-insight-cro.jpg",
+      "/images/og-default.png",
     ],
   },
   other: {

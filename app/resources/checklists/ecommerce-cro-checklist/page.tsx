@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce CRO Checklist (40 Checks) | Dazzle Commerce",
@@ -20,14 +21,7 @@ export const metadata: Metadata = {
     description:
       "A 40-point conversion checklist for product pages, basket and checkout. Run it before you buy a testing tool, in the order revenue usually leaks.",
     modifiedTime: "2026-09-11T11:26:37-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/chk-cro-hero.jpg",
-        width: 1400,
-        height: 935,
-        alt: "Online checkout screen on a laptop against a plain background",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
@@ -35,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "A 40-point conversion checklist for product pages, basket and checkout. Run it before you buy a testing tool, in the order revenue usually leaks.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/chk-cro-hero.jpg",
+      "/images/og-default.png",
     ],
   },
   other: {

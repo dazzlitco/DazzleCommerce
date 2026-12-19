@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "The Complete Guide to Shopify SEO | Dazzle Commerce",
@@ -17,21 +18,14 @@ export const metadata: Metadata = {
     description:
       "An eight-chapter Shopify SEO guide: URL structure, collection pages, product duplication, technical foundations, schema, international and measurement.",
     modifiedTime: "2026-09-05T13:00:54-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/shopseo-hero.jpg",
-        width: 1600,
-        height: 1000,
-        alt: "Store owner managing orders and product data for an online Shopify store",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
     title: "The Complete Guide to Shopify SEO | Dazzle Commerce",
     description:
       "An eight-chapter Shopify SEO guide: URL structure, collection pages, product duplication, technical foundations, schema, international and measurement.",
-    images: ["https://dazzlecommerce.com/wp-content/uploads/2026/09/shopseo-hero.jpg"],
+    images: ["/images/og-default.png"],
   },
   other: {
     "twitter:label1": "Time to read",

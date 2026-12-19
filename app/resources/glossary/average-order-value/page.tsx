@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "What Is Average Order Value? Formula & Examples | Dazzle",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "Average order value explained: the formula, a worked example, the three levers that move it, and why raising AOV can reduce profit if you pick the wrong one.",
   alternates: { canonical: "https://dazzlecommerce.com/resources/glossary/average-order-value/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/glossary/average-order-value/",

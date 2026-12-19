@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Amazon Listing Checklist (38 Checks) | Dazzle Commerce",
@@ -20,14 +21,7 @@ export const metadata: Metadata = {
     description:
       "A 38-point Amazon listing checklist covering catalogue data, copy, imagery, keywords and conversion. Run it before you put any advertising behind a listing.",
     modifiedTime: "2026-09-11T11:28:59-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/mkt-hero.jpg",
-        width: 1600,
-        height: 1000,
-        alt: "Warehouse team preparing marketplace orders for dispatch",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
@@ -35,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "A 38-point Amazon listing checklist covering catalogue data, copy, imagery, keywords and conversion. Run it before you put any advertising behind a listing.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/mkt-hero.jpg",
+      "/images/og-default.png",
     ],
   },
   other: {

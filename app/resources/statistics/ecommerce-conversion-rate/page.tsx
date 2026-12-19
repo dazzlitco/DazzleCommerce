@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Conversion Rate by Industry: 2026 Benchmarks",
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
       "https://dazzlecommerce.com/resources/statistics/ecommerce-conversion-rate/",
   },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/statistics/ecommerce-conversion-rate/",

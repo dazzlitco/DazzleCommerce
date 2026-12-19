@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "What Is ACoS? Formula, TACoS & Break-Even | Dazzle",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "ACoS explained: the formula, how it differs from TACoS and ROAS, how to calculate break-even ACoS from your margin, and what to do when it is too high.",
   alternates: { canonical: "https://dazzlecommerce.com/resources/glossary/acos/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/glossary/acos/",

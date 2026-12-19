@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Checklists | Dazzle Commerce",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "Working eCommerce checklists for SEO, conversion and marketplace listings. Every check states the action and why it matters, so your team can run it today.",
   alternates: { canonical: "https://dazzlecommerce.com/resources/checklists/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/checklists/",

@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     modifiedTime: "2026-09-12T21:37:58-05:00",
     images: [
       {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/uk-journey-discover.jpg",
-        width: 1400,
-        height: 1000,
+        url: "/images/uk-journey-discover.webp",
+        width: 1920,
+        height: 1280,
         alt: "Shopper browsing an online store on a smartphone at home",
       },
     ],
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     description:
       "A Shopify-specific SEO checklist covering duplicate collection paths, handles, theme speed and app bloat. Every check states the action and the reason.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/uk-journey-discover.jpg",
+      "/images/uk-journey-discover.webp",
     ],
   },
   other: {

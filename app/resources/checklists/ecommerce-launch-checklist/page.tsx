@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce Launch Checklist: 42 Checks Before Go-Live",
@@ -20,14 +21,7 @@ export const metadata: Metadata = {
     description:
       "What to confirm before an online store goes live, from margin and shipping model through checkout, tax, analytics and the first fortnight after launch.",
     modifiedTime: "2026-09-12T21:40:39-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/bigcommerce-agency-hero.jpg",
-        width: 1600,
-        height: 1067,
-        alt: "Online store owner checking a parcel beside a laptop and packed orders",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
@@ -35,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "What to confirm before an online store goes live, from margin and shipping model through checkout, tax, analytics and the first fortnight after launch.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/bigcommerce-agency-hero.jpg",
+      "/images/og-default.png",
     ],
   },
   other: {

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce PPC Checklist: 42 Account Checks",
@@ -20,14 +21,7 @@ export const metadata: Metadata = {
     description:
       "A 42-check eCommerce PPC audit checklist for Google Ads: measurement, account structure, search terms, Shopping feeds, Performance Max and profitability.",
     modifiedTime: "2026-09-13T07:31:28-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/uk-paid-media.jpg",
-        width: 1400,
-        height: 927,
-        alt: "Laptop showing paid media performance analytics",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
@@ -35,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "A 42-check eCommerce PPC audit checklist for Google Ads: measurement, account structure, search terms, Shopping feeds, Performance Max and profitability.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/uk-paid-media.jpg",
+      "/images/og-default.png",
     ],
   },
   other: {

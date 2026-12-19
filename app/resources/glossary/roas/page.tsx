@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "What Is ROAS? Formula, Example & Break-Even | Dazzle",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
     "ROAS explained: the formula, a worked example, how to calculate break-even ROAS from your margin, and why a healthy ROAS can still lose money.",
   alternates: { canonical: "https://dazzlecommerce.com/resources/glossary/roas/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/resources/glossary/roas/",

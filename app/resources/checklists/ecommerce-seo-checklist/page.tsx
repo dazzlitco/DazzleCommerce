@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../../../components/FaqAccordion";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "eCommerce SEO Checklist (42 Checks) | Dazzle Commerce",
@@ -20,14 +21,7 @@ export const metadata: Metadata = {
     description:
       "A 42-point eCommerce SEO checklist covering indexation, category architecture, product pages, technical health and content. Every check says why it matters.",
     modifiedTime: "2026-09-11T11:19:37-05:00",
-    images: [
-      {
-        url: "https://dazzlecommerce.com/wp-content/uploads/2026/09/chk-seo-hero.jpg",
-        width: 1400,
-        height: 933,
-        alt: "Performance charts open on a laptop during an eCommerce SEO audit",
-      },
-    ],
+    images: ogDefaultImages,
   },
   twitter: {
     card: "summary_large_image",
@@ -35,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "A 42-point eCommerce SEO checklist covering indexation, category architecture, product pages, technical health and content. Every check says why it matters.",
     images: [
-      "https://dazzlecommerce.com/wp-content/uploads/2026/09/chk-seo-hero.jpg",
+      "/images/og-default.png",
     ],
   },
   other: {
