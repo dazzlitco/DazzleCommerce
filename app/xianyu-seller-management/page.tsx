@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Xianyu Seller Management Agency | China Second-Hand Growth",
   description: "Xianyu seller management for China: Alibaba's second-hand marketplace, Chinese listing copy, Alipay and entity readiness, condition grading, pricing, safety and account health.",
   alternates: { canonical: "https://dazzlecommerce.com/xianyu-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/xianyu-seller-management/",

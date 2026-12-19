@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Society6 Seller Management Agency | Artist Shop & Print-on-Demand Growth",
   description: "Society6 seller management for artists and illustrators: shop curation, artwork tagging and discovery, product mockup quality, royalty pricing and seasonal collections.",
   alternates: { canonical: "https://dazzlecommerce.com/society6-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/society6-seller-management/",

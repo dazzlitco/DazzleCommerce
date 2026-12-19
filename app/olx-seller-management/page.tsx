@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OLX Seller Management Agency | Classifieds Growth Across Markets",
   description: "OLX seller management for dealers and brands: country-by-country classifieds listings, local-language ad copy, featured boosts, chat response and safe local pickup across OLX markets.",
   alternates: { canonical: "https://dazzlecommerce.com/olx-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/olx-seller-management/",

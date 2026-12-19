@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Zazzle Seller Management Agency | Custom Gifts & Print-on-Demand Growth",
   description: "Zazzle seller management for designers and gift brands: customisable product design, template quality, occasion-led discovery, royalty pricing and seasonal collections.",
   alternates: { canonical: "https://dazzlecommerce.com/zazzle-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/zazzle-seller-management/",

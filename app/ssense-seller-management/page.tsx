@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "SSENSE Seller Management Agency | Designer Fashion Growth",
   description: "SSENSE seller management for designer and streetwear brands: buying-team readiness, editorial presentation, seasonal drops, sale cadence and full-price sell-through.",
   alternates: { canonical: "https://dazzlecommerce.com/ssense-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ssense-seller-management/",

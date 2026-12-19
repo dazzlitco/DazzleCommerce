@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Haraj Seller Management Agency | Saudi Classifieds Growth",
   description: "Haraj seller management for Saudi businesses: Arabic-first listings, cars and goods classifieds, local inspection trust, promoted visibility and safe handover across the Kingdom.",
   alternates: { canonical: "https://dazzlecommerce.com/haraj-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/haraj-seller-management/",

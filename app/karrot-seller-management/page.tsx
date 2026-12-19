@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Karrot Seller Management Agency | Korea Hyperlocal Resale Growth",
   description: "Karrot (Daangn) seller management for South Korea: hyperlocal neighbourhood listings, Korean copy, local meetup sales, manner ratings, pricing, safety and account health.",
   alternates: { canonical: "https://dazzlecommerce.com/karrot-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/karrot-seller-management/",

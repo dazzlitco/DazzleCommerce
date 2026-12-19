@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Mytheresa Seller Management Agency | Luxury Brand Partnerships",
   description: "Mytheresa seller management for luxury brands: buying-team readiness, seasonal assortment and exclusives, catalogue presentation, clienteling moments and full-price trading.",
   alternates: { canonical: "https://dazzlecommerce.com/mytheresa-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/mytheresa-seller-management/",

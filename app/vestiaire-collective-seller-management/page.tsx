@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Vestiaire Collective Seller Management | Luxury Resale Growth",
   description: "Vestiaire Collective seller management for pre-loved luxury: authentication-ready listings, condition grading, resale pricing, offers, consignment support and sell-through.",
   alternates: { canonical: "https://dazzlecommerce.com/vestiaire-collective-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/vestiaire-collective-seller-management/",

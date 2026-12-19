@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Jiji Seller Management Agency | African Classifieds Growth",
   description: "Jiji seller management for African dealers and brands: country classifieds listings in Nigeria, Kenya, Ghana and beyond, premium boosts, chat and call response, pay-on-delivery trust and safe local pickup.",
   alternates: { canonical: "https://dazzlecommerce.com/jiji-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/jiji-seller-management/",

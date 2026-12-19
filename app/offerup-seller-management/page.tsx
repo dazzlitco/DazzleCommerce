@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OfferUp Seller Management Agency | US Local Marketplace Growth",
   description: "OfferUp seller management for US local sellers: local pickup listings, shipping-eligible products, promoted visibility, ratings and safe meetups from neighbourhood to nationwide.",
   alternates: { canonical: "https://dazzlecommerce.com/offerup-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/offerup-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Catawiki Seller Management Agency | Curated Auction Growth",
   description: "Catawiki seller management for special-object sellers: expert-review readiness, provenance and condition dossiers, auction presentation, reserves and cross-border shipping in Europe.",
   alternates: { canonical: "https://dazzlecommerce.com/catawiki-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/catawiki-seller-management/",

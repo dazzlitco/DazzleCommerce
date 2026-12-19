@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Leboncoin Seller Management Agency | French Classifieds Growth",
   description: "Leboncoin seller management for French classifieds: pro and private listings in French, local pickup and eligible secure payment, paid options and scam prevention.",
   alternates: { canonical: "https://dazzlecommerce.com/leboncoin-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/leboncoin-seller-management/",

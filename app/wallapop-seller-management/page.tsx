@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wallapop Seller Management Agency | Spain & Italy Resale Growth",
   description: "Wallapop seller management for Spain and Italy: second-hand and outlet listings, local pickup and shipped sales, Spanish and Italian copy, pricing, safety and account health.",
   alternates: { canonical: "https://dazzlecommerce.com/wallapop-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/wallapop-seller-management/",

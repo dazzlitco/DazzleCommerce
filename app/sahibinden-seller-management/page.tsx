@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sahibinden Seller Management Agency | Türkiye Classifieds Growth",
   description: "Sahibinden seller management for Turkish dealers and brands: vasıta, emlak and electronics classifieds listings in Turkish, doping boosts, store presentation, chat response and safe local transactions.",
   alternates: { canonical: "https://dazzlecommerce.com/sahibinden-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/sahibinden-seller-management/",

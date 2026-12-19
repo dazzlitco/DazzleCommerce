@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Bob Shop Seller Management Agency | South Africa Marketplace Growth",
   description: "Bob Shop seller management for South African sellers: auction and Buy Now listings, ratings, courier-ready fulfilment, promotions and trust on the former bidorbuy marketplace.",
   alternates: { canonical: "https://dazzlecommerce.com/bob-shop-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/bob-shop-seller-management/",

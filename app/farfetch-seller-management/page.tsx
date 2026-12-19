@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Farfetch Seller Management Agency | Luxury Marketplace Growth",
   description: "Farfetch seller management for luxury brands and boutiques: curated partner readiness, catalogue and imagery standards, cross-border pricing, fulfilment and seasonal trading.",
   alternates: { canonical: "https://dazzlecommerce.com/farfetch-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/farfetch-seller-management/",
