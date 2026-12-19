@@ -102683,3 +102683,468 @@ img, video, svg { max-width: 100%; }
   .ofl-card:hover { transform: none; }
   .ofl-card:hover .ofl-card-arrow { transform: none; }
 }
+
+/* ============================================================
+   B2B responsive fix (2026-12-18): 9 B2B pages shipped with ZERO page-level media
+   queries (thm/trw/exh/g4w/wlw/kmp/xom/qgt/rng).
+   Source: the ec21 (ec2-) responsive blocks verbatim, re-prefixed.
+   Verified before copying: all 9 pages have identical class
+   suffix sets to ec21 and their 113 base rules are exact
+   selector+declaration matches to ec2- once re-prefixed, so no
+   class-name adaptation was needed. Only change from the ec2-
+   source: media-query grid tracks use minmax(0, 1fr) instead of
+   bare 1fr, plus the case-card safeguards below (same fix as
+   uda/mog/gem: min-width: 0 + overflow-wrap, extended to the
+   metric cell and a minmax(0, 1fr) metrics track) so grid items
+   can shrink below min-content on mobile.
+   ============================================================ */
+
+/* --- B2B responsive fix (2026-12-18): thm- (thomasnet-b2b-agency) --- */
+.thm-case-grid, .thm-case-card, .thm-case-metrics, .thm-metric { min-width: 0; }
+.thm-case-card { overflow-wrap: break-word; }
+.thm-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .thm-page.section { padding: 72px 0; }
+  .thm-page.hero { padding: 72px 0; }
+  .thm-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .thm-page.hero h1 { font-size: 40px; }
+  .thm-hero-stat strong { font-size: 21px; }
+  .thm-page.section h2 { font-size: 36px; }
+  .thm-prob-grid, .thm-services-grid, .thm-ops-grid, .thm-conv-grid, .thm-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .thm-steps-grid, .thm-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .thm-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .thm-compare-head, .thm-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .thm-page .faq-list { width: 88%; }
+  .thm-page.section.thm-navy { padding: 72px 0; }
+  .thm-page.section.thm-cta { padding: 72px 0; }
+  .thm-page.final-cta-blue .container { padding: 44px 24px; }
+  .thm-prob-card, .thm-service-card, .thm-list-card, .thm-ops-card, .thm-bullets-card, .thm-conv-card, .thm-step-card, .thm-why-card, .thm-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .thm-page.section { padding: 56px 0; }
+  .thm-page.hero { padding: 56px 0; }
+  .thm-page.hero h1 { font-size: 32px; }
+  .thm-page.hero .lead { font-size: 18px; }
+  .thm-hero-stats { margin-top: -30px; }
+  .thm-hero-stat strong { font-size: 20px; }
+  .thm-hero-stat strong + span { font-size: 15px; }
+  .thm-page.section h2 { font-size: 30px; }
+  .thm-page.section .lead { font-size: 16px; }
+  .thm-prob-grid, .thm-services-grid, .thm-ops-grid, .thm-tiles-grid, .thm-steps-grid, .thm-case-grid, .thm-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .thm-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .thm-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .thm-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .thm-compare-head h4 { font-size: 13px; }
+  .thm-compare-row h4 { font-size: 15px; }
+  .thm-compare-row p { font-size: 15px; }
+  .thm-closing { font-size: 15px; }
+  .thm-journey { flex-direction: column; }
+  .thm-journey-item { flex-direction: column; gap: 12px; }
+  .thm-journey-arrow { transform: rotate(90deg); }
+  .thm-timeline { flex-direction: column; }
+  .thm-timeline-item { flex-direction: column; gap: 12px; }
+  .thm-timeline-arrow { transform: rotate(90deg); }
+  .thm-page .faq-list { width: 100%; }
+  .thm-page.section.thm-navy { padding: 56px 0; }
+  .thm-page.section.thm-cta { padding: 56px 0; }
+}
+
+/* --- B2B responsive fix (2026-12-18): trw- (tradewheel-b2b-agency) --- */
+.trw-case-grid, .trw-case-card, .trw-case-metrics, .trw-metric { min-width: 0; }
+.trw-case-card { overflow-wrap: break-word; }
+.trw-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .trw-page.section { padding: 72px 0; }
+  .trw-page.hero { padding: 72px 0; }
+  .trw-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .trw-page.hero h1 { font-size: 40px; }
+  .trw-hero-stat strong { font-size: 21px; }
+  .trw-page.section h2 { font-size: 36px; }
+  .trw-prob-grid, .trw-services-grid, .trw-ops-grid, .trw-conv-grid, .trw-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trw-steps-grid, .trw-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trw-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trw-compare-head, .trw-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .trw-page .faq-list { width: 88%; }
+  .trw-page.section.trw-navy { padding: 72px 0; }
+  .trw-page.section.trw-cta { padding: 72px 0; }
+  .trw-page.final-cta-blue .container { padding: 44px 24px; }
+  .trw-prob-card, .trw-service-card, .trw-list-card, .trw-ops-card, .trw-bullets-card, .trw-conv-card, .trw-step-card, .trw-why-card, .trw-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .trw-page.section { padding: 56px 0; }
+  .trw-page.hero { padding: 56px 0; }
+  .trw-page.hero h1 { font-size: 32px; }
+  .trw-page.hero .lead { font-size: 18px; }
+  .trw-hero-stats { margin-top: -30px; }
+  .trw-hero-stat strong { font-size: 20px; }
+  .trw-hero-stat strong + span { font-size: 15px; }
+  .trw-page.section h2 { font-size: 30px; }
+  .trw-page.section .lead { font-size: 16px; }
+  .trw-prob-grid, .trw-services-grid, .trw-ops-grid, .trw-tiles-grid, .trw-steps-grid, .trw-case-grid, .trw-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .trw-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .trw-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .trw-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .trw-compare-head h4 { font-size: 13px; }
+  .trw-compare-row h4 { font-size: 15px; }
+  .trw-compare-row p { font-size: 15px; }
+  .trw-closing { font-size: 15px; }
+  .trw-journey { flex-direction: column; }
+  .trw-journey-item { flex-direction: column; gap: 12px; }
+  .trw-journey-arrow { transform: rotate(90deg); }
+  .trw-timeline { flex-direction: column; }
+  .trw-timeline-item { flex-direction: column; gap: 12px; }
+  .trw-timeline-arrow { transform: rotate(90deg); }
+  .trw-page .faq-list { width: 100%; }
+  .trw-page.section.trw-navy { padding: 56px 0; }
+  .trw-page.section.trw-cta { padding: 56px 0; }
+}
+
+/* --- B2B responsive fix (2026-12-18): exh- (exporthub-b2b-agency) --- */
+.exh-case-grid, .exh-case-card, .exh-case-metrics, .exh-metric { min-width: 0; }
+.exh-case-card { overflow-wrap: break-word; }
+.exh-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .exh-page.section { padding: 72px 0; }
+  .exh-page.hero { padding: 72px 0; }
+  .exh-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .exh-page.hero h1 { font-size: 40px; }
+  .exh-hero-stat strong { font-size: 21px; }
+  .exh-page.section h2 { font-size: 36px; }
+  .exh-prob-grid, .exh-services-grid, .exh-ops-grid, .exh-conv-grid, .exh-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exh-steps-grid, .exh-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exh-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exh-compare-head, .exh-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .exh-page .faq-list { width: 88%; }
+  .exh-page.section.exh-navy { padding: 72px 0; }
+  .exh-page.section.exh-cta { padding: 72px 0; }
+  .exh-page.final-cta-blue .container { padding: 44px 24px; }
+  .exh-prob-card, .exh-service-card, .exh-list-card, .exh-ops-card, .exh-bullets-card, .exh-conv-card, .exh-step-card, .exh-why-card, .exh-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .exh-page.section { padding: 56px 0; }
+  .exh-page.hero { padding: 56px 0; }
+  .exh-page.hero h1 { font-size: 32px; }
+  .exh-page.hero .lead { font-size: 18px; }
+  .exh-hero-stats { margin-top: -30px; }
+  .exh-hero-stat strong { font-size: 20px; }
+  .exh-hero-stat strong + span { font-size: 15px; }
+  .exh-page.section h2 { font-size: 30px; }
+  .exh-page.section .lead { font-size: 16px; }
+  .exh-prob-grid, .exh-services-grid, .exh-ops-grid, .exh-tiles-grid, .exh-steps-grid, .exh-case-grid, .exh-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .exh-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .exh-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .exh-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .exh-compare-head h4 { font-size: 13px; }
+  .exh-compare-row h4 { font-size: 15px; }
+  .exh-compare-row p { font-size: 15px; }
+  .exh-closing { font-size: 15px; }
+  .exh-journey { flex-direction: column; }
+  .exh-journey-item { flex-direction: column; gap: 12px; }
+  .exh-journey-arrow { transform: rotate(90deg); }
+  .exh-timeline { flex-direction: column; }
+  .exh-timeline-item { flex-direction: column; gap: 12px; }
+  .exh-timeline-arrow { transform: rotate(90deg); }
+  .exh-page .faq-list { width: 100%; }
+  .exh-page.section.exh-navy { padding: 56px 0; }
+  .exh-page.section.exh-cta { padding: 56px 0; }
+}
+
+/* --- B2B responsive fix (2026-12-18): g4w- (go4worldbusiness-b2b-agency) --- */
+.g4w-case-grid, .g4w-case-card, .g4w-case-metrics, .g4w-metric { min-width: 0; }
+.g4w-case-card { overflow-wrap: break-word; }
+.g4w-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .g4w-page.section { padding: 72px 0; }
+  .g4w-page.hero { padding: 72px 0; }
+  .g4w-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .g4w-page.hero h1 { font-size: 40px; }
+  .g4w-hero-stat strong { font-size: 21px; }
+  .g4w-page.section h2 { font-size: 36px; }
+  .g4w-prob-grid, .g4w-services-grid, .g4w-ops-grid, .g4w-conv-grid, .g4w-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g4w-steps-grid, .g4w-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g4w-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g4w-compare-head, .g4w-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .g4w-page .faq-list { width: 88%; }
+  .g4w-page.section.g4w-navy { padding: 72px 0; }
+  .g4w-page.section.g4w-cta { padding: 72px 0; }
+  .g4w-page.final-cta-blue .container { padding: 44px 24px; }
+  .g4w-prob-card, .g4w-service-card, .g4w-list-card, .g4w-ops-card, .g4w-bullets-card, .g4w-conv-card, .g4w-step-card, .g4w-why-card, .g4w-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .g4w-page.section { padding: 56px 0; }
+  .g4w-page.hero { padding: 56px 0; }
+  .g4w-page.hero h1 { font-size: 32px; }
+  .g4w-page.hero .lead { font-size: 18px; }
+  .g4w-hero-stats { margin-top: -30px; }
+  .g4w-hero-stat strong { font-size: 20px; }
+  .g4w-hero-stat strong + span { font-size: 15px; }
+  .g4w-page.section h2 { font-size: 30px; }
+  .g4w-page.section .lead { font-size: 16px; }
+  .g4w-prob-grid, .g4w-services-grid, .g4w-ops-grid, .g4w-tiles-grid, .g4w-steps-grid, .g4w-case-grid, .g4w-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .g4w-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .g4w-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .g4w-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .g4w-compare-head h4 { font-size: 13px; }
+  .g4w-compare-row h4 { font-size: 15px; }
+  .g4w-compare-row p { font-size: 15px; }
+  .g4w-closing { font-size: 15px; }
+  .g4w-journey { flex-direction: column; }
+  .g4w-journey-item { flex-direction: column; gap: 12px; }
+  .g4w-journey-arrow { transform: rotate(90deg); }
+  .g4w-timeline { flex-direction: column; }
+  .g4w-timeline-item { flex-direction: column; gap: 12px; }
+  .g4w-timeline-arrow { transform: rotate(90deg); }
+  .g4w-page .faq-list { width: 100%; }
+  .g4w-page.section.g4w-navy { padding: 56px 0; }
+  .g4w-page.section.g4w-cta { padding: 56px 0; }
+}
+
+/* --- B2B responsive fix (2026-12-18): wlw- (wlw-b2b-agency) --- */
+.wlw-case-grid, .wlw-case-card, .wlw-case-metrics, .wlw-metric { min-width: 0; }
+.wlw-case-card { overflow-wrap: break-word; }
+.wlw-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .wlw-page.section { padding: 72px 0; }
+  .wlw-page.hero { padding: 72px 0; }
+  .wlw-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .wlw-page.hero h1 { font-size: 40px; }
+  .wlw-hero-stat strong { font-size: 21px; }
+  .wlw-page.section h2 { font-size: 36px; }
+  .wlw-prob-grid, .wlw-services-grid, .wlw-ops-grid, .wlw-conv-grid, .wlw-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wlw-steps-grid, .wlw-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wlw-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wlw-compare-head, .wlw-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .wlw-page .faq-list { width: 88%; }
+  .wlw-page.section.wlw-navy { padding: 72px 0; }
+  .wlw-page.section.wlw-cta { padding: 72px 0; }
+  .wlw-page.final-cta-blue .container { padding: 44px 24px; }
+  .wlw-prob-card, .wlw-service-card, .wlw-list-card, .wlw-ops-card, .wlw-bullets-card, .wlw-conv-card, .wlw-step-card, .wlw-why-card, .wlw-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .wlw-page.section { padding: 56px 0; }
+  .wlw-page.hero { padding: 56px 0; }
+  .wlw-page.hero h1 { font-size: 32px; }
+  .wlw-page.hero .lead { font-size: 18px; }
+  .wlw-hero-stats { margin-top: -30px; }
+  .wlw-hero-stat strong { font-size: 20px; }
+  .wlw-hero-stat strong + span { font-size: 15px; }
+  .wlw-page.section h2 { font-size: 30px; }
+  .wlw-page.section .lead { font-size: 16px; }
+  .wlw-prob-grid, .wlw-services-grid, .wlw-ops-grid, .wlw-tiles-grid, .wlw-steps-grid, .wlw-case-grid, .wlw-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .wlw-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .wlw-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .wlw-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .wlw-compare-head h4 { font-size: 13px; }
+  .wlw-compare-row h4 { font-size: 15px; }
+  .wlw-compare-row p { font-size: 15px; }
+  .wlw-closing { font-size: 15px; }
+  .wlw-journey { flex-direction: column; }
+  .wlw-journey-item { flex-direction: column; gap: 12px; }
+  .wlw-journey-arrow { transform: rotate(90deg); }
+  .wlw-timeline { flex-direction: column; }
+  .wlw-timeline-item { flex-direction: column; gap: 12px; }
+  .wlw-timeline-arrow { transform: rotate(90deg); }
+  .wlw-page .faq-list { width: 100%; }
+  .wlw-page.section.wlw-navy { padding: 56px 0; }
+  .wlw-page.section.wlw-cta { padding: 56px 0; }
+}
+
+/* --- B2B responsive fix (2026-12-18): kmp- (kompass-b2b-agency) --- */
+.kmp-case-grid, .kmp-case-card, .kmp-case-metrics, .kmp-metric { min-width: 0; }
+.kmp-case-card { overflow-wrap: break-word; }
+.kmp-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .kmp-page.section { padding: 72px 0; }
+  .kmp-page.hero { padding: 72px 0; }
+  .kmp-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .kmp-page.hero h1 { font-size: 40px; }
+  .kmp-hero-stat strong { font-size: 21px; }
+  .kmp-page.section h2 { font-size: 36px; }
+  .kmp-prob-grid, .kmp-services-grid, .kmp-ops-grid, .kmp-conv-grid, .kmp-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kmp-steps-grid, .kmp-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kmp-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kmp-compare-head, .kmp-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .kmp-page .faq-list { width: 88%; }
+  .kmp-page.section.kmp-navy { padding: 72px 0; }
+  .kmp-page.section.kmp-cta { padding: 72px 0; }
+  .kmp-page.final-cta-blue .container { padding: 44px 24px; }
+  .kmp-prob-card, .kmp-service-card, .kmp-list-card, .kmp-ops-card, .kmp-bullets-card, .kmp-conv-card, .kmp-step-card, .kmp-why-card, .kmp-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .kmp-page.section { padding: 56px 0; }
+  .kmp-page.hero { padding: 56px 0; }
+  .kmp-page.hero h1 { font-size: 32px; }
+  .kmp-page.hero .lead { font-size: 18px; }
+  .kmp-hero-stats { margin-top: -30px; }
+  .kmp-hero-stat strong { font-size: 20px; }
+  .kmp-hero-stat strong + span { font-size: 15px; }
+  .kmp-page.section h2 { font-size: 30px; }
+  .kmp-page.section .lead { font-size: 16px; }
+  .kmp-prob-grid, .kmp-services-grid, .kmp-ops-grid, .kmp-tiles-grid, .kmp-steps-grid, .kmp-case-grid, .kmp-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .kmp-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .kmp-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .kmp-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .kmp-compare-head h4 { font-size: 13px; }
+  .kmp-compare-row h4 { font-size: 15px; }
+  .kmp-compare-row p { font-size: 15px; }
+  .kmp-closing { font-size: 15px; }
+  .kmp-journey { flex-direction: column; }
+  .kmp-journey-item { flex-direction: column; gap: 12px; }
+  .kmp-journey-arrow { transform: rotate(90deg); }
+  .kmp-timeline { flex-direction: column; }
+  .kmp-timeline-item { flex-direction: column; gap: 12px; }
+  .kmp-timeline-arrow { transform: rotate(90deg); }
+  .kmp-page .faq-list { width: 100%; }
+  .kmp-page.section.kmp-navy { padding: 56px 0; }
+  .kmp-page.section.kmp-cta { padding: 56px 0; }
+}
+
+/* --- B2B responsive fix (2026-12-18): xom- (xometry-b2b-agency) --- */
+.xom-case-grid, .xom-case-card, .xom-case-metrics, .xom-metric { min-width: 0; }
+.xom-case-card { overflow-wrap: break-word; }
+.xom-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .xom-page.section { padding: 72px 0; }
+  .xom-page.hero { padding: 72px 0; }
+  .xom-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .xom-page.hero h1 { font-size: 40px; }
+  .xom-hero-stat strong { font-size: 21px; }
+  .xom-page.section h2 { font-size: 36px; }
+  .xom-prob-grid, .xom-services-grid, .xom-ops-grid, .xom-conv-grid, .xom-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .xom-steps-grid, .xom-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .xom-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .xom-compare-head, .xom-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .xom-page .faq-list { width: 88%; }
+  .xom-page.section.xom-navy { padding: 72px 0; }
+  .xom-page.section.xom-cta { padding: 72px 0; }
+  .xom-page.final-cta-blue .container { padding: 44px 24px; }
+  .xom-prob-card, .xom-service-card, .xom-list-card, .xom-ops-card, .xom-bullets-card, .xom-conv-card, .xom-step-card, .xom-why-card, .xom-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .xom-page.section { padding: 56px 0; }
+  .xom-page.hero { padding: 56px 0; }
+  .xom-page.hero h1 { font-size: 32px; }
+  .xom-page.hero .lead { font-size: 18px; }
+  .xom-hero-stats { margin-top: -30px; }
+  .xom-hero-stat strong { font-size: 20px; }
+  .xom-hero-stat strong + span { font-size: 15px; }
+  .xom-page.section h2 { font-size: 30px; }
+  .xom-page.section .lead { font-size: 16px; }
+  .xom-prob-grid, .xom-services-grid, .xom-ops-grid, .xom-tiles-grid, .xom-steps-grid, .xom-case-grid, .xom-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .xom-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .xom-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .xom-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .xom-compare-head h4 { font-size: 13px; }
+  .xom-compare-row h4 { font-size: 15px; }
+  .xom-compare-row p { font-size: 15px; }
+  .xom-closing { font-size: 15px; }
+  .xom-journey { flex-direction: column; }
+  .xom-journey-item { flex-direction: column; gap: 12px; }
+  .xom-journey-arrow { transform: rotate(90deg); }
+  .xom-timeline { flex-direction: column; }
+  .xom-timeline-item { flex-direction: column; gap: 12px; }
+  .xom-timeline-arrow { transform: rotate(90deg); }
+  .xom-page .faq-list { width: 100%; }
+  .xom-page.section.xom-navy { padding: 56px 0; }
+  .xom-page.section.xom-cta { padding: 56px 0; }
+}
+
+/* --- B2B responsive fix (2026-12-18): qgt- (qogita-b2b-agency) --- */
+.qgt-case-grid, .qgt-case-card, .qgt-case-metrics, .qgt-metric { min-width: 0; }
+.qgt-case-card { overflow-wrap: break-word; }
+.qgt-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .qgt-page.section { padding: 72px 0; }
+  .qgt-page.hero { padding: 72px 0; }
+  .qgt-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .qgt-page.hero h1 { font-size: 40px; }
+  .qgt-hero-stat strong { font-size: 21px; }
+  .qgt-page.section h2 { font-size: 36px; }
+  .qgt-prob-grid, .qgt-services-grid, .qgt-ops-grid, .qgt-conv-grid, .qgt-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qgt-steps-grid, .qgt-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qgt-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qgt-compare-head, .qgt-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .qgt-page .faq-list { width: 88%; }
+  .qgt-page.section.qgt-navy { padding: 72px 0; }
+  .qgt-page.section.qgt-cta { padding: 72px 0; }
+  .qgt-page.final-cta-blue .container { padding: 44px 24px; }
+  .qgt-prob-card, .qgt-service-card, .qgt-list-card, .qgt-ops-card, .qgt-bullets-card, .qgt-conv-card, .qgt-step-card, .qgt-why-card, .qgt-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .qgt-page.section { padding: 56px 0; }
+  .qgt-page.hero { padding: 56px 0; }
+  .qgt-page.hero h1 { font-size: 32px; }
+  .qgt-page.hero .lead { font-size: 18px; }
+  .qgt-hero-stats { margin-top: -30px; }
+  .qgt-hero-stat strong { font-size: 20px; }
+  .qgt-hero-stat strong + span { font-size: 15px; }
+  .qgt-page.section h2 { font-size: 30px; }
+  .qgt-page.section .lead { font-size: 16px; }
+  .qgt-prob-grid, .qgt-services-grid, .qgt-ops-grid, .qgt-tiles-grid, .qgt-steps-grid, .qgt-case-grid, .qgt-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .qgt-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .qgt-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .qgt-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .qgt-compare-head h4 { font-size: 13px; }
+  .qgt-compare-row h4 { font-size: 15px; }
+  .qgt-compare-row p { font-size: 15px; }
+  .qgt-closing { font-size: 15px; }
+  .qgt-journey { flex-direction: column; }
+  .qgt-journey-item { flex-direction: column; gap: 12px; }
+  .qgt-journey-arrow { transform: rotate(90deg); }
+  .qgt-timeline { flex-direction: column; }
+  .qgt-timeline-item { flex-direction: column; gap: 12px; }
+  .qgt-timeline-arrow { transform: rotate(90deg); }
+  .qgt-page .faq-list { width: 100%; }
+  .qgt-page.section.qgt-navy { padding: 56px 0; }
+  .qgt-page.section.qgt-cta { padding: 56px 0; }
+}
+
+/* --- B2B responsive fix (2026-12-18): rng- (rangeme-b2b-agency) --- */
+.rng-case-grid, .rng-case-card, .rng-case-metrics, .rng-metric { min-width: 0; }
+.rng-case-card { overflow-wrap: break-word; }
+.rng-case-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .rng-page.section { padding: 72px 0; }
+  .rng-page.hero { padding: 72px 0; }
+  .rng-page.hero .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .rng-page.hero h1 { font-size: 40px; }
+  .rng-hero-stat strong { font-size: 21px; }
+  .rng-page.section h2 { font-size: 36px; }
+  .rng-prob-grid, .rng-services-grid, .rng-ops-grid, .rng-conv-grid, .rng-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rng-steps-grid, .rng-case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rng-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rng-compare-head, .rng-compare-row { grid-template-columns: minmax(0, 1fr); }
+  .rng-page .faq-list { width: 88%; }
+  .rng-page.section.rng-navy { padding: 72px 0; }
+  .rng-page.section.rng-cta { padding: 72px 0; }
+  .rng-page.final-cta-blue .container { padding: 44px 24px; }
+  .rng-prob-card, .rng-service-card, .rng-list-card, .rng-ops-card, .rng-bullets-card, .rng-conv-card, .rng-step-card, .rng-why-card, .rng-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .rng-page.section { padding: 56px 0; }
+  .rng-page.hero { padding: 56px 0; }
+  .rng-page.hero h1 { font-size: 32px; }
+  .rng-page.hero .lead { font-size: 18px; }
+  .rng-hero-stats { margin-top: -30px; }
+  .rng-hero-stat strong { font-size: 20px; }
+  .rng-hero-stat strong + span { font-size: 15px; }
+  .rng-page.section h2 { font-size: 30px; }
+  .rng-page.section .lead { font-size: 16px; }
+  .rng-prob-grid, .rng-services-grid, .rng-ops-grid, .rng-tiles-grid, .rng-steps-grid, .rng-case-grid, .rng-why-grid { grid-template-columns: minmax(0, 1fr); }
+  .rng-conv-grid { grid-template-columns: minmax(0, 1fr); }
+  .rng-list-grid { grid-template-columns: minmax(0, 1fr); }
+  .rng-bullets-grid { grid-template-columns: minmax(0, 1fr); }
+  .rng-compare-head h4 { font-size: 13px; }
+  .rng-compare-row h4 { font-size: 15px; }
+  .rng-compare-row p { font-size: 15px; }
+  .rng-closing { font-size: 15px; }
+  .rng-journey { flex-direction: column; }
+  .rng-journey-item { flex-direction: column; gap: 12px; }
+  .rng-journey-arrow { transform: rotate(90deg); }
+  .rng-timeline { flex-direction: column; }
+  .rng-timeline-item { flex-direction: column; gap: 12px; }
+  .rng-timeline-arrow { transform: rotate(90deg); }
+  .rng-page .faq-list { width: 100%; }
+  .rng-page.section.rng-navy { padding: 56px 0; }
+  .rng-page.section.rng-cta { padding: 56px 0; }
+}
