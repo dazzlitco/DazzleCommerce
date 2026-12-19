@@ -1,0 +1,162 @@
+/* Page-specific CSS for /basalam-seller-management/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Platform page: bas- (basalam-seller-management) */
+.bas-page.section { padding: 100px 0; }
+.bas-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.bas-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.bas-page.section-soft { background: #F7F9FC; }
+.bas-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.bas-head .eyebrow { margin-bottom: 0; }
+.bas-head h2 { margin-bottom: 0; }
+.bas-head .lead { margin-bottom: 0; }
+.bas-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.bas-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.bas-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.bas-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.bas-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.bas-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.bas-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.bas-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.bas-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.bas-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.bas-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.bas-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.bas-hero-btns { gap: 14px; margin-top: 8px; }
+.bas-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.bas-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.bas-tile-orange { background: #F97316; color: #FFF1E7; }
+.bas-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.bas-card-head { display: flex; align-items: center; gap: 13px; }
+.bas-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.bas-card-head h3 a { color: #091325; }
+.bas-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.bas-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.bas-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.bas-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.bas-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.bas-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.bas-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.bas-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.bas-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.bas-list-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; }
+.bas-list-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.bas-list-grid .check-list { margin: 0; }
+.bas-list-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.bas-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.bas-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.bas-ops-card .bas-card-head h3 { font-size: 19px; }
+.bas-ops-card .check-list { margin: 0; }
+.bas-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.bas-tiles-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.bas-tile-card { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.bas-tile-card img { width: 100%; height: auto; border-radius: 12px; }
+.bas-tile-card h4 { font-family: "DM Sans", sans-serif; font-size: 13.5px; font-weight: 700; line-height: 1.4; color: #1B2437; margin: 0; }
+.bas-bullets-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 34px; margin-top: 26px; }
+.bas-bullets-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.bas-bullets-grid .check-list { margin: 0; }
+.bas-bullets-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.bas-page.section.bas-navy { background: #091325; padding: 84px 0 88px; }
+.bas-page.section.bas-navy h2 { color: #fff; }
+.bas-page.section.bas-navy .lead { color: #A9B5C8; }
+.bas-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.bas-journey-item { display: flex; align-items: center; gap: 12px; }
+.bas-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.bas-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.bas-timeline { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.bas-timeline-item { display: flex; align-items: center; gap: 12px; }
+.bas-timeline-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.bas-timeline-arrow { font-size: 15px; color: #0B5BF4; }
+.bas-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.bas-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.bas-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.bas-conv-card .check-list { margin: 0; }
+.bas-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.bas-check-navy li::before { background: #5D9BFF; }
+.bas-closing-navy { color: #A9B5C8; }
+.bas-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.bas-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.bas-step-card .bas-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.bas-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.bas-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.bas-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.bas-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.bas-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.bas-compare-row-alt { background: #F7F9FC; }
+.bas-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.bas-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.bas-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.bas-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.bas-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.bas-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.bas-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.bas-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.bas-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.bas-case-card h3 a { color: #091325; }
+.bas-case-card .bas-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.bas-case-img { width: 100%; height: auto; border-radius: 12px; }
+.bas-case-gallery { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; color: #0B5BF4; text-align: center; margin: 0; }
+.bas-case-card .bas-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.bas-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.bas-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.bas-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.bas-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.bas-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.bas-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.bas-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.bas-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.bas-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.bas-page .faq-q:hover { color: var(--blue); }
+.bas-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.bas-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.bas-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.bas-page .faq-a p { max-width: 70ch; }
+.bas-page.section.bas-cta { padding-top: 90px; }
+.bas-page.final-cta-blue h2 { color: #fff; }
+.bas-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.bas-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .bas-page.section { padding: 72px 0; }
+  .bas-page.hero { padding: 72px 0; }
+  .bas-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .bas-page.hero h1 { font-size: 40px; }
+  .bas-hero-stat strong { font-size: 21px; }
+  .bas-page.section h2 { font-size: 36px; }
+  .bas-prob-grid, .bas-services-grid, .bas-ops-grid, .bas-conv-grid, .bas-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .bas-steps-grid, .bas-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .bas-tiles-grid { grid-template-columns: repeat(2, 1fr); }
+  .bas-compare-head, .bas-compare-row { grid-template-columns: 1fr; }
+  .bas-page .faq-list { width: 88%; }
+  .bas-page.section.bas-navy { padding: 72px 0; }
+  .bas-page.section.bas-cta { padding: 72px 0; }
+  .bas-page.final-cta-blue .container { padding: 44px 24px; }
+  .bas-prob-card, .bas-service-card, .bas-list-card, .bas-ops-card, .bas-bullets-card, .bas-conv-card, .bas-step-card, .bas-why-card, .bas-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .bas-page.section { padding: 56px 0; }
+  .bas-page.hero { padding: 56px 0; }
+  .bas-page.hero h1 { font-size: 32px; }
+  .bas-page.hero .lead { font-size: 18px; }
+  .bas-hero-stats { margin-top: -30px; }
+  .bas-hero-stat strong { font-size: 20px; }
+  .bas-hero-stat strong + span { font-size: 15px; }
+  .bas-page.section h2 { font-size: 30px; }
+  .bas-page.section .lead { font-size: 16px; }
+  .bas-prob-grid, .bas-services-grid, .bas-ops-grid, .bas-tiles-grid, .bas-steps-grid, .bas-case-grid, .bas-why-grid { grid-template-columns: 1fr; }
+  .bas-conv-grid { grid-template-columns: 1fr; }
+  .bas-list-grid { grid-template-columns: 1fr; }
+  .bas-bullets-grid { grid-template-columns: 1fr; }
+  .bas-compare-head h4 { font-size: 13px; }
+  .bas-compare-row h4 { font-size: 15px; }
+  .bas-compare-row p { font-size: 15px; }
+  .bas-closing { font-size: 15px; }
+  .bas-journey { flex-direction: column; }
+  .bas-journey-item { flex-direction: column; gap: 12px; }
+  .bas-journey-arrow { transform: rotate(90deg); }
+  .bas-timeline { flex-direction: column; }
+  .bas-timeline-item { flex-direction: column; gap: 12px; }
+  .bas-timeline-arrow { transform: rotate(90deg); }
+  .bas-page .faq-list { width: 100%; }
+  .bas-page.section.bas-navy { padding: 56px 0; }
+  .bas-page.section.bas-cta { padding: 56px 0; }
+}
