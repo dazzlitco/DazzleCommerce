@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Prom.ua Seller Management Agency | Ukraine Marketplace Growth",
-  description: "Prom.ua seller management for brands selling in Ukraine: Ukrainian-language listings, B2B and B2C catalogue, local entity and tax readiness, logistics and promotions.",
+  description: "Prom.ua seller management for brands selling in Ukraine: Ukrainian-language listings, B2B and B2C catalogue, local entity and tax readiness, logistics.",
   alternates: { canonical: "https://dazzlecommerce.com/prom-ua-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/prom-ua-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Prom.ua Seller Management Agency | Ukraine Marketplace Growth",
-    description: "Prom.ua seller management for brands selling in Ukraine: Ukrainian-language listings, B2B and B2C catalogue, local entity and tax readiness, logistics and promotions.",
+    description: "Prom.ua seller management for brands selling in Ukraine: Ukrainian-language listings, B2B and B2C catalogue, local entity and tax readiness, logistics.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Prom.ua Seller Management Agency | Ukraine Marketplace Growth",
-    description: "Prom.ua seller management for brands selling in Ukraine: Ukrainian-language listings, B2B and B2C catalogue, local entity and tax readiness, logistics and promotions.",
+    description: "Prom.ua seller management for brands selling in Ukraine: Ukrainian-language listings, B2B and B2C catalogue, local entity and tax readiness, logistics.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "refurbed Seller Management Agency | Refurbished Electronics Europe",
+  title: "refurbed Seller Management Agency | Refurbished Electronics",
   description: "refurbed seller management for vetted refurbishers in Europe: grading, battery and data-wipe standards, warranty, WEEE, VAT and marketplace trading.",
   alternates: { canonical: "https://dazzlecommerce.com/refurbed-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/refurbed-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "refurbed Seller Management Agency | Refurbished Electronics Europe",
+    title: "refurbed Seller Management Agency | Refurbished Electronics",
     description: "refurbed seller management for vetted refurbishers in Europe: grading, battery and data-wipe standards, warranty, WEEE, VAT and marketplace trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "refurbed Seller Management Agency | Refurbished Electronics Europe",
+    title: "refurbed Seller Management Agency | Refurbished Electronics",
     description: "refurbed seller management for vetted refurbishers in Europe: grading, battery and data-wipe standards, warranty, WEEE, VAT and marketplace trading.",
   },
   other: {

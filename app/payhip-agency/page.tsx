@@ -7,15 +7,15 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Payhip Agency | Payhip Digital Product & Course Management",
-  description: "Payhip agency for creators selling ebooks, courses, memberships and downloads: store setup, product pages, affiliates, email and ads — with honest traffic and fee advice.",
+  description: "Payhip agency for creators selling ebooks, courses, memberships and downloads: store setup, product pages, affiliates, email and ads — with honest traffic.",
   alternates: { canonical: "https://dazzlecommerce.com/payhip-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/payhip-agency/", siteName: "Dazzle Commerce",
-    title: "Payhip Agency | Payhip Digital Product & Course Management", description: "Payhip agency for creators selling ebooks, courses, memberships and downloads: store setup, product pages, affiliates, email and ads — with honest traffic and fee advice.",
+    title: "Payhip Agency | Payhip Digital Product & Course Management", description: "Payhip agency for creators selling ebooks, courses, memberships and downloads: store setup, product pages, affiliates, email and ads — with honest traffic.",
   },
   twitter: {
-    card: "summary_large_image", title: "Payhip Agency | Payhip Digital Product & Course Management", description: "Payhip agency for creators selling ebooks, courses, memberships and downloads: store setup, product pages, affiliates, email and ads — with honest traffic and fee advice.",
+    card: "summary_large_image", title: "Payhip Agency | Payhip Digital Product & Course Management", description: "Payhip agency for creators selling ebooks, courses, memberships and downloads: store setup, product pages, affiliates, email and ads — with honest traffic.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };

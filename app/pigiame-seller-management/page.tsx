@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "PigiaMe Seller Management | Kenya Classifieds",
-  description: "PigiaMe seller management in Kenya: English and Swahili classifieds, M-Pesa payment discipline, meetup safety, scam prevention and the local C2C ceiling versus Jumia and Jiji.",
+  description: "PigiaMe seller management in Kenya: English and Swahili classifieds, M-Pesa payment discipline, meetup safety, scam prevention and the local C2C ceiling versus.",
   alternates: { canonical: "https://dazzlecommerce.com/pigiame-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/pigiame-seller-management/",
     siteName: "Dazzle Commerce",
     title: "PigiaMe Seller Management | Kenya Classifieds",
-    description: "PigiaMe seller management in Kenya: English and Swahili classifieds, M-Pesa payment discipline, meetup safety, scam prevention and the local C2C ceiling versus Jumia and Jiji.",
+    description: "PigiaMe seller management in Kenya: English and Swahili classifieds, M-Pesa payment discipline, meetup safety, scam prevention and the local C2C ceiling versus.",
   },
   twitter: {
     card: "summary_large_image",
     title: "PigiaMe Seller Management | Kenya Classifieds",
-    description: "PigiaMe seller management in Kenya: English and Swahili classifieds, M-Pesa payment discipline, meetup safety, scam prevention and the local C2C ceiling versus Jumia and Jiji.",
+    description: "PigiaMe seller management in Kenya: English and Swahili classifieds, M-Pesa payment discipline, meetup safety, scam prevention and the local C2C ceiling versus.",
   },
   other: {
     "twitter:label1": "Time to read",

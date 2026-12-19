@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Pepperfry Seller Management Agency | Furniture & Home India",
-  description: "Pepperfry seller management for furniture and home brands in India: curated onboarding readiness, room-led catalogues, dimension and material content, delivery planning and festive growth.",
+  description: "Pepperfry seller management for furniture and home brands in India: curated onboarding readiness, room-led catalogues, dimension and material content, delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/pepperfry-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/pepperfry-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Pepperfry Seller Management Agency | Furniture & Home India",
-    description: "Pepperfry seller management for furniture and home brands in India: curated onboarding readiness, room-led catalogues, dimension and material content, delivery planning and festive growth.",
+    description: "Pepperfry seller management for furniture and home brands in India: curated onboarding readiness, room-led catalogues, dimension and material content, delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Pepperfry Seller Management Agency | Furniture & Home India",
-    description: "Pepperfry seller management for furniture and home brands in India: curated onboarding readiness, room-led catalogues, dimension and material content, delivery planning and festive growth.",
+    description: "Pepperfry seller management for furniture and home brands in India: curated onboarding readiness, room-led catalogues, dimension and material content, delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

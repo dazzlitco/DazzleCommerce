@@ -5,7 +5,7 @@ import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
 
 export const metadata: Metadata = {
-  title: "Salesforce Commerce Cloud Agency | B2C & B2B Growth | Dazzle Commerce",
+  title: "Salesforce Commerce Cloud Agency | B2C & B2B Growth",
   description: "Salesforce Commerce Cloud agency for B2C and B2B storefronts: management, marketing, SEO, PPC, CRO, retention, composable builds and integrations.",
   alternates: { canonical: "https://dazzlecommerce.com/salesforce-commerce-cloud-agency/" },
   openGraph: {
@@ -13,14 +13,14 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/salesforce-commerce-cloud-agency/",
     siteName: "Dazzle Commerce",
-    title: "Salesforce Commerce Cloud Agency | B2C & B2B Growth | Dazzle Commerce",
+    title: "Salesforce Commerce Cloud Agency | B2C & B2B Growth",
     description: "Salesforce Commerce Cloud agency for B2C and B2B storefronts: management, marketing, SEO, PPC, CRO, retention, composable builds and integrations.",
     images: [{ url: "https://dazzlecommerce.com/images/ecommerce-development-hero.webp", width: 1920, height: 1280, alt: "Laptop showing lines of code for an enterprise commerce build" }],
     modifiedTime: "2026-12-15T12:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Salesforce Commerce Cloud Agency | B2C & B2B Growth | Dazzle Commerce",
+    title: "Salesforce Commerce Cloud Agency | B2C & B2B Growth",
     description: "Salesforce Commerce Cloud agency for B2C and B2B storefronts: management, marketing, SEO, PPC, CRO, retention, composable builds and integrations.",
     images: ["https://dazzlecommerce.com/images/ecommerce-development-hero.webp"],
   },

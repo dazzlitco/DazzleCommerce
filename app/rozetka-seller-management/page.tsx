@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Rozetka Seller Management Agency | Ukraine Marketplace Growth",
-  description: "Rozetka seller management for brands selling in Ukraine: seller onboarding readiness, Ukrainian-language listings, local entity and tax setup, Nova Poshta delivery, promotions and ratings.",
+  description: "Rozetka seller management for brands selling in Ukraine: seller onboarding readiness, Ukrainian-language listings, local entity and tax setup, Nova Poshta.",
   alternates: { canonical: "https://dazzlecommerce.com/rozetka-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/rozetka-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Rozetka Seller Management Agency | Ukraine Marketplace Growth",
-    description: "Rozetka seller management for brands selling in Ukraine: seller onboarding readiness, Ukrainian-language listings, local entity and tax setup, Nova Poshta delivery, promotions and ratings.",
+    description: "Rozetka seller management for brands selling in Ukraine: seller onboarding readiness, Ukrainian-language listings, local entity and tax setup, Nova Poshta.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Rozetka Seller Management Agency | Ukraine Marketplace Growth",
-    description: "Rozetka seller management for brands selling in Ukraine: seller onboarding readiness, Ukrainian-language listings, local entity and tax setup, Nova Poshta delivery, promotions and ratings.",
+    description: "Rozetka seller management for brands selling in Ukraine: seller onboarding readiness, Ukrainian-language listings, local entity and tax setup, Nova Poshta.",
   },
   other: {
     "twitter:label1": "Time to read",

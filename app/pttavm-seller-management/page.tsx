@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "PttAVM Seller Management | Turkey Postal Marketplace",
-  description: "PttAVM seller management in Turkey: Turkish entity, VAT and e-invoicing, Turkish listings, PTT logistics, honest scale versus Trendyol and Hepsiburada, and verified onboarding.",
+  description: "PttAVM seller management in Turkey: Turkish entity, VAT and e-invoicing, Turkish listings, PTT logistics, honest scale versus Trendyol and Hepsiburada.",
   alternates: { canonical: "https://dazzlecommerce.com/pttavm-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/pttavm-seller-management/",
     siteName: "Dazzle Commerce",
     title: "PttAVM Seller Management | Turkey Postal Marketplace",
-    description: "PttAVM seller management in Turkey: Turkish entity, VAT and e-invoicing, Turkish listings, PTT logistics, honest scale versus Trendyol and Hepsiburada, and verified onboarding.",
+    description: "PttAVM seller management in Turkey: Turkish entity, VAT and e-invoicing, Turkish listings, PTT logistics, honest scale versus Trendyol and Hepsiburada.",
   },
   twitter: {
     card: "summary_large_image",
     title: "PttAVM Seller Management | Turkey Postal Marketplace",
-    description: "PttAVM seller management in Turkey: Turkish entity, VAT and e-invoicing, Turkish listings, PTT logistics, honest scale versus Trendyol and Hepsiburada, and verified onboarding.",
+    description: "PttAVM seller management in Turkey: Turkish entity, VAT and e-invoicing, Turkish listings, PTT logistics, honest scale versus Trendyol and Hepsiburada.",
   },
   other: {
     "twitter:label1": "Time to read",

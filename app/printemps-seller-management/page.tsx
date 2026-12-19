@@ -6,7 +6,7 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Printemps Seller Management Agency | French Luxury Department Store",
+  title: "Printemps Seller Management Agency | French Luxury",
   description: "Printemps brand and seller management for approved luxury and premium labels: concession readiness, French catalogue, authenticity, VAT, EPR, GPSR and clienteling.",
   alternates: { canonical: "https://dazzlecommerce.com/printemps-seller-management/" },
   openGraph: {
@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/printemps-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Printemps Seller Management Agency | French Luxury Department Store",
+    title: "Printemps Seller Management Agency | French Luxury",
     description: "Printemps brand and seller management for approved luxury and premium labels: concession readiness, French catalogue, authenticity, VAT, EPR, GPSR and clienteling.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Printemps Seller Management Agency | French Luxury Department Store",
+    title: "Printemps Seller Management Agency | French Luxury",
     description: "Printemps brand and seller management for approved luxury and premium labels: concession readiness, French catalogue, authenticity, VAT, EPR, GPSR and clienteling.",
   },
   other: {

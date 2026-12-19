@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Qoo10 Japan Seller Management Agency | K-Beauty, Fashion & Cross-Border Growth",
-  description: "Qoo10 Japan seller management: Japanese listings, Mega Wari campaigns, coupons, K-beauty and fashion merchandising, cross-border shipping, compliance and honest payout-entity checks.",
+  title: "Qoo10 Japan Seller Management Agency | K-Beauty & Fashion",
+  description: "Qoo10 Japan seller management: Japanese listings, Mega Wari campaigns, coupons, K-beauty and fashion merchandising, cross-border shipping, compliance.",
   alternates: { canonical: "https://dazzlecommerce.com/qoo10-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/qoo10-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Qoo10 Japan Seller Management Agency | K-Beauty, Fashion & Cross-Border Growth",
-    description: "Qoo10 Japan seller management: Japanese listings, Mega Wari campaigns, coupons, K-beauty and fashion merchandising, cross-border shipping, compliance and honest payout-entity checks.",
+    title: "Qoo10 Japan Seller Management Agency | K-Beauty & Fashion",
+    description: "Qoo10 Japan seller management: Japanese listings, Mega Wari campaigns, coupons, K-beauty and fashion merchandising, cross-border shipping, compliance.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Qoo10 Japan Seller Management Agency | K-Beauty, Fashion & Cross-Border Growth",
-    description: "Qoo10 Japan seller management: Japanese listings, Mega Wari campaigns, coupons, K-beauty and fashion merchandising, cross-border shipping, compliance and honest payout-entity checks.",
+    title: "Qoo10 Japan Seller Management Agency | K-Beauty & Fashion",
+    description: "Qoo10 Japan seller management: Japanese listings, Mega Wari campaigns, coupons, K-beauty and fashion merchandising, cross-border shipping, compliance.",
   },
   other: {
     "twitter:label1": "Time to read",

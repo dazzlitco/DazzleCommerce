@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Pinkoi Seller Management Agency | Taiwan & Asia Design Marketplace",
-  description: "Pinkoi seller management for design and handmade brands: curated shop application, multilingual listings for Taiwan and Asia, gifting campaigns and cross-border operations.",
+  title: "Pinkoi Seller Management Agency | Taiwan & Asia Design",
+  description: "Pinkoi seller management for design and handmade brands: curated shop application, multilingual listings for Taiwan and Asia, gifting campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/pinkoi-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/pinkoi-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Pinkoi Seller Management Agency | Taiwan & Asia Design Marketplace",
-    description: "Pinkoi seller management for design and handmade brands: curated shop application, multilingual listings for Taiwan and Asia, gifting campaigns and cross-border operations.",
+    title: "Pinkoi Seller Management Agency | Taiwan & Asia Design",
+    description: "Pinkoi seller management for design and handmade brands: curated shop application, multilingual listings for Taiwan and Asia, gifting campaigns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pinkoi Seller Management Agency | Taiwan & Asia Design Marketplace",
-    description: "Pinkoi seller management for design and handmade brands: curated shop application, multilingual listings for Taiwan and Asia, gifting campaigns and cross-border operations.",
+    title: "Pinkoi Seller Management Agency | Taiwan & Asia Design",
+    description: "Pinkoi seller management for design and handmade brands: curated shop application, multilingual listings for Taiwan and Asia, gifting campaigns.",
   },
   other: {
     "twitter:label1": "Time to read",

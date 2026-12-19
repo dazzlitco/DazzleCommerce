@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sahibinden Seller Management Agency | Türkiye Classifieds Growth",
-  description: "Sahibinden seller management for Turkish dealers and brands: vasıta, emlak and electronics classifieds listings in Turkish, doping boosts, store presentation, chat response and safe local transactions.",
+  description: "Sahibinden seller management for Turkish dealers and brands: vasıta, emlak and electronics classifieds listings in Turkish, doping boosts, store presentation.",
   alternates: { canonical: "https://dazzlecommerce.com/sahibinden-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/sahibinden-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Sahibinden Seller Management Agency | Türkiye Classifieds Growth",
-    description: "Sahibinden seller management for Turkish dealers and brands: vasıta, emlak and electronics classifieds listings in Turkish, doping boosts, store presentation, chat response and safe local transactions.",
+    description: "Sahibinden seller management for Turkish dealers and brands: vasıta, emlak and electronics classifieds listings in Turkish, doping boosts, store presentation.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Sahibinden Seller Management Agency | Türkiye Classifieds Growth",
-    description: "Sahibinden seller management for Turkish dealers and brands: vasıta, emlak and electronics classifieds listings in Turkish, doping boosts, store presentation, chat response and safe local transactions.",
+    description: "Sahibinden seller management for Turkish dealers and brands: vasıta, emlak and electronics classifieds listings in Turkish, doping boosts, store presentation.",
   },
   other: {
     "twitter:label1": "Time to read",

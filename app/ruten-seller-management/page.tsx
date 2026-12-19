@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ruten Seller Management Agency | Taiwan Marketplace & Auctions",
-  description: "Ruten seller management for Taiwan: local entity and Traditional Chinese listings, auctions and fixed-price trading, convenience-store pickup, campaigns and honest market advice.",
+  description: "Ruten seller management for Taiwan: local entity and Traditional Chinese listings, auctions and fixed-price trading, convenience-store pickup, campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/ruten-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/ruten-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Ruten Seller Management Agency | Taiwan Marketplace & Auctions",
-    description: "Ruten seller management for Taiwan: local entity and Traditional Chinese listings, auctions and fixed-price trading, convenience-store pickup, campaigns and honest market advice.",
+    description: "Ruten seller management for Taiwan: local entity and Traditional Chinese listings, auctions and fixed-price trading, convenience-store pickup, campaigns.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ruten Seller Management Agency | Taiwan Marketplace & Auctions",
-    description: "Ruten seller management for Taiwan: local entity and Traditional Chinese listings, auctions and fixed-price trading, convenience-store pickup, campaigns and honest market advice.",
+    description: "Ruten seller management for Taiwan: local entity and Traditional Chinese listings, auctions and fixed-price trading, convenience-store pickup, campaigns.",
   },
   other: {
     "twitter:label1": "Time to read",

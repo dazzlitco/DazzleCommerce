@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Pickaboo Seller Management Agency | Bangladesh eCommerce Growth",
-  description: "Pickaboo seller management in Bangladesh: curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign trading, delivery and returns discipline.",
+  description: "Pickaboo seller management in Bangladesh: curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign.",
   alternates: { canonical: "https://dazzlecommerce.com/pickaboo-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/pickaboo-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Pickaboo Seller Management Agency | Bangladesh eCommerce Growth",
-    description: "Pickaboo seller management in Bangladesh: curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign trading, delivery and returns discipline.",
+    description: "Pickaboo seller management in Bangladesh: curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Pickaboo Seller Management Agency | Bangladesh eCommerce Growth",
-    description: "Pickaboo seller management in Bangladesh: curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign trading, delivery and returns discipline.",
+    description: "Pickaboo seller management in Bangladesh: curated onboarding support, electronics and lifestyle catalogue content, warranty and EMI-ready listings, campaign.",
   },
   other: {
     "twitter:label1": "Time to read",

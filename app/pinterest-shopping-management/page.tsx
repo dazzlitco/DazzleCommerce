@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Pinterest Shopping Management Agency | Product Pins & Ads",
   description:
-    "Pinterest Shopping management: catalog ingestion and product Pins, Verified Merchant setup, board and search optimization, seasonal planning and Shopping ads that turn planning into purchases.",
+    "Pinterest Shopping management: catalog ingestion and product Pins, Verified Merchant setup, board and search optimization, seasonal planning and Shopping ads.",
   alternates: { canonical: "https://dazzlecommerce.com/pinterest-shopping-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Pinterest Shopping Management Agency | Product Pins & Ads",
     description:
-      "Pinterest Shopping management: catalog ingestion and product Pins, Verified Merchant setup, board and search optimization, seasonal planning and Shopping ads that turn planning into purchases.",
+      "Pinterest Shopping management: catalog ingestion and product Pins, Verified Merchant setup, board and search optimization, seasonal planning and Shopping ads.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Pinterest Shopping Management Agency | Product Pins & Ads",
     description:
-      "Pinterest Shopping management: catalog ingestion and product Pins, Verified Merchant setup, board and search optimization, seasonal planning and Shopping ads that turn planning into purchases.",
+      "Pinterest Shopping management: catalog ingestion and product Pins, Verified Merchant setup, board and search optimization, seasonal planning and Shopping ads.",
   },
   other: {
     "twitter:label1": "Time to read",

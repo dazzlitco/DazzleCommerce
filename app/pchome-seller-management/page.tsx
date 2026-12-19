@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "PChome Seller Management Agency | Taiwan 24h Marketplace Growth",
-  description: "PChome seller management for Taiwan brands: vendor onboarding readiness, Traditional Chinese catalogue content for 3C and general merchandise, 24-hour delivery operations, promotions and fulfilment.",
+  description: "PChome seller management for Taiwan brands: vendor onboarding readiness, Traditional Chinese catalogue content for 3C and general merchandise, 24-hour delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/pchome-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/pchome-seller-management/",
     siteName: "Dazzle Commerce",
     title: "PChome Seller Management Agency | Taiwan 24h Marketplace Growth",
-    description: "PChome seller management for Taiwan brands: vendor onboarding readiness, Traditional Chinese catalogue content for 3C and general merchandise, 24-hour delivery operations, promotions and fulfilment.",
+    description: "PChome seller management for Taiwan brands: vendor onboarding readiness, Traditional Chinese catalogue content for 3C and general merchandise, 24-hour delivery.",
   },
   twitter: {
     card: "summary_large_image",
     title: "PChome Seller Management Agency | Taiwan 24h Marketplace Growth",
-    description: "PChome seller management for Taiwan brands: vendor onboarding readiness, Traditional Chinese catalogue content for 3C and general merchandise, 24-hour delivery operations, promotions and fulfilment.",
+    description: "PChome seller management for Taiwan brands: vendor onboarding readiness, Traditional Chinese catalogue content for 3C and general merchandise, 24-hour delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

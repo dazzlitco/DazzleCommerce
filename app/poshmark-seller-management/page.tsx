@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Poshmark Seller Management Agency | Resale Closet Growth",
-  description: "Poshmark seller management for resale closets and fashion brands: listing and closet optimization, sharing and Posh Party strategy, offers, promoted listings where eligible, and resale operations.",
+  description: "Poshmark seller management for resale closets and fashion brands: listing and closet optimization, sharing and Posh Party strategy, offers, promoted listings.",
   alternates: { canonical: "https://dazzlecommerce.com/poshmark-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/poshmark-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Poshmark Seller Management Agency | Resale Closet Growth",
-    description: "Poshmark seller management for resale closets and fashion brands: listing and closet optimization, sharing and Posh Party strategy, offers, promoted listings where eligible, and resale operations.",
+    description: "Poshmark seller management for resale closets and fashion brands: listing and closet optimization, sharing and Posh Party strategy, offers, promoted listings.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Poshmark Seller Management Agency | Resale Closet Growth",
-    description: "Poshmark seller management for resale closets and fashion brands: listing and closet optimization, sharing and Posh Party strategy, offers, promoted listings where eligible, and resale operations.",
+    description: "Poshmark seller management for resale closets and fashion brands: listing and closet optimization, sharing and Posh Party strategy, offers, promoted listings.",
   },
   other: {
     "twitter:label1": "Time to read",

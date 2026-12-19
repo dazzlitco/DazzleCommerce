@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Privalia Seller Management | Flash-Sale Fashion Spain, Italy, Mexico & Brazil",
-  description: "Privalia seller management for flash-sale fashion brands: campaign slots, stock commitment, reference-price law, brand authorisation, sizing and returns in Spain, Italy, Mexico and Brazil.",
+  title: "Privalia Seller Management | Flash-Sale Fashion Spain, Italy",
+  description: "Privalia seller management for flash-sale fashion brands: campaign slots, stock commitment, reference-price law, brand authorisation, sizing and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/privalia-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/privalia-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Privalia Seller Management | Flash-Sale Fashion Spain, Italy, Mexico & Brazil",
-    description: "Privalia seller management for flash-sale fashion brands: campaign slots, stock commitment, reference-price law, brand authorisation, sizing and returns in Spain, Italy, Mexico and Brazil.",
+    title: "Privalia Seller Management | Flash-Sale Fashion Spain, Italy",
+    description: "Privalia seller management for flash-sale fashion brands: campaign slots, stock commitment, reference-price law, brand authorisation, sizing and returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Privalia Seller Management | Flash-Sale Fashion Spain, Italy, Mexico & Brazil",
-    description: "Privalia seller management for flash-sale fashion brands: campaign slots, stock commitment, reference-price law, brand authorisation, sizing and returns in Spain, Italy, Mexico and Brazil.",
+    title: "Privalia Seller Management | Flash-Sale Fashion Spain, Italy",
+    description: "Privalia seller management for flash-sale fashion brands: campaign slots, stock commitment, reference-price law, brand authorisation, sizing and returns.",
   },
   other: {
     "twitter:label1": "Time to read",

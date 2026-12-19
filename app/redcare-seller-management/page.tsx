@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Redcare Pharmacy Seller Management | SHOP APOTHEKE Marketplace Europe",
-  description: "Redcare Pharmacy and SHOP APOTHEKE seller management: eligible health, beauty and personal-care ranges, pharmacy regulation, health claims, VAT, EPR and cold chain in Europe.",
+  title: "Redcare Pharmacy Seller Management | SHOP APOTHEKE Europe",
+  description: "Redcare Pharmacy and SHOP APOTHEKE seller management: eligible health, beauty and personal-care ranges, pharmacy regulation, health claims, VAT, EPR and cold.",
   alternates: { canonical: "https://dazzlecommerce.com/redcare-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/redcare-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Redcare Pharmacy Seller Management | SHOP APOTHEKE Marketplace Europe",
-    description: "Redcare Pharmacy and SHOP APOTHEKE seller management: eligible health, beauty and personal-care ranges, pharmacy regulation, health claims, VAT, EPR and cold chain in Europe.",
+    title: "Redcare Pharmacy Seller Management | SHOP APOTHEKE Europe",
+    description: "Redcare Pharmacy and SHOP APOTHEKE seller management: eligible health, beauty and personal-care ranges, pharmacy regulation, health claims, VAT, EPR and cold.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Redcare Pharmacy Seller Management | SHOP APOTHEKE Marketplace Europe",
-    description: "Redcare Pharmacy and SHOP APOTHEKE seller management: eligible health, beauty and personal-care ranges, pharmacy regulation, health claims, VAT, EPR and cold chain in Europe.",
+    title: "Redcare Pharmacy Seller Management | SHOP APOTHEKE Europe",
+    description: "Redcare Pharmacy and SHOP APOTHEKE seller management: eligible health, beauty and personal-care ranges, pharmacy regulation, health claims, VAT, EPR and cold.",
   },
   other: {
     "twitter:label1": "Time to read",
