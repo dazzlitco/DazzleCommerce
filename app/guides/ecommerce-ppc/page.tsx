@@ -575,7 +575,7 @@ const relatedCards = [
 
 export default function EcommercePpcGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="ppg-page ppg-hero" id="epp-hero">
         <div className="container">
@@ -1418,6 +1418,6 @@ export default function EcommercePpcGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

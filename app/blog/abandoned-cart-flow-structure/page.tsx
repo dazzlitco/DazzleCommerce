@@ -127,7 +127,7 @@ function Numbered({ items }: { items: React.ReactNode[] }) {
 
 export default function Page() {
   return (
-    <main className="artcart-page">
+    <div className="artcart-page">
       <section className="artcart-hero" id="cart-hero">
         <div className="container artcart-hero-inner">
           <p className="artcart-breadcrumb">
@@ -546,6 +546,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

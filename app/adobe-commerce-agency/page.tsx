@@ -148,13 +148,15 @@ const problems: ProblemCard[] = [
   },
 ];
 
-type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
+type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string; img: string; alt: string };
 
 const services: ServiceCard[] = [
   {
     num: "01",
     icon: "fa-solid fa-gears",
     title: "Adobe Commerce Management",
+    img: "/images/b2b-hero.webp",
+    alt: "Forklift in a tall warehouse aisle of boxed stock — operations behind Adobe Commerce management",
     href: "/ecommerce-management/",
     body: "Day-to-day store, catalog, merchandising and operational management across websites and store views.",
   },
@@ -162,6 +164,8 @@ const services: ServiceCard[] = [
     num: "02",
     icon: "fa-solid fa-bullhorn",
     title: "Adobe Commerce Marketing",
+    img: "/images/how-we-work-strategy-board.webp",
+    alt: "Two marketers mapping a growth strategy board covered in sticky notes for Adobe Commerce",
     href: "/ecommerce-marketing/",
     body: "Integrated acquisition and growth across search, paid, social, email and content.",
   },
@@ -169,6 +173,8 @@ const services: ServiceCard[] = [
     num: "03",
     icon: "fa-solid fa-magnifying-glass-chart",
     title: "Magento SEO",
+    img: "/images/usa-region-paid.webp",
+    alt: "Bar, line and pie charts on a laptop beside a notebook, reviewing Magento SEO performance",
     href: "/ecommerce-seo/",
     body: "Technical, category, product and content optimization — starting with layered navigation control, which is where most Magento SEO is decided. Magento eCommerce SEO is unusual in that the platform will happily generate hundreds of thousands of filter URLs and index every one, so the first deliverable is a governed facet policy rather than a content plan.",
   },
@@ -176,6 +182,8 @@ const services: ServiceCard[] = [
     num: "04",
     icon: "fa-solid fa-rectangle-ad",
     title: "Adobe Commerce PPC & Paid Advertising",
+    img: "/images/uk-land-paid.webp",
+    alt: "Laptop showing a world map and campaign charts, for Adobe Commerce paid advertising across markets",
     href: "/ecommerce-ppc/",
     body: "Google Search, Shopping, Performance Max and Meta, running off a feed built from real attribute data.",
   },
@@ -183,6 +191,8 @@ const services: ServiceCard[] = [
     num: "05",
     icon: "fa-solid fa-arrow-up-right-dots",
     title: "Adobe Commerce CRO",
+    img: "/images/ecommerce-growth-assessment-checkout.webp",
+    alt: "Online bag review and order summary on a laptop — the checkout step Adobe Commerce CRO tests",
     href: "/conversion-rate-optimization/",
     body: "Product pages, layered navigation, cart and checkout optimization, tested rather than assumed.",
   },
@@ -190,6 +200,8 @@ const services: ServiceCard[] = [
     num: "06",
     icon: "fa-solid fa-envelope-open-text",
     title: "Adobe Commerce Email & Retention",
+    img: "/images/ret-unbox.webp",
+    alt: "Customer opening a delivered parcel at a table — the post-purchase experience Adobe Commerce retention builds on",
     href: "/email-retention-marketing/",
     body: "Lifecycle marketing and automation, including B2B reorder and requisition-driven programmes.",
   },
@@ -197,6 +209,8 @@ const services: ServiceCard[] = [
     num: "07",
     icon: "fa-solid fa-code",
     title: "Magento Development",
+    img: "/images/ecommerce-web-design-design-system.webp",
+    alt: "Design system colours and components on a laptop and phone during Magento development",
     href: "/ecommerce-development/",
     body: "Custom modules, Hyv\u00e4 and PWA front ends, upgrades, integrations and performance engineering. Magento eCommerce development is a specialism rather than general PHP work, and the scarcity of people who can do it properly is the main reason stores stay on versions they should have left.",
   },
@@ -204,6 +218,8 @@ const services: ServiceCard[] = [
     num: "08",
     icon: "fa-solid fa-camera",
     title: "Adobe Commerce Creative & Content",
+    img: "/images/ecommerce-creative-content-short-form-videos.webp",
+    alt: "Phone on a tripod recording short-form video outdoors for Adobe Commerce creative",
     href: "/ecommerce-creative-content/",
     body: "Product, campaign and performance creative at the volume a large catalog actually needs.",
   },
@@ -490,11 +506,15 @@ type CaseStudy = {
   execution: string;
   result: string;
   metrics: { value: string; label: string }[];
+  img: string;
+  alt: string;
 };
 
 const cases: CaseStudy[] = [
   {
     name: "Northwind Supply",
+    img: "/images/can-ind-b2b.webp",
+    alt: "Forklift carrying wrapped pallets between numbered warehouse aisles — B2B industrial supply on Adobe Commerce",
     sub: "Adobe Commerce — B2B industrial, US",
     challenge:
       "48,000 SKUs across four websites, with B2B features licensed and never configured. Wholesale customers phoning orders through because the site could not take them.",
@@ -513,6 +533,8 @@ const cases: CaseStudy[] = [
   },
   {
     name: "Luxury Comforts",
+    img: "/images/ecommerce-seo-luxury-comforts.webp",
+    alt: "Cream sofa and wooden side table in a bright living room — home products on Adobe Commerce",
     sub: "Adobe Commerce — home & bedding, US",
     challenge:
       "A default Luma theme carrying seven years of customisation. Mobile LCP of 7.4s and a full-page cache hit rate under 40%.",
@@ -531,6 +553,8 @@ const cases: CaseStudy[] = [
   },
   {
     name: "VAC Vacuums",
+    img: "/images/cs-vac-client.webp",
+    alt: "Yellow canister vacuum cleaner on a tiled floor — appliances and parts on Magento Open Source",
     href: "/vac-vacuums-amazon-marketplace-europe/",
     sub: "Magento Open Source — appliances & parts, US",
     challenge:
@@ -677,6 +701,9 @@ export default function AdobeCommerceAgencyPage() {
           <div className="adc-services-grid">
             {services.map((s) => (
               <article className="adc-service-card" key={s.num}>
+                <div className="adc-service-img">
+                  <Image src={s.img} alt={s.alt} width={960} height={640} />
+                </div>
                 <p className="adc-service-num">{s.num}</p>
                 <CardHead icon={s.icon} title={s.title} href={s.href} />
                 <p>{s.body}</p>
@@ -971,6 +998,9 @@ export default function AdobeCommerceAgencyPage() {
           <div className="adc-case-grid">
             {cases.map((c) => (
               <article className="adc-case-card" key={c.name}>
+                <div className="adc-case-img">
+                  <Image src={c.img} alt={c.alt} width={960} height={640} />
+                </div>
                 <h3>{c.href ? <Link href={c.href}>{c.name}</Link> : c.name}</h3>
                 <p className="adc-case-sub">{c.sub}</p>
                 <div>

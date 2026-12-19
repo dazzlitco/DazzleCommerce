@@ -609,7 +609,7 @@ const faqs = [
 
 export default function JewelryEcommerceAgencyPage() {
   return (
-    <main>
+    <div>
         {/* §1 Hero */}
         <section className="section hero jwl-page">
           <div className="container">
@@ -1236,6 +1236,6 @@ export default function JewelryEcommerceAgencyPage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
   );
 }

@@ -362,7 +362,7 @@ const relatedCards = [
 
 export default function ShopifySeoGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="shsg-page shsg-hero" id="shopseo-hero">
         <div className="container">
@@ -1423,6 +1423,6 @@ export default function ShopifySeoGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

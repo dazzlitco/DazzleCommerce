@@ -329,7 +329,7 @@ const relatedCards = [
 
 export default function KitchenaryCaseStudyPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section hero csk-page" id="cs-kitchenary-hero">
         <div className="container">
@@ -925,6 +925,6 @@ export default function KitchenaryCaseStudyPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

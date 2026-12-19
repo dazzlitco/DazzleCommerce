@@ -301,7 +301,7 @@ const relatedCards = [
 
 export default function ShopifyVsWooCommercePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="cmpsw-page cmpsw-hero" id="cmpsw-hero">
         <div className="container">
@@ -1209,6 +1209,6 @@ export default function ShopifyVsWooCommercePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

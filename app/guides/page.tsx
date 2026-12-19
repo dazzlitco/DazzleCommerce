@@ -457,7 +457,7 @@ function GuideCardEl({ card }: { card: GuideCard }) {
 
 export default function GuidesIndexPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="gdx-page gdx-hero" id="guides-hero">
         <div className="container">
@@ -778,6 +778,6 @@ export default function GuidesIndexPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

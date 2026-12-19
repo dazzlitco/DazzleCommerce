@@ -7,8 +7,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "6thStreet Seller Management Agency | Gulf Fashion & Beauty Growth",
-  description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns.",
+  title: "AIVI (formerly 6thStreet) Seller Management | Gulf Fashion",
+  description: "AIVI seller management for fashion and beauty brands in the Gulf — 6thStreet rebranded in 2026. Apparel Group brand acceptance, bilingual catalogue, returns.",
   alternates: { canonical: "https://dazzlecommerce.com/6thstreet-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/6thstreet-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "6thStreet Seller Management Agency | Gulf Fashion & Beauty Growth",
-    description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns.",
+    title: "AIVI (formerly 6thStreet) Seller Management | Gulf Fashion",
+    description: "AIVI seller management for fashion and beauty brands in the Gulf — 6thStreet rebranded in 2026. Apparel Group brand acceptance, bilingual catalogue, returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "6thStreet Seller Management Agency | Gulf Fashion & Beauty Growth",
-    description: "6thStreet seller management for fashion and beauty brands in the Gulf: curated Apparel Group brand acceptance, bilingual catalogue content, size and returns.",
+    title: "AIVI (formerly 6thStreet) Seller Management | Gulf Fashion",
+    description: "AIVI seller management for fashion and beauty brands in the Gulf — 6thStreet rebranded in 2026. Apparel Group brand acceptance, bilingual catalogue, returns.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -32,19 +32,23 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on 6thStreet?",
-    "a": "No. 6thStreet is Apparel Group's curated Gulf fashion and beauty destination, built around accepted brands rather than open seller sign-up. Brand acceptance, category access and range fit sit with 6thStreet. We prepare the brand case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "Is 6thStreet now called AIVI?",
+    "a": "Yes. Apparel Group rebranded 6thStreet to AIVI in 2026, and 6thstreet.com now redirects to aivi.com. It is the same Gulf fashion and beauty destination under a new name, not a separate marketplace, so brand acceptance, catalogue and trading you knew as 6thStreet now happen under AIVI."
   },
   {
-    "q": "How do 6thStreet fees work?",
-    "a": "Expect category-dependent commission and possible fulfilment or service costs under the terms 6thStreet offers you; rates are agreed per brand and category rather than published as one flat tariff. We model net margin per style on the actual terms, returns included, before any range is committed."
+    "q": "Can anyone start selling on AIVI?",
+    "a": "No. AIVI is Apparel Group's curated Gulf fashion and beauty destination, built around accepted brands rather than open seller sign-up. Brand acceptance, category access and range fit sit with AIVI. We prepare the brand case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+  },
+  {
+    "q": "How do AIVI fees work?",
+    "a": "Expect category-dependent commission and possible fulfilment or service costs under the terms AIVI offers you; rates are agreed per brand and category rather than published as one flat tariff. We model net margin per style on the actual terms, returns included, before any range is committed."
   },
   {
     "q": "What do we need for the Gulf specifically?",
     "a": "Plan for local entity or partner arrangements as applicable, Arabic and English listings, size and care information Gulf shoppers expect, and local stock for fast delivery and painless exchanges. We map them for your range before applying."
   },
   {
-    "q": "What categories fit 6thStreet best?",
+    "q": "What categories fit AIVI best?",
     "a": "Fashion, footwear, bags, beauty and accessories with a recognisable brand story and seasonal range discipline. Unbranded commodity lines rarely fit a curated fashion edit; we will say so before you spend on onboarding."
   },
   {
@@ -53,14 +57,14 @@ const faqs: Faq[] = [
   },
   {
     "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with 6thStreet, but fast delivery and easy size exchanges set the bar in Gulf fashion. We coordinate operations so the promise on the listing matches the experience at the door."
+    "a": "That depends on the model agreed with AIVI, but fast delivery and easy size exchanges set the bar in Gulf fashion. We coordinate operations so the promise on the listing matches the experience at the door."
   },
   {
-    "q": "Who owns the 6thStreet account and catalogue?",
+    "q": "Who owns the AIVI account and catalogue?",
     "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
   },
   {
-    "q": "Can you run 6thStreet alongside Namshi and Ounass?",
+    "q": "Can you run AIVI alongside Namshi and Ounass?",
     "a": "Yes. One bilingual catalogue and stock pool can serve several Gulf fashion channels, with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
   }
 ];
@@ -89,7 +93,7 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Honest model first: 6thStreet is a curated Apparel Group fashion edit — brand fit and range presentation decide acceptance, and 6thStreet makes that call",
+  "Honest model first: AIVI is a curated Apparel Group fashion edit — brand fit and range presentation decide acceptance, and AIVI makes that call",
   "Catalogue written in Arabic and English for shoppers comparing size, fabric and brand, with delivery and exchange promises kept honest",
   "Pricing modelled after commission, fulfilment and fashion returns, so a Ramadan or White Friday peak is also a profitable one"
 ];
@@ -100,7 +104,7 @@ const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
     "title": "No brand-acceptance strategy",
-    "body": "Approaching 6thStreet with a generic deck and no brand-fit or range case, then hearing nothing back."
+    "body": "Approaching AIVI with a generic deck and no brand-fit or range case, then hearing nothing back."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
@@ -165,7 +169,7 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "6thStreet Account Management",
+    "title": "AIVI Account Management",
     "body": "Brand-acceptance case, range planning and the weekly trading rhythm once you are live.",
     "href": "/ecommerce-management/"
   },
@@ -178,7 +182,7 @@ const services: ServiceCard[] = [
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "6thStreet SEO & Discovery",
+    "title": "AIVI SEO & Discovery",
     "body": "Keyword research for how Gulf shoppers search styles in Arabic and English.",
     "href": "/ecommerce-seo/"
   },
@@ -245,7 +249,7 @@ const catalogCards: OpsCard[] = [
     "title": "Catalogue Structure",
     "items": [
       "Variants grouped the way shoppers filter — size, colour, fit",
-      "Category placement matched to 6thStreet range architecture",
+      "Category placement matched to AIVI range architecture",
       "Imagery and content standards for fashion comparison",
       "Seasonal architecture, core styles versus promotional heroes"
     ]
@@ -311,7 +315,7 @@ const paidLists: string[][] = [
   ],
   [
     "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across 6thStreet and other Gulf channels",
+    "Channel-level budget split across AIVI and other Gulf channels",
     "Promotion measured against net margin, not headline revenue"
   ]
 ];
@@ -532,7 +536,7 @@ const fitRows = [
   },
   {
     "goal": "Improve site discovery",
-    "fit": "6thStreet SEO in Arabic and English plus category placement."
+    "fit": "AIVI SEO in Arabic and English plus category placement."
   },
   {
     "goal": "Increase full-price sales",
@@ -552,7 +556,7 @@ const fitRows = [
   },
   {
     "goal": "Expand across the Gulf",
-    "fit": "Multi-channel strategy across 6thStreet, Namshi and Ounass on one catalogue plan."
+    "fit": "Multi-channel strategy across AIVI, Namshi and Ounass on one catalogue plan."
   }
 ];
 
@@ -565,7 +569,7 @@ const whyUs = [
   {
     "icon": "fa-solid fa-handshake",
     "title": "Honest About Curation",
-    "body": "Acceptance sits with 6thStreet and Apparel Group; we prepare you properly and say so before you spend anything."
+    "body": "Acceptance sits with AIVI and Apparel Group; we prepare you properly and say so before you spend anything."
   },
   {
     "icon": "fa-solid fa-language",
@@ -595,7 +599,7 @@ const whyUs = [
   {
     "icon": "fa-solid fa-layer-group",
     "title": "Multi-Channel Capability",
-    "body": "6thStreet alongside Namshi and Ounass, with catalogue and pricing kept in harmony."
+    "body": "AIVI alongside Namshi and Ounass, with catalogue and pricing kept in harmony."
   }
 ];
 
@@ -616,7 +620,7 @@ type CaseStudy = {
 const cases: CaseStudy[] = [
   {
     "name": "Atelier Noura",
-    "sub": "6thStreet — womenswear",
+    "sub": "6thStreet (now AIVI) — womenswear",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Rail of neutral-toned garments in a bright clothing studio",
     "gallery": "Atelier Noura bilingual rebuild",
@@ -641,7 +645,7 @@ const cases: CaseStudy[] = [
   },
   {
     "name": "Sahara Denim",
-    "sub": "6thStreet — denim & casual",
+    "sub": "6thStreet (now AIVI) — denim & casual",
     "img": "/images/daraz-case-aurelia.webp",
     "alt": "A model in a white t-shirt and denim shorts in a photo studio",
     "gallery": "Sahara seasonal range edit",
@@ -666,7 +670,7 @@ const cases: CaseStudy[] = [
   },
   {
     "name": "Mira Accessories",
-    "sub": "6thStreet — bags & accessories",
+    "sub": "6thStreet (now AIVI) — bags & accessories",
     "img": "/images/fsh-conversion.webp",
     "alt": "Two shoppers comparing a fashion product on a phone with a payment card in hand",
     "gallery": "Mira Accessories sale-event creative",
@@ -732,9 +736,9 @@ export default function SixthStreetSellerManagementPage() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <Pill icon="fa-solid fa-store">6thStreet Seller Management</Pill>
-              <h1>6thStreet Seller Management for Fashion Brands in the Gulf</h1>
-              <p className="lead">6thStreet is Apparel Group's Gulf fashion and beauty destination, a curated edit of accepted brands rather than an open marketplace. Brand fit, seasonal range presentation and bilingual content decide who trades, and size clarity plus easy exchanges decide who sells. We prepare brands for that bar and run the catalogue like a Gulf fashion concession, Ramadan and White Friday included.</p>
+              <Pill icon="fa-solid fa-store">AIVI Seller Management</Pill>
+              <h1>AIVI (formerly 6thStreet) Seller Management for Fashion Brands in the Gulf</h1>
+              <p className="lead">AIVI is the new name for 6thStreet: Apparel Group rebranded its Gulf fashion and beauty destination in 2026, and 6thstreet.com now redirects to aivi.com. The business behind the name is the same — a curated edit of accepted brands rather than an open marketplace. Brand fit, seasonal range presentation and bilingual content decide who trades, and size clarity plus easy exchanges decide who sells. We prepare brands for that bar and run the catalogue like a Gulf fashion concession, Ramadan and White Friday included.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -742,7 +746,7 @@ export default function SixthStreetSellerManagementPage() {
               </ul>
               <div className="btn-row sth-hero-btns">
                 <Link className="btn" href="/ecommerce-audit/">
-                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a 6thStreet audit
+                  <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an AIVI audit
                 </Link>
                 <Link className="btn btn-outline" href="/pricing/">
                   See pricing <i className="fa-solid fa-arrow-right" aria-hidden="true" />
@@ -784,8 +788,8 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>6thStreet seller challenges we solve</h2>
-            <p className="lead">6thStreet rewards brands that fit its curated fashion architecture and can present a seasonal range properly in both languages. Most stalled brands have an acceptance, size-data or returns problem long before price is the issue.</p>
+            <h2>AIVI seller challenges we solve</h2>
+            <p className="lead">AIVI rewards brands that fit its curated fashion architecture and can present a seasonal range properly in both languages. Most stalled brands have an acceptance, size-data or returns problem long before price is the issue.</p>
           </div>
           <div className="sth-prob-grid">
             {problems.map((pr) => (
@@ -810,8 +814,8 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our 6thStreet services</h2>
-            <p className="lead">Eight services covering the whole Gulf fashion operation. On 6thStreet, brand acceptance, bilingual catalogue depth and returns discipline gate everything else, so that is where the work starts.</p>
+            <h2>Our AIVI services</h2>
+            <p className="lead">Eight services covering the whole Gulf fashion operation. On AIVI, brand acceptance, bilingual catalogue depth and returns discipline gate everything else, so that is where the work starts.</p>
           </div>
           <div className="sth-services-grid">
             {services.map((sv) => (
@@ -837,7 +841,7 @@ export default function SixthStreetSellerManagementPage() {
             <p className="lead">The daily operational work. Hero-size availability in peak and delivery and exchange reliability are the two things that most often hold a brand back.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="sth-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to 6thStreet.</p>
+          <p className="sth-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to AIVI.</p>
         </div>
       </section>
 
@@ -870,8 +874,8 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>6thStreet search &amp; organic visibility</h2>
-            <p className="lead">6thStreet discovery mixes site search in two languages, category browsing, sale events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>AIVI search &amp; organic visibility</h2>
+            <p className="lead">AIVI discovery mixes site search in two languages, category browsing, sale events and seasonal campaigns. Keywords alone address one of four.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="sth-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -885,8 +889,8 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>6thStreet advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around 6thStreet centre on sale events, Ramadan and Eid campaigns and sponsored visibility where eligible. Timing them to the Gulf fashion calendar matters more than spend.</p>
+            <h2>AIVI advertising &amp; paid growth</h2>
+            <p className="lead">Paid and promotional levers around AIVI centre on sale events, Ramadan and Eid campaigns and sponsored visibility where eligible. Timing them to the Gulf fashion calendar matters more than spend.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="sth-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -930,7 +934,7 @@ export default function SixthStreetSellerManagementPage() {
               Conversion
             </Pill>
             <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on 6thStreet, size clarity, brand presentation and exchange ease do much of the selling.</p>
+            <p className="lead">You do not control checkout, so optimization means everything upstream — and on AIVI, size clarity, brand presentation and exchange ease do much of the selling.</p>
           </div>
           <div className="sth-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -1011,7 +1015,7 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our 6thStreet growth process</h2>
+            <h2>Our AIVI growth process</h2>
             <p className="lead">Six steps. Brand acceptance, range fit and bilingual catalogue quality sit at the front, because nothing else can start until the brand is approved and styles are shoppable.</p>
           </div>
           <div className="sth-steps-grid">
@@ -1034,7 +1038,7 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>6thStreet services by business goal</h2>
+            <h2>AIVI services by business goal</h2>
             <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
           </div>
           <div className="sth-compare-head">
@@ -1057,7 +1061,7 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for 6thStreet</h2>
+            <h2>Why choose us for AIVI</h2>
             <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
           </div>
           <div className="sth-why-grid">
@@ -1078,7 +1082,7 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>6thStreet results &amp; case studies</h2>
+            <h2>AIVI (formerly 6thStreet) results &amp; case studies</h2>
             <p className="lead">Three fashion brands in the Gulf with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
           </div>
           <div className="sth-case-grid">
@@ -1133,8 +1137,8 @@ export default function SixthStreetSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>6thStreet FAQs</h2>
-            <p className="lead">Eight questions that come up in most 6thStreet conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>AIVI FAQs</h2>
+            <p className="lead">Nine questions that come up in most AIVI conversations, starting with the 6thStreet rebrand. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1143,11 +1147,11 @@ export default function SixthStreetSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section sth-page final-cta-blue sth-cta">
         <div className="container">
-          <h2>Find out what your brand could do on 6thStreet</h2>
-          <p className="lead">Book a 6thStreet audit. We will review acceptance readiness, brand fit, bilingual catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Find out what your brand could do on AIVI</h2>
+          <p className="lead">Book an AIVI audit. We will review acceptance readiness, brand fit, bilingual catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
           <div className="btn-row sth-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
-              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a 6thStreet audit
+              <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book an AIVI audit
             </Link>
             <Link className="btn" href="/pricing/" style={{ background: "transparent", borderColor: "#fff" }}>
               See pricing and packages <i className="fa-solid fa-arrow-right" aria-hidden="true" />

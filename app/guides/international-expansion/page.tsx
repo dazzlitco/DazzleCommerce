@@ -733,7 +733,7 @@ const relatedCards = [
 
 export default function InternationalExpansionGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="iex-page iex-hero" id="iex-hero">
         <div className="container">
@@ -1504,6 +1504,6 @@ export default function InternationalExpansionGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

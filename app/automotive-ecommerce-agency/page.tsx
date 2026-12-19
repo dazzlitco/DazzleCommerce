@@ -606,7 +606,7 @@ const faqs = [
 
 export default function AutomotiveEcommerceAgencyPage() {
   return (
-    <main>
+    <div>
         {/* §1 Hero */}
         <section className="section hero aut-page">
           <div className="container">
@@ -1238,6 +1238,6 @@ export default function AutomotiveEcommerceAgencyPage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
   );
 }

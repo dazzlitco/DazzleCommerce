@@ -71,7 +71,7 @@ function CheckList({ items }: { items: string[] }) {
 
 export default function PpcSpecialistPage() {
   return (
-    <main className="crppc-page">
+    <div className="crppc-page">
       {/* §1 Hero */}
       <section className="crppc-hero">
         <div className="container crppc-hero-inner">
@@ -157,6 +157,6 @@ export default function PpcSpecialistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

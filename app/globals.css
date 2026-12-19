@@ -1303,6 +1303,35 @@ p { margin: 0 0 1rem; }
   .site-footer .newsletter-form .btn { width: 100%; }
   .footer-legal { flex-direction: column; align-items: flex-start; }
 }
+/* Mobile footer tap targets (2026-12-19): every footer link gets a 44px
+   target. The ~485-link Platforms list (and Industries, so no half-empty
+   row is left beside it) spans the full width in two columns instead of
+   one column in a half-width cell, so the footer stays about as tall as
+   it was rather than roughly doubling. Desktop/tablet above 767px and
+   the social/back-to-top buttons (already 44px) are untouched. */
+@media (max-width: 767px) {
+  .site-footer li, .footer-platforms-list li { margin-bottom: 0; }
+  .footer-cols ul { gap: 0; }
+  .site-footer li a {
+    display: flex; align-items: center; min-height: 44px; padding: 6px 0;
+  }
+  .site-footer li a::before { top: 50%; transform: translateY(-50%); }
+  .site-footer .footer-cols > div:nth-child(3),
+  .site-footer .footer-cols > div:nth-child(4) {
+    grid-column: 1 / -1; border-left: 0; padding-left: 0;
+  }
+  .footer-cols > div:nth-child(3) ul { display: block; columns: 2; column-gap: 20px; }
+  .footer-platforms-list { columns: 2; column-gap: 20px; }
+  /* One Platforms <li> holds 228 links, so the item itself must be allowed
+     to break across columns; keep each individual link whole instead. */
+  .footer-platforms-list li { break-inside: auto; }
+  .footer-platforms-list li a, .footer-cols > div:nth-child(3) li { break-inside: avoid; }
+  .footer-contact p a {
+    display: inline-flex; align-items: center; min-height: 44px; padding-top: 0;
+  }
+  .site-footer .benchmark-link { min-height: 44px; padding: 8px 0; }
+  .footer-legal ul { gap: 0 20px; }
+}
 @media (prefers-reduced-motion: reduce) {
   .site-footer a, .site-footer li a, .social-row a, .footer-to-top, .site-footer .newsletter-form .btn, .site-footer .newsletter-form input { transition: none; }
   .social-row a:hover, .footer-to-top:hover, .site-footer .newsletter-form .btn:hover { transform: none; }

@@ -650,7 +650,7 @@ const relatedCards = [
 
 export default function CustomerRetentionGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="ret-page ret-hero" id="ret-hero">
         <div className="container">
@@ -1441,6 +1441,6 @@ export default function CustomerRetentionGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

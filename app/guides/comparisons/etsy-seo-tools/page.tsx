@@ -296,7 +296,7 @@ const relatedCards = [
 
 export default function EtsySeoToolsPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="cmpet-page cmpet-hero" id="cmpseo-hero">
         <div className="container">
@@ -1267,6 +1267,6 @@ export default function EtsySeoToolsPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -71,7 +71,7 @@ function CheckList({ items }: { items: string[] }) {
 
 export default function EcommerceAccountManagerPage() {
   return (
-    <main className="cram-page">
+    <div className="cram-page">
       {/* §1 Hero */}
       <section className="cram-hero">
         <div className="container cram-hero-inner">
@@ -158,6 +158,6 @@ export default function EcommerceAccountManagerPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

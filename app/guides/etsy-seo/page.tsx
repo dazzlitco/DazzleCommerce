@@ -353,7 +353,7 @@ const relatedCards = [
 
 export default function EtsySeoGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="etsg-page etsg-hero" id="etsyseo-hero">
         <div className="container">
@@ -1429,6 +1429,6 @@ export default function EtsySeoGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

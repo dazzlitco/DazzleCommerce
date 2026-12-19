@@ -462,7 +462,7 @@ const faqs = [
 
 export default function GuidesComparisonsPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="cmp-page cmp-hero" id="cmp-hero">
         <div className="container">
@@ -745,6 +745,6 @@ export default function GuidesComparisonsPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

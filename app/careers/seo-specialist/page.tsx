@@ -71,7 +71,7 @@ function CheckList({ items }: { items: string[] }) {
 
 export default function SeoSpecialistPage() {
   return (
-    <main className="crseo-page">
+    <div className="crseo-page">
       {/* §1 Hero */}
       <section className="crseo-hero">
         <div className="container crseo-hero-inner">
@@ -158,6 +158,6 @@ export default function SeoSpecialistPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

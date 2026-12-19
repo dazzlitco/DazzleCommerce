@@ -266,7 +266,7 @@ const takeaways = [
 
 export default function EcommerceGrowthGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="grw-page grw-hero" id="grw-hero">
         <div className="container">
@@ -1688,6 +1688,6 @@ export default function EcommerceGrowthGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

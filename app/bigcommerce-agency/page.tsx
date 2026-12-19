@@ -148,13 +148,15 @@ const problems: ProblemCard[] = [
   },
 ];
 
-type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
+type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string; img: string; alt: string };
 
 const services: ServiceCard[] = [
   {
     num: "01",
     icon: "fa-solid fa-gears",
     title: "BigCommerce Management",
+    img: "/images/can-channel-market.webp",
+    alt: "Shrink-wrapped pallets on warehouse racking — inventory behind BigCommerce store management",
     href: "/ecommerce-management/",
     body: "Day-to-day store, catalog, merchandising and operational management on a documented weekly rhythm.",
   },
@@ -162,6 +164,8 @@ const services: ServiceCard[] = [
     num: "02",
     icon: "fa-solid fa-bullhorn",
     title: "BigCommerce Marketing",
+    img: "/images/uk-insight-strategy.webp",
+    alt: "Team reviewing printed charts and a tablet together, planning BigCommerce marketing",
     href: "/ecommerce-marketing/",
     body: "Integrated acquisition and growth across search, paid, social, email and content.",
   },
@@ -169,6 +173,8 @@ const services: ServiceCard[] = [
     num: "03",
     icon: "fa-solid fa-magnifying-glass-chart",
     title: "BigCommerce SEO",
+    img: "/images/uk-channel-acq.webp",
+    alt: "Pie and line charts on a tablet used to review BigCommerce SEO performance",
     href: "/ecommerce-seo/",
     body: "Technical, category, product and content optimization — starting with faceted URL control, which is where most BigCommerce SEO is won or lost. Our BigCommerce SEO services treat the facet decision as an architecture choice made per attribute, not a global setting, because this is one of the few hosted platforms that will let you promote a filter combination to a real indexable page.",
   },
@@ -176,6 +182,8 @@ const services: ServiceCard[] = [
     num: "04",
     icon: "fa-solid fa-rectangle-ad",
     title: "BigCommerce PPC & Paid Advertising",
+    img: "/images/can-acq-paid.webp",
+    alt: "Advertising analytics on a laptop in an office, for BigCommerce paid media",
     href: "/ecommerce-ppc/",
     body: "Google Search, Shopping, Performance Max and Meta, running off a product feed that reflects the real catalog.",
   },
@@ -183,6 +191,8 @@ const services: ServiceCard[] = [
     num: "05",
     icon: "fa-solid fa-arrow-up-right-dots",
     title: "BigCommerce CRO",
+    img: "/images/can-conv-conversion.webp",
+    alt: "Checkout, shopping cart and tap-to-pay screens — the journey BigCommerce CRO tests",
     href: "/conversion-rate-optimization/",
     body: "Product pages, faceted navigation, cart and Optimized One-Page Checkout, tested rather than assumed.",
   },
@@ -190,6 +200,8 @@ const services: ServiceCard[] = [
     num: "06",
     icon: "fa-solid fa-envelope-open-text",
     title: "BigCommerce Email & Retention",
+    img: "/images/uk-conv-retention.webp",
+    alt: "Email app icon with a notification badge on a phone, for BigCommerce retention email",
     href: "/email-retention-marketing/",
     body: "Lifecycle marketing and automation that makes the second order cheaper than the first.",
   },
@@ -197,6 +209,8 @@ const services: ServiceCard[] = [
     num: "07",
     icon: "fa-solid fa-code",
     title: "BigCommerce Development",
+    img: "/images/ecommerce-web-design-developer-handover.webp",
+    alt: "Developer working on code and a design handover document on a laptop for BigCommerce",
     href: "/ecommerce-development/",
     body: "Stencil themes, headless builds, custom functionality, API integrations and performance work.",
   },
@@ -204,6 +218,8 @@ const services: ServiceCard[] = [
     num: "08",
     icon: "fa-solid fa-camera",
     title: "BigCommerce Creative & Content",
+    img: "/images/can-acq-creative.webp",
+    alt: "Crew member adjusting a softbox light in a photography studio for BigCommerce creative",
     href: "/ecommerce-creative-content/",
     body: "Product, campaign and performance creative, produced against what the data says is working.",
   },
@@ -486,11 +502,15 @@ type CaseStudy = {
   execution: string;
   result: string;
   metrics: { value: string; label: string }[];
+  img: string;
+  alt: string;
 };
 
 const cases: CaseStudy[] = [
   {
     name: "VAC Vacuums",
+    img: "/images/cs-vac-hero.webp",
+    alt: "Person holding a canister vacuum cleaner in a living room — appliances sold on BigCommerce",
     href: "/vac-vacuums-amazon-marketplace-europe/",
     sub: "BigCommerce — appliances & parts, US",
     challenge:
@@ -510,6 +530,8 @@ const cases: CaseStudy[] = [
   },
   {
     name: "Northwind Supply",
+    img: "/images/uk-ind-b2b.webp",
+    alt: "Forklift moving wrapped pallets down a warehouse aisle — B2B industrial supply on BigCommerce Enterprise",
     sub: "BigCommerce Enterprise — B2B industrial, US",
     challenge:
       "Wholesale customers buying at retail prices through a retail checkout. Quotes handled over email and re-keyed by hand.",
@@ -528,6 +550,8 @@ const cases: CaseStudy[] = [
   },
   {
     name: "Kitchenary",
+    img: "/images/ecommerce-creative-content-kitchenary-product.webp",
+    alt: "Red utensils, plates and a casserole dish on a kitchen shelf — kitchenware on BigCommerce",
     href: "/kitchenary-home-kitchen-shopify-usa/",
     sub: "BigCommerce — kitchenware, UK & EU",
     challenge:
@@ -672,6 +696,9 @@ export default function BigCommerceAgencyPage() {
           <div className="bgc-services-grid">
             {services.map((s) => (
               <article className="bgc-service-card" key={s.num}>
+                <div className="bgc-service-img">
+                  <Image src={s.img} alt={s.alt} width={960} height={640} />
+                </div>
                 <p className="bgc-service-num">{s.num}</p>
                 <CardHead icon={s.icon} title={s.title} href={s.href} />
                 <p>{s.body}</p>
@@ -966,6 +993,9 @@ export default function BigCommerceAgencyPage() {
           <div className="bgc-case-grid">
             {cases.map((c) => (
               <article className="bgc-case-card" key={c.name}>
+                <div className="bgc-case-img">
+                  <Image src={c.img} alt={c.alt} width={960} height={640} />
+                </div>
                 <h3>{c.href ? <Link href={c.href}>{c.name}</Link> : c.name}</h3>
                 <p className="bgc-case-sub">{c.sub}</p>
                 <div>

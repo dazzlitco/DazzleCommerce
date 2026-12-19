@@ -167,7 +167,7 @@ function DivTable({
 
 export default function Page() {
   return (
-    <main className="artroas-page">
+    <div className="artroas-page">
       <section className="artroas-hero" id="roas-hero">
         <div className="container artroas-hero-inner">
           <p className="artroas-breadcrumb">
@@ -584,6 +584,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

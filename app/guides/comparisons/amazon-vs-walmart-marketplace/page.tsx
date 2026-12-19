@@ -607,7 +607,7 @@ const relatedCards = [
 
 export default function AmazonVsWalmartMarketplacePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="cmpaw-page cmpaw-hero" id="cmpaw-hero">
         <div className="container">
@@ -1007,6 +1007,6 @@ export default function AmazonVsWalmartMarketplacePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

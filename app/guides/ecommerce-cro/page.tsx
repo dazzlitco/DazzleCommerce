@@ -669,7 +669,7 @@ const relatedCards = [
 
 export default function EcommerceCroGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="crg-page crg-hero" id="crg-hero">
         <div className="container">
@@ -1487,6 +1487,6 @@ export default function EcommerceCroGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

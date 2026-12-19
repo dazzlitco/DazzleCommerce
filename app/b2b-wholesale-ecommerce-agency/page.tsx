@@ -582,7 +582,7 @@ const faqs = [
 
 export default function B2BWholesaleEcommerceAgencyPage() {
   return (
-    <main>
+    <div>
         {/* §1 Hero */}
         <section className="section hero b2b-page">
           <div className="container">
@@ -1216,6 +1216,6 @@ export default function B2BWholesaleEcommerceAgencyPage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
   );
 }

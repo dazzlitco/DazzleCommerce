@@ -740,7 +740,7 @@ const relatedCards = [
 
 export default function MarketplaceSellingGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="mpg-page mpg-hero" id="mpg-hero">
         <div className="container">
@@ -1548,6 +1548,6 @@ export default function MarketplaceSellingGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

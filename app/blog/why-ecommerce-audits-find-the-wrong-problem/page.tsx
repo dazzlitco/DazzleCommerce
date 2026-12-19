@@ -166,7 +166,7 @@ function DivTable({
 
 export default function Page() {
   return (
-    <main className="artaud-page">
+    <div className="artaud-page">
       <section className="artaud-hero" id="audit-hero">
         <div className="container artaud-hero-inner">
           <p className="artaud-breadcrumb">
@@ -613,6 +613,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

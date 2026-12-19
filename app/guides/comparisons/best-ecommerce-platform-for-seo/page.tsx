@@ -305,7 +305,7 @@ const relatedCards = [
 
 export default function BestEcommercePlatformForSeoPage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="cmpseo-page cmpseo-hero" id="cmpseo-hero">
         <div className="container">
@@ -1294,6 +1294,6 @@ export default function BestEcommercePlatformForSeoPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

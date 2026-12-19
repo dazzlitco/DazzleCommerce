@@ -183,7 +183,7 @@ function DivTable({
 
 export default function Page() {
   return (
-    <main className="artacos-page">
+    <div className="artacos-page">
       <section className="artacos-hero" id="acos-hero">
         <div className="container artacos-hero-inner">
           <p className="artacos-breadcrumb">
@@ -601,6 +601,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -772,7 +772,7 @@ const relatedCards = [
 
 export default function EcommerceSeoGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="ecs-page ecs-hero" id="ecs-hero">
         <div className="container">
@@ -1623,6 +1623,6 @@ export default function EcommerceSeoGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

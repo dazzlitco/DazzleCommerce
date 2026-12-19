@@ -166,7 +166,7 @@ function DivTable({
 
 export default function Page() {
   return (
-    <main className="artcat-page">
+    <div className="artcat-page">
       <section className="artcat-hero" id="cat-hero">
         <div className="container artcat-hero-inner">
           <p className="artcat-breadcrumb">
@@ -587,6 +587,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

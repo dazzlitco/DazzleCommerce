@@ -315,7 +315,7 @@ const relatedCards = [
 
 export default function LumenAtelierCaseStudyPage() {
   return (
-    <main>
+    <div>
       {/* §1 Hero */}
       <section className="section hero csl-page" id="cs-lum-hero">
         <div className="container">
@@ -895,6 +895,6 @@ export default function LumenAtelierCaseStudyPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

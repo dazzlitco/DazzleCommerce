@@ -776,7 +776,7 @@ const relatedCards = [
 
 export default function EcommerceMarketingGuidePage() {
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="mkg-page mkg-hero" id="mkg-hero">
         <div className="container">
@@ -1610,6 +1610,6 @@ export default function EcommerceMarketingGuidePage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
