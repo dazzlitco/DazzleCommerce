@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Lalafo Seller Management | Kyrgyzstan Classifieds",
   description: "Lalafo seller management for Kyrgyzstan and CIS classifieds: Russian and Kyrgyz listings in som, scam prevention, safe meetups and an honest C2C ceiling — no escrow assumed.",
   alternates: { canonical: "https://dazzlecommerce.com/lalafo-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/lalafo-seller-management/",

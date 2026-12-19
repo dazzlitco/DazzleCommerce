@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "DirectIndustry Agency | Industrial Product Listings & Quote Requests",
   description: "DirectIndustry agency services: industrial product catalogues, technical data, datasheets and quote-request management for manufacturers — lead generation, not guaranteed orders.",
   alternates: { canonical: "https://dazzlecommerce.com/directindustry-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/directindustry-b2b-agency/", siteName: "Dazzle Commerce",
     title: "DirectIndustry Agency | Industrial Product Listings & Quote Requests", description: "DirectIndustry agency services: industrial product catalogues, technical data, datasheets and quote-request management for manufacturers — lead generation, not guaranteed orders.",
   },

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Fibre2Fashion Agency | Textile & Apparel B2B Listings and Leads",
   description: "Fibre2Fashion agency services: textile and apparel supplier profiles, fabric and garment listings, sampling and trade-lead management — a B2B portal, not guaranteed orders.",
   alternates: { canonical: "https://dazzlecommerce.com/fibre2fashion-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/fibre2fashion-b2b-agency/", siteName: "Dazzle Commerce",
     title: "Fibre2Fashion Agency | Textile & Apparel B2B Listings and Leads", description: "Fibre2Fashion agency services: textile and apparel supplier profiles, fabric and garment listings, sampling and trade-lead management — a B2B portal, not guaranteed orders.",
   },

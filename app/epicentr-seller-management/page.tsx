@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Epicentr Seller Management | Ukraine DIY & Home",
   description: "Epicentr seller management for Ukraine's DIY and home marketplace: Ukrainian listings in hryvnia, bulky-goods logistics and honest wartime safety, power and delivery limits.",
   alternates: { canonical: "https://dazzlecommerce.com/epicentr-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/epicentr-seller-management/",

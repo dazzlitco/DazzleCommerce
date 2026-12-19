@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Loja Integrada Agency | Brazilian Store Growth",
   description: "Loja Integrada agency for Brazilian SMBs: Portuguese stores, Pix and instalments, nota fiscal integrations, frete, marketplaces and SEO — with honest platform ceilings.",
   alternates: { canonical: "https://dazzlecommerce.com/loja-integrada-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/loja-integrada-agency/", siteName: "Dazzle Commerce",
     title: "Loja Integrada Agency | Brazilian Store Growth", description: "Loja Integrada agency for Brazilian SMBs: Portuguese stores, Pix and instalments, nota fiscal integrations, frete, marketplaces and SEO — with honest platform ceilings.",
   },

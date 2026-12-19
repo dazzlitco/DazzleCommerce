@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Jumpseller Agency | Jumpseller Store Management & Growth",
   description: "Jumpseller agency for Latin American brands: Spanish-language stores, local payments and couriers, SEO, ads and CRO — with honest advice on ceilings versus Shopify.",
   alternates: { canonical: "https://dazzlecommerce.com/jumpseller-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/jumpseller-agency/", siteName: "Dazzle Commerce",
     title: "Jumpseller Agency | Jumpseller Store Management & Growth", description: "Jumpseller agency for Latin American brands: Spanish-language stores, local payments and couriers, SEO, ads and CRO — with honest advice on ceilings versus Shopify.",
   },

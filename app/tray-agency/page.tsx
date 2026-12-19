@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tray Agency | Brazilian Store Management & Growth",
   description: "Tray agency for Brazilian brands: Portuguese stores, Pix, boleto and instalments, nota fiscal integrations, frete, marketplaces and SEO — honest ceilings versus Shopify.",
   alternates: { canonical: "https://dazzlecommerce.com/tray-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/tray-agency/", siteName: "Dazzle Commerce",
     title: "Tray Agency | Brazilian Store Management & Growth", description: "Tray agency for Brazilian brands: Portuguese stores, Pix, boleto and instalments, nota fiscal integrations, frete, marketplaces and SEO — honest ceilings versus Shopify.",
   },

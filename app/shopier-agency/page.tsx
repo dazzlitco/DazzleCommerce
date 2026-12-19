@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Shopier Agency | Turkish Social Selling & Growth",
   description: "Shopier agency for Turkish social sellers: link-in-bio shops, card payments, cargo, KDV and invoicing honesty, Instagram selling — and when to step up to a full store.",
   alternates: { canonical: "https://dazzlecommerce.com/shopier-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/shopier-agency/", siteName: "Dazzle Commerce",
     title: "Shopier Agency | Turkish Social Selling & Growth", description: "Shopier agency for Turkish social sellers: link-in-bio shops, card payments, cargo, KDV and invoicing honesty, Instagram selling — and when to step up to a full store.",
   },

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "YouCan Agency | COD Store Management & Growth",
   description: "YouCan agency for Moroccan and MENA COD sellers: Arabic and French stores, cash-on-delivery funnels, confirmation, couriers and ads — with honest platform ceilings.",
   alternates: { canonical: "https://dazzlecommerce.com/youcan-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/youcan-agency/", siteName: "Dazzle Commerce",
     title: "YouCan Agency | COD Store Management & Growth", description: "YouCan agency for Moroccan and MENA COD sellers: Arabic and French stores, cash-on-delivery funnels, confirmation, couriers and ads — with honest platform ceilings.",
   },

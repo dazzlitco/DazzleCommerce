@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Wuilt Agency | Egyptian Store Management & Growth",
   description: "Wuilt agency for Egyptian and Arabic sellers: no-code Arabic stores, cash on delivery, local shipping, social selling and ads — with honest ceilings versus Shopify.",
   alternates: { canonical: "https://dazzlecommerce.com/wuilt-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/wuilt-agency/", siteName: "Dazzle Commerce",
     title: "Wuilt Agency | Egyptian Store Management & Growth", description: "Wuilt agency for Egyptian and Arabic sellers: no-code Arabic stores, cash on delivery, local shipping, social selling and ads — with honest ceilings versus Shopify.",
   },

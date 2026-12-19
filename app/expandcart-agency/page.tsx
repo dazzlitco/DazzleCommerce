@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ExpandCart Agency | Arabic Store Management & Growth",
   description: "ExpandCart agency for MENA brands: Arabic RTL stores, local gateways, cash on delivery, couriers, SEO and ads — with honest ceilings versus Shopify, Salla and Zid.",
   alternates: { canonical: "https://dazzlecommerce.com/expandcart-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/expandcart-agency/", siteName: "Dazzle Commerce",
     title: "ExpandCart Agency | Arabic Store Management & Growth", description: "ExpandCart agency for MENA brands: Arabic RTL stores, local gateways, cash on delivery, couriers, SEO and ads — with honest ceilings versus Shopify, Salla and Zid.",
   },

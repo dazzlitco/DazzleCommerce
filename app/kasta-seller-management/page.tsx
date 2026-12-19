@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kasta Seller Management | Ukrainian Fashion",
   description: "Kasta seller management for Ukrainian fashion on Kasta.ua / Kasta+: Ukrainian listings in hryvnia, curated range and seller-route checks, COD, fitting and returns, and sober wartime logistics planning.",
   alternates: { canonical: "https://dazzlecommerce.com/kasta-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kasta-seller-management/",

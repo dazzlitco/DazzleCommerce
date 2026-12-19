@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ExportersIndia Agency | B2B Profile, Product Listings & Lead Management",
   description: "ExportersIndia agency services: verified supplier profiles, export product listings, buy-lead triage and enquiry management for Indian manufacturers and exporters — directory leads, not guaranteed orders.",
   alternates: { canonical: "https://dazzlecommerce.com/exportersindia-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/exportersindia-b2b-agency/", siteName: "Dazzle Commerce",
     title: "ExportersIndia Agency | B2B Profile, Product Listings & Lead Management", description: "ExportersIndia agency services: verified supplier profiles, export product listings, buy-lead triage and enquiry management for Indian manufacturers and exporters — directory leads, not guaranteed orders.",
   },
