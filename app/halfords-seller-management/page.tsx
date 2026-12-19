@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Halfords Marketplace Seller Management Agency | UK Motoring & Cycling",
-  description: "Halfords marketplace seller management in the UK: curated motoring and cycling ranges, fitment and compatibility data, safety compliance, VAT and seasonal trading.",
+  title: "Halfords Seller Management Agency | UK Marketplace",
+  description: "Halfords seller management for UK motoring and cycling brands: partner readiness, fitment data, safety files, bulky delivery and seasonal trading.",
   alternates: { canonical: "https://dazzlecommerce.com/halfords-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/halfords-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Halfords Marketplace Seller Management Agency | UK Motoring & Cycling",
-    description: "Halfords marketplace seller management in the UK: curated motoring and cycling ranges, fitment and compatibility data, safety compliance, VAT and seasonal trading.",
+    title: "Halfords Seller Management Agency | UK Marketplace",
+    description: "Halfords seller management for UK motoring and cycling brands: partner readiness, fitment data, safety files, bulky delivery and seasonal trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Halfords Marketplace Seller Management Agency | UK Motoring & Cycling",
-    description: "Halfords marketplace seller management in the UK: curated motoring and cycling ranges, fitment and compatibility data, safety compliance, VAT and seasonal trading.",
+    title: "Halfords Seller Management Agency | UK Marketplace",
+    description: "Halfords seller management for UK motoring and cycling brands: partner readiness, fitment data, safety files, bulky delivery and seasonal trading.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Is Halfords marketplace open to everyone?",
-    "a": "No. It is curated around motoring, cycling and related leisure, and sellers are assessed on range fit, safety, data quality and service. We prepare the case; acceptance, categories and timing are Halfords' decision and never guaranteed."
+    "q": "How to sell on Halfords marketplace?",
+    "a": "Start with a partner application, not a public sign-up form: company and UK VAT details, the exact motoring or cycling range, barcodes, safety files, dispatch address and service levels. Halfords decides whether a third-party range complements its own shelves, so a tight, evidenced assortment beats a 5,000-line feed."
   },
   {
-    "q": "Why is fitment data the whole game?",
-    "a": "Because the wrong part helps nobody. Structured vehicle, model, year, variant and exclusion data — plus part and cross-reference numbers — drives discovery, conversion and returns all at once."
+    "q": "Who is eligible to become a Halfords seller?",
+    "a": "Usually an established UK-facing business able to invoice in sterling, meet consumer law, answer fitment questions and deliver reliably. Safety-critical parts, child seats and helmets attract far more scrutiny than car shampoo; acceptance is never ours to promise."
   },
   {
-    "q": "What safety and legal groundwork applies?",
-    "a": "It depends on the line: vehicle-parts and general product safety, child-seat and helmet standards, electrical and chemical rules, UK VAT and consumer law including distance-selling and faulty-goods rights. Evidence before listing."
+    "q": "What does selling through Halfords cost?",
+    "a": "Expect negotiated commission that varies by department, then carriage, returns, warranty handling, packaging obligations and any campaign funding. A roof box or lead-acid battery can lose money at a commission rate that looks harmless on wiper blades, so we cost by parcel profile."
   },
   {
-    "q": "Who delivers bikes, batteries and roof boxes?",
-    "a": "Work to your agreement and plan by product: weight, hazard and carrier restrictions, two-person or palletised bulky delivery, and returns inspection for fitted or safety items."
+    "q": "Why does a registration-plate journey change catalogue work?",
+    "a": "Drivers think in make, model, year, engine and trim. If your brake pads, bulbs or roof bars cannot be matched to those attributes — exclusions included — search visibility and confidence both suffer, however good the photograph is."
   },
   {
-    "q": "How do fees generally work?",
-    "a": "Typically category-dependent commission under your commercial terms, plus freight, returns, warranty and promotional investment. Heavy and bulky lines need delivered-margin modelling, not headline rates."
+    "q": "Which UK rules matter before listing?",
+    "a": "Depending on the line: general product safety, UKCA where applicable, R129 i-Size for child seats, EN 1078 for cycle helmets, chemical labelling, WEEE and packaging duties, plus distance-selling and faulty-goods rights."
   },
   {
-    "q": "What should a listing explain about fitting?",
-    "a": "Tools, time, skill, consumables, coding or calibration, and when professional fitting is the sensible answer. Honesty here prevents damage, returns and bad reviews."
+    "q": "Can marketplace orders use Halfords stores or autocentres?",
+    "a": "Only where your partner agreement actually provides it. Never imply click-and-collect, WeFit-style fitting or autocentre support for a shipped third-party line unless Halfords has agreed that service for that SKU."
   },
   {
-    "q": "Who owns the account and fitment data?",
-    "a": "Your business — relationship, catalogue and compatibility data included. We document it so it stays an asset."
+    "q": "How are bikes, batteries and roof boxes delivered?",
+    "a": "By exception, not standard parcel logic: two-person or pallet options for bulky goods, carrier approval for batteries and aerosols, Highlands and islands lead times stated plainly, and an inspection route for installed or safety items coming back."
   },
   {
-    "q": "Can you run Amazon and eBay UK alongside?",
-    "a": "Yes, from one governed catalogue and fitment set, adapted per channel with consistent safety and pricing discipline."
+    "q": "Should Halfords replace eBay, Amazon or Euro Car Parts?",
+    "a": "No. It is a trust-led UK channel beside them. We reuse one governed fitment master across channels, then adapt price, fitting claims and delivery promises to what each retailer genuinely offers."
   }
 ];
 
@@ -88,9 +88,9 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Honest model first: Halfords curates its marketplace around motoring and cycling trust — category fit, safety and service decide acceptance, never guaranteed",
-  "Fitment and compatibility built as structured data: vehicle, year, variant, wheel size and exclusions, not a paragraph of hope",
-  "Safety standards, UK VAT and consumer-law obligations evidenced before a line is listed"
+  "Curated partner route assessed honestly: range gap, safety file and UK service capacity before anyone designs a banner",
+  "Vehicle and bike compatibility held as attributes — engine, trim, wheel size, frame and exclusions — not buried in prose",
+  "Sterling margin model that separates bulbs from batteries, roof boxes and boxed bicycles"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Halfords Account Management",
-    "body": "Readiness, range planning and the weekly trading rhythm once you are approved and live in the United Kingdom.",
+    "title": "Halfords Partner Readiness",
+    "body": "We assemble the case a buyer can approve: assortment gap against the existing motoring and cycling shelves, trading history, compliance evidence and a realistic dispatch promise.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, imagery and delivery information completed for motoring parts and accessories, cycling, child travel, tools, camping and car care."
+    "title": "Fitment Catalogue Build",
+    "body": "OE references, cross-references, model years, engines, trims and known non-fits structured so a driver checking a registration reaches the correct part."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Halfords SEO & Discovery",
-    "body": "Research built on vehicle, model year, fitment, wheel size, compatibility and job terms.",
+    "title": "Cycling Range Content",
+    "body": "Frame geometry, rider height, gearing, brake type, tyre size and assembly state written for parents and commuters, not copied from a factory sheet.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaigns and sponsored visibility where eligible, modelled against net margin.",
+    "title": "Halfords Marketplace SEO",
+    "body": "Queries such as roof bars for a named car, i-Size seat, or 27.5-inch tyre mapped to titles, attributes and department placement.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Spring cycling, summer touring and camping, back to school bikes, winter motoring and Christmas planned with stock and capacity ready."
+    "title": "Safety and Compliance Files",
+    "body": "Test evidence, warnings, age limits and labelling gathered per SKU for seats, helmets, electrics, chemicals and load-carrying accessories."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery that survives comparison in front of UK motorists and cyclists who need the right part first time.",
+    "title": "Seasonal Trading",
+    "body": "Batteries and de-icer before the cold, touring and camping before school holidays, lights as evenings draw in, children's bikes well ahead of Christmas.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Clarity, attachment and availability that complete the purchase.",
+    "title": "Bulky Fulfilment Design",
+    "body": "Carrier rules for weight, length, aerosols and batteries, with remote-postcode promises and returns inspection agreed before launch.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across Amazon UK, eBay UK, other motoring and cycling retail and your own store.",
+    "title": "Motoring Channel Expansion",
+    "body": "The same governed data adapted for Amazon UK, eBay Motors and your own shop, without letting prices or fitting claims drift apart.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Vehicle Data First",
     "items": [
-      "Keyword research from vehicle, model year, fitment, wheel size, compatibility and job terms",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance mapping: UK product and vehicle-parts safety, child-seat and helmet standards where relevant, chemical labelling, VAT and UK consumer law"
+      "Make, model, production years, engine code and trim where they change the part",
+      "OE and aftermarket cross-references checked for supersessions",
+      "Explicit exclusions: facelifts, panoramic roofs, run-flat or TPMS variants"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Job-Led Listing Copy",
     "items": [
-      "Titles with brand, product and key size or specification clear for UK motorists and cyclists who need the right part first time",
-      "Full dimensions, materials, compatibility and safety detail where relevant",
-      "Compatibility, fitting requirements, delivery and returns explained up front",
-      "Copy written for this platform's shoppers, not copied from a supplier feed"
+      "What is in the box, what tools are needed and what is sold separately",
+      "Torque, coding, calibration or professional fitting flagged early",
+      "Child height and weight limits rather than vague age claims",
+      "Cycle assembly, pedals, reflectors and first-service expectations"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Department Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, pack or finish",
-      "Category placement matched to Halfords architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "Braking, batteries, touring, car care, child travel and cycling placed where Halfords shoppers browse",
+      "Variants split by size or fitment, never merged to hide a difference",
+      "Consumables attached to the job: fluid, filters, locks, pumps and lights",
+      "Own-brand comparisons answered with specification, not slogans"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Data Maintenance",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "New model years and superseded part numbers added on a cycle",
+      "Return codes traced back to the attribute that misled the buyer",
+      "Discontinued bikes and accessories retired cleanly",
+      "Photography refreshed when a connector, tread or bracket changes"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — readiness file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across the United Kingdom"
+    "Partner inbox triaged by fitment question, damaged parcel and warranty",
+    "Stock feeds watched for fast-moving batteries and seasonal lines",
+    "Price checks against Euro Car Parts, GSF, Tredz and Amazon UK"
   ],
   [
-    "Customer service coordination within Halfords response standards",
-    "Operational monitoring — fitment-accurate dispatch, bulky bikes and roof boxes, and safety-aware returns with clear service levels",
-    "Returns handling and root-cause tracking by product"
+    "Cut-off times set by carrier and warehouse, not by optimism",
+    "Highlands, islands and Northern Ireland promises shown separately",
+    "Installed-part returns inspected before any resale decision"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Motoring Club and campaign periods staffed in advance",
+    "Weekly exception list: suppressed SKUs, late parcels, repeat questions",
+    "Sterling reporting after commission, carriage and warranty cost"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from vehicle, model year, fitment, wheel size, compatibility and job terms",
-    "Title optimization with product and size terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Registration-led and model-led search terms researched per department",
+    "Part numbers placed where search and filters can use them",
+    "Wheel, frame, voltage, amp-hour and load ratings completed"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Department browse checked on a phone, not only a desktop grid",
+    "Review questions mined for missing compatibility detail",
+    "Images that distinguish left from right, front from rear"
   ],
   [
-    "Price position against comparable ranges in the United Kingdom, delivery included",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Winter and touring content published before demand spikes",
+    "Duplicate SKUs merged so reviews are not scattered",
+    "Competitor gaps tracked in cycling and touring, not just parts"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "Campaign funding agreed SKU by SKU with delivered margin visible",
+    "Bundles built around a job: bars, feet, box and straps",
+    "No discounting a safety line below its warranty cost"
   ],
   [
-    "Campaign timing built around spring cycling, summer touring and camping, back to school bikes, winter motoring and Christmas",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Spring cycling and summer camping stock committed early",
+    "Black Friday effort focused on tools, dash cams and car care",
+    "New bike models supported at launch, old colours cleared honestly"
   ],
   [
-    "Discount depth modelled against commission, tax, freight and returns",
-    "Budget split across Halfords and adjacent channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Retail media used only where the partner agreement allows it",
+    "Spend paused when fitment returns rise",
+    "Promotion judged on kept orders in pounds, not gross clicks"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, tracking and delivery performance tracking"
+    "Wrong-part return rate watched by vehicle family",
+    "Battery and aerosol carrier rejections logged",
+    "Child-seat and helmet queries answered by trained staff"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across UK competitors"
+    "Late dispatch separated for parcels, pallets and two-person loads",
+    "Damaged roof boxes and bike cartons photographed on return",
+    "Suppressed listings traced to the missing attribute"
   ],
   [
-    "Compliance maintenance: UK product and vehicle-parts safety, child-seat and helmet standards where relevant, chemical labelling, VAT and UK consumer law",
-    "Peak and seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "VAT invoices, WEEE and packaging records kept audit-ready",
+    "Review themes coded: fit, fitting, delivery, durability",
+    "A short weekly note on what changed and what it cost"
   ]
 ];
 
@@ -380,107 +380,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and size graphics that prevent returns",
-    "What's-in-the-box and pack-count visuals",
-    "Lifestyle context for motoring parts and accessories, cycling, child travel, tools, camping and car care"
+    "Connector, bracket and tread close-ups that prove the variant",
+    "Dimension graphics for roof boxes, carriers and child seats",
+    "Rider-height chart beside every complete bike",
+    "Tools-required panel for home fitting jobs"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Summer touring and winter motoring campaign creative",
-    "Brand presentation maintained to Halfords standard",
-    "Short product clips for feature-led lines"
+    "Night beam or reflective detail shown without exaggeration",
+    "Car-care results photographed in British daylight",
+    "Pack contents laid out, including missing consumables",
+    "Short fitting clips where a bracket confuses people"
   ]
 ];
 
 const journeyLabels = [
-  "Intent",
-  "Discovery",
-  "Delivery check",
-  "Repeat purchase"
+  "Registration or rider",
+  "Correct fit",
+  "Fitting decision",
+  "Road-ready"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Confidence in the Fit",
     "items": [
-      "Price against comparable ranges in the United Kingdom, delivery included",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Model years and exclusions visible before the basket",
+      "Part numbers a driver can cross-check",
+      "Load, voltage and size limits in plain English"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Honest Fitting",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, dimension and specification clarity",
-      "Stock availability kept honest in peak"
+      "Time, tools and skill stated without bravado",
+      "Coding or calibration named where modern cars need it",
+      "No store-fitting promise unless contracted"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Delivery Reality",
     "items": [
-      "Ratings and responsive customer care",
-      "Compatibility, fitting requirements, delivery and returns explained before purchase",
-      "Returns process made simple and visible"
+      "Bulky lead times separated from small parcels",
+      "Remote postcodes priced and dated clearly",
+      "Battery and aerosol restrictions explained"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Complete the Job",
     "items": [
-      "Seasonal ranges customers return for",
-      "Fitting kits, tools, fluids, locks, lights and service consumables",
-      "Habit built on availability, not only discounts"
+      "Clips, fluid, locks, lights and pumps offered sensibly",
+      "Service intervals that bring motorists back",
+      "Warranty route printed where buyers can find it"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak",
-  "Post-peak"
+  "Range sign-off",
+  "Safety file",
+  "Stock in UK",
+  "Season opens",
+  "Cold or holiday peak",
+  "Returns review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "UK Retail Calendar",
+    "title": "British Weather Calendar",
     "items": [
-      "Spring cycling, summer touring and camping, back to school bikes, winter motoring and Christmas planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and carrier capacity planned against peak demand"
+      "Cold snaps drive batteries, jump starters and de-icer",
+      "Long evenings sell lights and reflective kit",
+      "Heatwaves move air-con, camping and cycle hydration"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Family Moments",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "School-run bikes and child seats before September",
+      "Easter and summer touring: boxes, carriers, tents",
+      "Christmas children's bikes assembled and delivered in time"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Offer Discipline",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Tool and car-care bundles rather than blanket cuts",
+      "Old model-year cycling cleared with the year stated",
+      "Fitting consumables protected from loss-making discounts"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Rush",
     "items": [
-      "Net margin after commission, tax, freight and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Wrong-fit returns analysed by model family",
+      "Damaged bulky cartons fed back to packaging",
+      "Next season's buy adjusted while memory is fresh"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns in the United Kingdom. You keep the document either way."
+    "title": "Range Gap Review",
+    "body": "We compare your SKUs with Halfords' own shelves and named rivals, then say which lines have a credible partner case."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword research, competitor range analysis, plus a margin model with commission, tax, freight and returns in it."
+    "title": "Compliance Dossier",
+    "body": "Safety evidence, labelling, VAT and warranty routes collected before catalogue work begins."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around spring cycling, summer touring and camping, back to school bikes, winter motoring and Christmas, with named owners and target metrics."
+    "title": "Fitment Master",
+    "body": "Vehicles, bikes, exclusions and cross-references built once, in a form other channels can reuse."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and delivery information before pushing promotions."
+    "title": "Launch Rehearsal",
+    "body": "Test orders for a bulb, a battery and something bulky; carrier labels and returns paperwork checked end to end."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to peak, scaled into demand."
+    "title": "Seasonal Trading",
+    "body": "Stock, content and campaign funding moved ahead of weather and school holidays."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels."
+    "title": "Widen Carefully",
+    "body": "Adjacent departments or channels added only when return codes show the data is trustworthy."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get ready and launch",
-    "fit": "Readiness case, catalogue and compliance file: UK product and vehicle-parts safety, child-seat and helmet standards where relevant, chemical labelling, VAT and UK consumer law."
+    "goal": "Win a partner place",
+    "fit": "A narrow, evidenced range with UK service levels a buyer can defend."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, imagery, variants and delivery clarity."
+    "goal": "Cut wrong-part returns",
+    "fit": "Structured fitment, exclusions and connector photography."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Halfords SEO plus category placement and attribute completeness."
+    "goal": "Sell complete bikes online",
+    "fit": "Sizing, assembly state, bulky delivery and first-service clarity."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Make child travel credible",
+    "fit": "R129 detail, height limits and installation guidance."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and offer planning for summer touring and winter motoring."
+    "goal": "Survive a cold snap",
+    "fit": "Battery stock, carrier approval and honest cut-offs."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Responsive customer care, dispatch discipline and delivery promises kept."
+    "goal": "Clear model-year stock",
+    "fit": "Year-labelled cycling offers before new colours land."
   },
   {
-    "goal": "Clear end-of-season stock",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged lines."
+    "goal": "Protect a safety reputation",
+    "fit": "Trained answers, traceable batches and fast listing pauses."
   },
   {
-    "goal": "Expand across the United Kingdom",
-    "fit": "Multi-channel strategy across Halfords, Amazon UK, eBay UK, other motoring and cycling retail and your own store on one catalogue plan."
+    "goal": "Trade beyond Halfords",
+    "fit": "One fitment master for eBay Motors, Amazon UK and direct."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Platform-Shopper Focus",
-    "body": "Halfords customers arrive with a specific need; we build listings for UK motorists and cyclists who need the right part first time, not generic marketplace traffic."
+    "title": "We Start With the Vehicle",
+    "body": "A brake disc is not content marketing; it either fits a named car or it comes back."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Bar",
-    "body": "Approval, local structure and standards are real gates on Halfords; we say so before you spend anything."
+    "title": "Curated Means Curated",
+    "body": "If the range duplicates the shelf, we tell you before building an application."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data and delivery information treated as conversion work, not admin."
+    "title": "Bulky Maths in Sterling",
+    "body": "Roof boxes and batteries get their own carriage and damage assumptions."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, tracking and returns monitored weekly, because service standards decide standing."
+    "title": "Safety Files, Not Claims",
+    "body": "Seats, helmets and electrics launch with evidence attached."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Spring cycling, summer touring and camping, back to school bikes, winter motoring and Christmas planned well ahead rather than reactively."
+    "title": "British Season Sense",
+    "body": "Weather, school terms and touring holidays drive the plan."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Return Codes Read Weekly",
+    "body": "Every wrong fit points to a data field we can repair."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after commission, tax, fulfilment and returns — less flattering, more useful."
+    "title": "No Borrowed Store Promises",
+    "body": "Fitting and collection are claimed only when contracted."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Halfords alongside Amazon UK, eBay UK, other motoring and cycling retail and your own store, with catalogue and pricing kept in harmony."
+    "title": "Your Data Stays Yours",
+    "body": "Fitment master, compliance files and trading history documented for your team."
   }
 ];
 
@@ -614,7 +614,7 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Vehicle accessories brand",
+    "name": "Illustrative: Vehicle accessories brand",
     "sub": "Halfords — motoring",
     "img": "/images/uk-ind-auto.webp",
     "alt": "A mechanic in overalls working on an engine in a garage",
@@ -639,7 +639,7 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Cycling equipment seller",
+    "name": "Illustrative: Cycling equipment seller",
     "sub": "Halfords — cycling",
     "img": "/images/aus-ind-auto.webp",
     "alt": "A technician servicing a car engine at a workbench",
@@ -664,7 +664,7 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Winter motoring range",
+    "name": "Illustrative: Winter motoring range",
     "sub": "Halfords — seasonal motoring",
     "img": "/images/can-ind-auto.webp",
     "alt": "A mechanic leaning over an open engine bay in a workshop",
@@ -732,8 +732,8 @@ export default function HalfordsSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Halfords Seller Management</Pill>
-              <h1>Halfords Marketplace Seller Management for Motoring & Cycling Brands</h1>
-              <p className="lead">Halfords is where UK motorists and cyclists go when the part has to be right — batteries, brakes, roof boxes, bikes, child seats and the tools to fit them — and its marketplace adds selected third-party ranges to that trust. In motoring, a vague listing is not a marketing problem, it is a wrong-part, safety and returns problem. We build fitment data, compliance evidence and seasonal trading around getting it right first time.</p>
+              <h1>Halfords Seller Management for UK Motoring and Cycling Brands</h1>
+              <p className="lead">Halfords marketplace seller management is a fitment discipline before it is a marketing one. A driver in Leeds needs brake pads for a particular engine; a parent in Bristol needs an i-Size seat or a bike their child can actually reach the ground on. As a Halfords marketplace agency we build the partner case, compatibility data, safety evidence and bulky delivery that earn a place beside a retailer Britons already trust with cars and bikes.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Halfords seller challenges we solve</h2>
-            <p className="lead">Halfords rewards brands that fit its customers and can meet its service standards in the United Kingdom. Most stalled sellers have a readiness, catalogue or fulfilment problem long before price is the issue.</p>
+            <h2>Where Halfords sellers come unstuck</h2>
+            <p className="lead">Most failures are visible in the returns bay: the wrong trim, a roof bar that ignores a panoramic roof, a helmet with no size guidance. Price is rarely the first problem.</p>
           </div>
           <div className="hal-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Halfords services</h2>
-            <p className="lead">Eight services covering the whole Halfords operation. Readiness, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <h2>Halfords marketplace services</h2>
+            <p className="lead">Partner readiness through to seasonal trading, sequenced so compliance and fitment are settled before campaign money is discussed.</p>
           </div>
           <div className="hal-services-grid">
             {services.map((sv) => (
@@ -832,8 +832,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and delivery reliability are the two things that most often hold a seller back.</p>
+            <h2>Running the partner account day to day</h2>
+            <p className="lead">Fitment questions, carrier exceptions and stock for weather-driven lines, handled on a weekly rhythm your warehouse can keep.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="hal-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Halfords.</p>
@@ -847,8 +847,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because Halfords standards and comparison with established ranges both judge the listing before the shopper does.</p>
+            <h2>Listings built around vehicles, riders and jobs</h2>
+            <p className="lead">Halfords shoppers filter by car, wheel size, voltage and child height. Catalogue fields therefore do more selling than adjectives ever will.</p>
           </div>
           <div className="hal-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function HalfordsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hal-closing">On many ranges we review, most listings never explain compatibility, fitting requirements, delivery and returns. Fixing that is usually free conversion and fewer complaints.</p>
+          <p className="hal-closing">A listing that states its exclusions usually converts better than a longer one that promises universal fit — and it generates far fewer parcels travelling backwards.</p>
         </div>
       </section>
 
@@ -869,8 +869,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Halfords search &amp; organic visibility</h2>
-            <p className="lead">Halfords discovery mixes site search, category browsing, campaigns and seasonal moments. Keywords alone address one of four.</p>
+            <h2>Being found by registration, model and size</h2>
+            <p className="lead">Search here begins with a car or a rider, not a brand slogan. We structure titles and attributes for that behaviour.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="hal-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -884,8 +884,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Halfords advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers on Halfords centre on campaigns, seasonal events and sponsored visibility where eligible. Timing them to the the United Kingdom calendar matters more than spend.</p>
+            <h2>Campaigns timed to British weather</h2>
+            <p className="lead">De-icer after the frost is clearance. We fund offers around cold snaps, touring holidays, school terms and Christmas bikes, within whatever retail media your agreement permits.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="hal-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -899,8 +899,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when your line sits beside established Halfords ranges. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography that proves the variant</h2>
+            <p className="lead">Connectors, brackets, treads and dimensions, shot so a motorist can tell front from rear and left from right on a phone.</p>
           </div>
           <div className="hal-tiles-grid">
             {creativeTiles.map((t) => (
@@ -928,8 +928,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Halfords, delivery clarity, price and trust do much of the selling.</p>
+            <h2>Conversion is confidence that it fits</h2>
+            <p className="lead">Halfords owns checkout; we own everything that makes a driver certain enough to reach it.</p>
           </div>
           <div className="hal-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function HalfordsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hal-closing hal-closing-navy">A brand that only trades on campaigns quietly trains shoppers to wait. Building full-price visibility with UK motorists and cyclists who need the right part first time is often worth more than deeper discounts.</p>
+          <p className="hal-closing hal-closing-navy">Discounts cannot repair doubt about fitment. Certainty, a complete job basket and a believable delivery date are worth more than another ten percent.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Service levels, returns and safety watch</h2>
+            <p className="lead">Wrong-fit rates, damaged bulky cartons and unanswered safety questions are the numbers that decide whether a curated partner stays welcome.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The calendar concentrates around spring cycling, summer touring and camping, back to school bikes, winter motoring and Christmas. Planning range, stock and carrier capacity around them decides a large share of the year.</p>
+            <h2>Winter motoring, summer touring, school bikes</h2>
+            <p className="lead">Demand follows the forecast and the school calendar. Stock and carrier capacity have to be committed while the weather is still unremarkable.</p>
           </div>
           <div className="hal-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function HalfordsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hal-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating summer touring and winter motoring as a normal week is the common mistake.</p>
+          <p className="hal-closing">Treating January batteries or July roof boxes as ordinary weeks is how good ranges run out at the exact moment Britain needs them.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Halfords growth process</h2>
-            <p className="lead">Six steps. Readiness, category fit and catalogue quality sit at the front, because nothing else can start until products are approved, compliant and shoppable.</p>
+            <h2>From partner case to road-ready range</h2>
+            <p className="lead">Six stages, beginning with whether Halfords needs your assortment at all.</p>
           </div>
           <div className="hal-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function HalfordsSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="hal-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="hal-closing">We would rather narrow a range to the lines that fit the shelf than upload a feed and hope a buyer finds the good parts.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Halfords services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Pick the job you need done</h2>
+            <p className="lead">Partner entry, fewer wrong fits, or a cycling range that sells through in season — most brands should start with one.</p>
           </div>
           <div className="hal-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Halfords</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why motoring brands work with us</h2>
+            <p className="lead">Fitment, safety and bulky-delivery discipline, stated plainly enough to audit.</p>
           </div>
           <div className="hal-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Halfords results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for motoring parts and accessories, cycling, child travel, tools, camping and car care in the United Kingdom — directional outcomes, not guaranteed results. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Halfords engagement patterns</h2>
+            <p className="lead">Three illustrative patterns from motoring accessories, cycling and winter lines — directional examples, never guaranteed results or invented statistics.</p>
           </div>
           <div className="hal-case-grid">
             {cases.map((c) => (
@@ -1132,7 +1132,7 @@ export default function HalfordsSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Halfords FAQs</h2>
+            <h2>Halfords seller FAQs</h2>
             <p className="lead">Eight questions that come up in most Halfords conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -1142,8 +1142,8 @@ export default function HalfordsSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section hal-page final-cta-blue hal-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Halfords</h2>
-          <p className="lead">Book a Halfords audit. We will review readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Is your range right for the Halfords shelf?</h2>
+          <p className="lead">Send the assortment and we will review category gap, fitment data, safety files, UK delivery and sterling margin, then name the first two repairs — including if the honest answer is to sell elsewhere first.</p>
           <div className="btn-row hal-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Halfords audit

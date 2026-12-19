@@ -6,29 +6,29 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "ExpandCart Agency | Arabic Store Management & Growth",
-  description: "ExpandCart agency for MENA brands: Arabic RTL stores, local gateways, cash on delivery, couriers, SEO and ads — with honest ceilings versus Shopify, Salla and Zid.",
+  title: "ExpandCart Agency | Arabic RTL Stores for MENA Brands",
+  description: "ExpandCart agency for MENA brands: Arabic RTL stores, mada and regional gateways, COD control, couriers, ZATCA-aware records and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/expandcart-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/expandcart-agency/", siteName: "Dazzle Commerce",
-    title: "ExpandCart Agency | Arabic Store Management & Growth", description: "ExpandCart agency for MENA brands: Arabic RTL stores, local gateways, cash on delivery, couriers, SEO and ads — with honest ceilings versus Shopify, Salla and Zid.",
+    title: "ExpandCart Agency | Arabic RTL Stores for MENA Brands", description: "ExpandCart agency for MENA brands: Arabic RTL stores, mada and regional gateways, COD control, couriers, ZATCA-aware records and growth.",
   },
   twitter: {
-    card: "summary_large_image", title: "ExpandCart Agency | Arabic Store Management & Growth", description: "ExpandCart agency for MENA brands: Arabic RTL stores, local gateways, cash on delivery, couriers, SEO and ads — with honest ceilings versus Shopify, Salla and Zid.",
+    card: "summary_large_image", title: "ExpandCart Agency | Arabic RTL Stores for MENA Brands", description: "ExpandCart agency for MENA brands: Arabic RTL stores, mada and regional gateways, COD control, couriers, ZATCA-aware records and growth.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 
 const faqs: Faq[] = [
-  { q: "What is ExpandCart, and who is it for?", a: "ExpandCart is a hosted eCommerce platform built for the Middle East and North Africa, with Arabic right-to-left storefronts, multi-language and multi-currency selling, and regional payment and shipping integrations. It suits MENA SMBs that want local plumbing included rather than assembled on a global platform." },
-  { q: "How much does ExpandCart cost in general?", a: "Generally a subscription that varies by plan, plus gateway charges, cash-on-delivery and courier costs, paid apps or themes, domain and your tax and invoicing costs. Plans change, so we model total cost at your order mix — COD share included — rather than quoting a headline price here." },
-  { q: "Does ExpandCart bring me customers?", a: "No. It is your storefront, not a marketplace like noon or Amazon. Traffic comes from search, social, WhatsApp, email and your reputation. You keep the customer and the data; you must earn the visit." },
-  { q: "How do you handle cash on delivery?", a: "As a controlled system: order confirmation by phone or WhatsApp, address checks, refusal tracking by city and campaign, and gentle incentives to prepay where margin allows. COD is a MENA reality; unmeasured COD is a choice." },
-  { q: "Is Arabic RTL really handled properly?", a: "The platform supports it; stores often waste it. We write and proof Arabic copy, check RTL layout, numerals, forms and checkout on phones, and keep Arabic and English catalogues in step rather than letting one rot." },
-  { q: "What about VAT and e-invoicing?", a: "Obligations differ by country — VAT registration, e-invoicing in markets that mandate it, and record-keeping remain yours. We configure taxes and documents to your adviser's position and never claim the platform has made you compliant." },
-  { q: "ExpandCart, Salla, Zid or Shopify?", a: "Salla and Zid are very strong in Saudi Arabia; ExpandCart covers the wider region, Egypt included, with multi-country selling in mind. Shopify offers the deepest ecosystem and customisation, with more local assembly and cost. Your country decides, and we say so plainly." },
-  { q: "Can I sell across several MENA countries?", a: "Yes, but each country is an operation: gateways, couriers, COD behaviour, taxes, customs and pricing. We launch one market properly, then clone what worked — not five half-stores at once." },
+  { q: "How to start an ExpandCart store?", a: "Choose a plan, register the business details for your country, connect a domain, load an Arabic-first catalogue, then configure the parts global templates forget: local gateways, cash on delivery rules, courier zones, VAT and WhatsApp support. Launch in one country properly before cloning prices across the Gulf." },
+  { q: "What does ExpandCart cost in general?", a: "A subscription that varies by plan, plus gateway fees, COD collection and refusal losses, couriers, domain, any paid theme or app, and accounting. In Egypt the courier and refused parcels often matter more than the subscription; we model cost per delivered order in EGP, SAR or AED." },
+  { q: "Who is ExpandCart actually for?", a: "MENA small and mid-sized brands that need Arabic RTL, regional payments and couriers without assembling them on Shopify. It is less compelling for a Saudi-only store that Salla or Zid serves natively, or for complex custom checkout." },
+  { q: "Does ExpandCart supply customers?", a: "No. noon and Amazon rent you demand; ExpandCart gives you the shop. Instagram, TikTok, Snapchat, Google, WhatsApp and email have to bring people, which is why traffic planning starts with the build." },
+  { q: "How do you stop COD refusals eating margin?", a: "Confirmation by WhatsApp or phone, address landmarks, refusal history by city and campaign, deposits or prepay incentives where the market accepts them, and pausing ad sets that generate orders nobody accepts." },
+  { q: "Which payments matter by country?", a: "mada and Apple Pay in Saudi Arabia, cards and Fawry-style options in Egypt, KNET in Kuwait, Tabby or Tamara where instalments fit the basket — availability depends on your gateway and licence, so we verify before promising." },
+  { q: "What about ZATCA, VAT and e-invoicing?", a: "Saudi e-invoicing, Egyptian tax records and Gulf VAT remain your obligations. We configure store taxes and document flows to your adviser's position; software alone does not make a business compliant." },
+  { q: "ExpandCart, Salla, Zid or Shopify?", a: "Salla and Zid are formidable inside Saudi Arabia. ExpandCart earns its place across Egypt and several MENA markets. Shopify wins on ecosystem and customisation, at more assembly and cost. Country first, platform second." },
 ];
 
 const heroStats = [
@@ -39,9 +39,9 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Arabic first where your buyers are Arabic first: RTL layout, numerals, copy and support checked by readers, not mirrored and hoped",
-  "Cash on delivery managed as a system — confirmation, address quality, refusal rates — not accepted as fate",
-  "Honest platform advice versus Salla, Zid and Shopify for your specific country, not the region in general",
+  "Arabic written and proofed as the first language, with RTL forms, numerals and checkout tested on phones",
+  "Cash on delivery run as a confirmation and refusal system, city by city",
+  "Country-by-country gateways, couriers and tax — Cairo is not Riyadh with a currency switch",
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -64,117 +64,117 @@ const problems: ProblemCard[] = [
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { num: "01", icon: "fa-solid fa-gears", title: "ExpandCart Management", href: "/ecommerce-management/", body: "Catalogue, orders, payments, shipping and support run weekly for Egyptian, Saudi, Emirati, Kuwaiti and wider MENA SMB brands, documented rather than improvised." },
-  { num: "02", icon: "fa-solid fa-bullhorn", title: "ExpandCart Marketing", href: "/ecommerce-marketing/", body: "Traffic you own: Google in Arabic and English, Instagram, TikTok, Snapchat where it matters, WhatsApp and email, planned as one system because ExpandCart brings no buyers of its own." },
-  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "ExpandCart SEO", href: "/ecommerce-seo/", body: "Product, category and guide content in the language your buyers search in, within the platform's real SEO controls — and honest about those limits." },
-  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "PPC & Paid Advertising", href: "/ecommerce-ppc/", body: "Search and social ads judged on delivered, kept orders and margin, never on clicks or order counts alone." },
-  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "ExpandCart CRO", href: "/conversion-rate-optimization/", body: "Product pages, payment presentation, shipping clarity and checkout tested on the phones your buyers actually use." },
-  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "Email & Retention", href: "/email-retention-marketing/", body: "Email and messaging lists you own, repeat-purchase flows and win-back, so every sale is not bought again." },
-  { num: "07", icon: "fa-solid fa-code", title: "ExpandCart Setup & Configuration", href: "/ecommerce-development/", body: "Theme, payments, shipping, taxes, tracking and integrations configured inside hosted limits, with Arabic right-to-left storefronts beside English, multi-currency and multi-language selling, regional gateways and couriers, and cash-on-delivery habits global platforms handle badly." },
-  { num: "08", icon: "fa-solid fa-camera", title: "Creative & Content", href: "/ecommerce-creative-content/", body: "Product photography, short video and copy written for the Middle East and North Africa, not translated supplier text." },
+  { num: "01", icon: "fa-solid fa-gears", title: "ExpandCart Store Build", href: "/ecommerce-management/", body: "Theme, domain, Arabic and English catalogue, taxes and tracking configured for one launch country." },
+  { num: "02", icon: "fa-solid fa-bullhorn", title: "MENA Payments Setup", href: "/ecommerce-marketing/", body: "Cards, mada, Apple Pay, KNET, Fawry-style options or BNPL where your gateway and licence allow, beside controlled COD." },
+  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "Courier and COD Operations", href: "/ecommerce-seo/", body: "Bosta, Aramex, SMSA or local carriers zoned by city, with confirmation scripts and refusal reporting." },
+  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "Arabic SEO", href: "/ecommerce-ppc/", body: "Category and product content in the dialect-aware Arabic buyers search, within ExpandCart's real SEO controls." },
+  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "Social and Search Ads", href: "/conversion-rate-optimization/", body: "Instagram, TikTok, Snapchat and Google judged on delivered orders, not cheap COD form fills." },
+  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "WhatsApp and Retention", href: "/email-retention-marketing/", body: "Order updates, repeat offers and support where MENA customers actually reply, with email as the owned backstop." },
+  { num: "07", icon: "fa-solid fa-code", title: "RTL Conversion Work", href: "/ecommerce-development/", body: "Product pages, size guidance, delivery promises and checkout tested right-to-left on mid-range phones." },
+  { num: "08", icon: "fa-solid fa-camera", title: "Multi-Country Expansion", href: "/ecommerce-creative-content/", body: "Egypt, Saudi, UAE or Kuwait added as separate operations with their own prices, couriers and tax." },
 ];
 
 type OpsCard = { icon: string; title: string; img: string; alt: string; items: string[] };
 
 const opsCards: OpsCard[] = [
-  { icon: "fa-solid fa-store", title: "Catalogue & Merchandising", img: "/images/ecommerce-web-design-category-template.webp", alt: "Laptop showing an online store category page with product cards", items: ["Products, variants and stock in one truth", "Copy and images written for local buyers", "Collections and search that find things", "Prices with fees and shipping inside them"] },
-  { icon: "fa-solid fa-credit-card", title: "Payments & Checkout", img: "/images/conversion-rate-optimization-hero.webp", alt: "Online checkout screen showing payment details and cart", items: ["Regional cards and wallets, local gateways, buy-now-pay-later where your market expects it, and cash on delivery controlled rather than feared", "Checkout tested on real phones", "Failed and abandoned payments followed up"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping & Support", img: "/images/ret-unbox.webp", alt: "Hands opening a cardboard delivery box lined with tissue paper", items: ["Regional courier rates, cash-on-delivery collection, address quality where postcodes do not save you, and delivery promises by city", "Dispatch and returns documented", "Support where buyers actually message"] },
-  { icon: "fa-solid fa-chart-column", title: "Reporting", img: "/images/tlm-dashboard.webp", alt: "Laptop showing a dark analytics dashboard with world map and charts", items: ["Margin per delivered order", "Traffic and conversion by channel", "Repeat buyers and list growth"] },
+  { icon: "fa-solid fa-store", title: "Catalogue in Two Languages", img: "/images/ecommerce-web-design-category-template.webp", alt: "Arabic product page on a phone for an ExpandCart store", items: ["Arabic first, English kept in step", "Sizes, fabrics and ingredients localised", "Stock shared without overselling", "Prices set per country, not converted blindly"] },
+  { icon: "fa-solid fa-credit-card", title: "Payments and COD", img: "/images/conversion-rate-optimization-hero.webp", alt: "Checkout showing regional payment choices", items: ["Gateways verified for your licence", "COD confirmation before dispatch", "Refusals coded by city and campaign"] },
+  { icon: "fa-solid fa-truck-fast", title: "Couriers and Addresses", img: "/images/ret-unbox.webp", alt: "Courier parcel prepared for a MENA delivery", items: ["Landmarks where postcodes do not pinpoint doors", "Capital and province promises separated", "Returns collected without a fight"] },
+  { icon: "fa-solid fa-chart-column", title: "Delivered-Order Reporting", img: "/images/tlm-dashboard.webp", alt: "Dashboard of delivered orders and refusal rates", items: ["Margin after courier and COD losses", "Ads judged on kept parcels", "Repeat buyers by country"] },
 ];
 
 type Lane = { labels: string[]; title: string; body: string; img: string; alt: string };
 
 const lanes: Lane[] = [
-  { labels: ["SEO", "Social", "Ads", "Email"], title: "Traffic", img: "/images/ecommerce-seo-hero.webp", alt: "Search analytics charts on a laptop screen", body: "ExpandCart is your store, not a marketplace, so Google in Arabic and English, Instagram, TikTok, Snapchat where it matters, WhatsApp and email must be built deliberately — and measured to delivered orders." },
-  { labels: ["Product page", "Payments", "CRO"], title: "Conversion", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Laptop showing an online checkout page beside a coffee cup on a wooden desk", body: "Local payment presentation, honest shipping and trust signals for the Middle East and North Africa, tested rather than assumed." },
-  { labels: ["Email", "Messaging", "Repeat"], title: "Retention", img: "/images/ret-email.webp", alt: "Close-up of a smartphone showing an email inbox", body: "Lists you own, repeat offers and service that earns the second order, because rented traffic only gets dearer." },
+  { labels: ["Instagram", "TikTok", "Snapchat", "Google"], title: "Demand You Must Create", img: "/images/ecommerce-seo-hero.webp", alt: "Arabic social content planned for an ExpandCart store", body: "ExpandCart brings no marketplace crowd. Arabic content, creators, search and WhatsApp broadcasts build the visit, and every campaign is read through to parcels customers actually accepted." },
+  { labels: ["RTL page", "Local payments", "COD trust"], title: "Converting in Arabic", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Right-to-left product page on a mobile phone", body: "Clear Arabic copy, familiar payment marks, delivery dates by city and a confirmation step that feels like service rather than suspicion." },
+  { labels: ["WhatsApp", "Email", "Ramadan"], title: "Repeat Orders", img: "/images/ret-email.webp", alt: "Customer message thread beside packaged orders", body: "Lists you own, Ramadan and White Friday calendars, and replenishment offers timed to how households in Cairo, Riyadh and Dubai actually buy." },
 ];
 
 const buildItemsA = [
-  "ExpandCart setup or rebuild — plan, theme, domain, taxes and records reviewed first",
-  "Payments configured for the Middle East and North Africa: regional cards and wallets, local gateways, buy-now-pay-later where your market expects it, and cash on delivery controlled rather than feared",
-  "Shipping set on reality: regional courier rates, cash-on-delivery collection, address quality where postcodes do not save you, and delivery promises by city",
-  "Tax and invoicing aligned to your adviser: VAT registration and invoicing where it applies, e-invoicing obligations in markets that require them, and records that remain yours",
-  "Catalogue, variants, stock and search built for phones first",
+  "Plan, domain and theme chosen for Arabic RTL performance on phones",
+  "Gateways tested with real transactions in the launch currency",
+  "Courier zones, COD fees and refusal rules written before ads",
+  "VAT, ZATCA or Egyptian records aligned with your adviser",
+  "Catalogue, variants and search built in Arabic first",
 ];
 
 const buildItemsB = [
-  "Analytics, ad tracking and consent connected and tested",
-  "Email, messaging and customer lists in your name from day one",
-  "Returns, refunds and support processes documented",
-  "Marketplace and social channels integrated with one stock discipline where they fit",
-  "A step-up plan ready for the ceiling: a smaller app, theme and developer ecosystem and bounded checkout customisation versus Shopify, and strong local rivals in Salla and Zid in Saudi Arabia",
+  "Analytics and ad pixels checked against delivered orders",
+  "WhatsApp number, support hours and reply scripts connected",
+  "Returns and exchange process priced into margin",
+  "noon or Amazon listings coordinated without stock lies",
+  "Exit plan documented if Salla, Zid or Shopify later fits better",
 ];
 
 const journeyLabels = [
-  "Discovery",
-  "Product page",
-  "Cart",
-  "Local checkout",
-  "Delivery",
+  "Arabic ad",
+  "RTL product page",
+  "WhatsApp confirm",
+  "Courier",
+  "Cash or card",
   "Repeat order",
 ];
 
 const conversionCards: { title: string; items: string[] }[] = [
-  { title: "Discovery", items: ["Search and social in the buyer's language", "Marketplaces used, not depended on", "List built alongside platforms"] },
-  { title: "Product Page", items: ["Local price, payment and shipping clarity", "Real photos, sizes and promises", "Trust signals buyers recognise"] },
-  { title: "Checkout", items: ["Methods your country actually uses", "No shipping surprises at the end", "Phones tested, not assumed"] },
-  { title: "After the Order", items: ["Dispatch and delivery communicated", "Returns handled without a fight", "Repeat purchase invited, not hoped for"] },
+  { title: "Discovery", items: ["Creators and search in local Arabic", "Marketplaces used for reach, not dependence", "WhatsApp list built from day one"] },
+  { title: "Product Page", items: ["Price, COD and delivery city clear", "Real sizes and fabric detail", "Reviews from the same country"] },
+  { title: "Checkout", items: ["mada, cards, wallets or COD as expected", "Address landmarks captured", "No surprise courier fee"] },
+  { title: "At the Door", items: ["Confirmation before dispatch", "Courier calls that succeed", "Exchange offered before refund"] },
 ];
 
 type StackCard = { icon: string; title: string; items: string[] };
 
 const stackCards: StackCard[] = [
-  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["Local gateways and methods", "Fraud and chargeback discipline", "Reconciliation that matches payouts"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping", items: ["Carrier rates and zones", "Labels and dispatch workflow", "Returns and refusal tracking"] },
-  { icon: "fa-solid fa-file-invoice", title: "Back Office", items: ["Invoicing and tax integrations", "Accounting and records", "Stock across channels"] },
-  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["Email and messaging lists", "Ads and tracking", "Reviews and loyalty where they fit"] },
-  { icon: "fa-solid fa-chart-simple", title: "Analytics", items: ["Margin per delivered order", "Channel and cohort reporting", "Data backups you own"] },
+  { icon: "fa-solid fa-credit-card", title: "Gateways", items: ["Regional cards and wallets", "BNPL where basket size justifies it", "Payout reconciliation by currency"] },
+  { icon: "fa-solid fa-truck-fast", title: "Couriers", items: ["City zones and COD collection", "Label and pickup workflow", "Refusal and return tracking"] },
+  { icon: "fa-solid fa-file-invoice", title: "Tax and Records", items: ["ZATCA or local e-invoicing flow", "VAT reports for your adviser", "Stock across store and marketplaces"] },
+  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["WhatsApp and email lists", "Arabic ad tracking", "Reviews and loyalty"] },
+  { icon: "fa-solid fa-chart-simple", title: "Analytics", items: ["Delivered margin by city", "Refusal rate by campaign", "Data exports you own"] },
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { num: "01", title: "Audit", body: "Store, payments, shipping, taxes, traffic, margins and list. You keep the document, whether or not ExpandCart is the right platform." },
-  { num: "02", title: "Size the Opportunities", body: "Leaks ranked by margin per delivered order, not by fashion." },
-  { num: "03", title: "Build the Strategy", body: "Twelve months of channels and seasons, ninety days detailed." },
-  { num: "04", title: "Implement", body: "Store, checkout and tracking rebuilt; we place real test orders before buyers do." },
-  { num: "05", title: "Measure & Optimize", body: "Delivered orders, margin, conversion and repeat rate, monthly." },
-  { num: "06", title: "Scale or Step Up", body: "Grow on ExpandCart — or migrate cleanly when the ceiling starts costing money." },
+  { num: "01", title: "Country Audit", body: "Licence, gateways, couriers, tax, catalogue and COD behaviour in the launch market." },
+  { num: "02", title: "Margin per Parcel", body: "Subscription, gateway, courier, refusals and ads in one delivered-order number." },
+  { num: "03", title: "Arabic Build", body: "Store, content and confirmation scripts written for local buyers." },
+  { num: "04", title: "Test Orders", body: "Card, COD, a province address and a return, placed before customers do." },
+  { num: "05", title: "Trade the Calendar", body: "Ramadan, Eid, White Friday and payday rhythms staffed and stocked." },
+  { num: "06", title: "Add Countries Slowly", body: "A second market only when the first delivers profitably." },
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
-  { goal: "Launch properly in the Middle East and North Africa", fit: "Payments, shipping, taxes and catalogue right before ad spend." },
-  { goal: "Fix checkout conversion", fit: "Local methods, shipping clarity and phone testing." },
-  { goal: "Escape marketplace dependence", fit: "Discovery there, margin and customers in your store." },
-  { goal: "Make social selling a system", fit: "Catalogue, stock and confirmation behind the content." },
-  { goal: "Know your real margin", fit: "Fees, shipping, returns and ads in one number." },
-  { goal: "Build repeat buyers", fit: "Lists you own and retention flows." },
-  { goal: "Prepare for peak season", fit: "Stock, promises and support sized to the peak." },
-  { goal: "Decide ExpandCart or the step up", fit: "Ceilings, cost and control compared honestly." },
+  { goal: "Launch in Egypt", fit: "Arabic store, Fawry-style payments, Bosta-style courier logic and COD control." },
+  { goal: "Sell into Saudi Arabia", fit: "mada, ZATCA records and an honest Salla comparison." },
+  { goal: "Cut COD refusals", fit: "Confirmation, address quality and campaign-level refusal data." },
+  { goal: "Escape Instagram DMs", fit: "Catalogue, stock and payments behind the content." },
+  { goal: "Know delivered margin", fit: "Courier and refused parcels inside the number." },
+  { goal: "Prepare for Ramadan", fit: "Stock, support hours and delivery cut-offs moved early." },
+  { goal: "Open a second country", fit: "New prices, couriers and tax, not a currency toggle." },
+  { goal: "Decide the platform ceiling", fit: "ExpandCart, Salla, Zid or Shopify costed plainly." },
 ];
 
 const whyUs: StackCard[] = [
-  { icon: "fa-solid fa-earth-americas", title: "Local First", items: [] },
-  { icon: "fa-solid fa-store", title: "Own-Traffic Honesty", items: [] },
-  { icon: "fa-solid fa-percent", title: "Margin Maths", items: [] },
-  { icon: "fa-solid fa-envelope", title: "List Ownership", items: [] },
-  { icon: "fa-solid fa-file-invoice", title: "Tax-Aware", items: [] },
-  { icon: "fa-solid fa-scale-balanced", title: "Honest Ceilings", items: [] },
-  { icon: "fa-solid fa-people-group", title: "Specialists, One Owner", items: [] },
-  { icon: "fa-solid fa-chart-column", title: "Transparent Reporting", items: [] },
+  { icon: "fa-solid fa-earth-americas", title: "Arabic First", items: [] },
+  { icon: "fa-solid fa-store", title: "COD Measured", items: [] },
+  { icon: "fa-solid fa-percent", title: "Country by Country", items: [] },
+  { icon: "fa-solid fa-envelope", title: "Gateway Realism", items: [] },
+  { icon: "fa-solid fa-file-invoice", title: "Courier Maths", items: [] },
+  { icon: "fa-solid fa-scale-balanced", title: "WhatsApp Native", items: [] },
+  { icon: "fa-solid fa-people-group", title: "Tax-Aware", items: [] },
+  { icon: "fa-solid fa-chart-column", title: "Honest Ceilings", items: [] },
 ];
 
 const whyUsBodies = [
-  "Payments, shipping, language and tax for the Middle East and North Africa, not a translated template.",
-  "A storefront brings no buyers; we build the traffic plan with the store.",
-  "Fees, shipping, returns and ads totalled per delivered order.",
-  "Customers reachable without any platform's permission.",
-  "Invoicing and records aligned to your adviser, never assumed handled.",
-  "Salla and Zid are formidable in Saudi Arabia; Shopify is the global ceiling — and we will say when to move.",
-  "One lead for store, traffic and retention.",
-  "Delivered orders, margin and repeat rate monthly.",
+  "RTL proofed by readers, not mirrored and hoped.",
+  "Refusals coded by city, campaign and product.",
+  "Cairo, Riyadh and Dubai get separate operations.",
+  "Methods verified for your licence before promises.",
+  "Delivered parcels, not order counts, drive decisions.",
+  "Support where customers already message.",
+  "ZATCA and VAT aligned with your adviser.",
+  "Salla, Zid or Shopify recommended when they fit better.",
 
 ];
 
@@ -219,8 +219,8 @@ export default function ExpandCartAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">ExpandCart Agency</Pill>
-              <h1>An ExpandCart Agency for Arabic and MENA Brands</h1>
-              <p className="lead">Store build, management, SEO, paid media and conversion work for ExpandCart merchants across the Middle East and North Africa — Arabic right-to-left selling, local gateways, cash on delivery and couriers done properly, not bolted on.</p>
+              <h1>An ExpandCart Agency for Arabic-First MENA Brands</h1>
+              <p className="lead">ExpandCart agency work for merchants in Egypt, Saudi Arabia, the UAE and Kuwait: Arabic RTL stores, mada and regional gateways, cash on delivery that is confirmed rather than feared, and couriers zoned by city. The platform supplies local plumbing; we supply traffic, margin discipline and honest advice versus Salla, Zid and Shopify.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -270,8 +270,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>ExpandCart challenges we solve</h2>
-            <p className="lead">ExpandCart gives you the store and the local plumbing. It does not bring buyers, price your margins, confirm your orders or keep your records straight. Those are the problems we are hired for in the Middle East and North Africa.</p>
+            <h2>Where MENA stores leak money</h2>
+            <p className="lead">An English store flipped sideways, COD parcels refused in the provinces, Ramadan met with ordinary stock. The leaks are local, so the repairs must be.</p>
           </div>
           <div className="exc-prob-grid">
             {problems.map((p) => (
@@ -296,8 +296,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our ExpandCart services</h2>
-            <p className="lead">Eight services across the store. Each links to the specialist page; this page is about how they behave when local payments, shipping and language decide the sale.</p>
+            <h2>ExpandCart services</h2>
+            <p className="lead">Build, payments, couriers, Arabic SEO and retention — sequenced around delivered orders.</p>
           </div>
           <div className="exc-services-grid">
             {services.map((s) => (
@@ -319,8 +319,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>ExpandCart store management</h2>
-            <p className="lead">Catalogue, payments, shipping, support and reporting — documented weekly work for the Middle East and North Africa, not improvisation in chat.</p>
+            <h2>Running the store each week</h2>
+            <p className="lead">Catalogue in two languages, confirmation calls, courier exceptions and refusal rates, visible in one report.</p>
           </div>
           <div className="exc-ops-grid">
             {opsCards.map((c) => (
@@ -348,8 +348,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>ExpandCart marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. You must create the traffic, the store must convert it in the buyer's language and payment habits, and retention decides whether margin compounds.</p>
+            <h2>Traffic, RTL conversion and repeat orders</h2>
+            <p className="lead">ExpandCart is not noon. Demand must be created in Arabic, converted on phones and kept through WhatsApp.</p>
           </div>
           <div className="exc-lanes-grid">
             {lanes.map((lane) => (
@@ -391,8 +391,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>ExpandCart setup &amp; configuration</h2>
-            <p className="lead">Hosted software with real strengths — Arabic right-to-left storefronts beside English, multi-currency and multi-language selling, regional gateways and couriers, and cash-on-delivery habits global platforms handle badly — and real limits: a smaller app, theme and developer ecosystem and bounded checkout customisation versus Shopify, and strong local rivals in Salla and Zid in Saudi Arabia. We configure it well and keep domain, data, list and records yours.</p>
+            <h2>Setup for one country at a time</h2>
+            <p className="lead">Hosted software with genuine regional strengths and bounded customisation. We configure what it does well and name what it does not.</p>
           </div>
           <Image
             className="exc-build-img"
@@ -401,7 +401,7 @@ export default function ExpandCartAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="exc-build-intro">Ten areas we work in on ExpandCart. Payments, shipping, taxes and margin come first, because a beautiful store that loses money per parcel is not a business.</p>
+          <p className="exc-build-intro">Ten build areas, with gateways, couriers, tax and COD ahead of decoration.</p>
           <div className="exc-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -417,8 +417,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>ExpandCart CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks in local ways: missing payment methods, shipping surprises, unproofed language, delivery promises nobody believes. We measure delivered orders and margin, not clicks.</p>
+            <h2>Conversion right to left</h2>
+            <p className="lead">Forms, numerals, payment marks and address landmarks tested as an Arabic buyer experiences them.</p>
           </div>
           <div className="exc-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -456,8 +456,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>ExpandCart integrations &amp; tools</h2>
-            <p className="lead">The platform bundles the local basics, so gateways, carriers, invoicing, lists and honest reporting are where the value is added.</p>
+            <h2>Gateways, couriers and records</h2>
+            <p className="lead">The stack is regional: payment providers, carriers, e-invoicing and lists you own.</p>
           </div>
           <div className="exc-stack-grid">
             {stackCards.map((c) => (
@@ -467,7 +467,7 @@ export default function ExpandCartAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="exc-closing">Every engagement starts with an audit of payments, shipping, taxes, tracking and records — including what you could take with you if you stepped up.</p>
+          <p className="exc-closing">Every engagement begins by tracing a COD order from ad to doorstep, including the parcels that come back.</p>
         </div>
       </section>
 
@@ -478,8 +478,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our ExpandCart growth process</h2>
-            <p className="lead">Six steps. Margin per delivered order sits at the front, because order counts that refuse, return or charge back are not growth.</p>
+            <h2>From country audit to Ramadan</h2>
+            <p className="lead">Six stages, because a store that loses money per delivered parcel should not scale ads.</p>
           </div>
           <div className="exc-steps-grid">
             {steps.map((s) => (
@@ -490,7 +490,7 @@ export default function ExpandCartAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="exc-closing">The constraint is as often shipping, confirmation or stock as marketing. The audit treats them as one system.</p>
+          <p className="exc-closing">Often the constraint is confirmation staffing or courier zones, not creative. We audit the whole chain.</p>
         </div>
       </section>
 
@@ -501,8 +501,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>ExpandCart services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter — delivered, kept, profitable orders beat busy dashboards.</p>
+            <h2>Pick the country and the bottleneck</h2>
+            <p className="lead">Launch, refusals, or a second market — one operation at a time.</p>
           </div>
           <div className="exc-compare-head">
             <h4>Your goal</h4>
@@ -527,8 +527,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your ExpandCart agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust, starting with local payments and margin.</p>
+            <h2>Why MENA brands work with us</h2>
+            <p className="lead">Arabic first, COD measured and platform ceilings stated plainly.</p>
           </div>
           <div className="exc-why-grid">
             {whyUs.map((w, i) => (
@@ -548,8 +548,8 @@ export default function ExpandCartAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>ExpandCart results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagements, labelled as such, with the baseline, the work and the kind of outcome we aim for — no invented precise statistics. Full write-ups on the case studies page.</p>
+            <h2>Illustrative ExpandCart patterns</h2>
+            <p className="lead">Three illustrative stores across Egypt, the Gulf and social selling — examples, not invented statistics.</p>
           </div>
           <div className="exc-case-grid">
             {cases.map((c) => (
@@ -623,8 +623,8 @@ export default function ExpandCartAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section exc-page final-cta-blue exc-cta">
         <div className="container">
-          <h2>Find out what your store is really keeping</h2>
-          <p className="lead">Book a ExpandCart audit. We will review traffic, payments, shipping, taxes, margins and your list, and tell you which two things to fix first — whether or not you hire us, and whether or not ExpandCart is still the right platform.</p>
+          <h2>What is your store keeping after refused parcels?</h2>
+          <p className="lead">Send a month of orders and courier invoices. We will review gateways, COD, cities, tax and traffic, then name the first two repairs.</p>
           <div className="btn-row exc-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a ExpandCart audit

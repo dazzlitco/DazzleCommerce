@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "VTEX Agency | Enterprise Commerce Management & Growth",
-  description: "VTEX agency for enterprise commerce: implementation support, storefront, OMS, marketplace and B2B operations, SEO, PPC, CRO and retention, run end to end.",
+  title: "VTEX Agency | Enterprise, Marketplace and B2B Commerce",
+  description: "VTEX agency for multi-store retail: IO and FastStore, OMS, marketplace, B2B, Pix and LatAm tax, managed operations and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/vtex-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/vtex-agency/",
     siteName: "Dazzle Commerce",
-    title: "VTEX Agency | Enterprise Commerce Management & Growth",
-    description: "VTEX agency for enterprise commerce: implementation support, storefront, OMS, marketplace and B2B operations, SEO, PPC, CRO and retention, run end to end.",
+    title: "VTEX Agency | Enterprise, Marketplace and B2B Commerce",
+    description: "VTEX agency for multi-store retail: IO and FastStore, OMS, marketplace, B2B, Pix and LatAm tax, managed operations and growth.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "VTEX Agency | Enterprise Commerce Management & Growth",
-    description: "VTEX agency for enterprise commerce: implementation support, storefront, OMS, marketplace and B2B operations, SEO, PPC, CRO and retention, run end to end.",
+    title: "VTEX Agency | Enterprise, Marketplace and B2B Commerce",
+    description: "VTEX agency for multi-store retail: IO and FastStore, OMS, marketplace, B2B, Pix and LatAm tax, managed operations and growth.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does VTEX cost?",
-    "a": "VTEX is priced as an enterprise platform, not a self-serve subscription. Pricing is quoted commercially and typically reflects your sales volume, stores, countries and the modules you use, on top of implementation, integration and ongoing development costs. There is no honest headline number we can publish for your case. What we can do is scope the total cost — licence, implementation partner, integrations, team — against the revenue the platform has to carry, and tell you plainly if a simpler platform would serve you better."
+    "q": "How to start with VTEX?",
+    "a": "With an enterprise sales and implementation process, not a credit-card trial: stores, countries, catalogue, OMS, marketplace or B2B scope, ERP and payment integrations, then a partner build on VTEX IO or FastStore. The architecture decisions made in discovery decide operating cost for years."
   },
   {
-    "q": "Why choose VTEX over Shopify Plus or Adobe Commerce?",
-    "a": "Usually for the combination of composable storefront, native order management, marketplace capability and B2B in one SaaS platform, with strong multi-store, multi-language and multi-currency support. Brands selling through their own store, third-party sellers and wholesale channels at once are the natural fit. The trade-off is cost and implementation effort: VTEX rewards a real programme with proper integration, and punishes treating it like a theme install."
+    "q": "What does VTEX cost in general?",
+    "a": "Typically a platform fee linked to scope and transaction volume, plus implementation, integrations, apps, payment costs and internal or agency operations. Brazilian tax, Pix and boleto, NF-e and local carriers belong in the model beside licence."
   },
   {
-    "q": "How long does a VTEX implementation take?",
-    "a": "Months, not weeks, for a serious build — discovery, storefront development, catalog and pricing configuration, ERP and payment integrations, OMS and fulfilment setup, testing and training. Timelines compress when scope is disciplined and expand when every legacy process must be replicated. We scope in phases so trading starts on a solid core rather than waiting for everything at once."
+    "q": "Who is VTEX right for?",
+    "a": "Retailers and brands with several stores, countries, sellers or B2B accounts — especially in Latin America, where VTEX grew up with Pix, instalments, complex tax and store pickup. A single small catalogue rarely needs it."
   },
   {
-    "q": "Can you take over a VTEX store another partner built?",
-    "a": "Yes. Onboarding starts with a documented audit: storefront architecture, app and integration inventory, catalog and pricing configuration, OMS and fulfilment setup, performance, and tracking reconciliation. You keep that document whether or not we continue together, and it tells us both what we actually inherited."
+    "q": "VTEX or commercetools?",
+    "a": "VTEX arrives with storefront tooling, OMS, marketplace and B2B in one SaaS estate. commercetools is a headless engine you compose around. Speed of operating breadth versus freedom of architecture is the honest trade."
   },
   {
-    "q": "Do we need VTEX IO development, or can we use a faster storefront approach?",
-    "a": "It depends on your team and roadmap. VTEX offers composable storefront options, and the right choice balances performance, development speed and how much custom experience you genuinely need. We recommend based on your catalog, markets and internal capability — not on which approach generates more billable development."
+    "q": "VTEX IO or FastStore?",
+    "a": "IO suits established VTEX storefronts and apps; FastStore is the newer composable frontend path. We assess team skills, performance, CMS needs and migration risk rather than rebuilding for fashion."
   },
   {
-    "q": "Can you migrate us to or from VTEX?",
-    "a": "Both directions. Migrations are scoped as projects with URL mapping and redirects per store and language, catalog and pricing data checks, customer and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves. Enterprise migrations fail on data and integrations more often than on design, so that is where the planning goes."
+    "q": "Can VTEX run our marketplace and stores together?",
+    "a": "Yes, that is a core strength: sellers, assortments, commissions and order routing beside your own retail. Governance — who may sell what, at what service level — is the hard part."
   },
   {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the VTEX account, the data, the domain, the ad accounts and the email platform, subject to your VTEX contract. We work under our own logins. If we part ways, our access is removed and everything stays with you, documented."
+    "q": "Can you take over a partner-built VTEX operation?",
+    "a": "Yes, after an audit of workspaces, apps, integrations, OMS rules, price tables and undocumented customisations. We stabilise releases before promising growth."
   },
   {
-    "q": "Is VTEX overkill for our size?",
-    "a": "Possibly, and we will say so. If you run one store, one market and straightforward fulfilment, a simpler platform will usually deliver the same revenue for a fraction of the total cost. VTEX earns its place when complexity is real: multiple stores or countries, marketplace sellers, B2B pricing, distributed inventory, or an OMS problem. The audit answers this before any commitment."
+    "q": "Is VTEX overkill for us?",
+    "a": "If one store, one country and standard checkout describe the next three years, probably. Shopify Plus will be simpler. We would rather say that in discovery than invoice enterprise complexity."
   }
 ];
 
@@ -88,9 +88,9 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Implementation scoped honestly — VTEX is an enterprise platform with enterprise pricing and timelines, not a weekend launch",
-  "Storefront, OMS, marketplace and B2B configured as one operation, not four disconnected projects",
-  "Reporting by store, channel and margin, so expansion decisions rest on numbers rather than enthusiasm"
+  "OMS, marketplace, B2B and multi-store scope designed as one operation, not four projects",
+  "Latin American reality included: Pix, boleto, instalments, NF-e, tax and store pickup where relevant",
+  "VTEX IO or FastStore chosen by team and performance, not by conference fashion"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -164,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "VTEX Management",
+    "title": "VTEX Implementation Support",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day store, catalog, merchandising and market management on a documented weekly rhythm."
+    "body": "Discovery, store and country architecture, catalogue and integration map with your SI or internal team."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
-    "title": "VTEX Marketing",
+    "title": "Storefront on IO or FastStore",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition and growth across search, paid, social, email and content, planned per store and channel."
+    "body": "Performance, CMS and merchandising built for traders who publish without a developer ticket."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "VTEX SEO",
+    "title": "OMS and Order Routing",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization in every language and store you sell in."
+    "body": "Warehouses, stores, pickup, sellers and carriers routed by cost, promise and stock truth."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "VTEX PPC & Paid Advertising",
+    "title": "Marketplace Operations",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds that are actually maintained."
+    "body": "Seller onboarding, assortment governance, commissions and service levels inside VTEX."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "VTEX CRO",
+    "title": "B2B Commerce",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, search, cart and checkout optimization, tested rather than assumed."
+    "body": "Account pricing, quotes, credit and reordering for trade customers beside retail."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "VTEX Email & Retention",
+    "title": "LatAm Payments and Tax",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing and automation by store and segment, so the second order is cheaper than the first."
+    "body": "Pix, boleto, cards in instalments, local gateways, NF-e and tax integrations with your advisers."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
-    "title": "VTEX Development",
+    "title": "Growth Across Stores",
     "href": "/ecommerce-development/",
-    "body": "Storefront development, integrations, OMS configuration and the performance work enterprise commerce demands."
+    "body": "SEO, retail media, CRM and CRO read by country, store and channel."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "VTEX Creative & Content",
+    "title": "Managed VTEX Operations",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and performance creative, localized properly rather than translated at the last minute."
+    "body": "Releases, apps, price tables and integrations watched after launch, when complexity actually arrives."
   }
 ];
 
@@ -224,47 +224,47 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Catalogue and Price Tables",
     "img": "/images/fsh-merchandising.webp",
-    "alt": "Folded shirt, wallet, glasses and accessories arranged as a flat lay",
+    "alt": "Multi-store catalogue and pricing workspace",
     "items": [
-      "Product, specification and pricing updates across stores",
-      "Categories and attributes kept to a defined taxonomy",
-      "Merchandising — collections, kits, accessories and cross-sells",
-      "Marketplace seller catalog governance and quality checks"
+      "Specifications shared, assortments local",
+      "Price tables by store and account",
+      "Promotions governed, not stacked blindly",
+      "Mercado Libre and channel feeds controlled"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Checkout and Payments",
     "img": "/images/bty-merchandising.webp",
-    "alt": "Skincare tubes, jars and a perfume bottle arranged on striped linen",
+    "alt": "Checkout showing Pix and instalment choices",
     "items": [
-      "Trade policies, price tables and promotions per store and channel",
-      "B2B pricing, credit and approval configuration",
-      "Content updates — pages, banners and navigation in each language"
+      "SmartCheckout habits tested",
+      "Pix, boleto and cards reconciled",
+      "Fraud rules by country"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "OMS & Fulfilment",
+    "title": "OMS and Fulfilment",
     "img": "/images/ecommerce-web-design-category-template.webp",
-    "alt": "Laptop showing an online store category page with product cards",
+    "alt": "Order routing across stores and warehouses",
     "items": [
-      "Inventory sources, docks and order-routing rules maintained",
-      "Carrier, pickup and delivery-promise configuration",
-      "Order exceptions, cancellations and returns monitored daily"
+      "Pickup and ship-from-store promises",
+      "Seller orders separated cleanly",
+      "Carrier cost inside routing"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Trading Reports",
     "img": "/images/ret-unbox.webp",
-    "alt": "Hands opening a cardboard delivery box lined with tissue paper",
+    "alt": "Dashboard by store country and seller",
     "items": [
-      "Sales by store, channel, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Margin by store and seller",
+      "OMS exceptions aged daily",
+      "Release and app inventory"
     ]
   }
 ];
@@ -275,88 +275,88 @@ const lanes: Lane[] = [
   {
     "labels": [
       "SEO",
-      "Google Ads",
-      "Meta Ads",
-      "Content"
+      "Retail media",
+      "CRM",
+      "Marketplace"
     ],
-    "title": "Traffic",
+    "title": "Demand Across the Estate",
     "img": "/images/ecommerce-creative-content-buying-guides.webp",
-    "alt": "Desktop monitor showing mobile content layouts in a bright office",
-    "body": "Qualified sessions in each market and channel you sell in, with category content written for that audience rather than translated as an afterthought."
+    "alt": "Store and marketplace demand planned together",
+    "body": "One catalogue can feed stores, sellers, B2B and Mercado Libre. We plan search, media and CRM by country so channels compound instead of cannibalising price."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "FastStore",
+      "CMS",
+      "Checkout"
     ],
-    "title": "Conversion",
+    "title": "Storefronts That Convert",
     "img": "/images/ecommerce-development-luxury-comforts-desktop.webp",
-    "alt": "Desktop monitor showing a furniture store product page with fabric options",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, site search and a checkout that shows delivery options early."
+    "alt": "Fast mobile storefront for a VTEX retailer",
+    "body": "Performance budgets, local payment presentation and merchandising traders control, tested in São Paulo traffic as well as a lab."
   },
   {
     "labels": [
-      "Email",
-      "SMS",
-      "Retention"
+      "Accounts",
+      "Pickup",
+      "Service"
     ],
-    "title": "Repeat Revenue",
+    "title": "Customers Who Return",
     "img": "/images/ecommerce-audit-seo.webp",
-    "alt": "Laptop showing search results for a gardening guide on a wooden desk",
-    "body": "Second and third orders won by store and segment, without paying for the click again — which is what makes enterprise platform maths work."
+    "alt": "Store pickup counter with online orders",
+    "body": "Accounts, pickup, easy returns and B2B reordering turn platform breadth into habit."
   }
 ];
 
 const buildItemsA = [
-  "VTEX implementation support — discovery, scoping and phased launch planning",
-  "Storefront development and customization with performance budgets",
-  "Multi-store, multi-language and multi-currency configuration",
-  "Migrations to and from Shopify Plus, Adobe Commerce and custom platforms",
-  "Marketplace seller onboarding, catalog governance and settlement setup"
+  "Stores, countries, languages and currencies mapped before design",
+  "ERP, WMS, tax and NF-e integrations inventoried with owners",
+  "Catalogue specifications and seller assortment rules agreed",
+  "OMS routing, pickup and carrier promises simulated",
+  "Payments tested: Pix, boleto, instalments and refunds"
 ];
 
 const buildItemsB = [
-  "B2B configuration — price tables, credit, approvals and sales-rep flows",
-  "API and system integrations — ERP, PIM, WMS, POS, CRM and payments",
-  "OMS design — inventory sources, routing rules, carriers and pickup",
-  "Performance optimization against Core Web Vitals and real device data",
-  "Release management, staging workflow, monitoring and incident response"
+  "IO or FastStore decision recorded with performance budgets",
+  "Apps audited; custom code only where configuration ends",
+  "Release, workspace and rollback discipline",
+  "Analytics by store, seller, country and channel",
+  "Trader training so CMS and promotions do not need developers"
 ];
 
-const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
+const journeyLabels = ["Country store", "Local checkout", "OMS routing", "Pickup or delivery", "Seller service", "Reorder"];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
-    "title": "Discovery",
+    "title": "Local Storefront",
     "items": [
-      "Navigation and menu structure per store",
-      "Site search and filtering that stays fast",
-      "Category page layout, content and sort logic"
+      "Language, currency and tax display right",
+      "Instalments shown where shoppers expect them",
+      "Pickup availability before checkout"
     ]
   },
   {
-    "title": "Product",
+    "title": "Checkout",
     "items": [
-      "Product page structure and content order",
-      "Specification, stock and delivery messaging",
-      "Trust elements — reviews, guarantees, returns promise"
+      "Pix and boleto without dead ends",
+      "Address and document fields by country",
+      "Fraud checks that do not punish good buyers"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Fulfilment Promise",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across B2C, B2B and marketplace items",
-      "Accessories and cross-sells that do not interrupt the flow"
+      "Store stock that is actually there",
+      "Seller lead times separated",
+      "Carrier dates by region"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "After Purchase",
     "items": [
-      "Checkout fields, payment options and delivery clarity per market",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per store, monitoring and documentation"
+      "Returns in store where offered",
+      "B2B reordering in minutes",
+      "Service messages in local language"
     ]
   }
 ];
@@ -366,47 +366,47 @@ type StackCard = { icon: string; title: string; items: string[] };
 const stackCards: StackCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Core VTEX",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "Catalogue, pricing and promotions",
+      "OMS and marketplace",
+      "B2B accounts"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
-    "title": "Analytics",
+    "title": "Frontend",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "VTEX IO or FastStore",
+      "CMS for traders",
+      "Performance budgets"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Operations",
+    "title": "Enterprise Systems",
     "items": [
-      "Inventory and order orchestration",
-      "Carriers, rates and labels",
-      "Fulfilment, pickup and 3PL connections"
+      "ERP and WMS",
+      "Tax and NF-e",
+      "PIM where catalogue scale needs it"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Channels",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "Mercado Libre and local marketplaces",
+      "Stores and pickup",
+      "Live shopping where it fits"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Data",
     "items": [
-      "CRM",
-      "ERP and PIM",
-      "Accounting and reconciliation"
+      "Margin by store and seller",
+      "Integration monitoring",
+      "Release history"
     ]
   }
 ];
@@ -416,123 +416,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalog, SEO, paid media, CRO and retention, plus storefront architecture, integrations and OMS setup. You keep the document either way."
+    "title": "Estate Audit",
+    "body": "Stores, sellers, OMS rules, apps, integrations and price tables mapped."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per store and channel, so sequencing is argued on evidence."
+    "title": "Architecture Decisions",
+    "body": "IO or FastStore, country model and integration owners recorded."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "Build in Slices",
+    "body": "Catalogue, checkout and OMS proven with real orders before every store."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with all development going through staging before it touches a live store."
+    "title": "Trader Enablement",
+    "body": "CMS, promotions and seller governance handed to operators."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by store and channel, plus what we learned and what changes."
+    "title": "Trade and Tune",
+    "body": "Routing, search and campaigns adjusted by country data."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add stores, sellers or B2B segments once the operation can carry them."
+    "title": "Add Models",
+    "body": "Marketplace, B2B or new countries once the core is stable."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on VTEX",
-    "fit": "Implementation support — scoping, storefront, catalog and integration setup, launch checklist and post-launch monitoring."
+    "goal": "Replace a legacy LatAm platform",
+    "fit": "Pix, tax, OMS and stores designed together."
   },
   {
-    "goal": "Sell in a new country",
-    "fit": "Multi-store expansion — store, language, currency, tax and carrier configuration with localized SEO from day one."
+    "goal": "Open a marketplace",
+    "fit": "Seller governance before seller recruitment."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "VTEX SEO — technical foundation, hreflang, category and product optimization in every store."
+    "goal": "Add B2B to retail",
+    "fit": "Account pricing and credit beside the consumer store."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Fix ship-from-store",
+    "fit": "Stock truth and routing rules repaired."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "VTEX CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Move to FastStore",
+    "fit": "Performance case and migration risk assessed."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by store, channel and segment."
+    "goal": "Enter Brazil or Mexico",
+    "fit": "Payments, tax and carriers localised properly."
   },
   {
-    "goal": "Fix order operations",
-    "fit": "OMS & fulfilment — inventory sources, routing rules, delivery promise and exception handling."
+    "goal": "Reduce app sprawl",
+    "fit": "Configuration first, custom code justified."
   },
   {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane, store and channel running on one plan, one forecast and one owner."
+    "goal": "Decide VTEX or Shopify Plus",
+    "fit": "Breadth and operating cost compared honestly."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "Estate Thinking",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "LatAm Native Detail",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "OMS Before Banners",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Seller Governance",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Frontend Pragmatism",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "Trader Enablement",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "Integration Owners",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Honest Overkill Test",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On VTEX these three are inseparable. Here they sit in one team, so the integration fix and the campaign change happen in the same week.",
-  "If VTEX is overkill for your operation, we will say so and recommend the simpler platform instead of selling the bigger programme.",
-  "We report contribution after ad spend and COGS, by store and channel — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, VTEX and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging, version control, code review and rollback. No changes made live on a Friday afternoon.",
-  "You own the account and the data. Reporting shows what we did, what it cost and what moved — including failures."
+  "Stores, sellers and B2B designed as one operation.",
+  "Pix, boleto, NF-e and instalments in the plan.",
+  "Routing rules decide margin after launch.",
+  "Assortment and service levels before recruitment.",
+  "IO or FastStore by evidence, not fashion.",
+  "Merchandisers publish without developer queues.",
+  "Every ERP and tax flow has a named owner.",
+  "Shopify Plus recommended when VTEX is too much."
 ];
 
 type CaseStudy = {
@@ -550,77 +550,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Casa Cocina Group",
-    "sub": "VTEX — kitchenware, three countries",
+    "name": "Illustrative: Brazilian Kitchen Retailer",
+    "sub": "VTEX — Brazil, Mexico and stores",
     "img": "/images/case-kitchenary.webp",
-    "alt": "Red enamel pots on a gas hob in a bright kitchen",
-    "challenge": "Three country stores on disconnected setups, with pricing and content drifting and no shared view of performance.",
-    "services": "VTEX management, SEO and development.",
-    "strategy": "Use the platform's multi-store structure properly — shared catalog governance with local pricing, content and carriers per country.",
-    "execution": "Store consolidation onto one VTEX operation, hreflang and category rebuild, feed and tracking reconciliation per store.",
-    "result": "Organic revenue up 34% across the three stores in eight months, with reporting finally comparable between countries.",
+    "alt": "Kitchen pots on a hob in a bright retail setting",
+    "challenge": "Pix, instalments and NF-e handled differently in each country, with store stock invisible online.",
+    "services": "Multi-store architecture, OMS and payments.",
+    "strategy": "Shared catalogue governance, local price tables, pickup and tax flows.",
+    "execution": "Routing simulated with warehouses and shop floors before rollout.",
+    "result": "Illustrative outcome: comparable reporting and promises stores could keep.",
     "metrics": [
       {
-        "value": "+34%",
-        "label": "Organic revenue"
+        "value": "Local",
+        "label": "Payments"
       },
       {
-        "value": "3",
-        "label": "Stores unified"
+        "value": "Pickup",
+        "label": "In OMS"
       },
       {
-        "value": "2.1s",
-        "label": "Mobile LCP"
+        "value": "Comparable",
+        "label": "Countries"
       }
     ]
   },
   {
-    "name": "Northline Supply",
-    "sub": "VTEX — B2B and B2C industrial supplies",
+    "name": "Illustrative: Industrial Supplier",
+    "sub": "VTEX — B2B beside retail",
     "img": "/images/case-studies-verdano-foods.webp",
-    "alt": "Shelves of jars and pouches of packaged goods in a shop",
-    "challenge": "Wholesale orders forced through a retail checkout, with price tables maintained in spreadsheets and constant order exceptions.",
-    "services": "B2B configuration, OMS design and management.",
-    "strategy": "Configure VTEX B2B properly — price tables, credit and approvals — and design OMS routing around real warehouse behaviour.",
-    "execution": "B2B storefront and approval flows, ERP price integration, inventory-source and routing-rule rebuild, exception dashboard.",
-    "result": "Manual order handling fell sharply, B2B repeat ordering moved online, and delivery promises became reliable enough to publish.",
+    "alt": "Packaged supplies on warehouse shelves",
+    "challenge": "Trade buyers phoning for account prices while retail checkout took the blame.",
+    "services": "B2B accounts, ERP pricing and routing.",
+    "strategy": "Credit, approvals and reordering built around warehouse behaviour.",
+    "execution": "Exception queue for split shipments and seller orders.",
+    "result": "Illustrative outcome: repeat trade orders moved online without spreadsheet prices.",
     "metrics": [
       {
-        "value": "-46%",
-        "label": "Manual orders"
-      },
-      {
-        "value": "+29%",
-        "label": "B2B repeat rate"
+        "value": "Accounts",
+        "label": "Priced"
       },
       {
         "value": "OMS",
-        "label": "Routing rebuilt"
+        "label": "Routed"
+      },
+      {
+        "value": "Reorder",
+        "label": "Online"
       }
     ]
   },
   {
-    "name": "Atelier Nord",
-    "sub": "VTEX — fashion marketplace",
+    "name": "Illustrative: Fashion Marketplace",
+    "sub": "VTEX — first-party plus sellers",
     "img": "/images/case-studies-lumen-atelier.webp",
-    "alt": "Rail of neutral-toned garments in a bright clothing studio",
-    "challenge": "Third-party sellers onboarded quickly with no catalog governance, so quality, pricing and delivery promises varied wildly.",
-    "services": "Marketplace operations, CRO and email & retention.",
-    "strategy": "Govern the seller catalog before growing it, then fix the customer experience across first-party and marketplace items.",
-    "execution": "Seller catalog standards and approval workflow, unified cart and delivery messaging, nine lifecycle flows by segment.",
-    "result": "Marketplace revenue grew with complaint rates down, and repeat purchase rate rose within two quarters.",
+    "alt": "Neutral garments on a studio rail",
+    "challenge": "Sellers recruited before assortment, delivery or returns rules existed.",
+    "services": "Seller governance and storefront CRO.",
+    "strategy": "Catalogue standards and service levels before more recruitment.",
+    "execution": "Unified delivery messaging and complaint coding by seller.",
+    "result": "Illustrative outcome: a marketplace customers could trust beside the host brand.",
     "metrics": [
       {
-        "value": "+38%",
-        "label": "Marketplace revenue"
+        "value": "Sellers",
+        "label": "Governed"
       },
       {
-        "value": "-21%",
-        "label": "Complaint rate"
+        "value": "Delivery",
+        "label": "Clear"
       },
       {
-        "value": "+24%",
-        "label": "Repeat rate"
+        "value": "Complaints",
+        "label": "Coded"
       }
     ]
   }
@@ -656,8 +656,8 @@ export default function VtexAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-chart-simple">VTEX Agency</Pill>
-              <h1>A VTEX Agency for Enterprise Commerce That Has Outgrown a Simple Storefront</h1>
-              <p className="lead">Management, marketing, development and creative for VTEX stores — built around what the platform is actually for: composable enterprise commerce with native OMS, marketplace and B2B capability, multi-store and multi-language selling, run by a team that owns both the trading and the technology.</p>
+              <h1>A VTEX Agency for Multi-Store, Marketplace and B2B Retail</h1>
+              <p className="lead">VTEX agency work for retailers whose problem is breadth: countries, stores, sellers, B2B accounts and an OMS routing orders between warehouses and shop floors. Born in Brazil, VTEX understands Pix, instalments, NF-e and pickup; we make that estate operable, from VTEX IO or FastStore storefronts to seller governance and managed releases.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -707,8 +707,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>VTEX challenges we solve</h2>
-            <p className="lead">VTEX gives you genuine enterprise capability — OMS, marketplace, B2B, multi-store — which also means every configuration choice has operational consequences. Most of what goes wrong is scope and integration decisions nobody consciously made.</p>
+            <h2>Enterprise breadth creates enterprise tangles</h2>
+            <p className="lead">A price table in one country, a routing rule in another, an app nobody owns. VTEX rarely fails for lack of features; it fails for lack of governance.</p>
           </div>
           <div className="vtx-prob-grid">
             {problems.map((p) => (
@@ -733,8 +733,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our VTEX services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on VTEX specifically.</p>
+            <h2>VTEX services across the estate</h2>
+            <p className="lead">Implementation support, storefront, OMS, marketplace, B2B and growth, sequenced around operations.</p>
           </div>
           <div className="vtx-services-grid">
             {services.map((s) => (
@@ -760,8 +760,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>VTEX store management</h2>
-            <p className="lead">Everything that has to happen every week, in every store and channel, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <h2>Operating stores, sellers and orders</h2>
+            <p className="lead">Catalogue, price tables, routing exceptions and releases watched every week.</p>
           </div>
           <div className="vtx-ops-grid">
             {opsCards.map((c) => (
@@ -793,8 +793,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>VTEX marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On VTEX the first lane has a head start most brands waste: one platform across stores, marketplace and B2B means each channel can be grown on its own terms instead of competing for disconnected budgets.</p>
+            <h2>Demand, storefronts and habit</h2>
+            <p className="lead">One estate should let stores, marketplace and B2B feed each other. We plan channels by country so they do.</p>
           </div>
           <div className="vtx-lanes-grid">
             {lanes.map((lane) => (
@@ -841,8 +841,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>VTEX development &amp; technology</h2>
-            <p className="lead">On VTEX the platform is SaaS, so the work is configuration, storefront and integration rather than servers — planned around the operation the business has to run commercially.</p>
+            <h2>Configuration, frontend and integrations</h2>
+            <p className="lead">VTEX is SaaS: the work is architecture, IO or FastStore, ERP and tax flows — not servers.</p>
           </div>
           <Image
             className="vtx-build-img"
@@ -851,7 +851,7 @@ export default function VtexAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="vtx-build-intro">Ten areas we work in on VTEX. The integration map and the OMS design are where most engagements start, because they are usually where cost and operational risk quietly accumulate.</p>
+          <p className="vtx-build-intro">Ten areas, beginning with the integration map and OMS design where cost hides.</p>
           <div className="vtx-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -871,8 +871,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>VTEX CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and on a multi-store operation it leaks in several markets and channels at once. We measure which step and which store leaks most before changing anything.</p>
+            <h2>Conversion by country and channel</h2>
+            <p className="lead">Instalments in Brazil, pickup in Mexico, account pricing for trade: each storefront leaks locally.</p>
           </div>
           <div className="vtx-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -913,8 +913,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>VTEX apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every app and integration is a data flow to maintain and a contract to renew.</p>
+            <h2>Apps and integrations, kept small</h2>
+            <p className="lead">Every app is a data flow and a renewal. Configuration first, custom code with a reason.</p>
           </div>
           <div className="vtx-stack-grid">
             {stackCards.map((c) => (
@@ -924,7 +924,7 @@ export default function VtexAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="vtx-closing">Every engagement starts with an integration and app audit. Across recent VTEX stores we have taken on, consolidation typically removes duplicate tools and fragile custom flows with no loss of function.</p>
+          <p className="vtx-closing">We start with an inventory of workspaces, apps and undocumented rules, because inherited VTEX estates always have them.</p>
         </div>
       </section>
 
@@ -935,8 +935,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our VTEX growth process</h2>
-            <p className="lead">Six steps. On VTEX the audit has to cover integrations and OMS configuration as well as marketing, because a routing rule or a price table can cap a whole channel's conversion rate.</p>
+            <h2>From estate audit to new models</h2>
+            <p className="lead">Six stages, stabilising the core before marketplace or B2B ambition.</p>
           </div>
           <div className="vtx-steps-grid">
             {steps.map((s) => (
@@ -947,7 +947,7 @@ export default function VtexAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="vtx-closing">The audit covers store, SEO, paid media, CRO, retention and technology together. On VTEX the constraint is as often configuration as it is traffic.</p>
+          <p className="vtx-closing">The constraint is often routing or price tables, not traffic. The audit treats commerce as an operation.</p>
         </div>
       </section>
 
@@ -958,8 +958,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>VTEX services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most stores need two of these, not all eight.</p>
+            <h2>Choose the model to fix</h2>
+            <p className="lead">Legacy replacement, marketplace, B2B or ship-from-store — one estate decision at a time.</p>
           </div>
           <div className="vtx-compare-head">
             <h4>Your goal</h4>
@@ -984,8 +984,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your VTEX agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why retailers work with us on VTEX</h2>
+            <p className="lead">LatAm detail, OMS discipline and an honest overkill test.</p>
           </div>
           <div className="vtx-why-grid">
             {whyUs.map((w, i) => (
@@ -1005,8 +1005,8 @@ export default function VtexAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>VTEX results &amp; case studies</h2>
-            <p className="lead">Three VTEX engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative VTEX patterns</h2>
+            <p className="lead">Three illustrative estates across retail, marketplace and B2B — directional examples, not promised statistics.</p>
           </div>
           <div className="vtx-case-grid">
             {cases.map((c) => (
@@ -1083,8 +1083,8 @@ export default function VtexAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section vtx-page final-cta-blue vtx-cta">
         <div className="container">
-          <h2>Find out what your VTEX operation is costing you</h2>
-          <p className="lead">Book a VTEX audit. We will review the stores, integrations, OMS configuration, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>What is your VTEX estate costing to operate?</h2>
+          <p className="lead">Share the store, seller and integration map. We will review OMS, frontend, apps, payments and trading, then name the first two repairs.</p>
           <div className="btn-row vtx-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a VTEX audit

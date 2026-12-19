@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Boozt Seller Management Agency | Nordic Fashion Department Store Growth",
-  description: "Boozt seller management for fashion and lifestyle brands in the Nordics: curated department-store onboarding, size-rich catalogue content, promotions and returns control.",
+  title: "Boozt Seller Management | Nordic Fashion Brand Agency",
+  description: "Boozt brand management for the Nordics: curated department-store range, Booztlet outlet, Swedish fulfilment, SEK and DKK pricing, and seasonal Nordic trading.",
   alternates: { canonical: "https://dazzlecommerce.com/boozt-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/boozt-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Boozt Seller Management Agency | Nordic Fashion Department Store Growth",
-    description: "Boozt seller management for fashion and lifestyle brands in the Nordics: curated department-store onboarding, size-rich catalogue content, promotions and returns control.",
+    title: "Boozt Seller Management | Nordic Fashion Brand Agency",
+    description: "Boozt brand management for the Nordics: curated department-store range, Booztlet outlet, Swedish fulfilment, SEK and DKK pricing, and seasonal Nordic trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Boozt Seller Management Agency | Nordic Fashion Department Store Growth",
-    description: "Boozt seller management for fashion and lifestyle brands in the Nordics: curated department-store onboarding, size-rich catalogue content, promotions and returns control.",
+    title: "Boozt Seller Management | Nordic Fashion Brand Agency",
+    description: "Boozt brand management for the Nordics: curated department-store range, Booztlet outlet, Swedish fulfilment, SEK and DKK pricing, and seasonal Nordic trading.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Boozt?",
-    "a": "No. Boozt is a curated Nordic department store rather than an open marketplace, and brand acceptance, category access and range fit sit with Boozt. We prepare the brand case, catalogue and compliance file so you present credibly, but acceptance is not guaranteed and neither is a start date."
+    "q": "How to sell on Boozt?",
+    "a": "Approach Boozt as a brand partner or supplier, not through a self-service seller centre. You present the range, wholesale or partner terms, delivery capability and why Nordic shoppers want it; Boozt's buyers decide. We build that case and run the trading if you are accepted."
   },
   {
-    "q": "How do Boozt commercial terms work?",
-    "a": "Expect terms agreed per brand and category — wholesale, concession or marketplace-style arrangements depending on the model Boozt offers — rather than one published flat tariff. We model net margin per style after the agreed terms, delivery and returns before any range is committed."
+    "q": "What does Boozt cost a brand?",
+    "a": "There is no public commission card. Depending on the model you agree wholesale margin, partner fees, marketing contributions, markdown support and returns handling. Get every line in the agreement, then model net margin after Nordic returns."
   },
   {
-    "q": "What do we need for the Nordics specifically?",
-    "a": "Plan for VAT arrangements in the markets you sell into, local-language content and customer care where required, and packaging and textile producer-responsibility registrations where they apply. Norway sits outside the EU, so its rules differ. We map them market by market before applying."
+    "q": "Who is eligible for Boozt?",
+    "a": "Established Scandinavian and international brands in fashion, kids, sport, beauty and home with the quality, sustainability credentials and delivery reliability a curated department store expects. Unbranded marketplace sellers do not fit."
   },
   {
-    "q": "What categories fit Boozt best?",
-    "a": "Women's, men's and children's fashion, footwear, sport, beauty and home — contemporary brands with a clear Nordic customer and a size, fit and material story. Lines outside fashion and lifestyle rarely fit; we will say so before you spend on onboarding."
+    "q": "What is Booztlet and why does it matter?",
+    "a": "Boozt's off-price outlet, online and in Danish stores, selling prior-season stock. Planned well, it clears aged sizes without training Boozt.com shoppers to wait for discounts."
   },
   {
-    "q": "Why are our styles visible but not selling?",
-    "a": "Usually fit and presentation: missing size guides or material detail, imagery below department-store standard, broken size runs, or pricing that ignores the curated ranges around you. Boozt shoppers expect a department-store experience."
+    "q": "Who fulfils Boozt orders?",
+    "a": "Boozt runs a highly automated fulfilment centre at Ängelholm in Sweden for much of its range; exactly where your stock sits and who picks it depends on the partner model agreed. Returns grading and resale need agreeing up front."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Boozt, but fast delivery and easy returns are central to its customer promise, and fashion returns are a structural cost. We build size guidance into listings and plan returns into pricing from day one."
+    "q": "What about Norway, which is outside the EU?",
+    "a": "Norwegian orders mean customs, VOEC or importer arrangements and NOK pricing, even though shoppers expect the same smooth delivery as in Sweden. Finland adds EUR and longer distances; Denmark adds DKK and very fast delivery expectations."
   },
   {
-    "q": "Who owns the Boozt relationship and catalogue?",
-    "a": "You do, always. The brand relationship, catalogue and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Which categories does Boozt sell?",
+    "a": "Women's, men's and children's fashion first, plus sport, beauty and home — the Nordic department store idea. Technical electronics and general merchandise belong elsewhere."
   },
   {
-    "q": "Can you run Boozt alongside Zalando and local retailers?",
-    "a": "Yes. One catalogue and stock pool can serve several Nordic and European fashion channels, with size availability, pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Boozt, Zalando or Nelly in the Nordics?",
+    "a": "Zalando is the European giant, Nelly is younger and fashion-led, Miinto connects boutiques. Boozt offers a curated, premium-leaning Nordic customer and an outlet arm; it suits brands protecting price and image."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Brand onboarding"
-  },
-  {
-    "icon": "fa-solid fa-shirt",
-    "value": "Fashion-first",
+    "value": "Malmö",
     "label": "Nordic department store"
   },
   {
+    "icon": "fa-solid fa-shirt",
+    "value": "Curated",
+    "label": "Brand-partner model"
+  },
+  {
     "icon": "fa-solid fa-globe",
-    "value": "Nordics",
-    "label": "Localised trading"
+    "value": "Booztlet",
+    "label": "Off-price outlet arm"
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "value": "Returns-aware",
-    "label": "Size & fit focus"
+    "value": "Ängelholm",
+    "label": "Automated fulfilment"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Boozt is curated, not open — brand fit and range quality decide acceptance, and Boozt makes that call; acceptance is not guaranteed",
-  "Catalogue built around size, fit and material clarity to department-store standard, localised for the Nordic markets you trade in",
-  "Pricing modelled after agreed terms, delivery and fashion returns, so a busy campaign period is also a profitable one"
+  "Boozt is not an open marketplace: it is a Malmö department store that buys and partners with selected brands, so the pitch is a range and margin case, not a seller registration",
+  "Sweden, Denmark, Norway and Finland priced in SEK, DKK, NOK and EUR, with delivery and returns expectations set by Nordic shoppers, not continental ones",
+  "Full-price Boozt and off-price Booztlet planned as one stock story, so last season has somewhere dignified to go"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Boozt with a generic deck and no brand-fit or range case, then hearing nothing back."
+    "title": "Treating Boozt like Amazon",
+    "body": "Looking for a seller centre that does not exist instead of preparing a buyer-facing range case."
   },
   {
     "icon": "fa-solid fa-ruler",
-    "title": "Size guidance missing",
-    "body": "No size charts, fit notes or model measurements, so shoppers guess — and return."
+    "title": "One price for four currencies",
+    "body": "SEK prices converted mechanically into DKK, NOK and EUR, landing at numbers no Nordic shopper trusts."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Brand jargon instead of the garment, material and occasion terms shoppers type."
+    "title": "Continental sizing assumptions",
+    "body": "Scandinavian fit, longer legs and children's height sizing ignored in the size curve."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below department-store bar",
-    "body": "Flat packshots beside editorial brand content, quietly losing every comparison."
+    "title": "Winter range arriving in October",
+    "body": "Nordic outerwear demand starts earlier; late coats meet the first markdown."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during campaign events because full-price styles never earned visibility."
+    "title": "No Booztlet plan",
+    "body": "Prior-season sizes clogging the full-price range because outlet was never discussed."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Broken size runs",
-    "body": "Core sizes sold out while fringe sizes sit, quietly killing conversion on hero styles."
+    "title": "Sustainability file missing",
+    "body": "Materials, certifications and supply-chain answers unprepared for a retailer that asks."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Season missed",
-    "body": "Spring, summer and winter collections arriving with no stock or content plan."
+    "title": "Returns treated as a surprise",
+    "body": "Nordic fashion returns are structural; grading and resale were never costed."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Size-related returns and refurbishment of returned items unplanned in pricing."
+    "title": "Danish delivery expectations missed",
+    "body": "Copenhagen shoppers compare you with next-day local retailers."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Sizing and delivery questions answered late, or only in one language."
+    "title": "Beauty and home as afterthoughts",
+    "body": "Department-store baskets ignored while chasing apparel alone."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero styles out of stock in peak while slow colourways tie up the warehouse."
+    "title": "Campaigns copied from Germany",
+    "body": "Midsummer, Lucia, Black Week and Nordic paydays absent from the calendar."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-season styles never marked down or re-presented, cash stuck in old stock."
+    "title": "EDI and carton rules improvised",
+    "body": "Supplier onboarding stalls on labels, barcodes and delivery bookings."
   },
   {
     "icon": "fa-solid fa-globe",
-    "title": "One language for the Nordics",
-    "body": "The same listing copy pushed into every market, converting in none of them."
+    "title": "Brand page left bare",
+    "body": "No story, no fit guidance, no reason to choose you over a Danish label."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Boozt Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "Boozt Brand Partner Management",
+    "body": "Buyer case, terms negotiation support and the seasonal trading rhythm with Malmö.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Localised titles, size and material data and imagery to department-store standard."
+    "title": "Range and Size-Curve Planning",
+    "body": "Nordic fit, colour palette and size depth by country, not a continental allocation."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Boozt SEO & Discovery",
-    "body": "Keyword research for how Nordic shoppers search fashion and lifestyle.",
+    "title": "Nordic Content and SEO",
+    "body": "Swedish, Danish, Norwegian and Finnish product language written for local search.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaign events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Boozt Media and Campaigns",
+    "body": "Sponsored and partnership visibility where offered, judged on full-price sell-through.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Season Management",
-    "body": "Spring, summer, autumn and winter collections planned with stock ready."
+    "title": "Booztlet Outlet Strategy",
+    "body": "Prior-season stock routed off-price deliberately, protecting the main range."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Editorial-grade imagery and content that survives comparison.",
+    "title": "Photography for Northern Light",
+    "body": "Outerwear, knitwear and kids shot the way Scandinavian shoppers expect to see them.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Size clarity, availability and outfit attachment that complete baskets.",
+    "title": "Returns and Conversion Work",
+    "body": "Fit notes, model measurements and size guidance that reduce bracketing.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by style, size and season, plus a route across Nordic fashion channels.",
+    "title": "Nordic Channel Planning",
+    "body": "Boozt beside Zalando, Nelly, Miinto and your own store without price chaos.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Buyer Case",
     "items": [
-      "Keyword research from Nordic shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "Category, size-system and attribute requirement mapping"
+      "Where your brand sits against Danish and Swedish labels",
+      "Price architecture in SEK, DKK, NOK and EUR",
+      "Sustainability and materials evidence"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Data",
     "items": [
-      "Titles with brand, style, garment type and material clear",
-      "Size guides, fit notes and model measurements on every style",
-      "Material composition, lining and care detail shoppers check",
-      "Copy localised for each Nordic market you trade in"
+      "Composition, care and certification fields",
+      "Model height and size worn",
+      "Children's height sizing done correctly",
+      "EANs and carton data for EDI"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Localisation",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, fit",
-      "Category placement matched to Boozt's department architecture",
-      "Imagery and content standards for department-store comparison",
-      "Seasonal architecture, core styles versus campaign heroes"
+      "Swedish and Danish first, Norwegian and Finnish properly",
+      "Colour names Nordic shoppers recognise",
+      "Size tables in centimetres",
+      "Beauty ingredients and home dimensions where relevant"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Seasonal Maintenance",
     "items": [
-      "Sell-through tracking by style, size and price band",
-      "Returns-reason analysis feeding size-guide fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Outerwear live before the cold",
+      "Booztlet transfers timed, not dumped",
+      "Sold-out sizes hidden cleanly",
+      "Return reasons reviewed by style"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance, size data and seasonal refreshes included",
-    "Pricing and competitor monitoring across Nordic fashion retail"
+    "Delivery bookings into Swedish fulfilment",
+    "EDI orders, invoices and labels checked",
+    "Stock by country and size watched weekly"
   ],
   [
-    "Customer service coordination in the languages you trade in",
-    "Operational monitoring — dispatch, delivery, returns and ratings",
-    "Returns handling and root-cause tracking by style and size"
+    "Returns grading and resale decisions",
+    "Markdown support agreed, not assumed",
+    "Customer feedback themes from Boozt shared back"
   ],
   [
-    "Promotion and campaign-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Currency prices reviewed as SEK moves",
+    "Campaign stock ring-fenced",
+    "Seasonal review with the buyer prepared"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Nordic shopper search behaviour",
-    "Title optimization with garment and material terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Swedish and Danish search terms per category",
+    "Brand plus product-type titles",
+    "Occasion language: midsummer, Lucia, ski week"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Filters completed for material and fit",
+    "Department placement checked each season",
+    "Kids sizing by height, not age alone"
   ],
   [
-    "Price position against comparable Nordic fashion ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Nordic department stores and marketplaces"
+    "Brand page kept current",
+    "New drops timed to Nordic weather",
+    "Zalando and Nelly ranges monitored"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories, beauty and home lines"
+    "Boozt media placements where they earn it",
+    "Black Week depth agreed in advance",
+    "Member and campaign offers modelled net"
   ],
   [
-    "Campaign timing built around seasonal fashion moments",
-    "Editorial-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Midsummer dresses and Lucia whites",
+    "Ski and outerwear before sportlov",
+    "Beauty gifting before Christmas"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Boozt and other Nordic channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Outlet price ladders on Booztlet",
+    "Marketing contributions tracked against sell-through",
+    "No discounting that breaks Danish partners"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and returns performance tracking"
+    "Sell-through by size, colour and country",
+    "Return rate and grading outcomes",
+    "Delivery performance into Denmark and Finland"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by style and season",
-    "Pricing monitoring across comparable competitors"
+    "Stock age before it becomes Booztlet stock",
+    "Price position in four currencies",
+    "EDI or labelling rejections"
   ],
   [
-    "Compliance, product-data and localisation maintenance",
-    "Campaign and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Sustainability documents kept current",
+    "Campaign stock versus forecast",
+    "A short weekly note, not a data dump"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fsh-merchandising.webp",
     "alt": "Shirt, wallet, glasses, watch and suede shoe arranged as a flat lay",
-    "title": "Menswear & accessories"
+    "title": "Nordic outerwear"
   },
   {
     "img": "/images/bty-hero.webp",
     "alt": "Beauty and skincare bottles arranged on white shelves",
-    "title": "Beauty department"
+    "title": "Knitwear in daylight"
   },
   {
     "img": "/images/fur-merchandising.webp",
     "alt": "White sofa and sculptural chairs in a bright living room",
-    "title": "Home department imagery"
+    "title": "Kids by height"
   },
   {
     "img": "/images/uk-ind-fashion.webp",
     "alt": "Clothing rails with patterned garments in a boutique with a staircase",
-    "title": "Fashion retail presentation"
+    "title": "Beauty department"
   },
   {
     "img": "/images/jwl-hero.webp",
     "alt": "Gold bracelets displayed on stands in a jewellery boutique",
-    "title": "Jewellery & accessories"
+    "title": "Home and textiles"
   },
   {
     "img": "/images/fsh-insight-conversion.webp",
     "alt": "Grey trainers, wallet, sunglasses and folded tee on a dark surface",
-    "title": "Footwear range presentation"
+    "title": "Sport and ski week"
   },
   {
     "img": "/images/can-ind-fashion.webp",
     "alt": "Colourful patterned clothing on rails in a warm boutique",
-    "title": "Seasonal collection edit"
+    "title": "Booztlet outlet rail"
   },
   {
     "img": "/images/bty-merchandising.webp",
     "alt": "Skincare products and a jade roller arranged on striped fabric",
-    "title": "Beauty flat-lay imagery"
+    "title": "Model size guidance"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Editorial-grade hero imagery, not just packshots",
-    "On-model photography with size and fit information",
-    "Size-guide and material-detail visuals",
-    "Lifestyle context for seasonal collections"
+    "Model height and size stated",
+    "Outerwear shown in real weather",
+    "Knit texture and lining close-ups",
+    "Kids fit by centimetre height"
   ],
   [
-    "Colour-accurate imagery across every colourway",
-    "Campaign and peak-season creative",
-    "Brand presentation maintained to department-store standard",
-    "Short product clips for fit-led styles"
+    "Scandinavian palette, honest colour",
+    "Midsummer and Lucia campaign imagery",
+    "Beauty texture and shade accuracy",
+    "Home products with dimensions visible"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Size check",
-  "Fit confidence",
-  "Repeat purchase"
+  "Department browse",
+  "Size and fit",
+  "Delivery check",
+  "Keep or return"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Nordic Fit",
     "items": [
-      "Price against comparable Nordic fashion ranges",
-      "Range architecture, core styles beside campaign heroes",
-      "Promotion depth planned, not panicked"
-    ]
-  },
-  {
-    "title": "Presentation",
-    "items": [
-      "Imagery that survives grid comparison",
-      "Size, fit and material clarity",
-      "Size availability kept honest in peak"
+      "Longer lengths and Scandinavian sizing",
+      "Model measurements on every style",
+      "Between-sizes advice stated plainly"
     ]
   },
   {
     "title": "Trust",
     "items": [
-      "Ratings and responsive multilingual customer care",
-      "Delivery and returns promises kept",
-      "Returns process explained before purchase"
+      "Materials and certifications visible",
+      "Returns explained before checkout",
+      "Brand story a Malmö shopper believes"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Basket",
     "items": [
-      "Seasonal collections shoppers return for",
-      "Beauty and accessory replenishment",
-      "Quality that earns the second purchase"
+      "Beauty and home attached to fashion",
+      "Kids sizes for siblings",
+      "Care products for knitwear and leather"
+    ]
+  },
+  {
+    "title": "Price",
+    "items": [
+      "Rounded SEK, DKK, NOK and EUR prices",
+      "Full price protected, outlet separate",
+      "Black Week planned, not panicked"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Campaign peak",
-  "Post-peak"
+  "Buyer meeting",
+  "Range locked",
+  "Autumn drop",
+  "Black Week",
+  "Lucia and Christmas",
+  "Booztlet clearance"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Nordic Fashion Calendar",
+    "title": "Northern Seasons",
     "items": [
-      "Spring, summer, Black Friday and Christmas planned ahead",
-      "Ranges built around seasonal Nordic demand",
-      "Stock and size depth planned against peak demand"
+      "Outerwear early, swimware brief and bright",
+      "Sportlov ski ranges in February",
+      "Midsummer dresses in June"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Black Week",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by style, not blanket cuts",
-      "Price monitoring across Nordic channels during events"
+      "Depth and stock agreed with Boozt",
+      "Danish and Swedish demand split",
+      "Returns staffing planned after"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Christmas",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-collection support inside event traffic"
+      "Lucia, gifting and beauty sets",
+      "Delivery cut-offs by country",
+      "Kids party and knitwear peaks"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Outlet Rhythm",
     "items": [
-      "Net margin after terms, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next season plan"
+      "Prior season to Booztlet on schedule",
+      "Danish outlet stores considered",
+      "Cash recovered without brand damage"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, brand fit, catalogue quality, sizing content, pricing, imagery and returns. You keep the document either way."
+    "title": "Fit test",
+    "body": "Would Boozt's buyers see a gap your brand fills, at a price Nordic shoppers accept?"
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Nordic keyword research, competitor range analysis, plus a margin model with terms, delivery and returns in it."
+    "title": "Economics",
+    "body": "Margin, marketing contributions, returns and four currencies modelled before the meeting."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the fashion calendar, with named owners and target metrics."
+    "title": "Buyer case",
+    "body": "Range, sustainability file, delivery capability and a Booztlet view of aged stock."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and size guidance before pushing promotions."
+    "title": "Onboarding",
+    "body": "EDI, labels, product data and fulfilment bookings done to Swedish standards."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaign events and visibility timed to season, scaled into demand."
+    "title": "First season",
+    "body": "Autumn or spring traded closely, size curves corrected in season."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, size availability and returns monitored weekly, then scaling — more categories, or adjacent Nordic channels."
+    "title": "Grow departments",
+    "body": "Kids, beauty or home added once fashion proves itself."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — brand-fit case, catalogue and compliance file."
+    "goal": "Get into Boozt",
+    "fit": "A buyer-ready case instead of a marketplace application."
   },
   {
-    "goal": "Fix styles that do not convert",
-    "fit": "Catalogue management — size guides, materials, imagery and variants."
+    "goal": "Enter the Nordics premium",
+    "fit": "Curated placement without opening stores in Stockholm or Copenhagen."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Boozt SEO plus category placement and attribute completeness."
+    "goal": "Clear prior season",
+    "fit": "Booztlet routing that protects full price."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Fix Nordic sizing",
+    "fit": "Fit and size curves rebuilt for Scandinavian bodies and kids' heights."
   },
   {
-    "goal": "Win the season",
-    "fit": "Stock, size depth, content and deal planning for seasonal peaks."
+    "goal": "Sell outerwear properly",
+    "fit": "Earlier drops, weather-proof content, sportlov timing."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Multilingual customer care, delivery discipline and returns handled well."
+    "goal": "Add beauty or home",
+    "fit": "Department-store baskets beyond apparel."
   },
   {
-    "goal": "Clear end-of-season styles",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Reduce returns",
+    "fit": "Model data, fit notes and honest colour."
   },
   {
-    "goal": "Expand across the Nordics",
-    "fit": "Multi-channel strategy across Boozt, Zalando and local retailers on one catalogue plan."
+    "goal": "Balance Zalando exposure",
+    "fit": "A curated Nordic partner beside the giant."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-shirt",
-    "title": "Nordic Fashion Focus",
-    "body": "Boozt shoppers compare on size, fit, material and returns, and we build listings that win that comparison."
+    "title": "We Know It Is Not a Marketplace",
+    "body": "Buyer relationships and range cases, not seller-centre tactics."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Boozt and is not guaranteed; we prepare you properly and say so before you spend anything."
+    "title": "Four Currencies, Four Prices",
+    "body": "SEK, DKK, NOK and EUR set deliberately as exchange rates move."
   },
   {
     "icon": "fa-solid fa-ruler",
-    "title": "Size & Fit Discipline",
-    "body": "Size data treated as conversion and returns work, not admin."
+    "title": "Outlet Without Embarrassment",
+    "body": "Booztlet planned as strategy, not confessed as failure."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates fashion buying."
+    "title": "Nordic Calendar",
+    "body": "Midsummer, sportlov, Lucia and Black Week in the plan from January."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Season Calendar Discipline",
-    "body": "Seasonal peaks planned well ahead rather than reactively."
+    "title": "Sustainability Files Ready",
+    "body": "Materials and certifications prepared before Malmö asks."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "EDI and Fulfilment Detail",
+    "body": "Cartons, labels and bookings that Ängelholm accepts first time."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after terms, delivery and returns — less flattering, more useful."
+    "title": "Returns Economics",
+    "body": "Grading, resale and write-off costed into every style."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Boozt alongside Zalando and local retailers, with catalogue and pricing kept in harmony."
+    "title": "Price Image Protected",
+    "body": "Discounts that do not anger your Danish stockists."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Sanna Studio",
-    "sub": "Boozt — women's contemporary fashion",
+    "name": "Illustrative: Danish knitwear label",
+    "sub": "Boozt scenario — autumn knitwear",
     "img": "/images/dub-ind-fashion.webp",
     "alt": "Rails of rust and orange garments in a boutique with botanical wallpaper",
-    "gallery": "Sanna size-guide rebuild",
-    "challenge": "Strong collection, thin content: no size guidance or on-model imagery and returns climbing on core styles.",
-    "services": "Catalogue, imagery and season planning.",
-    "strategy": "Rebuild listings with size guides, fit notes and editorial imagery, then plan seasonal size depth a quarter out.",
-    "result": "Conversion and seasonal sell-through up, with size returns down on core styles.",
+    "gallery": "Earlier autumn drop",
+    "challenge": "A hypothetical Copenhagen knitwear brand delivers coats and knits on a continental timetable.",
+    "services": "Range timing, size curves, Swedish copy.",
+    "strategy": "Bring outerwear forward, deepen core sizes, state model measurements.",
+    "result": "Illustrative outcome: stock meets the cold instead of the markdown; no client figures claimed.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Earlier",
+        "label": "Drop"
+      },
+      {
+        "value": "Deeper",
+        "label": "Core sizes"
+      },
+      {
+        "value": "Clearer",
+        "label": "Fit"
+      }
+    ]
+  },
+  {
+    "name": "Illustrative: Kids outerwear brand",
+    "sub": "Boozt scenario — height sizing",
+    "img": "/images/jwl-gifting.webp",
+    "alt": "Rings and a necklace displayed in a lit glass jewellery case",
+    "gallery": "Centimetre size guidance",
+    "challenge": "An imagined children's brand sizes by age while Nordic parents shop by height.",
+    "services": "Data rebuild, parent guidance.",
+    "strategy": "Convert to centimetre sizing, show growth room, time snow suits before sportlov.",
+    "result": "Illustrative outcome: parents choose correctly first time more often.",
+    "metrics": [
+      {
+        "value": "Height",
+        "label": "Sizing"
+      },
+      {
+        "value": "Timed",
+        "label": "Sportlov"
       },
       {
         "value": "Fewer",
-        "label": "Size returns"
-      },
-      {
-        "value": "Steadier",
-        "label": "Full-price sales"
+        "label": "Exchanges"
       }
     ]
   },
   {
-    "name": "Lykke Accessories",
-    "sub": "Boozt — jewellery & accessories",
-    "img": "/images/jwl-gifting.webp",
-    "alt": "Rings and a necklace displayed in a lit glass jewellery case",
-    "gallery": "Lykke seasonal range edit",
-    "challenge": "Slow lines tying up cash and campaign moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
-    "metrics": [
-      {
-        "value": "Lower",
-        "label": "Stock age"
-      },
-      {
-        "value": "Higher",
-        "label": "Margin/season"
-      },
-      {
-        "value": "More",
-        "label": "Repeat buyers"
-      }
-    ]
-  },
-  {
-    "name": "Nordlys Beauty",
-    "sub": "Boozt — beauty & skincare",
+    "name": "Illustrative: Prior-season dresses",
+    "sub": "Booztlet scenario — outlet routing",
     "img": "/images/bty-acquisition.webp",
     "alt": "Hands holding an open powder compact reflecting an eye",
-    "gallery": "Nordlys campaign creative",
-    "challenge": "Sales only on campaign events, with accessories unattached and hero lines unavailable in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Accessory attachment, peak availability planning, and promotion timing matched to the fashion calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
+    "gallery": "Off-price plan",
+    "challenge": "A sample dress range sits at full price two seasons on, blocking new styles.",
+    "services": "Stock age audit, Booztlet plan.",
+    "strategy": "Move aged sizes off-price on schedule, keep the main range current.",
+    "result": "Illustrative outcome: cash recovered without training shoppers to wait.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Aged",
+        "label": "Stock moved"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Full price",
+        "label": "Protected"
       },
       {
-        "value": "Higher",
-        "label": "Peak availability"
+        "value": "Cash",
+        "label": "Recovered"
       }
     ]
   }
@@ -732,8 +732,8 @@ export default function BooztSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Boozt Seller Management</Pill>
-              <h1>Boozt Seller Management for Fashion Brands in the Nordics</h1>
-              <p className="lead">Boozt is the Nordic department store: a curated fashion and lifestyle retailer, not an open marketplace. Brand fit, size-rich catalogue quality and returns handling decide who trades, and presentation decides who sells. We prepare brands for that bar and run the catalogue like a Nordic department-store concession, campaign season included.</p>
+              <h1>Boozt Seller Management for Brands Entering the Nordic Department Store</h1>
+              <p className="lead">Boozt is the Nordic department store from Malmö: curated fashion, kids, sport, beauty and home, automated fulfilment at Ängelholm, and Booztlet for off-price. There is no open seller centre to game. Brands earn a place with range, margin and reliability, then trade four countries and four currencies properly.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Boozt seller challenges we solve</h2>
-            <p className="lead">Boozt rewards brands that fit its curated department-store architecture and can handle fashion returns well. Most stalled brands have an onboarding, sizing or presentation problem long before price is the issue.</p>
+            <h2>Why brands stall with Boozt</h2>
+            <p className="lead">Most failures start with a category error — treating a curated retailer as a marketplace — and continue with continental sizing and late winter stock.</p>
           </div>
           <div className="bzt-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Boozt services</h2>
-            <p className="lead">Eight services covering the whole Nordic fashion operation. On Boozt, acceptance, size depth and fit clarity gate everything else, so that is where the work starts.</p>
+            <h2>Boozt services for brand partners</h2>
+            <p className="lead">Buyer case, range planning, localisation, media and outlet strategy, built around how Boozt actually buys and trades.</p>
           </div>
           <div className="bzt-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function BooztSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bzt-closing">Selling in the Nordics elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider Nordic picture.</p>
+          <p className="bzt-closing">Weighing Boozt against Zalando or Nelly? See <Link href="/platforms/">all the platforms we manage</Link> first.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Size availability in peak and returns handling are the two things that most often hold a brand back.</p>
+            <h2>Supplier operations and Swedish fulfilment</h2>
+            <p className="lead">EDI, carton labels, delivery bookings and returns grading: the supplier detail that decides whether a season runs smoothly.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="bzt-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Boozt.</p>
+          <p className="bzt-closing">Supplier discipline comes from our <Link href="/ecommerce-management/">eCommerce management</Link> practice.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and size-led comparison both judge the listing before the shopper does.</p>
+            <h2>Range, data and Nordic localisation</h2>
+            <p className="lead">Composition, certifications, model measurements and children's heights, in Swedish and Danish first.</p>
           </div>
           <div className="bzt-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function BooztSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bzt-closing">On the last few fashion brands we took on, most listings had no size guide at all. Adding one is usually free conversion and fewer returns.</p>
+          <p className="bzt-closing">A children's size table in centimetres will outsell a prettier banner in Sweden every time.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Boozt search &amp; organic visibility</h2>
-            <p className="lead">Boozt discovery mixes site search, category browsing, campaign events and seasonal collections. Keywords alone address one of four.</p>
+            <h2>Being found in Swedish and Danish</h2>
+            <p className="lead">Nordic shoppers search in their own languages and filter hard on size, material and fit.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="bzt-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="bzt-closing">Local-language research follows our <Link href="/ecommerce-seo/">eCommerce SEO</Link> method.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Boozt advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Boozt centre on campaign events, seasonal promotions and sponsored visibility where eligible. Timing them to the fashion calendar matters more than spend.</p>
+            <h2>Boozt media, Black Week and Booztlet</h2>
+            <p className="lead">Black Week, midsummer and Lucia on the main store; prior season handled by Booztlet, not by panic.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="bzt-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="bzt-closing">Media spend is judged the way we set out on <Link href="/ecommerce-ppc/">PPC and paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in fashion comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography in northern light</h2>
+            <p className="lead">Outerwear in weather, knits in daylight, models with their height stated.</p>
           </div>
           <div className="bzt-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function BooztSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="bzt-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="bzt-closing">Studio approach and portfolio: <Link href="/ecommerce-creative-content/">creative and content</Link>.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Boozt, specification clarity, price and service do much of the selling.</p>
+            <h2>Fit, trust and the department-store basket</h2>
+            <p className="lead">Boozt owns checkout and delivery promise; you own fit confidence, price architecture and the brand page.</p>
           </div>
           <div className="bzt-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function BooztSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bzt-closing bzt-closing-navy">A brand that only trades during campaign events quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="bzt-closing bzt-closing-navy">Full price on Boozt and honest outlet on Booztlet beats permanent sale on both.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and brand standing directly.</p>
+            <h2>Sell-through, returns and stock age</h2>
+            <p className="lead">Stock age watched before it becomes an outlet problem, returns read by style and size.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Nordic fashion calendar concentrates around spring, summer, Black Friday and Christmas. Planning range, size depth and stock around them decides a large share of the year.</p>
+            <h2>Midsummer to Lucia: the Nordic calendar</h2>
+            <p className="lead">Sportlov, midsummer, Black Week and Lucia set the rhythm, not a German retail calendar.</p>
           </div>
           <div className="bzt-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function BooztSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bzt-closing">Peak moments are won on catalogue and size-depth preparation, not last-minute price cuts. Treating a campaign event as a normal week is the common mistake.</p>
+          <p className="bzt-closing">Nordic winter does not wait for your October delivery slot.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Boozt growth process</h2>
-            <p className="lead">Six steps. Acceptance, brand fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and styles are shoppable.</p>
+            <h2>From buyer meeting to first season</h2>
+            <p className="lead">Fit test, economics, buyer case, onboarding, first season — in that order.</p>
           </div>
           <div className="bzt-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function BooztSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="bzt-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="bzt-closing">If the buyer case is weak, we will tell you before Malmö does.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Boozt services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>What Boozt can do for your brand</h2>
+            <p className="lead">Entry, premium positioning, outlet or sizing: choose the job this season needs.</p>
           </div>
           <div className="bzt-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Boozt</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why Nordic brands work with us</h2>
+            <p className="lead">Curated retail, four currencies and northern seasons, handled without marketplace clichés.</p>
           </div>
           <div className="bzt-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Boozt results &amp; case studies</h2>
-            <p className="lead">Three fashion and lifestyle brands in the Nordics with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Boozt scenarios</h2>
+            <p className="lead">Worked examples of common Boozt situations. Illustrative scenarios only, not named client results.</p>
           </div>
           <div className="bzt-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function BooztSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Boozt FAQs</h2>
-            <p className="lead">Eight questions that come up in most Boozt conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Boozt brand FAQs</h2>
+            <p className="lead">Partner model, costs, Norway and Booztlet answered. More general questions on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,8 +1142,8 @@ export default function BooztSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section bzt-page final-cta-blue bzt-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Boozt</h2>
-          <p className="lead">Book a Boozt audit. We will review onboarding readiness, brand fit, catalogue quality, sizing content, pricing, imagery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Is your brand right for Malmö?</h2>
+          <p className="lead">Share your range, price points and current Nordic stockists. We will say honestly whether Boozt's buyers are likely to bite, and what to fix before you approach Malmö.</p>
           <div className="btn-row bzt-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Boozt audit

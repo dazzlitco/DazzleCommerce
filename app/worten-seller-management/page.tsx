@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Worten Seller Management Agency | Portugal Electronics Marketplace Growth",
-  description: "Worten seller management for brands selling electronics and appliances in Portugal: marketplace onboarding readiness, Portuguese catalogue content, search visibility, promotions and fulfilment.",
+  title: "Worten Seller Management | Portugal Marketplace Agency",
+  description: "Worten seller management in Portugal: marketplace onboarding, Portuguese catalogue data, appliance delivery, saldos and Black Friday trading.",
   alternates: { canonical: "https://dazzlecommerce.com/worten-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/worten-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Worten Seller Management Agency | Portugal Electronics Marketplace Growth",
-    description: "Worten seller management for brands selling electronics and appliances in Portugal: marketplace onboarding readiness, Portuguese catalogue content, search visibility, promotions and fulfilment.",
+    title: "Worten Seller Management | Portugal Marketplace Agency",
+    description: "Worten seller management in Portugal: marketplace onboarding, Portuguese catalogue data, appliance delivery, saldos and Black Friday trading.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Worten Seller Management Agency | Portugal Electronics Marketplace Growth",
-    description: "Worten seller management for brands selling electronics and appliances in Portugal: marketplace onboarding readiness, Portuguese catalogue content, search visibility, promotions and fulfilment.",
+    title: "Worten Seller Management | Portugal Marketplace Agency",
+    description: "Worten seller management in Portugal: marketplace onboarding, Portuguese catalogue data, appliance delivery, saldos and Black Friday trading.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Do listings need to be in Portuguese?",
-    "a": "Yes, in practice. Portuguese shoppers search and compare in Portuguese, and model-led titles with local specification terms are what earn clicks. We write European Portuguese copy natively, not translated English."
+    "q": "How to sell on Worten Marketplace?",
+    "a": "Apply with company and tax details, a defined electronics or home range, EANs, European Portuguese data, delivery and returns terms and warranty cover. Worten curates sellers who sit beside its own stores, so category fit and service in Portugal are judged before catalogue volume."
   },
   {
-    "q": "How do Worten fees and terms work?",
-    "a": "There is no single rate card to quote honestly: commission and any fulfilment, payment or campaign costs vary by category and agreement. We model net margin per product on the actual terms offered before any range is committed, rather than quoting generic percentages."
+    "q": "Who is eligible for a Worten seller account?",
+    "a": "Generally a registered business able to invoice for Portugal, support customers in Portuguese and honour EU consumer guarantees. Sellers outside Portugal need credible VAT, carriage, returns and repair arrangements, especially for large appliances."
   },
   {
-    "q": "What categories fit Worten best?",
-    "a": "Lines that match how Portuguese shoppers already use the platform — televisions, laptops, smartphones, large and small appliances, gaming and smart-home lines among them — with a clear price and presentation story. If your range does not fit, we will tell you before you spend on onboarding."
+    "q": "What do Worten fees usually include?",
+    "a": "Commission typically varies by department and agreement; budget also for transport, installation or removal where offered, returns, REEE and packaging obligations, and campaign funding. A washing machine and a phone charger must never share a margin model."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually presentation and comparison: thin detail, weak imagery, or price and availability that lose against established sellers. Portuguese shoppers compare quickly, and listings that withhold detail get skipped."
+    "q": "Why do MB WAY and Multibanco matter if Worten runs checkout?",
+    "a": "Because they shape Portuguese buying habits and campaign expectations. Instalments, MB WAY convenience and Multibanco references are part of why shoppers trust a national retailer over a foreign site."
   },
   {
-    "q": "Who handles fulfilment, returns and customer care?",
-    "a": "That depends on the model agreed, but standards are set by home delivery, store collection where offered, and installation or removal services on large appliances. We coordinate dispatch, delivery performance, returns and customer care monitoring so promises made on the listing are kept."
+    "q": "Must listings be in European Portuguese?",
+    "a": "Yes. Brazilian Portuguese specifications, English manuals and Spanish warranty text all read as imported risk. Energy labels, dimensions and installation notes need local language and units."
   },
   {
-    "q": "What compliance do appliances need?",
-    "a": "Expect EU product safety and GPSR traceability, energy labelling where it applies, and Portuguese labelling and warranty information to be evidenced. We map the file for your range before applying."
+    "q": "Who installs appliances and removes the old one?",
+    "a": "Only whoever your agreement and service network actually provide. Never borrow Worten Resolve or store-service promises for a marketplace SKU unless that service is contracted for it."
   },
   {
-    "q": "Who owns the Worten account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Can we sell from Spain into Portugal?",
+    "a": "Often, with eyes open: Portuguese support, realistic CTT or carrier times, returns that do not punish the buyer, and repair cover. Small electronics travel; fridges need a local plan."
   },
   {
-    "q": "Can you sell from outside Portugal?",
-    "a": "Often, but delivery times, returns handling, VAT and warranty service decide whether it works commercially. We test the landed model honestly before recommending launch."
+    "q": "How does Worten compare with Fnac, Radio Popular and Amazon.es?",
+    "a": "Worten offers national stores and appliance trust; Fnac leans culture and tech, Radio Popular is a local specialist, Amazon.es ships cross-border without a Portuguese store estate. Ranges should be assigned accordingly."
   }
 ];
 
@@ -88,9 +88,9 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Honest model first: we build the onboarding and range case in Portuguese, and Worten decides who is accepted and in which categories",
-  "Catalogue written for shoppers comparing model numbers, specifications, energy class and delivery dates — not machine-translated copy",
-  "Pricing modelled after commission, delivery, installation and returns, so a busy Black Friday is also a profitable one"
+  "European Portuguese catalogue with energy labels, dimensions and installation reality",
+  "Large-appliance logistics separated from parcels: delivery slots, removal, REEE and repair cover",
+  "MB WAY, Multibanco and instalment habits understood, even though Worten owns checkout"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Worten Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live in Portugal.",
+    "title": "Worten Seller Onboarding",
+    "body": "Category case, tax file and service evidence for a Sonae retailer Portuguese families already visit.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes and imagery completed to platform standard, in European Portuguese."
+    "title": "Portuguese Catalogue Build",
+    "body": "EANs, specifications and manuals in European Portuguese for TVs, appliances, computing and small electronics."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Worten SEO & Discovery",
-    "body": "Keyword and discovery research for how Portuguese shoppers actually search and browse.",
+    "title": "Appliance Content",
+    "body": "Capacity, noise, energy class, door swing and installation space written for real kitchens in Lisbon and Porto flats.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaign and black friday mechanics, instalment-led offers where eligible, and bundle pricing on accessories, modelled against net margin.",
+    "title": "Worten Search Visibility",
+    "body": "Model numbers, screen sizes, capacities and Portuguese department terms mapped to filters.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Black friday, christmas, january sales (saldos), back-to-school and summer cooling season planned with stock, content and service ready."
+    "title": "Campaign and Saldos Trading",
+    "body": "Black Friday, January saldos, summer cooling and back-to-school planned with stock in Portugal."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery and content that holds its own beside established brands and retail presentation.",
+    "title": "Delivery and Installation Design",
+    "body": "Parcel, two-person and installation routes, old-appliance removal and island exceptions made explicit.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Presentation clarity and accessories, cables, protection and installation attached to the main product to complete baskets.",
+    "title": "After-Sales in Portuguese",
+    "body": "Warranty triage, repair partners and spare-parts answers that protect seller standing.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across adjacent channels in Portugal.",
+    "title": "Iberian Channel Planning",
+    "body": "Worten coordinated with Fnac Portugal, Radio Popular, MediaMarkt and Spanish channels without copy-pasting Spanish.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Specifications Shoppers Filter",
     "items": [
-      "Keyword research from Portuguese shoppers search behaviour",
-      "Competitor range and price analysis across televisions, laptops, smartphones, large and small appliances, gaming and smart-home lines",
-      "Category, compliance and attribute requirement mapping"
+      "Screen size, panel and refresh for televisions",
+      "Capacity, spin, noise and energy class for laundry",
+      "Storage, memory and keyboard layout for computing"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Portuguese Product Pages",
     "items": [
-      "Titles built around brand plus model number, screen size, capacity and energy class",
-      "Full detail written in European Portuguese, not translated copy",
-      "Warranty, care and safety information stated plainly",
-      "Copy written for shoppers comparing across Portugal"
+      "European Portuguese manuals and warranty terms",
+      "Dimensions including doors, hoses and ventilation",
+      "Voltage, plug and installation requirements",
+      "Energy label and product fiche attached"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Department Fit",
     "items": [
-      "Variants grouped the way shoppers filter and compare",
-      "Category placement matched to platform architecture",
-      "Imagery and content standards for side-by-side comparison",
-      "Seasonal range architecture, core versus promotional lines"
+      "Marketplace lines that complement store ranges",
+      "Accessories matched by model, not by hope",
+      "Refurbished condition separated clearly",
+      "Bundles for installation and care"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Range Maintenance",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "Slow line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "New model years and energy classes updated",
+      "Discontinued appliances retired with parts advice",
+      "Price history checked before saldos claims",
+      "Return reasons fed into dimensions and notes"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation for Portugal",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across Portugal"
+    "Seller back office checked for suppressed EANs",
+    "Stock in Portugal separated from Spanish warehouse stock",
+    "Portuguese questions answered within service levels"
   ],
   [
-    "Customer service coordination within platform response standards",
-    "Operational monitoring — home delivery, store collection where offered, and installation or removal services on large appliances",
-    "Returns handling and root-cause tracking by product"
+    "Mainland, Madeira and Azores promises kept apart",
+    "Appliance delivery slots confirmed by phone where needed",
+    "Damaged white goods photographed and graded"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Fnac, Radio Popular and Amazon.es prices tracked",
+    "Campaign stock ring-fenced",
+    "Euro reporting after commission, transport and repairs"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Portuguese shoppers search behaviour",
-    "Title optimization around brand plus model number, screen size, capacity and energy class",
-    "Attribute completeness, which feeds search filtering"
+    "Portuguese search terms and model numbers researched",
+    "Filters completed for capacity, size and energy class",
+    "Department placement checked as a store shopper browses"
   ],
   [
-    "Discovery planning across site search, category browsing, campaign pages and store-led demand",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Reviews mined for noise, size and installation surprises",
+    "Television panels described without invented superlatives",
+    "Summer cooling content ready before heat arrives"
   ],
   [
-    "Price position against comparable ranges in Portugal",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Duplicate EANs merged",
+    "Accessory compatibility linked by model",
+    "Local spelling checked by a Portuguese reader"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign and black friday mechanics, instalment-led offers where eligible, and bundle pricing on accessories constructed by margin and stock position",
-    "Sponsored or featured visibility where eligible, tested by category",
-    "Offers that attach accessories, cables, protection and installation attached to the main product"
+    "Saldos prices checked against prior price history",
+    "Instalment-led offers where the platform provides them",
+    "Installation or removal bundled only when staffed"
   ],
   [
-    "Campaign timing built around Black Friday, Christmas, January sales (saldos), back-to-school and summer cooling season",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Black Friday stock secured in Portugal",
+    "Air conditioning and fans bought before summer",
+    "Back-to-school laptops with Portuguese keyboards"
   ],
   [
-    "Discount depth modelled against returns rate",
-    "Budget split across Worten and adjacent channels in Portugal",
-    "Promotion measured against net margin, not headline revenue"
+    "Retail media where eligible, by department",
+    "Spend paused when repair queues grow",
+    "Kept margin after transport and returns"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Delivery and service performance tracking: home delivery, store collection where offered, and installation or removal services on large appliances"
+    "Damaged appliance rate by carrier",
+    "Installation failures and missing parts",
+    "Island deliveries ageing beyond promise"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across competitors in Portugal"
+    "Portuguese support response times",
+    "Warranty cases by brand and repair partner",
+    "Suppressed EANs and missing energy fiches"
   ],
   [
-    "Compliance maintenance: EU product safety and GPSR traceability, energy labelling for appliances, Portuguese labelling and warranty information",
-    "Campaign and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "IVA, REEE and packaging records",
+    "Review themes: noise, size, delivery, repair",
+    "Weekly exception note in euros"
   ]
 ];
 
@@ -380,107 +380,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Detail and scale graphics that prevent returns",
-    "What's-included and compatibility visuals",
-    "Lifestyle context for televisions, laptops, smartphones, large and small appliances, gaming and smart-home lines"
+    "Appliances in Portuguese-sized kitchens",
+    "Door swing and ventilation graphics",
+    "Television ports and stand footprint",
+    "Washer capacity shown with real laundry"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Peak-season campaign and event creative",
-    "Brand presentation in European Portuguese to platform standard",
-    "Short product clips for feature-led lines"
+    "Portuguese keyboard and plug close-ups",
+    "Energy label legible, not decorative",
+    "Installation kit laid out",
+    "Noise and cooling explained without theatre"
   ]
 ];
 
 const journeyLabels = [
-  "Search & discovery",
-  "Product page",
-  "Availability & delivery",
-  "Repeat purchase"
+  "Compare models",
+  "Measure the space",
+  "Book delivery",
+  "Repair if needed"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "It Fits the Kitchen",
     "items": [
-      "Price against comparable ranges in Portugal",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Dimensions, doors and hoses in centimetres",
+      "Capacity translated into household size",
+      "Noise and energy class plain"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Portuguese Trust",
     "items": [
-      "Imagery that survives grid comparison",
-      "Detail clarity in European Portuguese",
-      "Stock availability kept honest in peak"
+      "Manual, invoice and warranty in European Portuguese",
+      "Repair route inside Portugal",
+      "Returns that do not end in Spain"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Delivery with a Slot",
     "items": [
-      "Clear warranty terms, installation options and delivery dates that hold",
-      "Delivery promises kept",
-      "Returns explained before purchase: large-appliance and electronics returns, dead-on-arrival handling and warranty claims"
+      "Two-person and installation options clear",
+      "Madeira and Azores dated separately",
+      "Old appliance removal stated, not implied"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Paying the Portuguese Way",
     "items": [
-      "Seasonal drops shoppers return for",
-      "Replenishment and accessories, cables, protection and installation attached to the main product",
-      "Quality that earns the second purchase"
+      "MB WAY, Multibanco and instalments understood",
+      "Campaign price history honest",
+      "Accessories that complete installation"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak event",
-  "Post-peak"
+  "Stock to Portugal",
+  "EANs approved",
+  "Prices agreed",
+  "Saldos live",
+  "Installation peak",
+  "Repairs review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Portugal Retail Calendar",
+    "title": "Portugal's Retail Year",
     "items": [
-      "Black friday, christmas, january sales (saldos), back-to-school and summer cooling season planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and fulfilment planning against peak demand"
+      "January and summer saldos",
+      "Black Friday for TVs and computing",
+      "Christmas and back-to-school"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Weather Lines",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Fans and air conditioning before heatwaves",
+      "Heaters and dehumidifiers for damp winters",
+      "Small appliances for holiday homes"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Appliance Peaks",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Delivery and installation crews booked early",
+      "Old-unit removal capacity planned",
+      "Spare parts for campaign models"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After Saldos",
     "items": [
-      "Net margin after fees, fulfilment and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Damaged and returned white goods graded",
+      "Price claims audited",
+      "Next buy set by kept margin"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for Portugal. You keep the document either way."
+    "title": "Range and Store Fit",
+    "body": "We compare your SKUs with Worten shelves and Portuguese rivals before applying."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Local keyword research, competitor range analysis, plus a margin model with fees and returns in it."
+    "title": "Tax, REEE and Repair",
+    "body": "IVA, recycling duties, warranty and repair partners settled first."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around Black Friday, Christmas, January sales (saldos), back-to-school and summer cooling season, with named owners and target metrics."
+    "title": "Portuguese Data Build",
+    "body": "EANs, energy fiches and installation detail in local language."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and detail before pushing promotions."
+    "title": "Delivery Rehearsal",
+    "body": "A parcel, a television and an appliance followed to the door."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to Black Friday, scaled into demand."
+    "title": "Saldos Rhythm",
+    "body": "Stock and crews committed ahead of national peaks."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels in Portugal."
+    "title": "Widen Iberia Carefully",
+    "body": "Spanish channels added without recycling Portuguese copy."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file for Portugal."
+    "goal": "Enter Portugal credibly",
+    "fit": "Local language, repair cover and stock that is actually near."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — detail, imagery, titles and variants."
+    "goal": "Sell appliances online",
+    "fit": "Dimensions, slots, installation and removal made explicit."
   },
   {
-    "goal": "Improve platform discovery",
-    "fit": "Worten SEO plus category placement and attribute completeness."
+    "goal": "Fix invisible TVs",
+    "fit": "Panel, size and refresh filters completed."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Win Black Friday",
+    "fit": "Secured stock and honest price history."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for Black Friday."
+    "goal": "Reduce damaged white goods",
+    "fit": "Carrier, packaging and grading discipline."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Customer care, dispatch discipline and delivery promises kept."
+    "goal": "Serve Madeira and Azores",
+    "fit": "Separate promises instead of mainland copy."
   },
   {
-    "goal": "Clear slow lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Clear model years",
+    "fit": "Saldos offers labelled by generation."
   },
   {
-    "goal": "Expand across Portugal",
-    "fit": "Multi-channel strategy across Worten, Fnac and your own store on one catalogue plan."
+    "goal": "Expand across Iberia",
+    "fit": "One EAN master, two languages, two service networks."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Portugal Focus",
-    "body": "Portuguese shoppers compare on detail, price and availability, and we build listings that win that comparison."
+    "title": "European Portuguese, Not Brazilian",
+    "body": "Copy and support that sound local."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Marketplace acceptance, category access and seller terms sit with worten; we prepare you properly and say so before you spend anything."
+    "title": "Kitchens Measured",
+    "body": "Doors, hoses and ventilation before adjectives."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Local-Language Content",
-    "body": "Catalogue and service in European Portuguese, written natively rather than translated."
+    "title": "Appliances Are Logistics",
+    "body": "Slots, crews, removal and repair planned."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Islands Named",
+    "body": "Madeira and Azores never inherit mainland dates."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Black friday, christmas, january sales (saldos), back-to-school and summer cooling season planned well ahead rather than reactively."
+    "title": "Payment Habits Understood",
+    "body": "MB WAY, Multibanco and instalments in the plan."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "No Borrowed Store Services",
+    "body": "Installation claimed only when contracted."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees and returns — less flattering, more useful."
+    "title": "REEE and IVA Faced Early",
+    "body": "Compliance before campaign volume."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Worten alongside Fnac and your own store, with catalogue and pricing kept in harmony."
+    "title": "Margin After the Truck",
+    "body": "Transport and repairs inside every euro figure."
   }
 ];
 
@@ -614,7 +614,7 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Lisbon Sound Co.",
+    "name": "Illustrative: Lisbon Sound Co.",
     "sub": "Worten — headphones & audio",
     "img": "/images/elc-acquisition-2.webp",
     "alt": "Wireless headphones beside a closed laptop",
@@ -639,7 +639,7 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Douro Home Appliances",
+    "name": "Illustrative: Douro Home Appliances",
     "sub": "Worten — small appliances",
     "img": "/images/case-kitchenary.webp",
     "alt": "Red cookware on a hob in a bright kitchen",
@@ -664,7 +664,7 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Porto Cooling Living",
+    "name": "Illustrative: Porto Cooling Living",
     "sub": "Worten — climate & home comfort",
     "img": "/images/case-vac-vacuums.webp",
     "alt": "A cordless vacuum cleaner in a modern home",
@@ -733,7 +733,7 @@ export default function WortenSellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">Worten Seller Management</Pill>
               <h1>Worten Seller Management for Electronics Brands in Portugal</h1>
-              <p className="lead">Worten is one of Portugal's best-known electronics and appliance retailers, and its marketplace puts third-party sellers beside a trusted national brand, physical stores and a shopper base that compares specifications before it compares prices. Winning there takes Portuguese catalogue content, honest stock and delivery promises, and promotions timed to the Portuguese retail calendar — not a translated copy of a catalogue built for another country.</p>
+              <p className="lead">Worten seller management puts your range beside a retailer Portuguese families visit for televisions, washing machines and laptops — then asks whether your delivery slot, repair partner and European Portuguese manual deserve that trust. We handle Worten Marketplace onboarding, catalogue data, saldos trading and appliance logistics, from Lisbon flats to Madeira and the Azores.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Worten seller challenges we solve</h2>
-            <p className="lead">Worten rewards brands that fit how Portuguese shoppers already shop and can service them at platform speed. Most stalled sellers have an onboarding, content or fulfilment problem long before price is the issue.</p>
+            <h2>Where Worten sellers lose Portuguese shoppers</h2>
+            <p className="lead">Spanish copy, a fridge that will not fit the alcove, an installation promise nobody staffed. National trust is unforgiving about local detail.</p>
           </div>
           <div className="wor-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Worten services</h2>
-            <p className="lead">Eight services covering the whole operation in Portugal. On Worten, acceptance, range fit and service capability gate everything else, so that is where the work starts.</p>
+            <h2>Worten marketplace services</h2>
+            <p className="lead">Onboarding, Portuguese data, appliance delivery and campaign trading, sequenced around service capacity.</p>
           </div>
           <div className="wor-services-grid">
             {services.map((sv) => (
@@ -832,8 +832,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and service speed are the two things that most often hold a seller back.</p>
+            <h2>Trading beside the store estate</h2>
+            <p className="lead">EAN suppressions, stock in Portugal, delivery slots and repair queues watched daily.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="wor-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Worten.</p>
@@ -847,8 +847,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and comparison-led shopping both judge the listing before the shopper does — in European Portuguese.</p>
+            <h2>Catalogue pages for real kitchens</h2>
+            <p className="lead">Energy class, noise, capacity and centimetres — the fields Portuguese shoppers filter and measure by.</p>
           </div>
           <div className="wor-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function WortenSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="wor-closing">On the last few brands we took on, most listings were missing the detail shoppers compare on. Completing it is usually free conversion and fewer returns.</p>
+          <p className="wor-closing">Most appliance returns we see were decided by a missing dimension. The tape measure belongs in the catalogue.</p>
         </div>
       </section>
 
@@ -869,8 +869,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Worten search &amp; organic visibility</h2>
-            <p className="lead">Worten discovery mixes site search, category browsing, campaign pages and store-led demand. Keywords alone address only part of it.</p>
+            <h2>Found by model, size and energy class</h2>
+            <p className="lead">Worten search is model numbers and department filters in Portuguese, not translated Spanish keywords.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="wor-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -884,8 +884,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Worten advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Worten centre on campaign and Black Friday mechanics, instalment-led offers where eligible, and bundle pricing on accessories. Timing them to the local calendar matters more than spend.</p>
+            <h2>Saldos, Black Friday and summer cooling</h2>
+            <p className="lead">Campaigns follow Portugal's sales law, weather and instalment habits, with stock already in the country.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="wor-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -899,8 +899,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in Portugal comparison shopping. Eight asset types below, in the order they usually matter.</p>
+            <h2>Imagery with doors open</h2>
+            <p className="lead">Ventilation, stand footprint, Portuguese plugs and keyboards, shown before the truck is booked.</p>
           </div>
           <div className="wor-tiles-grid">
             {creativeTiles.map((t) => (
@@ -928,8 +928,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Worten, detail clarity, price and availability do much of the selling.</p>
+            <h2>Conversion is a delivery slot you can keep</h2>
+            <p className="lead">Worten runs checkout, MB WAY and Multibanco included. We make the product, price and installation promise believable.</p>
           </div>
           <div className="wor-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function WortenSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="wor-closing wor-closing-navy">A brand that only trades on promotions quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="wor-closing wor-closing-navy">A cheaper washing machine that arrives without a crew is not cheaper. Service clarity sells white goods.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Repairs, damage and seller standing</h2>
+            <p className="lead">Damaged units, ageing warranty cases and island delays decide whether a curated seller stays welcome.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The calendar in Portugal concentrates around Black Friday, Christmas, January sales (saldos), back-to-school and summer cooling season. Planning range and stock around them decides a large share of the year.</p>
+            <h2>Portugal's electronics calendar</h2>
+            <p className="lead">January saldos, summer heat, September laptops and Black Friday concentrate demand and installation crews.</p>
           </div>
           <div className="wor-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function WortenSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="wor-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday as a normal week is the common mistake.</p>
+          <p className="wor-closing">Buying fans during a heatwave is a donation to competitors. We commit stock while the weather is mild.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Worten growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>From category case to installed appliance</h2>
+            <p className="lead">Six stages, with REEE, repair and transport settled before volume.</p>
           </div>
           <div className="wor-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function WortenSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="wor-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="wor-closing">Uploading a Spanish feed and changing the flag is not a Portuguese launch.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Worten services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Start with the service bottleneck</h2>
+            <p className="lead">Entry, appliances, or repairs — the constraint first, campaigns second.</p>
           </div>
           <div className="wor-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Worten</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why electronics brands use us in Portugal</h2>
+            <p className="lead">Local language, appliance logistics and margin after the truck.</p>
           </div>
           <div className="wor-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function WortenSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Worten results &amp; case studies</h2>
-            <p className="lead">Three brands in Portugal with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Worten patterns</h2>
+            <p className="lead">Three illustrative patterns across televisions, appliances and computing — directional examples, not promised results.</p>
           </div>
           <div className="wor-case-grid">
             {cases.map((c) => (
@@ -1142,8 +1142,8 @@ export default function WortenSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section wor-page final-cta-blue wor-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Worten</h2>
-          <p className="lead">Book a Worten audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for Portugal, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Would your range earn a place beside Worten stores?</h2>
+          <p className="lead">Send the assortment and service plan. We will check category fit, Portuguese data, delivery, repair and euro margin, then name the first repairs.</p>
           <div className="btn-row wor-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Worten audit

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "n11 Seller Management Agency | Türkiye Marketplace Growth",
-  description: "n11 seller management for brands in Türkiye: Turkish catalogue content, store reputation, campaign and coupon strategy, cargo performance and 11.11 November growth.",
+  title: "n11 Seller Management | Türkiye Marketplace Agency",
+  description: "Sell on n11 in Türkiye: Mağaza seller store, Turkish listings, KDV and e-fatura, n11 campaigns, 11.11, cargo, returns and lira pricing managed.",
   alternates: { canonical: "https://dazzlecommerce.com/n11-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/n11-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "n11 Seller Management Agency | Türkiye Marketplace Growth",
-    description: "n11 seller management for brands in Türkiye: Turkish catalogue content, store reputation, campaign and coupon strategy, cargo performance and 11.11 November growth.",
+    title: "n11 Seller Management | Türkiye Marketplace Agency",
+    description: "Sell on n11 in Türkiye: Mağaza seller store, Turkish listings, KDV and e-fatura, n11 campaigns, 11.11, cargo, returns and lira pricing managed.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "n11 Seller Management Agency | Türkiye Marketplace Growth",
-    description: "n11 seller management for brands in Türkiye: Turkish catalogue content, store reputation, campaign and coupon strategy, cargo performance and 11.11 November growth.",
+    title: "n11 Seller Management | Türkiye Marketplace Agency",
+    description: "Sell on n11 in Türkiye: Mağaza seller store, Turkish listings, KDV and e-fatura, n11 campaigns, 11.11, cargo, returns and lira pricing managed.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
+    "q": "How to sell on n11?",
+    "a": "Apply as a business seller with Turkish company and tax details, open your mağaza, configure cargo, returns and e-fatura, then publish catalogue directly or through an integrator. We set up the store, categories and campaign readiness in Turkish."
+  },
+  {
+    "q": "What does n11 charge sellers?",
+    "a": "Generally category commission, with campaign, advertising, cargo-support and service costs depending on programmes you join. Confirm current rates in the seller panel and model KDV, cargo, returns and discount funding before pricing."
+  },
+  {
     "q": "Can a foreign brand sell on n11 directly?",
-    "a": "Generally you need a Turkish company with local tax registration to sell as an n11 store, so overseas brands usually enter through a local subsidiary or partner structure. We map the entity, tax and cargo route before any store is opened."
+    "a": "In practice you need a Turkish company, tax number, local bank and e-fatura capability, or a Turkish importer or distributor as seller. Customs, product compliance and Turkish labelling come with that decision."
   },
   {
-    "q": "How do n11 fees work?",
-    "a": "Commission is category-based, and cargo, returns and campaign or coupon participation sit on top depending on the model you use. Exact rates depend on category and agreement, so we model net margin per product before committing a range."
+    "q": "Who handles cargo and returns?",
+    "a": "Sellers typically dispatch through contracted cargo companies such as Yurtiçi, Aras, MNG or PTT routes offered in the panel, with returns under Turkish distance-selling rules. Same-day dispatch and clear cargo cut-offs protect store score."
   },
   {
-    "q": "What categories fit n11 best?",
-    "a": "Lines Turkish shoppers already buy online with confidence: electronics, home, fashion, beauty, sports and everyday essentials, with clear specifications and competitive cargo. If your range needs education the listing cannot carry, we will say so early."
+    "q": "How does inflation change n11 trading?",
+    "a": "Lira prices, cargo tariffs and campaign discounts move quickly. We review price lists, commission and replacement cost frequently, and avoid long campaign commitments at stale prices."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually campaign and trust signals: no coupon or campaign presence beside promoted rivals, cargo times that lose, thin Turkish content, or a store score shoppers check and skip. On n11, the offer stack and reputation sell as much as the product."
+    "q": "What categories fit n11?",
+    "a": "Electronics, home, cosmetics, fashion, mother and baby, sport and supermarket-style essentials. Branded, warranty-backed goods with Turkish service outperform grey imports on trust."
   },
   {
-    "q": "Who handles fulfilment and returns?",
-    "a": "Sellers typically ship via integrated cargo partners, with dispatch speed and returns handling monitored and reflected in store performance. We coordinate dispatch, cargo and returns so promises on the listing are kept."
+    "q": "What is special about 11.11 on n11?",
+    "a": "The date is the platform's name and biggest identity moment, alongside Efsane Cuma, Ramadan and Bayram campaigns. Stock, discount funding and cargo capacity are negotiated well ahead."
   },
   {
-    "q": "What compliance do we need ready?",
-    "a": "Expect Turkish consumer-law requirements, Turkish labelling and user manuals where relevant, category certifications, and correct e-invoice documentation. We map them before onboarding rather than discovering gaps mid-process."
-  },
-  {
-    "q": "Who owns the n11 store and catalogue?",
-    "a": "You do, always — through your Turkish entity. The store, catalogue, store score and trading history sit with your business. We operate as your partner with the access you grant."
-  },
-  {
-    "q": "Can you run n11 alongside Hepsiburada and Trendyol?",
-    "a": "Yes. One Turkish catalogue and stock pool can serve several channels, with pricing and campaigns planned so channels do not undercut each other. See our Hepsiburada and platforms pages for the wider picture."
+    "q": "n11, Trendyol or Hepsiburada?",
+    "a": "Trendyol leads fashion and scale, Hepsiburada is strong in electronics and premium service, Amazon.com.tr grows with Prime habits. n11 offers general-marketplace reach and campaign moments; most Turkish brands run several with deliberate roles."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Marketplace",
-    "label": "Inside n11.com"
+    "value": "Türkiye",
+    "label": "Turkish language and lira"
   },
   {
     "icon": "fa-solid fa-ticket",
-    "value": "Campaigns",
-    "label": "Coupons & offers"
+    "value": "Mağaza",
+    "label": "Your n11 seller store"
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "value": "Fast cargo",
-    "label": "Dispatch discipline"
+    "value": "11.11",
+    "label": "The name is the campaign"
   },
   {
     "icon": "fa-solid fa-star",
-    "value": "Steadier",
-    "label": "Store score"
+    "value": "e-Fatura",
+    "label": "Electronic invoicing"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: selling on n11 generally requires a Turkish company and local tax registration — we map that route before you commit, rather than discovering it mid-onboarding",
-  "Turkish listings written for how shoppers search, compare cargo options and judge store scores before buying",
-  "Pricing modelled after category commission, cargo, returns and campaign costs, so November volume is profitable volume"
+  "n11 — pronounced en on bir — is a Turkish general marketplace where your mağaza, campaign participation and cargo speed compete with Trendyol, Hepsiburada and Amazon.com.tr",
+  "Lira pricing under inflation, KDV, e-fatura and Turkish consumer returns are operational facts, so prices and margins are reviewed far more often than in Europe",
+  "11.11 is not a borrowed festival here; it is the brand itself, with Ramadan, Bayram, back-to-school and Black Friday around it"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-building",
-    "title": "No Turkish entity route",
-    "body": "Trying to onboard without a Turkish company, tax registration or cargo setup."
+    "title": "No Turkish entity, no mağaza",
+    "body": "Foreign brands discovering tax, bank and e-fatura requirements late."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Translated, not localised",
-    "body": "Listings translated from English, missing Turkish search terms and buying habits."
+    "title": "Prices stale in lira",
+    "body": "Campaign prices locked while replacement cost and cargo tariffs move."
   },
   {
     "icon": "fa-solid fa-ticket",
-    "title": "No campaign presence",
-    "body": "Listings sitting at full price beside couponed, campaign-backed rivals in every grid."
+    "title": "Turkish copy by machine",
+    "body": "Listings missing the words shoppers type, from çeyiz to anne bebek."
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Cargo times losing",
-    "body": "Dispatch and cargo options slower than competing stores, quietly killing conversion."
+    "title": "Cargo cut-offs missed",
+    "body": "Same-day dispatch promised, parcels handed over tomorrow."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles shoppers cannot search",
-    "body": "Missing brand, model and specification terms Turkish shoppers type."
+    "title": "Grey imports beside warranty stock",
+    "body": "Trust and store score damaged by unclear guarantee."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Thin imagery and content",
-    "body": "Few images and no specification detail beside established Turkish retailers."
+    "title": "KDV and e-fatura errors",
+    "body": "Invoice and tax configuration blocking clean dispatch."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "Weak store score",
-    "body": "Late dispatch and slow answers dragging the score shoppers check before buying."
+    "title": "11.11 stock guessed",
+    "body": "The biggest campaign supplied like a normal week."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "November missed",
-    "body": "The campaign season arriving with no stock, content or coupon plan."
+    "title": "Returns treated as insult",
+    "body": "Turkish distance-selling rights and cargo costs unplanned."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Electronics and fashion returns unplanned in pricing, turning campaign volume into a loss."
+    "title": "Electronics without Turkish service",
+    "body": "Warranty, plug and manual questions unanswered."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Questions answered late in Turkish, denting trust with service-led shoppers."
+    "title": "Integrator duplicates across marketplaces",
+    "body": "Trendyol, Hepsiburada and n11 stock disagreeing hourly."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero lines out of stock in peak while slow variants tie up the warehouse."
+    "title": "Ramadan and Bayram ignored",
+    "body": "Food, gifts, clothing and home demand missed by a Western calendar."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No campaign margin view",
-    "body": "Coupon and campaign costs never modelled, so promoted lines sell at a loss unnoticed."
+    "title": "Store score neglected",
+    "body": "Late cargo, cancellations and unanswered questions quietly burying listings."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "n11 Account Management",
-    "body": "Onboarding readiness, range planning and the weekly trading rhythm once you are live in Türkiye.",
+    "title": "n11 Mağaza Management",
+    "body": "Seller panel, catalogue, campaigns and store score run in Turkish.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, specifications, attributes and imagery completed to n11 standard in Turkish."
+    "title": "Turkish Catalogue and Compliance",
+    "body": "KDV, e-fatura, labelling and category data configured correctly."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "n11 SEO & Discovery",
-    "body": "Keyword research for the Turkish product, brand, model and specification terms shoppers type into n11.",
+    "title": "Turkish Search Optimisation",
+    "body": "Çeyiz, anne bebek, küçük ev aletleri and brand terms shoppers use.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaign events and n11 campaign placements, coupons and sponsored visibility where eligible, modelled against net margin.",
+    "title": "n11 Ads and Campaigns",
+    "body": "Sponsored visibility, coupons and campaign funding judged net of cargo.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "The november campaign season, 11.11, ramadan and bayram periods planned with stock, content and offers ready."
+    "title": "Turkish Retail Calendar",
+    "body": "11.11, Efsane Cuma, Ramadan, Bayram and school season planned ahead."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery and content that holds its own beside established Turkish brands.",
+    "title": "Photography and Product Content",
+    "body": "Warranty, dimensions and in-the-box clarity in Turkish.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, attachment and availability that complete baskets.",
+    "title": "Cargo and Conversion Work",
+    "body": "Dispatch cut-offs, delivery promises and returns that protect score.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across adjacent channels in Türkiye.",
+    "title": "Türkiye Channel Planning",
+    "body": "n11 beside Trendyol, Hepsiburada and Amazon.com.tr on one stock pool.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Entry and Tax",
     "items": [
-      "Keyword research from Turkish shopper search behaviour",
-      "Competitor range and price analysis in electronics, home, fashion, beauty, sports and everyday lines",
-      "Category, compliance and attribute requirement mapping for n11"
+      "Turkish company or distributor decided",
+      "KDV and e-fatura routine agreed",
+      "Customs and labelling checked by category"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Product Data",
     "items": [
-      "Titles with brand, product and key specification clear in Turkish",
-      "Full specifications, compatibility and what's-in-the-box detail",
-      "Warranty, care and safety information stated plainly",
-      "Copy written for Turkish shoppers on n11.com and the n11 app comparing options"
+      "Turkish titles with brand and model",
+      "Warranty and service network stated",
+      "Dimensions, voltage and compatibility",
+      "Barcode and category attributes complete"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Price Architecture",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, capacity",
-      "Category placement matched to n11 range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal range architecture, core versus promotional lines"
+      "Lira prices reviewed frequently",
+      "Campaign and coupon funding modelled",
+      "Cargo thresholds and free-shipping maths",
+      "Replacement cost, not historic cost"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Maintenance",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "Slow line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Store score causes fixed weekly",
+      "Stock synced across marketplaces",
+      "Campaign stock ring-fenced",
+      "Return reasons by category reviewed"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation for n11",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across Türkiye"
+    "Orders, e-fatura and cargo labels daily",
+    "Cut-offs matched to Yurtiçi, Aras or MNG runs",
+    "Questions answered in Turkish, fast"
   ],
   [
-    "Customer service coordination within platform response standards",
-    "Operational monitoring — Turkish cargo integrations with fast dispatch expectations and ratings",
-    "Returns handling and root-cause tracking by product"
+    "Returns inspected and refunded to rules",
+    "Cancellations and late cargo investigated",
+    "Stock across Trendyol and Hepsiburada synced"
   ],
   [
-    "Promotion and campaign-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Commission, cargo and ads reconciled",
+    "KDV records with your Turkish accountant",
+    "Weekly note in English, detail in Turkish"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Turkish shopper search behaviour",
-    "Title optimization with product and specification terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Turkish keywords, including dotless spellings shoppers type",
+    "Çeyiz, anne bebek and seasonal terms",
+    "Category filters completed fully"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Store score, delivery and price competitiveness",
+    "Reviews and questions handled well",
+    "Campaign and coupon visibility"
   ],
   [
-    "Price position against comparable ranges in Türkiye",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across n11 and adjacent channels"
+    "11.11 and Bayram content early",
+    "Trendyol and Hepsiburada prices watched",
+    "Branded warranty terms in titles"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign-event offer construction by margin and stock position",
-    "Sponsored placements via n11 campaign placements, coupons and sponsored visibility where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "n11 advertising where margin survives cargo",
+    "Coupons and basket discounts modelled",
+    "Campaign funding negotiated, not accepted blindly"
   ],
   [
-    "Campaign timing built around the November campaign season, 11.11, Ramadan and Bayram periods",
-    "Retail-grade creative and copy in Turkish for every event",
-    "Launch support separated from evergreen trading activity"
+    "11.11 depth and stock agreed early",
+    "Ramadan and Bayram gift ranges",
+    "Back-to-school and çeyiz seasons"
   ],
   [
-    "Discount depth modelled against returns rate",
-    "Channel-level budget split across n11 and other channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Lira prices checked before every campaign",
+    "No discount at stale replacement cost",
+    "Clearance before models age"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch time and delivery performance tracking"
+    "Store score, cancellations and late cargo",
+    "e-Fatura and KDV errors",
+    "Delivery times beyond Istanbul and Ankara"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across competitors in Türkiye"
+    "Returns and refund speed",
+    "Stockouts in campaign hours",
+    "Listing blocks and compliance gaps"
   ],
   [
-    "Compliance maintenance — Turkish consumer law, Turkish labelling and manuals, category certifications and e-invoice documentation",
-    "Campaign-event and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "Commission and ad spend versus margin",
+    "Integrator sync failures",
+    "Exception list every week"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/elc-specification.webp",
     "alt": "A laptop, mouse and phone laid out on a desk for comparison",
-    "title": "Electronics comparison pages"
+    "title": "Electronics with warranty"
   },
   {
     "img": "/images/case-kitchenary.webp",
     "alt": "Red cookware on a hob in a bright kitchen",
-    "title": "Kitchen & appliances"
+    "title": "Çeyiz and home"
   },
   {
     "img": "/images/bty-hero.webp",
     "alt": "Shelves stocked with skincare and cosmetics products",
-    "title": "Beauty shelf presentation"
+    "title": "Anne bebek"
   },
   {
     "img": "/images/fur-merchandising.webp",
     "alt": "A styled living room with a white sofa and armchairs",
-    "title": "Home & furniture imagery"
+    "title": "Cosmetics and care"
   },
   {
     "img": "/images/sft-merchandising.webp",
     "alt": "Dumbbells and a resistance band laid out on a wooden surface",
-    "title": "Fitness & wellness range"
+    "title": "11.11 campaign stock"
   },
   {
     "img": "/images/fsh-hero.webp",
     "alt": "Rails of colourful garments in a fashion boutique",
-    "title": "Fashion range edit"
+    "title": "Bayram gifting"
   },
   {
     "img": "/images/case-studies-verdano-foods.webp",
     "alt": "Shelves of jars and pouches of pantry foods in a shop",
-    "title": "Grocery & everyday lines"
+    "title": "Cargo-ready packaging"
   },
   {
     "img": "/images/uk-journey-deliver.webp",
     "alt": "A courier handing a parcel to a customer beside a delivery van",
-    "title": "Fast cargo delivery"
+    "title": "Turkish manuals"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Specification and scale graphics that prevent returns",
-    "What's-in-the-box and compatibility visuals",
-    "Lifestyle context for electronics, home, fashion, beauty, sports and everyday lines"
+    "Product, scale and in-the-box photos",
+    "Turkish infographics and dimensions",
+    "Warranty and service badges used honestly",
+    "Home and çeyiz sets shown complete"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Peak-season campaign and deal-event creative",
-    "Brand presentation maintained to n11 standard",
-    "Short product clips for feature-led lines"
+    "Cosmetics shade and ingredient clarity",
+    "Campaign creative for 11.11",
+    "Mother-and-baby safety details",
+    "Short demonstration clips for appliances"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Product page",
-  "Cargo & store score",
-  "Repeat purchase"
+  "Turkish search",
+  "Coupon checked",
+  "Cargo promised",
+  "Store scored"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Price in Motion",
     "items": [
-      "Price against comparable ranges in Türkiye",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Lira prices current, coupons clear",
+      "Free-cargo thresholds deliberate",
+      "Instalment presentation where relevant"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Cargo",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification and compatibility clarity",
-      "Stock availability kept honest in peak"
+      "Same-day dispatch that is true",
+      "Anatolia delivery honest",
+      "Returns route clear before purchase"
     ]
   },
   {
     "title": "Trust",
     "items": [
-      "Ratings and responsive customer care",
-      "Delivery promises kept, in full",
-      "Returns process explained before purchase"
+      "Turkish warranty and e-fatura",
+      "Branded stock, no grey ambiguity",
+      "Questions answered in Turkish"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Mağaza",
     "items": [
-      "Seasonal range drops shoppers return for",
-      "Accessory and consumable replenishment",
-      "Quality that earns the second purchase"
+      "Store page that looks established",
+      "Campaigns and coupons tidy",
+      "Reviews earned and protected"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Entity & onboarding",
-  "Catalogue ready",
-  "Campaign launch",
-  "November peak",
-  "Post-peak"
+  "Entity and tax",
+  "Mağaza live",
+  "Ramadan and Bayram",
+  "School season",
+  "11.11",
+  "Efsane Cuma"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Turkish Retail Calendar",
+    "title": "11.11",
     "items": [
-      "The november campaign season, 11.11, ramadan and bayram periods planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and fulfilment planning against peak demand"
+      "The platform's own festival, stocked properly",
+      "Discount funding and cargo capacity agreed",
+      "Hourly stock watching in peak"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Ramadan and Bayram",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels in Türkiye during events"
+      "Food, home, clothing and gifts",
+      "Delivery cut-offs before holidays",
+      "Regional demand beyond Istanbul"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Turkish Moments",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Back-to-school and university starts",
+      "Çeyiz and wedding season",
+      "Mother's Day and New Year gifts"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Inflation Discipline",
     "items": [
-      "Net margin after fees, fulfilment and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Prices reviewed before commitments",
+      "Cargo tariffs checked monthly",
+      "Margin on replacement cost"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for n11. You keep the document either way."
+    "title": "Entry structure",
+    "body": "Turkish company or distributor, KDV, e-fatura and customs settled."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Turkish keyword research, competitor range analysis, plus a margin model with fees and returns in it."
+    "title": "Economics",
+    "body": "Commission, cargo, returns, coupons and lira movement modelled."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the retail calendar in Türkiye, with named owners and target metrics."
+    "title": "Mağaza build",
+    "body": "Turkish catalogue, cargo and integrator tested with real orders."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before pushing promotions."
+    "title": "Score building",
+    "body": "Dispatch, questions and returns excellent before campaign scale."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaign events and visibility timed to peak, scaled into demand."
+    "title": "Campaign proof",
+    "body": "A seasonal moment traded before 11.11 volume."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels in Türkiye."
+    "title": "Multi-marketplace Türkiye",
+    "body": "Trendyol, Hepsiburada or Amazon.com.tr added deliberately."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file, noting that a Turkish company and local tax registration are generally required."
+    "goal": "Enter Türkiye properly",
+    "fit": "Entity or distributor, tax and compliance first."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, imagery, titles and variants."
+    "goal": "Open a credible mağaza",
+    "fit": "Turkish catalogue, warranty and store score."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "n11 SEO plus category placement and attribute completeness."
+    "goal": "Win 11.11",
+    "fit": "Stock, funding and cargo planned months ahead."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Fix store score",
+    "fit": "Cargo, cancellations and questions repaired."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for the November campaign season, 11.11, Ramadan and Bayram periods."
+    "goal": "Price under inflation",
+    "fit": "Frequent lira reviews on replacement cost."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Customer care, dispatch discipline and delivery promises kept."
+    "goal": "Sell electronics with trust",
+    "fit": "Turkish warranty and service clarity."
   },
   {
-    "goal": "Clear slow lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Clean integrator stock",
+    "fit": "One pool across Turkish marketplaces."
   },
   {
-    "goal": "Expand across Türkiye",
-    "fit": "Multi-channel strategy across n11, Hepsiburada and your own store on one catalogue plan."
+    "goal": "Balance Trendyol dependence",
+    "fit": "n11 and Hepsiburada given clear roles."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "Türkiye Market Focus",
-    "body": "Turkish shoppers compare campaign offers, cargo promise and store score, and we build listings that win that comparison."
+    "title": "Turkish Trading",
+    "body": "Copy, questions and campaigns in the shoppers' language."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Entry",
-    "body": "We say plainly that a Turkish company and local tax registration are generally required, and prepare you properly before you spend anything."
+    "title": "Inflation-Aware Pricing",
+    "body": "Replacement cost and cargo tariffs reviewed constantly."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Cargo Discipline",
+    "body": "Cut-offs and store score treated as revenue."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Calendar Literacy",
+    "body": "11.11, Ramadan, Bayram, çeyiz and school season."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "The november campaign season, 11.11, ramadan and bayram periods planned well ahead rather than reactively."
+    "title": "Tax and Invoice Order",
+    "body": "KDV and e-fatura configured with local accountants."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Warranty Trust",
+    "body": "Branded, serviced stock distinguished from grey imports."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees and returns — less flattering, more useful."
+    "title": "Integrator Governance",
+    "body": "Stock that agrees across marketplaces."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "n11 alongside Hepsiburada and your own store, with catalogue and pricing kept in harmony."
+    "title": "Distributor Protection",
+    "body": "Brand and catalogue safeguards in local deals."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "VoltEdge Türkiye",
-    "sub": "n11 — consumer electronics",
+    "name": "Illustrative: Small appliances for çeyiz",
+    "sub": "n11 scenario — home",
     "img": "/images/elc-acquisition-2.webp",
     "alt": "Wireless headphones beside a closed laptop",
-    "gallery": "VoltEdge specification and campaign rebuild",
-    "challenge": "Strong product, thin Turkish content and no campaign presence beside promoted rivals.",
-    "services": "Catalogue, campaigns and November planning.",
-    "strategy": "Rebuild listings with full specifications, coupon and campaign participation modelled by margin, and November stock planned a quarter out.",
-    "result": "Conversion and peak sell-through up, with returns down on core lines.",
+    "gallery": "Wedding-season sets",
+    "challenge": "A hypothetical appliance brand lists single items while shoppers build çeyiz sets.",
+    "services": "Bundles, Turkish content, campaigns.",
+    "strategy": "Set offers, warranty clarity, cargo thresholds modelled.",
+    "result": "Illustrative outcome: baskets that match Turkish buying habits; no client figures claimed.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Set",
+        "label": "Offers"
       },
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "Clear",
+        "label": "Warranty"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price sales"
+        "value": "Modelled",
+        "label": "Cargo"
       }
     ]
   },
   {
-    "name": "Casa Serena Living",
-    "sub": "n11 — home & furniture",
+    "name": "Illustrative: 11.11 electronics stock",
+    "sub": "n11 scenario — campaign peak",
     "img": "/images/fur-acquisition.webp",
     "alt": "A furnished living room with artwork on the wall",
-    "gallery": "Casa Serena seasonal range edit",
-    "challenge": "Slow variants tying up cash and cargo losses on bulky lines shipped across Türkiye.",
-    "services": "Range operations, cargo modelling and campaigns.",
-    "strategy": "Variant-level markdown cadence, cargo cost modelling, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
+    "gallery": "Hourly stock plan",
+    "challenge": "An imagined seller funds deep discounts at last month's lira cost.",
+    "services": "Pricing, stock, cargo capacity.",
+    "strategy": "Replacement-cost pricing, ring-fenced stock, dispatch staffing.",
+    "result": "Illustrative outcome: campaign volume without margin or score damage.",
     "metrics": [
       {
-        "value": "Lower",
-        "label": "Stock age"
+        "value": "Current",
+        "label": "Lira prices"
       },
       {
-        "value": "Higher",
-        "label": "Margin/season"
+        "value": "Ring-fenced",
+        "label": "Stock"
       },
       {
-        "value": "More",
-        "label": "Repeat buyers"
+        "value": "Protected",
+        "label": "Score"
       }
     ]
   },
   {
-    "name": "GlowLab Kozmetik",
-    "sub": "n11 — beauty & skincare",
+    "name": "Illustrative: Foreign cosmetics brand",
+    "sub": "n11 scenario — distributor route",
     "img": "/images/bty-conversion.webp",
     "alt": "Three skincare products arranged on a white table",
-    "gallery": "GlowLab routine-led content",
-    "challenge": "Sales only on campaign days, with hero lines out of stock in peak and routines unexplained.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Routine-led Turkish content, peak availability planning, and campaign timing matched to the retail calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
+    "gallery": "Compliance-first entry",
+    "challenge": "A sample brand wants listings before Turkish labelling and importer are settled.",
+    "services": "Entry, compliance, mağaza build.",
+    "strategy": "Distributor, registrations and Turkish content before launch.",
+    "result": "Illustrative outcome: legal, trusted stock shoppers can reorder.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Local",
+        "label": "Distributor"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Turkish",
+        "label": "Labels"
       },
       {
-        "value": "Higher",
-        "label": "Peak availability"
+        "value": "Clean",
+        "label": "e-Fatura"
       }
     ]
   }
@@ -733,7 +733,7 @@ export default function N11SellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">n11 Seller Management</Pill>
               <h1>n11 Seller Management for Brands Selling in Türkiye</h1>
-              <p className="lead">n11 is one of Türkiye's established online marketplaces, where Turkish shoppers compare sellers on price, cargo speed, store score and campaign offers in the same breath. It is a promotion-led, reputation-led market: coupons, campaign participation and fast, reliable cargo decide who wins the click. We run n11 stores end to end, from Turkish catalogue build to the November campaign season.</p>
+              <p className="lead">n11 is Türkiye's general marketplace with a date for a name: electronics, home, cosmetics, fashion and anne bebek, traded in lira through seller mağazas, coupons and cargo promises. We manage entity and tax setup, Turkish catalogue, store score and campaigns from Ramadan to 11.11.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>n11 seller challenges we solve</h2>
-            <p className="lead">n11 rewards sellers who campaign smartly, ship fast and protect their store score. Most stalled sellers have a content, cargo or reputation problem long before price is the issue.</p>
+            <h2>Lira, cargo and store score</h2>
+            <p className="lead">Stale lira prices, missed cargo cut-offs and grey-import trust problems.</p>
           </div>
           <div className="n11-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our n11 services</h2>
-            <p className="lead">Eight services covering the whole n11 operation. Entity readiness, Turkish catalogue and campaign discipline gate everything else, so that is where the work starts.</p>
+            <h2>n11 services for your mağaza</h2>
+            <p className="lead">Mağaza, compliance, search, ads, calendar and cargo discipline.</p>
           </div>
           <div className="n11-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function N11SellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="n11-closing">Selling elsewhere in Türkiye too? See <Link href="/hepsiburada-seller-management/">Hepsiburada</Link> or <Link href="/platforms/">all platforms we support</Link>.</p>
+          <p className="n11-closing">Sequencing Türkiye? Compare <Link href="/hepsiburada-seller-management/">Hepsiburada</Link> or see <Link href="/platforms/">all platforms we manage</Link>.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Dispatch speed and cargo discipline are the two things that most often hold an n11 store back.</p>
+            <h2>e-Fatura, dispatch and Turkish service</h2>
+            <p className="lead">e-Fatura issued, parcels handed over on time, questions answered in Turkish.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="n11-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to n11.</p>
+          <p className="n11-closing">Operating discipline from our <Link href="/ecommerce-management/">eCommerce management</Link> practice.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because Turkish search, specification comparison and campaign eligibility judge the listing before the shopper does.</p>
+            <h2>Catalogue shoppers can trust</h2>
+            <p className="lead">Warranty, dimensions, compatibility and category data complete.</p>
           </div>
           <div className="n11-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function N11SellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="n11-closing">On the last few brands we took on, most listings had no proper specification table. Adding one is usually free conversion and fewer returns.</p>
+          <p className="n11-closing">A warranty badge shoppers believe outsells a small discount they do not.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>n11 search &amp; organic visibility</h2>
-            <p className="lead">Discovery on n11 mixes site search, category browsing, campaign pages and app placements. Keywords alone address one of four.</p>
+            <h2>Found in Turkish, chosen on cargo</h2>
+            <p className="lead">Çeyiz and küçük ev aletleri are search markets, not translations.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="n11-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="n11-closing">Turkish keyword work follows our <Link href="/ecommerce-seo/">eCommerce SEO</Link> method.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>n11 advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers centre on campaign participation, coupons and sponsored visibility where eligible. Timing them to the Turkish retail calendar matters more than spend.</p>
+            <h2>Coupons, ads and campaign funding</h2>
+            <p className="lead">Coupons and campaign funding modelled after commission, cargo and inflation.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="n11-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="n11-closing">Ad economics as set out on <Link href="/ecommerce-ppc/">PPC and paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in Turkish retail comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Content with warranty clarity</h2>
+            <p className="lead">In the box, Turkish manuals and service badges, shown clearly.</p>
           </div>
           <div className="n11-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function N11SellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="n11-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="n11-closing">Studio process: <Link href="/ecommerce-creative-content/">creative and content</Link>.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on n11, campaign offers, cargo promise and store score do much of the selling.</p>
+            <h2>Current prices, fast cargo, good score</h2>
+            <p className="lead">Checkout is theirs; current prices, dispatch truth and trust are yours.</p>
           </div>
           <div className="n11-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function N11SellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="n11-closing n11-closing-navy">A brand that only trades on campaign days quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="n11-closing n11-closing-navy">In lira trading, last month's price is a historical document.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Store score, dispatch performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Score, tax errors and Anatolia delivery</h2>
+            <p className="lead">Store score, cancellations and delivery beyond Istanbul, weekly.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Turkish calendar concentrates around the November campaigns, 11.11, Ramadan and Bayram periods. Planning range and stock around them decides a large share of the year.</p>
+            <h2>Ramadan to 11.11</h2>
+            <p className="lead">Ramadan, Bayram, school, çeyiz, 11.11 and Efsane Cuma.</p>
           </div>
           <div className="n11-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function N11SellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="n11-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating November as a normal month is the common mistake.</p>
+          <p className="n11-closing">11.11 stock guessed in November was decided by nobody.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our n11 growth process</h2>
-            <p className="lead">Six steps. Entity route, Turkish catalogue and cargo model sit at the front, because nothing else can start until the store can trade compliantly.</p>
+            <h2>Entity first, festival later</h2>
+            <p className="lead">Entity and economics, mağaza, score, then festival scale.</p>
           </div>
           <div className="n11-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function N11SellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="n11-closing">Promoting a thin Turkish catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="n11-closing">Store score is the rent you pay for visibility.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>n11 services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Jobs n11 does well</h2>
+            <p className="lead">Entry, 11.11, score repair or inflation pricing.</p>
           </div>
           <div className="n11-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for n11</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why brands use us for Türkiye</h2>
+            <p className="lead">Turkish trading, cargo discipline and replacement-cost maths.</p>
           </div>
           <div className="n11-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>n11 results &amp; case studies</h2>
-            <p className="lead">Three brands selling in Türkiye with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative n11 scenarios</h2>
+            <p className="lead">Worked examples of typical situations. Illustrative scenarios, not named client results.</p>
           </div>
           <div className="n11-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function N11SellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>n11 FAQs</h2>
-            <p className="lead">Eight questions that come up in most n11 conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>n11 seller FAQs</h2>
+            <p className="lead">KDV, e-fatura, fees and 11.11 answered. More on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,8 +1142,8 @@ export default function N11SellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section n11-page final-cta-blue n11-cta">
         <div className="container">
-          <h2>Find out what your brand could do on n11</h2>
-          <p className="lead">Book an n11 audit. We will review entity readiness, catalogue quality, campaign and coupon pricing, imagery, cargo, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Ready for 11.11 in lira?</h2>
+          <p className="lead">Tell us your category, Turkish partner status and stock location. We will map entity, tax, cargo and campaign sequence before 11.11 planning starts.</p>
           <div className="btn-row n11-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your n11 audit

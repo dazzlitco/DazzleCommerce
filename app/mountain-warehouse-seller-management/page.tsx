@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Mountain Warehouse Seller Management Agency | Outdoor Partner Ranges",
-  description: "Mountain Warehouse seller and partner-range management: curated outdoor fit, sizing and technical data, seasonality, returns discipline and peak promotions.",
+  title: "Mountain Warehouse Marketplace Management | UK Outdoor",
+  description: "Sell on Mountain Warehouse marketplace: Mirakl seller portal, UK VAT and stock requirements, outdoor technical listings, dispatch and returns managed.",
   alternates: { canonical: "https://dazzlecommerce.com/mountain-warehouse-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/mountain-warehouse-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Mountain Warehouse Seller Management Agency | Outdoor Partner Ranges",
-    description: "Mountain Warehouse seller and partner-range management: curated outdoor fit, sizing and technical data, seasonality, returns discipline and peak promotions.",
+    title: "Mountain Warehouse Marketplace Management | UK Outdoor",
+    description: "Sell on Mountain Warehouse marketplace: Mirakl seller portal, UK VAT and stock requirements, outdoor technical listings, dispatch and returns managed.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mountain Warehouse Seller Management Agency | Outdoor Partner Ranges",
-    description: "Mountain Warehouse seller and partner-range management: curated outdoor fit, sizing and technical data, seasonality, returns discipline and peak promotions.",
+    title: "Mountain Warehouse Marketplace Management | UK Outdoor",
+    description: "Sell on Mountain Warehouse marketplace: Mirakl seller portal, UK VAT and stock requirements, outdoor technical listings, dispatch and returns managed.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can any brand sell on Mountain Warehouse?",
-    "a": "Do not assume so. Partner and marketplace routes are curated and can change by category and market. We verify the current programme, assess fit honestly and prepare the case — acceptance is Mountain Warehouse's decision and never guaranteed."
+    "q": "How to sell on Mountain Warehouse?",
+    "a": "Apply through its sellers site or marketplace team with your UK company, VAT number, range and fulfilment details. Mountain Warehouse chooses brands that complement its own label; if accepted you receive Mirakl seller portal access and list from UK stock. We prepare the application and catalogue."
   },
   {
-    "q": "What kind of range fits?",
-    "a": "Accessible outdoor kit for families and everyday walkers, campers and skiers: credible quality, clear value and categories that extend rather than duplicate the core range."
+    "q": "What does Mountain Warehouse charge sellers?",
+    "a": "Commission and any other charges are set in the seller contract rather than a public rate card. Ask for commission by category, payment timing and returns expectations in writing, then model them against carriage and your value price points."
+  },
+  {
+    "q": "Who is eligible?",
+    "a": "UK-registered companies, UK VAT registered, holding stock in the UK and able to deliver directly to customers. Private sellers and overseas dropshippers do not meet the stated requirements; a UK entity and warehouse come first."
+  },
+  {
+    "q": "Who handles delivery and returns?",
+    "a": "Sellers ship orders, provide tracking, set prices and handle returns and second-line care; Mountain Warehouse takes first-line customer service and the checkout. Your returns address and inspection routine need to be ready before launch."
+  },
+  {
+    "q": "What categories fit best?",
+    "a": "Outdoor clothing, hiking boots, tents, sleeping bags, ski goggles, cycling, kids outdoor, garden and outdoor living, and pet products — ranges that widen the own-label offer rather than duplicate it at a higher price."
   },
   {
     "q": "How technical should listings be?",
-    "a": "Usefully technical. Waterproof and insulation detail, weight, pack size, materials, care and the conditions the product suits — translated into what a first-time buyer should choose."
+    "a": "State waterproof and breathability figures, insulation, tog or temperature ratings, packed size and weight, then translate them: school run, dog walk, Duke of Edinburgh, festival weekend. Families buy outcomes with numbers as reassurance."
   },
   {
-    "q": "Why do sizing and returns dominate the plan?",
-    "a": "Outdoor apparel and footwear return on fit. Body measurements, fit notes, between-sizes advice and an exchange-friendly process protect both margin and ratings."
+    "q": "Is it worth it beside Amazon and GO Outdoors?",
+    "a": "Amazon has scale, GO Outdoors and Decathlon have stores and own ranges, Sports Direct has price aggression. Mountain Warehouse offers an outdoor-intent audience and less direct comparison, if your prices suit a value shopper."
   },
   {
-    "q": "How do commercial terms generally work?",
-    "a": "Expect terms set by the programme — commonly commission or wholesale-style economics depending on route — plus freight, returns and promotional investment. We model net margin after returns, not before."
-  },
-  {
-    "q": "How seasonal is the calendar?",
-    "a": "Very. Walking, camping, back to school, waterproofs, ski and Christmas each need stock, content and capacity committed well ahead, with weather contingency."
-  },
-  {
-    "q": "Who owns the catalogue and relationship?",
-    "a": "Your business does. We work with granted access, document decisions and keep data portable."
-  },
-  {
-    "q": "Can you run other outdoor channels too?",
-    "a": "Yes — one governed product-data set adapted for Amazon, eBay, outdoor retail and your own store, with pricing that respects partner commitments."
+    "q": "Who owns the Mirakl account and catalogue?",
+    "a": "Your business holds the seller agreement, catalogue and trading history. We operate the portal and feeds under your access and document everything so it stays with you."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-mountain",
-    "value": "Outdoor",
-    "label": "Walking, camping, ski"
+    "value": "Mirakl",
+    "label": "Marketplace since 2022"
   },
   {
     "icon": "fa-solid fa-list-check",
-    "value": "Curated",
-    "label": "Partner fit, not open listing"
+    "value": "UK stock",
+    "label": "VAT-registered sellers"
   },
   {
     "icon": "fa-solid fa-ruler",
-    "value": "Fit-led",
-    "label": "Sizing done properly"
+    "value": "Seller ships",
+    "label": "Your dispatch, your returns"
   },
   {
     "icon": "fa-solid fa-cloud-rain",
-    "value": "Seasonal",
-    "label": "Weather sets the calendar"
+    "value": "Value outdoor",
+    "label": "Family walking and camping"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: routes in are curated partner or marketplace arrangements that change over time — we verify the current programme and never guarantee acceptance",
-  "Technical claims a customer can use: waterproof and insulation detail, weight, pack size and the conditions kit is actually for",
-  "Sizing, fit and returns treated as margin work, because outdoor apparel lives or dies on them"
+  "Verified route: Mountain Warehouse runs a real third-party marketplace on Mirakl beside its own label, recruiting UK-registered, UK VAT-registered companies holding stock in the UK",
+  "You ship, track and take returns while Mountain Warehouse handles first-line customer care — so dispatch discipline is your rating",
+  "A value family-outdoor shopper, not an expedition one: waterproof ratings and tog counts explained in plain English at keen prices"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "Assuming an open marketplace",
-    "body": "Planning a launch before checking what partner route actually exists for your category."
+    "title": "Applying without UK stock",
+    "body": "An overseas warehouse and no UK VAT number ends the conversation immediately."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Premium price, value shopper",
-    "body": "A range priced for specialists in front of families buying their first kit."
+    "title": "Duplicating the own label",
+    "body": "Another mid-price waterproof jacket gives the marketplace team no reason to say yes."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Waterproof claims without detail",
-    "body": "'Waterproof' with no rating, seams, care or limits explained."
+    "title": "Expedition copy, family shopper",
+    "body": "Alpine jargon for customers buying for the school run and a wet weekend in the Lakes."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Size guides copied from a feed",
-    "body": "No body measurements, fit notes or between-sizes advice."
+    "title": "Waterproof claims without numbers",
+    "body": "No hydrostatic head, seam or breathability data, so filters and shoppers pass by."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Boots with no fit story",
-    "body": "Footwear sold without width, use, break-in or sock guidance."
+    "title": "Boots sized optimistically",
+    "body": "Hiking boot returns from buyers who needed a half size and thicker socks."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Season missed by weeks",
-    "body": "Camping stock in late summer, ski kit after the school holidays."
+    "title": "Tents with no packed size",
+    "body": "Berth, weight, pitch time and porch height missing at the decision moment."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Weather ignored",
-    "body": "One range plan for a wet spring and a heatwave alike."
+    "title": "Dispatch slower than the host",
+    "body": "Own-label parcels arrive first and your rating absorbs the comparison."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns treated as failure",
-    "body": "No size-exchange thinking, so fit returns become lost sales."
+    "title": "Returns muddy and unplanned",
+    "body": "Worn boots and pitched tents with no inspection, cleaning or resale policy."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Imagery in a studio void",
-    "body": "Kit never shown on a hill, in rain or packed down."
+    "title": "Price above the value ceiling",
+    "body": "Premium RRPs in a shop famous for permanent-sale pricing."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Kids' ranges as small adults",
-    "body": "No age, height, growth-room or school-trip guidance."
+    "title": "Summer stock in September",
+    "body": "Camping ranges that missed May half-term and festival season."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "Care never explained",
-    "body": "Waterproofs washed wrong, then blamed on the product."
+    "title": "Mirakl data rejected",
+    "body": "Category attributes and value lists mapped carelessly from an Amazon feed."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Accessories unattached",
-    "body": "Socks, base layers and care products missing from the basket."
+    "title": "Kids sizes by age alone",
+    "body": "No height guidance for parents buying ski and school outdoor kit."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Mountain Warehouse Account Management",
-    "body": "Readiness, range planning and the weekly trading rhythm once you are approved and live in the United Kingdom and its international markets.",
+    "title": "Marketplace Application and Mirakl Management",
+    "body": "Eligibility file, seller portal, orders and messages run to Mountain Warehouse standards.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes, imagery and delivery information completed for outdoor clothing, footwear, waterproofs, camping, ski, cycling and travel kit."
+    "title": "Technical Outdoor Catalogue",
+    "body": "Waterproof ratings, insulation, weights and packed sizes mapped to Mirakl attributes."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Mountain Warehouse SEO & Discovery",
-    "body": "Research built on activity, weather, waterproof rating, insulation, size and fit terms.",
+    "title": "Outdoor Search Optimisation",
+    "body": "Walking boots, festival tent, kids waterproofs — the phrases families actually type.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaigns and sponsored visibility where eligible, modelled against net margin.",
+    "title": "Promotions at Value Prices",
+    "body": "Sale events and seasonal offers priced against commission, carriage and returns.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Spring walking, summer camping, back to school, autumn waterproofs, ski season and Christmas planned with stock and capacity ready."
+    "title": "Season Management",
+    "body": "Camping, festival, back-to-school, ski and winter walking planned around UK weather."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery that survives comparison in front of families and everyday outdoor customers.",
+    "title": "Photography in Real Weather",
+    "body": "Tents pitched, jackets rained on, boots on paths rather than white voids.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Clarity, attachment and availability that complete the purchase.",
+    "title": "Sizing and Returns Reduction",
+    "body": "Boot fit, kids heights and layering guidance that stops bracketing.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across Amazon, eBay, other outdoor retail and your own store.",
+    "title": "UK Outdoor Channel Planning",
+    "body": "Mountain Warehouse beside Amazon, eBay and your store, with Decathlon prices watched.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Range Case",
     "items": [
-      "Keyword research from activity, weather, waterproof rating, insulation, size and fit terms",
-      "Competitor range and price analysis in your category",
-      "Category, attribute and compliance mapping: UK and destination-market product safety, fibre-content and care labelling, flammability and chemical rules where relevant, VAT or local taxes and consumer law"
+      "Gaps beside the own label identified",
+      "Value price points tested",
+      "UK stock and dispatch proof prepared"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Technical Data",
     "items": [
-      "Titles with brand, product and key size or specification clear for families and everyday outdoor customers",
-      "Full dimensions, materials, compatibility and safety detail where relevant",
-      "Sizing, fit guidance, delivery and returns explained up front",
-      "Copy written for this platform's shoppers, not copied from a supplier feed"
+      "Hydrostatic head and breathability",
+      "Insulation, tog and temperature ratings",
+      "Weight, packed size and berth",
+      "Materials, care and UK compliance"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Plain-English Listings",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, pack or finish",
-      "Category placement matched to Mountain Warehouse architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core lines versus promotional heroes"
+      "School run, dog walk, DofE, festival",
+      "Boot fit with sock advice",
+      "Kids sizing by height",
+      "Tent pitch time and porch space"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Mirakl Maintenance",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Attribute and value-list errors fixed",
+      "Stock synced before bank holidays",
+      "Seasonal lines retired cleanly",
+      "Return reasons fed into copy"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — readiness file, range and brand presentation",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across the United Kingdom and its international markets"
+    "Mirakl orders and messages checked daily",
+    "Dispatch cut-offs matched to carrier runs",
+    "Tracking uploaded on every parcel"
   ],
   [
-    "Customer service coordination within Mountain Warehouse response standards",
-    "Operational monitoring — size-led fulfilment, peak-season capacity and a returns process built for fit with clear service levels",
-    "Returns handling and root-cause tracking by product"
+    "Returns inspected, cleaned or written off",
+    "Second-line customer questions answered",
+    "Stock held in the UK, counted honestly"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Commission invoices reconciled",
+    "Price checks against own label and Decathlon",
+    "Weekly note on sizes and tents running low"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from activity, weather, waterproof rating, insulation, size and fit terms",
-    "Title optimization with product and size terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Family outdoor phrases, not expedition jargon",
+    "Waterproof, insulated and lightweight terms placed properly",
+    "Category and filter attributes completed"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Boot, tent and jacket titles with key specs",
+    "Kids and pet ranges placed where parents browse",
+    "Reviews earned on core lines"
   ],
   [
-    "Price position against comparable ranges in the United Kingdom and its international markets, delivery included",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Seasonal content before half-term",
+    "Own-label comparison watched",
+    "Search terms from Amazon and Google reused sensibly"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories and consumables"
+    "Sale-event offers built by margin",
+    "Bank-holiday camping bundles",
+    "Festival tent and sleeping bag sets"
   ],
   [
-    "Campaign timing built around spring walking, summer camping, back to school, autumn waterproofs, ski season and Christmas",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Back-to-school waterproofs in August",
+    "Ski and snow gear before half-term trips",
+    "Black Friday depth agreed early"
   ],
   [
-    "Discount depth modelled against commission, tax, freight and returns",
-    "Budget split across Mountain Warehouse and adjacent channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Discounts net of commission and carriage",
+    "No price war with the host label",
+    "Clearance of last season's colours"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, tracking and delivery performance tracking"
+    "Late dispatch and cancellation rates",
+    "Mirakl listing rejections",
+    "Return rate by boot size and tent"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across UK and international competitors"
+    "Delivery times across the UK and Highlands",
+    "Customer messages and ratings",
+    "Stock accuracy in peak weekends"
   ],
   [
-    "Compliance maintenance: UK and destination-market product safety, fibre-content and care labelling, flammability and chemical rules where relevant, VAT or local taxes and consumer law",
-    "Peak and seasonal calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "UK compliance and labelling current",
+    "Price errors before promotions",
+    "Exception list every week"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fsh-merchandising.webp",
     "alt": "A folded shirt with wallet, glasses and accessories laid out flat",
-    "title": "Layering & accessories"
+    "title": "Tent pitched properly"
   },
   {
     "img": "/images/fsh-insight-seo.webp",
     "alt": "A folded top, cap, sunglasses and shoes on a coral background",
-    "title": "Kit combinations"
+    "title": "Jacket in rain"
   },
   {
     "img": "/images/fsh-returns.webp",
     "alt": "Folded clothing stacked neatly inside an open cardboard box",
-    "title": "Returns & exchanges"
+    "title": "Boots on a path"
   },
   {
     "img": "/images/fsh-insight-conversion.webp",
     "alt": "Shoes, folded clothing and accessories on a dark background",
-    "title": "Footwear & fit"
+    "title": "Kids waterproofs"
   },
   {
     "img": "/images/fsh-insight-retention.webp",
     "alt": "A hand holding a phone showing a clothing shopping grid",
-    "title": "Mobile sizing tools"
+    "title": "Festival kit"
   },
   {
     "img": "/images/can-ind-sports.webp",
     "alt": "Athletes training with resistance bands in a dark gym",
-    "title": "Active use"
+    "title": "Sleeping bag packed size"
   },
   {
     "img": "/images/usa-ind-sports.webp",
     "alt": "A group fitness class working with resistance bands",
-    "title": "Everyday activity"
+    "title": "Dog-walking layers"
   },
   {
     "img": "/images/uk-journey-research.webp",
     "alt": "A woman researching a purchase on a laptop at home",
-    "title": "Trip planning"
+    "title": "Ski half-term"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and size graphics that prevent returns",
-    "What's-in-the-box and pack-count visuals",
-    "Lifestyle context for outdoor clothing, footwear, waterproofs, camping, ski, cycling and travel kit"
+    "Tents pitched with people for scale",
+    "Jackets shown in rain, hood up",
+    "Boot tread and ankle support close-ups",
+    "Packed size beside a rucksack"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Summer camping and ski season campaign creative",
-    "Brand presentation maintained to Mountain Warehouse standard",
-    "Short product clips for feature-led lines"
+    "Kids fit by height graphic",
+    "Layering system explained visually",
+    "Sleeping bag temperature guide",
+    "Honest colour in British daylight"
   ]
 ];
 
 const journeyLabels = [
-  "Intent",
-  "Discovery",
-  "Delivery check",
-  "Repeat purchase"
+  "Weekend planned",
+  "Specs checked",
+  "Size chosen",
+  "Weather tested"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Specs Translated",
     "items": [
-      "Price against comparable ranges in the United Kingdom and its international markets, delivery included",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "10,000mm explained as all-day rain",
+      "Temperature ratings with season guidance",
+      "Weight stated for DofE packs"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Fit",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, dimension and specification clarity",
-      "Stock availability kept honest in peak"
+      "Boot half sizes and sock advice",
+      "Kids heights, not just ages",
+      "Jacket length over layers"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Value",
     "items": [
-      "Ratings and responsive customer care",
-      "Sizing, fit guidance, delivery and returns explained before purchase",
-      "Returns process made simple and visible"
+      "Prices a Mountain Warehouse shopper believes",
+      "Bundles for camping and festivals",
+      "Sale depth without fake RRPs"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Service",
     "items": [
-      "Seasonal ranges customers return for",
-      "Socks, base layers, waterproofing care, bags and the next trip's kit",
-      "Habit built on availability, not only discounts"
+      "Dispatch as fast as the host",
+      "Highlands and islands delivery honest",
+      "Returns route clear before purchase"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak",
-  "Post-peak"
+  "Application",
+  "Mirakl build",
+  "Spring camping",
+  "Festivals",
+  "Back to school",
+  "Winter walking"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "UK & International Retail Calendar",
+    "title": "Camping Season",
     "items": [
-      "Spring walking, summer camping, back to school, autumn waterproofs, ski season and Christmas planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and carrier capacity planned against peak demand"
+      "May half-term and bank holidays",
+      "Tents, chairs, cool boxes and lights",
+      "Festival kit through summer"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Back to School",
     "items": [
-      "Offer construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Waterproofs, boots and rucksacks",
+      "Kids heights and growth room",
+      "August stock depth protected"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Winter and Ski",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Insulated jackets and thermals",
+      "Ski goggles and gloves before half-term",
+      "Dog-walking and commuting layers"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "British Weather",
     "items": [
-      "Net margin after commission, tax, freight and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Rain spikes answered with stock, not ads",
+      "Heatwave paddling and shade lines",
+      "Clearance when seasons turn"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns in the United Kingdom and its international markets. You keep the document either way."
+    "title": "Eligibility first",
+    "body": "UK company, VAT, UK stock and dispatch capability checked before any pitch."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Keyword research, competitor range analysis, plus a margin model with commission, tax, freight and returns in it."
+    "title": "Range gap case",
+    "body": "What you add beside the own label, at prices its shoppers pay."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around spring walking, summer camping, back to school, autumn waterproofs, ski season and Christmas, with named owners and target metrics."
+    "title": "Application",
+    "body": "The sellers-site approach with catalogue, compliance and fulfilment evidence."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and delivery information before pushing promotions."
+    "title": "Mirakl build",
+    "body": "Attributes, technical data, images and stock sync tested in the portal."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to peak, scaled into demand."
+    "title": "Trade a season",
+    "body": "Camping or winter run closely, returns read boot by boot."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels."
+    "title": "Widen carefully",
+    "body": "Kids, pets, cycling or garden added where the host wants breadth."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get ready and launch",
-    "fit": "Readiness case, catalogue and compliance file: UK and destination-market product safety, fibre-content and care labelling, flammability and chemical rules where relevant, VAT or local taxes and consumer law."
+    "goal": "Get accepted",
+    "fit": "Eligibility and a range-gap case the marketplace team can approve."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — attributes, imagery, variants and delivery clarity."
+    "goal": "Reach family outdoor shoppers",
+    "fit": "Plain-English specs at value prices."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Mountain Warehouse SEO plus category placement and attribute completeness."
+    "goal": "Sell tents and camping kit",
+    "fit": "Berth, packed size and festival timing done properly."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Reduce boot returns",
+    "fit": "Fit, half sizes and sock guidance."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and offer planning for summer camping and ski season."
+    "goal": "Launch kids outdoor",
+    "fit": "Height sizing and back-to-school depth."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Responsive customer care, dispatch discipline and delivery promises kept."
+    "goal": "Add pets, cycling or garden",
+    "fit": "Categories the marketplace was built to widen."
   },
   {
-    "goal": "Clear end-of-season stock",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged lines."
+    "goal": "Fix Mirakl rejections",
+    "fit": "Attribute mapping cleaned to publication."
   },
   {
-    "goal": "Expand across the United Kingdom and its international markets",
-    "fit": "Multi-channel strategy across Mountain Warehouse, Amazon, eBay, other outdoor retail and your own store on one catalogue plan."
+    "goal": "Balance Amazon dependence",
+    "fit": "An outdoor-intent UK channel with calmer comparison."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Platform-Shopper Focus",
-    "body": "Mountain Warehouse customers arrive with a specific need; we build listings for families and everyday outdoor customers, not generic marketplace traffic."
+    "title": "We Checked the Route Exists",
+    "body": "A Mirakl marketplace with stated UK requirements, not a rumour or a wholesale hope."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Bar",
-    "body": "Approval, local structure and standards are real gates on Mountain Warehouse; we say so before you spend anything."
+    "title": "Value Shopper Literacy",
+    "body": "Permanent-sale pricing understood without destroying your margin."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Catalogue Discipline",
-    "body": "Product data and delivery information treated as conversion work, not admin."
+    "title": "Technical but Plain",
+    "body": "Hydrostatic head in the data, all-day rain in the copy."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Dispatch, tracking and returns monitored weekly, because service standards decide standing."
+    "title": "Seller-Ships Discipline",
+    "body": "Cut-offs, tracking and muddy returns engineered properly."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Spring walking, summer camping, back to school, autumn waterproofs, ski season and Christmas planned well ahead rather than reactively."
+    "title": "British Seasons",
+    "body": "Half-term, festivals, DofE and the first cold snap in the plan."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Mirakl Fluency",
+    "body": "Portals, value lists and feeds across UK retail marketplaces."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after commission, tax, fulfilment and returns — less flattering, more useful."
+    "title": "Own-Label Diplomacy",
+    "body": "Complement the host range; never pick a price fight with it."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Mountain Warehouse alongside Amazon, eBay, other outdoor retail and your own store, with catalogue and pricing kept in harmony."
+    "title": "Returns Read Honestly",
+    "body": "A returned boot is sizing data wearing mud."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Family waterproof brand",
-    "sub": "Mountain Warehouse — waterproofs",
+    "name": "Illustrative: Festival tent brand",
+    "sub": "Mountain Warehouse scenario — camping",
     "img": "/images/fsh-acquisition.webp",
     "alt": "A creator smiling beside a camera on a tripod in a living room",
-    "gallery": "Claims and sizing rebuild",
-    "challenge": "Strong jackets sold on adjectives, with generic size charts and high fit returns.",
-    "services": "Catalogue, imagery and returns analysis.",
-    "strategy": "Ratings, conditions and care explained plainly, with body-measurement sizing.",
-    "result": "Fewer fit returns and more confident first purchases.",
+    "gallery": "Pitched-tent photography",
+    "challenge": "A hypothetical tent range lists berth only, with no packed size or pitch time.",
+    "services": "Technical data, photography, seasonal stock.",
+    "strategy": "Add weight, porch and pitch details, photograph tents occupied, stock before May.",
+    "result": "Illustrative outcome: families can choose confidently; no client figures claimed.",
     "metrics": [
       {
-        "value": "Fewer",
-        "label": "Fit returns"
+        "value": "Complete",
+        "label": "Specs"
       },
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Pitched",
+        "label": "Photos"
       },
       {
-        "value": "Clearer",
-        "label": "Technical claims"
+        "value": "Ready",
+        "label": "For May"
       }
     ]
   },
   {
-    "name": "Camping accessories seller",
-    "sub": "Mountain Warehouse — camping",
+    "name": "Illustrative: Kids waterproof label",
+    "sub": "Mountain Warehouse scenario — back to school",
     "img": "/images/fsh-conversion.webp",
     "alt": "Two women looking at a phone and payment card over coffee",
-    "gallery": "Season and basket reset",
-    "challenge": "Useful kit arriving late and sold one item at a time.",
-    "services": "Seasonal planning and merchandising.",
-    "strategy": "Trip-based sets, pack-size detail and stock committed before summer.",
-    "result": "Larger baskets in the weeks that matter.",
+    "gallery": "Height sizing",
+    "challenge": "An imagined kids brand sizes by age and parents bracket two sizes.",
+    "services": "Sizing content, August planning.",
+    "strategy": "Size by height, show growth room, deepen school-run colours.",
+    "result": "Illustrative outcome: fewer exchanges in the August rush.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Height",
+        "label": "Sizing"
       },
       {
-        "value": "Earlier",
-        "label": "Season readiness"
+        "value": "Deeper",
+        "label": "August stock"
       },
       {
-        "value": "Higher",
-        "label": "Attachment"
+        "value": "Fewer",
+        "label": "Exchanges"
       }
     ]
   },
   {
-    "name": "Kids' outdoor range",
-    "sub": "Mountain Warehouse — kids",
+    "name": "Illustrative: Pet outdoor range",
+    "sub": "Mountain Warehouse scenario — category gap",
     "img": "/images/uk-ind-fashion.webp",
     "alt": "Clothing rails and mannequins in an industrial-style store",
-    "gallery": "Age and growth guidance",
-    "challenge": "Parents guessing between sizes, then returning both.",
-    "services": "Product data, content and promotions.",
-    "strategy": "Height-based sizing, school-trip checklists and honest growth-room advice.",
-    "result": "Fewer double orders and steadier ratings.",
+    "gallery": "Range-gap application",
+    "challenge": "A sample pet brand pitches generic accessories the host already carries.",
+    "services": "Application, range edit.",
+    "strategy": "Lead with dog-walking coats, travel and camping pet kit the own label lacks.",
+    "result": "Illustrative outcome: a clearer reason for the marketplace to say yes.",
     "metrics": [
       {
-        "value": "Fewer",
-        "label": "Returns"
+        "value": "Clear",
+        "label": "Gap"
       },
       {
-        "value": "Clearer",
-        "label": "Size choice"
+        "value": "UK",
+        "label": "Stock"
       },
       {
-        "value": "Steadier",
-        "label": "Ratings"
+        "value": "Focused",
+        "label": "Range"
       }
     ]
   }
@@ -732,8 +732,8 @@ export default function MountainWarehouseSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Mountain Warehouse Seller Management</Pill>
-              <h1>Mountain Warehouse Seller Management for Outdoor Brands</h1>
-              <p className="lead">Mountain Warehouse built its name on making the outdoors affordable for families — waterproofs, walking boots, camping and ski kit at prices that invite a first trip rather than a second mortgage. Any partner or marketplace range has to respect that promise: curated fit, honest technical claims, sizing people can trust and stock that arrives before the weather does. We check the current route in, then build the catalogue around activity, fit and season.</p>
+              <h1>Mountain Warehouse Marketplace Management for UK Outdoor Brands</h1>
+              <p className="lead">Mountain Warehouse opened its website to third-party brands in 2022, on Mirakl, beside a much-loved own label. Sellers must be UK companies, UK VAT registered, shipping from UK stock. We manage the application, portal, technical catalogue and seasonal trading for outdoor, kids, cycling, garden and pet brands.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Mountain Warehouse seller challenges we solve</h2>
-            <p className="lead">Mountain Warehouse rewards brands that fit its customers and can meet its service standards in the United Kingdom and its international markets. Most stalled sellers have a readiness, catalogue or fulfilment problem long before price is the issue.</p>
+            <h2>What stops outdoor brands here</h2>
+            <p className="lead">Eligibility, own-label duplication and expedition copy for family shoppers cause most of the damage.</p>
           </div>
           <div className="mtw-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Mountain Warehouse services</h2>
-            <p className="lead">Eight services covering the whole Mountain Warehouse operation. Readiness, catalogue depth and fulfilment capability gate everything else, so that is where the work starts.</p>
+            <h2>Services for the Mirakl marketplace</h2>
+            <p className="lead">Application, Mirakl data, search, promotions and seasons — specific to a value outdoor marketplace.</p>
           </div>
           <div className="mtw-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function MountainWarehouseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mtw-closing">Selling elsewhere in the United Kingdom and its international markets too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="mtw-closing">Comparing UK outdoor channels? See <Link href="/platforms/">all platforms we manage</Link>.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and delivery reliability are the two things that most often hold a seller back.</p>
+            <h2>Seller-ships operations, done daily</h2>
+            <p className="lead">You dispatch and take the returns; Mountain Warehouse fronts the customer. Speed is your rating.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="mtw-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Mountain Warehouse.</p>
+          <p className="mtw-closing">Dispatch discipline comes from our <Link href="/ecommerce-management/">eCommerce management</Link> service.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because Mountain Warehouse standards and comparison with established ranges both judge the listing before the shopper does.</p>
+            <h2>Technical listings families understand</h2>
+            <p className="lead">Hydrostatic head, tog, berth and packed size in the data; school run and dog walk in the words.</p>
           </div>
           <div className="mtw-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function MountainWarehouseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mtw-closing">On many ranges we review, most listings never explain sizing, fit guidance, delivery and returns. Fixing that is usually free conversion and fewer complaints.</p>
+          <p className="mtw-closing">A tent without a packed size is a tent a family cannot plan a car boot around.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Mountain Warehouse search &amp; organic visibility</h2>
-            <p className="lead">Mountain Warehouse discovery mixes site search, category browsing, campaigns and seasonal moments. Keywords alone address one of four.</p>
+            <h2>Found for walking boots and festival tents</h2>
+            <p className="lead">Families search kids waterproofs and festival tent, then filter by size, rating and price.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="mtw-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="mtw-closing">Outdoor keyword work follows our <Link href="/ecommerce-seo/">eCommerce SEO</Link> method.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Mountain Warehouse advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers on Mountain Warehouse centre on campaigns, seasonal events and sponsored visibility where eligible. Timing them to the the United Kingdom and its international markets calendar matters more than spend.</p>
+            <h2>Promotions in a value shop</h2>
+            <p className="lead">Sale pricing that respects commission, carriage and a shopper trained to expect value.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="mtw-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="mtw-closing">Promotion economics as set out on <Link href="/ecommerce-ppc/">PPC and paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront when your line sits beside established Mountain Warehouse ranges. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography in British weather</h2>
+            <p className="lead">Tents pitched, jackets rained on, boots muddy. White-background gloss convinces nobody outdoors.</p>
           </div>
           <div className="mtw-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function MountainWarehouseSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="mtw-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="mtw-closing">Studio and location process: <Link href="/ecommerce-creative-content/">creative and content</Link>.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Mountain Warehouse, delivery clarity, price and trust do much of the selling.</p>
+            <h2>Specs, fit and dispatch speed</h2>
+            <p className="lead">Checkout is theirs. Fit guidance, spec clarity and dispatch honesty are yours.</p>
           </div>
           <div className="mtw-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function MountainWarehouseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mtw-closing mtw-closing-navy">A brand that only trades on campaigns quietly trains shoppers to wait. Building full-price visibility with families and everyday outdoor customers is often worth more than deeper discounts.</p>
+          <p className="mtw-closing mtw-closing-navy">Never start a price war with the host's own label in the host's own shop.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Ratings, returns and Mirakl health</h2>
+            <p className="lead">Late parcels, rejected attributes and boot returns caught weekly.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The calendar concentrates around spring walking, summer camping, back to school, autumn waterproofs, ski season and Christmas. Planning range, stock and carrier capacity around them decides a large share of the year.</p>
+            <h2>Half-term, festivals and the first frost</h2>
+            <p className="lead">May half-term, festivals, back to school, ski trips and winter walking.</p>
           </div>
           <div className="mtw-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function MountainWarehouseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mtw-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating summer camping and ski season as a normal week is the common mistake.</p>
+          <p className="mtw-closing">British rain is a demand signal if the stock is already there.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Mountain Warehouse growth process</h2>
-            <p className="lead">Six steps. Readiness, category fit and catalogue quality sit at the front, because nothing else can start until products are approved, compliant and shoppable.</p>
+            <h2>Application to first season</h2>
+            <p className="lead">Eligibility, gap case, application, Mirakl build, then a season traded properly.</p>
           </div>
           <div className="mtw-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function MountainWarehouseSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="mtw-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="mtw-closing">Eligibility first saves everyone a hopeful application.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Mountain Warehouse services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Jobs this marketplace does well</h2>
+            <p className="lead">Acceptance, camping, kids or returns — choose the job.</p>
           </div>
           <div className="mtw-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Mountain Warehouse</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why outdoor brands use us</h2>
+            <p className="lead">Verified route, Mirakl fluency and British weather in the calendar.</p>
           </div>
           <div className="mtw-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Mountain Warehouse results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for outdoor clothing, footwear, waterproofs, camping, ski, cycling and travel kit in the United Kingdom and its international markets — directional outcomes, not guaranteed results. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Mountain Warehouse scenarios</h2>
+            <p className="lead">Worked examples of common situations. Illustrative scenarios, not named client results.</p>
           </div>
           <div className="mtw-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function MountainWarehouseSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Mountain Warehouse FAQs</h2>
-            <p className="lead">Eight questions that come up in most Mountain Warehouse conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Mountain Warehouse seller FAQs</h2>
+            <p className="lead">Eligibility, commission and returns answered. More on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,8 +1142,8 @@ export default function MountainWarehouseSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section mtw-page final-cta-blue mtw-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Mountain Warehouse</h2>
-          <p className="lead">Book a Mountain Warehouse audit. We will review readiness, category fit, catalogue quality, pricing, imagery, fulfilment and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Does your range widen theirs?</h2>
+          <p className="lead">Send your range, UK stock position and price points. We will tell you whether you widen the Mountain Warehouse offer or duplicate it, before you apply.</p>
           <div className="btn-row mtw-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Mountain Warehouse audit

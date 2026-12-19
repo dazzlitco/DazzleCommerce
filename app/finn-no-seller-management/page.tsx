@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "FINN.no Seller Management | Norwegian Classifieds Agency",
-  description: "FINN.no seller management for Norway: Torget classifieds, cars and used goods, Norwegian copy, business eligibility, NOK pricing, customs and VAT outside the EU, safe payment and logistics.",
+  title: "FINN.no Seller Management | Norway Classifieds Agency",
+  description: "Sell on FINN.no in Norway: Torget listings in Norwegian, NOK pricing, VOEC and customs planning, Fiks ferdig shipping, scam control and local demand.",
   alternates: { canonical: "https://dazzlecommerce.com/finn-no-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/finn-no-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "FINN.no Seller Management | Norwegian Classifieds Agency",
-    description: "FINN.no seller management for Norway: Torget classifieds, cars and used goods, Norwegian copy, business eligibility, NOK pricing, customs and VAT outside the EU, safe payment and logistics.",
+    title: "FINN.no Seller Management | Norway Classifieds Agency",
+    description: "Sell on FINN.no in Norway: Torget listings in Norwegian, NOK pricing, VOEC and customs planning, Fiks ferdig shipping, scam control and local demand.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "FINN.no Seller Management | Norwegian Classifieds Agency",
-    description: "FINN.no seller management for Norway: Torget classifieds, cars and used goods, Norwegian copy, business eligibility, NOK pricing, customs and VAT outside the EU, safe payment and logistics.",
+    title: "FINN.no Seller Management | Norway Classifieds Agency",
+    description: "Sell on FINN.no in Norway: Torget listings in Norwegian, NOK pricing, VOEC and customs planning, Fiks ferdig shipping, scam control and local demand.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can a foreign business sell on FINN.no?",
-    "a": "Verify it first. Business advertiser, identity, organisation, payout and category requirements may assume a Norwegian presence, and importing stock brings customs and VAT duties. We check eligibility before building ads."
+    "q": "How to sell on FINN.no?",
+    "a": "Create a FINN account, verify your identity, then publish an annonce on Torget or the relevant vertical with photos, condition, price in NOK and location. Businesses use business arrangements and feeds where available. We set up the account, templates and enquiry handling."
   },
   {
-    "q": "Is Norway covered by EU VAT and DAC7?",
-    "a": "Norway is not in the EU. Expect Norwegian VAT, customs and possibly VOEC or importer arrangements, and Norwegian tax reporting rather than a simple copy of EU DAC7 and OSS assumptions. Take local advice."
+    "q": "What does FINN.no charge?",
+    "a": "Many private Torget ads are free or cheap, while business listings, vehicles, property and visibility products such as highlights and front-page placement are paid, generally by category and duration. Check current FINN pricing; we budget boosts only where enquiries justify them."
   },
   {
-    "q": "Is there guaranteed checkout or escrow?",
-    "a": "Not across every category. FINN is classifieds at heart; use platform payment and shipping options where offered, verify bank payment yourself and never follow links sent in messages."
+    "q": "Can a foreign business sell on FINN?",
+    "a": "In practice you need a credible Norwegian presence, payment route and delivery promise. Norwegian buyers distrust foreign sellers who cannot handle customs or returns, so a local entity, partner or VOEC registration usually comes first."
   },
   {
-    "q": "How do fees generally work?",
-    "a": "Ad, package and visibility fees vary by category — motors and property differ from Torget — plus optional boosts. Check current terms and measure cost per sold item."
+    "q": "Is Norway covered by EU VAT, OSS or DAC7?",
+    "a": "No. Norway is EEA but outside the EU customs and VAT area. Distance sellers generally register for VOEC for low-value goods or Norwegian VAT, and customs duties can apply by product. Take Norwegian tax advice; we coordinate the operational side."
   },
   {
-    "q": "Do we need Norwegian copy?",
-    "a": "Yes. Buyers search and negotiate in Norwegian, and detailed, straight ads in Norwegian earn the trust classifieds run on."
+    "q": "What is Fiks ferdig?",
+    "a": "FINN's integrated route for Torget deals combining payment and shipping labels for eligible items, which reduces the risk of bank-transfer scams. Where it fits your goods, we use it and say so in the listing."
   },
   {
-    "q": "What sells well?",
-    "a": "Local and considered goods: furniture, cars, boats, electronics, outdoor and sports equipment and quality used items. Low-value new imports rarely survive customs and postage."
+    "q": "What sells well on FINN?",
+    "a": "Used and new furniture, outdoor and ski gear, electronics, bikes, boats, cars, cabins and local services. Commodity new goods competing with Komplett, Elkjøp or Zalando on price alone struggle."
   },
   {
-    "q": "How do we prevent scams?",
-    "a": "Ignore fake courier and payment links, beware overpayment, keep communication documented, meet safely and confirm cleared funds before handover."
+    "q": "How do we stop FINN scams?",
+    "a": "Keep communication in FINN messages, refuse email payment links and courier-agent stories, verify Vipps payments in the app, and never ship before cleared funds. We train whoever answers enquiries."
   },
   {
-    "q": "What about returns?",
-    "a": "Agree terms before sale, respect Norwegian consumer law for traders, and plan customs paperwork and cost if goods cross the border back."
+    "q": "Do distance-selling return rights apply?",
+    "a": "Business sellers to Norwegian consumers generally face the statutory right of withdrawal and consumer law, unlike private used-goods sales. Returns to an EU warehouse can mean customs paperwork both ways, so a Norwegian returns address matters."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-location-dot",
-    "value": "Torget & motors",
-    "label": "Norway's noticeboard"
+    "value": "Torget",
+    "label": "Norway's classifieds habit"
   },
   {
     "icon": "fa-solid fa-passport",
-    "value": "Outside the EU",
-    "label": "Customs planned first"
+    "value": "NOK",
+    "label": "Krone, not euro"
   },
   {
     "icon": "fa-solid fa-language",
-    "value": "Norwegian",
-    "label": "Detail builds trust"
+    "value": "Outside EU",
+    "label": "Customs and VOEC"
   },
   {
     "icon": "fa-solid fa-shield-halved",
-    "value": "Safe sale",
-    "label": "Verified payment"
+    "value": "Fiks ferdig",
+    "label": "Integrated shipping route"
   }
 ];
 
 const heroChecks = [
-  "Norway is not the EU: customs, Norwegian VAT, importer or VOEC arrangements and cross-border returns must be solved before stock is advertised from abroad",
-  "Classifieds reality — many sales close by message, collection or arranged shipping, without a guaranteed escrow in every category",
-  "Norwegian ads with exact location, condition, defects and delivery terms, priced in NOK for buyers from Oslo to Tromsø"
+  "FINN is where Norway checks first — cars, boats, cabins, jobs and Torget goods — but it is classifieds, not a checkout marketplace, and we plan for messages, meetups and shipping accordingly",
+  "Norway sits outside the EU: VOEC VAT, customs, NOK pricing and Posten or Bring delivery are settled before the first annonce, not discovered at the border",
+  "Listings written in Norwegian for Oslo, Bergen, Trondheim and Tromsø buyers who search by kommune, condition and price"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "EU assumptions at the Norwegian border",
-    "body": "VAT, customs and returns discovered after the first buyer asks."
+    "title": "Expecting a checkout",
+    "body": "Waiting for orders while buyers send messages asking if the item is still available."
   },
   {
     "icon": "fa-solid fa-file-circle-exclamation",
-    "title": "Checkout expected, classifieds delivered",
-    "body": "No routine for messages, viewings, shipping or payment verification."
+    "title": "Euro prices and English copy",
+    "body": "Oslo buyers scroll past listings that look like foreign spam."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Foreign seller, unverified account",
-    "body": "Identity, organisation and business-ad rules checked too late."
+    "title": "Customs left to the buyer",
+    "body": "A Posten customs bill turns a bargain into a complaint and a refused parcel."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Prices in the wrong currency logic",
-    "body": "Euro prices converted without Norwegian market or import costs."
+    "title": "Stock photos for used goods",
+    "body": "Torget buyers want the actual sofa, scratches included, in daylight."
   },
   {
     "icon": "fa-solid fa-truck",
-    "title": "Oslo copy for a long country",
-    "body": "Delivery promised as if Tromsø were a suburb."
+    "title": "Location set to Oslo, goods in Poland",
+    "body": "Meetup requests expose the fiction within an hour."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Condition in vague English",
-    "body": "Norwegian buyers skip ads they cannot interrogate."
+    "title": "Vipps and payment confusion",
+    "body": "No Norwegian payment route, so serious buyers walk away."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Cars and boats on adjectives",
-    "body": "Service history, faults, fees and paperwork missing."
+    "title": "Scam messages answered naively",
+    "body": "Fake shipping links and overpayment stories catch untrained staff."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Cabin and outdoor kit mistimed",
-    "body": "Skis in May, boat gear after the season has launched."
+    "title": "Ski gear listed in April",
+    "body": "Norwegian seasons are sharp; timing is most of the marketing."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Fake courier and payment links",
-    "body": "The classic classifieds scam, aimed at new sellers."
+    "title": "Condition described optimistically",
+    "body": "Pent brukt that is not pent brukt destroys ratings and invites disputes."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Bulky goods, no freight plan",
-    "body": "A sofa sold before anyone priced the journey."
+    "title": "Bulky goods, no delivery plan",
+    "body": "A wardrobe in Drammen needs a van, not a parcel label."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "Prohibited and restricted lines",
-    "body": "Rules for animals, weapons, medicines and more ignored."
+    "title": "Boosts bought blindly",
+    "body": "Paid visibility on listings with bad photos and wrong kommune."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Returns across a customs border",
-    "body": "No agreed route, cost or paperwork when a sale unwinds."
+    "title": "Enquiries answered next day",
+    "body": "FINN deals go to whoever replies while the buyer is still in the app."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "FINN.no Account & Eligibility Management",
-    "body": "Private-versus-business status, identity, category rules and the daily rhythm once eligibility in Norway is confirmed.",
+    "title": "FINN Account and Listing Management",
+    "body": "Torget and vertical annoncer published, renewed and answered in Norwegian.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Ad Management",
-    "body": "Norwegian titles, condition, dimensions, defects, location and terms for used furniture and home goods on Torget, cars and boats, electronics, outdoor and sports equipment, tools and fashion."
+    "title": "Actual-Item Catalogue Work",
+    "body": "Condition, measurements, defects and serial details recorded item by item."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "FINN Search & Discovery",
-    "body": "Research built on Norwegian search words, place names, brands, materials and the filters buyers actually use.",
+    "title": "Norwegian Search Optimisation",
+    "body": "The words buyers type: hytte, el-sykkel, bunad, pent brukt, gis bort.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Boosts & Paid Visibility",
-    "body": "Optional boosts, renewals and featured placement only where the item value and local demand justify the fee.",
+    "title": "Boosts and Visibility Products",
+    "body": "Highlights and placement bought only where enquiry maths supports them.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Seasonal & Local Timing",
-    "body": "Stock timed to spring boats and bikes, summer cabins, student moves, autumn hunting and outdoor kit, and winter ski equipment, not to a warehouse clear-out alone."
+    "title": "Seasonal and Local Trading",
+    "body": "Ski, boat, cabin and student-moving seasons planned by region."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Actual-Item Photography",
-    "body": "The real item, every side, scale and flaws included — the trust currency of used and local trade.",
+    "title": "Photography of the Real Thing",
+    "body": "Daylight, defects shown, scale clear — trust shots, not catalogue gloss.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Pricing & Message Conversion",
-    "body": "Local price logic, fast replies and clear terms that turn views into viewings and sales.",
+    "title": "Enquiry-to-Sale Conversion",
+    "body": "Fast Norwegian replies, Vipps or Fiks ferdig, meetup and shipping scripts.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Choice",
-    "body": "Cost per sold item, sell-through by town and category, and an honest route to marketplaces or your own store where they fit better.",
+    "title": "Norway Entry Planning",
+    "body": "VOEC, customs, returns address and whether FINN or a Norwegian store comes first.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Demand Check",
     "items": [
-      "Norwegian keyword and category research by brand, material, era, size and place",
-      "Local price comparison across Oslo, Bergen, Trondheim, Stavanger and a long, thin country beyond them",
-      "Rules mapping: eligibility, prohibited goods, consumer rights, tax and category fees"
+      "What similar items fetched in your fylke",
+      "New price at Komplett, Elkjøp or XXL",
+      "Season and weather for the category"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Ad Content",
+    "title": "The Annonce",
     "items": [
-      "Titles in Norwegian with item, brand or maker, size and place up front",
-      "Condition graded honestly, defects named and photographed",
-      "Dimensions, accessories, paperwork and what is not included",
-      "Collection, shipping, payment and return terms stated before messages begin"
+      "Norwegian title with brand, model and size",
+      "Condition stated without optimism",
+      "Measurements, age and faults listed",
+      "Delivery, pickup and Fiks ferdig options"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Stock Structure",
+    "title": "Photos",
     "items": [
-      "Unique items listed singly; low-value goods bundled sensibly",
-      "Categories and filters matched to how buyers browse",
-      "Local, shippable and bulky stock separated by logistics",
-      "Sold items closed promptly, relists deliberate rather than spammy"
+      "Actual item in daylight",
+      "Defects photographed close",
+      "Labels, serial plates and receipts",
+      "Scale shown for furniture and gear"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Renewal Rhythm",
     "items": [
-      "Views, messages, viewings and sales tracked per ad",
-      "Price drops and renewals timed, not panicked",
-      "Repeated questions fed back into the ad copy",
-      "Scam, no-show and dispute patterns reviewed weekly"
+      "Stale ads rewritten, not just bumped",
+      "Price drops timed to weekends",
+      "Sold items removed promptly",
+      "Enquiry quality reviewed weekly"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — eligibility file and category rules in Norway",
-    "Ad creation, refresh, relist and sold-item hygiene",
-    "Pricing in Norwegian kroner (NOK) against local comparables"
+    "Messages answered in Norwegian, fast",
+    "Meetups and pickups scheduled safely",
+    "Posten, Bring or Helthjem labels arranged"
   ],
   [
-    "Norwegian message handling with fast, plain replies",
-    "Viewing, collection and shipping scheduling",
-    "Payment verification and scam screening on every sale"
+    "Vipps payments verified in the app",
+    "Scam patterns flagged to the team",
+    "Returns and withdrawal requests handled"
   ],
   [
-    "Boost and renewal spend controlled per item",
-    "Reporting on cost per sold item and sell-through",
-    "Exceptions — no-shows, disputes, flagged ads — escalated weekly"
+    "VOEC and customs documents kept straight",
+    "Listing renewals and boosts tracked",
+    "Weekly enquiry and sale summary"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Norwegian search terms, synonyms and place names buyers use",
-    "Brand, maker, material and size in the title, not buried",
-    "Category and filter completeness"
+    "Norwegian keywords, including misspellings buyers use",
+    "Kommune and neighbourhood set correctly",
+    "Category and filters completed fully"
   ],
   [
-    "First photograph that earns the click honestly",
-    "Price positioned against the local feed",
-    "Freshness, renewal and timing by category"
+    "Price in NOK, rounded the Norwegian way",
+    "First photo chosen for the Torget grid",
+    "Condition words matched to reality"
   ],
   [
-    "Competitor ads tracked town by town",
-    "Seasonal words added before demand peaks",
-    "No keyword stuffing, duplicate ads or misleading attribution"
+    "Weekend and evening publication timing",
+    "Seasonal terms: påske, 17. mai, studiestart",
+    "Comparable ads watched daily"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Boosts reserved for items whose margin can carry them",
-    "Renewals timed to payday, weekends and season",
-    "Featured placement tested by category, not bought by habit"
+    "Highlight and front-page products tested",
+    "Boosts reserved for high-value items",
+    "Business packages compared with pay-per-ad"
   ],
   [
-    "Campaigns around spring boats and bikes, summer cabins, student moves, autumn hunting and outdoor kit, and winter ski equipment",
-    "Local radius and category chosen before budget",
-    "Creative refreshed when an ad goes stale"
+    "Boat and cabin season visibility",
+    "Student furniture before studiestart",
+    "Ski gear before winterferie"
   ],
   [
-    "Fee, packing, travel and time in the margin model",
-    "Budget split between classifieds and proper checkout channels",
-    "Measured on sold items, never on views alone"
+    "Cost per genuine enquiry measured",
+    "No boosts on badly photographed stock",
+    "Budget moved to regions that respond"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Flagged, removed or duplicated ads monitored",
-    "Scam messages and fake payment attempts logged",
-    "Reply speed and no-show rate tracked"
+    "Enquiry response time",
+    "Scam attempts and blocked accounts",
+    "Refused parcels and customs issues"
   ],
   [
-    "Disputes and returns by cause, with ad fixes",
-    "Payment verification before dispatch or handover",
-    "Prohibited-goods and authenticity checks before listing"
+    "Ratings and buyer feedback",
+    "Stale listings and price age",
+    "Sold-but-still-live ads removed"
   ],
   [
-    "Compliance: Norwegian VAT, customs and VOEC or importer arrangements where relevant — Norway is not in the EU, so EU VAT and DAC7 assumptions do not simply carry over",
-    "Consumer rights for traders kept current",
-    "Operational reporting with an exception list, not a data dump"
+    "VOEC filings and VAT records",
+    "Returns and withdrawal cases",
+    "A plain weekly exception list"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fur-acquisition.webp",
     "alt": "A beige sofa and brown chairs in a dark living room with framed art",
-    "title": "Furniture & home"
+    "title": "The actual sofa"
   },
   {
     "img": "/images/uk-ind-auto.webp",
     "alt": "A mechanic in a cap inspecting a car engine",
-    "title": "Cars & parts"
+    "title": "Ski gear before winter"
   },
   {
     "img": "/images/sft-hero.webp",
     "alt": "People exercising with green resistance bands in a dark gym",
-    "title": "Sports equipment"
+    "title": "Boat and cabin season"
   },
   {
     "img": "/images/elc-specification.webp",
     "alt": "A phone, mouse, stylus and keyboard on a desk",
-    "title": "Electronics"
+    "title": "E-bike with battery report"
   },
   {
     "img": "/images/fsh-hero.webp",
     "alt": "Colourful clothing rails beneath a mezzanine staircase",
-    "title": "Fashion"
+    "title": "Student furniture"
   },
   {
     "img": "/images/can-journey-delivery.webp",
     "alt": "A courier holding two parcels beside a delivery van",
-    "title": "Shipping & handover"
+    "title": "Bunad and 17. mai"
   },
   {
     "img": "/images/uk-ind-sports.webp",
     "alt": "A fitness class raising resistance bands overhead",
-    "title": "Outdoor & training kit"
+    "title": "Defects shown honestly"
   },
   {
     "img": "/images/fur-insight-conversion.webp",
     "alt": "Diagonally arranged fabric swatches in bright colours",
-    "title": "Materials & condition"
+    "title": "Pickup in the kommune"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "The actual item from every side, in daylight",
-    "Flaws, wear and repairs photographed close",
-    "Scale, labels, marks and serial-safe detail",
-    "Accessories and everything included in one frame"
+    "Daylight photographs of the real item",
+    "Scratches and wear in close-up",
+    "Receipts, labels and serial numbers",
+    "Room context for furniture scale"
   ],
   [
-    "Measurements shown, not merely claimed",
-    "Colour kept honest across fabric, wood and finish",
-    "Short working-condition clips for electronics and machines",
-    "No stock photos passed off as the used item for sale"
+    "Battery and service reports for e-bikes",
+    "Winter gear shown in snow, not studio",
+    "Measurement graphics in centimetres",
+    "No stock photos pretending to be yours"
   ]
 ];
 
 const journeyLabels = [
-  "Local search",
-  "Ad & photos",
-  "Message",
-  "Safe handover"
+  "Search Torget",
+  "Message seller",
+  "Agree price",
+  "Vipps or meetup"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
-    "items": [
-      "Price in Norwegian kroner (NOK) against the local feed, fees included",
-      "Bundles where single items cannot carry an ad",
-      "Price drops planned, not begged in messages"
-    ]
-  },
-  {
-    "title": "Presentation",
-    "items": [
-      "Actual-item photographs with flaws visible",
-      "Dimensions, materials and accessories up front",
-      "Location and availability kept current"
-    ]
-  },
-  {
     "title": "Trust",
     "items": [
-      "Honest grading and attribution",
-      "Trader status declared where it applies",
-      "Payment and handover rules stated plainly"
+      "Verified account and real location",
+      "Defects admitted before buyers ask",
+      "Fiks ferdig offered where eligible"
     ]
   },
   {
-    "title": "Follow-through",
+    "title": "Speed",
     "items": [
-      "Fast replies in Norwegian",
-      "Appointments confirmed, no-shows managed",
-      "Sold ads closed and buyers thanked"
+      "Replies while the buyer is in the app",
+      "Pickup times proposed, not negotiated endlessly",
+      "Shipping price stated up front"
+    ]
+  },
+  {
+    "title": "Price",
+    "items": [
+      "NOK anchored against new retail",
+      "Room for the expected haggle",
+      "Weekend price drops on stale ads"
+    ]
+  },
+  {
+    "title": "Safety",
+    "items": [
+      "Public meetups for valuables",
+      "Cleared Vipps before handover",
+      "No email payment links, ever"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Eligibility & rules",
-  "Ads ready",
-  "Season launch",
-  "Peak",
-  "Post-peak"
+  "Season check",
+  "Photos",
+  "Publish",
+  "Weekend peak",
+  "Price review",
+  "Sold and removed"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Norway Calendar",
+    "title": "Winter Norway",
     "items": [
-      "Spring boats and bikes, summer cabins, student moves, autumn hunting and outdoor kit, and winter ski equipment",
-      "Stock photographed and priced before demand arrives",
-      "Collection and carrier capacity planned for peak"
+      "Ski, snowboards and studded tyres early",
+      "Vinterferie and påske cabin demand",
+      "Dark-season home and lighting"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Pricing Mechanics",
+    "title": "Spring and 17. Mai",
     "items": [
-      "Asking prices with local evidence",
-      "Renewal and price-drop cadence by category",
-      "Boosts only where margin survives"
+      "Bunad, flags and garden furniture",
+      "Boats launched and sold",
+      "Bikes and e-bikes serviced and listed"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Local Traffic",
+    "title": "Studiestart",
     "items": [
-      "Visibility by town across Oslo, Bergen, Trondheim, Stavanger and a long, thin country beyond them",
-      "Seasonal words and photographs refreshed",
-      "No duplicate-ad spam across regions"
+      "Beds, desks and sofas in student towns",
+      "Trondheim, Bergen and Oslo timing",
+      "Delivery help as the clincher"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "Cabin and Coast",
     "items": [
-      "Net proceeds after fees, packing, travel and time",
-      "Sell-through by category and place",
-      "Learnings fed into the next season"
+      "Hytte equipment before summer",
+      "Boating gear by fjord and town",
+      "Autumn clear-outs priced to move"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Eligibility, stock fit, local demand, fees, tax and logistics in Norway. You keep the document either way."
+    "title": "Reality check",
+    "body": "Classifieds or commerce? We test whether FINN, a Norwegian store, or both fit your goods."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Local prices and sell-through, plus a margin model with ad fees, boosts, packing, travel and disputes in it."
+    "title": "Border planning",
+    "body": "VOEC or VAT, customs, NOK pricing, payment and a returns address settled first."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month local calendar, with channel choice — classifieds, auction, marketplace or store — decided per line."
+    "title": "Account and templates",
+    "body": "Verified presence, Norwegian listing templates and scam rules for the team."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Norwegian ads, actual-item photography and safe-sale routines fixed before any boost is bought."
+    "title": "First annoncer",
+    "body": "Real photos, honest condition, correct kommune, Fiks ferdig where it applies."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Seasonal timing and selective visibility, inside category rules."
+    "title": "Enquiry discipline",
+    "body": "Fast replies, meetup and shipping routines, boosts judged on enquiries."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Scams, no-shows and sell-through monitored weekly, then more towns or categories where the model works."
+    "title": "Widen by region",
+    "body": "Oslo proof extended to Bergen, Trondheim, Stavanger and the north where delivery allows."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Find out if you may sell here",
-    "fit": "Eligibility review first: business advertiser eligibility, Norwegian identity, organisation and payout requirements, and category rules must be verified before a foreign seller plans volume."
+    "goal": "Test Norway cheaply",
+    "fit": "Torget demand read before a Norwegian webshop is built."
   },
   {
-    "goal": "Clear bulky or used stock",
-    "fit": "Local pricing, collection routines and ads that answer the doorway question."
+    "goal": "Sell used or ex-display stock",
+    "fit": "Actual-item listings with condition buyers trust."
   },
   {
-    "goal": "Stop time-wasting messages",
-    "fit": "Dimensions, defects, place and terms in the ad, in Norwegian."
+    "goal": "Move outdoor and ski gear",
+    "fit": "Seasonal timing from vinterferie to påske."
   },
   {
-    "goal": "Price like the local feed",
-    "fit": "Evidence from Oslo, Bergen, Trondheim, Stavanger and a long, thin country beyond them, in Norwegian kroner (NOK)."
+    "goal": "Reach cabin and boat owners",
+    "fit": "Hytte and coastal categories by region."
   },
   {
-    "goal": "Win a season",
-    "fit": "Stock ready for spring boats and bikes, summer cabins, student moves, autumn hunting and outdoor kit, and winter ski equipment."
+    "goal": "Clear student-town furniture",
+    "fit": "Studiestart listings with delivery help."
   },
   {
-    "goal": "Sell safely",
-    "fit": "Payment verification, scam screening and handover rules on every sale."
+    "goal": "Stop scam losses",
+    "fit": "Message discipline, Vipps checks, Fiks ferdig."
   },
   {
-    "goal": "Stay lawful as a trader",
-    "fit": "Norwegian VAT, customs and VOEC or importer arrangements where relevant — Norway is not in the EU, so EU VAT and DAC7 assumptions do not simply carry over, consumer rights and prohibited-goods checks."
+    "goal": "Handle the border",
+    "fit": "VOEC, customs and returns planned properly."
   },
   {
-    "goal": "Choose the right channel",
-    "fit": "Classifieds for local and unique, checkout marketplaces and your store for repeatable new goods."
+    "goal": "Sell vehicles or equipment",
+    "fit": "Vertical listings with service history and finance questions answered."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-basket-shopping",
-    "title": "Classifieds-First Thinking",
-    "body": "We run FINN.no as a national classified-ads marketplace, not as a pretend web shop."
+    "title": "Classifieds, Not Checkout Thinking",
+    "body": "Messages, meetups and haggling are the funnel; we staff for it."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About the Limits",
-    "body": "No guaranteed checkout, escrow or acceptance where none exists; we say so first."
+    "title": "Norwegian, Properly",
+    "body": "Pent brukt, hentes i, gis bort — the language of Torget, not translated English."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Ad Discipline",
-    "body": "Condition, dimensions and defects treated as the product, not admin."
+    "title": "Border Competence",
+    "body": "VOEC, customs and Posten realities planned before launch."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Standing",
-    "body": "Scams, disputes, flagged ads and no-shows monitored weekly."
+    "title": "Scam Pattern Library",
+    "body": "Courier agents and fake Vipps links recognised on sight."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Calendar Discipline",
-    "body": "Local seasons planned while stock can still be photographed."
+    "title": "Seasonal Norway",
+    "body": "Ski, påske, 17. mai, studiestart and hytte summer in the calendar."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Messages, viewings and sold items drive decisions, not views."
+    "title": "Honest Condition",
+    "body": "Defects photographed, because Norwegian buyers will find them anyway."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net proceeds after fees, packing and time — less flattering, more useful."
+    "title": "Regional Sense",
+    "body": "Tromsø delivery is not Oslo delivery with a longer label."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Classifieds, auctions, marketplaces and your own store, each used for what it is good at."
+    "title": "Boost Discipline",
+    "body": "Paid visibility only where enquiries repay it."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Used electronics seller",
-    "sub": "FINN.no — electronics",
+    "name": "Illustrative: Ex-display sofas in Bergen",
+    "sub": "FINN scenario — Torget furniture",
     "img": "/images/elc-acquisition.webp",
     "alt": "A shopper in a blue jacket at a glass camera counter in an electronics store",
-    "gallery": "Tested, graded, Norwegian",
-    "challenge": "Devices listed by model alone, with battery and fault questions unanswered.",
-    "services": "Grading, Norwegian ads and safe-shipping routine.",
-    "strategy": "Serial-safe detail, battery health, accessories and defects stated; payment verified before dispatch.",
-    "result": "Fewer disputes and buyers who arrive decided.",
+    "gallery": "Actual-item photography",
+    "challenge": "A hypothetical furniture outlet uses catalogue photos and buyers assume a scam.",
+    "services": "Photography, Norwegian ads, delivery offer.",
+    "strategy": "Photograph each sofa with defects, price in NOK, offer local delivery.",
+    "result": "Illustrative outcome: credible listings and faster enquiries; no client result claimed.",
     "metrics": [
       {
-        "value": "Fewer",
-        "label": "Disputes"
+        "value": "Real",
+        "label": "Photos"
       },
       {
-        "value": "Clearer",
-        "label": "Grading"
+        "value": "Local",
+        "label": "Delivery"
       },
       {
-        "value": "Safer",
-        "label": "Dispatch"
+        "value": "Honest",
+        "label": "Condition"
       }
     ]
   },
   {
-    "name": "Fashion resale trader",
-    "sub": "FINN.no — Torget fashion",
+    "name": "Illustrative: Ski gear before vinterferie",
+    "sub": "FINN scenario — winter sports",
     "img": "/images/fsh-conversion.webp",
     "alt": "Two women looking at a phone and bank card at a cafe table",
-    "gallery": "Size, season, place",
-    "challenge": "Good clothes lost among vague ads and unrealistic postage.",
-    "services": "Eligibility check, bundling and seasonal timing.",
-    "strategy": "Measurements, fabric, flaws and collection or tracked shipping priced in NOK.",
-    "result": "Better sell-through without pretending classifieds are a boutique.",
+    "gallery": "Seasonal listing plan",
+    "challenge": "An imagined retailer lists skis in April at February prices.",
+    "services": "Calendar, pricing, boosts.",
+    "strategy": "List serviced gear in autumn, boost only high-value sets, drop prices after påske.",
+    "result": "Illustrative outcome: stock meets the season instead of storage.",
     "metrics": [
       {
-        "value": "Better",
-        "label": "Sell-through"
+        "value": "Timed",
+        "label": "Season"
       },
       {
-        "value": "Fewer",
-        "label": "Questions"
+        "value": "Serviced",
+        "label": "Gear"
       },
       {
-        "value": "Fairer",
-        "label": "Pricing"
+        "value": "Measured",
+        "label": "Boosts"
       }
     ]
   },
   {
-    "name": "Home and audio clearance",
-    "sub": "FINN.no — home goods",
+    "name": "Illustrative: EU seller, Norwegian border",
+    "sub": "FINN scenario — VOEC entry",
     "img": "/images/uk-ind-electronics.webp",
     "alt": "Headphones and round speakers on wooden shelving beside a table",
-    "gallery": "Local first, freight second",
-    "challenge": "Bulky stock advertised nationally with no journey priced.",
-    "services": "Regional pricing and collection scheduling.",
-    "strategy": "Oslo-area collection first, freight quoted before agreement, ads closed when sold.",
-    "result": "Space cleared and no surprise carrier bills.",
+    "gallery": "Customs-first launch",
+    "challenge": "A sample EU brand ships to Norway and buyers refuse parcels with customs bills.",
+    "services": "VOEC coordination, NOK pricing, returns.",
+    "strategy": "Register properly, show landed prices, add a Norwegian returns route.",
+    "result": "Illustrative outcome: buyers pay the price they saw, which is the whole point.",
     "metrics": [
       {
-        "value": "Lower",
-        "label": "Freight surprises"
+        "value": "Landed",
+        "label": "Prices"
       },
       {
-        "value": "Faster",
-        "label": "Collection"
+        "value": "VOEC",
+        "label": "Sorted"
       },
       {
-        "value": "Cleaner",
-        "label": "Ads"
+        "value": "Fewer",
+        "label": "Refusals"
       }
     ]
   }
@@ -732,8 +732,8 @@ export default function FinnNoSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">FINN.no Seller Management</Pill>
-              <h1>FINN.no Seller Management for Norwegian Classifieds</h1>
-              <p className="lead">FINN.no is where Norway buys and sells the country itself: homes and cars, boats and cabins' contents, and on Torget the sofas, skis, tools, prams and electronics of everyday life. For a seller it is a classifieds habit, not a checkout: place, price in kroner, honest Norwegian detail and a safe handover decide the sale. And Norway sits outside the EU, so customs, VAT and returns need their own plan. We manage FINN with those borders drawn in.</p>
+              <h1>FINN.no Seller Management for Selling in Norway, Border Included</h1>
+              <p className="lead">FINN.no is Norway's default noticeboard: Torget for goods, plus cars, boats, cabins, jobs and property. It is classifieds in NOK, outside the EU, run on messages, Vipps and trust. We manage listings, enquiries and the customs reality for businesses selling to Norwegian buyers.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>FINN.no seller challenges we solve</h2>
-            <p className="lead">Most stalled sellers here have a trust or logistics problem dressed up as a marketing one. Norwegian buyers who search by place, trust detailed ads and expect a straight answer in Norwegian will forgive a plain ad; they will not forgive a hidden defect.</p>
+            <h2>Why foreign sellers fail on FINN</h2>
+            <p className="lead">English copy, euro prices, stock photos and a customs surprise will sink a FINN seller faster than any competitor.</p>
           </div>
           <div className="fin-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our FINN.no services</h2>
-            <p className="lead">Eight services in the order this channel judges you: eligibility and rules, honest Norwegian ads, then discovery, selective boosts and safe sales.</p>
+            <h2>FINN services for Torget and the verticals</h2>
+            <p className="lead">Account, annoncer, Norwegian search, boosts, seasons and scam control — classifieds work, done as classifieds.</p>
           </div>
           <div className="fin-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function FinnNoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="fin-closing">Selling through checkout marketplaces and your own store too? See <Link href="/platforms/">all platforms we support</Link> for the wider picture.</p>
+          <p className="fin-closing">Comparing Norway with other Nordic routes? See <Link href="/platforms/">all platforms we manage</Link>.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Norway classifieds account management</h2>
-            <p className="lead">Daily operations for a national classified-ads marketplace — fast Norwegian replies, appointments, payment verification and no improvising when a stranger sends a link.</p>
+            <h2>Messages, meetups and Posten parcels</h2>
+            <p className="lead">Fast replies, safe meetups, Bring and Posten labels, and payments verified before anything leaves.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="fin-closing">The same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, with a classifieds safety gate in front of it.</p>
+          <p className="fin-closing">Enquiry discipline comes from our <Link href="/ecommerce-management/">eCommerce management</Link> practice.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Listings, ads &amp; condition optimization</h2>
-            <p className="lead">Condition, dimensions, defects, location and terms are the listing. In used and local trade, missing detail is not a conversion leak; it is the dispute, scheduled.</p>
+            <h2>Annoncer that Norwegian buyers trust</h2>
+            <p className="lead">Brand, model, condition, defects, kommune. A Torget ad is a trust document with photos.</p>
           </div>
           <div className="fin-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function FinnNoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="fin-closing">On many ads we review, the defects and dimensions live only in the seller's head. Putting them in the Norwegian ad is safer and better converting.</p>
+          <p className="fin-closing">One honest photograph of a scratch is worth a paragraph of reassurance.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>FINN search &amp; local visibility</h2>
-            <p className="lead">Discovery is Norwegian search, categories, filters and place. Words must match how buyers in Norway actually look, not how a catalogue names things.</p>
+            <h2>Being found on Torget in Norwegian</h2>
+            <p className="lead">Buyers search el-sykkel and pent brukt, filter by place, and judge the first photo in a second.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="fin-closing">Local classifieds search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="fin-closing">Norwegian keyword work follows our <Link href="/ecommerce-seo/">eCommerce SEO</Link> method.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>FINN boosts &amp; paid visibility</h2>
-            <p className="lead">Paid visibility here means boosts and renewals, not a media plan. Timing, price and the first photograph usually beat spend.</p>
+            <h2>Boosts worth buying, and boosts that are not</h2>
+            <p className="lead">Highlights and placement can pay on boats and e-bikes; on a badly lit sofa they cannot.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="fin-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page; here, restraint is the skill.</p>
+          <p className="fin-closing">Boost budgets are judged as we describe on <Link href="/ecommerce-ppc/">PPC and paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Actual-item photography &amp; creative</h2>
-            <p className="lead">Photographs must show the actual item, flaws included. Eight asset types below — illustrative pool photography, not platform screenshots — in the order they usually matter.</p>
+            <h2>Photograph the actual item</h2>
+            <p className="lead">Daylight, scratches and all. Norwegian buyers reward honesty with enquiries.</p>
           </div>
           <div className="fin-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function FinnNoSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="fin-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="fin-closing">Photo guidance and portfolio: <Link href="/ecommerce-creative-content/">creative and content</Link>.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion from view to safe sale</h2>
-            <p className="lead">You do not control a universal checkout, so conversion is upstream: the right town, an honest price, complete detail and a reply while the buyer still cares.</p>
+            <h2>From first message to cleared Vipps</h2>
+            <p className="lead">There is no checkout to optimise. Response speed, price anchoring and payment safety close the deal.</p>
           </div>
           <div className="fin-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function FinnNoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="fin-closing fin-closing-navy">A fairly priced item collected tomorrow is worth more than a proud price and forty messages. Honest detail and fast replies quietly out-earn boosts.</p>
+          <p className="fin-closing fin-closing-navy">The fastest credible reply usually wins the FINN deal, not the lowest price.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Trust &amp; Safety
             </Pill>
-            <h2>Operations, scams &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Scams, no-shows, flagged ads and disputes affect proceeds far more than view counts.</p>
+            <h2>Scams, ratings and stale ads</h2>
+            <p className="lead">Response times, scam attempts, stale ads and customs refusals watched weekly.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Seasons, towns &amp; local peaks</h2>
-            <p className="lead">The calendar runs on spring boats and bikes, summer cabins, student moves, autumn hunting and outdoor kit, and winter ski equipment — planned with stock photographed and collection capacity ready.</p>
+            <h2>Ski season to studiestart</h2>
+            <p className="lead">Vinterferie, påske, 17. mai, hytte summer and studiestart move Norwegian demand.</p>
           </div>
           <div className="fin-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function FinnNoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="fin-closing">Local peaks are won on stock photographed and priced weeks earlier, not on ads written during the rush in Norway.</p>
+          <p className="fin-closing">Skis listed in October are marketing; skis listed in April are storage.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our FINN growth process</h2>
-            <p className="lead">Six steps, with eligibility and channel fit deliberately first. Photographing stock you may not lawfully sell is money spent in the wrong order.</p>
+            <h2>Entering Norway in the right order</h2>
+            <p className="lead">Border and payment first, listings second, regions added where delivery still works.</p>
           </div>
           <div className="fin-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function FinnNoSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="fin-closing">Boosting a vague or unlawful ad only gets it flagged faster. Eligibility and evidence come first.</p>
+          <p className="fin-closing">Norway rewards preparation and punishes improvisation at the border.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>FINN.no services by business goal</h2>
-            <p className="lead">Start from the outcome: a lawful launch, cleared bulky stock, or fewer messages that go nowhere.</p>
+            <h2>What FINN is genuinely good for</h2>
+            <p className="lead">Testing Norway, clearing used stock or reaching cabin owners — pick the real job.</p>
           </div>
           <div className="fin-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for FINN.no</h2>
-            <p className="lead">Eight reasons you can check. Ask us what we would refuse to list here, and why — that answer tells you more than a portfolio.</p>
+            <h2>Why sellers use us for Norway</h2>
+            <p className="lead">Norwegian language, VOEC competence and a scam pattern library.</p>
           </div>
           <div className="fin-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>FINN.no results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagement patterns for used furniture and home goods on Torget, cars and boats, electronics, outdoor and sports equipment, tools and fashion in Norway — directional outcomes only, never guaranteed sales, prices or acceptance. Full write-ups on the case studies page.</p>
+            <h2>Illustrative FINN scenarios</h2>
+            <p className="lead">Worked examples of typical FINN situations. Illustrative scenarios, not named client results.</p>
           </div>
           <div className="fin-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function FinnNoSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>FINN.no FAQs</h2>
-            <p className="lead">Eight questions that come up in most FINN.no conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>FINN.no seller FAQs</h2>
+            <p className="lead">VOEC, Fiks ferdig, fees and scams answered. General questions on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,8 +1142,8 @@ export default function FinnNoSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section fin-page final-cta-blue fin-cta">
         <div className="container">
-          <h2>Enter Norway with the border planned, not discovered</h2>
-          <p className="lead">Book a FINN audit. We will review eligibility, stock fit, Norwegian ads, local pricing, fees, tax, shipping and scam exposure, and tell you which lines belong here, which belong on a checkout marketplace and which two things to fix first — whether or not you hire us.</p>
+          <h2>Planning Norway? Start with the border</h2>
+          <p className="lead">Tell us what you sell and where it ships from. We will map the Norwegian border, payment and listing plan before you publish a single annonce.</p>
           <div className="btn-row fin-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a FINN audit

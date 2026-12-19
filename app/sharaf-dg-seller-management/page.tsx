@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Sharaf DG Seller Management Agency | Gulf Electronics Marketplace Growth",
-  description: "Sharaf DG seller management for electronics brands in the UAE and Gulf: marketplace onboarding readiness, English and Arabic catalogue content, promotions, fulfilment and service.",
+  title: "Sharaf DG Seller Management | UAE Electronics Agency",
+  description: "Sharaf DG seller management in the UAE: authorised electronics, Arabic and English data, Gitex and DSF trading, installation and warranty.",
   alternates: { canonical: "https://dazzlecommerce.com/sharaf-dg-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/sharaf-dg-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Sharaf DG Seller Management Agency | Gulf Electronics Marketplace Growth",
-    description: "Sharaf DG seller management for electronics brands in the UAE and Gulf: marketplace onboarding readiness, English and Arabic catalogue content, promotions, fulfilment and service.",
+    title: "Sharaf DG Seller Management | UAE Electronics Agency",
+    description: "Sharaf DG seller management in the UAE: authorised electronics, Arabic and English data, Gitex and DSF trading, installation and warranty.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sharaf DG Seller Management Agency | Gulf Electronics Marketplace Growth",
-    description: "Sharaf DG seller management for electronics brands in the UAE and Gulf: marketplace onboarding readiness, English and Arabic catalogue content, promotions, fulfilment and service.",
+    title: "Sharaf DG Seller Management | UAE Electronics Agency",
+    description: "Sharaf DG seller management in the UAE: authorised electronics, Arabic and English data, Gitex and DSF trading, installation and warranty.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Do listings need Arabic?",
-    "a": "Strongly recommended. Gulf shoppers search and build trust in both English and Arabic; bilingual titles and specifications earn clicks that English-only listings miss."
+    "q": "How to sell on Sharaf DG?",
+    "a": "Approach it as a curated UAE electronics partnership: trade licence and tax details, authorised distribution, model list with barcodes, type approvals where required, Arabic and English data, warranty cover and delivery capacity. Sharaf DG protects a store reputation built in Dubai malls, so grey imports and vague warranty text end conversations early."
   },
   {
-    "q": "How do Sharaf DG fees and terms work?",
-    "a": "There is no single rate card to quote honestly: commission and any fulfilment, payment or campaign costs vary by category and agreement. We model net margin per product on the actual terms offered before any range is committed, rather than quoting generic percentages."
+    "q": "Who is eligible to supply or sell through Sharaf DG?",
+    "a": "Typically a UAE-registered business or authorised distributor able to invoice in dirhams, register for VAT where required and service what it sells. Brand authorisation matters in phones, televisions and appliances."
   },
   {
-    "q": "What categories fit Sharaf DG best?",
-    "a": "Lines that match how Gulf electronics shoppers already use the platform — smartphones, televisions, laptops, appliances, gaming, audio and smart-home lines among them — with a clear price and presentation story. If your range does not fit, we will tell you before you spend on onboarding."
+    "q": "What costs sit behind the headline terms?",
+    "a": "Commission or margin terms generally vary by department and agreement; add UAE delivery, installation, returns, warranty repairs, campaign funding for Gitex or DSF, and BNPL economics where they reach you. Air conditioners and earbuds need separate models."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually presentation and comparison: thin detail, weak imagery, or price and availability that lose against established sellers. Gulf electronics shoppers compare quickly, and listings that withhold detail get skipped."
+    "q": "Do listings need Arabic as well as English?",
+    "a": "For the UAE, yes in spirit and often in practice. English sells to much of Dubai; Arabic specifications, warranty and safety notes serve Emirati and Arab expatriate families and reduce support friction."
   },
   {
-    "q": "Who handles fulfilment, returns and customer care?",
-    "a": "That depends on the model agreed, but standards are set by fast home delivery, store collection where offered, and installation on large appliances. We coordinate dispatch, delivery performance, returns and customer care monitoring so promises made on the listing are kept."
+    "q": "What approvals do electronics need?",
+    "a": "Depending on the product: TDRA type approval for radio and telecom equipment, UAE conformity and energy requirements for appliances, correct voltage and Type G plugs, and Arabic labelling where rules require it."
   },
   {
-    "q": "What warranty story do shoppers expect?",
-    "a": "Official regional warranty, stated plainly, with service routes explained. Grey-market pricing without that story loses against retail listings."
+    "q": "Who installs air conditioners and large TVs?",
+    "a": "Whoever is contracted and licensed to do it. Marketplace or partner SKUs must not imply Sharaf DG store installation, extended warranty or trade-in unless those services are agreed for that model."
   },
   {
-    "q": "Who owns the Sharaf DG account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "When does UAE electronics demand peak?",
+    "a": "Gitex Shopper, Dubai Shopping Festival, Ramadan and Eid gifting, back-to-school laptops, summer cooling and major phone launches. Stock and installation crews are booked long before the mall banners go up."
   },
   {
-    "q": "Which Gulf markets does this cover?",
-    "a": "Sharaf DG trades across the UAE and wider Gulf; exact marketplace availability by country and category is confirmed during onboarding, and we plan per market."
+    "q": "How does Sharaf DG sit beside noon, Amazon.ae, Jumbo and Emax?",
+    "a": "Sharaf DG is destination electronics retail with stores and service; noon and Amazon.ae bring breadth and speed, Jumbo and Emax are direct specialist rivals. Authorised warranty is your argument in the first, price and availability in the others."
   }
 ];
 
@@ -88,9 +88,9 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Honest model first: we build the onboarding and range case for the Gulf, and Sharaf DG decides who is accepted and in which categories",
-  "Catalogue in English and Arabic for shoppers comparing model numbers, warranty and delivery speed",
-  "Pricing modelled after commission, delivery, installation and returns, so White Friday volume is also profitable"
+  "Authorised distribution, TDRA and conformity files, Type G plugs and UAE warranty before listing",
+  "Arabic and English specifications for a country that shops in both",
+  "Gitex, DSF, Ramadan and summer-cooling stock planned with installation crews, not after them"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Sharaf DG Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live in the UAE and Gulf.",
+    "title": "Sharaf DG Partner Readiness",
+    "body": "Licence, brand authorisation and category case prepared for a curated Dubai electronics retailer.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Titles, attributes and imagery completed to platform standard, in English and Arabic."
+    "title": "Bilingual Catalogue Build",
+    "body": "Model numbers, specifications and warranty terms in English and Arabic, with UAE voltage and plug detail."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Sharaf DG SEO & Discovery",
-    "body": "Keyword and discovery research for how Gulf electronics shoppers actually search and browse.",
+    "title": "Appliance and Cooling Content",
+    "body": "Capacity, tonnage, energy rating and installation space for villas and apartments across the Emirates.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaign and white friday mechanics, instalment-led offers where eligible, and accessory bundles, modelled against net margin.",
+    "title": "Search and Department Visibility",
+    "body": "Phone storage, TV size, laptop chip and AC tonnage mapped to how UAE shoppers filter.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Ramadan and eid, dubai shopping festival, white friday, back-to-school and summer cooling season planned with stock, content and service ready."
+    "title": "Gitex and DSF Trading",
+    "body": "Event ranges, gift bundles and price architecture committed while allocation still exists."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Imagery and content that holds its own beside established brands and retail presentation.",
+    "title": "Installation and Service Design",
+    "body": "Delivery slots, AC installation, TV mounting, old-unit removal and repair partners made explicit.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Presentation clarity and cases, cables, protection plans and installation attached to the main product to complete baskets.",
+    "title": "Warranty and Returns Care",
+    "body": "Serial numbers, authorised repair routes and Arabic-English support that protect the store's name.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by line and season, plus a route across adjacent channels in the UAE and Gulf.",
+    "title": "Gulf Channel Planning",
+    "body": "Sharaf DG beside noon, Amazon.ae, Jumbo and Emax, with grey-import pricing answered by warranty.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Models Shoppers Compare",
     "items": [
-      "Keyword research from Gulf electronics shoppers search behaviour",
-      "Competitor range and price analysis across smartphones, televisions, laptops, appliances, gaming, audio and smart-home lines",
-      "Category, compliance and attribute requirement mapping"
+      "Storage, RAM, camera and 5G bands for phones",
+      "Panel, size and refresh for televisions",
+      "Tonnage, inverter and energy rating for cooling"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "UAE Product Truth",
     "items": [
-      "Titles built around brand plus model number, storage, screen size and capacity",
-      "Full detail written in English and Arabic, not translated copy",
-      "Warranty, care and safety information stated plainly",
-      "Copy written for shoppers comparing across the UAE and Gulf"
+      "220-240V, Type G plug and Arabic labelling",
+      "TDRA or conformity references where applicable",
+      "Warranty holder named, not implied",
+      "Installation included or excluded, in writing"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Bilingual Pages",
     "items": [
-      "Variants grouped the way shoppers filter and compare",
-      "Category placement matched to platform architecture",
-      "Imagery and content standards for side-by-side comparison",
-      "Seasonal range architecture, core versus promotional lines"
+      "Arabic specifications proofed by a reader",
+      "English copy for Dubai's expatriate majority",
+      "Manuals and safety notes in both languages",
+      "Gift and bundle contents itemised"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Lifecycle Control",
     "items": [
-      "Sell-through tracking by line, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "Slow line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Phone launches and old-model clearance separated",
+      "Serial and IMEI discipline where relevant",
+      "Campaign prices checked against history",
+      "Discontinued appliances kept with parts advice"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation for the UAE and Gulf",
-    "Catalogue maintenance and seasonal refreshes included",
-    "Pricing and competitor monitoring across the UAE and Gulf"
+    "Partner catalogue checked for suppressed models",
+    "UAE warehouse stock separated from re-export stock",
+    "Arabic and English questions answered quickly"
   ],
   [
-    "Customer service coordination within platform response standards",
-    "Operational monitoring — fast home delivery, store collection where offered, and installation on large appliances",
-    "Returns handling and root-cause tracking by product"
+    "Dubai, Abu Dhabi and Northern Emirates slots kept apart",
+    "High-value phones serial-scanned and insured",
+    "AC installation crews scheduled by emirate"
   ],
   [
-    "Promotion and campaign maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "noon, Amazon.ae and Jumbo prices tracked",
+    "Gitex allocation ring-fenced",
+    "Dirham reporting after terms, delivery and repairs"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Gulf electronics shoppers search behaviour",
-    "Title optimization around brand plus model number, storage, screen size and capacity",
-    "Attribute completeness, which feeds search filtering"
+    "Model numbers and Arabic department terms researched",
+    "Filters completed for storage, size and tonnage",
+    "Launch pages ready before phone announcements land"
   ],
   [
-    "Discovery planning across site and app search, category browsing, campaign pages and store-led demand",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Reviews mined for heat, battery and installation notes",
+    "Television panels described honestly",
+    "Summer cooling content published in spring"
   ],
   [
-    "Price position against comparable ranges in the UAE and Gulf",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across adjacent channels"
+    "Duplicate models merged",
+    "Accessory compatibility by exact model",
+    "Arabic spelling checked, not machine-flipped"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign and white friday mechanics, instalment-led offers where eligible, and accessory bundles constructed by margin and stock position",
-    "Sponsored or featured visibility where eligible, tested by category",
-    "Offers that attach cases, cables, protection plans and installation attached to the main product"
+    "Gitex bundles priced by kept margin, not mall theatre",
+    "DSF and Eid gift ranges with wrapping and delivery dates",
+    "Tabby and Tamara instalment habits considered where offered"
   ],
   [
-    "Campaign timing built around Ramadan and Eid, Dubai Shopping Festival, White Friday, back-to-school and summer cooling season",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Back-to-school laptops with Arabic-English keyboards",
+    "AC offers tied to installation capacity",
+    "Old phone models cleared before launches"
   ],
   [
-    "Discount depth modelled against returns rate",
-    "Budget split across Sharaf DG and adjacent channels in the UAE and Gulf",
-    "Promotion measured against net margin, not headline revenue"
+    "Retail media only where the agreement allows",
+    "Spend paused when repair queues rise",
+    "Dirham margin after delivery, warranty and returns"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Delivery and service performance tracking: fast home delivery, store collection where offered, and installation on large appliances"
+    "Grey-import price gaps and warranty questions",
+    "AC installation failures by emirate",
+    "Damaged televisions and white goods"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by line and season",
-    "Pricing monitoring across competitors in the UAE and Gulf"
+    "Arabic support response times",
+    "Repair cases ageing beyond promise",
+    "Suppressed models and missing approvals"
   ],
   [
-    "Compliance maintenance: UAE and Gulf product safety and conformity requirements, Arabic labelling where required, and warranty terms",
-    "Campaign and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "VAT invoices and conformity records",
+    "Review themes: heat, noise, delivery, service",
+    "Weekly exception note for the UAE operation"
   ]
 ];
 
@@ -380,107 +380,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Detail and scale graphics that prevent returns",
-    "What's-included and compatibility visuals",
-    "Lifestyle context for smartphones, televisions, laptops, appliances, gaming, audio and smart-home lines"
+    "Televisions in bright Gulf living rooms",
+    "AC units with room-size guidance",
+    "Phone cameras and ports without render tricks",
+    "Arabic-English keyboard close-ups"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Peak-season campaign and event creative",
-    "Brand presentation in English and Arabic to platform standard",
-    "Short product clips for feature-led lines"
+    "Appliance dimensions and door swing",
+    "Type G plug and voltage shown",
+    "Gift bundles laid out item by item",
+    "Installation space graphics for villas and flats"
   ]
 ];
 
 const journeyLabels = [
-  "Search & discovery",
-  "Product page",
-  "Availability & delivery",
-  "Repeat purchase"
+  "Compare in two languages",
+  "Check warranty",
+  "Book installation",
+  "Service locally"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Authorised and Approved",
     "items": [
-      "Price against comparable ranges in the UAE and Gulf",
-      "Range architecture, core lines beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "UAE warranty holder named",
+      "TDRA and conformity where required",
+      "Correct plug, voltage and bands"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Bilingual Confidence",
     "items": [
-      "Imagery that survives grid comparison",
-      "Detail clarity in English and Arabic",
-      "Stock availability kept honest in peak"
+      "Arabic specifications that read naturally",
+      "English detail for expatriate shoppers",
+      "Support in the buyer's language"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Delivery with a Crew",
     "items": [
-      "Official warranty, clear installation options and delivery dates that hold",
-      "Delivery promises kept",
-      "Returns explained before purchase: electronics returns, dead-on-arrival handling and warranty claims"
+      "Slots by emirate, not a national shrug",
+      "AC and TV installation explicit",
+      "Old-unit removal stated"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Event Pricing Honesty",
     "items": [
-      "Seasonal drops shoppers return for",
-      "Replenishment and cases, cables, protection plans and installation attached to the main product",
-      "Quality that earns the second purchase"
+      "Gitex and DSF price history clean",
+      "Instalments explained where available",
+      "Bundles itemised, gifts real"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Peak event",
-  "Post-peak"
+  "Allocation secured",
+  "Approvals filed",
+  "Bilingual data",
+  "Gitex or DSF",
+  "Installation peak",
+  "Warranty review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "The uae and gulf Retail Calendar",
+    "title": "Dubai's Retail Moments",
     "items": [
-      "Ramadan and eid, dubai shopping festival, white friday, back-to-school and summer cooling season planned ahead",
-      "Ranges built around seasonal demand",
-      "Stock and fulfilment planning against peak demand"
+      "Gitex Shopper for phones and laptops",
+      "Dubai Shopping Festival gifting",
+      "Ramadan evenings and Eid presents"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Climate Lines",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by line, not blanket cuts",
-      "Price monitoring across channels during events"
+      "Air conditioning before the heat",
+      "Dehumidifiers, fans and water dispensers",
+      "Appliances for summer villa moves"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Launch Cycles",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-line support inside event traffic"
+      "Phone and console launches with allocation",
+      "Old models cleared with warranty intact",
+      "Accessories ready on day one"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Event",
     "items": [
-      "Net margin after fees, fulfilment and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Returns and open-box units graded",
+      "Installation backlog cleared",
+      "Next allocation argued from kept margin"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for the UAE and Gulf. You keep the document either way."
+    "title": "Authorisation Check",
+    "body": "Distribution rights, licence and approvals tested before a category meeting."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Local keyword research, competitor range analysis, plus a margin model with fees and returns in it."
+    "title": "Service Network",
+    "body": "Warranty, repair and installation partners contracted by emirate."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around Ramadan and Eid, Dubai Shopping Festival, White Friday, back-to-school and summer cooling season, with named owners and target metrics."
+    "title": "Bilingual Data Build",
+    "body": "Models, filters and manuals in Arabic and English."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and detail before pushing promotions."
+    "title": "Delivery Rehearsal",
+    "body": "A phone, a television and an AC unit followed to installation."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaigns and visibility timed to White Friday, scaled into demand."
+    "title": "Event Rhythm",
+    "body": "Gitex, DSF, Ramadan and cooling planned as one year."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent channels in the UAE and Gulf."
+    "title": "Gulf Expansion",
+    "body": "Other Emirates and Gulf channels added only with local warranty."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file for the UAE and Gulf."
+    "goal": "Enter UAE electronics retail",
+    "fit": "Authorised stock, approvals and service a buyer can defend."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — detail, imagery, titles and variants."
+    "goal": "Beat grey imports",
+    "fit": "Named UAE warranty and correct regional models."
   },
   {
-    "goal": "Improve platform discovery",
-    "fit": "Sharaf DG SEO plus category placement and attribute completeness."
+    "goal": "Sell cooling in summer",
+    "fit": "Tonnage guidance and installation crews booked early."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Win Gitex",
+    "fit": "Allocation, bundles and honest event pricing."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for White Friday."
+    "goal": "Fix bilingual pages",
+    "fit": "Arabic proofed by readers, English kept precise."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Customer care, dispatch discipline and delivery promises kept."
+    "goal": "Reduce damaged TVs",
+    "fit": "Carrier, packaging and slot discipline."
   },
   {
-    "goal": "Clear slow lines",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Clear old phone models",
+    "fit": "Launch-timed offers with warranty intact."
   },
   {
-    "goal": "Expand across the UAE and Gulf",
-    "fit": "Multi-channel strategy across Sharaf DG, noon and your own store on one catalogue plan."
+    "goal": "Add noon or Amazon.ae",
+    "fit": "One model master, channel-specific service promises."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-store",
-    "title": "The uae and gulf Focus",
-    "body": "Gulf electronics shoppers compare on detail, price and availability, and we build listings that win that comparison."
+    "title": "Authorisation Before Ambition",
+    "body": "No grey stock dressed as a partnership."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Marketplace acceptance, category access and seller terms sit with sharaf dg; we prepare you properly and say so before you spend anything."
+    "title": "Two Languages, Both Proofed",
+    "body": "Arabic and English that sell and support."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Local-Language Content",
-    "body": "Catalogue and service in English and Arabic, written natively rather than translated."
+    "title": "Heat Is a Trading Season",
+    "body": "Cooling stock and crews before summer."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates repeat buying."
+    "title": "Emirates Are Not One Slot",
+    "body": "Dubai, Abu Dhabi and the north planned separately."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Calendar Discipline",
-    "body": "Ramadan and eid, dubai shopping festival, white friday, back-to-school and summer cooling season planned well ahead rather than reactively."
+    "title": "Approvals Filed Early",
+    "body": "TDRA, conformity, plugs and labelling."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Event Maths in Dirhams",
+    "body": "Gitex theatre measured after repairs."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees and returns — less flattering, more useful."
+    "title": "No Borrowed Store Services",
+    "body": "Installation claimed only when contracted."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Sharaf DG alongside noon and your own store, with catalogue and pricing kept in harmony."
+    "title": "Warranty as the Argument",
+    "body": "Local service against grey-import prices."
   }
 ];
 
@@ -614,7 +614,7 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Marina Audio Trading",
+    "name": "Illustrative: Marina Audio Trading",
     "sub": "Sharaf DG — headphones & audio",
     "img": "/images/elc-acquisition-2.webp",
     "alt": "Wireless headphones beside a closed laptop",
@@ -639,7 +639,7 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Jebel Ali Home Living",
+    "name": "Illustrative: Jebel Ali Home Living",
     "sub": "Sharaf DG — appliances",
     "img": "/images/dub-case-kitchenary.webp",
     "alt": "Modern kitchen appliances in a bright Gulf home",
@@ -664,7 +664,7 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Deira Cooling Co.",
+    "name": "Illustrative: Deira Cooling Co.",
     "sub": "Sharaf DG — climate & home comfort",
     "img": "/images/dub-case-vac.webp",
     "alt": "Home comfort appliances in a modern apartment",
@@ -732,8 +732,8 @@ export default function SharafDgSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Sharaf DG Seller Management</Pill>
-              <h1>Sharaf DG Seller Management for Electronics Brands in the Gulf</h1>
-              <p className="lead">Sharaf DG is one of the Gulf's best-known electronics retailers, with stores across the UAE and the region and a marketplace that puts third-party sellers beside its own retail range. Gulf shoppers compare specifications, warranty and delivery speed hard — and they expect service to match the store experience. We prepare brands for that bar and run the catalogue like a Gulf electronics concession, peak events included.</p>
+              <h1>Sharaf DG Seller Management for UAE Electronics Brands</h1>
+              <p className="lead">Sharaf DG seller management is authorised electronics retail in a mall country: Dubai shoppers comparing phone storage and AC tonnage in Arabic and English, expecting a UAE warranty, a Type G plug and an installation crew that arrives. We prepare partner cases, bilingual catalogue data, Gitex and DSF trading and service networks for brands that belong beside Sharaf DG stores.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Sharaf DG seller challenges we solve</h2>
-            <p className="lead">Sharaf DG rewards brands that fit how Gulf electronics shoppers already shop and can service them at platform speed. Most stalled sellers have an onboarding, content or fulfilment problem long before price is the issue.</p>
+            <h2>Why electronics ranges are turned away</h2>
+            <p className="lead">Grey imports, missing TDRA approval, a warranty that lives in another country, air conditioners with no installers. Curated retail notices all four.</p>
           </div>
           <div className="sdg-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Sharaf DG services</h2>
-            <p className="lead">Eight services covering the whole operation in the UAE and Gulf. On Sharaf DG, acceptance, range fit and service capability gate everything else, so that is where the work starts.</p>
+            <h2>Sharaf DG partner services</h2>
+            <p className="lead">Authorisation, bilingual data, event trading and repair discipline, in that order.</p>
           </div>
           <div className="sdg-services-grid">
             {services.map((sv) => (
@@ -832,8 +832,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and service speed are the two things that most often hold a seller back.</p>
+            <h2>Trading across the Emirates</h2>
+            <p className="lead">Model suppressions, serial-scanned phones, delivery slots and AC crews watched emirate by emirate.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="sdg-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Sharaf DG.</p>
@@ -847,8 +847,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and comparison-led shopping both judge the listing before the shopper does — in English and Arabic.</p>
+            <h2>Catalogue data in Arabic and English</h2>
+            <p className="lead">Storage, panel, tonnage, voltage and warranty holder — the fields UAE shoppers actually compare.</p>
           </div>
           <div className="sdg-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function SharafDgSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sdg-closing">On the last few brands we took on, most listings were missing the detail shoppers compare on. Completing it is usually free conversion and fewer returns.</p>
+          <p className="sdg-closing">A cheaper regional model with the wrong bands or plug is a return with a bow on it. UAE truth belongs on the page.</p>
         </div>
       </section>
 
@@ -869,8 +869,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Sharaf DG search &amp; organic visibility</h2>
-            <p className="lead">Sharaf DG discovery mixes site and app search, category browsing, campaign pages and store-led demand. Keywords alone address only part of it.</p>
+            <h2>Found by model number and tonnage</h2>
+            <p className="lead">Search here is exact models, screen sizes and cooling capacity, in two languages.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="sdg-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -884,8 +884,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Sharaf DG advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Sharaf DG centre on campaign and White Friday mechanics, instalment-led offers where eligible, and accessory bundles. Timing them to the local calendar matters more than spend.</p>
+            <h2>Gitex, DSF, Ramadan and the heat</h2>
+            <p className="lead">Campaigns follow Dubai's event calendar and climate, with allocation secured early.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="sdg-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -899,8 +899,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in the UAE and Gulf comparison shopping. Eight asset types below, in the order they usually matter.</p>
+            <h2>Imagery for Gulf homes</h2>
+            <p className="lead">Bright living rooms, villa installation space, Arabic keyboards and honest bundle contents.</p>
           </div>
           <div className="sdg-tiles-grid">
             {creativeTiles.map((t) => (
@@ -928,8 +928,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Sharaf DG, detail clarity, price and availability do much of the selling.</p>
+            <h2>Conversion is local warranty</h2>
+            <p className="lead">Sharaf DG owns the store and checkout. We make authorisation, installation and price believable.</p>
           </div>
           <div className="sdg-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function SharafDgSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sdg-closing sdg-closing-navy">A brand that only trades on promotions quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="sdg-closing sdg-closing-navy">Grey imports win on price until something breaks. Naming the UAE warranty holder is the counter-argument.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Repairs, approvals and standing</h2>
+            <p className="lead">Ageing repair cases, damaged televisions and missing conformity files decide whether a partner stays welcome.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The calendar in the UAE and Gulf concentrates around Ramadan and Eid, Dubai Shopping Festival, White Friday, back-to-school and summer cooling season. Planning range and stock around them decides a large share of the year.</p>
+            <h2>The UAE electronics year</h2>
+            <p className="lead">Phone launches, Gitex, DSF, Eid gifting, school laptops and summer cooling concentrate stock and crews.</p>
           </div>
           <div className="sdg-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function SharafDgSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sdg-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating White Friday as a normal week is the common mistake.</p>
+          <p className="sdg-closing">Booking AC installers in July is a confession. We plan cooling in spring.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Sharaf DG growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>From authorisation to installed unit</h2>
+            <p className="lead">Six stages, starting with distribution rights and approvals.</p>
           </div>
           <div className="sdg-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function SharafDgSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="sdg-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="sdg-closing">A feed of models is not a UAE partnership. Service evidence is.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Sharaf DG services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Start with the constraint</h2>
+            <p className="lead">Entry, cooling capacity, or warranty — one bottleneck before events.</p>
           </div>
           <div className="sdg-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Sharaf DG</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why electronics brands use us in the UAE</h2>
+            <p className="lead">Authorised stock, bilingual data and dirham margin after service.</p>
           </div>
           <div className="sdg-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Sharaf DG results &amp; case studies</h2>
-            <p className="lead">Three brands in the UAE and Gulf with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Sharaf DG patterns</h2>
+            <p className="lead">Three illustrative patterns across phones, televisions and cooling — directional examples, not promised results.</p>
           </div>
           <div className="sdg-case-grid">
             {cases.map((c) => (
@@ -1132,7 +1132,7 @@ export default function SharafDgSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Sharaf DG FAQs</h2>
+            <h2>Sharaf DG seller FAQs</h2>
             <p className="lead">Eight questions that come up in most Sharaf DG conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -1142,8 +1142,8 @@ export default function SharafDgSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section sdg-page final-cta-blue sdg-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Sharaf DG</h2>
-          <p className="lead">Book a Sharaf DG audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, fulfilment and returns for the UAE and Gulf, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Would your range pass a Sharaf DG buyer?</h2>
+          <p className="lead">Send models, authorisation and service cover. We will check approvals, bilingual data, installation and dirham margin, then name the first repairs.</p>
           <div className="btn-row sdg-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Sharaf DG audit

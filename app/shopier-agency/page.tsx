@@ -6,29 +6,29 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Shopier Agency | Turkish Social Selling & Growth",
-  description: "Shopier agency for Turkish social sellers: link-in-bio shops, card payments, cargo, KDV and invoicing honesty, Instagram selling — and when to step up to a full store.",
+  title: "Shopier Agency | Turkish Social Selling and Growth",
+  description: "Shopier agency in Türkiye: Instagram product links, card and taksit payments, cargo, KDV and e-arsiv flow, WhatsApp retention and growth.",
   alternates: { canonical: "https://dazzlecommerce.com/shopier-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/shopier-agency/", siteName: "Dazzle Commerce",
-    title: "Shopier Agency | Turkish Social Selling & Growth", description: "Shopier agency for Turkish social sellers: link-in-bio shops, card payments, cargo, KDV and invoicing honesty, Instagram selling — and when to step up to a full store.",
+    title: "Shopier Agency | Turkish Social Selling and Growth", description: "Shopier agency in Türkiye: Instagram product links, card and taksit payments, cargo, KDV and e-arsiv flow, WhatsApp retention and growth.",
   },
   twitter: {
-    card: "summary_large_image", title: "Shopier Agency | Turkish Social Selling & Growth", description: "Shopier agency for Turkish social sellers: link-in-bio shops, card payments, cargo, KDV and invoicing honesty, Instagram selling — and when to step up to a full store.",
+    card: "summary_large_image", title: "Shopier Agency | Turkish Social Selling and Growth", description: "Shopier agency in Türkiye: Instagram product links, card and taksit payments, cargo, KDV and e-arsiv flow, WhatsApp retention and growth.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 
 const faqs: Faq[] = [
-  { q: "What is Shopier, and who is it for?", a: "Shopier is a Turkish social-selling platform that gives Instagram sellers, boutiques and makers a link-in-bio shop with card payments and instalments, without building a full store or contracting your own gateway. It is a checkout for demand you already create, not a marketplace." },
-  { q: "How much does Shopier cost in general?", a: "Generally commission-based on sales rather than a heavy subscription, with payment, cargo and tax costs on top; rates and terms change, so we check current conditions and price products on net payout, not sticker price." },
-  { q: "Does Shopier bring me customers?", a: "No. Your Instagram, TikTok and reputation bring buyers; Shopier lets them pay by card instead of bank-transfer screenshots. Traffic remains your job, which is why content and ads sit inside our work." },
-  { q: "Do I need a company, KDV and invoices?", a: "Your obligations depend on your situation, but selling regularly is a business in Turkey: registration, KDV and invoicing need your accountant's position. We set the shop up to match it and never advise invisibility." },
-  { q: "How do cargo and returns work?", a: "With Turkish cargo options, shipping charges shown before checkout, dispatch times you can keep, and a returns process that respects consumer law. Clear kargo pricing converts better than surprises." },
-  { q: "Shopier or a marketplace like Trendyol?", a: "Different games: marketplaces bring traffic and take fees, rules and the customer; Shopier keeps your following yours and brings no traffic. Many sellers run both, with prices and catalogue set deliberately per channel." },
-  { q: "When should I move to a full store?", a: "When catalogue, SEO, data, team or brand control start costing money — to WooCommerce, Shopify or a Turkish platform. We keep products, customers and list portable so the move is a graduation, not a restart." },
-  { q: "Can ads work with a Shopier link?", a: "Yes, within tracking limits: strong creative, tight audiences and a tidy shop convert; deep attribution and retargeting are where a full store earns its keep. We spend accordingly and say where the ceiling is." },
+  { q: "How to start selling with Shopier?", a: "Open the account, verify identity and tax status, add products in Turkish, set cargo and return terms, then put the Shopier link where your audience already is — Instagram bio, TikTok, WhatsApp. It is a payment and product link for social sellers, not a marketplace that finds buyers." },
+  { q: "What does Shopier cost in general?", a: "Generally transaction-based charges under current terms rather than a heavy store subscription, plus cargo, packaging, returns, invoicing and your taxes. Instalments, campaign discounts and lira price changes belong in the same calculation." },
+  { q: "Do I need a company, KDV and invoices?", a: "Regular trading in Türkiye brings tax registration, KDV, e-fatura or e-arşiv and consumer-law duties, whether you began as a şahıs işletmesi or a company. Take a muhasebeci's advice; a Shopier link does not make sales informal." },
+  { q: "Does Shopier bring customers?", a: "No. Trendyol and Hepsiburada rent demand at marketplace commission. Shopier converts the audience your content, ads and WhatsApp already created, and lets you keep the customer relationship." },
+  { q: "How do cargo and returns work?", a: "You set the promise and live with it: Aras, Yurtiçi, MNG or another carrier, dispatch days, who pays for returns, and distance-selling rights in Turkish. Cargo cost in an inflationary economy needs monthly review." },
+  { q: "Can buyers pay by instalment?", a: "Card and taksit options depend on Shopier's current payment arrangements and product rules. We verify what your category may offer before advertising instalments." },
+  { q: "Shopier or Trendyol?", a: "Trendyol for discovery and volume at commission and campaign pressure; Shopier for your own audience, margin and customer data. Many Turkish brands use the marketplace as a billboard and the link as the till." },
+  { q: "When should we move to İkas, Ticimax or Shopify?", a: "When catalogue, SEO, campaigns, staff roles or integrations outgrow a link. We keep products, customers and content exportable so graduation is planned, not painful." },
 ];
 
 const heroStats = [
@@ -39,9 +39,9 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Commission, payout timing, cargo and KDV in the price before the first story sells anything",
-  "Instagram demand given a real checkout: stock, sizes and dispatch discipline instead of direct-message chaos",
-  "Honest scope: Shopier is a brilliant link and a bounded store, with the step-up plan ready when brand demands it",
+  "Tax reality first: registration, KDV, e-arşiv and mesafeli satış terms with your muhasebeci",
+  "Instagram and TikTok content connected to stock, cargo and a link that converts in Turkish",
+  "Lira pricing reviewed against cargo, commission and returns as costs move",
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -64,117 +64,117 @@ const problems: ProblemCard[] = [
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
 const services: ServiceCard[] = [
-  { num: "01", icon: "fa-solid fa-gears", title: "Shopier Management", href: "/ecommerce-management/", body: "Catalogue, orders, payments, shipping and support run weekly for Turkish Instagram sellers, boutiques, makers and small brands selling through social media, documented rather than improvised." },
-  { num: "02", icon: "fa-solid fa-bullhorn", title: "Shopier Marketing", href: "/ecommerce-marketing/", body: "Traffic you own: Instagram above all, plus TikTok, WhatsApp and your own following, because Shopier is a checkout, not a marketplace, planned as one system because Shopier brings no buyers of its own." },
-  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "Shopier SEO", href: "/ecommerce-seo/", body: "Product, category and guide content in the language your buyers search in, within the platform's real SEO controls — and honest about those limits." },
-  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "PPC & Paid Advertising", href: "/ecommerce-ppc/", body: "Search and social ads judged on delivered, kept orders and margin, never on clicks or order counts alone." },
-  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "Shopier CRO", href: "/conversion-rate-optimization/", body: "Product pages, payment presentation, shipping clarity and checkout tested on the phones your buyers actually use." },
-  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "Email & Retention", href: "/email-retention-marketing/", body: "Email and messaging lists you own, repeat-purchase flows and win-back, so every sale is not bought again." },
-  { num: "07", icon: "fa-solid fa-code", title: "Shopier Setup & Configuration", href: "/ecommerce-development/", body: "Theme, payments, shipping, taxes, tracking and integrations configured inside hosted limits, with Turkish-language link-in-bio selling, card payments and instalments without your own gateway, cargo options, and workflows built for Instagram demand." },
-  { num: "08", icon: "fa-solid fa-camera", title: "Creative & Content", href: "/ecommerce-creative-content/", body: "Product photography, short video and copy written for Turkey, not translated supplier text." },
+  { num: "01", icon: "fa-solid fa-gears", title: "Shopier Setup", href: "/ecommerce-management/", body: "Account, products, cargo, return terms and legal pages in Turkish." },
+  { num: "02", icon: "fa-solid fa-bullhorn", title: "Social Selling System", href: "/ecommerce-marketing/", body: "Instagram, TikTok and WhatsApp content tied to stock and dispatch capacity." },
+  { num: "03", icon: "fa-solid fa-magnifying-glass-chart", title: "Product Link Conversion", href: "/ecommerce-seo/", body: "Photographs, size detail, taksit clarity and cargo cost on one phone screen." },
+  { num: "04", icon: "fa-solid fa-rectangle-ad", title: "Cargo and Returns Design", href: "/ecommerce-ppc/", body: "Aras, Yurtiçi or MNG choices, dispatch days and return economics." },
+  { num: "05", icon: "fa-solid fa-arrow-up-right-dots", title: "KDV and Invoice Flow", href: "/conversion-rate-optimization/", body: "E-fatura or e-arşiv process connected to your accountant." },
+  { num: "06", icon: "fa-solid fa-envelope-open-text", title: "Ads to a Link", href: "/email-retention-marketing/", body: "Meta and TikTok campaigns judged on delivered orders, with tracking limits named honestly." },
+  { num: "07", icon: "fa-solid fa-code", title: "Trendyol Coordination", href: "/ecommerce-development/", body: "Marketplace discovery beside your own margin, without stock lies." },
+  { num: "08", icon: "fa-solid fa-camera", title: "Graduation Planning", href: "/ecommerce-creative-content/", body: "İkas, Ticimax or Shopify when catalogue and SEO needs outgrow Shopier." },
 ];
 
 type OpsCard = { icon: string; title: string; img: string; alt: string; items: string[] };
 
 const opsCards: OpsCard[] = [
-  { icon: "fa-solid fa-store", title: "Catalogue & Merchandising", img: "/images/ecommerce-web-design-category-template.webp", alt: "Laptop showing an online store category page with product cards", items: ["Products, variants and stock in one truth", "Copy and images written for local buyers", "Collections and search that find things", "Prices with fees and shipping inside them"] },
-  { icon: "fa-solid fa-credit-card", title: "Payments & Checkout", img: "/images/conversion-rate-optimization-hero.webp", alt: "Online checkout screen showing payment details and cart", items: ["Cards and instalments through Shopier's payment system, with commission and payout timing understood before pricing", "Checkout tested on real phones", "Failed and abandoned payments followed up"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping & Support", img: "/images/ret-unbox.webp", alt: "Hands opening a cardboard delivery box lined with tissue paper", items: ["Turkish cargo companies, shipping charges buyers see clearly, dispatch discipline and returns that respect consumer law", "Dispatch and returns documented", "Support where buyers actually message"] },
-  { icon: "fa-solid fa-chart-column", title: "Reporting", img: "/images/tlm-dashboard.webp", alt: "Laptop showing a dark analytics dashboard with world map and charts", items: ["Margin per delivered order", "Traffic and conversion by channel", "Repeat buyers and list growth"] },
+  { icon: "fa-solid fa-store", title: "Products Behind the Link", img: "/images/ecommerce-web-design-category-template.webp", alt: "Turkish product link open on a phone", items: ["Sizes, fabric and contents clear", "Stock matched to content calendar", "Sold-out items retired fast", "Lira prices reviewed monthly"] },
+  { icon: "fa-solid fa-credit-card", title: "Card and Taksit", img: "/images/conversion-rate-optimization-hero.webp", alt: "Mobile card payment screen in Turkish", items: ["Instalments only where rules allow", "Payment failures followed up", "Refunds tracked to the bank"] },
+  { icon: "fa-solid fa-truck-fast", title: "Cargo Across Türkiye", img: "/images/ret-unbox.webp", alt: "Parcels labelled for a Turkish cargo branch", items: ["Istanbul and Anatolia promises separated", "Dispatch days staffed", "Returns graded and restocked"] },
+  { icon: "fa-solid fa-chart-column", title: "Lira Kept", img: "/images/tlm-dashboard.webp", alt: "Notebook of cargo commission and returns", items: ["Margin after cargo and KDV", "Repeat buyers from WhatsApp", "Content that actually sold"] },
 ];
 
 type Lane = { labels: string[]; title: string; body: string; img: string; alt: string };
 
 const lanes: Lane[] = [
-  { labels: ["SEO", "Social", "Ads", "Email"], title: "Traffic", img: "/images/ecommerce-seo-hero.webp", alt: "Search analytics charts on a laptop screen", body: "Shopier is your shop, not a marketplace, so Instagram above all, plus TikTok, WhatsApp and your own following, because Shopier is a checkout, not a marketplace must be built deliberately — and measured to delivered orders." },
-  { labels: ["Product page", "Payments", "CRO"], title: "Conversion", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Laptop showing an online checkout page beside a coffee cup on a wooden desk", body: "Local payment presentation, honest shipping and trust signals for Turkey, tested rather than assumed." },
-  { labels: ["Email", "Messaging", "Repeat"], title: "Retention", img: "/images/ret-email.webp", alt: "Close-up of a smartphone showing an email inbox", body: "Lists you own, repeat offers and service that earns the second order, because rented traffic only gets dearer." },
+  { labels: ["Instagram", "TikTok", "WhatsApp", "Ads"], title: "Audience Before Algorithm", img: "/images/ecommerce-seo-hero.webp", alt: "Turkish creator content beside packaged products", body: "Shopier converts attention you already earned. Reels, lives, WhatsApp lists and careful ads bring buyers; the link must be ready when a video moves." },
+  { labels: ["Photo", "Taksit", "Cargo"], title: "One Screen to Decide", img: "/images/ecommerce-web-design-basket-checkout.webp", alt: "Product link showing price and cargo terms", body: "Real photographs, size truth, instalments and cargo cost without sending buyers back to DMs." },
+  { labels: ["WhatsApp", "Email", "Drops"], title: "Repeat Without Trendyol", img: "/images/ret-email.webp", alt: "Repeat customer message and new collection parcel", body: "Lists you own, collection drops and bayram calendars, so every sale is not bought from a marketplace." },
 ];
 
 const buildItemsA = [
-  "Shopier setup or rebuild — plan, theme, domain, taxes and records reviewed first",
-  "Payments configured for Turkey: cards and instalments through Shopier's payment system, with commission and payout timing understood before pricing",
-  "Shipping set on reality: Turkish cargo companies, shipping charges buyers see clearly, dispatch discipline and returns that respect consumer law",
-  "Tax and invoicing aligned to your adviser: KDV, invoicing and business registration as they apply to you — a payment link does not make income invisible",
-  "Catalogue, variants, stock and search built for phones first",
+  "Tax status, KDV and invoice flow agreed with your muhasebeci",
+  "Products photographed and described in Turkish",
+  "Cargo carrier, dispatch days and return payer decided",
+  "Mesafeli satış, KVKK and return texts prepared properly",
+  "Bio, highlights and WhatsApp catalogue pointed at the link",
 ];
 
 const buildItemsB = [
-  "Analytics, ad tracking and consent connected and tested",
-  "Email, messaging and customer lists in your name from day one",
-  "Returns, refunds and support processes documented",
-  "Marketplace and social channels integrated with one stock discipline where they fit",
-  "A step-up plan ready for the ceiling: a selling link, not a full store: bounded catalogue, SEO, design, apps, data and brand control versus ikas-style local platforms, WooCommerce or Shopify",
+  "Test order, refund and return completed",
+  "Ad tracking limits understood before spend",
+  "Stock routine for viral products",
+  "Trendyol prices and stock coordinated",
+  "Export plan for İkas, Ticimax or Shopify later",
 ];
 
 const journeyLabels = [
-  "Discovery",
-  "Product page",
-  "Cart",
-  "Local checkout",
+  "Reel or live",
+  "Bio link",
+  "Card or taksit",
+  "Cargo",
   "Delivery",
-  "Repeat order",
+  "WhatsApp repeat",
 ];
 
 const conversionCards: { title: string; items: string[] }[] = [
-  { title: "Discovery", items: ["Search and social in the buyer's language", "Marketplaces used, not depended on", "List built alongside platforms"] },
-  { title: "Product Page", items: ["Local price, payment and shipping clarity", "Real photos, sizes and promises", "Trust signals buyers recognise"] },
-  { title: "Checkout", items: ["Methods your country actually uses", "No shipping surprises at the end", "Phones tested, not assumed"] },
-  { title: "After the Order", items: ["Dispatch and delivery communicated", "Returns handled without a fight", "Repeat purchase invited, not hoped for"] },
+  { title: "Discovery", items: ["Content in Turkish, sized to stock", "Lives with products ready to ship", "WhatsApp list captured"] },
+  { title: "Product Link", items: ["Price, cargo and taksit visible", "Size and fabric without DM archaeology", "Real dispatch day"] },
+  { title: "Payment", items: ["Card flow tested on phones", "Instalment rules respected", "Failure help in Turkish"] },
+  { title: "After Cargo", items: ["Tracking sent proactively", "Exchange before refund", "Bayram and drop repeats"] },
 ];
 
 type StackCard = { icon: string; title: string; items: string[] };
 
 const stackCards: StackCard[] = [
-  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["Local gateways and methods", "Fraud and chargeback discipline", "Reconciliation that matches payouts"] },
-  { icon: "fa-solid fa-truck-fast", title: "Shipping", items: ["Carrier rates and zones", "Labels and dispatch workflow", "Returns and refusal tracking"] },
-  { icon: "fa-solid fa-file-invoice", title: "Back Office", items: ["Invoicing and tax integrations", "Accounting and records", "Stock across channels"] },
-  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["Email and messaging lists", "Ads and tracking", "Reviews and loyalty where they fit"] },
-  { icon: "fa-solid fa-chart-simple", title: "Analytics", items: ["Margin per delivered order", "Channel and cohort reporting", "Data backups you own"] },
+  { icon: "fa-solid fa-credit-card", title: "Payments", items: ["Cards and taksit where allowed", "Refund tracking", "Commission reconciliation"] },
+  { icon: "fa-solid fa-truck-fast", title: "Cargo", items: ["Aras, Yurtiçi or MNG", "Branch drop-off routine", "Return labels and grading"] },
+  { icon: "fa-solid fa-file-invoice", title: "Tax", items: ["E-fatura or e-arşiv", "KDV reports for your muhasebeci", "Stock records"] },
+  { icon: "fa-solid fa-bullhorn", title: "Marketing", items: ["WhatsApp and email lists", "Meta and TikTok ads", "Reviews and user content"] },
+  { icon: "fa-solid fa-chart-simple", title: "Analytics", items: ["Lira margin by product", "Cargo cost movement", "Exports you own"] },
 ];
 
 type Step = { num: string; title: string; body: string };
 
 const steps: Step[] = [
-  { num: "01", title: "Audit", body: "Store, payments, shipping, taxes, traffic, margins and list. You keep the document, whether or not Shopier is the right platform." },
-  { num: "02", title: "Size the Opportunities", body: "Leaks ranked by margin per delivered order, not by fashion." },
-  { num: "03", title: "Build the Strategy", body: "Twelve months of channels and seasons, ninety days detailed." },
-  { num: "04", title: "Implement", body: "Store, checkout and tracking rebuilt; we place real test orders before buyers do." },
-  { num: "05", title: "Measure & Optimize", body: "Delivered orders, margin, conversion and repeat rate, monthly." },
-  { num: "06", title: "Scale or Step Up", body: "Grow on Shopier — or migrate cleanly when the ceiling starts costing money." },
+  { num: "01", title: "Tax and Margin Check", body: "Registration, KDV, cargo and commission in one lira number." },
+  { num: "02", title: "Link Build", body: "Products, legal texts and cargo promises in Turkish." },
+  { num: "03", title: "Content System", body: "Reels and lives tied to stock you can dispatch." },
+  { num: "04", title: "Test the Chain", body: "Order, cargo, return and invoice before ads." },
+  { num: "05", title: "Trade the Calendar", body: "Bayram, school, 11.11 and payday rhythms." },
+  { num: "06", title: "Graduate When Ready", body: "Full store when SEO and catalogue demand it." },
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
-  { goal: "Launch properly in Turkey", fit: "Payments, shipping, taxes and catalogue right before ad spend." },
-  { goal: "Fix checkout conversion", fit: "Local methods, shipping clarity and phone testing." },
-  { goal: "Escape marketplace dependence", fit: "Discovery there, margin and customers in your store." },
-  { goal: "Make social selling a system", fit: "Catalogue, stock and confirmation behind the content." },
-  { goal: "Know your real margin", fit: "Fees, shipping, returns and ads in one number." },
-  { goal: "Build repeat buyers", fit: "Lists you own and retention flows." },
-  { goal: "Prepare for peak season", fit: "Stock, promises and support sized to the peak." },
-  { goal: "Decide Shopier or the step up", fit: "Ceilings, cost and control compared honestly." },
+  { goal: "Sell from Instagram properly", fit: "Stock, cargo and payments behind the bio link." },
+  { goal: "Stop DM order chaos", fit: "One link, one stock truth, invoices attached." },
+  { goal: "Price in moving lira", fit: "Monthly cargo, KDV and commission review." },
+  { goal: "Use Trendyol without dependence", fit: "Discovery there, customers and margin at home." },
+  { goal: "Survive a viral product", fit: "Stock limits and dispatch honesty." },
+  { goal: "Prepare for bayram", fit: "Cargo cut-offs and gift stock early." },
+  { goal: "Build a WhatsApp list", fit: "Repeat drops without marketplace commission." },
+  { goal: "Move to a full store", fit: "İkas, Ticimax or Shopify planned with exports." },
 ];
 
 const whyUs: StackCard[] = [
-  { icon: "fa-solid fa-earth-americas", title: "Local First", items: [] },
-  { icon: "fa-solid fa-store", title: "Own-Traffic Honesty", items: [] },
-  { icon: "fa-solid fa-percent", title: "Margin Maths", items: [] },
-  { icon: "fa-solid fa-envelope", title: "List Ownership", items: [] },
-  { icon: "fa-solid fa-file-invoice", title: "Tax-Aware", items: [] },
-  { icon: "fa-solid fa-scale-balanced", title: "Honest Ceilings", items: [] },
-  { icon: "fa-solid fa-people-group", title: "Specialists, One Owner", items: [] },
-  { icon: "fa-solid fa-chart-column", title: "Transparent Reporting", items: [] },
+  { icon: "fa-solid fa-earth-americas", title: "Tax Before Traffic", items: [] },
+  { icon: "fa-solid fa-store", title: "Cargo Realism", items: [] },
+  { icon: "fa-solid fa-percent", title: "Turkish Content", items: [] },
+  { icon: "fa-solid fa-envelope", title: "Lira Maths", items: [] },
+  { icon: "fa-solid fa-file-invoice", title: "Stock Behind Virality", items: [] },
+  { icon: "fa-solid fa-scale-balanced", title: "Marketplace Balance", items: [] },
+  { icon: "fa-solid fa-people-group", title: "List Ownership", items: [] },
+  { icon: "fa-solid fa-chart-column", title: "Graduation Plan", items: [] },
 ];
 
 const whyUsBodies = [
-  "Payments, shipping, language and tax for Turkey, not a translated template.",
-  "A storefront brings no buyers; we build the traffic plan with the store.",
-  "Fees, shipping, returns and ads totalled per delivered order.",
-  "Customers reachable without any platform's permission.",
-  "Invoicing and records aligned to your adviser, never assumed handled.",
-  "WooCommerce and Shopify are the full-store steps; marketplaces are a different game entirely — and we will say when to move.",
-  "One lead for store, traffic and retention.",
-  "Delivered orders, margin and repeat rate monthly.",
+  "KDV and e-arşiv with your muhasebeci first.",
+  "Istanbul and Anatolia get honest promises.",
+  "Copy and support buyers actually read.",
+  "Commission, cargo and returns reviewed monthly.",
+  "No live selling of products you cannot dispatch.",
+  "Trendyol as billboard, link as till.",
+  "WhatsApp customers in your name.",
+  "İkas or Shopify when the link gets small.",
 
 ];
 
@@ -219,8 +219,8 @@ export default function ShopierAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Shopier Agency</Pill>
-              <h1>A Shopier Agency for Turkish Social Sellers</h1>
-              <p className="lead">Shop setup, social selling, ads and conversion work for Shopier sellers in Turkey — link-in-bio card payments for Instagram demand, cargo and KDV handled honestly, and a clear plan for the full store when you outgrow a link.</p>
+              <h1>A Shopier Agency for Turkish Social Sellers Who Want a System</h1>
+              <p className="lead">Shopier agency work for Instagram and TikTok sellers in Türkiye: a product link with card and taksit payments, cargo promises from Istanbul to Anatolia, KDV and e-arşiv handled with your muhasebeci, and content tied to stock you can actually dispatch. Shopier is the till for your audience — not Trendyol, and not yet a full store.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -270,8 +270,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Shopier challenges we solve</h2>
-            <p className="lead">Shopier gives you the shop and the local plumbing. It does not bring buyers, price your margins, confirm your orders or keep your records straight. Those are the problems we are hired for in Turkey.</p>
+            <h2>DM chaos is not a business model</h2>
+            <p className="lead">Sizes sold twice, cargo priced last year, invoices remembered at tax time, a viral reel with eleven units in a drawer. Social selling breaks operationally first.</p>
           </div>
           <div className="sop-prob-grid">
             {problems.map((p) => (
@@ -296,8 +296,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Shopier services</h2>
-            <p className="lead">Eight services across the shop. Each links to the specialist page; this page is about how they behave when local payments, shipping and language decide the sale.</p>
+            <h2>Shopier services</h2>
+            <p className="lead">Setup, social content, cargo, tax flow and graduation planning for Turkish sellers.</p>
           </div>
           <div className="sop-services-grid">
             {services.map((s) => (
@@ -319,8 +319,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>Shopier store management</h2>
-            <p className="lead">Catalogue, payments, shipping, support and reporting — documented weekly work for Turkey, not improvisation in chat.</p>
+            <h2>Running the link each week</h2>
+            <p className="lead">Stock, dispatch days, returns and lira kept, visible before the next live.</p>
           </div>
           <div className="sop-ops-grid">
             {opsCards.map((c) => (
@@ -348,8 +348,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>Shopier marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. You must create the traffic, the shop must convert it in the buyer's language and payment habits, and retention decides whether margin compounds.</p>
+            <h2>Audience, one screen, repeat orders</h2>
+            <p className="lead">Content creates demand, the link converts it in Turkish, WhatsApp brings buyers back without commission.</p>
           </div>
           <div className="sop-lanes-grid">
             {lanes.map((lane) => (
@@ -391,8 +391,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>Shopier setup &amp; configuration</h2>
-            <p className="lead">Hosted software with real strengths — Turkish-language link-in-bio selling, card payments and instalments without your own gateway, cargo options, and workflows built for Instagram demand — and real limits: a selling link, not a full store: bounded catalogue, SEO, design, apps, data and brand control versus ikas-style local platforms, WooCommerce or Shopify. We configure it well and keep domain, data, list and records yours.</p>
+            <h2>Setup with Turkish paperwork</h2>
+            <p className="lead">Tax status, mesafeli satış texts, KVKK, cargo and invoicing settled before ads.</p>
           </div>
           <Image
             className="sop-build-img"
@@ -401,7 +401,7 @@ export default function ShopierAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="sop-build-intro">Ten areas we work in on Shopier. Payments, shipping, taxes and margin come first, because a beautiful shop that loses money per parcel is not a business.</p>
+          <p className="sop-build-intro">Ten areas, because a payment link still needs a business behind it.</p>
           <div className="sop-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -417,8 +417,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>Shopier CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks in local ways: missing payment methods, shipping surprises, unproofed language, delivery promises nobody believes. We measure delivered orders and margin, not clicks.</p>
+            <h2>Conversion on one phone screen</h2>
+            <p className="lead">Price, taksit, cargo and size truth without sending buyers back into DMs.</p>
           </div>
           <div className="sop-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -456,8 +456,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>Shopier integrations &amp; tools</h2>
-            <p className="lead">The platform bundles the local basics, so gateways, carriers, invoicing, lists and honest reporting are where the value is added.</p>
+            <h2>Cargo, invoices and lists</h2>
+            <p className="lead">Aras or Yurtiçi, e-fatura, WhatsApp and honest tracking limits.</p>
           </div>
           <div className="sop-stack-grid">
             {stackCards.map((c) => (
@@ -467,7 +467,7 @@ export default function ShopierAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="sop-closing">Every engagement starts with an audit of payments, shipping, taxes, tracking and records — including what you could take with you if you stepped up.</p>
+          <p className="sop-closing">We start by tracing an order from reel to cargo branch to invoice.</p>
         </div>
       </section>
 
@@ -478,8 +478,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Shopier growth process</h2>
-            <p className="lead">Six steps. Margin per delivered order sits at the front, because order counts that refuse, return or charge back are not growth.</p>
+            <h2>From tax check to bayram</h2>
+            <p className="lead">Six stages, with margin in lira before campaign volume.</p>
           </div>
           <div className="sop-steps-grid">
             {steps.map((s) => (
@@ -490,7 +490,7 @@ export default function ShopierAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="sop-closing">The constraint is as often shipping, confirmation or stock as marketing. The audit treats them as one system.</p>
+          <p className="sop-closing">Often the constraint is dispatch capacity or cargo cost, not content.</p>
         </div>
       </section>
 
@@ -501,8 +501,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>Shopier services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter — delivered, kept, profitable orders beat busy dashboards.</p>
+            <h2>Pick the bottleneck</h2>
+            <p className="lead">DM chaos, viral stock, or graduation to a store.</p>
           </div>
           <div className="sop-compare-head">
             <h4>Your goal</h4>
@@ -527,8 +527,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your Shopier agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust, starting with local payments and margin.</p>
+            <h2>Why Turkish sellers work with us</h2>
+            <p className="lead">KDV discipline, cargo realism and content tied to stock.</p>
           </div>
           <div className="sop-why-grid">
             {whyUs.map((w, i) => (
@@ -548,8 +548,8 @@ export default function ShopierAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Shopier results &amp; case studies</h2>
-            <p className="lead">Three illustrative engagements, labelled as such, with the baseline, the work and the kind of outcome we aim for — no invented precise statistics. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Shopier patterns</h2>
+            <p className="lead">Three illustrative social sellers — examples, not invented statistics.</p>
           </div>
           <div className="sop-case-grid">
             {cases.map((c) => (
@@ -623,8 +623,8 @@ export default function ShopierAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section sop-page final-cta-blue sop-cta">
         <div className="container">
-          <h2>Find out what your shop is really keeping</h2>
-          <p className="lead">Book a Shopier audit. We will review traffic, payments, shipping, taxes, margins and your list, and tell you which two things to fix first — whether or not you hire us, and whether or not Shopier is still the right platform.</p>
+          <h2>What does your link keep after cargo and KDV?</h2>
+          <p className="lead">Send a month of orders and cargo invoices. We will review tax flow, stock, content and margin, then name the first two repairs.</p>
           <div className="btn-row sop-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Shopier audit

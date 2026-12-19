@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Spartoo Seller Management Agency | European Footwear & Fashion Growth",
-  description: "Spartoo seller management for footwear and fashion brands in Europe: curated marketplace onboarding, size-rich catalogue content, localised listings, promotions and returns control.",
+  title: "Spartoo Seller Management | EU Footwear Marketplace Agency",
+  description: "Sell shoes and fashion on Spartoo across Europe: Grenoble marketplace application, parent-child size data, localised feeds, dropship and returns managed.",
   alternates: { canonical: "https://dazzlecommerce.com/spartoo-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/spartoo-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Spartoo Seller Management Agency | European Footwear & Fashion Growth",
-    description: "Spartoo seller management for footwear and fashion brands in Europe: curated marketplace onboarding, size-rich catalogue content, localised listings, promotions and returns control.",
+    title: "Spartoo Seller Management | EU Footwear Marketplace Agency",
+    description: "Sell shoes and fashion on Spartoo across Europe: Grenoble marketplace application, parent-child size data, localised feeds, dropship and returns managed.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Spartoo Seller Management Agency | European Footwear & Fashion Growth",
-    description: "Spartoo seller management for footwear and fashion brands in Europe: curated marketplace onboarding, size-rich catalogue content, localised listings, promotions and returns control.",
+    title: "Spartoo Seller Management | EU Footwear Marketplace Agency",
+    description: "Sell shoes and fashion on Spartoo across Europe: Grenoble marketplace application, parent-child size data, localised feeds, dropship and returns managed.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on Spartoo?",
-    "a": "No. Spartoo is a curated European footwear and fashion retailer with a marketplace alongside its own range, and brand acceptance, category access and range fit sit with Spartoo. We prepare the brand case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on Spartoo?",
+    "a": "Apply to Spartoo's marketplace team rather than self-registering a shop. Send your company details, brand list, catalogue size, countries you can deliver to and sample product data; an account manager agrees terms and enables markets. We prepare that file, the feed mapping and the first country launch."
   },
   {
-    "q": "How do Spartoo fees work?",
-    "a": "Expect category-dependent commission and possible service or fulfilment costs under the terms Spartoo offers you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per style after commission, delivery and size-related returns before any range is committed."
+    "q": "What does Spartoo charge sellers?",
+    "a": "Generally a monthly subscription, sometimes per targeted country, plus category commission on the sale including shipping, with terms varying by brand type and contract. Confirm the current rate card in writing; we then model it against delivery, returns and VAT country by country."
   },
   {
-    "q": "What do we need for selling across Europe?",
-    "a": "Plan for EU VAT arrangements as applicable to the countries you ship to, localised listings and customer care in the languages you trade in, and packaging and textile producer-responsibility registrations where they apply. We map them market by market before applying."
+    "q": "Who is eligible for the Spartoo marketplace?",
+    "a": "Professional fashion sellers with a credible branded range, enough depth to stay in stock, EANs, clean imagery and reliable European delivery. A handful of unbranded SKUs or a general-store catalogue usually will not pass selection."
   },
   {
-    "q": "What categories fit Spartoo best?",
-    "a": "Footwear first — trainers, boots, sandals, heels and children's shoes — plus bags, clothing and fashion accessories with a clear size, material and fit story. Lines outside fashion rarely fit; we will say so before you spend on onboarding."
+    "q": "Do I need separate accounts for Spartoo France, Germany and Spain?",
+    "a": "No. Products can be published to several enabled countries from one instance, though language, price, delivery promise and returns address still need setting market by market. Some language domains also serve neighbouring countries."
   },
   {
-    "q": "Why are our styles visible but not selling?",
-    "a": "Usually fit and size clarity: missing size guides, material detail or on-foot imagery, broken size runs, or delivery and returns terms that lose against established brands. Footwear shoppers abandon quickly when sizing feels like a gamble."
+    "q": "Who ships Spartoo orders and takes returns?",
+    "a": "The standard model is seller dropship: you pick, pack and dispatch, while Spartoo runs the shopfront, payment and much of the customer contact. Returns arrangements and who funds them depend on country and contract, so they belong in the margin model."
   },
   {
-    "q": "Who handles delivery and returns?",
-    "a": "That depends on the model agreed with Spartoo, but footwear returns — wrong size, wrong fit — are a structural cost of the category. We build size guidance into listings and plan returns handling and resale of returned pairs into pricing from day one."
+    "q": "What VAT and compliance does cross-border Spartoo trading need?",
+    "a": "EU distance-selling VAT, often through the One Stop Shop, textile and footwear labelling, GPSR responsible-person details where required, and packaging or EPR registrations in markets such as France and Germany. We map this before launch, not after a listing is blocked."
   },
   {
-    "q": "Who owns the Spartoo account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Why do Spartoo listings get rejected?",
+    "a": "Broken parent-child relationships, missing size or colour values, reused EANs, images with watermarks, and materials left blank are the usual culprits. Fashion taxonomies are unforgiving about variant data."
   },
   {
-    "q": "Can you run Spartoo alongside Zalando and Amazon?",
-    "a": "Yes. One catalogue and stock pool can serve several European fashion channels, with size availability, pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "Spartoo, Zalando or La Redoute for footwear?",
+    "a": "Zalando has the bigger fashion audience and stricter partner programme; La Redoute is a French home-and-fashion name; Spartoo is the shoe-led specialist with broad country coverage from one account. Many brands use Spartoo first to prove European demand."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-store",
-    "value": "Curated",
-    "label": "Seller onboarding"
+    "value": "Grenoble",
+    "label": "French fashion specialist"
   },
   {
     "icon": "fa-solid fa-shoe-prints",
-    "value": "Footwear-first",
-    "label": "Fashion marketplace"
+    "value": "30+ markets",
+    "label": "Localised Spartoo sites"
   },
   {
     "icon": "fa-solid fa-globe",
-    "value": "Europe-wide",
-    "label": "Localised trading"
+    "value": "Dropship",
+    "label": "Seller ships the order"
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "value": "Returns-aware",
-    "label": "Size & fit focus"
+    "value": "Parent-child",
+    "label": "Size and colour families"
   }
 ];
 
 const heroChecks = [
-  "Honest model first: Spartoo marketplace access is curated — brand fit, range quality and service standards decide acceptance, and Spartoo makes that call",
-  "Catalogue built around size, fit and material clarity, localised for the European markets you trade in, with delivery promises kept honest",
-  "Pricing modelled after commission, delivery and footwear returns, so a busy sales period is also a profitable one"
+  "One Spartoo seller account can open many European countries, but only the markets Spartoo enables for you — we sequence France, Germany, Italy, Spain and the rest by margin, not enthusiasm",
+  "Footwear data done properly: EU sizes, widths, heel height, upper and lining materials, so a boot in Lyon is not returned for a surprise in Munich",
+  "Subscription plus category commission, delivery and two-way size returns costed per country before a single SKU goes live"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-door-closed",
-    "title": "No onboarding strategy",
-    "body": "Approaching Spartoo with a generic deck and no brand-fit or range case, then hearing nothing back."
+    "title": "Application sent, silence back",
+    "body": "A generic brand deck with no SKU count, delivery map or sample feed gives Grenoble nothing to approve."
   },
   {
     "icon": "fa-solid fa-ruler",
-    "title": "Size guidance missing",
-    "body": "No size charts, fit notes or conversion help, so shoppers guess — and return."
+    "title": "Every country switched on at once",
+    "body": "Polish, Greek and Portuguese orders arrive before returns addresses, prices or translations exist."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Titles buyers cannot search",
-    "body": "Brand jargon instead of the shoe type, material and occasion terms shoppers type."
+    "title": "Parent-child families in pieces",
+    "body": "Each size listed as its own product, so the 42 never benefits from reviews earned by the 40."
   },
   {
     "icon": "fa-solid fa-camera",
-    "title": "Imagery below retail bar",
-    "body": "Single packshots with no on-foot, sole or detail views beside rich brand content."
+    "title": "EU sizes translated badly",
+    "body": "UK 8, US 9 and EU 42 muddled in one feed, producing returns that look like quality problems."
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion dependence",
-    "body": "Sales only during sales events because full-price styles never earned visibility."
+    "title": "French copy pasted everywhere",
+    "body": "German shoppers meet machine French, missing chaussures versus Schuhe search language entirely."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Broken size runs",
-    "body": "Core sizes sold out while fringe sizes sit, quietly killing conversion on hero styles."
+    "title": "Heel, width and lining blank",
+    "body": "Filters cannot surface wide-fit boots or leather-lined court shoes when attributes are empty."
   },
   {
     "icon": "fa-solid fa-calendar-xmark",
-    "title": "Season missed",
-    "body": "Boots, sandals and back-to-school arriving with no stock, content or promo plan."
+    "title": "Commission on shipping forgotten",
+    "body": "Margin calculated on product price alone, then delivery charges quietly take their cut."
   },
   {
     "icon": "fa-solid fa-rotate-left",
-    "title": "Returns eating margin",
-    "body": "Size-related returns and refurbishment of returned pairs unplanned in pricing."
+    "title": "Soldes stock promised twice",
+    "body": "The same January sale pairs allocated to Spartoo, your site and a French outlet."
   },
   {
     "icon": "fa-solid fa-comments",
-    "title": "Slow customer care",
-    "body": "Sizing and delivery questions answered late, or only in one language."
+    "title": "Dropship dispatch too slow",
+    "body": "A warehouse tuned for weekly wholesale picks misses marketplace dispatch windows."
   },
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Availability gaps",
-    "body": "Hero styles out of stock in peak while slow colourways tie up the warehouse."
+    "title": "Returns arriving from twelve countries",
+    "body": "No consolidation, inspection or relisting routine for worn, boxed and unboxed pairs."
   },
   {
     "icon": "fa-solid fa-chart-pie",
-    "title": "No sell-through view",
-    "body": "End-of-season styles never marked down or re-presented, cash stuck in old stock."
+    "title": "Children's shoes sized like adults",
+    "body": "No age, foot-length or growth-room guidance for parents buying rentree shoes."
   },
   {
     "icon": "fa-solid fa-globe",
-    "title": "One language for Europe",
-    "body": "The same listing copy pushed into every market, converting in none of them."
+    "title": "Price parity across currencies",
+    "body": "Euro prices copied into non-euro markets with no eye on local competitors or delivery cost."
   }
 ];
 
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "Spartoo Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "Spartoo Application and Account Management",
+    "body": "The Grenoble application, enabled-country plan, seller backend and account-manager relationship run week to week.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Localised titles, size and material data and imagery completed to retail standard."
+    "title": "Footwear Feed and Catalogue Build",
+    "body": "Parent-child variants, EANs, size systems and materials mapped through API, CSV or a feed tool such as ChannelEngine or Lengow."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "Spartoo SEO & Discovery",
-    "body": "Keyword research for how European shoppers search footwear and fashion.",
+    "title": "Spartoo SEO in Each Language",
+    "body": "Baskets, bottines, Stiefeletten and zapatillas researched separately, because shoe vocabulary does not translate word for word.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Sales events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Soldes and Promotional Trading",
+    "body": "French winter and summer soldes, Black Friday and country campaigns priced after commission and returns.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Season Management",
-    "body": "Spring, summer, back-to-school and winter boot seasons planned with stock ready."
+    "title": "Country-by-Country Expansion",
+    "body": "France first or Germany first decided on delivery cost, return behaviour and where your brands already have demand."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "On-foot imagery, detail shots and content that survives comparison.",
+    "title": "Shoe Photography and Fit Content",
+    "body": "Side, sole, heel and on-foot views plus width and sizing notes that stop bracketing.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Size clarity, availability and accessory attachment that complete baskets.",
+    "title": "Size Availability and Conversion",
+    "body": "Core 39 to 44 depth protected, fringe sizes cleared, and bags or care products attached sensibly.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by style, size and season, plus a route across European fashion channels.",
+    "title": "European Fashion Channel Planning",
+    "body": "Spartoo beside Zalando, La Redoute and Amazon with one stock pool and deliberate price differences.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Range Audit",
     "items": [
-      "Keyword research from European shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "Category, size-system and attribute requirement mapping"
+      "Which brands Spartoo already carries in your shoe type",
+      "Price ladders in France, Germany, Italy and Spain",
+      "SKU depth checked against selection expectations"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Variant Data",
     "items": [
-      "Titles with brand, style, shoe type and material clear",
-      "Size guides, fit notes and width information on every style",
-      "Material, lining, sole and care detail shoppers check",
-      "Copy localised for each market you trade in"
+      "Parent style with colour and size children",
+      "EU size, width, heel height and fastening",
+      "Upper, lining, sole and country-of-origin fields",
+      "EAN per variant, never borrowed"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Localised Listings",
     "items": [
-      "Variants grouped the way shoppers filter — size, colour, width",
-      "Category placement matched to Spartoo's range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core styles versus promotional heroes"
+      "Titles written in each market's shoe vocabulary",
+      "Material and care text translated by humans",
+      "Size tables with foot length in centimetres",
+      "GPSR and labelling details where required"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Feed Maintenance",
     "items": [
-      "Sell-through tracking by style, size and price band",
-      "Returns-reason analysis feeding size-guide fixes",
-      "End-of-season markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "Stock synchronised before soldes weekends",
+      "Rejected SKUs diagnosed by error code",
+      "Seasonal styles retired, carry-over lines kept",
+      "Return reasons fed back into fit notes"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance, size data and seasonal refreshes included",
-    "Pricing and competitor monitoring across European fashion retail"
+    "Seller backend orders checked against your WMS",
+    "Dispatch cut-offs matched to carrier collections",
+    "Enabled countries reviewed before each expansion"
   ],
   [
-    "Customer service coordination in the languages you trade in",
-    "Operational monitoring — dispatch, delivery, returns and ratings",
-    "Returns handling and root-cause tracking by style and size"
+    "Tracking uploaded for every parcel",
+    "Returns inspected, reboxed or written off",
+    "Customer questions answered with Spartoo support"
   ],
   [
-    "Promotion and sales-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Price files updated per country",
+    "Subscription and commission invoices reconciled",
+    "Weekly note on sizes running low"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from European shopper search behaviour",
-    "Title optimization with shoe type and material terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Shoe-type keywords per language, not translations",
+    "Brand plus model terms shoppers actually type",
+    "Occasion words: wedding, hiking, school, office"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Filters filled for material, width and heel",
+    "Category placement checked against Spartoo taxonomy",
+    "Colour names standardised across the feed"
   ],
   [
-    "Price position against comparable European fashion ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across European marketplaces and retailers"
+    "Reviews earned on the parent style",
+    "New-season drops timed to search demand",
+    "Competitor ranges watched on Zalando and Sarenza successors"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Sales-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches bags, care products and accessories"
+    "Soldes discounts built style by style",
+    "Sponsored or newsletter visibility where offered",
+    "Outlet lines separated from full-price heroes"
   ],
   [
-    "Campaign timing built around seasonal fashion moments",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Rentree children's shoe offers in August",
+    "Boot campaigns when temperatures drop, by country",
+    "Sandal stock pushed before southern holidays"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across Spartoo and other European channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Discount depth net of commission on shipping",
+    "Budgets split France versus expansion markets",
+    "Clearance judged on cash recovered, not units"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and returns performance tracking"
+    "Late dispatch and cancellation rates",
+    "Rejected or suppressed variant counts",
+    "Return rate by size and country"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by style and season",
-    "Pricing monitoring across comparable competitors"
+    "Delivery times into Italy, Spain and the Nordics",
+    "Customer ratings and complaint themes",
+    "Stock accuracy between feed and warehouse"
   ],
   [
-    "Compliance, product-data and localisation maintenance",
-    "Campaign and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "VAT, EPR and labelling documents kept current",
+    "Price errors caught before campaigns",
+    "Exception list sent weekly, in plain English"
   ]
 ];
 
@@ -339,148 +339,148 @@ const creativeTiles: CreativeTile[] = [
   {
     "img": "/images/fsh-insight-seo.webp",
     "alt": "Folded sweatshirt, sunglasses, cap and navy trainers on a pink background",
-    "title": "Footwear flat-lay imagery"
+    "title": "Trainers on foot"
   },
   {
     "img": "/images/fsh-merchandising.webp",
     "alt": "Shirt, wallet, glasses, watch and suede shoe arranged as a flat lay",
-    "title": "Accessories merchandising"
+    "title": "Leather boot detail"
   },
   {
     "img": "/images/fsh-insight-conversion.webp",
     "alt": "Grey trainers, wallet, sunglasses and folded tee on a dark surface",
-    "title": "Trainer range presentation"
+    "title": "Sandals for southern summer"
   },
   {
     "img": "/images/aus-ind-fashion.webp",
     "alt": "Clothing rails with colourful garments in a bright boutique",
-    "title": "Fashion retail presentation"
+    "title": "Children's rentree shoes"
   },
   {
     "img": "/images/fsh-returns.webp",
     "alt": "Folded shirts packed neatly in an open cardboard box",
-    "title": "Returns-ready packaging"
+    "title": "Bags that attach to shoes"
   },
   {
     "img": "/images/uk-ind-sports.webp",
     "alt": "People training with resistance bands in a fitness class",
-    "title": "Sports footwear context"
+    "title": "Sole and tread views"
   },
   {
     "img": "/images/jwl-merchandising.webp",
     "alt": "Gold bracelets displayed on stands in a jewellery boutique",
-    "title": "Jewellery & accessories"
+    "title": "Heel-height comparison"
   },
   {
     "img": "/images/fsh-insight-retention.webp",
     "alt": "Hand holding a phone showing a fashion shopping app",
-    "title": "Mobile fashion shopping"
+    "title": "Mobile size selection"
   }
 ];
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "On-foot and scale photography that prevents size returns",
-    "Size-guide and material-detail visuals",
-    "Lifestyle context for seasonal lines"
+    "Clean side profile on the required background",
+    "Sole, tread and heel photographs",
+    "On-foot shot showing ankle and trouser break",
+    "Leather grain and stitching close-ups"
   ],
   [
-    "Colour-accurate imagery across every colourway",
-    "Sales-event and peak-season campaign creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for fit-led styles"
+    "Colour true across every colourway",
+    "Size-table graphic in centimetres",
+    "Soldes banners without cluttered product images",
+    "Short fit clips for boots and heels"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Size check",
-  "Fit confidence",
-  "Repeat purchase"
+  "Shoe search",
+  "Filter by size",
+  "Check the fit",
+  "Keep or return"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Fit Confidence",
     "items": [
-      "Price against comparable European footwear ranges",
-      "Range architecture, core styles beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Runs small or true to size stated plainly",
+      "Width and calf measurements for boots",
+      "Foot-length table beside EU sizes"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Assortment",
     "items": [
-      "Imagery that survives grid comparison",
-      "Size, fit and material clarity",
-      "Size availability kept honest in peak"
+      "Core sizes deep, odd sizes honest",
+      "Carry-over bestsellers never starved",
+      "Local brands where they matter"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Delivery Promise",
     "items": [
-      "Ratings and responsive multilingual customer care",
-      "Delivery and returns promises kept",
-      "Returns process explained before purchase"
+      "Realistic times from your warehouse to Palermo",
+      "Returns route explained per country",
+      "Tracking that works in the buyer's language"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Price Architecture",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Care products and accessory replenishment",
-      "Quality that earns the second pair"
+      "Country prices, not one euro price everywhere",
+      "Soldes depth planned in October",
+      "Care products and laces as add-ons"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Sales peak",
-  "Post-peak"
+  "Range sign-off",
+  "Feed test",
+  "France live",
+  "Soldes",
+  "New countries",
+  "Season review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "European Fashion Calendar",
+    "title": "French Soldes",
     "items": [
-      "Spring, summer, back-to-school and winter planned ahead",
-      "Ranges built around seasonal footwear demand",
-      "Stock and size depth planned against peak demand"
+      "January and June dates watched annually",
+      "Stock ring-fenced before the first demarque",
+      "Legal reference-price rules respected"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Seasonal Shoes",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by style, not blanket cuts",
-      "Price monitoring across European channels during events"
+      "Boots for northern autumn, sandals earlier in Spain",
+      "Rentree children's ranges ready in August",
+      "Wedding heels through spring"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Country Moments",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-season support inside event traffic"
+      "Black Friday depth varies by market",
+      "Italian saldi and Spanish rebajas noted",
+      "Christmas cut-offs by destination"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Sale",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next season plan"
+      "Returns wave staffed in January",
+      "Unsold sizes moved to outlet routes",
+      "Fit complaints turned into data fixes"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, sizing content, pricing, imagery and returns. You keep the document either way."
+    "title": "Eligibility check",
+    "body": "Brands, SKU depth, EANs, warehouse location and delivery map tested against what Spartoo selects."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "European keyword research, competitor range analysis, plus a margin model with fees, delivery and returns in it."
+    "title": "Country economics",
+    "body": "Subscription, commission, carriage, returns and VAT modelled for France and the next three markets."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the fashion calendar, with named owners and target metrics."
+    "title": "Application",
+    "body": "The file Grenoble needs, with sample data and a realistic launch range rather than your whole warehouse."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and size guidance before pushing promotions."
+    "title": "Feed build",
+    "body": "Parent-child catalogue, translations, images and stock sync tested before anything is visible."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Sales events and visibility timed to season, scaled into demand."
+    "title": "Launch and learn",
+    "body": "One or two countries traded hard through a season, return reasons read pair by pair."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, size availability and returns monitored weekly, then scaling — more categories, or adjacent European channels."
+    "title": "Widen the map",
+    "body": "New Spartoo markets added only where delivery and returns still leave margin."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — brand-fit case, catalogue and compliance file."
+    "goal": "Get accepted by Spartoo",
+    "fit": "Application, sample feed and delivery evidence prepared for the account team."
   },
   {
-    "goal": "Fix styles that do not convert",
-    "fit": "Catalogue management — size guides, materials, imagery and variants."
+    "goal": "Test Europe without local shops",
+    "fit": "One account, sequenced countries, no leases in Lyon or Hamburg."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "Spartoo SEO plus category placement and attribute completeness."
+    "goal": "Stop size returns",
+    "fit": "Fit notes, width data and honest size tables on every style."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Clear end-of-line footwear",
+    "fit": "Soldes and outlet planning that protects full-price lines."
   },
   {
-    "goal": "Win the season",
-    "fit": "Stock, size depth, content and deal planning for seasonal peaks."
+    "goal": "Sell children's shoes",
+    "fit": "Rentree timing, foot-length guidance and durable-school-shoe content."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Multilingual customer care, delivery discipline and returns handled well."
+    "goal": "Expand beyond France",
+    "fit": "German, Italian and Spanish listings built as markets, not translations."
   },
   {
-    "goal": "Clear end-of-season styles",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Fix a rejected feed",
+    "fit": "Variant, EAN and attribute errors worked through to publication."
   },
   {
-    "goal": "Expand across Europe",
-    "fit": "Multi-channel strategy across Spartoo, Zalando and Amazon on one catalogue plan."
+    "goal": "Add bags and accessories",
+    "fit": "Adjacent categories once the shoe range earns its place."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-shoe-prints",
-    "title": "Footwear & Fashion Focus",
-    "body": "Spartoo shoppers compare on size, fit, material and returns, and we build listings that win that comparison."
+    "title": "Shoe Data, Not Generic Fashion",
+    "body": "Heel pitch, last width and lining are conversion fields to us, not spreadsheet decoration."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Curation",
-    "body": "Acceptance sits with Spartoo; we prepare you properly and say so before you spend anything."
+    "title": "One Account, Many Tax Regimes",
+    "body": "We plan OSS VAT, French EPR and German packaging before expansion, not during it."
   },
   {
     "icon": "fa-solid fa-ruler",
-    "title": "Size & Fit Discipline",
-    "body": "Size data treated as conversion and returns work, not admin."
+    "title": "Dropship Discipline",
+    "body": "Your warehouse is the fulfilment centre, so cut-offs and tracking get engineered properly."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates fashion buying."
+    "title": "Soldes Literacy",
+    "body": "French sale law and demarque rhythm built into the calendar from October."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Season Calendar Discipline",
-    "body": "Seasonal peaks planned well ahead rather than reactively."
+    "title": "Honest Country Sequencing",
+    "body": "Some Spartoo markets will lose you money on carriage; we will name them."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Feed Tooling Fluency",
+    "body": "API, CSV, ChannelEngine, Lengow or Koongo — whichever fits your stack."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery and returns — less flattering, more useful."
+    "title": "Returns Read as Data",
+    "body": "A returned 41 tells us about your last, your table or your translation."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "Spartoo alongside Zalando and Amazon, with catalogue and pricing kept in harmony."
+    "title": "Specialist Channel Mix",
+    "body": "Spartoo positioned against Zalando and La Redoute, not treated as another Amazon."
   }
 ];
 
@@ -614,77 +614,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Vela Footwear",
-    "sub": "Spartoo — women's trainers & sandals",
+    "name": "Illustrative: Portuguese trainer label",
+    "sub": "Spartoo scenario — France then Spain",
     "img": "/images/case-studies-lumen-atelier.webp",
     "alt": "Neutral clothing rail beside a bright window in a calm studio",
-    "gallery": "Vela size-guide rebuild",
-    "challenge": "Strong styles, thin content: no size guidance or on-foot imagery and returns climbing on core lines.",
-    "services": "Catalogue, imagery and season planning.",
-    "strategy": "Rebuild listings with size guides, fit notes and retail-grade imagery, then plan seasonal size depth a quarter out.",
-    "result": "Conversion and seasonal sell-through up, with size returns down on core styles.",
+    "gallery": "Parent-child rebuild",
+    "challenge": "A hypothetical Porto-made trainer brand lists every size separately and French shoppers cannot find their 42.",
+    "services": "Feed rebuild, French listings, soldes plan.",
+    "strategy": "Group colourways under parent styles, add foot-length tables, launch France before Spain.",
+    "result": "Illustrative outcome: cleaner search presence and fewer avoidable size returns; no client result is claimed.",
     "metrics": [
       {
-        "value": "Higher",
-        "label": "Conversion"
+        "value": "Grouped",
+        "label": "Variants"
       },
       {
-        "value": "Fewer",
-        "label": "Size returns"
+        "value": "Clearer",
+        "label": "Size tables"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price sales"
+        "value": "Sequenced",
+        "label": "Countries"
       }
     ]
   },
   {
-    "name": "Nordwalk Boots",
-    "sub": "Spartoo — boots & outdoor footwear",
+    "name": "Illustrative: German wide-fit boots",
+    "sub": "Spartoo scenario — autumn boots",
     "img": "/images/daraz-case-aurelia.webp",
     "alt": "Model seated in a photography studio with lighting equipment",
-    "gallery": "Nordwalk seasonal range edit",
-    "challenge": "Slow colourways tying up cash and winter moments missed because drops were never ready.",
-    "services": "Range operations, campaigns and analytics.",
-    "strategy": "Variant-level markdown cadence, seasonal ranges planned ahead, and bundle offers on aged stock.",
-    "result": "Aged stock cleared faster and margin per season improved on the same range.",
+    "gallery": "Width attributes completed",
+    "challenge": "An imagined wide-fit range is invisible because width and calf fields were left blank in the feed.",
+    "services": "Attribute audit, German and French copy.",
+    "strategy": "Complete filter data, photograph boots on leg, state calf circumference honestly.",
+    "result": "Illustrative outcome: the right shoppers can finally filter to the product; figures would come from live trading.",
     "metrics": [
       {
-        "value": "Lower",
-        "label": "Stock age"
+        "value": "Filled",
+        "label": "Filters"
       },
       {
-        "value": "Higher",
-        "label": "Margin/season"
+        "value": "Honest",
+        "label": "Calf data"
       },
       {
-        "value": "More",
-        "label": "Repeat buyers"
+        "value": "Seasonal",
+        "label": "Timing"
       }
     ]
   },
   {
-    "name": "Atelier Cuir",
-    "sub": "Spartoo — leather bags & accessories",
+    "name": "Illustrative: Children's school shoes",
+    "sub": "Spartoo scenario — la rentree",
     "img": "/images/shopee-case-aurelia.webp",
     "alt": "Woman in a silver strapless dress against a grey studio background",
-    "gallery": "Atelier Cuir sales-event creative",
-    "challenge": "Sales only on deal events, with accessories unattached and hero styles unavailable in peak.",
-    "services": "Merchandising, availability and promotions.",
-    "strategy": "Accessory attachment, peak size-availability planning, and promotion timing matched to the fashion calendar.",
-    "result": "Steadier full-price sales and larger baskets through peak.",
+    "gallery": "August range plan",
+    "challenge": "A sample children's brand misses August because stock and translations arrive in September.",
+    "services": "Calendar, stock depth, parent guidance.",
+    "strategy": "Build the rentree range in spring, size by foot length, ring-fence core sizes.",
+    "result": "Illustrative outcome: ready when parents shop, rather than discounting in October.",
     "metrics": [
       {
-        "value": "Larger",
-        "label": "Basket size"
+        "value": "Ready",
+        "label": "In August"
       },
       {
-        "value": "Steadier",
-        "label": "Full-price mix"
+        "value": "Deeper",
+        "label": "Core sizes"
       },
       {
-        "value": "Higher",
-        "label": "Peak availability"
+        "value": "Calmer",
+        "label": "Returns"
       }
     ]
   }
@@ -732,8 +732,8 @@ export default function SpartooSellerManagementPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Spartoo Seller Management</Pill>
-              <h1>Spartoo Seller Management for Footwear & Fashion Brands in Europe</h1>
-              <p className="lead">Spartoo is a curated European footwear and fashion retailer, with a marketplace sitting alongside its own range across European markets. Brand fit, size-rich catalogue quality and returns handling decide who trades, and presentation decides who sells. We prepare brands for that bar and run the catalogue like a European fashion concession, sales season included.</p>
+              <h1>Spartoo Seller Management for Shoe Brands Selling Across Europe</h1>
+              <p className="lead">Spartoo began in Grenoble as a shoe shop and became Europe's fashion specialist marketplace, with localised sites across more than thirty markets. That heritage matters: shoppers arrive knowing their size, and sellers are judged on variant data, delivery and returns. We manage the application, feed and country expansion for footwear and fashion brands.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Spartoo seller challenges we solve</h2>
-            <p className="lead">Spartoo rewards brands that fit its footwear-first architecture and can handle fashion returns well. Most stalled sellers have an onboarding, sizing or availability problem long before price is the issue.</p>
+            <h2>Where Spartoo sellers actually get stuck</h2>
+            <p className="lead">Rejection, broken size families and carriage costs cause more Spartoo pain than competition does. These are the twelve faults we look for first.</p>
           </div>
           <div className="spt-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Spartoo services</h2>
-            <p className="lead">Eight services covering the whole European fashion operation. On Spartoo, acceptance, size depth and fit clarity gate everything else, so that is where the work starts.</p>
+            <h2>Spartoo services, from Grenoble application to soldes</h2>
+            <p className="lead">Application, feed, localisation, soldes and expansion — the work specific to a French shoe marketplace rather than marketplaces in general.</p>
           </div>
           <div className="spt-services-grid">
             {services.map((sv) => (
@@ -821,7 +821,7 @@ export default function SpartooSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="spt-closing">Selling in Europe elsewhere too? See <Link href="/platforms/">all platforms we support</Link> for the wider European picture.</p>
+          <p className="spt-closing">Comparing European fashion routes? Start with <Link href="/platforms/">every platform we manage</Link> and we will narrow it down.</p>
         </div>
       </section>
 
@@ -832,11 +832,11 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Size availability in peak and returns handling are the two things that most often hold a seller back.</p>
+            <h2>Running the dropship account day to day</h2>
+            <p className="lead">Spartoo sellers ship their own orders, so warehouse cut-offs, tracking and returns inspection are marketplace work, not back-office trivia.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="spt-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to Spartoo.</p>
+          <p className="spt-closing">The operating discipline behind this page is our <Link href="/ecommerce-management/">eCommerce management</Link> service.</p>
         </div>
       </section>
 
@@ -847,8 +847,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because curated acceptance and size-led comparison both judge the listing before the shopper does.</p>
+            <h2>Parent-child catalogue and size data</h2>
+            <p className="lead">A Spartoo catalogue lives or dies on parent-child structure. One style, its colours, its sizes, its materials — complete before launch.</p>
           </div>
           <div className="spt-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function SpartooSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="spt-closing">On the last few footwear brands we took on, most listings had no size guide at all. Adding one is usually free conversion and fewer returns.</p>
+          <p className="spt-closing">A missing width attribute can hide a boot from every shopper who needs it. Data completeness is the cheapest media you will ever buy.</p>
         </div>
       </section>
 
@@ -869,11 +869,11 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Spartoo search &amp; organic visibility</h2>
-            <p className="lead">Spartoo discovery mixes site search, category browsing, sales events and seasonal campaigns. Keywords alone address one of four.</p>
+            <h2>Being found in French, German and Spanish shoe search</h2>
+            <p className="lead">Chaussures, Schuhe, scarpe and zapatos are four different search markets with different shoe words inside each.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="spt-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="spt-closing">Shoe vocabulary research follows the method on our <Link href="/ecommerce-seo/">eCommerce SEO</Link> page, applied inside Spartoo.</p>
         </div>
       </section>
 
@@ -884,11 +884,11 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Spartoo advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around Spartoo centre on sales events, seasonal campaigns and sponsored visibility where eligible. Timing them to the fashion calendar matters more than spend.</p>
+            <h2>Soldes, campaigns and paid visibility</h2>
+            <p className="lead">French soldes law, Italian saldi and Black Friday do not behave alike. Promotions are planned per country and per style.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="spt-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
+          <p className="spt-closing">Campaign economics are handled the way we describe on <Link href="/ecommerce-ppc/">PPC and paid advertising</Link>.</p>
         </div>
       </section>
 
@@ -899,8 +899,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in footwear comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Photography that answers fit questions</h2>
+            <p className="lead">Side profile, sole, heel, on foot. Shoppers bracketing two sizes are telling you the photos failed.</p>
           </div>
           <div className="spt-tiles-grid">
             {creativeTiles.map((t) => (
@@ -917,7 +917,7 @@ export default function SpartooSellerManagementPage() {
               ))}
             </div>
           </div>
-          <p className="spt-closing">Full creative process and portfolio on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="spt-closing">Studio process and examples sit on our <Link href="/ecommerce-creative-content/">creative and content</Link> page.</p>
         </div>
       </section>
 
@@ -928,8 +928,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on Spartoo, specification clarity, price and service do much of the selling.</p>
+            <h2>Turning size filters into kept pairs</h2>
+            <p className="lead">Checkout belongs to Spartoo; fit confidence, size depth and delivery honesty belong to you.</p>
           </div>
           <div className="spt-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function SpartooSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="spt-closing spt-closing-navy">A brand that only trades during sales events quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="spt-closing spt-closing-navy">A kept pair at full price beats two bracketed pairs and a January returns pallet.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>Dispatch, returns and account health</h2>
+            <p className="lead">Late dispatch, suppressed variants and return spikes spotted weekly, while they are still cheap to fix.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The European fashion calendar concentrates around spring, summer, back-to-school, Black Friday and Christmas. Planning range, size depth and stock around them decides a large share of the year.</p>
+            <h2>The European shoe calendar</h2>
+            <p className="lead">Rentree, boot season, soldes and sandals arrive on different dates in Lille and Seville.</p>
           </div>
           <div className="spt-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function SpartooSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="spt-closing">Peak moments are won on catalogue and size-depth preparation, not last-minute price cuts. Treating a sales event as a normal week is the common mistake.</p>
+          <p className="spt-closing">Soldes stock ring-fenced in October is a plan; soldes stock found in January is an accident.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Spartoo growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and styles are shoppable.</p>
+            <h2>How we take a brand onto Spartoo</h2>
+            <p className="lead">Eligibility and economics first, application second, countries added only when the first ones pay.</p>
           </div>
           <div className="spt-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function SpartooSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="spt-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="spt-closing">We would rather launch two countries properly than thirty badly.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Spartoo services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Pick the job you need done</h2>
+            <p className="lead">Acceptance, returns, expansion or clearance — most brands need one job done well this season.</p>
           </div>
           <div className="spt-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Spartoo</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why footwear brands use us for Spartoo</h2>
+            <p className="lead">Footwear data, French sale rules and cross-border tax, handled by people who know a last from a lining.</p>
           </div>
           <div className="spt-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Spartoo results &amp; case studies</h2>
-            <p className="lead">Three footwear and fashion brands in Europe with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative Spartoo scenarios</h2>
+            <p className="lead">Three worked examples showing how we would approach common Spartoo situations. They are illustrative scenarios, not named client results.</p>
           </div>
           <div className="spt-case-grid">
             {cases.map((c) => (
@@ -1132,8 +1132,8 @@ export default function SpartooSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Spartoo FAQs</h2>
-            <p className="lead">Eight questions that come up in most Spartoo conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Spartoo seller FAQs</h2>
+            <p className="lead">Application, fees, VAT and returns answered plainly. Broader questions live on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1142,8 +1142,8 @@ export default function SpartooSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section spt-page final-cta-blue spt-cta">
         <div className="container">
-          <h2>Find out what your brand could do on Spartoo</h2>
-          <p className="lead">Book a Spartoo audit. We will review onboarding readiness, range fit, catalogue quality, sizing content, pricing, imagery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Could your shoes earn their place on Spartoo?</h2>
+          <p className="lead">Send us your brand list, SKU count and warehouse location. We will tell you whether Spartoo is likely to accept the range, which countries make money, and what your feed needs before you apply.</p>
           <div className="btn-row spt-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a Spartoo audit

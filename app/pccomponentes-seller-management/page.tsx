@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "PcComponentes Seller Management Agency | Spain Tech Marketplace Growth",
-  description: "PcComponentes seller management for technology brands in Spain: marketplace onboarding, Spanish catalogue content, specification-led listings, promotions, EU VAT and compliance.",
+  title: "PcComponentes Seller Management | Spain Tech Agency",
+  description: "PcComponentes seller management in Spain: marketplace onboarding, Spanish specification data, Black Friday trading, warranty and DOA discipline.",
   alternates: { canonical: "https://dazzlecommerce.com/pccomponentes-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/pccomponentes-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "PcComponentes Seller Management Agency | Spain Tech Marketplace Growth",
-    description: "PcComponentes seller management for technology brands in Spain: marketplace onboarding, Spanish catalogue content, specification-led listings, promotions, EU VAT and compliance.",
+    title: "PcComponentes Seller Management | Spain Tech Agency",
+    description: "PcComponentes seller management in Spain: marketplace onboarding, Spanish specification data, Black Friday trading, warranty and DOA discipline.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "PcComponentes Seller Management Agency | Spain Tech Marketplace Growth",
-    description: "PcComponentes seller management for technology brands in Spain: marketplace onboarding, Spanish catalogue content, specification-led listings, promotions, EU VAT and compliance.",
+    title: "PcComponentes Seller Management | Spain Tech Agency",
+    description: "PcComponentes seller management in Spain: marketplace onboarding, Spanish specification data, Black Friday trading, warranty and DOA discipline.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "Can anyone start selling on PcComponentes?",
-    "a": "PcComponentes runs a marketplace alongside its own retail range, and seller acceptance, category access and range fit sit with PcComponentes. We prepare the seller case, catalogue and compliance file so you present credibly, but we cannot guarantee acceptance or a start date."
+    "q": "How to sell on PcComponentes?",
+    "a": "Apply as a business with your tax identity, catalogue, EANs, Spanish product data, delivery terms and after-sales route, then pass the marketplace team's category and quality checks. Vender en PcComponentes is a curated tech decision, not an instant self-service listing for any feed."
   },
   {
-    "q": "How do PcComponentes fees work?",
-    "a": "Expect category-dependent commission and possible service or fulfilment costs under the terms PcComponentes offers you; rates are agreed per seller and category rather than published as one flat tariff. We model net margin per product on the actual terms before any range is committed."
+    "q": "Who can open a PcComponentes seller account?",
+    "a": "Typically a registered company able to invoice correctly for Spain, support customers in Spanish and honour consumer guarantees. A foreign seller needs a workable VAT, returns and warranty arrangement before the first graphics card ships."
   },
   {
-    "q": "What do we need for Spain specifically?",
-    "a": "Plan for Spanish or EU VAT arrangements as applicable, Spanish-language listings and customer care, and producer-responsibility registrations — WEEE for electrical equipment, batteries and packaging where they apply. We map them for your range before applying."
+    "q": "What fees should we budget for?",
+    "a": "Commission generally depends on department and agreement; add carriage to the peninsula, Balearics and Canaries, payment and returns costs, RAEE and packaging duties, and campaign discounts. Thin-margin components need SKU-level maths, because a GPU is not a phone case."
   },
   {
-    "q": "What categories fit PcComponentes best?",
-    "a": "Computing and components, gaming, phones, TV and audio, smart home, appliances and accessories with a clear specification story. Lines outside technology rarely fit; we will say so before you spend on onboarding."
+    "q": "Does the catalogue really need to be in Spanish?",
+    "a": "Yes — European Spanish, with manuals, warranty terms and specifications a buyer in Valencia can compare. Machine-translated socket, chipset or panel details read as risk on a site whose audience checks every line."
   },
   {
-    "q": "Why are our products visible but not selling?",
-    "a": "Usually specification clarity: missing compatibility, dimensions or warranty detail, weak imagery, or delivery terms that lose against established sellers. PcComponentes shoppers are specification-literate and compare hard."
+    "q": "Why do technically good products sit unsold?",
+    "a": "Usually missing filters: socket, form factor, wattage, refresh rate, panel type, capacity or connector. PcComponentes shoppers narrow by specification long before they read marketing copy."
   },
   {
-    "q": "Who handles delivery and after-sales?",
-    "a": "That depends on the model agreed with PcComponentes, but fast dispatch and clear warranty handling set the bar. We coordinate operations so the service promised on the listing is the service delivered."
+    "q": "Who delivers and handles a faulty component?",
+    "a": "Whatever your seller agreement says, made explicit per SKU. Plan Spanish-language support, DOA testing, serial-number tracking and a returns address that does not make a customer post a motherboard abroad at their expense."
   },
   {
-    "q": "Who owns the PcComponentes account and catalogue?",
-    "a": "You do, always. The account, catalogue, ratings and trading history sit with your business. We operate as your partner with the access you grant, and documentation stays with you if the relationship ends."
+    "q": "Can we join Black Friday or Días Naranjas?",
+    "a": "Where invited and eligible, with stock and price agreed ahead. Spain's tech peaks punish sellers who promise gaming hardware they have not actually secured from distribution."
   },
   {
-    "q": "Can you run PcComponentes alongside Amazon.es and MediaMarkt?",
-    "a": "Yes. One catalogue and stock pool can serve several Spanish channels, with pricing and promotions planned so channels do not undercut each other. See our platforms page for the wider picture."
+    "q": "How does this sit beside Amazon.es and MediaMarkt?",
+    "a": "PcComponentes brings a specialist, specification-literate audience; Amazon brings breadth, MediaMarkt stores. One EAN master can serve all three if prices, stock and warranty wording are governed."
   }
 ];
 
@@ -88,9 +88,9 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Honest model first: PcComponentes marketplace access is selective — category fit and service standards decide acceptance, and PcComponentes makes that call",
-  "Catalogue written in Spanish for shoppers comparing specification, compatibility and warranty, with delivery promises kept honest",
-  "Pricing modelled after commission, fulfilment, returns and Spanish compliance costs, so a busy campaign period is also a profitable one"
+  "Spanish specification data complete enough for builders comparing sockets, chipsets, panels and wattage",
+  "IVA, Canary IGIC questions, RAEE and three-year consumer guarantee expectations faced before launch",
+  "Component margins modelled after commission, carriage and DOA returns — not on distributor price alone"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -164,55 +164,55 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "PcComponentes Account Management",
-    "body": "Onboarding case, range planning and the weekly trading rhythm once you are live.",
+    "title": "PcComponentes Onboarding",
+    "body": "Company file, department case and catalogue sample prepared for a Murcia-born retailer whose customers know hardware.",
     "href": "/ecommerce-management/"
   },
   {
     "num": "02",
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Listing & Catalog Management",
-    "body": "Spanish titles, specifications, compatibility data and imagery to retail standard."
+    "title": "Spanish Catalogue Engineering",
+    "body": "EANs, attributes and compatibility written in European Spanish for components, gaming, laptops, home tech and appliances."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "PcComponentes SEO & Discovery",
-    "body": "Keyword research for how Spanish shoppers search tech and specifications.",
+    "title": "Specification SEO",
+    "body": "Search terms builders actually type — chipset, socket, 144 Hz, OLED, NVMe generation — mapped into titles and filters.",
     "href": "/ecommerce-seo/"
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "Promotions & Retail Media",
-    "body": "Campaign events plus sponsored visibility where eligible, modelled against net margin.",
+    "title": "Price and Stock Control",
+    "body": "Distribution cost, rival prices and availability watched where a euro or a day decides the sale.",
     "href": "/ecommerce-ppc/"
   },
   {
     "num": "05",
     "icon": "fa-solid fa-calendar-days",
-    "title": "Peak Season Management",
-    "body": "Back-to-school, Black Friday and Christmas planned with stock ready."
+    "title": "Campaign Trading",
+    "body": "Black Friday, Días Naranjas, back-to-school laptops and Christmas gaming planned around secured stock."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-camera",
-    "title": "Photography & Creative",
-    "body": "Retail-grade imagery, dimension graphics and content that survives comparison.",
+    "title": "After-Sales Design",
+    "body": "Serial numbers, DOA testing, warranty triage and Spanish support scripts that protect ratings.",
     "href": "/ecommerce-creative-content/"
   },
   {
     "num": "07",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "Conversion & Basket Optimization",
-    "body": "Specification clarity, accessory attachment and availability that complete baskets.",
+    "title": "Creative for Hardware",
+    "body": "Ports, dimensions, panel and cooling detail photographed so a builder can check clearance.",
     "href": "/conversion-rate-optimization/"
   },
   {
     "num": "08",
     "icon": "fa-solid fa-chart-column",
-    "title": "Analytics & Channel Expansion",
-    "body": "Sell-through by model and season, plus a route across Spanish tech channels.",
+    "title": "Spain Channel Mix",
+    "body": "PcComponentes beside Amazon.es, MediaMarkt, Fnac and direct, from one governed EAN master.",
     "href": "/ecommerce-marketing/"
   }
 ];
@@ -222,114 +222,114 @@ type OpsCard = { icon: string; title: string; items: string[] };
 const catalogCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "Research",
+    "title": "Filters Before Prose",
     "items": [
-      "Keyword research from Spanish shopper search behaviour",
-      "Competitor range and price analysis in your category",
-      "Category, compatibility and attribute requirement mapping"
+      "Socket, chipset, memory type and form factor completed",
+      "Panel, resolution, refresh and response for monitors",
+      "Capacity, interface and generation for storage"
     ]
   },
   {
     "icon": "fa-solid fa-align-left",
-    "title": "Listing Content",
+    "title": "Spanish Product Pages",
     "items": [
-      "Spanish titles with brand, model and key specification clear",
-      "Full dimensions, connectivity, compatibility and warranty detail",
-      "What's-in-the-box and setup information",
-      "Copy written for shoppers comparing across Spanish tech retail"
+      "Manuals and warranty terms in European Spanish",
+      "Dimensions and clearance for cases, coolers and GPUs",
+      "Power supply and connector requirements stated",
+      "Energy labels and installation notes for home tech"
     ]
   },
   {
     "icon": "fa-solid fa-sitemap",
-    "title": "Catalogue Structure",
+    "title": "Department Logic",
     "items": [
-      "Variants grouped the way shoppers filter — capacity, colour, size",
-      "Category placement matched to PcComponentes' range architecture",
-      "Imagery and content standards for retail comparison",
-      "Seasonal architecture, core models versus promotional heroes"
+      "Components separated from prebuilt PCs and peripherals",
+      "Bundles that make technical sense, not warehouse sense",
+      "Refurbished or open-box condition never blurred",
+      "Accessories attached by compatibility"
     ]
   },
   {
     "icon": "fa-solid fa-wand-magic-sparkles",
-    "title": "Optimization",
+    "title": "Lifecycle Care",
     "items": [
-      "Sell-through tracking by model, variant and price band",
-      "Returns-reason analysis feeding listing fixes",
-      "End-of-line markdown and re-presentation cycle",
-      "Continuous updates on a documented cycle"
+      "New CPU and GPU generations added with BIOS notes",
+      "End-of-life lines retired before stock lies",
+      "Price history checked before campaign claims",
+      "Return reasons fed back into attributes"
     ]
   }
 ];
 
 const operationsLists: string[][] = [
   [
-    "Account management — onboarding file, range and brand presentation",
-    "Catalogue maintenance, specifications and seasonal refreshes included",
-    "Pricing and competitor monitoring across Spanish tech retail"
+    "Marketplace back office checked for suppressed EANs",
+    "Stock synchronised with distribution and your warehouse",
+    "Spanish questions answered by people who know the hardware"
   ],
   [
-    "Customer service coordination in Spanish within retail response standards",
-    "Operational monitoring — dispatch, delivery, warranty and ratings",
-    "Returns handling and root-cause tracking by product"
+    "Peninsula, Balearic and Canary delivery promises separated",
+    "High-value parcels insured and serial-scanned",
+    "DOA and warranty queues aged daily"
   ],
   [
-    "Promotion and campaign-event maintenance",
-    "Performance reporting on sell-through, returns and net margin",
-    "Ongoing optimization queued weekly and prioritised by revenue impact"
+    "Rival prices tracked at Coolmod, Neobyte and Amazon.es",
+    "Campaign stock ring-fenced before events",
+    "Euro reporting after commission, carriage and returns"
   ]
 ];
 
 const organicLists: string[][] = [
   [
-    "Keyword research from Spanish shopper search behaviour",
-    "Title optimization with product and specification terms up front",
-    "Attribute completeness, which feeds search filtering"
+    "Builder vocabulary researched in Spanish and model numbers",
+    "Filter completeness audited department by department",
+    "Compatibility terms placed where search can use them"
   ],
   [
-    "Category placement and variant structure done properly",
-    "Imagery quality as a click-through factor in grids",
-    "Ratings and review volume as standing visibility inputs"
+    "Monitor and laptop panels described without vague superlatives",
+    "Reviews mined for missing clearance or connector detail",
+    "Category browse tested as a PC builder would use it"
   ],
   [
-    "Price position against comparable Spanish tech ranges",
-    "Seasonal content refreshed ahead of peak events",
-    "Competitor tracking across Spanish marketplaces and retailers"
+    "Launch content ready for new hardware generations",
+    "Duplicate EANs merged",
+    "Guides and comparisons supported where the platform allows"
   ]
 ];
 
 const paidLists: string[][] = [
   [
-    "Campaign-event offer construction by margin and stock position",
-    "Sponsored placements where eligible, tested by category",
-    "Bundle pricing that attaches accessories, cases and warranties"
+    "Campaign prices checked against recent price history",
+    "Gaming bundles priced by component margin",
+    "No headline discount on stock you do not hold"
   ],
   [
-    "Campaign timing built around back-to-school and Black Friday",
-    "Retail-grade creative and copy for every event",
-    "Launch support separated from evergreen trading activity"
+    "Back-to-school laptops and Christmas consoles planned early",
+    "Días Naranjas and Black Friday roles agreed per SKU",
+    "Accessories used to rescue thin hardware baskets"
   ],
   [
-    "Discount depth modelled against returns and delivery costs",
-    "Channel-level budget split across PcComponentes and other Spanish channels",
-    "Promotion measured against net margin, not headline revenue"
+    "Sponsored visibility only where eligible",
+    "Spend stopped when DOA rates climb",
+    "Kept euro margin reported, not gross merchandise value"
   ]
 ];
 
 const healthLists: string[][] = [
   [
-    "Ratings, reviews and customer-service monitoring",
-    "Listing status — rejected, flagged or non-compliant products",
-    "Dispatch, delivery and returns performance tracking"
+    "DOA rate by brand and batch",
+    "Serial-number mismatches on returns",
+    "Late parcels to islands watched separately"
   ],
   [
-    "Returns tracking with cause analysis by product",
-    "Stock and sell-through monitoring by style and season",
-    "Pricing monitoring across comparable competitors"
+    "Spanish support response times",
+    "Suppressed listings traced to missing attributes",
+    "Warranty cases ageing beyond promise"
   ],
   [
-    "Compliance, product-data and localisation maintenance",
-    "Campaign and peak calendar awareness",
-    "Operational reporting with an exception list, not a data dump"
+    "IVA invoices, RAEE and packaging records",
+    "Review themes: noise, heat, clearance, delivery",
+    "Weekly note on stock, price and faulty units"
   ]
 ];
 
@@ -380,107 +380,107 @@ const creativeTiles: CreativeTile[] = [
 
 const creativeLists: string[][] = [
   [
-    "Retail-grade hero imagery, not just packshots",
-    "Dimension and compatibility graphics that prevent returns",
-    "What's-in-the-box and port-layout visuals",
-    "Lifestyle context for gaming and home lines"
+    "Ports and connectors photographed straight on",
+    "GPU length and cooler height graphics",
+    "Monitor bezel, stand and VESA detail",
+    "Keyboard layout shown in Spanish ISO where relevant"
   ],
   [
-    "Colour-accurate imagery across every variant",
-    "Campaign and peak-season creative",
-    "Brand presentation maintained to retail standard",
-    "Short product clips for feature-led models"
+    "Case airflow and cable space, not just RGB",
+    "Appliance dimensions and energy label",
+    "Box contents including cables and adapters",
+    "Short clips for noise, lighting or setup"
   ]
 ];
 
 const journeyLabels = [
-  "Search",
-  "Specification check",
-  "Compatibility check",
-  "Repeat purchase"
+  "Build list",
+  "Filter specs",
+  "Check clearance",
+  "Upgrade later"
 ];
 
 type ConversionCard = { title: string; items: string[] };
 
 const conversionCards: ConversionCard[] = [
   {
-    "title": "Positioning",
+    "title": "Technical Certainty",
     "items": [
-      "Price against comparable Spanish tech ranges",
-      "Range architecture, core models beside promotional heroes",
-      "Promotion depth planned, not panicked"
+      "Socket, chipset and connector compatibility clear",
+      "BIOS or firmware caveats named",
+      "Wattage and clearance in centimetres"
     ]
   },
   {
-    "title": "Presentation",
+    "title": "Spanish Trust",
     "items": [
-      "Imagery that survives grid comparison",
-      "Specification, dimension and compatibility clarity",
-      "Stock availability kept honest in peak"
+      "Manual, invoice and warranty in Spanish",
+      "Returns address that works from Spain",
+      "Guarantee period stated without small print"
     ]
   },
   {
-    "title": "Trust",
+    "title": "Delivery Honesty",
     "items": [
-      "Ratings and responsive Spanish customer care",
-      "Delivery and warranty promises kept",
-      "Returns process explained before purchase"
+      "Island lead times separated from the peninsula",
+      "High-value parcel tracking and insurance",
+      "Stock shown only when secured"
     ]
   },
   {
-    "title": "Retention",
+    "title": "Basket Logic",
     "items": [
-      "Seasonal ranges shoppers return for",
-      "Accessory and consumable replenishment",
-      "Quality that earns the second purchase"
+      "Thermal paste, cables and mounts offered usefully",
+      "Monitor arms matched by VESA pattern",
+      "Upgrades suggested by generation, not hype"
     ]
   }
 ];
 
 const campaignTimeline = [
-  "Plan",
-  "Range & compliance",
-  "Catalogue ready",
-  "Season launch",
-  "Campaign peak",
-  "Post-peak"
+  "Secure stock",
+  "Check EANs",
+  "Agree prices",
+  "Event live",
+  "Peak dispatch",
+  "DOA review"
 ];
 
 const campaignCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Spanish Retail Calendar",
+    "title": "Spain's Tech Calendar",
     "items": [
-      "Back-to-school, Black Friday and Christmas planned ahead",
-      "Ranges built around seasonal tech demand",
-      "Stock and delivery capacity planned against peak demand"
+      "Black Friday and Cyber Monday for gaming hardware",
+      "Días Naranjas and seasonal retailer events",
+      "September laptops for school and university"
     ]
   },
   {
     "icon": "fa-solid fa-tags",
-    "title": "Promotion Mechanics",
+    "title": "Christmas and Reyes",
     "items": [
-      "Deal construction with modelled net margin",
-      "Markdown cadence by model, not blanket cuts",
-      "Price monitoring across Spanish channels during events"
+      "Consoles, peripherals and gifts through to 6 January",
+      "Delivery cut-offs stated by region",
+      "Gift returns staffed in Spanish"
     ]
   },
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Campaign Traffic",
+    "title": "Hardware Launches",
     "items": [
-      "Visibility scaled for event windows",
-      "Imagery and title refresh ahead of peak",
-      "New-model support inside event traffic"
+      "New CPUs and GPUs listed with compatibility notes",
+      "Old generations repriced transparently",
+      "Preorders only against confirmed allocation"
     ]
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Post-Peak",
+    "title": "After the Event",
     "items": [
-      "Net margin after fees, delivery and returns",
-      "Sell-through quality from event buyers",
-      "Learnings fed into the next peak plan"
+      "Faulty and opened returns graded",
+      "Price promises audited",
+      "Next buy adjusted by kept margin"
     ]
   }
 ];
@@ -490,111 +490,111 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns. You keep the document either way."
+    "title": "Category Case",
+    "body": "We test your range against PcComponentes' own shelves and Spanish specialists before applying."
   },
   {
     "num": "02",
-    "title": "Research",
-    "body": "Spanish keyword research, competitor range analysis, plus a margin model with fees, delivery and compliance costs in it."
+    "title": "Tax and Warranty Setup",
+    "body": "IVA, invoicing, RAEE, returns address and guarantee handling settled with your advisers."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan around the Spanish retail calendar, with named owners and target metrics."
+    "title": "EAN and Attribute Build",
+    "body": "Spanish data structured for filters builders actually use."
   },
   {
     "num": "04",
-    "title": "Optimize & Implement",
-    "body": "Fix catalogue, imagery and specification detail before pushing promotions."
+    "title": "Test Orders",
+    "body": "A component, a monitor and an island delivery followed end to end."
   },
   {
     "num": "05",
-    "title": "Promote & Grow",
-    "body": "Campaign events and visibility timed to peak, scaled into demand."
+    "title": "Campaign Rhythm",
+    "body": "Stock and prices committed ahead of Spain's tech peaks."
   },
   {
     "num": "06",
-    "title": "Monitor & Scale",
-    "body": "Ratings, delivery and returns monitored weekly, then scaling — more categories, or adjacent Spanish channels."
+    "title": "Expand the Build",
+    "body": "Adjacent departments added once DOA and support data are clean."
   }
 ];
 
 const fitRows = [
   {
-    "goal": "Get accepted and launch",
-    "fit": "Onboarding readiness — range-fit case, catalogue and compliance file."
+    "goal": "Enter Spanish tech retail",
+    "fit": "A curated case with Spanish data and local after-sales."
   },
   {
-    "goal": "Fix listings that do not convert",
-    "fit": "Catalogue management — specifications, compatibility, imagery and variants."
+    "goal": "Fix invisible components",
+    "fit": "Sockets, chipsets and connectors completed for filters."
   },
   {
-    "goal": "Improve site discovery",
-    "fit": "PcComponentes SEO plus category placement and attribute completeness."
+    "goal": "Sell monitors on merit",
+    "fit": "Panel, refresh and VESA detail instead of adjectives."
   },
   {
-    "goal": "Increase full-price sales",
-    "fit": "Catalogue optimization plus presentation plus promotions, in that order."
+    "goal": "Survive Black Friday",
+    "fit": "Secured allocation, honest prices, island cut-offs."
   },
   {
-    "goal": "Win peak season",
-    "fit": "Stock, content and deal planning for back-to-school and Black Friday."
+    "goal": "Reduce DOA pain",
+    "fit": "Serial tracking, testing and Spanish triage."
   },
   {
-    "goal": "Protect ratings",
-    "fit": "Spanish customer care, delivery discipline and warranty promises kept."
+    "goal": "Clear last-generation hardware",
+    "fit": "Generation-labelled offers before launches land."
   },
   {
-    "goal": "Clear end-of-line models",
-    "fit": "Markdown cadence, re-presentation and bundle offers for aged stock."
+    "goal": "Protect thin margins",
+    "fit": "SKU maths after commission, carriage and returns."
   },
   {
-    "goal": "Expand across Spain",
-    "fit": "Multi-channel strategy across PcComponentes, Amazon.es and MediaMarkt on one catalogue plan."
+    "goal": "Add Amazon.es later",
+    "fit": "One EAN master, channel-specific warranty wording."
   }
 ];
 
 const whyUs = [
   {
     "icon": "fa-solid fa-microchip",
-    "title": "Spanish Tech Focus",
-    "body": "PcComponentes shoppers compare on specification, compatibility and warranty, and we build listings that win that comparison."
+    "title": "Builders Read Filters",
+    "body": "We complete the attribute table before writing a slogan."
   },
   {
     "icon": "fa-solid fa-handshake",
-    "title": "Honest About Selection",
-    "body": "Acceptance sits with PcComponentes; we prepare you properly and say so before you spend anything."
+    "title": "Spanish, Properly",
+    "body": "European Spanish manuals, support and invoices."
   },
   {
     "icon": "fa-solid fa-list-check",
-    "title": "Specification Discipline",
-    "body": "Product data treated as conversion work, not admin."
+    "title": "Islands Are Not a Footnote",
+    "body": "Balearics and Canaries get their own promises."
   },
   {
     "icon": "fa-solid fa-star",
-    "title": "We Protect Ratings",
-    "body": "Service, delivery and returns monitored weekly, because trust gates big-ticket buying."
+    "title": "Serial Numbers Matter",
+    "body": "High-value hardware tracked out and back."
   },
   {
     "icon": "fa-solid fa-calendar-days",
-    "title": "Campaign Calendar Discipline",
-    "body": "Back-to-school and Black Friday planned well ahead rather than reactively."
+    "title": "Generation Aware",
+    "body": "Launches, BIOS caveats and end-of-life handled together."
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Optimization",
-    "body": "Sell-through, returns reasons and stock age drive decisions."
+    "title": "Margin by SKU",
+    "body": "A GPU and a cable never share assumptions."
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
-    "body": "Net margin after fees, delivery and returns — less flattering, more useful."
+    "title": "After-Sales First",
+    "body": "DOA process designed before campaign volume."
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Multi-Channel Capability",
-    "body": "PcComponentes alongside Amazon.es and MediaMarkt, with catalogue and pricing kept in harmony."
+    "title": "Your Catalogue, Documented",
+    "body": "EAN master and trading history remain your asset."
   }
 ];
 
@@ -614,7 +614,7 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Voltia Audio",
+    "name": "Illustrative: Voltia Audio",
     "sub": "PcComponentes — headphones & audio",
     "img": "/images/case-vac-vacuums.webp",
     "alt": "Black over-ear headphones against a yellow background",
@@ -639,7 +639,7 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Nexo Gaming",
+    "name": "Illustrative: Nexo Gaming",
     "sub": "PcComponentes — gaming peripherals",
     "img": "/images/tsb-laptop.webp",
     "alt": "Woman working on a laptop at a desk in a bright office",
@@ -664,7 +664,7 @@ const cases: CaseStudy[] = [
     ]
   },
   {
-    "name": "Casa Conectada",
+    "name": "Illustrative: Casa Conectada",
     "sub": "PcComponentes — smart home & living",
     "img": "/images/our-technology-stack-hero.webp",
     "alt": "Monitor showing charts and graphs on a desk with a keyboard",
@@ -733,7 +733,7 @@ export default function PcComponentesSellerManagementPage() {
             <div>
               <Pill icon="fa-solid fa-store">PcComponentes Seller Management</Pill>
               <h1>PcComponentes Seller Management for Tech Brands in Spain</h1>
-              <p className="lead">PcComponentes is Spain's technology-led online retailer, with a marketplace sitting alongside its own range. Category fit, specification quality and service standards decide who trades, and presentation decides who sells. We prepare brands for that bar and run the catalogue like a Spanish tech concession, campaign season included.</p>
+              <p className="lead">PcComponentes seller management means selling to people who check the chipset. Spain's specialist tech audience compares sockets, panels, wattage and clearance in Spanish, expects a proper invoice and warranty, and notices when an island delivery promise was copied from the peninsula. We handle PcComponentes marketplace onboarding, specification data, campaigns and after-sales for components, gaming and home technology.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -783,8 +783,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>PcComponentes seller challenges we solve</h2>
-            <p className="lead">PcComponentes rewards brands that fit its technology architecture and can match its service expectations. Most stalled sellers have an onboarding, specification or delivery problem long before price is the issue.</p>
+            <h2>Why hardware stalls on PcComponentes</h2>
+            <p className="lead">Rarely the product. Missing filters, translated specifications, unsecured stock and a warranty route that ends abroad will stall a good component faster than a rival's price.</p>
           </div>
           <div className="pcc-prob-grid">
             {problems.map((pr) => (
@@ -809,8 +809,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our PcComponentes services</h2>
-            <p className="lead">Eight services covering the whole Spanish tech operation. On PcComponentes, acceptance, specification depth and service capability gate everything else, so that is where the work starts.</p>
+            <h2>PcComponentes marketplace services</h2>
+            <p className="lead">Onboarding, Spanish catalogue engineering, price control and DOA discipline, in the order a tech seller actually needs them.</p>
           </div>
           <div className="pcc-services-grid">
             {services.map((sv) => (
@@ -832,8 +832,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Marketplace account &amp; store management</h2>
-            <p className="lead">The daily operational work. Availability in peak and dispatch and warranty reliability are the two things that most often hold a seller back.</p>
+            <h2>Daily trading in the seller back office</h2>
+            <p className="lead">EAN suppressions, distribution stock, Spanish questions and high-value parcels, watched before they become reviews.</p>
           </div>
           <ListCard lists={operationsLists} />
           <p className="pcc-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to PcComponentes.</p>
@@ -847,8 +847,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Product listings &amp; catalog optimization</h2>
-            <p className="lead">Catalogue work is unusually front-loaded, because selective acceptance and specification-led comparison both judge the listing before the shopper does.</p>
+            <h2>Catalogue data builders can filter</h2>
+            <p className="lead">A motherboard without its socket is invisible. We build attributes first and prose second.</p>
           </div>
           <div className="pcc-ops-grid">
             {catalogCards.map((c) => (
@@ -858,7 +858,7 @@ export default function PcComponentesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="pcc-closing">On the last few tech brands we took on, most listings had no compatibility or warranty information. Adding it is usually free conversion and fewer returns.</p>
+          <p className="pcc-closing">On many ranges we review, the photograph is excellent and the filter table is half empty. Completing it is the cheapest visibility in Spanish tech retail.</p>
         </div>
       </section>
 
@@ -869,8 +869,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>PcComponentes search &amp; organic visibility</h2>
-            <p className="lead">PcComponentes discovery mixes site search, category browsing, campaign events and seasonal promotions. Keywords alone address one of four.</p>
+            <h2>Search by model number and specification</h2>
+            <p className="lead">PcComponentes discovery is model numbers, chipsets, refresh rates and department filters — not lifestyle keywords.</p>
           </div>
           <ListCard lists={organicLists} />
           <p className="pcc-closing">Marketplace search and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
@@ -884,8 +884,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>PcComponentes advertising &amp; paid growth</h2>
-            <p className="lead">Paid and promotional levers around PcComponentes centre on campaign events, seasonal promotions and sponsored visibility where eligible. Timing them to the Spanish retail calendar matters more than spend.</p>
+            <h2>Black Friday, Días Naranjas and Reyes</h2>
+            <p className="lead">Campaign effort follows secured allocation and Spanish gift dates, including the long run to 6 January.</p>
           </div>
           <ListCard lists={paidLists} />
           <p className="pcc-closing">Our wider paid media methodology sits on the <Link href="/ecommerce-ppc/">PPC &amp; paid advertising</Link> page.</p>
@@ -899,8 +899,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; marketplace creative</h2>
-            <p className="lead">Presentation is the storefront in tech comparison. Eight asset types below, in the order they usually matter.</p>
+            <h2>Imagery that checks clearance</h2>
+            <p className="lead">Ports, dimensions, keyboard layout and cooling space, photographed for a builder with a tape measure.</p>
           </div>
           <div className="pcc-tiles-grid">
             {creativeTiles.map((t) => (
@@ -928,8 +928,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>Conversion &amp; marketplace performance optimization</h2>
-            <p className="lead">You do not control checkout, so optimization means everything upstream — and on PcComponentes, specification clarity, price and service do much of the selling.</p>
+            <h2>Conversion for specification-literate shoppers</h2>
+            <p className="lead">Certainty about compatibility, warranty and delivery does the selling; checkout belongs to PcComponentes.</p>
           </div>
           <div className="pcc-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -953,7 +953,7 @@ export default function PcComponentesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="pcc-closing pcc-closing-navy">A brand that only trades during campaign events quietly trains shoppers to wait. Building full-price visibility is often worth more than deeper discounts.</p>
+          <p className="pcc-closing pcc-closing-navy">A euro off cannot answer whether a cooler fits the case. Centimetres, connectors and Spanish support can.</p>
         </div>
       </section>
 
@@ -964,8 +964,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Marketplace operations &amp; seller performance</h2>
-            <p className="lead">The monitoring layer. Ratings, delivery performance and returns outcomes affect buyer trust and seller standing directly.</p>
+            <h2>DOA, warranty and seller standing</h2>
+            <p className="lead">Faulty-unit rates, serial mismatches and ageing warranty cases decide whether a tech seller is trusted.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -978,8 +978,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Campaigns, promotions &amp; regional peaks</h2>
-            <p className="lead">The Spanish retail calendar concentrates around back-to-school, Black Friday and Christmas. Planning range, stock and delivery capacity around them decides a large share of the year.</p>
+            <h2>Spain's hardware calendar</h2>
+            <p className="lead">September laptops, autumn gaming launches, Black Friday and Reyes concentrate the year.</p>
           </div>
           <div className="pcc-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -999,7 +999,7 @@ export default function PcComponentesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="pcc-closing">Peak moments are won on catalogue and stock preparation, not last-minute price cuts. Treating Black Friday as a normal week is the common mistake.</p>
+          <p className="pcc-closing">Promising graphics cards distribution has not allocated is the classic November error. We plan from secured stock.</p>
         </div>
       </section>
 
@@ -1010,8 +1010,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our PcComponentes growth process</h2>
-            <p className="lead">Six steps. Acceptance, range fit and catalogue quality sit at the front, because nothing else can start until the brand is approved and products are shoppable.</p>
+            <h2>From application to first campaign</h2>
+            <p className="lead">Six stages, with tax, warranty and EAN data settled before volume.</p>
           </div>
           <div className="pcc-steps-grid">
             {steps.map((st) => (
@@ -1022,7 +1022,7 @@ export default function PcComponentesSellerManagementPage() {
               </article>
             ))}
           </div>
-          <p className="pcc-closing">Promoting a thin catalogue harder is the most common wasted effort on this platform. The foundations come first.</p>
+          <p className="pcc-closing">Uploading a distributor feed in English is not a Spanish launch. The data work comes first.</p>
         </div>
       </section>
 
@@ -1033,8 +1033,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>PcComponentes services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most brands need two of these, not eight.</p>
+            <h2>Start with the bottleneck</h2>
+            <p className="lead">Entry, invisible components, or DOA pain — choose the one costing money now.</p>
           </div>
           <div className="pcc-compare-head">
             <h4>Business goal</h4>
@@ -1056,8 +1056,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for PcComponentes</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why tech brands use us in Spain</h2>
+            <p className="lead">Specification discipline, Spanish after-sales and SKU-level euro maths.</p>
           </div>
           <div className="pcc-why-grid">
             {whyUs.map((w) => (
@@ -1077,8 +1077,8 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>PcComponentes results &amp; case studies</h2>
-            <p className="lead">Three technology brands in Spain with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative PcComponentes patterns</h2>
+            <p className="lead">Three illustrative engagements across components, gaming and home tech — directional examples, not promised statistics.</p>
           </div>
           <div className="pcc-case-grid">
             {cases.map((c) => (
@@ -1132,7 +1132,7 @@ export default function PcComponentesSellerManagementPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>PcComponentes FAQs</h2>
+            <h2>PcComponentes seller FAQs</h2>
             <p className="lead">Eight questions that come up in most PcComponentes conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
@@ -1142,8 +1142,8 @@ export default function PcComponentesSellerManagementPage() {
       {/* 17. Final CTA */}
       <section className="section pcc-page final-cta-blue pcc-cta">
         <div className="container">
-          <h2>Find out what your brand could do on PcComponentes</h2>
-          <p className="lead">Book a PcComponentes audit. We will review onboarding readiness, range fit, catalogue quality, pricing, imagery, delivery and returns, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Would your catalogue survive a Spanish builder?</h2>
+          <p className="lead">Send a sample feed. We will check EANs, filters, Spanish content, warranty, island delivery and margin, then tell you what to repair first.</p>
           <div className="btn-row pcc-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a PcComponentes audit

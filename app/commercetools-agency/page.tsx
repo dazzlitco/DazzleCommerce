@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "commercetools Agency | Headless Commerce Management & Growth",
-  description: "commercetools agency for headless enterprise commerce: API-first implementation support, storefront, SEO, PPC, CRO and retention, with honest pricing advice.",
+  title: "commercetools Agency | Headless MACH Commerce",
+  description: "commercetools agency for composable commerce: API architecture, headless frontend, CMS, search, PSP and OMS, B2B and whole-stack costing.",
   alternates: { canonical: "https://dazzlecommerce.com/commercetools-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/commercetools-agency/",
     siteName: "Dazzle Commerce",
-    title: "commercetools Agency | Headless Commerce Management & Growth",
-    description: "commercetools agency for headless enterprise commerce: API-first implementation support, storefront, SEO, PPC, CRO and retention, with honest pricing advice.",
+    title: "commercetools Agency | Headless MACH Commerce",
+    description: "commercetools agency for composable commerce: API architecture, headless frontend, CMS, search, PSP and OMS, B2B and whole-stack costing.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "commercetools Agency | Headless Commerce Management & Growth",
-    description: "commercetools agency for headless enterprise commerce: API-first implementation support, storefront, SEO, PPC, CRO and retention, with honest pricing advice.",
+    title: "commercetools Agency | Headless MACH Commerce",
+    description: "commercetools agency for composable commerce: API architecture, headless frontend, CMS, search, PSP and OMS, B2B and whole-stack costing.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,36 +31,36 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
-    "q": "How much does commercetools cost?",
-    "a": "commercetools is priced as an enterprise platform, not a self-serve subscription. Pricing is quoted commercially and typically reflects your order volume, stores, countries and usage, on top of the storefront build, the rest of the composable stack, integrations and the team to run it. There is no honest headline number we can publish for your case. What we can do is scope the total cost — licence, build, stack, team — against the revenue the platform has to carry, and tell you plainly if a simpler platform would serve you better."
+    "q": "How to start with commercetools?",
+    "a": "With architecture, not a theme: define product types, channels, stores, pricing, tax and fulfilment, choose a frontend and CMS, select search, payments and OMS partners, then contract the engine and an implementation team. commercetools supplies commerce APIs; the shop customers see is yours to build or assemble."
+  },
+  {
+    "q": "What does commercetools cost in general?",
+    "a": "An enterprise platform subscription shaped by scope and volume, plus frontend build, CMS, search, PSP, OMS, integration, hosting and the engineers who keep composable pieces talking. Licence comparisons that ignore the stack are fiction."
+  },
+  {
+    "q": "Who actually needs MACH commerce?",
+    "a": "Businesses with unusual models — many brands, countries, B2B contracts, subscriptions, configurators or channels a monolith bends badly. A standard catalogue and checkout usually belong on Shopify Plus or VTEX."
   },
   {
     "q": "Does commercetools include a storefront?",
-    "a": "No — and that is the most important thing to understand before signing. commercetools is the commerce engine: catalog, pricing, cart, orders and APIs. The storefront, search, CMS and often checkout come from other products or a custom frontend you build and maintain. That flexibility is powerful, but it means budgeting for a frontend programme, not a theme install."
+    "a": "No traditional theme store. commercetools Frontend can accelerate a composable build, and many teams use Next.js or similar with a headless CMS. Either way, design, performance and accessibility are project work."
   },
   {
-    "q": "Why choose commercetools over Shopify Plus or Adobe Commerce?",
-    "a": "Usually for API-first composability at enterprise scale: multiple storefronts, channels, countries and B2B models on one engine, with each surrounding component chosen separately. The trade-off is cost and implementation effort. commercetools rewards a real programme with proper integration and punishes treating it like a store builder."
+    "q": "commercetools or VTEX?",
+    "a": "VTEX gives operating breadth in one SaaS estate, OMS and marketplace included. commercetools gives API freedom and lets you choose every surrounding system — and pay to integrate and govern them."
   },
   {
-    "q": "How long does a commercetools implementation take?",
-    "a": "Months, not weeks, for a serious build — discovery, architecture, frontend development, catalog and pricing configuration, ERP and payment integrations, testing and training. Timelines compress when scope is disciplined and expand when every legacy process must be replicated. We scope in phases so trading starts on a solid core rather than waiting for everything at once."
+    "q": "How long does implementation take?",
+    "a": "Months, shaped by ERP, tax, OMS, data migration and how many storefronts share the engine. A thin first slice with real orders beats a two-year big bang."
   },
   {
-    "q": "Can you take over a commercetools operation another partner built?",
-    "a": "Yes. Onboarding starts with a documented audit: project configuration, frontend architecture, stack and integration inventory, catalog and pricing setup, performance, and tracking reconciliation. You keep that document whether or not we continue together, and it tells us both what we actually inherited."
+    "q": "Can you take over an existing composable stack?",
+    "a": "Yes, after mapping APIs, extensions, Connect apps, frontend, CMS, search, PSP and undocumented custom objects. We stabilise observability and releases before growth promises."
   },
   {
-    "q": "Can you migrate us to or from commercetools?",
-    "a": "Both directions. Migrations are scoped as projects with URL mapping and redirects per store and language, catalog and pricing data checks, customer and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves. Enterprise migrations fail on data and integrations more often than on design, so that is where the planning goes."
-  },
-  {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the commercetools project, the data, the domain, the ad accounts and the email platform, subject to your commercetools contract. We work under our own logins. If we part ways, our access is removed and everything stays with you, documented."
-  },
-  {
-    "q": "Is commercetools overkill for our size?",
-    "a": "Possibly, and we will say so. If you run one store, one market and straightforward fulfilment, a simpler platform will usually deliver the same revenue for a fraction of the total cost. commercetools earns its place when complexity is real: multiple storefronts or countries, B2B pricing, unusual channels, or a frontend roadmap a templated platform cannot carry. The audit answers this before any commitment."
+    "q": "Who owns the data and code?",
+    "a": "You should: product, customer and order data, frontend repository, cloud accounts and vendor contracts in your name. Composable freedom is pointless if an agency holds the keys."
   }
 ];
 
@@ -88,9 +88,9 @@ const heroStats = [
 ];
 
 const heroChecks = [
-  "Scoped honestly — commercetools is enterprise headless commerce with enterprise pricing and timelines, not a store builder",
-  "Storefront, search, CMS, checkout and integrations run as one operation, not five disconnected vendors",
-  "Reporting by store, channel and margin, so the composable stack has to justify itself in numbers"
+  "Engine, frontend, CMS, search, PSP and OMS costed as one stack, never licence alone",
+  "Product types, channels and pricing modelled before a designer opens a file",
+  "An honest MACH test: unusual model, or Shopify Plus with less machinery?"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -164,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "commercetools Management",
+    "title": "commercetools Architecture",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day catalog, merchandising and market management on a documented weekly rhythm."
+    "body": "Product types, stores, channels, carts, pricing and tax designed for the model you actually run."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
-    "title": "commercetools Marketing",
+    "title": "Headless Storefront",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition and growth across search, paid, social, email and content, planned per store and channel."
+    "body": "commercetools Frontend or a modern web stack, with performance and accessibility budgets."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
-    "title": "commercetools SEO",
+    "title": "Composable Stack Selection",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization in every language and storefront you sell through."
+    "body": "CMS, search, PSP, OMS, tax and CRM chosen by fit and total cost, not partner incentives."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "commercetools PPC & Paid Advertising",
+    "title": "Integration and Connect",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds that are actually maintained."
+    "body": "ERP, WMS, PIM and finance flows with retries, observability and named owners."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "commercetools CRO",
+    "title": "B2B and Complex Pricing",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, search, cart and checkout optimization, tested rather than assumed."
+    "body": "Accounts, contracts, quotes, approvals and channel pricing through the API model."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "commercetools Email & Retention",
+    "title": "Multi-Region Commerce",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing and automation by store and segment, so the second order is cheaper than the first."
+    "body": "Languages, currencies, tax and fulfilment separated without cloning the engine."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
-    "title": "commercetools Development",
+    "title": "Search, SEO and CRO",
     "href": "/ecommerce-development/",
-    "body": "Frontend development, API integrations and the performance work headless commerce demands."
+    "body": "Rendered pages search engines can read, Algolia-style discovery and experiments across storefronts."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "commercetools Creative & Content",
+    "title": "Managed Composable Operations",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and performance creative, localized properly rather than translated at the last minute."
+    "body": "Releases, API changes, vendor renewals and incident routes after launch."
   }
 ];
 
@@ -224,47 +224,47 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Commerce Model",
     "img": "/images/aus-ind-electronics.webp",
-    "alt": "Retail shelving with headphones and audio products on wooden shelves",
+    "alt": "API product model and channel diagram",
     "items": [
-      "Product, variant and pricing updates across stores and channels",
-      "Categories and attributes kept to a defined taxonomy",
-      "Merchandising — collections, kits, accessories and cross-sells",
-      "Catalog data quality checks before it reaches the frontend"
+      "Product types and attributes governed",
+      "Channels, stores and price scopes",
+      "Custom objects documented",
+      "Promotions tested before campaigns"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Frontend and CMS",
     "img": "/images/bty-merchandising.webp",
-    "alt": "Skincare tubes, jars and a perfume bottle arranged on striped linen",
+    "alt": "Headless storefront performance report",
     "items": [
-      "Price, tax and promotion configuration per store and channel",
-      "B2B pricing, quotes and approval configuration",
-      "Content updates — pages, banners and navigation in each language"
+      "Traders publish without deploys",
+      "Core Web Vitals budgets",
+      "Accessibility checked per release"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Orders & Fulfilment",
+    "title": "Orders and Systems",
     "img": "/images/ecommerce-web-design-category-template.webp",
-    "alt": "Laptop showing an online store category page with product cards",
+    "alt": "Integration monitoring across ERP and OMS",
     "items": [
-      "Order flow into OMS, ERP and fulfilment monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Order exceptions, cancellations and returns reviewed daily"
+      "Cart to OMS handoff observed",
+      "Payment and tax exceptions queued",
+      "Returns state visible everywhere"
     ]
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "title": "Reporting",
+    "title": "Stack Economics",
     "img": "/images/ret-report.webp",
-    "alt": "Laptop showing analytics charts and bar graphs on a desk",
+    "alt": "Vendor and cloud cost dashboard",
     "items": [
-      "Sales by store, channel, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "Licence plus stack cost per order",
+      "Vendor renewal calendar",
+      "Incident and release history"
     ]
   }
 ];
@@ -275,88 +275,88 @@ const lanes: Lane[] = [
   {
     "labels": [
       "SEO",
-      "Google Ads",
-      "Meta Ads",
-      "Content"
+      "Search",
+      "CRM",
+      "Channels"
     ],
-    "title": "Traffic",
+    "title": "One Engine, Many Front Doors",
     "img": "/images/ecommerce-creative-content-buying-guides.webp",
-    "alt": "Desktop monitor showing mobile content layouts in a bright office",
-    "body": "Qualified sessions in each market and channel you sell in, with category content written for that audience rather than translated as an afterthought."
+    "alt": "Brands and countries sharing a commerce engine",
+    "body": "Web, app, B2B portal and marketplaces can draw on one model. We plan demand per front door so shared data does not mean identical trading."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "Frontend",
+      "CMS",
+      "Experimentation"
     ],
-    "title": "Conversion",
+    "title": "Speed You Control",
     "img": "/images/ecommerce-development-luxury-comforts-desktop.webp",
-    "alt": "Desktop monitor showing a furniture store product page with fabric options",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, site search and a checkout that shows delivery options early."
+    "alt": "Fast headless product page on a phone",
+    "body": "Headless performance is earned through rendering, caching and restraint — then experiments prove whether freedom paid."
   },
   {
     "labels": [
-      "Email",
-      "SMS",
-      "Retention"
+      "Accounts",
+      "Service",
+      "Data"
     ],
-    "title": "Repeat Revenue",
+    "title": "Retention Without a Monolith",
     "img": "/images/ecommerce-audit-seo.webp",
-    "alt": "Laptop showing search results for a gardening guide on a wooden desk",
-    "body": "Second and third orders won by store and segment, without paying for the click again — which is what makes enterprise platform maths work."
+    "alt": "Customer account and order history interface",
+    "body": "Accounts, subscriptions, reordering and service data connected deliberately, because no monolith does it by accident."
   }
 ];
 
 const buildItemsA = [
-  "commercetools implementation support — discovery, scoping and phased launch planning",
-  "Headless storefront development with performance and SEO budgets",
-  "Multi-store, multi-language and multi-currency configuration",
-  "Migrations to and from Shopify Plus, Adobe Commerce and custom platforms",
-  "Composable stack selection — search, CMS, checkout and PIM chosen on evidence"
+  "Product types, channels, stores and pricing modelled on paper first",
+  "Frontend and CMS chosen with trader workflow tested",
+  "Search, PSP, tax and OMS contracts costed together",
+  "ERP and PIM data ownership agreed field by field",
+  "API extensions and Connect apps justified, not accumulated"
 ];
 
 const buildItemsB = [
-  "B2B configuration — price lists, quotes, approvals and sales-rep flows",
-  "API and system integrations — ERP, PIM, OMS, WMS, POS, CRM and payments",
-  "Frontend release management, staging workflow and monitoring",
-  "Performance optimization against Core Web Vitals and real device data",
-  "Incident response and vendor coordination across the whole stack"
+  "Rendering and caching designed for SEO and speed",
+  "Observability across cart, payment and order handoffs",
+  "Release trains for frontend and integrations",
+  "Accessibility and localisation in the definition of done",
+  "Exit and data-export routes documented per vendor"
 ];
 
-const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
+const journeyLabels = ["Any front door", "API cart", "Payment", "OMS handoff", "Service", "Reorder"];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
     "title": "Discovery",
     "items": [
-      "Navigation and menu structure per store",
-      "Site search and filtering that stays fast",
-      "Category page layout, content and sort logic"
+      "Server-rendered pages search can index",
+      "Faceted search that respects the model",
+      "Content and commerce in one journey"
     ]
   },
   {
-    "title": "Product",
+    "title": "Product Page",
     "items": [
-      "Product page structure and content order",
-      "Specification, stock and delivery messaging",
-      "Trust elements — reviews, guarantees, returns promise"
+      "Channel price and stock truth",
+      "Configurator or contract logic clear",
+      "Performance budget defended"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Checkout",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across B2C and B2B price lists",
-      "Accessories and cross-sells that do not interrupt the flow"
+      "PSP choice by country",
+      "Tax and address rules localised",
+      "Failure states designed, not discovered"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "After Order",
     "items": [
-      "Checkout fields, payment options and delivery clarity per market",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per storefront, monitoring and documentation"
+      "OMS status back to the account",
+      "Returns without support archaeology",
+      "B2B reordering and approvals"
     ]
   }
 ];
@@ -366,47 +366,47 @@ type StackCard = { icon: string; title: string; items: string[] };
 const stackCards: StackCard[] = [
   {
     "icon": "fa-solid fa-bullhorn",
-    "title": "Marketing",
+    "title": "Engine",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "commercetools APIs and Connect",
+      "Product, cart and order model",
+      "Stores and channels"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
-    "title": "Analytics",
+    "title": "Experience",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "Frontend and headless CMS",
+      "Search and merchandising",
+      "Experimentation"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
-    "title": "Operations",
+    "title": "Transactions",
     "items": [
-      "Inventory and order orchestration",
-      "Carriers, rates and labels",
-      "Fulfilment, pickup and 3PL connections"
+      "PSP and fraud",
+      "Tax engine",
+      "Checkout observability"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Operations",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "OMS and WMS",
+      "ERP and finance",
+      "PIM and data quality"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Governance",
     "items": [
-      "CRM",
-      "ERP and PIM",
-      "Accounting and reconciliation"
+      "Vendor costs and renewals",
+      "API change management",
+      "Security and access"
     ]
   }
 ];
@@ -416,123 +416,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalog, SEO, paid media, CRO and retention, plus frontend architecture, stack map and integrations. You keep the document either way."
+    "title": "MACH Fit Test",
+    "body": "Unusual model proven, or a simpler platform recommended."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per store and channel, so sequencing is argued on evidence."
+    "title": "Model the Commerce",
+    "body": "Types, channels, pricing, tax and fulfilment on paper."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "Choose the Stack",
+    "body": "Frontend, CMS, search, PSP and OMS costed together."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with all development going through staging before it touches a live storefront."
+    "title": "First Real Slice",
+    "body": "One storefront, real payments and orders into the OMS."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by store and channel, plus what we learned and what changes."
+    "title": "Operate and Observe",
+    "body": "Releases, incidents and trader workflow stabilised."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add stores, channels or B2B segments once the operation can carry them."
+    "title": "Add Front Doors",
+    "body": "Countries, B2B or apps on the proven engine."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on commercetools",
-    "fit": "Implementation support — scoping, stack selection, storefront, catalog and integration setup, launch checklist and post-launch monitoring."
+    "goal": "Escape a monolith",
+    "fit": "A slice-by-slice route, not a big bang."
   },
   {
-    "goal": "Sell in a new country",
-    "fit": "Multi-store expansion — store, language, currency, tax and carrier configuration with localized SEO from day one."
+    "goal": "Run many brands",
+    "fit": "Shared engine, separate storefronts and pricing."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "commercetools SEO — rendering, hreflang, category and product optimization in every storefront."
+    "goal": "Complex B2B pricing",
+    "fit": "Contracts and approvals modelled in the API."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Fix headless SEO",
+    "fit": "Rendering, sitemaps and internal linking repaired."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "commercetools CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Reduce stack cost",
+    "fit": "Vendors audited against orders they influence."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by store, channel and segment."
+    "goal": "Add a country",
+    "fit": "Tax, PSP and fulfilment without cloning everything."
   },
   {
-    "goal": "Simplify the stack",
-    "fit": "Composable clean-up — vendor consolidation, integration repair and frontend performance work."
+    "goal": "Take over a stack",
+    "fit": "Extensions, custom objects and owners mapped."
   },
   {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane, store and channel running on one plan, one forecast and one owner."
+    "goal": "Decide MACH or SaaS",
+    "fit": "commercetools, VTEX and Shopify Plus costed whole."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "Model Before Mockup",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "Whole-Stack Costing",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "Vendor Neutral",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Observability",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Trader Workflow",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "Performance Budgets",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "Data Ownership",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Overkill Honesty",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On commercetools these three are inseparable. Here they sit in one team, so the integration fix and the campaign change happen in the same week.",
-  "If commercetools is overkill for your operation, we will say so and recommend the simpler platform instead of selling the bigger programme.",
-  "We report contribution after ad spend and COGS, by store and channel — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, commercetools and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging, version control, code review and rollback. No frontend releases pushed live on a Friday afternoon.",
-  "You own the account and the data. Reporting shows what we did, what it cost and what moved — including failures."
+  "Product types and channels before homepage design.",
+  "Licence, frontend, CMS, search and engineers together.",
+  "Stack chosen by fit, not partner commission.",
+  "Cart to OMS handoffs watched, not assumed.",
+  "Merchandisers publish without developer tickets.",
+  "Headless speed defended release by release.",
+  "Repositories, cloud and contracts in your name.",
+  "Shopify Plus or VTEX recommended when simpler wins."
 ];
 
 type CaseStudy = {
@@ -550,77 +550,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Nordhaus Group",
-    "sub": "commercetools — home goods, four countries",
+    "name": "Illustrative: Four-Country Home Group",
+    "sub": "commercetools — one engine, local fronts",
     "img": "/images/aus-ind-home.webp",
-    "alt": "Bright living room with a grey sofa and floor-to-ceiling windows",
-    "challenge": "Four country storefronts on disconnected setups, with pricing and content drifting and no shared view of performance.",
-    "services": "commercetools management, SEO and development.",
-    "strategy": "Use one engine behind localised frontends — shared catalog governance with local pricing, content and carriers per country.",
-    "execution": "Store consolidation onto one commercetools project, hreflang and category rebuild, feed and tracking reconciliation per store.",
-    "result": "Organic revenue up 28% across the four stores in nine months, with reporting finally comparable between countries.",
+    "alt": "Bright living room with sofa and tall windows",
+    "challenge": "Four monoliths, four product models and no shared stock truth.",
+    "services": "Architecture, frontend and PIM integration.",
+    "strategy": "One commerce model with local pricing, tax and CMS.",
+    "execution": "First country slice proven with real OMS orders.",
+    "result": "Illustrative outcome: new storefronts without copying the whole estate.",
     "metrics": [
       {
-        "value": "+28%",
-        "label": "Organic revenue"
+        "value": "One",
+        "label": "Engine"
       },
       {
-        "value": "4",
-        "label": "Stores unified"
+        "value": "Local",
+        "label": "Tax and CMS"
       },
       {
-        "value": "1.9s",
-        "label": "Mobile LCP"
+        "value": "Shared",
+        "label": "Stock truth"
       }
     ]
   },
   {
-    "name": "Vector Industrial",
-    "sub": "commercetools — B2B and B2C supplies",
+    "name": "Illustrative: Contract-Pricing Distributor",
+    "sub": "commercetools — B2B complexity",
     "img": "/images/b2b-capabilities.webp",
-    "alt": "Stacked cardboard boxes and packaging rolls on wooden pallets",
-    "challenge": "Wholesale orders forced through a retail checkout, with price lists maintained in spreadsheets and constant order exceptions.",
-    "services": "B2B configuration, integrations and management.",
-    "strategy": "Configure B2B properly — price lists, quotes and approvals — and design order flow around real warehouse behaviour.",
-    "execution": "B2B storefront and approval flows, ERP price integration, order-routing rebuild and exception dashboard.",
-    "result": "Manual order handling fell sharply, B2B repeat ordering moved online, and delivery promises became reliable enough to publish.",
+    "alt": "Boxes and packaging on warehouse pallets",
+    "challenge": "Customer contracts lived in ERP spreadsheets checkout could not read.",
+    "services": "API pricing, approvals and ERP flows.",
+    "strategy": "Channels and price scopes modelled around contracts.",
+    "execution": "Quote, approval and reorder journeys with observability.",
+    "result": "Illustrative outcome: complex pricing online without manual repricing.",
     "metrics": [
       {
-        "value": "-44%",
-        "label": "Manual orders"
-      },
-      {
-        "value": "+27%",
-        "label": "B2B repeat rate"
+        "value": "Contracts",
+        "label": "Modelled"
       },
       {
         "value": "API",
-        "label": "Orders orchestrated"
+        "label": "Observed"
+      },
+      {
+        "value": "Reorder",
+        "label": "Self-serve"
       }
     ]
   },
   {
-    "name": "Maison Verre",
-    "sub": "commercetools — beauty, stack clean-up",
+    "name": "Illustrative: Beauty Stack Clean-Up",
+    "sub": "commercetools — vendors reduced",
     "img": "/images/case-studies-sabaa-beauty.webp",
-    "alt": "Skincare dropper bottles and a cream jar with wooden lids on marble",
-    "challenge": "A composable stack that had grown to eleven vendors, with overlapping search and personalization tools and a slow frontend.",
-    "services": "Development, CRO and email & retention.",
-    "strategy": "Consolidate the stack before growing it, then fix the customer experience the performance work exposed.",
-    "execution": "Vendor audit and consolidation, frontend performance budget, unified search and nine lifecycle flows by segment.",
-    "result": "Stack cost down, mobile load time nearly halved, and repeat purchase rate up within two quarters.",
+    "alt": "Skincare bottles and cream jar on marble",
+    "challenge": "Overlapping search, personalisation and CMS tools slowed every release.",
+    "services": "Stack audit, performance and retention.",
+    "strategy": "Consolidate vendors before adding features.",
+    "execution": "Performance budgets and trader workflow restored.",
+    "result": "Illustrative outcome: fewer contracts and a frontend team could ship again.",
     "metrics": [
       {
-        "value": "-31%",
-        "label": "Stack cost"
+        "value": "Vendors",
+        "label": "Fewer"
       },
       {
-        "value": "-46%",
-        "label": "Mobile load time"
+        "value": "Speed",
+        "label": "Budgeted"
       },
       {
-        "value": "+23%",
-        "label": "Repeat rate"
+        "value": "Releases",
+        "label": "Calmer"
       }
     ]
   }
@@ -656,8 +656,8 @@ export default function CommercetoolsAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-cubes">commercetools Agency</Pill>
-              <h1>A commercetools Agency for Headless Commerce That Has to Earn Its Complexity</h1>
-              <p className="lead">Management, marketing, development and creative for commercetools — built around what the platform actually is: an API-first, composable commerce engine with no storefront of its own, run by a team that owns both the trading and the technology it depends on.</p>
+              <h1>A commercetools Agency for Composable Commerce That Earns Its Freedom</h1>
+              <p className="lead">commercetools agency work begins with a warning: this is an API-first commerce engine, not a shop in a box. Brands with many storefronts, B2B contracts or unusual pricing gain real freedom from MACH architecture; everyone else gains vendors. We model the engine, assemble frontend, CMS, search, payments and OMS, and cost the whole stack before contracts are signed.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -707,8 +707,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>commercetools challenges we solve</h2>
-            <p className="lead">commercetools gives you a powerful commerce engine and deliberately leaves the storefront to you. That freedom is the point — and also where most of the cost, risk and disappointment lives when the surrounding stack is chosen carelessly.</p>
+            <h2>Freedom, invoiced monthly</h2>
+            <p className="lead">Every composable piece is a contract, an integration and an incident route. The failures we inherit are governance failures wearing architecture clothes.</p>
           </div>
           <div className="cmt-prob-grid">
             {problems.map((p) => (
@@ -733,8 +733,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our commercetools services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on commercetools specifically.</p>
+            <h2>commercetools services</h2>
+            <p className="lead">Architecture, headless storefront, stack selection and managed operations for complex models.</p>
           </div>
           <div className="cmt-services-grid">
             {services.map((s) => (
@@ -760,8 +760,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>commercetools store management</h2>
-            <p className="lead">Everything that has to happen every week, in every store and channel, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <h2>Running an engine and its satellites</h2>
+            <p className="lead">Product model, frontend releases, integration exceptions and vendor costs in one operating rhythm.</p>
           </div>
           <div className="cmt-ops-grid">
             {opsCards.map((c) => (
@@ -792,8 +792,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>commercetools marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On commercetools the first lane has a head start most brands waste: one engine behind every storefront and channel means each can be grown on its own terms instead of competing for disconnected budgets.</p>
+            <h2>Many front doors, one commerce model</h2>
+            <p className="lead">Web, app, B2B and countries sharing data without sharing every trading decision.</p>
           </div>
           <div className="cmt-lanes-grid">
             {lanes.map((lane) => (
@@ -840,8 +840,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>commercetools development &amp; technology</h2>
-            <p className="lead">commercetools is API-first, so the work is architecture, frontend and integration rather than themes — planned around the operation the business has to run commercially.</p>
+            <h2>Architecture before design</h2>
+            <p className="lead">Types, channels, pricing and tax decide what the frontend can honestly promise.</p>
           </div>
           <Image
             className="cmt-build-img"
@@ -850,7 +850,7 @@ export default function CommercetoolsAgencyPage() {
             width={1920}
             height={960}
           />
-          <p className="cmt-build-intro">Ten areas we work in on commercetools. The stack map and integration inventory are where most engagements start, because they are usually where cost and operational risk quietly accumulate.</p>
+          <p className="cmt-build-intro">Ten build areas, starting with the stack map and data ownership.</p>
           <div className="cmt-build-grid">
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
@@ -870,8 +870,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>commercetools CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and on a multi-storefront operation it leaks in several markets and channels at once. We measure which step and which store leaks most before changing anything.</p>
+            <h2>Conversion on a frontend you own</h2>
+            <p className="lead">Rendering, search, checkout failure states and performance budgets are your responsibility now. We treat them that way.</p>
           </div>
           <div className="cmt-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -912,8 +912,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>commercetools apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every composable component is a data flow to maintain and a contract to renew.</p>
+            <h2>The composable stack, kept honest</h2>
+            <p className="lead">CMS, search, PSP, OMS and tax chosen by fit and renewed only when they earn it.</p>
           </div>
           <div className="cmt-stack-grid">
             {stackCards.map((c) => (
@@ -923,7 +923,7 @@ export default function CommercetoolsAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="cmt-closing">Every engagement starts with a stack and integration audit. Across recent commercetools operations we have taken on, consolidation typically removes duplicate tools and fragile custom flows with no loss of function.</p>
+          <p className="cmt-closing">We begin by mapping extensions, custom objects and undocumented flows in inherited stacks.</p>
         </div>
       </section>
 
@@ -934,8 +934,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our commercetools growth process</h2>
-            <p className="lead">Six steps. On commercetools the audit has to cover the frontend and integrations as well as marketing, because a rendering choice or a price sync can cap a whole channel's conversion rate.</p>
+            <h2>From MACH test to second storefront</h2>
+            <p className="lead">Six stages, with a real order slice before estate-wide ambition.</p>
           </div>
           <div className="cmt-steps-grid">
             {steps.map((s) => (
@@ -946,7 +946,7 @@ export default function CommercetoolsAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="cmt-closing">The audit covers store, SEO, paid media, CRO, retention and technology together. On commercetools the constraint is as often architecture as it is traffic.</p>
+          <p className="cmt-closing">If the model is standard, the audit may recommend VTEX or Shopify Plus. That is the audit working.</p>
         </div>
       </section>
 
@@ -957,8 +957,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>commercetools services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most operations need two of these, not all eight.</p>
+            <h2>Choose the complexity worth paying for</h2>
+            <p className="lead">Monolith escape, B2B pricing, or stack cost — one decision at a time.</p>
           </div>
           <div className="cmt-compare-head">
             <h4>Your goal</h4>
@@ -983,8 +983,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your commercetools agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why complex retailers work with us</h2>
+            <p className="lead">Model-first architecture, vendor neutrality and whole-stack maths.</p>
           </div>
           <div className="cmt-why-grid">
             {whyUs.map((w, i) => (
@@ -1004,8 +1004,8 @@ export default function CommercetoolsAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>commercetools results &amp; case studies</h2>
-            <p className="lead">Three commercetools engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative commercetools patterns</h2>
+            <p className="lead">Three illustrative composable estates — directional examples, not promised statistics.</p>
           </div>
           <div className="cmt-case-grid">
             {cases.map((c) => (
@@ -1082,8 +1082,8 @@ export default function CommercetoolsAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section cmt-page final-cta-blue cmt-cta">
         <div className="container">
-          <h2>Find out what your commercetools operation is costing you</h2>
-          <p className="lead">Book a commercetools audit. We will review the engine, frontend, stack, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>What does your composable stack really cost per order?</h2>
+          <p className="lead">Share the vendor and integration map. We will review engine, frontend, CMS, search, PSP and OMS, then name the first two repairs.</p>
           <div className="btn-row cmt-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a commercetools audit

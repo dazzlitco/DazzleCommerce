@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "CS-Cart Agency | Store & Multi-Vendor Marketplace Growth",
-  description: "CS-Cart agency for stores and Multi-Vendor marketplaces: management, SEO, PPC, CRO and development, with honest advice on editions, add-ons and hosting.",
+  title: "CS-Cart Agency | Multi-Vendor Marketplace Development",
+  description: "CS-Cart Multi-Vendor and Store Builder experts: vendor plans, commissions, add-ons, mobile app, hosting, upgrades, SEO and marketplace operations.",
   alternates: { canonical: "https://dazzlecommerce.com/cs-cart-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/cs-cart-agency/",
     siteName: "Dazzle Commerce",
-    title: "CS-Cart Agency | Store & Multi-Vendor Marketplace Growth",
-    description: "CS-Cart agency for stores and Multi-Vendor marketplaces: management, SEO, PPC, CRO and development, with honest advice on editions, add-ons and hosting.",
+    title: "CS-Cart Agency | Multi-Vendor Marketplace Development",
+    description: "CS-Cart Multi-Vendor and Store Builder experts: vendor plans, commissions, add-ons, mobile app, hosting, upgrades, SEO and marketplace operations.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "CS-Cart Agency | Store & Multi-Vendor Marketplace Growth",
-    description: "CS-Cart agency for stores and Multi-Vendor marketplaces: management, SEO, PPC, CRO and development, with honest advice on editions, add-ons and hosting.",
+    title: "CS-Cart Agency | Multi-Vendor Marketplace Development",
+    description: "CS-Cart Multi-Vendor and Store Builder experts: vendor plans, commissions, add-ons, mobile app, hosting, upgrades, SEO and marketplace operations.",
   },
   other: {
     "twitter:label1": "Time to read",
@@ -31,66 +31,66 @@ export const metadata: Metadata = {
 
 const faqs: Faq[] = [
   {
+    "q": "How to start with CS-Cart?",
+    "a": "Choose Store Builder or Multi-Vendor, licence it, install on suitable PHP and MySQL hosting, configure vendors, commissions, payments and shipping, then pilot with real sellers before recruiting widely. We scope add-ons and custom work first."
+  },
+  {
     "q": "How much does CS-Cart cost?",
-    "a": "CS-Cart is generally sold as a paid licence by edition — Store Builder for a single store, Multi-Vendor for a marketplace, with higher tiers adding features — typically with an upgrade subscription for new versions and support. Hosting (your own server or CS-Cart's managed option), add-ons, implementation and development sit on top, and usually cost more than the licence. There is no honest headline number for your case; we scope the total against the revenue the store has to carry and say plainly if a simpler platform would serve you better."
+    "a": "Generally a one-time licence by edition, with paid upgrades and support after the included period, plus hosting, add-ons, theme and development. Compare five-year cost with SaaS rent and with open-source maintenance, not sticker prices."
   },
   {
-    "q": "Store Builder or Multi-Vendor?",
-    "a": "Only buy the marketplace edition if third-party sellers are genuinely part of the model — vendor plans, commissions and payouts are real operational work, not a feature toggle. If you sell your own catalog, Store Builder is usually the calmer and cheaper choice, and you can revisit the edition question when the model changes. We will tell you when a marketplace is a distraction rather than a strategy."
+    "q": "Who is CS-Cart right for?",
+    "a": "Marketplace founders wanting vendor mechanics out of the box, and merchants wanting self-hosted control with commercial support. Non-technical single stores may still prefer Shopify; Laravel teams may prefer Bagisto."
   },
   {
-    "q": "CS-Cart or WooCommerce or Magento?",
-    "a": "Usually the decision turns on built-in depth versus ecosystem size. CS-Cart ships a lot in the core and is strong for marketplaces, but its add-on and developer ecosystem is smaller than WooCommerce's or Adobe Commerce's, so some integrations will be custom work. We recommend based on your catalog, seller model and internal capability — not on which generates more billable development."
+    "q": "CS-Cart, Bagisto or WooCommerce with Dokan?",
+    "a": "CS-Cart Multi-Vendor is a purpose-built licensed marketplace, Bagisto is Laravel open source plus extensions, Dokan bolts vendors onto WordPress. Depth of vendor operations and your developers decide."
   },
   {
-    "q": "How long does a CS-Cart implementation take?",
-    "a": "Weeks to months depending on scope — discovery, theme development, catalog and vendor configuration, payment and ERP integrations, testing and training. Timelines compress when scope is disciplined and expand when every legacy process must be replicated. We scope in phases so trading starts on a solid core rather than waiting for everything at once."
+    "q": "What does Multi-Vendor include?",
+    "a": "Vendor registration and plans, commissions, vendor storefronts and panels, product approval, payouts and marketplace reporting in the core product, with add-ons for bookings, auctions, subscriptions and local payments."
   },
   {
-    "q": "Can you take over a CS-Cart store another agency built?",
-    "a": "Yes. Onboarding starts with a documented audit: add-on inventory and licences, upgrade position, core-file customisations, vendor and storefront configuration, integrations, performance, and tracking reconciliation. You keep that document whether or not we continue together, and it tells us both what we actually inherited."
+    "q": "Do we need the CS-Cart mobile app?",
+    "a": "Only when repeat mobile buyers or vendors justify it. A fast responsive store and good vendor panel usually come first; apps add store approval, updates and push strategy."
   },
   {
-    "q": "Do we need the CS-Cart mobile app or a headless storefront?",
-    "a": "Usually not at launch. The responsive storefront, properly built and optimised, serves most stores and marketplaces well. An app earns its cost when repeat buyers and vendors genuinely live on their phones and you can fund app-store upkeep. We assess it against your roadmap rather than selling it as a default."
+    "q": "Who handles hosting, upgrades and security?",
+    "a": "You or we do: PHP and MySQL tuning, backups, CS-Cart upgrades and add-on compatibility tested on staging. Licensed does not mean hosted."
   },
   {
-    "q": "Can you migrate us to or from CS-Cart?",
-    "a": "Both directions. Migrations are scoped as projects with URL mapping and redirects per language, catalog and pricing data checks, customer, vendor and order history, integrations re-pointed, and a rankings-protection plan agreed before anything moves."
-  },
-  {
-    "q": "Who owns the store, the data and the accounts?",
-    "a": "You do — the store, the data, the domain, the ad accounts and the email platform, subject to your CS-Cart licence terms. We work under our own logins. If we part ways, our access is removed and everything stays with you, documented."
+    "q": "Who owns the marketplace and data?",
+    "a": "You own the licence, data, server and vendor relationships. We work under your accounts and document add-ons and custom code for handover."
   }
 ];
 
 const heroStats = [
   {
     "icon": "fa-solid fa-box-open",
-    "value": "500+",
-    "label": "Built-in features"
+    "value": "Licensed",
+    "label": "One-time product, support plans"
   },
   {
     "icon": "fa-solid fa-users",
     "value": "Multi-Vendor",
-    "label": "Marketplace edition"
+    "label": "Marketplaces built in"
   },
   {
     "icon": "fa-solid fa-chart-column",
-    "value": "+26%",
-    "label": "Organic revenue"
+    "value": "Add-ons",
+    "label": "Large third-party market"
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "value": "2.2s",
-    "label": "Mobile LCP"
+    "value": "Self-hosted",
+    "label": "PHP and MySQL, yours"
   }
 ];
 
 const heroChecks = [
-  "Edition scoped honestly — Store Builder versus Multi-Vendor, and which tier, weighed against your actual trading needs",
-  "Add-ons, themes and customisations governed as one system, so upgrades stay possible instead of becoming archaeology",
-  "Reporting by storefront, vendor and margin, so marketplace decisions rest on numbers rather than enthusiasm"
+  "CS-Cart sells what Bagisto assembles: a licensed PHP product whose Multi-Vendor edition has vendor plans, commissions, payouts and storefronts built in, with vendor support behind it",
+  "Store Builder for a single shop, Multi-Vendor for a marketplace, plus B2B and mobile app options — chosen by workflow, not brochure",
+  "Add-on discipline matters: the marketplace of extensions is a strength until three add-ons fight over checkout"
 ];
 
 type ProblemCard = { icon: string; title: string; body: string };
@@ -98,63 +98,63 @@ type ProblemCard = { icon: string; title: string; body: string };
 const problems: ProblemCard[] = [
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Wrong edition, real money",
-    "body": "A marketplace tier bought before anyone checked whether vendors were actually coming."
+    "title": "Marketplace launched, vendors absent",
+    "body": "Software finished before seller recruitment, commissions or trust were planned."
   },
   {
     "icon": "fa-solid fa-puzzle-piece",
-    "title": "Add-on sprawl",
-    "body": "Dozens of marketplace add-ons, half overlapping, slowing the store and complicating every upgrade."
+    "title": "Commission maths nobody modelled",
+    "body": "Vendor plans and percentages set without payment fees, refunds or shipping."
   },
   {
     "icon": "fa-solid fa-arrow-up-from-bracket",
-    "title": "Upgrades deferred forever",
-    "body": "Version upgrades postponed because customisations were made in core files instead of add-ons."
+    "title": "Add-ons fighting at checkout",
+    "body": "Auctions, bookings and subscriptions installed together, tested separately."
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Hosting as an afterthought",
-    "body": "A busy marketplace on hosting sized for a brochure site, then blamed for slow pages."
+    "title": "Vendor catalogue chaos",
+    "body": "Duplicate products, wild categories and no approval routine."
   },
   {
     "icon": "fa-solid fa-users",
-    "title": "Vendors unmanaged",
-    "body": "Sellers onboarded with no commission logic, moderation queue or payout rhythm."
+    "title": "Payouts by spreadsheet",
+    "body": "Sellers chasing money the platform was bought to automate."
   },
   {
     "icon": "fa-solid fa-store",
-    "title": "Storefronts multiplied",
-    "body": "Extra storefronts launched faster than the team can merchandise or report on them."
+    "title": "Hosting too small for vendors",
+    "body": "Shared PHP hosting buckling under imports, images and search."
   },
   {
     "icon": "fa-solid fa-gauge-high",
-    "title": "Slow storefront",
-    "body": "Heavy themes, unoptimised images and add-on overhead turning a capable platform into a slow shop."
+    "title": "Upgrades postponed for years",
+    "body": "Add-on compatibility feared until security forces the issue."
   },
   {
     "icon": "fa-solid fa-magnifying-glass",
-    "title": "SEO left to defaults",
-    "body": "SEO add-on settings, canonicals and language versions mishandled at launch or migration."
+    "title": "Theme customised beyond recognition",
+    "body": "Every CS-Cart upgrade becoming a redesign."
   },
   {
     "icon": "fa-solid fa-cart-arrow-down",
-    "title": "Checkout friction",
-    "body": "Payment and shipping methods that ignore how each market actually buys."
+    "title": "Local payments missing",
+    "body": "Vendors and buyers in your market need gateways the demo never showed."
   },
   {
     "icon": "fa-solid fa-language",
-    "title": "Languages half-finished",
-    "body": "Currencies and languages switched on, with tax, payment and delivery left in the home setup."
+    "title": "SEO drowned in vendor duplicates",
+    "body": "Same product, twelve vendors, no canonical or category strategy."
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Stock that disagrees",
-    "body": "Vendor stock, warehouse and storefront drifting apart, so overselling follows."
+    "title": "Disputes with no policy",
+    "body": "Refunds, no-shows and quality claims decided by whoever shouts loudest."
   },
   {
     "icon": "fa-solid fa-rotate-right",
-    "title": "One-and-done customers",
-    "body": "Strong acquisition, weak repeat. No lifecycle automation by vendor or segment."
+    "title": "App before liquidity",
+    "body": "A mobile app for a marketplace with neither buyers nor sellers yet."
   }
 ];
 
@@ -164,58 +164,58 @@ const services: ServiceCard[] = [
   {
     "num": "01",
     "icon": "fa-solid fa-gears",
-    "title": "CS-Cart Management",
+    "title": "CS-Cart Marketplace Operations",
     "href": "/ecommerce-management/",
-    "body": "Day-to-day store, catalog, merchandising and channel management on a documented weekly rhythm."
+    "body": "Vendors, approvals, commissions, payouts and disputes run daily."
   },
   {
     "num": "02",
     "icon": "fa-solid fa-bullhorn",
-    "title": "CS-Cart Marketing",
+    "title": "Marketplace Marketing",
     "href": "/ecommerce-marketing/",
-    "body": "Integrated acquisition and growth across search, paid, social, email and content, planned per channel and market."
+    "body": "Buyer demand and vendor recruitment as two deliberate funnels."
   },
   {
     "num": "03",
     "icon": "fa-solid fa-magnifying-glass-chart",
     "title": "CS-Cart SEO",
     "href": "/ecommerce-seo/",
-    "body": "Technical, category and product optimization in every language and channel you sell in."
+    "body": "Category architecture that survives vendor duplicates."
   },
   {
     "num": "04",
     "icon": "fa-solid fa-rectangle-ad",
-    "title": "CS-Cart PPC & Paid Advertising",
+    "title": "Paid Advertising",
     "href": "/ecommerce-ppc/",
-    "body": "Google Search, Shopping, Performance Max and Meta, running off product feeds that are actually maintained."
+    "body": "Buyer acquisition by category, vendor recruitment where supply is thin."
   },
   {
     "num": "05",
     "icon": "fa-solid fa-arrow-up-right-dots",
-    "title": "CS-Cart CRO",
+    "title": "CRO for Buyers and Vendors",
     "href": "/conversion-rate-optimization/",
-    "body": "Product pages, search, cart and checkout optimization, tested rather than assumed."
+    "body": "Checkout for shoppers, onboarding and panels for sellers."
   },
   {
     "num": "06",
     "icon": "fa-solid fa-envelope-open-text",
-    "title": "CS-Cart Email & Retention",
+    "title": "Retention and Vendor Success",
     "href": "/email-retention-marketing/",
-    "body": "Lifecycle marketing and automation by segment and market, so the second order is cheaper than the first."
+    "body": "Repeat buyers, active sellers and lapsed-vendor programmes."
   },
   {
     "num": "07",
     "icon": "fa-solid fa-code",
     "title": "CS-Cart Development",
     "href": "/ecommerce-development/",
-    "body": "Theme and extension development, API integrations, upgrades and the performance work self-hosted commerce demands."
+    "body": "Add-ons, integrations, themes and upgrades with staging discipline."
   },
   {
     "num": "08",
     "icon": "fa-solid fa-camera",
-    "title": "CS-Cart Creative & Content",
+    "title": "Content and Trust Creative",
     "href": "/ecommerce-creative-content/",
-    "body": "Product, campaign and category content, localized properly rather than translated at the last minute."
+    "body": "Category guides, vendor stories and product standards."
   }
 ];
 
@@ -224,36 +224,36 @@ type OpsCard = { icon: string; title: string; img: string; alt: string; items: s
 const opsCards: OpsCard[] = [
   {
     "icon": "fa-solid fa-box-open",
-    "title": "Products & Catalog",
+    "title": "Vendors and Catalogue",
     "img": "/images/aus-ind-electronics.webp",
     "alt": "Headphones and speakers displayed on wooden retail shelves",
     "items": [
-      "Product, variant and pricing updates across storefronts and vendors",
-      "Features, filters and categories kept to a defined taxonomy",
-      "Merchandising — promotions, bundles and product blocks",
-      "Media management and image quality checks"
+      "Registration, plans and approvals",
+      "Category and duplicate governance",
+      "Product standards and image rules",
+      "Imports checked before publication"
     ]
   },
   {
     "icon": "fa-solid fa-sliders",
-    "title": "Store Operations",
+    "title": "Commissions and Payouts",
     "img": "/images/aus-ind-jewelry.webp",
     "alt": "Gold necklaces and rings arranged on cushions in a display case",
     "items": [
-      "Promotions, taxes and shipping methods per storefront and country",
-      "Vendor plans, commissions and payout configuration",
-      "Layouts, pages and menus in each language"
+      "Plans, percentages and fees modelled",
+      "Payout calendar and reconciliation",
+      "Refunds and chargebacks allocated fairly"
     ]
   },
   {
     "icon": "fa-solid fa-boxes-stacked",
-    "title": "Orders & Fulfilment",
+    "title": "Orders and Disputes",
     "img": "/images/b2b-hero.webp",
     "alt": "Warehouse aisle with tall racking, stacked boxes and a forklift",
     "items": [
-      "Order statuses, vendor orders and payment states monitored",
-      "Carrier, pickup and delivery-promise configuration",
-      "Returns, cancellations and exception handling reviewed daily"
+      "Vendor SLAs and late dispatch",
+      "Dispute policy applied consistently",
+      "Shipping and local delivery rules"
     ]
   },
   {
@@ -262,9 +262,9 @@ const opsCards: OpsCard[] = [
     "img": "/images/ecommerce-seo-hero.webp",
     "alt": "Tablet showing channel performance charts and conversion metrics",
     "items": [
-      "Sales by storefront, vendor, category and product with period comparison",
-      "Store performance — conversion rate, AOV, sessions and repeat rate",
-      "Growth opportunities sized by likely impact and effort"
+      "GMV, take rate and active vendors",
+      "Category liquidity, supply versus demand",
+      "Add-on and hosting costs beside revenue"
     ]
   }
 ];
@@ -276,87 +276,94 @@ const lanes: Lane[] = [
     "labels": [
       "SEO",
       "Google Ads",
-      "Meta Ads",
+      "Vendor recruitment",
       "Content"
     ],
-    "title": "Traffic",
+    "title": "Two-Sided Traffic",
     "img": "/images/ecommerce-audit-hero.webp",
     "alt": "Team reviewing printed bar charts and reports at a desk",
-    "body": "Qualified sessions in each market and language you sell in, with category content written for that audience rather than translated as an afterthought."
+    "body": "Buyers by category and sellers where shelves are empty, sequenced so neither side arrives to a ghost town."
   },
   {
     "labels": [
-      "CRO",
-      "UX",
-      "Product pages"
+      "Checkout",
+      "Vendor onboarding",
+      "Trust"
     ],
     "title": "Conversion",
     "img": "/images/ecommerce-audit-conversion.webp",
     "alt": "Shopper holding a payment card while browsing a store on a laptop",
-    "body": "More of that traffic buying, from research-led work on category pages, product pages, filters and a checkout that shows local payment and delivery options early."
+    "body": "Buyer checkout and vendor first-product flows, because a seller who never lists is churn."
   },
   {
     "labels": [
       "Email",
-      "SMS",
-      "Retention"
+      "Vendor success",
+      "Loyalty"
     ],
-    "title": "Repeat Revenue",
+    "title": "Liquidity",
     "img": "/images/ecommerce-audit-paid.webp",
     "alt": "Laptop screen showing a realtime analytics overview with bar charts",
-    "body": "Second and third orders won by vendor and segment, without paying for the click again — which is what makes the licence maths work."
+    "body": "Repeat buyers and active vendors, the only marketplace metrics that compound."
   }
 ];
 
 const buildItemsA = [
-  "CS-Cart implementation support — edition, hosting and phased launch planning",
-  "Theme development and storefront customization with performance budgets",
-  "Multi-storefront, multi-currency and multi-language configuration",
-  "Migrations from WooCommerce, Magento, OpenCart and custom platforms",
-  "Mobile app and headless options assessed honestly against your team and roadmap"
+  "Store Builder or Multi-Vendor selection and licensing",
+  "Vendor plans, commissions, approvals and payouts",
+  "Bookings, auctions or subscriptions where the model needs them",
+  "Migration from WooCommerce, Magento or custom marketplaces",
+  "Local payment gateways and split-payment assessment"
 ];
 
 const buildItemsB = [
-  "Multi-Vendor configuration — vendor plans, commissions, payouts and moderation",
-  "API and system integrations — ERP, PIM, WMS, POS, CRM and payments",
-  "Custom add-on development where the marketplace genuinely cannot do the job",
-  "Performance optimization — caching, image handling and Core Web Vitals",
-  "Upgrade management, staging workflow, monitoring and incident response"
+  "Add-on architecture with compatibility testing",
+  "Custom development through proper CS-Cart patterns",
+  "ERP, accounting, shipping and CRM integrations",
+  "PHP, MySQL, cache and search performance",
+  "Upgrades, staging, backups and security routine"
 ];
 
-const journeyLabels = ["Homepage", "Category", "Product", "Cart", "Checkout", "Purchase"];
+const journeyLabels = [
+  "Category",
+  "Vendor compared",
+  "Basket",
+  "Checkout",
+  "Delivery",
+  "Review"
+];
 
 const conversionCards: { title: string; items: string[] }[] = [
   {
     "title": "Discovery",
     "items": [
-      "Navigation and category structure per language",
-      "Product filters that stay fast at catalog scale",
-      "Category page layout, content and sort logic"
+      "Categories governed, duplicates tamed",
+      "Search by product and vendor",
+      "Filters buyers in your niche use"
     ]
   },
   {
     "title": "Product",
     "items": [
-      "Product page structure and content order",
-      "Variant, stock and delivery messaging",
-      "Trust elements — reviews, guarantees, returns promise"
+      "Vendor rating, delivery and returns clear",
+      "Price and shipping without surprises",
+      "Trust badges that mean something"
     ]
   },
   {
-    "title": "Mobile & Cart",
+    "title": "Vendor Flow",
     "items": [
-      "Mobile UX, tap targets and sticky add-to-cart",
-      "Cart behaviour across vendors and split shipments",
-      "Bundles and cross-sells that do not interrupt the flow"
+      "Registration to first product in one sitting",
+      "Panel training and import templates",
+      "Payout dates stated plainly"
     ]
   },
   {
-    "title": "Checkout & Testing",
+    "title": "Checkout",
     "items": [
-      "Checkout fields, local payment options and delivery clarity per market",
-      "A/B testing with a stated hypothesis and a stop rule",
-      "Rollout per storefront, monitoring and documentation"
+      "Multi-vendor baskets explained",
+      "Local payments and COD where needed",
+      "Dispute route visible before purchase"
     ]
   }
 ];
@@ -368,45 +375,45 @@ const stackCards: StackCard[] = [
     "icon": "fa-solid fa-bullhorn",
     "title": "Marketing",
     "items": [
-      "Email & SMS platforms",
-      "Reviews and UGC",
-      "Loyalty, referrals and affiliates"
+      "Email and push tools",
+      "Reviews and loyalty",
+      "Feeds and affiliate programmes"
     ]
   },
   {
     "icon": "fa-solid fa-chart-simple",
     "title": "Analytics",
     "items": [
-      "Tracking and server-side events",
-      "Reporting and dashboards",
-      "Attribution and post-purchase surveys"
+      "GMV and take-rate dashboards",
+      "Vendor cohort reporting",
+      "Search and category demand data"
     ]
   },
   {
     "icon": "fa-solid fa-truck-fast",
     "title": "Operations",
     "items": [
-      "Inventory and order management",
-      "Carriers, rates and labels",
-      "Fulfilment and 3PL connections"
+      "Shipping and label platforms",
+      "Accounting and payout services",
+      "Support desk and dispute tools"
     ]
   },
   {
     "icon": "fa-solid fa-headset",
-    "title": "Customer Experience",
+    "title": "Experience",
     "items": [
-      "Site search and personalization",
-      "Recommendations and merchandising",
-      "Support, helpdesk and returns"
+      "Search and recommendations",
+      "Chat between buyers and vendors",
+      "Mobile app when liquidity justifies it"
     ]
   },
   {
     "icon": "fa-solid fa-database",
-    "title": "Business Systems",
+    "title": "Infrastructure",
     "items": [
-      "CRM",
-      "ERP and PIM",
-      "Accounting and reconciliation"
+      "Managed PHP hosting or cloud",
+      "Cache, CDN and image optimisation",
+      "Backups, monitoring and security"
     ]
   }
 ];
@@ -416,123 +423,123 @@ type Step = { num: string; title: string; body: string };
 const steps: Step[] = [
   {
     "num": "01",
-    "title": "Audit",
-    "body": "Store, catalog, SEO, paid media, CRO and retention, plus add-ons, upgrade position and hosting. You keep the document either way."
+    "title": "Liquidity audit",
+    "body": "Supply, demand, commissions and whether a marketplace should exist at all."
   },
   {
     "num": "02",
-    "title": "Identify Growth Opportunities",
-    "body": "Everything the audit found, sized by likely revenue impact and effort per channel and market, so sequencing is argued on evidence."
+    "title": "Edition and add-ons",
+    "body": "Multi-Vendor scope, add-on list and custom work priced over five years."
   },
   {
     "num": "03",
-    "title": "Build the Strategy",
-    "body": "A twelve-month plan with a detailed first ninety days, named owners, a measurement framework and the numbers we expect to move."
+    "title": "Pilot vendors",
+    "body": "Real sellers listing real products on staging, payouts tested with real money rules."
   },
   {
     "num": "04",
-    "title": "Implement",
-    "body": "Weekly delivery against a shared board, with all development and upgrades going through staging before they touch the live store."
+    "title": "Launch one category",
+    "body": "Depth before breadth, disputes and SLAs learned small."
   },
   {
     "num": "05",
-    "title": "Measure & Optimize",
-    "body": "Monthly reporting on revenue, conversion rate, AOV and repeat rate by channel and market, plus what we learned and what changes."
+    "title": "Recruit and demand",
+    "body": "Vendor and buyer funnels balanced by category."
   },
   {
     "num": "06",
-    "title": "Scale",
-    "body": "Budget into what proved out, cut what did not, and add channels, markets or segments once the operation can carry them."
+    "title": "Scale and upgrade",
+    "body": "New categories, app if earned, CS-Cart upgrades kept current."
   }
 ];
 
 const fitRows: { goal: string; fit: string }[] = [
   {
-    "goal": "Launch on CS-Cart",
-    "fit": "Implementation support — edition and hosting choice, storefront, catalog and integration setup, launch checklist and post-launch monitoring."
+    "goal": "Launch a marketplace",
+    "fit": "Multi-Vendor, vendor plans and a pilot category."
   },
   {
-    "goal": "Open a marketplace",
-    "fit": "Multi-Vendor setup — vendor onboarding, plans, commissions, payouts and moderation."
+    "goal": "Add bookings or auctions",
+    "fit": "Add-ons tested against your exact model."
   },
   {
-    "goal": "Grow organic sales",
-    "fit": "CS-Cart SEO — technical foundation, language versions, category and product optimization in every storefront."
+    "goal": "Fix vendor chaos",
+    "fit": "Approvals, category governance and product standards."
   },
   {
-    "goal": "Generate sales quickly",
-    "fit": "PPC & Shopping — feed hygiene first, then Search, Shopping and Performance Max structured for margin."
+    "goal": "Automate payouts",
+    "fit": "Commissions, refunds and payout calendar reconciled."
   },
   {
-    "goal": "Improve conversion rate",
-    "fit": "CS-Cart CRO — research, prioritised hypotheses and testing across category, product, cart and checkout."
+    "goal": "Escape WordPress vendors",
+    "fit": "Migration from Dokan-style setups with data intact."
   },
   {
-    "goal": "Increase repeat purchases",
-    "fit": "Email & retention — lifecycle flows and segmentation by vendor and segment."
+    "goal": "Speed up CS-Cart",
+    "fit": "Hosting, MySQL, cache and image work."
   },
   {
-    "goal": "Fix upgrades and add-ons",
-    "fit": "Technical clean-up — add-on consolidation, core-hack removal and staged upgrades."
+    "goal": "Catch up upgrades",
+    "fit": "Add-on compatibility and staged CS-Cart updates."
   },
   {
-    "goal": "Scale an established operation",
-    "fit": "Integrated growth strategy — every lane, storefront and vendor running on one plan, one forecast and one owner."
+    "goal": "Grow liquidity",
+    "fit": "Buyer demand and vendor recruitment in balance."
   }
 ];
 
 const whyUs: StackCard[] = [
   {
     "icon": "fa-solid fa-store",
-    "title": "eCommerce-First Expertise",
+    "title": "Marketplace Economics First",
     "items": []
   },
   {
     "icon": "fa-solid fa-layer-group",
-    "title": "Management + Marketing + Technology",
+    "title": "Add-On Discipline",
     "items": []
   },
   {
     "icon": "fa-solid fa-server",
-    "title": "Honest Platform Advice",
+    "title": "Vendor Success, Not Just Software",
     "items": []
   },
   {
     "icon": "fa-solid fa-sack-dollar",
-    "title": "Revenue-Focused Optimization",
+    "title": "Governance Routines",
     "items": []
   },
   {
     "icon": "fa-solid fa-chart-line",
-    "title": "Data-Driven Decisions",
+    "title": "Upgrade Courage",
     "items": []
   },
   {
     "icon": "fa-solid fa-people-group",
-    "title": "Integrated Specialist Team",
+    "title": "Local Payments",
     "items": []
   },
   {
     "icon": "fa-solid fa-code-branch",
-    "title": "Proper Engineering Practice",
+    "title": "Honest Comparisons",
     "items": []
   },
   {
     "icon": "fa-solid fa-file-invoice",
-    "title": "Transparent Reporting",
+    "title": "Your Licence, Your Data",
     "items": []
   }
 ];
 
 const whyUsBodies = [
-  "We are not a web shop that also does stores. Every client sells products online, so the pattern library is specific to commerce.",
-  "On CS-Cart these three are inseparable. Here they sit in one team, so the add-on fix and the campaign change happen in the same week.",
-  "If CS-Cart is the wrong fit for your model or team, we will say so and recommend the simpler platform instead of selling the bigger programme.",
-  "We report contribution after ad spend and COGS, by channel and market — not just ROAS. Less flattering, more useful.",
-  "One agreed measurement setup, so analytics, CS-Cart and the ad platforms are reconciled before anyone argues about performance.",
-  "Specialists per discipline rather than generalists spread thin, coordinated by one account lead who owns the number.",
-  "Staging, version control, code review and rollback. No upgrades applied live on a Friday afternoon.",
-  "You own the store and the data. Reporting shows what we did, what it cost and what moved — including failures."
+  "Take rate, payouts and liquidity before themes.",
+  "Every extension justified, tested together, documented.",
+  "Sellers onboarded, trained and kept active.",
+  "Approvals, duplicates and disputes handled by policy.",
+  "Staging and compatibility work so versions stay current.",
+  "Gateways, COD and payout routes for your market.",
+  "Bagisto, Dokan or SaaS recommended when they fit better.",
+  "Documented build another CS-Cart team could inherit."
 ];
 
 type CaseStudy = {
@@ -550,77 +557,77 @@ type CaseStudy = {
 
 const cases: CaseStudy[] = [
   {
-    "name": "Atlas Marketplace",
-    "sub": "CS-Cart — Multi-Vendor general marketplace",
+    "name": "Illustrative: Niche parts marketplace",
+    "sub": "CS-Cart scenario — Multi-Vendor",
     "img": "/images/b2b-conversion.webp",
     "alt": "Colleagues reviewing documents and a laptop in a bright office",
-    "challenge": "Vendors onboarded with no commission logic, payouts calculated by hand, and moderation handled over email.",
-    "services": "Multi-Vendor configuration, integrations and management.",
-    "strategy": "Configure vendor plans, commissions and payout rhythm properly, and give moderation a real queue.",
-    "execution": "Vendor-plan rebuild, payout workflow, moderation tooling and seller training.",
-    "result": "Manual payout work fell sharply and active vendors grew within one quarter.",
+    "challenge": "A hypothetical founder wants every category at launch with three vendors.",
+    "services": "Liquidity plan, Multi-Vendor build.",
+    "strategy": "Launch one deep category, pilot vendors, commissions modelled net.",
+    "execution": "Approvals, payout calendar, dispute policy.",
+    "result": "Illustrative outcome: a marketplace with shelves that look full; no client figures claimed.",
     "metrics": [
       {
-        "value": "-41%",
-        "label": "Manual payouts"
+        "value": "One",
+        "label": "Deep category"
       },
       {
-        "value": "+28%",
-        "label": "Active vendors"
+        "value": "Modelled",
+        "label": "Take rate"
       },
       {
-        "value": "Auto",
-        "label": "Commission rules"
+        "value": "Piloted",
+        "label": "Vendors"
       }
     ]
   },
   {
-    "name": "Nordhaus Living",
-    "sub": "CS-Cart — furniture, two storefronts",
+    "name": "Illustrative: Local services and bookings",
+    "sub": "CS-Cart scenario — bookings add-on",
     "img": "/images/aus-ind-home.webp",
     "alt": "Bright living room with a grey sofa and floor-to-ceiling windows",
-    "challenge": "A second storefront launched by copying the first, with pricing and content drifting between the two.",
-    "services": "CS-Cart management, SEO and development.",
-    "strategy": "Rebuild the storefront configuration properly — shared catalog, per-storefront pricing and content — and report by storefront and margin.",
-    "execution": "Storefront reconfiguration, canonical fixes, category content rewrite and feed reconciliation.",
-    "result": "Organic revenue up 26% in six months, with both storefronts reporting from one definition of truth.",
+    "challenge": "An imagined services market buys add-ons before testing no-show rules.",
+    "services": "Add-on assessment, payments, policy.",
+    "strategy": "Test booking, cancellation and payout workflows with pilot providers.",
+    "execution": "Local gateways and vendor training.",
+    "result": "Illustrative outcome: software matched to the disputes that will actually happen.",
     "metrics": [
       {
-        "value": "+26%",
-        "label": "Organic revenue"
+        "value": "Tested",
+        "label": "Bookings"
       },
       {
-        "value": "2",
-        "label": "Storefronts unified"
+        "value": "Clear",
+        "label": "Cancellations"
       },
       {
-        "value": "2.2s",
-        "label": "Mobile LCP"
+        "value": "Local",
+        "label": "Payments"
       }
     ]
   },
   {
-    "name": "Velora Beauty",
-    "sub": "CS-Cart — beauty, add-on clean-up",
+    "name": "Illustrative: Upgrade-fearing store",
+    "sub": "CS-Cart scenario — maintenance",
     "img": "/images/bty-conversion.webp",
     "alt": "Skincare bottles, a jade roller and a compact on a white surface",
-    "challenge": "Forty-plus add-ons, upgrades two years behind, and customisations buried in core files.",
-    "services": "Development, CRO and email & retention.",
-    "strategy": "Consolidate add-ons, move core hacks into proper add-ons, upgrade in stages, then fix the product-page experience.",
-    "execution": "Add-on audit and removal, staged upgrade programme, performance budget and nine lifecycle flows.",
-    "result": "Mobile load time nearly halved, a sustainable upgrade cycle restored, repeat rate up within two quarters.",
+    "challenge": "A sample store runs an old CS-Cart because add-ons might break.",
+    "services": "Audit, staging upgrades, performance.",
+    "strategy": "Inventory add-ons, remove the dead, upgrade in stages.",
+    "execution": "Backups, monitoring and update calendar.",
+    "result": "Illustrative outcome: current, secure and faster without a rebuild.",
     "metrics": [
       {
-        "value": "-45%",
-        "label": "Mobile load time"
+        "value": "Current",
+        "label": "Version"
       },
       {
-        "value": "16",
-        "label": "Add-ons removed"
+        "value": "Fewer",
+        "label": "Add-ons"
       },
       {
-        "value": "+20%",
-        "label": "Repeat rate"
+        "value": "Staged",
+        "label": "Updates"
       }
     ]
   }
@@ -656,8 +663,8 @@ export default function CsCartAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">CS-Cart Agency</Pill>
-              <h1>A CS-Cart Agency for Stores and Marketplaces That Want It Built In</h1>
-              <p className="lead">Management, marketing, development and creative for CS-Cart — the self-hosted PHP platform with hundreds of built-in features and a serious Multi-Vendor marketplace edition — for operators who would rather configure than assemble, run by a team that owns the trading as well as the technology.</p>
+              <h1>A CS-Cart Agency for Marketplaces With Actual Vendors</h1>
+              <p className="lead">CS-Cart Multi-Vendor puts vendor plans, commissions, storefronts, approvals and payouts into a licensed, self-hosted PHP product. We build it, choose add-ons with restraint, and then do the harder work: recruiting vendors, governing catalogue and balancing supply with demand.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -707,8 +714,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>CS-Cart challenges we solve</h2>
-            <p className="lead">CS-Cart gives you an unusually complete core — promotions, product filters, vendor tooling and multi-storefront options without assembling plugins. That completeness is the point, and also the risk: most CS-Cart problems are edition choices and add-on sprawl nobody governed.</p>
+            <h2>How CS-Cart marketplaces stall</h2>
+            <p className="lead">Empty shelves, unmodelled commissions and add-ons fighting at checkout.</p>
           </div>
           <div className="csc-prob-grid">
             {problems.map((p) => (
@@ -733,8 +740,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our CS-Cart services</h2>
-            <p className="lead">Eight services across the whole operation. Each links to the specialist page where the method lives — this page is about how they behave on CS-Cart specifically.</p>
+            <h2>CS-Cart services, buyers and vendors</h2>
+            <p className="lead">Operations, two-sided marketing, SEO, development and vendor success.</p>
           </div>
           <div className="csc-services-grid">
             {services.map((s) => (
@@ -745,11 +752,7 @@ export default function CsCartAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="csc-closing">
-            Not sure where the money is leaking? A{" "}
-            <Link href="/contact/">CS-Cart audit</Link> covers all eight plus add-ons, upgrade position and hosting.
-            Package detail is on the <Link href="/pricing/">pricing page</Link>.
-          </p>
+          <p className="csc-closing">Want the maths first? A <Link href="/contact/">CS-Cart audit</Link> covers take rate and add-ons; packages on the <Link href="/pricing/">pricing page</Link>.</p>
         </div>
       </section>
 
@@ -760,8 +763,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Operations
             </Pill>
-            <h2>CS-Cart store management</h2>
-            <p className="lead">Everything that has to happen every week, in every channel and market, whether or not anyone has time for it. Documented, scheduled and visible to you on a shared board.</p>
+            <h2>Vendors, commissions and disputes, operated</h2>
+            <p className="lead">Approvals, payouts, SLAs and disputes — the daily government of a marketplace.</p>
           </div>
           <div className="csc-ops-grid">
             {opsCards.map((c) => (
@@ -778,10 +781,7 @@ export default function CsCartAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="csc-closing">
-            Same operating model as our{" "}
-            <Link href="/ecommerce-management/">eCommerce management</Link> service, tuned to the way CS-Cart storefronts, vendors and add-ons actually behave.
-          </p>
+          <p className="csc-closing">Marketplace government from our <Link href="/ecommerce-management/">eCommerce management</Link> practice.</p>
         </div>
       </section>
 
@@ -792,8 +792,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center>
               Growth Model
             </Pill>
-            <h2>CS-Cart marketing &amp; growth</h2>
-            <p className="lead">Three lanes, three outcomes. On CS-Cart the first lane has a head start many operators waste: deep built-in catalog and promotion tooling that rewards properly structured category content.</p>
+            <h2>Two-sided traffic and liquidity</h2>
+            <p className="lead">Buyers and sellers recruited in balance, category by category.</p>
           </div>
           <div className="csc-lanes-grid">
             {lanes.map((lane) => (
@@ -824,12 +824,7 @@ export default function CsCartAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="csc-closing">
-            Detail on each lane lives on{" "}
-            <Link href="/ecommerce-marketing/">eCommerce marketing</Link>,{" "}
-            <Link href="/conversion-rate-optimization/">CRO</Link> and{" "}
-            <Link href="/email-retention-marketing/">email &amp; retention</Link>.
-          </p>
+          <p className="csc-closing">Lanes in detail: <Link href="/ecommerce-marketing/">marketing</Link>, <Link href="/conversion-rate-optimization/">CRO</Link> and <Link href="/email-retention-marketing/">retention</Link>.</p>
         </div>
       </section>
 
@@ -840,8 +835,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-code" center>
               Build
             </Pill>
-            <h2>CS-Cart development &amp; technology</h2>
-            <p className="lead">CS-Cart is self-hosted with source access, so the work is add-ons, themes, APIs and upgrades rather than fighting a closed platform — planned around the operation the business has to run commercially.</p>
+            <h2>Multi-Vendor development and add-ons</h2>
+            <p className="lead">Editions, add-ons, integrations and upgrades, tested together on staging.</p>
           </div>
           <Image
             className="csc-build-img"
@@ -855,11 +850,7 @@ export default function CsCartAgencyPage() {
             <CheckList items={buildItemsA} />
             <CheckList items={buildItemsB} />
           </div>
-          <p className="csc-closing">
-            The full engineering process, stack and QA approach sits on our{" "}
-            <Link href="/ecommerce-development/">eCommerce development &amp; technology</Link>{" "}
-            page.
-          </p>
+          <p className="csc-closing">Engineering process: <Link href="/ecommerce-development/">eCommerce development</Link>.</p>
         </div>
       </section>
 
@@ -870,8 +861,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-user-group" center tone="dark">
               Conversion
             </Pill>
-            <h2>CS-Cart CRO &amp; customer experience</h2>
-            <p className="lead">Every step leaks, and on a marketplace it leaks for buyers and vendors at once. We measure which step and which storefront leaks most before changing anything.</p>
+            <h2>Conversion for shoppers and sellers</h2>
+            <p className="lead">A vendor who never lists a product has churned; onboarding is conversion too.</p>
           </div>
           <div className="csc-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -898,10 +889,7 @@ export default function CsCartAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="csc-closing csc-closing-navy">
-            CS-Cart promotions and checkout are configurable enough to help or to hurt. We change them against evidence, using the method on the{" "}
-            <Link href="/conversion-rate-optimization/">CRO page</Link>.
-          </p>
+          <p className="csc-closing csc-closing-navy">Checkout and onboarding tested using our <Link href="/conversion-rate-optimization/">CRO method</Link>.</p>
         </div>
       </section>
 
@@ -912,8 +900,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-screwdriver-wrench" center>
               Stack
             </Pill>
-            <h2>CS-Cart apps &amp; integrations</h2>
-            <p className="lead">We are vendor-neutral. The right stack is the smallest one that does the job — every extension is code to update and a contract to renew.</p>
+            <h2>Systems around a licensed marketplace</h2>
+            <p className="lead">Payments, shipping, accounting and hosting suited to your market.</p>
           </div>
           <div className="csc-stack-grid">
             {stackCards.map((c) => (
@@ -923,7 +911,7 @@ export default function CsCartAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="csc-closing">Every engagement starts with an add-on and integration audit. Across recent CS-Cart stores we have taken on, consolidation typically removes duplicate add-ons and core-file hacks with no loss of function.</p>
+          <p className="csc-closing">Liquidity beats features. Ten active vendors outrank fifty add-ons.</p>
         </div>
       </section>
 
@@ -934,8 +922,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our CS-Cart growth process</h2>
-            <p className="lead">Six steps. On CS-Cart the audit has to cover add-ons, upgrades and hosting as well as marketing, because a shipping method or a slow add-on can cap a whole storefront's conversion rate.</p>
+            <h2>Pilot vendors before public launch</h2>
+            <p className="lead">Real sellers, real products, one deep category, then breadth.</p>
           </div>
           <div className="csc-steps-grid">
             {steps.map((s) => (
@@ -946,7 +934,7 @@ export default function CsCartAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="csc-closing">The audit covers store, SEO, paid media, CRO, retention and technology together. On CS-Cart the constraint is as often configuration as it is traffic.</p>
+          <p className="csc-closing">A payout calendar sellers trust is marketing you do not have to buy.</p>
         </div>
       </section>
 
@@ -957,8 +945,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Fit
             </Pill>
-            <h2>CS-Cart services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most stores need two of these, not all eight.</p>
+            <h2>What CS-Cart does well</h2>
+            <p className="lead">Marketplace, bookings, auctions or a controlled single store.</p>
           </div>
           <div className="csc-compare-head">
             <h4>Your goal</h4>
@@ -983,8 +971,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us as your CS-Cart agency</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why marketplace founders use us</h2>
+            <p className="lead">Economics first, governance always, upgrades kept current.</p>
           </div>
           <div className="csc-why-grid">
             {whyUs.map((w, i) => (
@@ -1004,8 +992,8 @@ export default function CsCartAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>CS-Cart results &amp; case studies</h2>
-            <p className="lead">Three CS-Cart engagements with the baseline, the work and the outcome. Full write-ups on the case studies page.</p>
+            <h2>Illustrative CS-Cart scenarios</h2>
+            <p className="lead">Worked examples of typical builds. Illustrative scenarios, not named client results.</p>
           </div>
           <div className="csc-case-grid">
             {cases.map((c) => (
@@ -1070,10 +1058,7 @@ export default function CsCartAgencyPage() {
               FAQs
             </Pill>
             <h2>CS-Cart FAQs</h2>
-            <p className="lead">
-              Eight questions that come up in most CS-Cart conversations. More on{" "}
-              <Link href="/faqs/">our full FAQ page</Link>.
-            </p>
+            <p className="lead">Licence cost, Bagisto and Dokan comparisons answered. More on <Link href="/faqs/">our FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -1082,8 +1067,8 @@ export default function CsCartAgencyPage() {
       {/* 14. Final CTA */}
       <section className="section csc-page final-cta-blue csc-cta">
         <div className="container">
-          <h2>Find out what your CS-Cart store is costing you</h2>
-          <p className="lead">Book a CS-Cart audit. We will review the store, add-ons, upgrade position, hosting, integrations, SEO, paid media, conversion and retention, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Marketplace, or just software?</h2>
+          <p className="lead">Describe your vendors, commissions and first category. We will tell you whether CS-Cart Multi-Vendor fits and what liquidity will really require.</p>
           <div className="btn-row csc-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book a CS-Cart audit
