@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Sharaf DG Seller Management Agency | Gulf Electronics Marketplace Growth",
   description: "Sharaf DG seller management for electronics brands in the UAE and Gulf: marketplace onboarding readiness, English and Arabic catalogue content, promotions, fulfilment and service.",
   alternates: { canonical: "https://dazzlecommerce.com/sharaf-dg-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/sharaf-dg-seller-management/",

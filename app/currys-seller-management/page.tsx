@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Currys Seller Management Agency | UK Electronics Retail Growth",
   description: "Currys seller management for UK electronics brands: curated supplier and marketplace onboarding readiness, catalogue content, search visibility, promotions and fulfilment operations.",
   alternates: { canonical: "https://dazzlecommerce.com/currys-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/currys-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OroCommerce Agency | B2B Commerce, CRM & Marketplace Growth",
   description: "OroCommerce agency for B2B manufacturers, distributors and wholesalers: management, SEO, PPC, CRO, development and retention, with honest advice on fit.",
   alternates: { canonical: "https://dazzlecommerce.com/orocommerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/orocommerce-agency/",

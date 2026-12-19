@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Swell Agency | Swell Store Management, SEO & Growth",
   description: "Swell agency for subscription, B2B and DTC stores: management, SEO, PPC, CRO, development and retention, with honest advice on plans, themes and headless.",
   alternates: { canonical: "https://dazzlecommerce.com/swell-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/swell-agency/",

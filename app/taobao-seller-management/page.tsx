@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Taobao Seller Management Agency | China Marketplace Growth",
   description: "Taobao seller management for brands selling in China: Chinese-language storefronts, Taobao search and live commerce, Alimama advertising, shop ratings and 11.11 campaign growth.",
   alternates: { canonical: "https://dazzlecommerce.com/taobao-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/taobao-seller-management/",

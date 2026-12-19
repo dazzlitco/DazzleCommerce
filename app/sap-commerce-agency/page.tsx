@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "SAP Commerce Agency | SAP Commerce Cloud Management & Growth",
   description: "SAP Commerce agency for SAP Commerce Cloud: management, SEO, PPC, CRO, development and retention, with honest advice on licensing, upgrades and fit.",
   alternates: { canonical: "https://dazzlecommerce.com/sap-commerce-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/sap-commerce-agency/",

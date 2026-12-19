@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Vendure Agency | Headless TypeScript Commerce, SEO & Growth",
   description: "Vendure agency for headless TypeScript commerce: management, SEO, PPC, CRO, plugin development and retention, with honest advice on hosting, licensing and fit.",
   alternates: { canonical: "https://dazzlecommerce.com/vendure-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/vendure-agency/",

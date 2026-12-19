@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Target Plus Seller Management Agency | Invite-Only Marketplace Growth",
   description: "Target Plus seller management for US brands: invite-only onboarding readiness, Target.com catalogue content, search visibility, promotions and drop-ship fulfilment standards.",
   alternates: { canonical: "https://dazzlecommerce.com/target-plus-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/target-plus-seller-management/",

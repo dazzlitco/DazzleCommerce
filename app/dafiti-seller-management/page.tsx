@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Dafiti Seller Management Agency | LatAm Fashion Marketplace Growth",
   description: "Dafiti seller management for fashion brands in Latin America: curated onboarding readiness, size and fit content, seasonal collections, returns management and campaign growth.",
   alternates: { canonical: "https://dazzlecommerce.com/dafiti-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/dafiti-seller-management/",

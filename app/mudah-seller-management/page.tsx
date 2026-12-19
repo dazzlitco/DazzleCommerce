@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Mudah Seller Management Agency | Malaysia Marketplace & Classifieds Growth",
   description: "Mudah seller management for Malaysian businesses: listing quality, search visibility, category strategy across cars, property, electronics and jobs, and lead handling that converts.",
   alternates: { canonical: "https://dazzlecommerce.com/mudah-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/mudah-seller-management/",

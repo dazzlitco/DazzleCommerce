@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Swiggy Instamart Seller Management Agency | India Quick Commerce Growth",
   description: "Swiggy Instamart seller management for Indian brands: quick-commerce onboarding readiness, dark-store assortment, pack-size and pricing strategy, search visibility and promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/swiggy-instamart-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/swiggy-instamart-seller-management/",

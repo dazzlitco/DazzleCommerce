@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Linio Seller Management Agency | Latin America Marketplace Growth",
   description: "Linio seller management for brands in Latin America: Spanish catalogue content, multi-country onboarding, Cyber Day and Hot Sale campaigns, delivery and returns performance.",
   alternates: { canonical: "https://dazzlecommerce.com/linio-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/linio-seller-management/",

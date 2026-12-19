@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Zando Seller Management Agency | South Africa Fashion Marketplace",
   description: "Zando seller management for fashion brands in South Africa: marketplace onboarding readiness, catalogue and sizing content, search visibility, promotions, delivery and returns operations.",
   alternates: { canonical: "https://dazzlecommerce.com/zando-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/zando-seller-management/",

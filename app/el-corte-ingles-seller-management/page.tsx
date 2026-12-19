@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "El Corte Inglés Seller Management Agency | Spain Retail & Marketplace Growth",
   description: "El Corte Inglés seller management for brands in Spain: curated supplier and marketplace onboarding readiness, Spanish catalogue content, rebajas campaigns and premium service standards.",
   alternates: { canonical: "https://dazzlecommerce.com/el-corte-ingles-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/el-corte-ingles-seller-management/",
