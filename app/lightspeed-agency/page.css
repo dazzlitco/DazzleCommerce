@@ -1,0 +1,160 @@
+/* Page-specific CSS for /lightspeed-agency/ — split from globals.css (2026-12-19). Shared rules stay in app/globals.css. */
+
+
+/* Platform page: lsp- Lightspeed (vtex template) */
+.lsp-page.section { padding: 100px 0; }
+.lsp-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.lsp-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.lsp-page.section-soft { background: #F7F9FC; }
+.lsp-head { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-bottom: 46px; }
+.lsp-head .eyebrow { margin-bottom: 0; }
+.lsp-head h2 { margin-bottom: 0; }
+.lsp-head .lead { margin-bottom: 0; }
+.lsp-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.lsp-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.lsp-page.hero h1 { font-size: 53px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.lsp-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.lsp-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.lsp-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.lsp-hero-imgcol { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.lsp-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.lsp-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); min-width: 0; }
+.lsp-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.lsp-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.lsp-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.lsp-hero-btns { gap: 14px; margin-top: 8px; }
+.lsp-tile { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.lsp-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.lsp-tile-orange { background: #F97316; color: #FFF1E7; }
+.lsp-tile-lg { width: 56px; height: 56px; border-radius: 15px; font-size: 26px; }
+.lsp-card-head { display: flex; align-items: center; gap: 13px; }
+.lsp-card-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.lsp-card-head h3 a { color: #091325; }
+.lsp-closing { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.lsp-prob-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.lsp-prob-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 22px; text-align: left; }
+.lsp-prob-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.lsp-prob-card p { font-size: 16px; line-height: 1.65; color: #5D6675; margin-bottom: 0; }
+.lsp-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.lsp-service-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.lsp-service-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin-bottom: 0; }
+.lsp-service-card p:last-child { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.lsp-ops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.lsp-ops-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.lsp-ops-card .lsp-card-head h3 { font-size: 19px; }
+.lsp-ops-card .check-list { margin: 0; }
+.lsp-ops-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.lsp-lanes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.lsp-lane-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 28px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.lsp-lane-labels { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.lsp-lane-label-item { display: flex; align-items: center; gap: 12px; }
+.lsp-lane-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #091325; background: #fff; border: 1px solid #D9E1EE; border-radius: 999px; padding: 14px 22px; margin: 0; }
+.lsp-lane-arrow { font-size: 15px; color: #0B5BF4; }
+.lsp-lane-down { font-size: 16px; color: #0B5BF4; }
+.lsp-lane-card h3 { font-size: 26px; font-weight: 800; line-height: 1.2; letter-spacing: -.7px; color: #0D9668; margin-bottom: 0; }
+.lsp-lane-card p:last-child { font-size: 16px; line-height: 1.6; color: #5D6675; margin-bottom: 0; margin-top: 8px; }
+.lsp-build-intro { text-align: center; font-size: 17px; line-height: 1.7; color: #5D6675; margin: 0 0 32px; }
+.lsp-build-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.lsp-build-grid .check-list { margin: 0; }
+.lsp-build-grid .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.lsp-page.section.lsp-navy { background: #091325; padding: 84px 0 88px; }
+.lsp-page.section.lsp-navy h2 { color: #fff; }
+.lsp-page.section.lsp-navy .lead { color: #A9B5C8; }
+.lsp-journey { display: flex; flex-flow: row wrap; justify-content: center; align-items: center; gap: 12px; }
+.lsp-journey-item { display: flex; align-items: center; gap: 12px; }
+.lsp-journey-chip { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.35; color: #fff; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .16); border-radius: 999px; padding: 14px 22px; margin: 0; }
+.lsp-journey-arrow { font-size: 15px; color: #5D9BFF; }
+.lsp-conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.lsp-conv-card { background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .13); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.lsp-conv-card h3 { font-size: 18px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #fff; margin-bottom: 0; }
+.lsp-conv-card .check-list { margin: 0; }
+.lsp-conv-card .check-list li { font-size: 16px; line-height: 1.6; color: #B8C3D4; }
+.lsp-check-navy li::before { background: #5D9BFF; }
+.lsp-closing-navy { color: #A9B5C8; }
+.lsp-stack-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 26px; }
+.lsp-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.lsp-step-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 32px 26px; display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.lsp-step-card .lsp-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.lsp-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.lsp-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; margin-bottom: 0; }
+.lsp-compare-head { display: grid; grid-template-columns: 42fr 56fr; gap: 20px; background: #091325; border-radius: 14px 14px 0 0; padding: 16px 26px; }
+.lsp-compare-head h4 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; letter-spacing: .4px; color: #fff; margin: 0; }
+.lsp-compare-row { display: grid; grid-template-columns: 42fr 56fr; gap: 10px 20px; border: 1px solid #E6EBF3; border-top: 0; padding: 18px 26px; background: #fff; }
+.lsp-compare-row-alt { background: #F7F9FC; }
+.lsp-compare-row:last-child { border-radius: 0 0 14px 14px; }
+.lsp-compare-row h4 { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -.2px; color: #091325; margin: 0; }
+.lsp-compare-row p { font-size: 15.5px; line-height: 1.6; color: #5D6675; margin: 0; }
+.lsp-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.lsp-why-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.lsp-why-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.lsp-case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.lsp-case-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.lsp-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.lsp-case-card .lsp-case-sub { font-size: 14.5px; line-height: 1.55; color: #6B7280; margin-bottom: 0; }
+.lsp-case-card .lsp-case-label { font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 800; line-height: 1.3; letter-spacing: 1.1px; color: #0B5BF4; margin: 0; text-transform: uppercase; }
+.lsp-case-card p { font-size: 15px; line-height: 1.6; color: #5D6675; margin-bottom: 0; }
+.lsp-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 18px; padding-bottom: 4px; }
+.lsp-metric strong { display: block; font-size: 26px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; text-align: center; }
+.lsp-metric span { display: block; font-size: 12.5px; line-height: 1.35; color: #6B7280; text-align: center; }
+.lsp-case-btns { margin-top: 30px; display: flex; flex-flow: row wrap; justify-content: center; gap: 14px; }
+.lsp-page .faq-list { width: 70%; max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.lsp-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.lsp-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.lsp-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.lsp-page .faq-q:hover { color: var(--blue); }
+.lsp-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.lsp-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.lsp-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.lsp-page .faq-a p { max-width: 70ch; }
+.lsp-page.section.lsp-cta { padding-top: 90px; }
+.lsp-page.final-cta-blue h2 { color: #fff; }
+.lsp-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.lsp-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .lsp-page.section { padding: 72px 0; }
+  .lsp-page.hero { padding: 72px 0; }
+  .lsp-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .lsp-page.hero h1 { font-size: 40px; }
+  .lsp-hero-stat strong { font-size: 21px; }
+  .lsp-page.section h2 { font-size: 36px; }
+  .lsp-prob-grid, .lsp-services-grid, .lsp-ops-grid, .lsp-lanes-grid, .lsp-conv-grid, .lsp-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .lsp-stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .lsp-steps-grid, .lsp-case-grid { grid-template-columns: repeat(2, 1fr); }
+  .lsp-compare-head, .lsp-compare-row { grid-template-columns: 1fr; }
+  .lsp-page .faq-list { width: 88%; }
+  .lsp-page.section.lsp-navy { padding: 72px 0; }
+  .lsp-page.section.lsp-cta { padding: 72px 0; }
+  .lsp-page.final-cta-blue .container { padding: 44px 24px; }
+  .lsp-prob-card, .lsp-service-card, .lsp-ops-card, .lsp-lane-card, .lsp-conv-card, .lsp-step-card, .lsp-why-card, .lsp-case-card { padding: 26px 24px; }
+}
+@media (max-width: 767px) {
+  .lsp-page.section { padding: 56px 0; }
+  .lsp-page.hero { padding: 56px 0; }
+  .lsp-page.hero h1 { font-size: 32px; }
+  .lsp-page.hero .lead { font-size: 18px; }
+  .lsp-hero-stats { margin-top: -30px; }
+  .lsp-hero-stat strong { font-size: 20px; }
+  .lsp-hero-stat strong + span { font-size: 15px; }
+  .lsp-page.section h2 { font-size: 30px; }
+  .lsp-page.section .lead { font-size: 16px; }
+  .lsp-prob-grid, .lsp-services-grid, .lsp-ops-grid, .lsp-lanes-grid, .lsp-stack-grid, .lsp-steps-grid, .lsp-case-grid, .lsp-why-grid { grid-template-columns: 1fr; }
+  .lsp-conv-grid { grid-template-columns: 1fr; }
+  .lsp-build-grid { grid-template-columns: 1fr; }
+  .lsp-compare-head h4 { font-size: 13px; }
+  .lsp-compare-row h4 { font-size: 15px; }
+  .lsp-compare-row p { font-size: 15px; }
+  .lsp-closing { font-size: 15px; }
+  .lsp-journey { flex-direction: column; }
+  .lsp-journey-item { flex-direction: column; gap: 12px; }
+  .lsp-journey-arrow { transform: rotate(90deg); }
+  .lsp-page .faq-list { width: 100%; }
+  .lsp-page.section.lsp-navy { padding: 56px 0; }
+  .lsp-page.section.lsp-cta { padding: 56px 0; }
+}
+.lsp-card-img { width: 100%; height: 150px; object-fit: cover; border-radius: 14px; display: block; }
+.lsp-lane-img { width: 100%; height: 160px; object-fit: cover; border-radius: 14px; display: block; margin-bottom: 10px; }
+.lsp-build-img { width: 100%; height: 320px; object-fit: cover; border-radius: 22px; display: block; margin: 0 0 32px; }
+.lsp-case-img { width: 100%; height: 180px; object-fit: cover; border-radius: 14px; display: block; }
+@media (max-width: 767px) {
+  .lsp-build-img { height: 200px; }
+}
