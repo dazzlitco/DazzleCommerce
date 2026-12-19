@@ -1,0 +1,156 @@
+/* Page-specific CSS for /ecommerce-virtual-assistant/ — adapted from the eCommerce SEO service page, re-prefixed .ecvas-. Shared rules stay in app/globals.css. */
+
+.ecvas-page.section { padding: 100px 0; }
+.ecvas-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.ecvas-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.ecvas-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.ecvas-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.ecvas-page.hero h1 { font-size: 54px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.ecvas-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.ecvas-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.ecvas-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.ecvas-hero-imgcol { display: flex; flex-direction: column; gap: 18px; }
+.ecvas-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.ecvas-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); }
+.ecvas-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.ecvas-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.ecvas-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.ecvas-hero-btns { gap: 14px; margin-top: 8px; }
+.ecvas-icon-tile { width: 56px; height: 56px; border-radius: 15px; display: inline-flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+.ecvas-icon-tile-sm { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.ecvas-tile-orange { background: #F97316; color: #FFF1E7; }
+.ecvas-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.ecvas-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; display: flex; flex-direction: column; text-align: left; }
+.ecvas-card p { margin-bottom: 0; }
+.ecvas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.ecvas-iconbox-card { padding: 32px; }
+.ecvas-iconbox-card .ecvas-icon-tile { margin-bottom: 22px; }
+.ecvas-iconbox-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.ecvas-iconbox-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+.ecvas-serv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 32px; }
+.ecvas-serv-card { padding: 26px 24px; gap: 11px; }
+.ecvas-serv-head { display: flex; align-items: center; gap: 13px; }
+.ecvas-serv-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.ecvas-serv-card p { font-size: 15px; line-height: 1.6; color: #5D6675; }
+.ecvas-serv-close { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.ecvas-process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.ecvas-step-card { padding: 32px 26px; gap: 9px; }
+.ecvas-step-card .ecvas-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.ecvas-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.ecvas-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; }
+.ecvas-funnel-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.ecvas-funnel-card { padding: 26px 24px; gap: 11px; }
+.ecvas-funnel-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin: 0; }
+.ecvas-funnel-card h3 { font-size: 20px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.ecvas-funnel-card p { font-size: 15px; line-height: 1.6; color: #6B7280; }
+.ecvas-funnel-card .check-list { margin: 0; }
+.ecvas-funnel-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.ecvas-scope-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.ecvas-scope-card { padding: 26px 24px; gap: 14px; }
+.ecvas-scope-head { display: flex; align-items: center; gap: 13px; }
+.ecvas-scope-head h3 { font-size: 20px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.ecvas-scope-card .check-list { margin: 0; }
+.ecvas-scope-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.ecvas-plat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.ecvas-plat-card { padding: 28px 22px; gap: 12px; align-items: center; }
+.ecvas-plat-logo { display: flex; }
+.ecvas-plat-card h3 { font-size: 17px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin-bottom: 0; text-align: center; }
+.ecvas-plat-card p { font-size: 14.5px; line-height: 1.6; color: #6B7280; text-align: center; }
+.ecvas-plat-close { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.ecvas-why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.ecvas-proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.ecvas-case-card { padding: 26px 26px 32px; gap: 8px; }
+.ecvas-case-img { width: 100%; border-radius: 14px; }
+.ecvas-case-label { display: block; font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 700; line-height: 1.4; letter-spacing: 1.2px; color: #6B7280; margin: 0; }
+.ecvas-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.28; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.ecvas-case-card h3 a { color: #091325; }
+.ecvas-case-sector { font-size: 14px; line-height: 1.5; color: #6B7280; }
+.ecvas-case-problem, .ecvas-case-strategy { font-size: 15.5px; line-height: 1.66; color: #5D6675; }
+.ecvas-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.ecvas-case-metric { display: flex; flex-direction: column; gap: 2px; }
+.ecvas-case-metric strong { font-size: 23px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; }
+.ecvas-case-metric span { font-size: 13px; font-weight: 500; line-height: 1.4; color: #6B7280; }
+.ecvas-case-card .btn-row { margin-top: 0; }
+.btn-row.ecvas-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
+.ecvas-proof-disclaimer { max-width: 740px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.ecvas-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.ecvas-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.ecvas-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.ecvas-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.ecvas-page .faq-q:hover { color: var(--blue); }
+.ecvas-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.ecvas-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.ecvas-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.ecvas-page .faq-a p { max-width: 70ch; }
+.ecvas-faq-guide { margin: 30px 0 0; text-align: center; font-size: 16px; line-height: 1.7; color: #5D6675; }
+.ecvas-page.section.ecvas-cta { padding-top: 90px; }
+.ecvas-page.final-cta-blue h2 { color: #fff; }
+.ecvas-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.ecvas-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .ecvas-page.section { padding: 72px 0; }
+  .ecvas-page.hero { padding: 72px 0; }
+  .ecvas-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .ecvas-page.hero h1 { font-size: 40px; }
+  .ecvas-hero-stat strong { font-size: 21px; }
+  .ecvas-page.section h2 { font-size: 36px; }
+  .ecvas-grid, .ecvas-serv-grid, .ecvas-funnel-grid, .ecvas-scope-grid, .ecvas-plat-grid, .ecvas-process-grid, .ecvas-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .ecvas-proof-grid { grid-template-columns: 1fr; }
+  .ecvas-iconbox-card, .ecvas-serv-card, .ecvas-step-card, .ecvas-funnel-card, .ecvas-scope-card, .ecvas-plat-card, .ecvas-case-card { padding: 26px 24px; }
+  .ecvas-serv-head h3 { font-size: 17px; }
+  .ecvas-funnel-num { font-size: 13px; }
+  .ecvas-funnel-card h3 { font-size: 19px; }
+  .ecvas-scope-head h3 { font-size: 19px; }
+  .ecvas-case-card h3 { font-size: 20px; }
+  .ecvas-case-metric strong { font-size: 21px; }
+  .ecvas-page.final-cta-blue .container { padding: 44px 24px; }
+  .ecvas-page .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .ecvas-page.section { padding: 56px 0; }
+  .ecvas-page.hero { padding: 56px 0; }
+  .ecvas-page.hero h1 { font-size: 33px; }
+  .ecvas-page.hero .lead { font-size: 18px; }
+  .ecvas-hero-stats { margin-top: -30px; }
+  .ecvas-hero-stat strong { font-size: 20px; }
+  .ecvas-hero-stat strong + span { font-size: 15px; }
+  .ecvas-page.section h2 { font-size: 30px; }
+  .ecvas-page.section .lead { font-size: 16px; }
+  .ecvas-grid, .ecvas-serv-grid, .ecvas-funnel-grid, .ecvas-scope-grid, .ecvas-plat-grid, .ecvas-process-grid, .ecvas-why-grid, .ecvas-proof-grid { grid-template-columns: 1fr; }
+  .ecvas-serv-head h3 { font-size: 16px; }
+  .ecvas-serv-close { font-size: 15px; }
+  .ecvas-step-card h3 { font-size: 18px; }
+  .ecvas-step-card p { font-size: 15px; }
+  .ecvas-funnel-num { font-size: 12px; }
+  .ecvas-funnel-card h3 { font-size: 18px; }
+  .ecvas-scope-head h3 { font-size: 18px; }
+  .ecvas-plat-card h3 { font-size: 16px; }
+  .ecvas-plat-card p { font-size: 15px; }
+  .ecvas-plat-close { font-size: 15px; }
+  .ecvas-case-card h3 { font-size: 19px; }
+  .ecvas-case-sector { font-size: 15px; }
+  .ecvas-case-problem, .ecvas-case-strategy { font-size: 15px; }
+  .ecvas-case-label { font-size: 11px; }
+  .ecvas-case-metric strong { font-size: 20px; }
+  .ecvas-case-metric span { font-size: 12px; }
+  .ecvas-proof-disclaimer { font-size: 15px; }
+  .ecvas-faq-guide { font-size: 15px; }
+  .ecvas-page .faq-list { width: 100%; }
+}
+
+/* Additions for this page: intro split, service-card images. */
+.ecvas-intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 52px; align-items: center; }
+.ecvas-page.section h2.ecvas-intro-h2 { text-align: left; margin-bottom: 18px; }
+.ecvas-intro-p { font-size: 16.5px; line-height: 1.72; color: #5D6675; margin-bottom: 16px; }
+.ecvas-serv-grid { grid-template-columns: repeat(3, 1fr); }
+.ecvas-serv-img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; }
+.ecvas-case-img { height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.ecvas-iconbox-card .check-list { margin: 14px 0 0; }
+.ecvas-iconbox-card .check-list li { font-size: 15.5px; line-height: 1.6; color: #5D6675; }
+@media (max-width: 1024px) {
+  .ecvas-intro-grid { grid-template-columns: 1fr; gap: 32px; }
+  .ecvas-serv-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 767px) {
+  .ecvas-serv-grid { grid-template-columns: 1fr; }
+}
