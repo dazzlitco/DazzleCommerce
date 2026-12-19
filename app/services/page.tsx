@@ -285,6 +285,65 @@ const platformDetails: { title: string; body: string; key: PlatformLogoKey }[] =
   },
 ];
 
+const specialist = [
+  {
+    title: "Shopify SEO Agency",
+    href: "/shopify-seo-agency/",
+    body: "Collection and product SEO, technical fixes, schema and content for stores that want organic revenue, not just rankings.",
+    icon: "fa-solid fa-magnifying-glass-chart",
+    tint: { background: "#dcfce7", color: "#16a34a" },
+  },
+  {
+    title: "Shopify Development Services",
+    href: "/shopify-development-services/",
+    body: "Themes, store builds, migrations, speed and integrations, from developers who also have to run growth on what they ship.",
+    icon: "fa-solid fa-code",
+    tint: { background: "#dbeafe", color: "#0B5BF4" },
+  },
+  {
+    title: "Shopify Plus Agency",
+    href: "/shopify-plus-agency/",
+    body: "Plus development, checkout, B2B, international stores and migrations, with an honest view on fit and scope before you commit.",
+    icon: "fa-solid fa-store",
+    tint: { background: "#ede9fe", color: "#7c3aed" },
+  },
+  {
+    title: "Amazon SEO Services",
+    href: "/amazon-seo-services/",
+    body: "Keyword research, listing copywriting, backend terms, A+ Content and storefronts, run by the team that manages the whole account.",
+    icon: "fa-solid fa-magnifying-glass",
+    tint: { background: "#ffedd5", color: "#ea580c" },
+  },
+  {
+    title: "Amazon PPC Agency",
+    href: "/amazon-ppc-agency/",
+    body: "Sponsored Products, Brands and Display structured, pruned and reported against margin rather than ACoS in isolation.",
+    icon: "fa-solid fa-rectangle-ad",
+    tint: { background: "#ffedd5", color: "#ea580c" },
+  },
+  {
+    title: "Amazon Listing Optimization",
+    href: "/amazon-listing-optimization/",
+    body: "Titles, images, bullets, A+ Content and backend keywords built to earn the click first, then convert it.",
+    icon: "fa-solid fa-list-check",
+    tint: { background: "#dbeafe", color: "#0B5BF4" },
+  },
+  {
+    title: "Amazon Virtual Assistant",
+    href: "/amazon-virtual-assistant/",
+    body: "Seller Central operations, listings, cases, inventory support and reporting, run by a managed team rather than a lone freelancer.",
+    icon: "fa-solid fa-headset",
+    tint: { background: "#dcfce7", color: "#16a34a" },
+  },
+  {
+    title: "Google Shopping Agency",
+    href: "/google-shopping-agency/",
+    body: "Feed quality, Merchant Center, Performance Max and Shopping campaigns, managed around margin rather than clicks.",
+    icon: "fa-solid fa-cart-shopping",
+    tint: { background: "#ede9fe", color: "#7c3aed" },
+  },
+];
+
 const whyChoose = [
   "Senior strategist ownership from first call through to renewal",
   "Contribution margin reported next to ROAS on every dashboard",
@@ -536,8 +595,35 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      {/* 8b. Specialist services (SEMrush Phase 2) — sub-services under the
+          core disciplines above, each with its own page. */}
+      <section className="section section-soft" id="specialist">
+        <div className="container">
+          <Pill icon="fa-solid fa-bullseye" center>Specialist Services</Pill>
+          <h2 className="center">When the problem is one channel, go straight to it</h2>
+          <p className="lead center">
+            The disciplines above are how we run a whole store. These are the
+            specialist pages for brands who already know where it hurts —
+            Shopify search, Amazon advertising, the product feed.
+          </p>
+          <div className="card-grid card-grid-4">
+            {specialist.map((s) => (
+              <article className="card" key={s.href}>
+                <span className="card-icon" style={s.tint}>
+                  <i className={s.icon} aria-hidden="true" />
+                </span>
+                <h3>
+                  <Link href={s.href}>{s.title}</Link>
+                </h3>
+                <p>{s.body}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 9. Service FAQs */}
-      <section className="section section-soft">
+      <section className="section">
         <div className="container center">
           <Pill icon="fa-solid fa-circle-question" center>Service FAQs</Pill>
           <h2>Practical questions before you commit</h2>

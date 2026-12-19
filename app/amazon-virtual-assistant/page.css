@@ -1,0 +1,156 @@
+/* Page-specific CSS for /amazon-virtual-assistant/ — adapted from the /ecommerce-seo/ service-page design, re-prefixed amzva- (grep-verified free). Shared rules stay in app/globals.css. */
+
+.amzva-page.section { padding: 100px 0; }
+.amzva-page.section h2 { font-size: 44px; font-weight: 800; line-height: 1.15; letter-spacing: -1px; color: #091325; text-align: center; }
+.amzva-page.section .lead { font-size: 17px; line-height: 1.7; color: #5D6675; max-width: none; text-align: center; }
+.amzva-page.hero { padding: 86px 0 90px; background: #F7F9FC; }
+.amzva-page.hero .hero-grid { grid-template-columns: 55% 40%; gap: 52px; }
+.amzva-page.hero h1 { font-size: 54px; font-weight: 800; line-height: 1.1; letter-spacing: -1.8px; color: #091325; text-align: left; }
+.amzva-page.hero .lead { font-size: 19px; line-height: 1.68; color: #5D6675; max-width: 660px; text-align: left; }
+.amzva-page.hero .hero-img { box-shadow: 0 18px 44px -12px rgb(9 19 37 / .22); }
+.amzva-page.hero .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.amzva-hero-imgcol { display: flex; flex-direction: column; gap: 18px; }
+.amzva-hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: -42px; padding: 0 10px; position: relative; z-index: 2; }
+.amzva-hero-stat { display: flex; align-items: center; gap: 11px; background: #fff; border: 1px solid #E6EBF3; border-radius: 14px; padding: 14px; box-shadow: 0 8px 24px -6px rgb(9 19 37 / .14); }
+.amzva-hero-stat-icon { flex-shrink: 0; width: 33px; height: 33px; border-radius: 10px; background: #0B5BF4; color: #EFF4FD; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+.amzva-hero-stat strong { display: block; font-size: 23px; font-weight: 800; line-height: 1.05; letter-spacing: -.9px; color: #0B5BF4; }
+.amzva-hero-stat strong + span { display: block; font-size: 12.5px; line-height: 1.35; color: #5D6675; }
+.btn-row.amzva-hero-btns { gap: 14px; margin-top: 8px; }
+.amzva-icon-tile { width: 56px; height: 56px; border-radius: 15px; display: inline-flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+.amzva-icon-tile-sm { width: 46px; height: 46px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.amzva-tile-orange { background: #F97316; color: #FFF1E7; }
+.amzva-tile-blue { background: #0B5BF4; color: #EFF4FD; }
+.amzva-card { background: #fff; border: 1px solid #E6EBF3; border-radius: 22px; display: flex; flex-direction: column; text-align: left; }
+.amzva-card p { margin-bottom: 0; }
+.amzva-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.amzva-iconbox-card { padding: 32px; }
+.amzva-iconbox-card .amzva-icon-tile { margin-bottom: 22px; }
+.amzva-iconbox-card h3 { font-size: 21px; font-weight: 800; line-height: 1.3; letter-spacing: -.4px; color: #091325; margin-bottom: 11px; }
+.amzva-iconbox-card p { font-size: 16px; line-height: 1.65; color: #5D6675; }
+.amzva-serv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 32px; }
+.amzva-serv-card { padding: 26px 24px; gap: 11px; }
+.amzva-serv-head { display: flex; align-items: center; gap: 13px; }
+.amzva-serv-head h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.amzva-serv-card p { font-size: 15px; line-height: 1.6; color: #5D6675; }
+.amzva-serv-close { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.amzva-process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.amzva-step-card { padding: 32px 26px; gap: 9px; }
+.amzva-step-card .amzva-step-num { background: #0B5BF4; color: #fff; font-size: 17px; font-weight: 800; line-height: 1; width: 46px; min-height: 46px; border-radius: 13px; box-shadow: 0 10px 26px -6px rgb(11 91 244 / .42); display: flex; align-items: center; justify-content: center; align-self: flex-start; margin: 0 0 8px; }
+.amzva-step-card h3 { font-size: 19px; font-weight: 800; line-height: 1.3; letter-spacing: -.3px; color: #091325; margin-bottom: 0; }
+.amzva-step-card p { font-size: 15px; line-height: 1.62; color: #5D6675; }
+.amzva-funnel-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.amzva-funnel-card { padding: 26px 24px; gap: 11px; }
+.amzva-funnel-num { font-family: "DM Sans", sans-serif; font-size: 13px; font-weight: 800; line-height: 1.2; letter-spacing: 1px; color: #0B5BF4; margin: 0; }
+.amzva-funnel-card h3 { font-size: 20px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.amzva-funnel-card p { font-size: 15px; line-height: 1.6; color: #6B7280; }
+.amzva-funnel-card .check-list { margin: 0; }
+.amzva-funnel-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.amzva-scope-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 32px; }
+.amzva-scope-card { padding: 26px 24px; gap: 14px; }
+.amzva-scope-head { display: flex; align-items: center; gap: 13px; }
+.amzva-scope-head h3 { font-size: 20px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.amzva-scope-card .check-list { margin: 0; }
+.amzva-scope-card .check-list li { font-size: 16px; line-height: 1.6; color: #5D6675; }
+.amzva-plat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 32px; }
+.amzva-plat-card { padding: 28px 22px; gap: 12px; align-items: center; }
+.amzva-plat-logo { display: flex; }
+.amzva-plat-card h3 { font-size: 17px; font-weight: 800; line-height: 1.35; letter-spacing: -.3px; color: #091325; margin-bottom: 0; text-align: center; }
+.amzva-plat-card p { font-size: 14.5px; line-height: 1.6; color: #6B7280; text-align: center; }
+.amzva-plat-close { margin-top: 30px; text-align: center; font-size: 15.5px; line-height: 1.7; color: #6B7280; }
+.amzva-why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.amzva-proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 32px; }
+.amzva-case-card { padding: 26px 26px 32px; gap: 8px; }
+.amzva-case-img { width: 100%; border-radius: 14px; }
+.amzva-case-label { display: block; font-family: "DM Sans", sans-serif; font-size: 11.5px; font-weight: 700; line-height: 1.4; letter-spacing: 1.2px; color: #6B7280; margin: 0; }
+.amzva-case-card h3 { font-size: 21px; font-weight: 800; line-height: 1.28; letter-spacing: -.5px; color: #091325; margin-bottom: 0; }
+.amzva-case-card h3 a { color: #091325; }
+.amzva-case-sector { font-size: 14px; line-height: 1.5; color: #6B7280; }
+.amzva-case-problem, .amzva-case-strategy { font-size: 15.5px; line-height: 1.66; color: #5D6675; }
+.amzva-case-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.amzva-case-metric { display: flex; flex-direction: column; gap: 2px; }
+.amzva-case-metric strong { font-size: 23px; font-weight: 800; line-height: 1.1; letter-spacing: -.8px; color: #0D9668; }
+.amzva-case-metric span { font-size: 13px; font-weight: 500; line-height: 1.4; color: #6B7280; }
+.amzva-case-card .btn-row { margin-top: 0; }
+.btn-row.amzva-proof-links { margin-top: 34px; justify-content: center; gap: 14px; }
+.amzva-proof-disclaimer { max-width: 740px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.amzva-page .faq-list { width: 70%; max-width: 880px; margin: 32px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.amzva-page .faq-item { margin-bottom: 0; border-color: #E6EBF3; border-radius: 16px; }
+.amzva-page .faq-item.open { border-color: #B7CEFB; box-shadow: 0 2px 4px rgb(9 19 37 / .05), 0 4px 10px rgb(9 19 37 / .04); }
+.amzva-page .faq-q { padding: 22px 26px; gap: 20px; font-size: 17px; line-height: 1.45; color: #091325; align-items: flex-start; }
+.amzva-page .faq-q:hover { color: var(--blue); }
+.amzva-page .faq-q .faq-toggle { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; border-radius: 50%; background: #EFF4FD; color: var(--blue); font-size: 15px; line-height: 1; margin-top: 1px; transition: transform .28s ease, background-color .22s ease, color .22s ease; }
+.amzva-page .faq-item.open .faq-toggle { transform: rotate(45deg); background: var(--blue); color: #fff; }
+.amzva-page .faq-a { padding: 0 26px 24px; font-size: 16px; line-height: 1.72; color: #5D6675; }
+.amzva-page .faq-a p { max-width: 70ch; }
+.amzva-faq-guide { margin: 30px 0 0; text-align: center; font-size: 16px; line-height: 1.7; color: #5D6675; }
+.amzva-page.section.amzva-cta { padding-top: 90px; }
+.amzva-page.final-cta-blue h2 { color: #fff; }
+.amzva-page.final-cta-blue .lead { color: #CFE0FE; max-width: 640px; }
+.btn-row.amzva-cta-btns { gap: 16px; margin-top: 16px; }
+@media (max-width: 1024px) {
+  .amzva-page.section { padding: 72px 0; }
+  .amzva-page.hero { padding: 72px 0; }
+  .amzva-page.hero .hero-grid { grid-template-columns: 1fr; }
+  .amzva-page.hero h1 { font-size: 40px; }
+  .amzva-hero-stat strong { font-size: 21px; }
+  .amzva-page.section h2 { font-size: 36px; }
+  .amzva-grid, .amzva-serv-grid, .amzva-funnel-grid, .amzva-scope-grid, .amzva-plat-grid, .amzva-process-grid, .amzva-why-grid { grid-template-columns: repeat(2, 1fr); }
+  .amzva-proof-grid { grid-template-columns: 1fr; }
+  .amzva-iconbox-card, .amzva-serv-card, .amzva-step-card, .amzva-funnel-card, .amzva-scope-card, .amzva-plat-card, .amzva-case-card { padding: 26px 24px; }
+  .amzva-serv-head h3 { font-size: 17px; }
+  .amzva-funnel-num { font-size: 13px; }
+  .amzva-funnel-card h3 { font-size: 19px; }
+  .amzva-scope-head h3 { font-size: 19px; }
+  .amzva-case-card h3 { font-size: 20px; }
+  .amzva-case-metric strong { font-size: 21px; }
+  .amzva-page.final-cta-blue .container { padding: 44px 24px; }
+  .amzva-page .faq-list { width: 88%; }
+}
+@media (max-width: 767px) {
+  .amzva-page.section { padding: 56px 0; }
+  .amzva-page.hero { padding: 56px 0; }
+  .amzva-page.hero h1 { font-size: 33px; }
+  .amzva-page.hero .lead { font-size: 18px; }
+  .amzva-hero-stats { margin-top: -30px; }
+  .amzva-hero-stat strong { font-size: 20px; }
+  .amzva-hero-stat strong + span { font-size: 15px; }
+  .amzva-page.section h2 { font-size: 30px; }
+  .amzva-page.section .lead { font-size: 16px; }
+  .amzva-grid, .amzva-serv-grid, .amzva-funnel-grid, .amzva-scope-grid, .amzva-plat-grid, .amzva-process-grid, .amzva-why-grid, .amzva-proof-grid { grid-template-columns: 1fr; }
+  .amzva-serv-head h3 { font-size: 16px; }
+  .amzva-serv-close { font-size: 15px; }
+  .amzva-step-card h3 { font-size: 18px; }
+  .amzva-step-card p { font-size: 15px; }
+  .amzva-funnel-num { font-size: 12px; }
+  .amzva-funnel-card h3 { font-size: 18px; }
+  .amzva-scope-head h3 { font-size: 18px; }
+  .amzva-plat-card h3 { font-size: 16px; }
+  .amzva-plat-card p { font-size: 15px; }
+  .amzva-plat-close { font-size: 15px; }
+  .amzva-case-card h3 { font-size: 19px; }
+  .amzva-case-sector { font-size: 15px; }
+  .amzva-case-problem, .amzva-case-strategy { font-size: 15px; }
+  .amzva-case-label { font-size: 11px; }
+  .amzva-case-metric strong { font-size: 20px; }
+  .amzva-case-metric span { font-size: 12px; }
+  .amzva-proof-disclaimer { font-size: 15px; }
+  .amzva-faq-guide { font-size: 15px; }
+  .amzva-page .faq-list { width: 100%; }
+}
+
+/* image cards, intro prose and related links for this page */
+.amzva-incl-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 32px; }
+.amzva-incl-card { overflow: hidden; }
+.amzva-incl-card img { width: 100%; height: 168px; object-fit: cover; display: block; }
+.amzva-incl-body { padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.amzva-incl-body h3 { font-size: 18px; font-weight: 800; line-height: 1.28; letter-spacing: -.4px; color: #091325; margin-bottom: 0; }
+.amzva-incl-body p { font-size: 15px; line-height: 1.62; color: #5D6675; }
+.amzva-prose { max-width: 880px; margin: 28px auto 0; }
+.amzva-prose p { font-size: 16.5px; line-height: 1.75; color: #5D6675; margin-bottom: 16px; }
+.amzva-related { max-width: 880px; margin: 34px auto 0; text-align: center; font-size: 15.5px; line-height: 1.9; color: #6B7280; }
+.amzva-related a { font-weight: 700; }
+.amzva-note { max-width: 780px; margin: 28px auto 0; text-align: center; font-size: 14px; line-height: 1.7; color: #6B7280; }
+.amzva-watch { margin: 4px 0 0; }
+.amzva-watch li { font-size: 15px; line-height: 1.6; color: #5D6675; }
+@media (max-width: 1024px) { .amzva-incl-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 767px) { .amzva-incl-grid { grid-template-columns: 1fr; } .amzva-incl-card img { height: 200px; } }

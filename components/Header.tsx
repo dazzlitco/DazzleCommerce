@@ -710,6 +710,9 @@ const FLAG_ICONS: Record<string, React.ReactNode> = {
   ),
 };
 
+/* Los Angeles: US flag icon entry, newly added for the locations megamenu (it had no LA icon before). */
+FLAG_ICONS["Los Angeles"] = FLAG_ICONS["United States"];
+
 function FlagIcon({ label }: { label: string }) {
   return (
     <svg className="mega-flag-icon" viewBox="0 0 44 32" aria-hidden="true" preserveAspectRatio="none">
@@ -1075,7 +1078,7 @@ export default function Header() {
               <div className="mega-shell">
                 <div className="mega-cols">
                   <p className="mega-head">Markets we serve</p>
-                  {chunk(locationsLinks, [4, 4, 4]).map((links, i) => (
+                  {chunk(locationsLinks, [5, 4, 4]).map((links, i) => (
                     <MegaCol key={i} groups={[{ links }]} />
                   ))}
                 </div>

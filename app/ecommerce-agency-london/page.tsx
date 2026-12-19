@@ -602,6 +602,10 @@ export default function LondonAgencyPage() {
             The same team runs all nine, so the delivery promise on the
             product page, the ad that drove the visit and the email that
             follows the order are never written by three different agencies.
+            If Shopify is the whole question, our{" "}
+            <Link href="/shopify-agency-london/">Shopify agency in London</Link>{" "}
+            page covers store design, development, Shopify SEO and conversion
+            work for London brands in full.
           </p>
         </div>
       </section>

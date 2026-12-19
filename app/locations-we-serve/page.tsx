@@ -170,6 +170,32 @@ const locations = [
     linkText: "See our London page",
   },
   {
+    name: "Shopify in London",
+    body: "A dedicated Shopify practice for London brands: store design and development, Shopify SEO and conversion work, run remotely around UK working hours.",
+    cities: "London · Shopify · Shopify Plus · WooCommerce migrations",
+    bullets: [
+      "Shopify design, builds and replatforming",
+      "Shopify SEO for collections and products",
+      "CRO, paid media and retention",
+      "UK delivery and returns built into the store",
+    ],
+    href: "/shopify-agency-london/",
+    linkText: "See our Shopify Agency London page",
+  },
+  {
+    name: "Los Angeles",
+    body: "A dense, creative and expensive market where paid media costs punish weak stores. Search, Shopping and marketplace growth planned around Pacific hours.",
+    cities: "Los Angeles · Orange County · San Diego · San Francisco",
+    bullets: [
+      "eCommerce SEO and Google Shopping",
+      "Shopify and Shopify Plus growth",
+      "Amazon and Walmart marketplace management",
+      "CRO and retention against high acquisition costs",
+    ],
+    href: "/ecommerce-agency-los-angeles/",
+    linkText: "See our Los Angeles page",
+  },
+  {
     name: "Middle East & North Africa",
     body: "A region, not a market. Country-by-country planning, Arabic localisation and the payment behaviour that decides what actually gets banked.",
     cities: "Cairo · Casablanca · Amman · Riyadh · Dubai",

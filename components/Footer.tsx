@@ -42,6 +42,8 @@ const footerLocationsLinks = [
   { label: "United States", href: "/ecommerce-agency-usa/" },
   { label: "United Kingdom", href: "/ecommerce-agency-uk/" },
   { label: "London", href: "/ecommerce-agency-london/" },
+  { label: "Shopify Agency London", href: "/shopify-agency-london/" },
+  { label: "Los Angeles", href: "/ecommerce-agency-los-angeles/" },
   { label: "Canada", href: "/ecommerce-agency-canada/" },
   { label: "Australia", href: "/ecommerce-agency-australia/" },
   { label: "India", href: "/ecommerce-agency-india/" },
@@ -51,6 +53,20 @@ const footerLocationsLinks = [
   { label: "Asia Pacific", href: "/international-ecommerce-expansion/" },
   { label: "Southeast Asia", href: "/international-ecommerce-expansion/" },
   { label: "Latin America", href: "/international-ecommerce-expansion/" },
+];
+
+/* Specialist sub-service pages (SEMrush Phase 2). The 13 core services in
+   servicesLinks drive the megamenu; these sit under them in the footer and
+   on the /services/ hub rather than bloating the dropdown. */
+const footerSpecialistLinks = [
+  { label: "Shopify SEO Agency", href: "/shopify-seo-agency/" },
+  { label: "Shopify Development Services", href: "/shopify-development-services/" },
+  { label: "Shopify Plus Agency", href: "/shopify-plus-agency/" },
+  { label: "Amazon SEO Services", href: "/amazon-seo-services/" },
+  { label: "Amazon PPC Agency", href: "/amazon-ppc-agency/" },
+  { label: "Amazon Listing Optimization", href: "/amazon-listing-optimization/" },
+  { label: "Amazon Virtual Assistant", href: "/amazon-virtual-assistant/" },
+  { label: "Google Shopping Agency", href: "/google-shopping-agency/" },
 ];
 
 const legalLinks = [
@@ -162,6 +178,11 @@ export default function Footer() {
                   <Link prefetch={false} href={l.href}>
                     {l.label === "Development & Technology" ? "Development & Tech" : l.label}
                   </Link>
+                </li>
+              ))}
+              {footerSpecialistLinks.map((l) => (
+                <li key={l.href}>
+                  <Link prefetch={false} href={l.href}>{l.label}</Link>
                 </li>
               ))}
               <li>

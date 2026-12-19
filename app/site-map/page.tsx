@@ -79,6 +79,14 @@ const groups: SitemapGroup[] = [
       { title: "Product Photography", href: "/ecommerce-product-photography/", desc: "Catalogue, lifestyle, 360 and fit imagery, shot to channel specs" },
       { title: "eCommerce App Development", href: "/ecommerce-app-development/", desc: "Shopping apps, progressive web apps and private platform apps" },
       { title: "eCommerce Web Design", href: "/ecommerce-web-design/", desc: "UX research, templates, design systems and accessibility" },
+      { title: "Shopify SEO Agency", href: "/shopify-seo-agency/", desc: "Collection and product SEO, technical fixes, schema and content for Shopify stores" },
+      { title: "Shopify Development Services", href: "/shopify-development-services/", desc: "Themes, store builds, migrations, speed and integrations" },
+      { title: "Shopify Plus Agency", href: "/shopify-plus-agency/", desc: "Plus development, checkout, B2B, international stores and migrations" },
+      { title: "Amazon SEO Services", href: "/amazon-seo-services/", desc: "Keyword research, listing copywriting, backend terms, A+ and storefronts" },
+      { title: "Amazon PPC Agency", href: "/amazon-ppc-agency/", desc: "Sponsored Products, Brands and Display structured around margin" },
+      { title: "Amazon Listing Optimization", href: "/amazon-listing-optimization/", desc: "Titles, images, bullets, A+ Content and backend keywords" },
+      { title: "Amazon Virtual Assistant", href: "/amazon-virtual-assistant/", desc: "Seller Central operations, listings, cases, inventory support and reporting" },
+      { title: "Google Shopping Agency", href: "/google-shopping-agency/", desc: "Feed quality, Merchant Center, Performance Max and Shopping campaigns" },
       { title: "Platforms We Support", href: "/platforms/", desc: "All 484 store platforms and marketplaces, each with its own page" },
     ],
   },
@@ -117,6 +125,8 @@ const groups: SitemapGroup[] = [
       { title: "eCommerce Agency APAC", href: "/international-ecommerce-expansion/", desc: "A fragmented region planned market by market" },
       { title: "eCommerce Agency Southeast Asia", href: "/international-ecommerce-expansion/", desc: "Shopee, Lazada, TikTok Shop and live commerce" },
       { title: "eCommerce Agency Latin America", href: "/international-ecommerce-expansion/", desc: "Marketplace-led growth and instalment payments" },
+      { title: "Shopify Agency London", href: "/shopify-agency-london/", desc: "Shopify design, development, SEO, CRO and retention for London brands" },
+      { title: "eCommerce Agency Los Angeles", href: "/ecommerce-agency-los-angeles/", desc: "SEO, paid media, Shopify and marketplace growth for Los Angeles brands" },
       { title: "Locations We Serve", href: "/locations-we-serve/", desc: "Every market we work in, in one place" },
     ],
   },
@@ -780,7 +790,7 @@ export default function SiteMapPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               All Pages
             </Pill>
-            <h2 className="sm-h2">352 destinations across nine groups</h2>
+            <h2 className="sm-h2">{groups.reduce((n, g) => n + g.entries.length, 0)} destinations across nine groups</h2>
             <p className="sm-index-note">
               Human-readable version. Search engines should use the{" "}
               <Link href="/sitemap.xml">XML sitemap</Link>.

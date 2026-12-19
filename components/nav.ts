@@ -526,6 +526,7 @@ export const locationsLinks: NavLink[] = [
   { label: "Dubai & UAE", href: "/ecommerce-agency-dubai/", desc: "Amazon, Noon and Arabic" },
   { label: "India", href: "/ecommerce-agency-india/", desc: "Amazon.in, Flipkart and D2C" },
   { label: "London & UK", href: "/ecommerce-agency-london/", desc: "eCommerce SEO and Shopify" },
+  { label: "Los Angeles", href: "/ecommerce-agency-los-angeles/", desc: "SEO, PPC and marketplace growth" },
   { label: "MENA", href: "/international-ecommerce-expansion/", desc: "Localisation and payments" },
   { label: "Asia Pacific", href: "/international-ecommerce-expansion/", desc: "Fragmented and marketplace-led" },
   { label: "Southeast Asia", href: "/international-ecommerce-expansion/", desc: "Shopee, Lazada, TikTok Shop" },
