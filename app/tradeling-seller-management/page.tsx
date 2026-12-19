@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tradeling Seller Management Agency | Gulf B2B Wholesale Growth",
-  description: "Tradeling seller management for wholesale suppliers in the Gulf: B2B marketplace onboarding, verified business buyers, bulk pricing and RFQ catalogue content, logistics and trade terms.",
+  description: "Tradeling seller management for wholesale suppliers in the Gulf: B2B marketplace onboarding, verified business buyers, bulk pricing and RFQ catalogue content.",
   alternates: { canonical: "https://dazzlecommerce.com/tradeling-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/tradeling-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Tradeling Seller Management Agency | Gulf B2B Wholesale Growth",
-    description: "Tradeling seller management for wholesale suppliers in the Gulf: B2B marketplace onboarding, verified business buyers, bulk pricing and RFQ catalogue content, logistics and trade terms.",
+    description: "Tradeling seller management for wholesale suppliers in the Gulf: B2B marketplace onboarding, verified business buyers, bulk pricing and RFQ catalogue content.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Tradeling Seller Management Agency | Gulf B2B Wholesale Growth",
-    description: "Tradeling seller management for wholesale suppliers in the Gulf: B2B marketplace onboarding, verified business buyers, bulk pricing and RFQ catalogue content, logistics and trade terms.",
+    description: "Tradeling seller management for wholesale suppliers in the Gulf: B2B marketplace onboarding, verified business buyers, bulk pricing and RFQ catalogue content.",
   },
   other: {
     "twitter:label1": "Time to read",

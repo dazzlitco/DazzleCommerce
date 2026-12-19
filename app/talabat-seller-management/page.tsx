@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Talabat Partner Management Agency | MENA Food & Grocery Delivery",
-  description: "Talabat partner management for restaurants, grocers and retail brands across MENA: onboarding readiness, menu and catalogue optimization, pricing and promotions, sponsored visibility where eligible, and delivery operations.",
+  description: "Talabat partner management for restaurants, grocers and retail brands across MENA: onboarding readiness, menu and catalogue optimization, pricing.",
   alternates: { canonical: "https://dazzlecommerce.com/talabat-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/talabat-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Talabat Partner Management Agency | MENA Food & Grocery Delivery",
-    description: "Talabat partner management for restaurants, grocers and retail brands across MENA: onboarding readiness, menu and catalogue optimization, pricing and promotions, sponsored visibility where eligible, and delivery operations.",
+    description: "Talabat partner management for restaurants, grocers and retail brands across MENA: onboarding readiness, menu and catalogue optimization, pricing.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Talabat Partner Management Agency | MENA Food & Grocery Delivery",
-    description: "Talabat partner management for restaurants, grocers and retail brands across MENA: onboarding readiness, menu and catalogue optimization, pricing and promotions, sponsored visibility where eligible, and delivery operations.",
+    description: "Talabat partner management for restaurants, grocers and retail brands across MENA: onboarding readiness, menu and catalogue optimization, pricing.",
   },
   other: {
     "twitter:label1": "Time to read",

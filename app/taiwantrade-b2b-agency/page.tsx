@@ -6,69 +6,69 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Taiwantrade Agency | Taiwan Supplier Listings, TAITRA Portal & Leads",
-  description: "Taiwantrade agency services: TAITRA portal supplier profiles, product catalogues and enquiry management for Taiwan companies — trade promotion and leads, not guaranteed orders.",
+  title: "Taiwantrade Agency | TAITRA Listings for Taiwan Makers",
+  description: "Sell through Taiwantrade enquiries: TAITRA profiles for Taiwan electronics, machinery and component makers, with technical listings and lead screening.",
   alternates: { canonical: "https://dazzlecommerce.com/taiwantrade-b2b-agency/" },
   openGraph: {
     images: ogDefaultImages,
     type: "article", locale: "en_US", url: "https://dazzlecommerce.com/taiwantrade-b2b-agency/", siteName: "Dazzle Commerce",
-    title: "Taiwantrade Agency | Taiwan Supplier Listings, TAITRA Portal & Leads", description: "Taiwantrade agency services: TAITRA portal supplier profiles, product catalogues and enquiry management for Taiwan companies — trade promotion and leads, not guaranteed orders.",
+    title: "Taiwantrade Agency | TAITRA Listings for Taiwan Makers", description: "Sell through Taiwantrade enquiries: TAITRA profiles for Taiwan electronics, machinery and component makers, with technical listings and lead screening.",
   },
   twitter: {
-    card: "summary_large_image", title: "Taiwantrade Agency | Taiwan Supplier Listings, TAITRA Portal & Leads", description: "Taiwantrade agency services: TAITRA portal supplier profiles, product catalogues and enquiry management for Taiwan companies — trade promotion and leads, not guaranteed orders.",
+    card: "summary_large_image", title: "Taiwantrade Agency | TAITRA Listings for Taiwan Makers", description: "Sell through Taiwantrade enquiries: TAITRA profiles for Taiwan electronics, machinery and component makers, with technical listings and lead screening.",
   },
   other: { "twitter:label1": "Time to read", "twitter:data1": "Less than a minute" },
 };
 
-const faqs: Faq[] = [{"q": "What is Taiwantrade, exactly?", "a": "Taiwantrade is the official B2B sourcing portal operated by TAITRA, the Taiwan External Trade Development Council, to promote Taiwan's exports. Taiwan suppliers publish company profiles and product catalogues across machinery, electronics, auto parts, hardware, bicycles, medical and consumer goods, and international buyers search and send enquiries. Negotiation, contracts, payment and shipping happen directly between the two companies."}, {"q": "Who is eligible to list?", "a": "The portal exists for Taiwan companies, and registration, verification and membership terms are set by TAITRA under its current rules — generally a properly registered Taiwan business with accurate company data. We confirm eligibility before selling any catalogue work, and if your company is not a Taiwan supplier we will point you to portals that fit instead."}, {"q": "Is Taiwantrade a transactional marketplace?", "a": "No. It is trade promotion and lead generation with an official name behind it, which helps buyers trust that a supplier is real and Taiwan-based. There is no platform checkout guaranteeing payment, so samples, inspection, credit and shipping terms still need doing properly."}, {"q": "Can you guarantee enquiries or orders?", "a": "No. Buyers choose Taiwan suppliers on specification, quality, standards, MOQ, lead time, support and price. We make the catalogue findable and credible in English, qualify enquiries and follow up fast, and report qualified buyers rather than page views."}, {"q": "What does it cost in general?", "a": "Registration and basic presence have generally been accessible to eligible Taiwan companies, with membership tiers, promotional placements and wider TAITRA programmes or trade-show participation priced under current terms. We check the current package against your export markets before recommending spend."}, {"q": "How good are the leads?", "a": "Mixed, as on any open sourcing portal: genuine importers, distributors and industrial buyers alongside price-fishing, exclusivity hunters and occasional spam. We screen on company, territory, quantity and timeline — especially before discussing distribution rights or sending engineering time into a quotation."}, {"q": "Our products are technical. What do listings need?", "a": "Model numbers, the specifications buyers filter by, standards and certifications in scope, compatibility where parts are involved, options, MOQ, lead time and downloadable datasheets — in text a search can read, not only in a brochure image. Taiwan's advantage is engineering quality; the listing has to prove it."}, {"q": "Who owns the account and the leads?", "a": "Your company does, under TAITRA's terms. The profile, catalogue and buyer correspondence stay in your legal name; we work under granted access and document the setup so your team can run it without us."}];
+const faqs: Faq[] = [{"q": "How do I sell on Taiwantrade?", "a": "Register an eligible Taiwan company with TAITRA, complete the supplier profile, publish products with the specifications engineers filter by, then work the enquiries. Taiwantrade is a sourcing portal, not a shop: there is no platform checkout, so RFQs, samples or demos, contracts, payment and export shipping are agreed directly with the buyer."}, {"q": "How do I list on Taiwantrade if our range is technical?", "a": "Model by model, in text. A machine tool needs travel, spindle and control; a board needs form factor, processor and I/O; a part needs fitment and standard. We turn Chinese datasheets and brochure scans into English listings a purchasing engineer can compare without emailing you for basics."}, {"q": "Who is eligible for Taiwantrade?", "a": "TAITRA built the portal to promote Taiwan exports, so it is for properly registered Taiwan companies, verified under its current rules. If you are not a Taiwan supplier, we will say so and point you to a portal that fits rather than dress up an application that should not be made."}, {"q": "What are Taiwantrade fees and membership costs in general?", "a": "Basic presence for eligible Taiwan firms has generally been accessible, with paid membership tiers, promotional placements and wider TAITRA programmes or trade-show participation priced under current terms. The larger costs are usually yours: English technical content, datasheets, samples, certification and show travel. We check the current package before recommending any upgrade."}, {"q": "Will TAITRA's name close deals for us?", "a": "It helps a buyer believe you are a real Taiwan maker rather than an anonymous trader — no small thing. It does not inspect your shipment, guarantee payment or replace a distributor agreement. Quality, support and terms still close the deal."}, {"q": "Which Taiwan industries fit best?", "a": "The island's strengths: semiconductors and electronics, ICT and embedded systems, machine tools and automation, auto parts, fasteners and hardware, bicycles and components, medical devices and precision manufacturing. Buyers come looking for engineering and reliability, not simply the cheapest quote."}, {"q": "How do we handle distributor and exclusivity requests?", "a": "Slowly, and with questions. Territory, existing lines, service capability, stocking commitment and annual targets come before any exclusivity talk. We screen these separately from end-user RFQs so a spare-parts enquiry and a country-rights request never get the same reply."}, {"q": "Can you guarantee enquiries or orders?", "a": "No. Industrial buying cycles are long and specification-led. We can make you findable and credible, answer fast in good English, and report qualified RFQs, demos and quotations — not page views dressed up as pipeline."}];
 
-const heroStats = [{"icon": "fa-solid fa-location-dot", "value": "Taiwan", "label": "Suppliers promoted by TAITRA"}, {"icon": "fa-solid fa-industry", "value": "Industry", "label": "Machinery, parts and electronics"}, {"icon": "fa-solid fa-envelope-open-text", "value": "Enquiries", "label": "Sourcing leads, not checkout"}, {"icon": "fa-solid fa-id-card", "value": "Eligibility", "label": "Taiwan companies, current rules"}];
+const heroStats = [{"icon": "fa-solid fa-location-dot", "value": "Taiwan", "label": "TAITRA export-promotion portal"}, {"icon": "fa-solid fa-industry", "value": "Precision", "label": "Chips, machine tools, components"}, {"icon": "fa-solid fa-envelope-open-text", "value": "RFQs", "label": "Sourcing enquiries, no checkout"}, {"icon": "fa-solid fa-id-card", "value": "TW companies", "label": "Registered Taiwan suppliers only"}];
 
-const heroChecks = ["Honest model first: Taiwantrade generates sourcing enquiries for eligible Taiwan suppliers — contracts, payment and shipment stay between you and the buyer", "TAITRA eligibility and company verification confirmed before any catalogue work is promised", "English listings engineers and buyers can actually use: model, specification, standards, MOQ, lead time and support terms"];
+const heroChecks = ["For Taiwan makers selling engineering — Hsinchu electronics, Taichung machine tools, Tainan components — not a generic directory blast", "Datasheets turned into searchable English specifications, because portal search cannot read a brochure scan", "Distributors, OEMs and end users screened differently, with exclusivity never given away in a first reply"];
 
 type ProblemCard = { icon: string; title: string; body: string };
 
-const problems: ProblemCard[] = [{"icon": "fa-solid fa-door-closed", "title": "Eligibility checked last", "body": "Catalogue planned for a company that may not meet current TAITRA rules."}, {"icon": "fa-solid fa-file-circle-exclamation", "title": "Spec sheet as an image", "body": "Specifications locked in a scanned brochure no search can read."}, {"icon": "fa-solid fa-certificate", "title": "Machine-translated English", "body": "Copy a buyer cannot trust with a purchase order."}, {"icon": "fa-solid fa-gavel", "title": "Certificates expired", "body": "Approvals displayed past their validity or outside their scope."}, {"icon": "fa-solid fa-dollar-sign", "title": "OEM capability vague", "body": "Customisation claimed with no process, minimum or timeline."}, {"icon": "fa-solid fa-clock", "title": "MOQs hidden", "body": "Distributors left to guess whether a first order is realistic."}, {"icon": "fa-solid fa-file-invoice", "title": "Distributors and end buyers mixed", "body": "Exclusivity requests answered like spare-parts enquiries."}, {"icon": "fa-solid fa-truck-fast", "title": "Spam and price-fishing", "body": "Every enquiry quoted at full engineering effort."}, {"icon": "fa-solid fa-shield-halved", "title": "Compatibility unclear", "body": "Parts listed without the models or standards they fit."}, {"icon": "fa-solid fa-box-open", "title": "Lead times absent", "body": "No production or shipping timeline attached to the offer."}, {"icon": "fa-solid fa-chart-pie", "title": "Trade-show leads separate", "body": "Show contacts and portal enquiries never meeting in one pipeline."}, {"icon": "fa-solid fa-handshake", "title": "Catalogue left stale", "body": "Discontinued models live, current range missing."}];
+const problems: ProblemCard[] = [{"icon": "fa-solid fa-door-closed", "title": "Specifications trapped in scans", "body": "Travel, tolerance and I/O invisible to portal search."}, {"icon": "fa-solid fa-file-circle-exclamation", "title": "Machine-translated English", "body": "Copy no purchasing engineer would trust with a line stoppage."}, {"icon": "fa-solid fa-certificate", "title": "Eligibility checked last", "body": "Content planned before TAITRA's company rules are read."}, {"icon": "fa-solid fa-gavel", "title": "Expired approvals on display", "body": "CE or UL marks shown past validity or outside scope."}, {"icon": "fa-solid fa-dollar-sign", "title": "OEM and ODM hand-waving", "body": "Customisation claimed with no NRE, MOQ or lead time."}, {"icon": "fa-solid fa-clock", "title": "Minimums and lead times absent", "body": "Buyers cannot tell a stock item from a built-to-order one."}, {"icon": "fa-solid fa-file-invoice", "title": "Exclusivity asked, exclusivity implied", "body": "Territory rights discussed before the requester is vetted."}, {"icon": "fa-solid fa-truck-fast", "title": "Engineering hours burned on spam", "body": "Every message quoted as if it were a real RFQ."}, {"icon": "fa-solid fa-shield-halved", "title": "Fitment and compatibility missing", "body": "Parts listed without the vehicles, boards or standards they suit."}, {"icon": "fa-solid fa-box-open", "title": "Support and spares unmentioned", "body": "A machine sold with no word on service, training or parts."}, {"icon": "fa-solid fa-chart-pie", "title": "Shows and portal in separate silos", "body": "COMPUTEX or TIMTOS contacts never meeting portal RFQs."}, {"icon": "fa-solid fa-handshake", "title": "Discontinued models still live", "body": "Buyers enquiring about kit you stopped making years ago."}];
 
 type ServiceCard = { num: string; icon: string; title: string; href?: string; body: string };
 
-const services: ServiceCard[] = [{"num": "01", "icon": "fa-solid fa-gears", "title": "Taiwantrade Account Management", "href": "/ecommerce-management/", "body": "Setup, eligibility and verification checks, package configuration, and the weekly supplier profile and product catalogue and enquiry rhythm."}, {"num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Product Catalogue And Listings", "body": "Your export product range structured by model, specification, standard and MOQ, with MOQs, OEM terms, lead times and payment terms stated up front rather than extracted by email."}, {"num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Buyer & Category Research", "href": "/ecommerce-seo/", "body": "Which international importers, distributors and industrial buyers actually search this range, in which countries, at what specification and price."}, {"num": "04", "icon": "fa-solid fa-handshake", "title": "Enquiry Triage & Distributor Screening", "body": "Enquiries qualified against price-only enquiries, unverified buyers and distributor requests with no territory plan, answered fast when real, and followed to sample, quote or a polite no."}, {"num": "05", "icon": "fa-solid fa-calculator", "title": "Pricing & Terms", "body": "Margin, a Taiwantrade membership, promotional service or related TAITRA programme under current terms, freight, credit and working capital modelled together before a price is published."}, {"num": "06", "icon": "fa-solid fa-camera", "title": "Product Content & Imagery", "href": "/ecommerce-creative-content/", "body": "Imagery, datasheets and documents a buyer can shortlist a supplier from."}, {"num": "07", "icon": "fa-solid fa-truck-fast", "title": "Order Operations", "body": "Production, testing, export packing and shipment against confirmed orders, with changes and problems owned end to end."}, {"num": "08", "icon": "fa-solid fa-chart-column", "title": "Analytics & B2B Expansion", "href": "/ecommerce-marketing/", "body": "Qualified leads, quotes, orders and contribution by market, plus adjacent B2B routes."}];
+const services: ServiceCard[] = [{"num": "01", "icon": "fa-solid fa-gears", "title": "Taiwantrade Account Management", "href": "/ecommerce-management/", "body": "TAITRA registration, verification, membership settings and steady upkeep of profile, catalogue and RFQ inbox."}, {"num": "02", "icon": "fa-solid fa-boxes-stacked", "title": "Technical Catalogue And Listings", "body": "Models published with specifications, standards, options, MOQs and downloadable datasheets in buyer-grade English."}, {"num": "03", "icon": "fa-solid fa-magnifying-glass-chart", "title": "Market & Competitor Research", "href": "/ecommerce-seo/", "body": "Where your machines, boards or components are bought, against which Korean, Japanese or mainland rivals, at what spec."}, {"num": "04", "icon": "fa-solid fa-handshake", "title": "RFQ Triage & Distributor Screening", "body": "End users, OEMs and would-be agents separated, vetted and answered at the depth each deserves."}, {"num": "05", "icon": "fa-solid fa-calculator", "title": "Export Pricing & Terms", "body": "Ex-works to landed cost, NRE and tooling, warranty, spares, credit and membership spend modelled before quoting."}, {"num": "06", "icon": "fa-solid fa-camera", "title": "Datasheets, Video & Imagery", "href": "/ecommerce-creative-content/", "body": "Clean product shots, factory and test-bench video, and datasheets an engineer can file."}, {"num": "07", "icon": "fa-solid fa-truck-fast", "title": "Build, Test & Export Operations", "body": "Production slots, FAT or testing, crating and shipment from Taiwan tracked to the buyer's dock."}, {"num": "08", "icon": "fa-solid fa-chart-column", "title": "Pipeline Reporting & Expansion", "href": "/ecommerce-marketing/", "body": "Qualified RFQs by country and sector, then adjacent routes such as Global Sources or EC21."}];
 
 type OpsCard = { icon: string; title: string; items: string[] };
 
-const catalogCards: OpsCard[] = [{"icon": "fa-solid fa-magnifying-glass", "title": "Research", "items": ["Category and buyer demand among international importers, distributors and industrial buyers", "Competitor ranges, specifications and price positions reviewed", "Requirements by model, specification, standard and MOQ checked before upload"]}, {"icon": "fa-solid fa-align-left", "title": "Catalog Content", "items": ["Titles, specifications and model, specification, standard and MOQ complete per item", "MOQs, OEM terms, lead times and payment terms stated, not implied", "Certifications and product data buyers can verify, in scope and current", "Copy written for a buying decision, not consumers"]}, {"icon": "fa-solid fa-sitemap", "title": "Catalog Structure", "items": ["Your export product range in the categories buyers actually search", "Variants by real buying unit, not marketing names", "Eligibility, verification and package limits respected", "New lines added and discontinued items removed on a calendar"]}, {"icon": "fa-solid fa-wand-magic-sparkles", "title": "Optimization", "items": ["Rejected, hidden or incomplete items fixed at data level", "Margin and landed cost reviewed against the market", "Slow lines pruned, proven ones deepened", "Availability, documents and dates maintained, not remembered"]}];
+const catalogCards: OpsCard[] = [{"icon": "fa-solid fa-magnifying-glass", "title": "Engineering Research", "items": ["The specifications buyers in your sector filter by first", "Rival models benchmarked on performance, not slogans", "Standards required in each target market confirmed"]}, {"icon": "fa-solid fa-align-left", "title": "Technical Content", "items": ["Model, key parameters and options in plain searchable text", "MOQ, lead time, warranty and spares policy stated", "Certifications current, scoped and downloadable", "English reviewed by someone who knows the product"]}, {"icon": "fa-solid fa-sitemap", "title": "Range Architecture", "items": ["Families and models organised the way buyers specify", "Compatibility and fitment cross-referenced", "Stock, built-to-order and OEM lines clearly separated", "Retired models archived, successors pointed to"]}, {"icon": "fa-solid fa-wand-magic-sparkles", "title": "Catalogue Maintenance", "items": ["Rejected or thin listings rebuilt with real data", "Enquiry quality reviewed model by model", "Slow lines demoted, proven platforms deepened", "Datasheet revisions kept in step with production"]}];
 
-const operationsLists: string[][] = [["Account management — supplier profile and product catalogue, terms and package settings", "Catalogue and document maintenance included", "Buyer, category and competitor monitoring"], ["Enquiries answered to a service level, qualified before quoting", "Samples, datasheets and document requests tracked to outcome", "Spam and price-fishing filtered out of the sales queue"], ["Order coordination — production, testing, export packing and shipment", "Invoice, payment and credit follow-up", "Weekly pipeline reporting with owners and dates"]];
+const operationsLists: string[][] = [["Company profile and TAITRA verification kept accurate", "Catalogue and datasheet revisions published promptly", "Competitor models and prices monitored"], ["RFQs acknowledged fast, qualified before engineering time is spent", "Sample, demo and quotation requests tracked to an outcome", "Spam and copycat requests filtered from the sales queue"], ["Production, testing and crating milestones chased", "Payment, letter-of-credit and credit follow-up", "Weekly pipeline by country, sector and stage"]];
 
-const organicLists: string[][] = [["Placement international importers, distributors and industrial buyers actually browse, search and filter by", "Completeness by model, specification, standard and MOQ against platform requirements", "Data in text a search can read, not locked in brochure images"], ["Discovery built on portal search, category placement and the buyer audience TAITRA trade promotion attracts", "Verification, certifications and availability as trust inputs", "Evidence of capacity and delivery where it is genuine"], ["Countries, categories and capability stated accurately", "The supplier profile and product catalogue refreshed as ranges and rules change", "Competitor tracking across your B2B channels"]];
+const organicLists: string[][] = [["Portal categories and terms engineers actually type", "Parameters in text fields, not only in PDFs", "Model numbers consistent across portal, site and datasheet"], ["Discovery from Taiwantrade search and TAITRA promotion", "Verified Taiwan company status as a trust signal", "Test, metrology and cleanroom evidence where real"], ["Factory locations and capabilities stated precisely", "New platforms launched alongside show appearances", "Rivals tracked across your export channels"]];
 
-const paidLists: string[][] = [["Real costs first: a Taiwantrade membership, promotional service or related TAITRA programme under current terms, catalogue build, imagery, documents and any translation work", "No package presented as guaranteed distribution or orders", "Samples and promotions tied to qualified buyers"], ["First-order economics separated from repeat-order economics", "Discount floors agreed before negotiations start", "Freight and credit costed by destination and order size"], ["Working capital reserved for production before payment", "Spend judged on qualified leads, orders and contribution", "Renewal reviewed against pipeline, never profile views"]];
+const paidLists: string[][] = [["Membership tier, promotions, content, samples and shows costed together", "Upgrades recommended only against enquiry evidence", "Demo units reserved for vetted buyers"], ["First machine versus repeat and spares economics separated", "Distributor margins and discount floors set in advance", "Freight and crating costed by destination"], ["Working capital planned around build-to-order cycles", "Spend judged on qualified RFQs and quotations", "Renewal reviewed against pipeline, never traffic"]];
 
-const healthLists: string[][] = [["Account, verification and document expiry monitoring", "Catalogue status — rejected, hidden or incomplete items", "Enquiries, samples, quotes and deadlines tracked"], ["Lead and delivery monitoring — price-only enquiries, unverified buyers and distributor requests with no territory plan", "Payment, credit and dispute exposure", "Competitor pricing and specification in your categories"], ["Certification, label and authorisation validity where relevant", "Taiwan trade shows, model launches and industrial buying cycles awareness", "Exception reporting, not a data dump"]];
+const healthLists: string[][] = [["Verification and certification expiry monitored", "Thin, duplicate or rejected listings flagged", "RFQ, sample and quotation deadlines tracked"], ["Unvetted agents and price-fishers screened out", "Credit, warranty and dispute exposure watched", "Rival specifications and pricing noted"], ["Safety, EMC and sector approvals kept in scope", "Show dates and model-launch windows diarised", "Short exception reports with owners and dates"]];
 
-const creativeLists: string[][] = [["Clean product photography per model, specification, standard and MOQ", "Detail imagery buyers can judge quality from", "Production and quality-control imagery that proves capacity", "Certificates and compliance documents presented legibly and in scope"], ["Price lists, terms, datasheets and sell sheets organised by buyer type", "Capacity, range and delivery evidence where genuine", "Samples and documents tracked to outcome", "A versioned asset library, dated and owned"]];
+const creativeLists: string[][] = [["Product photography that shows machining and finish", "Detail shots of controls, connectors and nameplates", "Factory, assembly and test-bench imagery", "Certificates and test reports legible and current"], ["Datasheets, manuals and spares lists organised by model", "Capability and capacity evidence without exaggeration", "Demo and sample units tracked by serial number", "Versioned English asset library your team controls"]];
 
 type CreativeTile = { img: string; alt: string; title: string };
 
-const creativeTiles: CreativeTile[] = [{"img": "/images/mic-tile-factory.webp", "alt": "Products moving along a factory conveyor", "title": "Production & supply"}, {"img": "/images/mic-tile-main.webp", "alt": "Products arranged for a B2B catalogue photograph", "title": "Catalogue imagery"}, {"img": "/images/mic-tile-cert.webp", "alt": "Certification documents and quality seals", "title": "Compliance & documents"}, {"img": "/images/mic-tile-quality.webp", "alt": "A worker folding and inspecting fabric in a factory", "title": "Quality control"}, {"img": "/images/b2b-capabilities.webp", "alt": "A team reviewing manufacturing capabilities", "title": "Supplier capability"}, {"img": "/images/b2b-demand.webp", "alt": "Charts showing global product demand", "title": "Buyer demand"}, {"img": "/images/mic-tile-packaging.webp", "alt": "Rows of pallets in a distribution warehouse", "title": "Packing & dispatch"}, {"img": "/images/mic-tile-video.webp", "alt": "Filming a factory tour video", "title": "Factory video"}];
+const creativeTiles: CreativeTile[] = [{"img": "/images/mic-tile-factory.webp", "alt": "Products moving along a factory conveyor", "title": "Assembly & production"}, {"img": "/images/mic-tile-main.webp", "alt": "Products arranged for a B2B catalogue photograph", "title": "Model photography"}, {"img": "/images/mic-tile-cert.webp", "alt": "Certification documents and quality seals", "title": "Approvals & test reports"}, {"img": "/images/mic-tile-quality.webp", "alt": "A worker folding and inspecting fabric in a factory", "title": "Metrology & inspection"}, {"img": "/images/b2b-capabilities.webp", "alt": "A team reviewing manufacturing capabilities", "title": "Engineering capability"}, {"img": "/images/b2b-demand.webp", "alt": "Charts showing global product demand", "title": "Export demand"}, {"img": "/images/mic-tile-packaging.webp", "alt": "Rows of pallets in a distribution warehouse", "title": "Crating & export packing"}, {"img": "/images/mic-tile-video.webp", "alt": "Filming a factory tour video", "title": "Factory and demo video"}];
 
-const journeyLabels = ["Supplier found", "Enquiry qualified", "Sample or demo", "Shipment delivered"];
+const journeyLabels = ["Specification matched", "RFQ qualified", "Sample or demo", "Installed & supported"];
 
 type ConversionCard = { title: string; items: string[] };
 
-const conversionCards: ConversionCard[] = [{"title": "Ready", "items": ["The supplier profile and product catalogue complete and accurate", "MOQs, OEM terms, lead times and payment terms stated", "Verification and documents buyers can trust"]}, {"title": "Chosen", "items": ["Specification and margin clear for international importers, distributors and industrial buyers", "Imagery and data that answer questions", "Enquiries qualified and answered fast"]}, {"title": "Ordered", "items": ["Minimums a first order can meet", "Landed cost known before commitment", "Credit and payment terms unambiguous"]}, {"title": "Reordered", "items": ["Production, testing, export packing and shipment on time", "Problems fixed without argument", "Repeat orders prompted on rhythm"]}];
+const conversionCards: ConversionCard[] = [{"title": "Specified", "items": ["Parameters complete enough to shortlist from", "Standards and approvals in scope", "MOQ and lead time without asking"]}, {"title": "Trusted", "items": ["Verified Taiwan maker, real factory evidence", "Warranty, spares and training explained", "English answers from people who know the kit"]}, {"title": "Ordered", "items": ["Landed cost and payment terms clear", "Acceptance testing agreed up front", "Distributor rights earned, not gifted"]}, {"title": "Kept", "items": ["Spares and support that arrive", "Upgrades and successors communicated early", "Repeat and adjacent lines proposed on merit"]}];
 
-const campaignTimeline = ["Plan", "Profile", "Listings", "Shows", "Shipment", "Review"];
+const campaignTimeline = ["Roadmap", "Listings", "Shows", "Demos", "Delivery", "Support"];
 
-const campaignCards: OpsCard[] = [{"icon": "fa-solid fa-calendar-days", "title": "Buying Calendar", "items": ["Taiwan trade shows, model launches and industrial buying cycles planned ahead", "Catalogue and samples ready before buyers commit", "Capacity checked against likely orders"]}, {"icon": "fa-solid fa-handshake", "title": "Buyer Mechanics", "items": ["Enquiries prioritised by fit, market and margin", "Qualification and follow-up with named owners", "Samples, quotes and terms never left dangling"]}, {"icon": "fa-solid fa-bullhorn", "title": "Range Focus", "items": ["Proven lines deepened first", "New lines entered with evidence", "Territories and distributor rights respected"]}, {"icon": "fa-solid fa-chart-line", "title": "Post-Cycle", "items": ["Qualified leads, quotes and orders by market", "Contribution after package, freight and samples", "Learnings fed into the next cycle"]}];
+const campaignCards: OpsCard[] = [{"icon": "fa-solid fa-calendar-days", "title": "Industrial Calendar", "items": ["COMPUTEX, TIMTOS, Taipei Cycle and sector shows planned ahead", "Listings live before buyers arrange meetings", "Build slots checked against likely orders"]}, {"icon": "fa-solid fa-handshake", "title": "Buyer Mechanics", "items": ["RFQs prioritised by fit, country and timeline", "Demos and samples allocated to vetted buyers", "Quotations followed up on an agreed cadence"]}, {"icon": "fa-solid fa-bullhorn", "title": "Platform Focus", "items": ["Proven models led with, successors introduced clearly", "OEM offers aimed at brands, not end users", "Territories and existing agents respected"]}, {"icon": "fa-solid fa-chart-line", "title": "Post-Show Review", "items": ["Qualified RFQs, demos and orders by market", "Contribution after membership, shows and samples", "Specification gaps fed back to product planning"]}];
 
 type Step = { num: string; title: string; body: string };
 
-const steps: Step[] = [{"num": "01", "title": "Audit", "body": "Eligibility, account, supplier profile and product catalogue, pricing, terms, lead quality and past orders. You keep the document either way."}, {"num": "02", "title": "Research", "body": "Buyer and category demand among international importers, distributors and industrial buyers, with unit economics and working capital in it."}, {"num": "03", "title": "Build the Strategy", "body": "Twelve months around Taiwan trade shows, model launches and industrial buying cycles, with target markets and named owners."}, {"num": "04", "title": "Set Up Properly", "body": "Verification, supplier profile and product catalogue, documents and terms before any buyer is chased."}, {"num": "05", "title": "Sell with Discipline", "body": "Qualified enquiries only, priced to deliver, followed up on schedule."}, {"num": "06", "title": "Deliver & Scale", "body": "Repeat orders protected first, then adjacent categories, markets or B2B channels."}];
+const steps: Step[] = [{"num": "01", "title": "Eligibility & Audit", "body": "Taiwan registration, TAITRA standing, current listings and enquiry history. You keep the findings either way."}, {"num": "02", "title": "Sector Research", "body": "Target countries, rival models and the specifications that decide shortlists in your industry."}, {"num": "03", "title": "Export Plan", "body": "A year mapped to shows, launches and industrial buying cycles, with owners for content and follow-up."}, {"num": "04", "title": "Technical Build", "body": "Profile, model listings, datasheets and approvals published in English buyers can specify from."}, {"num": "05", "title": "Work The RFQs", "body": "Vetted enquiries, protected engineering time, demos and quotations followed to a decision."}, {"num": "06", "title": "Deliver & Support", "body": "Testing, shipment, spares and service first; then new markets or adjacent portals."}];
 
-const fitRows = [{"goal": "Set up Taiwantrade correctly", "fit": "Eligibility, verification, supplier profile and product catalogue and terms in your legal name, configured once."}, {"goal": "Get the catalogue complete", "fit": "Data, imagery and model, specification, standard and MOQ fixed together, not piecemeal."}, {"goal": "Stop losing on terms", "fit": "MOQs, OEM terms, lead times and payment terms plain before the first quote."}, {"goal": "Reach fitted buyers", "fit": "Listings and follow-up aimed at international importers, distributors and industrial buyers who can actually buy the range."}, {"goal": "Filter the inbox", "fit": "Qualification rules that keep price-only enquiries, unverified buyers and distributor requests with no territory plan out of the sales queue."}, {"goal": "Price B2B safely", "fit": "Margin, platform costs, freight and credit in every price."}, {"goal": "Deliver without drama", "fit": "Production, testing, export packing and shipment, tracked to the buyer."}, {"goal": "Expand B2B beyond Taiwantrade", "fit": "Global Sources, EC21 and direct wholesale on one catalogue plan — part of the 484 platforms we support (76 storefronts, 371 consumer marketplaces and 37 B2B)."}];
+const fitRows = [{"goal": "Register with TAITRA correctly", "fit": "Eligibility, verification and profile in your Taiwan company's legal name."}, {"goal": "Make engineers find you", "fit": "Specifications in searchable English, model by model."}, {"goal": "Protect engineering time", "fit": "RFQs qualified before anyone designs or quotes anything."}, {"goal": "Appoint distributors safely", "fit": "Territory, service and stocking vetted before rights are discussed."}, {"goal": "Sell support, not just kit", "fit": "Warranty, spares and training stated as part of the offer."}, {"goal": "Quote exports safely", "fit": "NRE, crating, freight, credit and warranty inside the price."}, {"goal": "Ship without surprises", "fit": "Testing, packing and documents tracked to the buyer's dock."}, {"goal": "Expand beyond Taiwantrade", "fit": "Global Sources, EC21 and direct wholesale on one catalogue — part of the 484 platforms we support (76 storefronts, 371 consumer marketplaces and 37 B2B)."}];
 
-const whyUs = [{"icon": "fa-solid fa-store", "title": "B2B, Not Retail", "body": "Taiwantrade buyers commit working capital; we work to sourcing logic, not consumer habits."}, {"icon": "fa-solid fa-handshake", "title": "No Order Guarantees", "body": "Anyone guaranteeing orders from a directory or lead platform is selling something else. We say so plainly."}, {"icon": "fa-solid fa-filter", "title": "Lead Triage", "body": "Qualified buyers separated from spam and price-fishing before sales time is spent."}, {"icon": "fa-solid fa-file-invoice", "title": "Data Discipline", "body": "Shortlists are won in the supplier profile and product catalogue long before the quotation."}, {"icon": "fa-solid fa-calculator", "title": "Unit Economics", "body": "Package costs, samples, freight, credit and returns in every price."}, {"icon": "fa-solid fa-calendar-days", "title": "Cycle Systems", "body": "Taiwan trade shows, model launches and industrial buying cycles tracked, not remembered."}, {"icon": "fa-solid fa-shield-halved", "title": "Your Account", "body": "Your company, your data, an audit trail on every change."}, {"icon": "fa-solid fa-layer-group", "title": "Multi-Channel B2B", "body": "Taiwantrade alongside Global Sources and direct wholesale, one catalogue and pipeline."}];
+const whyUs = [{"icon": "fa-solid fa-store", "title": "Engineering First", "body": "We write for purchasing engineers, not consumers scrolling a feed."}, {"icon": "fa-solid fa-handshake", "title": "No Invented Pipeline", "body": "Qualified RFQs reported separately from views and spam."}, {"icon": "fa-solid fa-filter", "title": "Vetting Before Quoting", "body": "Agents, OEMs and end users screened on different criteria."}, {"icon": "fa-solid fa-file-invoice", "title": "Datasheet Discipline", "body": "Revisions, approvals and model numbers kept consistent."}, {"icon": "fa-solid fa-calculator", "title": "Landed-Cost Thinking", "body": "Crating, freight, warranty and spares in every quotation."}, {"icon": "fa-solid fa-calendar-days", "title": "Show-Aware Timing", "body": "Listings and demos ready for Taipei's show calendar."}, {"icon": "fa-solid fa-shield-halved", "title": "Your Company, Your Leads", "body": "TAITRA account and correspondence stay in your name."}, {"icon": "fa-solid fa-layer-group", "title": "Multi-Portal, One Catalogue", "body": "Taiwantrade beside Global Sources and direct export sales."}];
 
 type CaseStudy = {
   name: string; href?: string; sub: string; img: string; alt: string; gallery: string;
@@ -76,7 +76,7 @@ type CaseStudy = {
   metrics: { value: string; label: string }[];
 };
 
-const cases: CaseStudy[] = [{"name": "Illustrative: Machine Tool Maker", "sub": "Taiwantrade — machine tools, distributors and factories", "img": "/images/mic-case-kaisen.webp", "alt": "Wholesale supplier catalog programme", "gallery": "Technical catalogue programme", "challenge": "Machines listed by brochure scan, key specifications invisible to portal search.", "services": "Model-level listings, datasheets and distributor screening.", "strategy": "Working envelope, control, options and support terms stated per model.", "result": "Enquiries arrived from buyers who had already matched a machine to a job.", "metrics": [{"value": "By model", "label": "Listings"}, {"value": "Readable", "label": "Specs"}, {"value": "Screened", "label": "Distributors"}]}, {"name": "Illustrative: Auto Parts Supplier", "sub": "Taiwantrade — replacement parts, importers", "img": "/images/mic-case-nordray.webp", "alt": "Wholesale supplier operations", "gallery": "Compatibility data setup", "challenge": "Parts listed by internal code with no vehicle or standard reference.", "services": "Catalogue data, certification check and enquiry triage.", "strategy": "Fitment, standards and packing stated, expired approvals removed.", "result": "Importers could build a range from the catalogue instead of emailing for basics.", "metrics": [{"value": "Stated", "label": "Fitment"}, {"value": "Current", "label": "Approvals"}, {"value": "Qualified", "label": "Leads"}]}, {"name": "Illustrative: Bicycle Component Brand", "sub": "Taiwantrade — bicycle components, brands and distributors", "img": "/images/mic-case-weiland.webp", "alt": "A wholesale team at work", "gallery": "Show and portal alignment", "challenge": "Trade-show contacts in one file, portal enquiries in another, OEM terms nowhere.", "services": "OEM terms, catalogue update and one pipeline.", "strategy": "Current range live before the show, OEM minimums and timelines plain.", "result": "Brand buyers and distributors were answered on the terms each actually needed.", "metrics": [{"value": "Plain", "label": "OEM terms"}, {"value": "One", "label": "Pipeline"}, {"value": "Current", "label": "Range"}]}];
+const cases: CaseStudy[] = [{"name": "Illustrative: Taichung Machine Tool Maker", "sub": "Taiwantrade — machining centres, distributors and factories", "img": "/images/mic-case-kaisen.webp", "alt": "Wholesale supplier catalog programme", "gallery": "Specifications made searchable", "challenge": "Machines listed as brochure scans; travel, spindle and control invisible to search.", "services": "Model listings, English datasheets and agent screening.", "strategy": "Working envelope, options, accuracy and service terms stated per model.", "result": "RFQs arrived from buyers who had already matched a machine to a job.", "metrics": [{"value": "By model", "label": "Specs"}, {"value": "Vetted", "label": "Agents"}, {"value": "Stated", "label": "Service"}]}, {"name": "Illustrative: Embedded Board Supplier", "sub": "Taiwantrade — industrial computing, OEMs and integrators", "img": "/images/mic-case-nordray.webp", "alt": "Wholesale supplier operations", "gallery": "Platform catalogue rebuild", "challenge": "Boards named by internal code, lifecycle and I/O nowhere to be seen.", "services": "Technical content, lifecycle policy and OEM triage.", "strategy": "Form factor, processor, I/O, temperature range and longevity published.", "result": "Integrators could shortlist a platform without a fortnight of emails.", "metrics": [{"value": "Clear", "label": "Lifecycle"}, {"value": "Full", "label": "I/O data"}, {"value": "Qualified", "label": "OEMs"}]}, {"name": "Illustrative: Bicycle Component Brand", "sub": "Taiwantrade — drivetrain and components, brands and distributors", "img": "/images/mic-case-weiland.webp", "alt": "A wholesale team at work", "gallery": "Show and portal alignment", "challenge": "Taipei Cycle contacts in one file, portal RFQs in another, OEM terms absent.", "services": "OEM minimums, current range and one pipeline.", "strategy": "New model year live before the show; custom finishes and MOQs plain.", "result": "Brands and distributors each got answers on the terms they needed.", "metrics": [{"value": "Plain", "label": "OEM terms"}, {"value": "One", "label": "Pipeline"}, {"value": "Current", "label": "Model year"}]}];
 
 function CheckList({ items }: { items: string[] }) {
   return (
@@ -120,8 +120,8 @@ export default function TaiwantradeB2bAgencyPage() {
           <div className="hero-grid">
             <div>
               <Pill icon="fa-solid fa-store">Taiwantrade B2B Agency</Pill>
-              <h1>Taiwantrade Agency for Taiwan Suppliers Earning Serious Sourcing Enquiries</h1>
-              <p className="lead">Taiwantrade is the B2B sourcing portal run by TAITRA, the Taiwan External Trade Development Council, to promote Taiwan suppliers to international buyers — machinery, electronics, auto parts, hardware, bicycles and much more. It is trade promotion and lead generation, not a checkout, and it is for eligible Taiwan companies: eligibility is checked first, catalogue second.</p>
+              <h1>Taiwantrade Agency for Taiwan Makers Who Sell on Specification, Not Slogans</h1>
+              <p className="lead">Taiwantrade is TAITRA's official sourcing portal for Taiwan exports — the place buyers look for semiconductors and electronics, machine tools, auto parts, fasteners, bicycles and precision components made on the island. We turn datasheets into findable English listings and screen the RFQs that follow. It generates enquiries, not checkout orders, and it is for eligible Taiwan companies.</p>
               <ul className="check-list">
                 {heroChecks.map((c) => (
                   <li key={c}>{c}</li>
@@ -171,8 +171,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-triangle-exclamation" center>
               The Problem
             </Pill>
-            <h2>Taiwantrade challenges we solve</h2>
-            <p className="lead">Taiwantrade rewards complete data, clear terms and fast, qualified follow-up. Most accounts we inherit are listed but incomplete, priced without freight, or treating every enquiry from international importers, distributors and industrial buyers — and everyone else — as a buyer.</p>
+            <h2>Why good Taiwan factories get poor Taiwantrade enquiries</h2>
+            <p className="lead">The factory is rarely the problem. Scanned specifications, shaky English, expired approvals and unvetted agents are what waste a good maker's time.</p>
           </div>
           <div className="twt-prob-grid">
             {problems.map((pr) => (
@@ -197,8 +197,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-layer-group" center>
               What We Do
             </Pill>
-            <h2>Our Taiwantrade services</h2>
-            <p className="lead">Eight services covering the whole B2B operation. Eligibility, the supplier profile and product catalogue and your terms gate everything else, so that is where the work starts.</p>
+            <h2>Services for TAITRA portal suppliers</h2>
+            <p className="lead">Eight services covering registration to supported install, with technical content and RFQ vetting at the centre.</p>
           </div>
           <div className="twt-services-grid">
             {services.map((sv) => (
@@ -209,7 +209,7 @@ export default function TaiwantradeB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="twt-closing">Running B2B elsewhere too? See <Link href="/global-sources-b2b-agency/">Global Sources</Link>, <Link href="/ec21-b2b-agency/">EC21</Link> or <Link href="/platforms/">all 484 platforms we support</Link> (76 storefronts, 371 consumer marketplaces and 37 B2B).</p>
+          <p className="twt-closing">Running other export portals too? See <Link href="/global-sources-b2b-agency/">Global Sources</Link>, <Link href="/ec21-b2b-agency/">EC21</Link> or <Link href="/platforms/">all 484 platforms we support</Link> (76 storefronts, 371 consumer marketplaces and 37 B2B).</p>
         </div>
       </section>
 
@@ -220,11 +220,11 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-globe" center>
               Operations
             </Pill>
-            <h2>Taiwantrade account &amp; enquiry management</h2>
-            <p className="lead">The daily work: buyer enquiries triaged before quoting, catalogue accuracy, samples, orders and dispatch. Response speed is part of the product here.</p>
+            <h2>RFQ management that protects engineering time</h2>
+            <p className="lead">Every unqualified quotation costs engineering hours. Acknowledge fast, qualify hard, then quote the buyers who can actually buy.</p>
           </div>
           <ListCard lists={operationsLists} />
-          <p className="twt-closing">Same operating model as our <Link href="/ecommerce-management/">eCommerce management</Link> service, applied to B2B deadlines.</p>
+          <p className="twt-closing">The operating discipline mirrors our <Link href="/ecommerce-management/">eCommerce management</Link> service, adapted to RFQs and build slots.</p>
         </div>
       </section>
 
@@ -235,8 +235,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-box-open" center>
               Catalog
             </Pill>
-            <h2>Supplier profile and product catalogue, data &amp; terms</h2>
-            <p className="lead">Catalogue work is buying work. International importers, distributors and industrial buyers validate the model, specification, standard and MOQ, margin and terms before committing working capital.</p>
+            <h2>Technical listings engineers can specify from</h2>
+            <p className="lead">A purchasing engineer shortlists on parameters, standards and lifecycle. Give those in text and you are in the comparison; hide them in a scan and you are not.</p>
           </div>
           <div className="twt-ops-grid">
             {catalogCards.map((c) => (
@@ -246,7 +246,7 @@ export default function TaiwantradeB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="twt-closing">In most B2B accounts we audit, the blockers are data, document and terms problems, not product problems. Fixing them together is the work.</p>
+          <p className="twt-closing">In our Taiwan audits the gap is almost never machining or design. It is English data, approvals and terms.</p>
         </div>
       </section>
 
@@ -257,11 +257,11 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-magnifying-glass" center>
               Organic
             </Pill>
-            <h2>Taiwantrade visibility &amp; buyer discovery</h2>
-            <p className="lead">There is no shortcut to B2B demand. Discovery comes from portal search, category placement and the buyer audience TAITRA trade promotion attracts, and a price buyers can justify.</p>
+            <h2>Visibility in Taiwantrade search</h2>
+            <p className="lead">TAITRA's name gets you considered. Complete specifications, current approvals and consistent model numbers get you shortlisted.</p>
           </div>
           <ListCard lists={organicLists} />
-          <p className="twt-closing">Portal discovery and web search are different disciplines. Our web methodology is on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
+          <p className="twt-closing">Portal search and Google reward different things; our web method sits on the <Link href="/ecommerce-seo/">eCommerce SEO page</Link>.</p>
         </div>
       </section>
 
@@ -272,11 +272,11 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-bullseye" center>
               Paid
             </Pill>
-            <h2>Taiwantrade costs, pricing &amp; B2B economics</h2>
-            <p className="lead">Paid growth here means a Taiwantrade membership, promotional service or related TAITRA programme under current terms, catalogue build, imagery, documents and lead follow-up — modelled per line, not discovered after the first order.</p>
+            <h2>Membership, shows and export economics</h2>
+            <p className="lead">Membership is the small line. Samples, demos, shows, crating and warranty are where export margin is won or lost.</p>
           </div>
           <ListCard lists={paidLists} />
-          <p className="twt-closing">No agency can buy distribution or guarantee B2B orders from a directory or lead platform. Our wider paid media work, where ads do exist, is on the <Link href="/ecommerce-ppc/">PPC page</Link>.</p>
+          <p className="twt-closing">No agency can buy a distributor network. Where paid media does apply, see our <Link href="/ecommerce-ppc/">PPC page</Link>.</p>
         </div>
       </section>
 
@@ -287,8 +287,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-camera" center>
               Creative
             </Pill>
-            <h2>Product content &amp; buyer documents</h2>
-            <p className="lead">Presentation is evidence in B2B sourcing. Eight asset types below, in the order buyers usually need them.</p>
+            <h2>Datasheets, demos and factory evidence</h2>
+            <p className="lead">Buyers of capital kit and components want proof of process. Eight asset types, from metrology to crating.</p>
           </div>
           <div className="twt-tiles-grid">
             {creativeTiles.map((t) => (
@@ -305,7 +305,7 @@ export default function TaiwantradeB2bAgencyPage() {
               ))}
             </div>
           </div>
-          <p className="twt-closing">Full creative process on our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
+          <p className="twt-closing">Photography, video and datasheet process: our <Link href="/ecommerce-creative-content/">creative &amp; content</Link> page.</p>
         </div>
       </section>
 
@@ -316,8 +316,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-arrow-trend-up" center tone="dark">
               Conversion
             </Pill>
-            <h2>From catalogue to repeat buyer</h2>
-            <p className="lead">You do not control the buyer, the project or the shortlist. You control readiness, terms, your floor price and whether delivery earns the repeat order.</p>
+            <h2>From specification match to supported install</h2>
+            <p className="lead">You do not control a buyer's capex committee. You control specification clarity, support terms and whether the first machine earns the second.</p>
           </div>
           <div className="twt-journey" aria-label="Customer journey">
             {journeyLabels.map((label, i) => (
@@ -341,7 +341,7 @@ export default function TaiwantradeB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="twt-closing twt-closing-navy">A supplier that chases every enquiry drowns in price-only enquiries, unverified buyers and distributor requests with no territory plan. Qualification and repeat-order discipline are worth more.</p>
+          <p className="twt-closing twt-closing-navy">A factory that quotes everything quotes nothing well. Vet first, engineer second.</p>
         </div>
       </section>
 
@@ -352,8 +352,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-shield-halved" center>
               Health
             </Pill>
-            <h2>Taiwantrade operations, delivery &amp; compliance</h2>
-            <p className="lead">The monitoring layer: verification and document expiry, catalogue status, price-only enquiries, unverified buyers and distributor requests with no territory plan, credit and dispute exposure.</p>
+            <h2>Approvals, credit and catalogue health</h2>
+            <p className="lead">Certification expiry, agent risk, credit exposure and stale models — monitored quietly, reported briefly.</p>
           </div>
           <ListCard lists={healthLists} />
         </div>
@@ -366,8 +366,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-compass" center>
               Campaigns
             </Pill>
-            <h2>Buying cycles &amp; sourcing seasons</h2>
-            <p className="lead">B2B demand follows Taiwan trade shows, model launches and industrial buying cycles. Catalogue, samples and capacity ready before buyers commit decide how much of it you can win.</p>
+            <h2>Shows, launches and industrial cycles</h2>
+            <p className="lead">Industrial demand follows shows, model years and investment cycles, not retail seasons. Plan listings and demos around them.</p>
           </div>
           <div className="twt-timeline" aria-label="Campaign timeline">
             {campaignTimeline.map((label, i) => (
@@ -387,7 +387,7 @@ export default function TaiwantradeB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="twt-closing">Buying cycles are won on catalogue, sample and capacity preparation, not last-minute uploads.</p>
+          <p className="twt-closing">Shows reward the makers whose listings were live before buyers packed a bag.</p>
         </div>
       </section>
 
@@ -398,8 +398,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-diagram-project" center>
               How It Works
             </Pill>
-            <h2>Our Taiwantrade growth process</h2>
-            <p className="lead">Six steps. Setup and catalogue sit at the front, because no outreach survives unclear terms.</p>
+            <h2>Our Taiwantrade process</h2>
+            <p className="lead">Six steps, starting with Taiwan eligibility and ending with support — because spares sell the next machine.</p>
           </div>
           <div className="twt-steps-grid">
             {steps.map((st) => (
@@ -410,7 +410,7 @@ export default function TaiwantradeB2bAgencyPage() {
               </article>
             ))}
           </div>
-          <p className="twt-closing">Chasing buyers with an incomplete catalogue — or an unqualified inbox — is the most common wasted effort on Taiwantrade. Foundations first.</p>
+          <p className="twt-closing">Specification clarity beats promotional noise in industrial sourcing, every time.</p>
         </div>
       </section>
 
@@ -421,8 +421,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-map-location-dot" center>
               Fit
             </Pill>
-            <h2>Taiwantrade services by business goal</h2>
-            <p className="lead">Start from the outcome you need this quarter. Most suppliers need catalogue completeness and lead discipline, not more listings.</p>
+            <h2>Matched to your export goal</h2>
+            <p className="lead">Whether you need distributors, OEMs or end users changes everything about the listing. Start there.</p>
           </div>
           <div className="twt-compare-head">
             <h4>Business goal</h4>
@@ -444,8 +444,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-award" center>
               Why Us
             </Pill>
-            <h2>Why choose us for Taiwantrade</h2>
-            <p className="lead">Eight reasons you can check rather than take on trust. Ask us for evidence on any of them.</p>
+            <h2>Why Taiwan makers work with us</h2>
+            <p className="lead">Eight reasons grounded in engineering sales, none of them a guarantee of orders.</p>
           </div>
           <div className="twt-why-grid">
             {whyUs.map((w) => (
@@ -465,8 +465,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-chart-line" center>
               Proof
             </Pill>
-            <h2>Taiwantrade programmes &amp; illustrative cases</h2>
-            <p className="lead">Three illustrative programmes with the baseline, the work and the outcome — reported without invented statistics, named clients or order guarantees.</p>
+            <h2>Illustrative Taiwantrade programmes</h2>
+            <p className="lead">Three illustrative programmes with no invented clients or statistics — just the work and what it changed.</p>
           </div>
           <div className="twt-case-grid">
             {cases.map((c) => (
@@ -520,8 +520,8 @@ export default function TaiwantradeB2bAgencyPage() {
             <Pill icon="fa-solid fa-circle-question" center>
               FAQs
             </Pill>
-            <h2>Taiwantrade FAQs</h2>
-            <p className="lead">Eight questions that come up in most Taiwantrade conversations. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
+            <h2>Taiwantrade questions, answered plainly</h2>
+            <p className="lead">How to list, what membership costs, who is eligible and how to handle agents. More on <Link href="/faqs/">our full FAQ page</Link>.</p>
           </div>
           <FaqAccordion faqs={faqs} rotateIcon />
         </div>
@@ -530,8 +530,8 @@ export default function TaiwantradeB2bAgencyPage() {
       {/* 17. Final CTA */}
       <section className="section twt-page final-cta-blue twt-cta">
         <div className="container">
-          <h2>Find out whether your range fits Taiwantrade</h2>
-          <p className="lead">Book a Taiwantrade audit. We will review eligibility and fit, the supplier profile and product catalogue, MOQs, OEM terms, lead times and payment terms, lead quality, fulfilment and pricing, and tell you which two things to fix first — whether or not you hire us.</p>
+          <h2>Find out if Taiwantrade fits your factory</h2>
+          <p className="lead">Book a Taiwantrade audit. We will review TAITRA eligibility, technical listings, approvals, RFQ quality and export terms, then tell you the two fixes worth doing first — whether or not you hire us.</p>
           <div className="btn-row twt-cta-btns">
             <Link className="btn btn-light" href="/ecommerce-audit/">
               <i className="fa-solid fa-calendar-days" aria-hidden="true" /> Book your Taiwantrade audit

@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Trade Me Seller Management Agency | New Zealand Marketplace Growth",
-  description: "Trade Me seller management for New Zealand businesses: general marketplace listings, auction and Buy Now strategy, search visibility, promotions, seller fees modelled honestly, and operations.",
+  title: "Trade Me Seller Management Agency | New Zealand Marketplace",
+  description: "Trade Me seller management for New Zealand businesses: general marketplace listings, auction and Buy Now strategy, search visibility, promotions, seller fees.",
   alternates: { canonical: "https://dazzlecommerce.com/trade-me-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/trade-me-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Trade Me Seller Management Agency | New Zealand Marketplace Growth",
-    description: "Trade Me seller management for New Zealand businesses: general marketplace listings, auction and Buy Now strategy, search visibility, promotions, seller fees modelled honestly, and operations.",
+    title: "Trade Me Seller Management Agency | New Zealand Marketplace",
+    description: "Trade Me seller management for New Zealand businesses: general marketplace listings, auction and Buy Now strategy, search visibility, promotions, seller fees.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Trade Me Seller Management Agency | New Zealand Marketplace Growth",
-    description: "Trade Me seller management for New Zealand businesses: general marketplace listings, auction and Buy Now strategy, search visibility, promotions, seller fees modelled honestly, and operations.",
+    title: "Trade Me Seller Management Agency | New Zealand Marketplace",
+    description: "Trade Me seller management for New Zealand businesses: general marketplace listings, auction and Buy Now strategy, search visibility, promotions, seller fees.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "TCGplayer Seller Management | Trading Card Marketplace",
-  description: "TCGplayer seller management for trading cards: condition grading, inventory accuracy, pricing against market, Direct and fulfilment routes where eligible, counterfeits and shipping.",
+  description: "TCGplayer seller management for trading cards: condition grading, inventory accuracy, pricing against market, Direct and fulfilment routes where eligible.",
   alternates: { canonical: "https://dazzlecommerce.com/tcgplayer-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/tcgplayer-seller-management/",
     siteName: "Dazzle Commerce",
     title: "TCGplayer Seller Management | Trading Card Marketplace",
-    description: "TCGplayer seller management for trading cards: condition grading, inventory accuracy, pricing against market, Direct and fulfilment routes where eligible, counterfeits and shipping.",
+    description: "TCGplayer seller management for trading cards: condition grading, inventory accuracy, pricing against market, Direct and fulfilment routes where eligible.",
   },
   twitter: {
     card: "summary_large_image",
     title: "TCGplayer Seller Management | Trading Card Marketplace",
-    description: "TCGplayer seller management for trading cards: condition grading, inventory accuracy, pricing against market, Direct and fulfilment routes where eligible, counterfeits and shipping.",
+    description: "TCGplayer seller management for trading cards: condition grading, inventory accuracy, pricing against market, Direct and fulfilment routes where eligible.",
   },
   other: {
     "twitter:label1": "Time to read",

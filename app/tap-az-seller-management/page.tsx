@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tap.az Seller Management | Azerbaijan Classifieds",
-  description: "Tap.az seller management for Azerbaijan: Azerbaijani and Russian listings, Baku-first classifieds, manat pricing, honest condition, local delivery, scam prevention and realistic scale.",
+  description: "Tap.az seller management for Azerbaijan: Azerbaijani and Russian listings, Baku-first classifieds, manat pricing, honest condition, local delivery, scam.",
   alternates: { canonical: "https://dazzlecommerce.com/tap-az-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/tap-az-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Tap.az Seller Management | Azerbaijan Classifieds",
-    description: "Tap.az seller management for Azerbaijan: Azerbaijani and Russian listings, Baku-first classifieds, manat pricing, honest condition, local delivery, scam prevention and realistic scale.",
+    description: "Tap.az seller management for Azerbaijan: Azerbaijani and Russian listings, Baku-first classifieds, manat pricing, honest condition, local delivery, scam.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Tap.az Seller Management | Azerbaijan Classifieds",
-    description: "Tap.az seller management for Azerbaijan: Azerbaijani and Russian listings, Baku-first classifieds, manat pricing, honest condition, local delivery, scam prevention and realistic scale.",
+    description: "Tap.az seller management for Azerbaijan: Azerbaijani and Russian listings, Baku-first classifieds, manat pricing, honest condition, local delivery, scam.",
   },
   other: {
     "twitter:label1": "Time to read",

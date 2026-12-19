@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Takealot Seller Management Agency | South Africa",
-  description: "Takealot seller management for South Africa: Seller Portal operations, listings and leadtime management, fulfilment and warehousing, Takealot advertising, Blue Dot Sale and Black Friday campaigns.",
+  description: "Takealot seller management for South Africa: Seller Portal operations, listings and leadtime management, fulfilment and warehousing, Takealot advertising, Blue.",
   alternates: { canonical: "https://dazzlecommerce.com/takealot-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/takealot-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Takealot Seller Management Agency | South Africa",
-    description: "Takealot seller management for South Africa: Seller Portal operations, listings and leadtime management, fulfilment and warehousing, Takealot advertising, Blue Dot Sale and Black Friday campaigns.",
+    description: "Takealot seller management for South Africa: Seller Portal operations, listings and leadtime management, fulfilment and warehousing, Takealot advertising, Blue.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Takealot Seller Management Agency | South Africa",
-    description: "Takealot seller management for South Africa: Seller Portal operations, listings and leadtime management, fulfilment and warehousing, Takealot advertising, Blue Dot Sale and Black Friday campaigns.",
+    description: "Takealot seller management for South Africa: Seller Portal operations, listings and leadtime management, fulfilment and warehousing, Takealot advertising, Blue.",
   },
   other: {
     "twitter:label1": "Time to read",

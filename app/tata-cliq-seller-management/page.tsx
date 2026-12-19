@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Tata CLiQ Seller Management Agency | India Fashion Marketplace Growth",
-  description: "Tata CLiQ seller management for fashion brands in India: curated brand onboarding readiness, size-and-fit listing content, premium presentation, returns discipline and festive campaigns.",
+  title: "Tata CLiQ Seller Management Agency | India Fashion Marketplace",
+  description: "Tata CLiQ seller management for fashion brands in India: curated brand onboarding readiness, size-and-fit listing content, premium presentation, returns.",
   alternates: { canonical: "https://dazzlecommerce.com/tata-cliq-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/tata-cliq-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Tata CLiQ Seller Management Agency | India Fashion Marketplace Growth",
-    description: "Tata CLiQ seller management for fashion brands in India: curated brand onboarding readiness, size-and-fit listing content, premium presentation, returns discipline and festive campaigns.",
+    title: "Tata CLiQ Seller Management Agency | India Fashion Marketplace",
+    description: "Tata CLiQ seller management for fashion brands in India: curated brand onboarding readiness, size-and-fit listing content, premium presentation, returns.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tata CLiQ Seller Management Agency | India Fashion Marketplace Growth",
-    description: "Tata CLiQ seller management for fashion brands in India: curated brand onboarding readiness, size-and-fit listing content, premium presentation, returns discipline and festive campaigns.",
+    title: "Tata CLiQ Seller Management Agency | India Fashion Marketplace",
+    description: "Tata CLiQ seller management for fashion brands in India: curated brand onboarding readiness, size-and-fit listing content, premium presentation, returns.",
   },
   other: {
     "twitter:label1": "Time to read",

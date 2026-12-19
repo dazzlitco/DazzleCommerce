@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Superhive Seller Management | Blender Addons & Assets",
-  description: "Superhive seller management for Blender addons, assets and shaders: version updates, GPL-honest licensing, documentation, support, community traffic and creator revenue share.",
+  description: "Superhive seller management for Blender addons, assets and shaders: version updates, GPL-honest licensing, documentation, support, community traffic.",
   alternates: { canonical: "https://dazzlecommerce.com/superhive-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/superhive-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Superhive Seller Management | Blender Addons & Assets",
-    description: "Superhive seller management for Blender addons, assets and shaders: version updates, GPL-honest licensing, documentation, support, community traffic and creator revenue share.",
+    description: "Superhive seller management for Blender addons, assets and shaders: version updates, GPL-honest licensing, documentation, support, community traffic.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Superhive Seller Management | Blender Addons & Assets",
-    description: "Superhive seller management for Blender addons, assets and shaders: version updates, GPL-honest licensing, documentation, support, community traffic and creator revenue share.",
+    description: "Superhive seller management for Blender addons, assets and shaders: version updates, GPL-honest licensing, documentation, support, community traffic.",
   },
   other: {
     "twitter:label1": "Time to read",

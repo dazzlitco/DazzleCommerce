@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Swiggy Instamart Seller Management Agency | India Quick Commerce Growth",
-  description: "Swiggy Instamart seller management for Indian brands: quick-commerce onboarding readiness, dark-store assortment, pack-size and pricing strategy, search visibility and promotions.",
+  title: "Swiggy Instamart Seller Management Agency | India Quick Commerce",
+  description: "Swiggy Instamart seller management for Indian brands: quick-commerce onboarding readiness, dark-store assortment, pack-size and pricing strategy, search.",
   alternates: { canonical: "https://dazzlecommerce.com/swiggy-instamart-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/swiggy-instamart-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Swiggy Instamart Seller Management Agency | India Quick Commerce Growth",
-    description: "Swiggy Instamart seller management for Indian brands: quick-commerce onboarding readiness, dark-store assortment, pack-size and pricing strategy, search visibility and promotions.",
+    title: "Swiggy Instamart Seller Management Agency | India Quick Commerce",
+    description: "Swiggy Instamart seller management for Indian brands: quick-commerce onboarding readiness, dark-store assortment, pack-size and pricing strategy, search.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Swiggy Instamart Seller Management Agency | India Quick Commerce Growth",
-    description: "Swiggy Instamart seller management for Indian brands: quick-commerce onboarding readiness, dark-store assortment, pack-size and pricing strategy, search visibility and promotions.",
+    title: "Swiggy Instamart Seller Management Agency | India Quick Commerce",
+    description: "Swiggy Instamart seller management for Indian brands: quick-commerce onboarding readiness, dark-store assortment, pack-size and pricing strategy, search.",
   },
   other: {
     "twitter:label1": "Time to read",

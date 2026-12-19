@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Target Plus Seller Management Agency | Invite-Only Marketplace Growth",
-  description: "Target Plus seller management for US brands: invite-only onboarding readiness, Target.com catalogue content, search visibility, promotions and drop-ship fulfilment standards.",
+  title: "Target Plus Seller Management Agency | Invite-Only Marketplace",
+  description: "Target Plus seller management for US brands: invite-only onboarding readiness, Target.com catalogue content, search visibility, promotions and drop-ship.",
   alternates: { canonical: "https://dazzlecommerce.com/target-plus-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/target-plus-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Target Plus Seller Management Agency | Invite-Only Marketplace Growth",
-    description: "Target Plus seller management for US brands: invite-only onboarding readiness, Target.com catalogue content, search visibility, promotions and drop-ship fulfilment standards.",
+    title: "Target Plus Seller Management Agency | Invite-Only Marketplace",
+    description: "Target Plus seller management for US brands: invite-only onboarding readiness, Target.com catalogue content, search visibility, promotions and drop-ship.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Target Plus Seller Management Agency | Invite-Only Marketplace Growth",
-    description: "Target Plus seller management for US brands: invite-only onboarding readiness, Target.com catalogue content, search visibility, promotions and drop-ship fulfilment standards.",
+    title: "Target Plus Seller Management Agency | Invite-Only Marketplace",
+    description: "Target Plus seller management for US brands: invite-only onboarding readiness, Target.com catalogue content, search visibility, promotions and drop-ship.",
   },
   other: {
     "twitter:label1": "Time to read",

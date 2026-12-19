@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "The Warehouse NZ Marketplace Seller Management Agency | New Zealand",
-  description: "The Warehouse NZ seller management for curated marketplace brands: NZ range fit, catalogue data, GST and consumer-law readiness, nationwide delivery and seasonal promotions.",
+  title: "The Warehouse NZ Seller Management Agency | New Zealand",
+  description: "The Warehouse NZ seller management for curated marketplace brands: NZ range fit, catalogue data, GST and consumer-law readiness, nationwide delivery.",
   alternates: { canonical: "https://dazzlecommerce.com/the-warehouse-nz-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/the-warehouse-nz-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "The Warehouse NZ Marketplace Seller Management Agency | New Zealand",
-    description: "The Warehouse NZ seller management for curated marketplace brands: NZ range fit, catalogue data, GST and consumer-law readiness, nationwide delivery and seasonal promotions.",
+    title: "The Warehouse NZ Seller Management Agency | New Zealand",
+    description: "The Warehouse NZ seller management for curated marketplace brands: NZ range fit, catalogue data, GST and consumer-law readiness, nationwide delivery.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Warehouse NZ Marketplace Seller Management Agency | New Zealand",
-    description: "The Warehouse NZ seller management for curated marketplace brands: NZ range fit, catalogue data, GST and consumer-law readiness, nationwide delivery and seasonal promotions.",
+    title: "The Warehouse NZ Seller Management Agency | New Zealand",
+    description: "The Warehouse NZ seller management for curated marketplace brands: NZ range fit, catalogue data, GST and consumer-law readiness, nationwide delivery.",
   },
   other: {
     "twitter:label1": "Time to read",

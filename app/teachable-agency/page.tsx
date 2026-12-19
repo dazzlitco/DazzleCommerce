@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Teachable Agency | Online Course Setup, SEO & Growth",
-  description: "Teachable agency for course creators and educators: school setup, sales pages, SEO, PPC, CRO and email retention, with honest advice on plans, transaction fees and fit.",
+  description: "Teachable agency for course creators and educators: school setup, sales pages, SEO, PPC, CRO and email retention, with honest advice on plans, transaction fees.",
   alternates: { canonical: "https://dazzlecommerce.com/teachable-agency/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/teachable-agency/",
     siteName: "Dazzle Commerce",
     title: "Teachable Agency | Online Course Setup, SEO & Growth",
-    description: "Teachable agency for course creators and educators: school setup, sales pages, SEO, PPC, CRO and email retention, with honest advice on plans, transaction fees and fit.",
+    description: "Teachable agency for course creators and educators: school setup, sales pages, SEO, PPC, CRO and email retention, with honest advice on plans, transaction fees.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Teachable Agency | Online Course Setup, SEO & Growth",
-    description: "Teachable agency for course creators and educators: school setup, sales pages, SEO, PPC, CRO and email retention, with honest advice on plans, transaction fees and fit.",
+    description: "Teachable agency for course creators and educators: school setup, sales pages, SEO, PPC, CRO and email retention, with honest advice on plans, transaction fees.",
   },
   other: {
     "twitter:label1": "Time to read",

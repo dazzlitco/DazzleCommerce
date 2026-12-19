@@ -6,8 +6,8 @@ import { Pill } from "@/components/Pill";
 import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
-  title: "Tesco Marketplace Seller Management Agency | UK General Merchandise Growth",
-  description: "Tesco Marketplace seller management for UK brands: curated application support, tesco.com catalogue content, Clubcard-audience trading, seller fulfilment, promotions and compliance.",
+  title: "Tesco Seller Management Agency | UK General Merchandise",
+  description: "Tesco Marketplace seller management for UK brands: curated application support, tesco.com catalogue content, Clubcard-audience trading, seller fulfilment.",
   alternates: { canonical: "https://dazzlecommerce.com/tesco-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://dazzlecommerce.com/tesco-seller-management/",
     siteName: "Dazzle Commerce",
-    title: "Tesco Marketplace Seller Management Agency | UK General Merchandise Growth",
-    description: "Tesco Marketplace seller management for UK brands: curated application support, tesco.com catalogue content, Clubcard-audience trading, seller fulfilment, promotions and compliance.",
+    title: "Tesco Seller Management Agency | UK General Merchandise",
+    description: "Tesco Marketplace seller management for UK brands: curated application support, tesco.com catalogue content, Clubcard-audience trading, seller fulfilment.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tesco Marketplace Seller Management Agency | UK General Merchandise Growth",
-    description: "Tesco Marketplace seller management for UK brands: curated application support, tesco.com catalogue content, Clubcard-audience trading, seller fulfilment, promotions and compliance.",
+    title: "Tesco Seller Management Agency | UK General Merchandise",
+    description: "Tesco Marketplace seller management for UK brands: curated application support, tesco.com catalogue content, Clubcard-audience trading, seller fulfilment.",
   },
   other: {
     "twitter:label1": "Time to read",

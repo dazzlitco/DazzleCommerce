@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "The RealReal Seller Management Agency | Luxury Consignment Growth",
-  description: "The RealReal consignor management for luxury resale: authentication-ready intake, pricing against commission tiers, markdown timing and sell-through for designer brands.",
+  description: "The RealReal consignor management for luxury resale: authentication-ready intake, pricing against commission tiers, markdown timing and sell-through.",
   alternates: { canonical: "https://dazzlecommerce.com/the-realreal-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/the-realreal-seller-management/",
     siteName: "Dazzle Commerce",
     title: "The RealReal Seller Management Agency | Luxury Consignment Growth",
-    description: "The RealReal consignor management for luxury resale: authentication-ready intake, pricing against commission tiers, markdown timing and sell-through for designer brands.",
+    description: "The RealReal consignor management for luxury resale: authentication-ready intake, pricing against commission tiers, markdown timing and sell-through.",
   },
   twitter: {
     card: "summary_large_image",
     title: "The RealReal Seller Management Agency | Luxury Consignment Growth",
-    description: "The RealReal consignor management for luxury resale: authentication-ready intake, pricing against commission tiers, markdown timing and sell-through for designer brands.",
+    description: "The RealReal consignor management for luxury resale: authentication-ready intake, pricing against commission tiers, markdown timing and sell-through.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -9,7 +9,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 export const metadata: Metadata = {
   title: "Temu Seller Management Agency | US, Europe & Global",
   description:
-    "Temu seller management for fully-managed, semi-managed and local-to-local selling: product selection, pricing, listings, fulfilment operations, promotions and growth.",
+    "Temu seller management for fully-managed, semi-managed and local-to-local selling: product selection, pricing, listings, fulfilment operations, promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/temu-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     siteName: "Dazzle Commerce",
     title: "Temu Seller Management Agency | US, Europe & Global",
     description:
-      "Temu seller management for fully-managed, semi-managed and local-to-local selling: product selection, pricing, listings, fulfilment operations, promotions and growth.",
+      "Temu seller management for fully-managed, semi-managed and local-to-local selling: product selection, pricing, listings, fulfilment operations, promotions.",
     modifiedTime: "2026-09-04T08:35:48-05:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Temu Seller Management Agency | US, Europe & Global",
     description:
-      "Temu seller management for fully-managed, semi-managed and local-to-local selling: product selection, pricing, listings, fulfilment operations, promotions and growth.",
+      "Temu seller management for fully-managed, semi-managed and local-to-local selling: product selection, pricing, listings, fulfilment operations, promotions.",
   },
   other: {
     "twitter:label1": "Time to read",

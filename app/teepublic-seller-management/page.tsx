@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "TeePublic Seller Management | Print-on-Demand Designs",
-  description: "TeePublic seller management for print-on-demand designs: IP and licensing risk, fan art boundaries, search and tags, thin per-sale earnings and seasonal design calendars. No guaranteed sales.",
+  description: "TeePublic seller management for print-on-demand designs: IP and licensing risk, fan art boundaries, search and tags, thin per-sale earnings and seasonal design.",
   alternates: { canonical: "https://dazzlecommerce.com/teepublic-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/teepublic-seller-management/",
     siteName: "Dazzle Commerce",
     title: "TeePublic Seller Management | Print-on-Demand Designs",
-    description: "TeePublic seller management for print-on-demand designs: IP and licensing risk, fan art boundaries, search and tags, thin per-sale earnings and seasonal design calendars. No guaranteed sales.",
+    description: "TeePublic seller management for print-on-demand designs: IP and licensing risk, fan art boundaries, search and tags, thin per-sale earnings and seasonal design.",
   },
   twitter: {
     card: "summary_large_image",
     title: "TeePublic Seller Management | Print-on-Demand Designs",
-    description: "TeePublic seller management for print-on-demand designs: IP and licensing risk, fan art boundaries, search and tags, thin per-sale earnings and seasonal design calendars. No guaranteed sales.",
+    description: "TeePublic seller management for print-on-demand designs: IP and licensing risk, fan art boundaries, search and tags, thin per-sale earnings and seasonal design.",
   },
   other: {
     "twitter:label1": "Time to read",

@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Taobao Seller Management Agency | China Marketplace Growth",
-  description: "Taobao seller management for brands selling in China: Chinese-language storefronts, Taobao search and live commerce, Alimama advertising, shop ratings and 11.11 campaign growth.",
+  description: "Taobao seller management for brands selling in China: Chinese-language storefronts, Taobao search and live commerce, Alimama advertising, shop ratings.",
   alternates: { canonical: "https://dazzlecommerce.com/taobao-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/taobao-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Taobao Seller Management Agency | China Marketplace Growth",
-    description: "Taobao seller management for brands selling in China: Chinese-language storefronts, Taobao search and live commerce, Alimama advertising, shop ratings and 11.11 campaign growth.",
+    description: "Taobao seller management for brands selling in China: Chinese-language storefronts, Taobao search and live commerce, Alimama advertising, shop ratings.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Taobao Seller Management Agency | China Marketplace Growth",
-    description: "Taobao seller management for brands selling in China: Chinese-language storefronts, Taobao search and live commerce, Alimama advertising, shop ratings and 11.11 campaign growth.",
+    description: "Taobao seller management for brands selling in China: Chinese-language storefronts, Taobao search and live commerce, Alimama advertising, shop ratings.",
   },
   other: {
     "twitter:label1": "Time to read",

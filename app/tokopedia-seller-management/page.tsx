@@ -7,7 +7,7 @@ import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Tokopedia Seller Management Agency | Indonesia",
-  description: "Tokopedia seller management for Indonesia: Official Store operations, Bahasa Indonesia listings, TopAds, WIB and Harbolnas campaigns, shipping programmes and TikTok Shop by Tokopedia growth.",
+  description: "Tokopedia seller management for Indonesia: Official Store operations, Bahasa Indonesia listings, TopAds, WIB and Harbolnas campaigns, shipping programmes.",
   alternates: { canonical: "https://dazzlecommerce.com/tokopedia-seller-management/" },
   openGraph: {
     images: ogDefaultImages,
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "https://dazzlecommerce.com/tokopedia-seller-management/",
     siteName: "Dazzle Commerce",
     title: "Tokopedia Seller Management Agency | Indonesia",
-    description: "Tokopedia seller management for Indonesia: Official Store operations, Bahasa Indonesia listings, TopAds, WIB and Harbolnas campaigns, shipping programmes and TikTok Shop by Tokopedia growth.",
+    description: "Tokopedia seller management for Indonesia: Official Store operations, Bahasa Indonesia listings, TopAds, WIB and Harbolnas campaigns, shipping programmes.",
     modifiedTime: "2026-12-15T00:00:00-08:00",
   },
   twitter: {
     card: "summary_large_image",
     title: "Tokopedia Seller Management Agency | Indonesia",
-    description: "Tokopedia seller management for Indonesia: Official Store operations, Bahasa Indonesia listings, TopAds, WIB and Harbolnas campaigns, shipping programmes and TikTok Shop by Tokopedia growth.",
+    description: "Tokopedia seller management for Indonesia: Official Store operations, Bahasa Indonesia listings, TopAds, WIB and Harbolnas campaigns, shipping programmes.",
   },
   other: {
     "twitter:label1": "Time to read",
