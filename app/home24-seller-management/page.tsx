@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "home24 Seller Management Agency | Furniture Marketplace Europe",
   description: "home24 seller management for furniture and home brands in Europe: marketplace catalogue data, room imagery, bulky delivery, damage and returns, country languages and seasonal campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/home24-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/home24-seller-management/",

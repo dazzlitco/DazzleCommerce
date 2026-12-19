@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Mighty Ape Seller Management Agency | New Zealand",
   description: "Mighty Ape seller management in New Zealand: curated retailer-first range cases, games, toys, tech and books catalogue, GST, local fulfilment and launches.",
   alternates: { canonical: "https://dazzlecommerce.com/mighty-ape-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/mighty-ape-seller-management/",

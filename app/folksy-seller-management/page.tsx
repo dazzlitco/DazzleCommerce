@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Folksy Seller Management Agency | UK Handmade Marketplace",
   description: "Folksy seller management for UK makers: handmade eligibility, shop and listing optimisation, gift-season planning, photography and dispatch that protects reviews.",
   alternates: { canonical: "https://dazzlecommerce.com/folksy-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/folksy-seller-management/",

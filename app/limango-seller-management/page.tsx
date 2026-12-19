@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "limango Seller Management Agency | OTTO Group Off-Price Germany",
   description: "limango seller management in Germany: OTTO Group off-price and family flash sales, campaign stock planning, brand authorisation, German catalogue data, sizing, returns and VAT.",
   alternates: { canonical: "https://dazzlecommerce.com/limango-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/limango-seller-management/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "AUTODOC Seller Management Agency | Auto Parts in Europe",
   description: "AUTODOC seller management for European auto parts brands: retailer and marketplace route checks, OE fitment data, safety compliance, VAT, EPR and returns.",
   alternates: { canonical: "https://dazzlecommerce.com/autodoc-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/autodoc-seller-management/",

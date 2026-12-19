@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "ricardo.ch Seller Management Agency | Swiss Auctions & Marketplace",
   description: "ricardo.ch seller management in Switzerland: auctions and fixed-price B2C selling, fees, fraud prevention, CHF pricing, Swiss VAT, customs and trilingual listings.",
   alternates: { canonical: "https://dazzlecommerce.com/ricardo-ch-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ricardo-ch-seller-management/",

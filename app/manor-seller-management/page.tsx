@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Manor Seller Management Agency | Swiss Department Store Marketplace",
   description: "Manor marketplace seller management in Switzerland: curated fashion, beauty and home ranges, CHF pricing, Swiss VAT and customs, German, French and Italian content.",
   alternates: { canonical: "https://dazzlecommerce.com/manor-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/manor-seller-management/",

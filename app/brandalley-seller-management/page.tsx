@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "BrandAlley Seller Management Agency | UK Flash Sales",
   description: "BrandAlley management for UK brands and suppliers: flash and private sale planning, supplier terms, stock commitment, pricing, delivery windows and brand equity.",
   alternates: { canonical: "https://dazzlecommerce.com/brandalley-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_GB",
     url: "https://dazzlecommerce.com/brandalley-seller-management/",

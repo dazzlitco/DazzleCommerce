@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Not On The High Street Seller Management Agency | UK Gifting",
   description: "Not On The High Street seller management for UK creative businesses: curated applications, personalised gifting listings, seasonal peaks, dispatch and promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/not-on-the-high-street-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_GB",
     url: "https://dazzlecommerce.com/not-on-the-high-street-seller-management/",

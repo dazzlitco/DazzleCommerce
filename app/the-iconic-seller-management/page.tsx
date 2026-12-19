@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "THE ICONIC Marketplace Seller Management | Australia & NZ",
   description: "THE ICONIC marketplace seller management for approved fashion, footwear, beauty and sport brands in Australia and New Zealand: sizing, returns, content and drops.",
   alternates: { canonical: "https://dazzlecommerce.com/the-iconic-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/the-iconic-seller-management/",

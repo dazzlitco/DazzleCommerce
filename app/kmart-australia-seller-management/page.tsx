@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Kmart Australia Marketplace Seller Management Agency | AU & NZ",
   description: "Kmart Australia marketplace seller management: curated value-range applications, catalogue data, GST and consumer-law compliance, local fulfilment and promotions.",
   alternates: { canonical: "https://dazzlecommerce.com/kmart-australia-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/kmart-australia-seller-management/",

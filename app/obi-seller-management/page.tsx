@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "OBI Marketplace Seller Management Agency | DIY Germany & Europe",
   description: "OBI marketplace seller management for DIY and garden brands in Germany and Europe: curated partner range, German listings, standards, bulky delivery and seasonal projects.",
   alternates: { canonical: "https://dazzlecommerce.com/obi-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/obi-seller-management/",

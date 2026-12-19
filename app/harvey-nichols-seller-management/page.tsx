@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Harvey Nichols Brand & Concession Management Agency | Luxury UK",
   description: "Harvey Nichols brand management for approved luxury labels: concession readiness, catalogue and imagery standards, seasonal trading and full-price sell-through. No open marketplace, no listing promises.",
   alternates: { canonical: "https://dazzlecommerce.com/harvey-nichols-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/harvey-nichols-seller-management/",

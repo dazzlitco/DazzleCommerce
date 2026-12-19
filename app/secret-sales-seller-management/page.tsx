@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Secret Sales Seller Management Agency | UK Off-Price Outlet",
   description: "Secret Sales seller management for UK brands and retailers: off-price and outlet stock, brand authorisation, pricing, availability, dispatch and returns discipline.",
   alternates: { canonical: "https://dazzlecommerce.com/secret-sales-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_GB",
     url: "https://dazzlecommerce.com/secret-sales-seller-management/",

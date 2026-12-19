@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "BAUHAUS Seller Management Agency | DIY Germany & Europe",
   description: "BAUHAUS seller management for DIY and home-improvement brands in Germany and Europe: curated partner readiness, German catalogue data, safety standards, bulky delivery and seasonal campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/bauhaus-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/bauhaus-seller-management/",

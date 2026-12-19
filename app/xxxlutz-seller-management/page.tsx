@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "XXXLutz Seller Management Agency | Furniture DACH & Central Europe",
   description: "XXXLutz seller management for furniture brands in DACH and Central Europe: curated supplier approval, German catalogue data, bulky delivery, assembly, returns and seasonal campaigns.",
   alternates: { canonical: "https://dazzlecommerce.com/xxxlutz-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/xxxlutz-seller-management/",
