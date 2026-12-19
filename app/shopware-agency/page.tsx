@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Shopware Agency | Shopware 6 Management, SEO & Growth",
   description: "Shopware agency for Shopware 6 stores: management, SEO, PPC, CRO, development and retention, with honest advice on editions, hosting and DE/EU selling.",
   alternates: { canonical: "https://dazzlecommerce.com/shopware-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/shopware-agency/",

@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Poshmark Seller Management Agency | Resale Closet Growth",
   description: "Poshmark seller management for resale closets and fashion brands: listing and closet optimization, sharing and Posh Party strategy, offers, promoted listings where eligible, and resale operations.",
   alternates: { canonical: "https://dazzlecommerce.com/poshmark-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/poshmark-seller-management/",

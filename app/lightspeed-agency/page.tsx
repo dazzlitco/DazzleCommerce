@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Lightspeed Agency | POS-Led Retail & eCommerce Management",
   description: "Lightspeed agency for POS-led retailers: eCommerce management, SEO, PPC, CRO and retention that join the shop floor and the online store into one operation.",
   alternates: { canonical: "https://dazzlecommerce.com/lightspeed-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/lightspeed-agency/",

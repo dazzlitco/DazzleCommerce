@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Chewy Seller Management Agency | Pet Brand Growth",
   description: "Chewy seller management for pet brands: curated vendor onboarding support, catalog and content, Autoship and repeat-purchase strategy, Chewy advertising, promotions and retail operations.",
   alternates: { canonical: "https://dazzlecommerce.com/chewy-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/chewy-seller-management/",

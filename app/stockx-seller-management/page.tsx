@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "StockX Seller Management Agency | Resale Market Growth",
   description: "StockX seller management for sneaker, streetwear and collectibles resellers: ask and bid strategy, authentication readiness, pricing against the live market, inventory and payout operations.",
   alternates: { canonical: "https://dazzlecommerce.com/stockx-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/stockx-seller-management/",

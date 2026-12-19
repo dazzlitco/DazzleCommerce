@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Global Sources B2B Agency | Supplier Lead Generation",
   description: "Global Sources B2B agency for manufacturers and exporters: verified supplier profile and product catalog, sourcing enquiry strategy, subscription and trade-show visibility planning, and lead-quality reporting.",
   alternates: { canonical: "https://dazzlecommerce.com/global-sources-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/global-sources-b2b-agency/",

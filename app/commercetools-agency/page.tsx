@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "commercetools Agency | Headless Commerce Management & Growth",
   description: "commercetools agency for headless enterprise commerce: API-first implementation support, storefront, SEO, PPC, CRO and retention, with honest pricing advice.",
   alternates: { canonical: "https://dazzlecommerce.com/commercetools-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/commercetools-agency/",

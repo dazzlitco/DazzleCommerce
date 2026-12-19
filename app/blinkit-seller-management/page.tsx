@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Blinkit Seller Management Agency | Quick Commerce Growth in India",
   description: "Blinkit seller management for brands in India: retailer onboarding support, dark-store assortment and availability, listing content, in-app advertising, promotions and repeat-purchase operations.",
   alternates: { canonical: "https://dazzlecommerce.com/blinkit-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/blinkit-seller-management/",

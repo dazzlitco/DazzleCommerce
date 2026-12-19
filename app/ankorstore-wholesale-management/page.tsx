@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Ankorstore Wholesale Management Agency | Europe",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Ankorstore wholesale management for brands selling to independent retailers across Europe: brand approval, multilingual catalog, wholesale pricing, payment terms, fulfilment and reorders.",
   alternates: { canonical: "https://dazzlecommerce.com/ankorstore-wholesale-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/ankorstore-wholesale-management/",

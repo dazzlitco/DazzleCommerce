@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Faire Wholesale Management Agency | Brand Growth",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "Faire wholesale management for brands: brand application and storefront, wholesale catalog and pricing, retailer outreach, net terms and commission modelling, orders, fulfilment and reorders.",
   alternates: { canonical: "https://dazzlecommerce.com/faire-wholesale-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/faire-wholesale-management/",

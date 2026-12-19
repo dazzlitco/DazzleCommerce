@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Carousell Seller Management Agency | Resale & Marketplace Growth",
   description: "Carousell seller management for resale and retail sellers in Southeast Asia: listing content and photography, search visibility, Bump and Spotlight promotion strategy, chat response systems and seller-rating operations.",
   alternates: { canonical: "https://dazzlecommerce.com/carousell-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/carousell-seller-management/",

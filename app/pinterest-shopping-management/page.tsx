@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Pinterest Shopping Management Agency | Product Pins & Ads",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Pinterest Shopping management: catalog ingestion and product Pins, Verified Merchant setup, board and search optimization, seasonal planning and Shopping ads that turn planning into purchases.",
   alternates: { canonical: "https://dazzlecommerce.com/pinterest-shopping-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/pinterest-shopping-management/",

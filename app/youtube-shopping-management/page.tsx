@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "YouTube Shopping Management Agency | Store & Affiliate",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
     "YouTube Shopping management for brands and creators: store linking and product tagging, eligibility checks, shoppable video and Shorts, live shopping, affiliate strategy and reporting.",
   alternates: { canonical: "https://dazzlecommerce.com/youtube-shopping-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/youtube-shopping-management/",

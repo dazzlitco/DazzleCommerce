@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Houzz Seller Management Agency | Home Brand Growth",
   description: "Houzz seller and pro management for home brands and professionals: Houzz Shop catalog and content, pro profile and reviews, Houzz advertising, lead quality and project-driven growth.",
   alternates: { canonical: "https://dazzlecommerce.com/houzz-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/houzz-seller-management/",

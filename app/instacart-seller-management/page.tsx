@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Instacart Seller Management Agency | Grocery Brand Growth",
   description: "Instacart seller management for grocery retailers and CPG brands: retailer and brand onboarding support, catalog and product content, Instacart Ads, promotions and retail media operations.",
   alternates: { canonical: "https://dazzlecommerce.com/instacart-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/instacart-seller-management/",

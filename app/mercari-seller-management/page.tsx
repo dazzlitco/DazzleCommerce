@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Mercari Seller Management Agency | Resale & Secondhand",
   description: "Mercari seller management for resale and secondhand brands: listing volume and quality, pricing and offers, shipping economics, ratings, promotions and honest guidance on peer-to-peer limits.",
   alternates: { canonical: "https://dazzlecommerce.com/mercari-seller-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/mercari-seller-management/",

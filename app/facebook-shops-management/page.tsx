@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Facebook Shops Management Agency | Meta Commerce",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     "Facebook Shops management: Commerce Manager catalogs, shop collections, checkout route planning, Messenger selling, Marketplace eligibility and Advantage+ catalog ads across Meta.",
   alternates: { canonical: "https://dazzlecommerce.com/facebook-shops-management/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/facebook-shops-management/",

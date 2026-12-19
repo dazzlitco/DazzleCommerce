@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "IndiaMART B2B Agency | Lead Generation & Seller Management",
   description: "IndiaMART B2B agency for manufacturers, exporters and distributors: catalog and product listings, BuyLead strategy, subscription and visibility planning, enquiry handling and lead-quality reporting.",
   alternates: { canonical: "https://dazzlecommerce.com/indiamart-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/indiamart-b2b-agency/",

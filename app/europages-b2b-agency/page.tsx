@@ -3,12 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import FaqAccordion, { type Faq } from "../../components/FaqAccordion";
 import { Pill } from "@/components/Pill";
+import { ogDefaultImages } from "@/components/ogImage";
 
 export const metadata: Metadata = {
   title: "Europages B2B Agency | European Lead Generation",
   description: "Europages B2B agency for manufacturers, wholesalers and industrial suppliers: multilingual company profile and product catalog, RFQ and enquiry strategy, subscription visibility planning and lead-quality reporting.",
   alternates: { canonical: "https://dazzlecommerce.com/europages-b2b-agency/" },
   openGraph: {
+    images: ogDefaultImages,
     type: "article",
     locale: "en_US",
     url: "https://dazzlecommerce.com/europages-b2b-agency/",
